@@ -1,0 +1,266 @@
+[
+  {
+    "id": "LR14-1",
+    "title": "Categorical propositions",
+    "concepts": [
+      {
+        "id": "LR14-1-1",
+        "title": "Universal affirmative",
+        "clue": "Universal affirmative",
+        "explanation": "All A are B means set A is a subset of B. It does not by itself assert that A exists in modern set logic.",
+        "method": "Draw A inside B. Check conclusions only against what is guaranteed.",
+        "shortcut": "All A are B and all B are C imply all A are C.",
+        "trap": "All A are B does not imply all B are A.",
+        "seconds": 35,
+        "example": "All cats are mammals; all mammals are animals. All cats are animals?",
+        "answer": "Yes",
+        "solution": "Subset transitivity.",
+        "variant": {
+          "question": "All pens are tools. All tools are pens?",
+          "answer": "No",
+          "solution": "Reverse inclusion is not forced."
+        },
+        "advanced": {
+          "question": "All roses are flowers; all flowers are plants. All roses plants?",
+          "answer": "Yes",
+          "solution": "Transitive inclusion."
+        },
+        "check": {
+          "question": "All A are B. Must B be a subset of A?",
+          "answer": "No",
+          "feedback": "B can contain more."
+        }
+      },
+      {
+        "id": "LR14-1-2",
+        "title": "Universal negative",
+        "clue": "Universal negative",
+        "explanation": "No A are B means their sets have empty intersection. This relation is symmetric.",
+        "method": "Draw disjoint sets; propagate exclusions through known subsets.",
+        "shortcut": "No A are B implies no B are A.",
+        "trap": "Do not infer that all members of a broader set are excluded.",
+        "seconds": 35,
+        "example": "No cats are reptiles. No reptiles are cats?",
+        "answer": "Yes",
+        "solution": "Disjointness is symmetric.",
+        "variant": {
+          "question": "All A are B; no B are C. No A are C?",
+          "answer": "Yes",
+          "solution": "A lies inside B, disjoint from C."
+        },
+        "advanced": {
+          "question": "No A are B; all C are A. No C are B?",
+          "answer": "Yes",
+          "solution": "C subset A."
+        },
+        "check": {
+          "question": "No A are B; all A are C. No C are B?",
+          "answer": "No",
+          "feedback": "C may extend outside A."
+        }
+      },
+      {
+        "id": "LR14-1-3",
+        "title": "Particular affirmative",
+        "clue": "Particular affirmative",
+        "explanation": "Some A are B asserts at least one element belongs to both sets. It is symmetric, but does not mean all members overlap.",
+        "method": "Place an existence dot in A∩B. Move it through guaranteed inclusions.",
+        "shortcut": "Some A are B implies some B are A.",
+        "trap": "Two separate 'some' witnesses need not be the same.",
+        "seconds": 35,
+        "example": "Some A are B; all B are C. Some A are C?",
+        "answer": "Yes",
+        "solution": "The witness in B is in C.",
+        "variant": {
+          "question": "Some A are B; some B are C. Some A are C?",
+          "answer": "No",
+          "solution": "Different B elements can witness the two statements."
+        },
+        "advanced": {
+          "question": "Some roses are red things. Some red things are roses?",
+          "answer": "Yes",
+          "solution": "Overlap is symmetric."
+        },
+        "check": {
+          "question": "Some A are B. All A are B?",
+          "answer": "No",
+          "feedback": "Others may be outside."
+        }
+      },
+      {
+        "id": "LR14-1-4",
+        "title": "Particular negative",
+        "clue": "Particular negative",
+        "explanation": "Some A are not B asserts an element of A outside B. Unlike some A are B, it cannot simply be reversed.",
+        "method": "Place a witness in A\\B. Test conclusions against that witness.",
+        "shortcut": "If all C are B and some A are not B, that witness is not C.",
+        "trap": "Some A are not B does not imply some B are not A.",
+        "seconds": 35,
+        "example": "Some A are not B; all C are B. Some A are not C?",
+        "answer": "Yes",
+        "solution": "Witness outside B cannot be in C.",
+        "variant": {
+          "question": "Some A are not B. Some B are not A?",
+          "answer": "No",
+          "solution": "B could be a subset of A."
+        },
+        "advanced": {
+          "question": "Some A are not B; all A are C. Some C are not B?",
+          "answer": "Yes",
+          "solution": "The witness is also C."
+        },
+        "check": {
+          "question": "Some cats are not black. All cats are not black?",
+          "answer": "No",
+          "feedback": "Only at least one is specified."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR14-2",
+    "title": "Inference and examination formats",
+    "concepts": [
+      {
+        "id": "LR14-2-1",
+        "title": "Existential assumptions and conversion",
+        "clue": "Existential assumptions and conversion",
+        "explanation": "In modern set logic, universal statements alone do not imply existence. Some exam conventions assume named categories exist; follow stated instructions.",
+        "method": "Check whether an existence witness is given or assumed before deriving a particular conclusion.",
+        "shortcut": "All A are B plus existence of A gives some B are A.",
+        "trap": "Do not import existence silently.",
+        "seconds": 35,
+        "example": "All A are B; A is nonempty. Some B are A?",
+        "answer": "Yes",
+        "solution": "An A member belongs to B.",
+        "variant": {
+          "question": "All A are B, with no existence assumption. Some A are B necessarily?",
+          "answer": "No",
+          "solution": "A could be empty."
+        },
+        "advanced": {
+          "question": "No A are B; A is nonempty. Some A are not B?",
+          "answer": "Yes",
+          "solution": "Every A member lies outside B."
+        },
+        "check": {
+          "question": "All X are Y; X is nonempty. Some Y are X?",
+          "answer": "Yes",
+          "feedback": "A witness exists."
+        }
+      },
+      {
+        "id": "LR14-2-2",
+        "title": "Possibility conclusions",
+        "clue": "Possibility conclusions",
+        "explanation": "A possibility conclusion asks whether a relation can hold consistently with the premises, not whether it must hold.",
+        "method": "Try to construct a valid set diagram that satisfies the proposed possibility.",
+        "shortcut": "One valid model is sufficient for possibility; one contradiction rules it out.",
+        "trap": "Do not confuse possible with necessary.",
+        "seconds": 35,
+        "example": "All A are B. Is it possible that all B are A?",
+        "answer": "Yes",
+        "solution": "Equal sets satisfy inclusion.",
+        "variant": {
+          "question": "No A are B; A nonempty. Is it possible all A are B?",
+          "answer": "No",
+          "solution": "Disjoint nonempty A cannot be subset B."
+        },
+        "advanced": {
+          "question": "Some A are B. Is it possible all A are B?",
+          "answer": "Yes",
+          "solution": "Let A be a nonempty subset of B."
+        },
+        "check": {
+          "question": "Some A are not B. Is it possible all A are B?",
+          "answer": "No",
+          "feedback": "Contradicts given witness."
+        }
+      },
+      {
+        "id": "LR14-2-3",
+        "title": "Either-or complementary conclusions",
+        "clue": "Either-or complementary conclusions",
+        "explanation": "Two propositions are contradictory when exactly one must be true in every model. All A are B and some A are not B are logical complements; no A are B and some A are B are complements.",
+        "method": "Translate each statement into a quantified claim and compare its negation.",
+        "shortcut": "Exactly one of a proposition and its negation holds.",
+        "trap": "Not every pair with opposite words is complementary.",
+        "seconds": 35,
+        "example": "No premises: either all A are B or some A are not B. Exactly one true?",
+        "answer": "Yes",
+        "solution": "They are logical negations.",
+        "variant": {
+          "question": "Either some A are B or no A are B. Exactly one true?",
+          "answer": "Yes",
+          "solution": "Overlap either exists or does not."
+        },
+        "advanced": {
+          "question": "Either all A are B or no A are B. Always exactly one?",
+          "answer": "No",
+          "solution": "Partial overlap makes both false; empty A can make both true."
+        },
+        "check": {
+          "question": "Either some A are B or some A are not B. Always exactly one?",
+          "answer": "No",
+          "feedback": "Both can hold."
+        }
+      },
+      {
+        "id": "LR14-2-4",
+        "title": "Only and only a few",
+        "clue": "Only and only a few",
+        "explanation": "Only A are B means all B are A, reversing the surface order. Only a few A are B is conventionally interpreted in these questions as some A are B and some A are not B.",
+        "method": "Translate the exact phrase before drawing a set diagram.",
+        "shortcut": "Only A are B restricts B membership to A.",
+        "trap": "Do not interpret 'only' as 'all' in the written order.",
+        "seconds": 35,
+        "example": "Only doctors are eligible. Are all eligible people doctors?",
+        "answer": "Yes",
+        "solution": "Eligible subset doctors.",
+        "variant": {
+          "question": "Only A are B. Are all A necessarily B?",
+          "answer": "No",
+          "solution": "B subset A, not vice versa."
+        },
+        "advanced": {
+          "question": "Only a few A are B, meaning some A are B and some A are not B. All A are B?",
+          "answer": "No",
+          "solution": "A has an outside witness."
+        },
+        "check": {
+          "question": "Only a few X are Y under the stated convention. Some X are Y?",
+          "answer": "Yes",
+          "feedback": "Overlap is explicitly required."
+        }
+      },
+      {
+        "id": "LR14-2-5",
+        "title": "Countermodels and multiple conclusions",
+        "clue": "Countermodels and multiple conclusions",
+        "explanation": "A conclusion follows only if true in every model of the premises. Test each numbered conclusion independently.",
+        "method": "Try to place an existence witness in a region that falsifies the conclusion while preserving premises.",
+        "shortcut": "A single valid countermodel disproves necessity.",
+        "trap": "Do not infer from the most convenient Venn drawing alone.",
+        "seconds": 35,
+        "example": "All A are B; some B are C. Conclusions: I some A are C; II some C are B. Which follows?",
+        "answer": "II only",
+        "solution": "I can fail if A is disjoint from C; II is symmetric.",
+        "variant": {
+          "question": "No A are B; all C are A. I no C are B; II all B are C. Which follows?",
+          "answer": "I only",
+          "solution": "C disjoint B; reverse not forced."
+        },
+        "advanced": {
+          "question": "Some A are B; all B are C. I some A are C; II some C are A. Which follows?",
+          "answer": "Both",
+          "solution": "Same overlap witness."
+        },
+        "check": {
+          "question": "Some A are B; some B are C. I some A are C; II all B are A. Which follows?",
+          "answer": "Neither",
+          "feedback": "Neither is forced."
+        }
+      }
+    ]
+  }
+]
