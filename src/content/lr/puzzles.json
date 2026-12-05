@@ -1,0 +1,204 @@
+[
+  {
+    "id": "LR12-1",
+    "title": "Constraint-based arrangement",
+    "concepts": [
+      {
+        "id": "LR12-1-1",
+        "title": "Floor puzzles",
+        "clue": "Floor puzzles",
+        "explanation": "Each person occupies a distinct floor unless stated otherwise. Number floors from bottom to top and convert above/below clues to inequalities.",
+        "method": "Place fixed floors; turn adjacency into blocks; test remaining permutations.",
+        "shortcut": "Floor immediately above means +1, not any higher floor.",
+        "trap": "Do not assume the ground floor numbering; follow the prompt.",
+        "seconds": 35,
+        "example": "Floors 1–4: A=4, B immediately below A, C=1. Who is floor 2?",
+        "answer": "D",
+        "solution": "A4 B3 D2 C1.",
+        "variant": {
+          "question": "Floors 1–5: P=1, Q=5, R=3, S immediately above P. T floor?",
+          "answer": "4",
+          "solution": "S=2, remaining 4."
+        },
+        "advanced": {
+          "question": "Floors 1–4: A above B, B above C, C above D. A floor?",
+          "answer": "4",
+          "solution": "Strict chain fixes order."
+        },
+        "check": {
+          "question": "Floors 1–3: X=2, Y above X. Z floor?",
+          "answer": "1",
+          "feedback": "Y=3, Z=1."
+        }
+      },
+      {
+        "id": "LR12-1-2",
+        "title": "Box and stack puzzles",
+        "clue": "Box and stack puzzles",
+        "explanation": "Stacks create a vertical ordering. A box above another need not be immediately above it unless the clue says so.",
+        "method": "Number stack positions bottom-up. Form adjacent blocks before placing nonadjacent items.",
+        "shortcut": "A block of two consumes two consecutive positions.",
+        "trap": "Do not interpret above as immediately above.",
+        "seconds": 35,
+        "example": "Four boxes, one each red, blue, green and yellow: red bottom, blue immediately above red, green top. Which is third from bottom?",
+        "answer": "Yellow",
+        "solution": "Remaining colour yellow.",
+        "variant": {
+          "question": "Five boxes: A bottom, B top, C middle, D immediately below B. E position from bottom?",
+          "answer": "2",
+          "solution": "A1 E2 C3 D4 B5."
+        },
+        "advanced": {
+          "question": "Four boxes: P above Q, Q above R, R above S. Top?",
+          "answer": "P",
+          "solution": "Full chain."
+        },
+        "check": {
+          "question": "Three boxes: A above B, C below B. Middle?",
+          "answer": "B",
+          "feedback": "A top, B middle, C bottom."
+        }
+      },
+      {
+        "id": "LR12-1-3",
+        "title": "Day and schedule puzzles",
+        "clue": "Day and schedule puzzles",
+        "explanation": "Scheduling assigns people or events to ordered slots. Before/after and immediate relations create constraints on indices.",
+        "method": "List slots in order and assign fixed dates first.",
+        "shortcut": "Convert exactly k days between to index difference k+1.",
+        "trap": "Do not skip unscheduled days unless the question defines business-day slots.",
+        "seconds": 35,
+        "example": "Monday–Thursday, A Monday, B Wednesday, C immediately after A. D day?",
+        "answer": "Thursday",
+        "solution": "C Tuesday, remaining Thursday.",
+        "variant": {
+          "question": "Monday–Friday: P Friday, Q Monday, R Wednesday, S immediately before P. T?",
+          "answer": "Tuesday",
+          "solution": "S Thursday; T Tuesday."
+        },
+        "advanced": {
+          "question": "Four consecutive days: A before B, B before C, C before D. Who is last?",
+          "answer": "D",
+          "solution": "Full order."
+        },
+        "check": {
+          "question": "Mon–Wed: X Tuesday, Y before X. Z day?",
+          "answer": "Wednesday",
+          "feedback": "Y Monday."
+        }
+      },
+      {
+        "id": "LR12-1-4",
+        "title": "Matching attributes and categories",
+        "clue": "Matching attributes and categories",
+        "explanation": "A matching puzzle assigns each person one item per category. If each attribute is unique, assigning one removes it from every other row.",
+        "method": "Create a table: people rows, attributes columns; mark confirmed and impossible cells.",
+        "shortcut": "Use elimination after every assignment.",
+        "trap": "Do not assume uniqueness unless stated.",
+        "seconds": 35,
+        "example": "A,B,C each have distinct red,blue,green. A red; B not blue. C colour?",
+        "answer": "Blue",
+        "solution": "B green, C blue.",
+        "variant": {
+          "question": "P,Q,R own distinct cat,dog,bird. Q dog; P not cat. R pet?",
+          "answer": "Cat",
+          "solution": "P bird, R cat."
+        },
+        "advanced": {
+          "question": "A,B,C live in distinct X,Y,Z. A not X or Y; B X. C?",
+          "answer": "Y",
+          "solution": "A Z, B X, C Y."
+        },
+        "check": {
+          "question": "X,Y,Z have distinct tea,coffee,milk. Z milk; X not coffee. Y drink?",
+          "answer": "Coffee",
+          "feedback": "X tea."
+        }
+      },
+      {
+        "id": "LR12-1-5",
+        "title": "Two-category logical grids",
+        "clue": "Two-category logical grids",
+        "explanation": "Combining person, profession and city requires a one-to-one table for each category. A clue connecting attributes can determine a person once either attribute is assigned.",
+        "method": "Track all confirmed mappings and propagate them across categories.",
+        "shortcut": "Do not force a guess when a clue can be translated into a table entry.",
+        "trap": "A person's city and profession are different categories.",
+        "seconds": 35,
+        "example": "A,B,C have distinct Pune,Delhi,Goa and doctor,chef,pilot. A Pune; B chef; pilot Goa; C Goa. A job?",
+        "answer": "Doctor",
+        "solution": "C pilot, B chef, A doctor.",
+        "variant": {
+          "question": "P,Q,R own red,blue,green and cat,dog,bird distinctly. P red; blue owner dog; Q blue; R bird. P pet?",
+          "answer": "Cat",
+          "solution": "Q dog, R bird, P cat."
+        },
+        "advanced": {
+          "question": "A,B,C have distinct books 1,2,3 and bags X,Y,Z. A bag X; book 2 goes with Y; B book 2; C book 3. A book?",
+          "answer": "1",
+          "solution": "B2,C3,A1."
+        },
+        "check": {
+          "question": "X,Y,Z work as coder,chef,teacher and live in A,B,C distinctly. X coder; chef in B; Y in B. Z role?",
+          "answer": "Teacher",
+          "feedback": "Y chef, X coder, Z teacher."
+        }
+      },
+      {
+        "id": "LR12-1-6",
+        "title": "Conditional constraints and branching",
+        "clue": "Conditional constraints and branching",
+        "explanation": "If-then clues restrict possible arrangements. If the antecedent holds, the consequent must hold; the reverse is not generally true.",
+        "method": "Test the smallest unresolved branch and propagate implications; discard contradictions.",
+        "shortcut": "A⇒B means not B⇒not A.",
+        "trap": "Do not infer A merely because B holds.",
+        "seconds": 35,
+        "example": "A or B is selected, not both. If A is selected then C is selected. C is not selected. Who is selected, A or B?",
+        "answer": "B",
+        "solution": "Not C implies not A; exactly one gives B.",
+        "variant": {
+          "question": "If P works Monday then Q works Tuesday. Q does not work Tuesday. Can P work Monday?",
+          "answer": "No",
+          "solution": "Contrapositive."
+        },
+        "advanced": {
+          "question": "If X takes red then Y takes blue. Y takes blue. Must X take red?",
+          "answer": "No",
+          "solution": "Converse not forced."
+        },
+        "check": {
+          "question": "Exactly one of A,B selected. If B selected then D selected. D absent. Who selected?",
+          "answer": "A",
+          "feedback": "B impossible; A forced."
+        }
+      },
+      {
+        "id": "LR12-1-7",
+        "title": "Multiple-solution and data sufficiency",
+        "clue": "Multiple-solution and data sufficiency",
+        "explanation": "A puzzle answer is determined only if it is the same in every valid solution. Some variables may be unknown even when the asked attribute is forced.",
+        "method": "Enumerate all feasible branches or show two counterexamples.",
+        "shortcut": "Check the specific question, not whether the entire grid is unique.",
+        "trap": "Do not mark a full arrangement as uniquely solved with missing clues.",
+        "seconds": 35,
+        "example": "A,B,C each take a distinct floor 1–3. A=2. Is B's floor uniquely known?",
+        "answer": "No",
+        "solution": "B can be 1 or 3.",
+        "variant": {
+          "question": "A,B,C each take a distinct colour. A red; B not red. Is A's colour known?",
+          "answer": "Yes",
+          "solution": "A explicitly red even if B,C unresolved."
+        },
+        "advanced": {
+          "question": "Four slots: A first; B last. How many orders of C,D remain?",
+          "answer": "2",
+          "solution": "Two permutations."
+        },
+        "check": {
+          "question": "Three people each choose distinct X,Y,Z; P chooses X. Can Q's choice be fixed?",
+          "answer": "No",
+          "feedback": "Q may choose Y or Z."
+        }
+      }
+    ]
+  }
+]
