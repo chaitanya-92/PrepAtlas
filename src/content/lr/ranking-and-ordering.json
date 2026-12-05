@@ -1,0 +1,238 @@
+[
+  {
+    "id": "LR10-1",
+    "title": "Rank fundamentals",
+    "concepts": [
+      {
+        "id": "LR10-1-1",
+        "title": "Rank from opposite ends",
+        "clue": "Rank from opposite ends",
+        "explanation": "In a line of N people, rank r from left corresponds to N−r+1 from right. The same person is counted at both ends.",
+        "method": "Use left+right=N+1.",
+        "shortcut": "Remember the +1 adjustment.",
+        "trap": "Do not subtract rank from total without adding one.",
+        "seconds": 30,
+        "example": "In a row of 35, A is 12th from left. Rank from right?",
+        "answer": "24",
+        "solution": "35−12+1=24.",
+        "variant": {
+          "question": "In a row of 48, B is 17th from right. Rank from left?",
+          "answer": "32",
+          "solution": "48−17+1."
+        },
+        "advanced": {
+          "question": "A is 9th from left and 14th from right. Total?",
+          "answer": "22",
+          "solution": "9+14−1."
+        },
+        "check": {
+          "question": "In a row of 30, P is 8th from right. Left rank?",
+          "answer": "23",
+          "feedback": "30−8+1."
+        }
+      },
+      {
+        "id": "LR10-1-2",
+        "title": "Total number from two ranks",
+        "clue": "Total number from two ranks",
+        "explanation": "The same individual divides the line into people before and after. Add the ranks and subtract the duplicate person.",
+        "method": "Compute L+R−1.",
+        "shortcut": "Both ranks refer to the same person.",
+        "trap": "Do not add different people's ranks using this formula.",
+        "seconds": 30,
+        "example": "A is 15th from left and 19th from right. Total?",
+        "answer": "33",
+        "solution": "15+19−1.",
+        "variant": {
+          "question": "B is 21st from top and 8th from bottom. Total?",
+          "answer": "28",
+          "solution": "21+8−1."
+        },
+        "advanced": {
+          "question": "C is 6th from front and 11th from back. Total?",
+          "answer": "16",
+          "solution": "6+11−1."
+        },
+        "check": {
+          "question": "D is 14th from left and 12th from right. Total?",
+          "answer": "25",
+          "feedback": "14+12−1."
+        }
+      },
+      {
+        "id": "LR10-1-3",
+        "title": "People between two ranks",
+        "clue": "People between two ranks",
+        "explanation": "For distinct positions in the same indexing direction, number strictly between equals absolute rank difference minus one.",
+        "method": "Convert opposite-end ranks to one direction using total N.",
+        "shortcut": "Exclude both endpoints.",
+        "trap": "Do not subtract one from a rank difference of zero.",
+        "seconds": 30,
+        "example": "A is 7th and B 19th from left. People between?",
+        "answer": "11",
+        "solution": "19−7−1.",
+        "variant": {
+          "question": "In a row of 40, A is 9th from left, B 12th from right. Between?",
+          "answer": "19",
+          "solution": "B left rank 29; 29−9−1=19."
+        },
+        "advanced": {
+          "question": "A is 18th and B 6th from right. Between?",
+          "answer": "11",
+          "solution": "18−6−1."
+        },
+        "check": {
+          "question": "In 30 people, P is 5th from left and Q 8th from right. Between?",
+          "answer": "17",
+          "feedback": "Q left rank 23; 23−5−1=17."
+        }
+      },
+      {
+        "id": "LR10-1-4",
+        "title": "Unknown total with people between",
+        "clue": "Unknown total with people between",
+        "explanation": "When two people have ranks from opposite ends and an exact number between, their relative order matters. If A is left of B, N=L+R+k.",
+        "method": "Draw a line with both positions; add segment sizes and endpoints.",
+        "shortcut": "For A left of B, L+R+k gives total.",
+        "trap": "If order is unspecified, an overlapping alternative can exist.",
+        "seconds": 30,
+        "example": "A is 8th from left; B 9th from right; A is left of B with 5 between. Total?",
+        "answer": "22",
+        "solution": "8+5+9.",
+        "variant": {
+          "question": "P 12th from left, Q 7th from right; P left of Q, 4 between. Total?",
+          "answer": "23",
+          "solution": "12+7+4."
+        },
+        "advanced": {
+          "question": "A 16th from left, B 12th from right; B left of A, 3 between. Total?",
+          "answer": "23",
+          "solution": "B left rank=12; N=12+12−1=23."
+        },
+        "check": {
+          "question": "A 6th from left, B 8th from right; A left of B, 2 between. Total?",
+          "answer": "16",
+          "feedback": "6+8+2."
+        }
+      },
+      {
+        "id": "LR10-1-5",
+        "title": "Interchanging positions",
+        "clue": "Interchanging positions",
+        "explanation": "After two people swap, each takes the other's original position. If a new rank from the opposite end is known, convert it using the same total.",
+        "method": "Write original positions and exchanged positions.",
+        "shortcut": "The total does not change during a swap.",
+        "trap": "Do not confuse moving one person with swapping two.",
+        "seconds": 30,
+        "example": "In 40, A is 10th and B 24th from left. They swap. A's new rank from right?",
+        "answer": "17",
+        "solution": "40−24+1.",
+        "variant": {
+          "question": "A 8th from left and B 15th from left swap. B's new left rank?",
+          "answer": "8",
+          "solution": "B takes A's position."
+        },
+        "advanced": {
+          "question": "A 12th from left; after swapping with B, A is 9th from right. B originally 20th from left. Total?",
+          "answer": "28",
+          "solution": "20+9−1."
+        },
+        "check": {
+          "question": "In 25 people, P 4th from left and Q 6th from right swap. P's new left rank?",
+          "answer": "20",
+          "feedback": "25−6+1."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR10-2",
+    "title": "Ordering and comparisons",
+    "concepts": [
+      {
+        "id": "LR10-2-1",
+        "title": "Comparative chains",
+        "clue": "Comparative chains",
+        "explanation": "Statements such as A taller than B impose a directed order. Combine transitive inequalities to form a chain.",
+        "method": "Translate to > or < and join common endpoints.",
+        "shortcut": "If A>B and B>C, then A>C.",
+        "trap": "Do not assume the relative order of unconnected items.",
+        "seconds": 30,
+        "example": "A>B, B>C, C>D in height. Who is shortest?",
+        "answer": "D",
+        "solution": "A>B>C>D.",
+        "variant": {
+          "question": "P<Q, Q<R, R<S in age. Who is oldest?",
+          "answer": "S",
+          "solution": "P<Q<R<S."
+        },
+        "advanced": {
+          "question": "A taller than B; C taller than A; D shorter than B. Who is tallest?",
+          "answer": "C",
+          "solution": "C>A>B>D."
+        },
+        "check": {
+          "question": "X>Y>Z in marks. Who is second highest?",
+          "answer": "Y",
+          "feedback": "The middle of the chain."
+        }
+      },
+      {
+        "id": "LR10-2-2",
+        "title": "Partial orders and indeterminate ranks",
+        "clue": "Partial orders and indeterminate ranks",
+        "explanation": "A comparison graph need not fix every pair. If two items are not connected by a directed path, their relative rank may remain unknown.",
+        "method": "Build all forced comparisons; test alternate orders.",
+        "shortcut": "Only claim an order that holds in every valid arrangement.",
+        "trap": "Sharing a superior does not order two people.",
+        "seconds": 30,
+        "example": "A>B and A>C. Who is taller, B or C?",
+        "answer": "Cannot be determined",
+        "solution": "Either B>C or C>B fits.",
+        "variant": {
+          "question": "P<Q and R<Q. Who is youngest, P or R?",
+          "answer": "Cannot be determined",
+          "solution": "P and R are not ordered."
+        },
+        "advanced": {
+          "question": "A>B, C>B, C>D. Is C definitely taller than A?",
+          "answer": "No",
+          "solution": "A and C are not compared."
+        },
+        "check": {
+          "question": "A>B>C, D>B. Who is taller, A or D?",
+          "answer": "Cannot be determined",
+          "feedback": "Both exceed B; no relation between A and D."
+        }
+      },
+      {
+        "id": "LR10-2-3",
+        "title": "Rank changes after movement",
+        "clue": "Rank changes after movement",
+        "explanation": "Moving an individual toward the front by k positions reduces their rank by k, assuming no other change to the line.",
+        "method": "Choose one ranking direction and add or subtract movement.",
+        "shortcut": "Swapping adjacent positions changes rank by one.",
+        "trap": "Do not confuse positions moved with people passed if instructions differ.",
+        "seconds": 30,
+        "example": "A moves from rank 18 to rank 7. How many positions forward?",
+        "answer": "11",
+        "solution": "18−7.",
+        "variant": {
+          "question": "B is 9th from top and drops 5 ranks. New rank?",
+          "answer": "14",
+          "solution": "9+5."
+        },
+        "advanced": {
+          "question": "C is 20th from bottom in 50 and moves 4 places toward top. New top rank?",
+          "answer": "27",
+          "solution": "Original top rank 31; 31−4."
+        },
+        "check": {
+          "question": "D is 13th from front and moves back 3. New rank?",
+          "answer": "16",
+          "feedback": "13+3."
+        }
+      }
+    ]
+  }
+]
