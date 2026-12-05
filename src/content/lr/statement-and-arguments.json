@@ -1,0 +1,148 @@
+[
+  {
+    "id": "LR18-1",
+    "title": "Argument quality",
+    "concepts": [
+      {
+        "id": "LR18-1-1",
+        "title": "Relevance to the question",
+        "clue": "Relevance to the question",
+        "explanation": "A strong argument addresses the actual proposal or issue. A claim about an unrelated feature may be true but cannot justify the decision.",
+        "method": "Identify the decision criterion and connect the argument to it.",
+        "shortcut": "Ask whether accepting the argument changes the reason for or against the proposal.",
+        "trap": "Do not confuse emotional appeal with relevance.",
+        "seconds": 35,
+        "example": "Proposal: reduce printing costs by duplex printing. Argument: duplex uses fewer sheets for the same pages. Relevant?",
+        "answer": "Yes",
+        "solution": "It directly addresses paper cost.",
+        "variant": {
+          "question": "Proposal: add wheelchair access. Argument: the building has a blue sign. Relevant?",
+          "answer": "No",
+          "solution": "Sign colour does not address access."
+        },
+        "advanced": {
+          "question": "Proposal: increase backup frequency. Argument: shorter intervals reduce potential data loss. Relevant?",
+          "answer": "Yes",
+          "solution": "Directly relates to the goal."
+        },
+        "check": {
+          "question": "Proposal: choose a quieter study room. Argument: room is quieter. Relevant?",
+          "answer": "Yes",
+          "feedback": "Direct relation."
+        }
+      },
+      {
+        "id": "LR18-1-2",
+        "title": "Evidence and factual support",
+        "clue": "Evidence and factual support",
+        "explanation": "A strong argument rests on a credible premise that is supported or supplied. Mere assertion, popularity or personal attacks do not establish factual validity.",
+        "method": "Separate factual premise from conclusion and look for evidence.",
+        "shortcut": "Use provided data rather than assuming a factual claim is true.",
+        "trap": "Do not treat confidence as evidence.",
+        "seconds": 35,
+        "example": "Claim: tool A is faster. Evidence: controlled tests show A takes 2 seconds and B 5 seconds. Supports claim?",
+        "answer": "Yes",
+        "solution": "Direct measured comparison.",
+        "variant": {
+          "question": "Claim: A is best because a celebrity says so, with no evidence. Sufficient evidence?",
+          "answer": "No",
+          "solution": "Endorsement alone is not a comparative test."
+        },
+        "advanced": {
+          "question": "Claim: defects fell after an intervention. Evidence: verified before/after counts under comparable conditions. Relevant evidence?",
+          "answer": "Yes",
+          "solution": "The counts support the observed decline, not necessarily causation."
+        },
+        "check": {
+          "question": "Claim: a product is reliable because the seller is popular. Is popularity alone conclusive?",
+          "answer": "No",
+          "feedback": "Reliability requires evidence."
+        }
+      },
+      {
+        "id": "LR18-1-3",
+        "title": "Practicality and proportionality",
+        "clue": "Practicality and proportionality",
+        "explanation": "A policy argument should consider feasibility, scale and costs relative to the stated benefit. A solution far larger than the problem may be disproportionate.",
+        "method": "Compare the proposed action to the stated problem and constraints.",
+        "shortcut": "Prefer targeted feasible actions when choices are otherwise equal.",
+        "trap": "Do not assume the most extreme response is strongest.",
+        "seconds": 35,
+        "example": "A loose screw causes a chair to wobble. Proposal: tighten screw after checking safety. Proportionate?",
+        "answer": "Yes",
+        "solution": "Targets the stated fault.",
+        "variant": {
+          "question": "A single typo exists in a draft. Proposal: discard all unrelated completed work. Proportionate?",
+          "answer": "No",
+          "solution": "A local edit addresses the issue."
+        },
+        "advanced": {
+          "question": "A room has insufficient light. Proposal: repair its failed light fitting safely. Relevant and targeted?",
+          "answer": "Yes",
+          "solution": "Addresses the cause."
+        },
+        "check": {
+          "question": "A pen is empty. Proposal: replace its refill if compatible. Proportionate?",
+          "answer": "Yes",
+          "feedback": "Addresses a minor fault."
+        }
+      },
+      {
+        "id": "LR18-1-4",
+        "title": "Strong versus weak opposing arguments",
+        "clue": "Strong versus weak opposing arguments",
+        "explanation": "Both sides of a proposal can offer strong arguments if they raise relevant evidence-based tradeoffs. Strength is not equivalent to agreement.",
+        "method": "Evaluate each reason on relevance, evidence, feasibility and impact.",
+        "shortcut": "A relevant cost and relevant benefit may both matter.",
+        "trap": "Do not select only the argument matching your personal preference.",
+        "seconds": 35,
+        "example": "Proposal: add an evening class. Argument A: survey shows demand. B: measured staffing shortage. Can both be relevant?",
+        "answer": "Yes",
+        "solution": "Demand and feasibility both matter.",
+        "variant": {
+          "question": "Proposal: replace a broken lift. A: access restored. B: installer unavailable this week. Are both relevant?",
+          "answer": "Yes",
+          "solution": "Benefit and immediate feasibility."
+        },
+        "advanced": {
+          "question": "Proposal: shorten queue. A: waiting time falls. B: unrelated wall colour. Which relevant?",
+          "answer": "A only",
+          "solution": "A addresses queue."
+        },
+        "check": {
+          "question": "Proposal: install lighting. A: improved visibility. B: verified electricity expense. Both relevant?",
+          "answer": "Yes",
+          "feedback": "Benefit and cost."
+        }
+      },
+      {
+        "id": "LR18-1-5",
+        "title": "Fallacies in arguments",
+        "clue": "Fallacies in arguments",
+        "explanation": "An argument may fail through personal attack, false dilemma, hasty generalisation or unsupported appeal to authority. Identify the inference error rather than dismissing the speaker.",
+        "method": "Find the evidence-conclusion bridge and check whether it is valid.",
+        "shortcut": "Look for absolute claims drawn from narrow evidence.",
+        "trap": "Do not confuse a conclusion's truth with validity of the argument.",
+        "seconds": 35,
+        "example": "A proposal is rejected solely because its author is disliked. Fallacy?",
+        "answer": "Ad hominem",
+        "solution": "Attacks person instead of claim.",
+        "variant": {
+          "question": "One sample failed; therefore all samples fail. Fallacy?",
+          "answer": "Hasty generalisation",
+          "solution": "One observation cannot establish universal failure."
+        },
+        "advanced": {
+          "question": "Only two options are presented as exhaustive though a third is available. Fallacy?",
+          "answer": "False dilemma",
+          "solution": "False restriction of alternatives."
+        },
+        "check": {
+          "question": "An expert in music is cited as sole evidence about an unrelated engineering claim. Fallacy?",
+          "answer": "Appeal to irrelevant authority",
+          "feedback": "Expertise does not transfer automatically."
+        }
+      }
+    ]
+  }
+]
