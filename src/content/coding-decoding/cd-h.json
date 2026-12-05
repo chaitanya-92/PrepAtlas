@@ -594,23 +594,23 @@
         "shortcut": "Subtract four from every coded rank with cyclic wrap. Do not encode a second time.",
         "trap": "Do not encode a second time.",
         "seconds": 20,
-        "example": "POND → LKJZ; LEAF → HAWB. Code STAR using the same rule. Focus: Undo a forward shift of four.",
+        "example": "LKJZ → POND; HAWB → LEAF. Decode STAR. Focus: undo the forward shift.",
         "answer": "OPWN",
-        "solution": "1. Rule: Undo a forward shift of four.\n2. S−4→O; T−4→P; A−4→W; R−4→N\n3. Answer: OPWN.",
+        "solution": "1. Each original letter advances by four in the reference pairs.\n2. Reverse that rule for STAR: subtract four from each coded letter, wrapping before A.\n3. Plaintext: OPWN.",
         "variant": {
-          "question": "BEND → XAJZ; VAST → RWOP. Code HORN using the same rule.",
+          "question": "XAJZ → BEND; RWOP → VAST. Decode HORN.",
           "answer": "DKNJ",
-          "solution": "1. Rule: Undo a forward shift of four.\n2. H−4→D; O−4→K; R−4→N; N−4→J\n3. Answer: DKNJ."
+          "solution": "1. Each original letter advances by four in the reference pairs.\n2. Reverse that rule for HORN: subtract four from each coded letter, wrapping before A.\n3. Plaintext: DKNJ."
         },
         "advanced": {
-          "question": "JUMP → FQIL; QUAD → MQWZ. Code PLAN using the same rule.",
+          "question": "FQIL → JUMP; MQWZ → QUAD. Decode PLAN.",
           "answer": "LHWJ",
-          "solution": "1. Rule: Undo a forward shift of four.\n2. P−4→L; L−4→H; A−4→W; N−4→J\n3. Answer: LHWJ."
+          "solution": "1. Each original letter advances by four in the reference pairs.\n2. Reverse that rule for PLAN: subtract four from each coded letter, wrapping before A.\n3. Plaintext: LHWJ."
         },
         "check": {
-          "question": "MATH → IWPD; BIRD → XENZ. Code COLD using the same rule.",
+          "question": "IWPD → MATH; XENZ → BIRD. Decode COLD.",
           "answer": "YKHZ",
-          "feedback": "1. Rule: Undo a forward shift of four.\n2. C−4→Y; O−4→K; L−4→H; D−4→Z\n3. Answer: YKHZ.",
+          "feedback": "1. Each original letter advances by four in the reference pairs.\n2. Reverse that rule for COLD: subtract four from each coded letter, wrapping before A.\n3. Plaintext: YKHZ.",
           "options": [
             "BEOD",
             "YKHZ",

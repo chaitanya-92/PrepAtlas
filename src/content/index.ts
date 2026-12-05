@@ -19,6 +19,14 @@ import classification4 from './classification/cl-d.json';
 import classification5 from './classification/cl-e.json';
 import classification6 from './classification/cl-f.json';
 import classification7 from './classification/cl-g.json';
+import coding1 from './coding-decoding/cd-a.json';
+import coding2 from './coding-decoding/cd-b.json';
+import coding3 from './coding-decoding/cd-c.json';
+import coding4 from './coding-decoding/cd-d.json';
+import coding5 from './coding-decoding/cd-e.json';
+import coding6 from './coding-decoding/cd-f.json';
+import coding7 from './coding-decoding/cd-g.json';
+import coding8 from './coding-decoding/cd-h.json';
 import curriculum from './curriculum.json';
 import questions from './practice.json';
 export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};advanced?:{question:string;answer:string;solution:string};check:{question:string;answer:string;feedback:string;options?:string[]}};
@@ -34,7 +42,7 @@ function makePart(chapter:string,title:string,partIndex:number,raw:RawModule[]){
 }
 const numberModules=rawModules.map(m=>({...m,concepts:m.concepts.map(c=>({...c,...(details as Record<string,LessonDetail>)[c.id]}))}));
 export const parts=[makePart('Series','Number Series',1,numberModules),makePart('Series','Alphabet Series',2,alphabetModules),makePart('Series','Alphanumeric Series',3,alphanumericModules),makePart('Series','Continuous Pattern Series',4,continuousModules)];
-export const learningChapters=[{title:'Series',parts},{title:'Alphabet Test',parts:[makePart('Alphabet Test','Alphabet Test',1,alphabetTest)]},{title:'Number Test',parts:[makePart('Number Test','Number Test',1,numberTest)]},{title:'Missing Character',parts:[makePart('Missing Character','Missing Character',1,missingCharacter)]},{title:'Analogy',parts:[makePart('Analogy',"Analogy Fundamentals",1,analogy1),makePart('Analogy',"Word Analogy",2,analogy2),makePart('Analogy',"Number Analogy",3,analogy3),makePart('Analogy',"Alphabet Analogy",4,analogy4),makePart('Analogy',"Alphanumeric and Advanced Mixed Analogy",5,analogy5),makePart('Analogy',"Examination Question Formats",6,analogy6)]},{title:'Classification',parts:[makePart('Classification',"Classification Fundamentals",1,classification1),makePart('Classification',"Choosing the Odd Word",2,classification2),makePart('Classification',"Choosing the Odd Pair of Words",3,classification3),makePart('Classification',"Choosing the Odd Numeral",4,classification4),makePart('Classification',"Choosing the Odd Numeral Pair or Group",5,classification5),makePart('Classification',"Choosing the Odd Letter Group",6,classification6),makePart('Classification',"Advanced Mixed Classification",7,classification7)]}];
+export const learningChapters=[{title:'Series',parts},{title:'Alphabet Test',parts:[makePart('Alphabet Test','Alphabet Test',1,alphabetTest)]},{title:'Number Test',parts:[makePart('Number Test','Number Test',1,numberTest)]},{title:'Missing Character',parts:[makePart('Missing Character','Missing Character',1,missingCharacter)]},{title:'Analogy',parts:[makePart('Analogy',"Analogy Fundamentals",1,analogy1),makePart('Analogy',"Word Analogy",2,analogy2),makePart('Analogy',"Number Analogy",3,analogy3),makePart('Analogy',"Alphabet Analogy",4,analogy4),makePart('Analogy',"Alphanumeric and Advanced Mixed Analogy",5,analogy5),makePart('Analogy',"Examination Question Formats",6,analogy6)]},{title:'Classification',parts:[makePart('Classification',"Classification Fundamentals",1,classification1),makePart('Classification',"Choosing the Odd Word",2,classification2),makePart('Classification',"Choosing the Odd Pair of Words",3,classification3),makePart('Classification',"Choosing the Odd Numeral",4,classification4),makePart('Classification',"Choosing the Odd Numeral Pair or Group",5,classification5),makePart('Classification',"Choosing the Odd Letter Group",6,classification6),makePart('Classification',"Advanced Mixed Classification",7,classification7)]},{title:'Coding-Decoding',parts:[makePart('Coding-Decoding',"Letter Coding",1,coding1),makePart('Coding-Decoding',"Direct Letter Coding",2,coding2),makePart('Coding-Decoding',"Number and Symbol Coding",3,coding3),makePart('Coding-Decoding',"Matrix Coding",4,coding4),makePart('Coding-Decoding',"Substitution",5,coding5),makePart('Coding-Decoding',"Deciphering Message Word Codes",6,coding6),makePart('Coding-Decoding',"Number and Symbol Message Codes",7,coding7),makePart('Coding-Decoding',"Jumbled and Advanced Coding",8,coding8)]}];
 export const modules=learningChapters.flatMap(c=>c.parts.flatMap(p=>p.modules));
 export const concepts=modules.flatMap(m=>m.concepts);
 export {curriculum,questions};
