@@ -1,0 +1,33 @@
+import type {ReactNode} from 'react';
+import * as Select from '@radix-ui/react-select';
+import * as AlertDialog from '@radix-ui/react-alert-dialog';
+import * as Tooltip from '@radix-ui/react-tooltip';
+import * as Checkbox from '@radix-ui/react-checkbox';
+import * as DropdownMenu from '@radix-ui/react-dropdown-menu';
+import {Check,ChevronDown,ChevronUp,MoreHorizontal} from 'lucide-react';
+
+export type Option = {value:string; label:string};
+export function SelectField({label,value,options,onChange}:{label:string;value:string;options:Option[];onChange:(value:string)=>void}){
+  return <div className="field"><span className="field-label">{label}</span><Select.Root value={value} onValueChange={onChange}>
+    <Select.Trigger className="select-trigger" aria-label={label}><Select.Value/><Select.Icon asChild><ChevronDown size={15}/></Select.Icon></Select.Trigger>
+    <Select.Portal><Select.Content className="select-content" position="popper" sideOffset={6} collisionPadding={10}>
+      <Select.ScrollUpButton className="select-scroll"><ChevronUp size={14}/></Select.ScrollUpButton>
+      <Select.Viewport>{options.map(o=><Select.Item key={o.value} value={o.value} className="select-item"><Select.ItemText>{o.label}</Select.ItemText><Select.ItemIndicator><Check size={15}/></Select.ItemIndicator></Select.Item>)}</Select.Viewport>
+      <Select.ScrollDownButton className="select-scroll"><ChevronDown size={14}/></Select.ScrollDownButton>
+    </Select.Content></Select.Portal>
+  </Select.Root></div>
+}
+export const optionsFrom=(values:string[])=>values.map(value=>({value,label:value}));
+export function ConfirmDialog({open,onOpenChange,title,description,confirmLabel,onConfirm,danger=false}:{open:boolean;onOpenChange:(open:boolean)=>void;title:string;description:string;confirmLabel:string;onConfirm:()=>void;danger?:boolean}){
+  return <AlertDialog.Root open={open} onOpenChange={onOpenChange}><AlertDialog.Portal>
+    <AlertDialog.Overlay className="dialog-overlay"/>
+    <AlertDialog.Content className="dialog-content">
+      <AlertDialog.Title className="dialog-title">{title}</AlertDialog.Title>
+      <AlertDialog.Description className="dialog-description">{description}</AlertDialog.Description>
+      <div className="dialog-actions"><AlertDialog.Cancel asChild><button className="secondary">Cancel</button></AlertDialog.Cancel><AlertDialog.Action asChild><button className={danger?'danger-button':''} onClick={onConfirm}>{confirmLabel}</button></AlertDialog.Action></div>
+    </AlertDialog.Content>
+  </AlertDialog.Portal></AlertDialog.Root>
+}
+export function Tip({label,children}:{label:string;children:ReactNode}){return <Tooltip.Root><Tooltip.Trigger asChild>{children}</Tooltip.Trigger><Tooltip.Portal><Tooltip.Content className="tooltip-content" sideOffset={7} collisionPadding={10}>{label}<Tooltip.Arrow className="tooltip-arrow"/></Tooltip.Content></Tooltip.Portal></Tooltip.Root>}
+export function CheckField({checked,onChange,label}:{checked:boolean;onChange:(checked:boolean)=>void;label:string}){return <div className="check-field"><Checkbox.Root className="check-control" checked={checked} onCheckedChange={v=>onChange(v===true)} aria-label={label}><Checkbox.Indicator><Check size={13}/></Checkbox.Indicator></Checkbox.Root><span onClick={()=>onChange(!checked)}>{label}</span></div>}
+export function ActionMenu({items,label='More actions'}:{label?:string;items:{label:string;action:()=>void;danger?:boolean}[]}){return <DropdownMenu.Root><DropdownMenu.Trigger asChild><button className="icon-btn" aria-label={label}><MoreHorizontal size={18}/></button></DropdownMenu.Trigger><DropdownMenu.Portal><DropdownMenu.Content className="menu-content" align="end" sideOffset={6}>{items.map(item=><DropdownMenu.Item key={item.label} className={'menu-item '+(item.danger?'bad':'')} onSelect={item.action}>{item.label}</DropdownMenu.Item>)}</DropdownMenu.Content></DropdownMenu.Portal></DropdownMenu.Root>}
