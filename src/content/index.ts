@@ -1,6 +1,7 @@
 import rawModules from './number-series.json';
 import details from './number-series-lessons.json';
 import alphabetModules from './alphabet-series.json';
+import alphanumericModules from './alphanumeric-series.json';
 import curriculum from './curriculum.json';
 import questions from './practice.json';
 export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};check:{question:string;answer:string;feedback:string}};
@@ -8,7 +9,8 @@ export type Concept=LessonDetail & {id:string;title:string;clue:string;example:s
 export type Module={id:string;title:string;concepts:Concept[]};
 const numberModules:Module[]=rawModules.map(m=>({...m,concepts:m.concepts.map(c=>({...c,...(details as Record<string,LessonDetail>)[c.id],part:'Number Series'}))}));
 const letterModules:Module[]=alphabetModules.map(m=>({...m,concepts:m.concepts.map(c=>({...c,part:'Alphabet Series'}))}));
-export const parts=[{title:'Number Series',modules:numberModules},{title:'Alphabet Series',modules:letterModules},{title:'Alphanumeric Series',modules:[] as Module[]},{title:'Continuous Pattern Series',modules:[] as Module[]}];
+const mixedModules:Module[]=alphanumericModules.map(m=>({...m,concepts:m.concepts.map(c=>({...c,part:'Alphanumeric Series'}))}));
+export const parts=[{title:'Number Series',modules:numberModules},{title:'Alphabet Series',modules:letterModules},{title:'Alphanumeric Series',modules:mixedModules},{title:'Continuous Pattern Series',modules:[] as Module[]}];
 export const modules=parts.flatMap(p=>p.modules);
 export const concepts=modules.flatMap(m=>m.concepts);
 export {curriculum,questions};

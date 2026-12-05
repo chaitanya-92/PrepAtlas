@@ -20,4 +20,4 @@ Open http://127.0.0.1:5173. Run `npm test` and `npm run build` to check the proj
 See docs/content-standard.md. Independent editorial review and native/browser build validation are pending. Do not label draft content as complete or official PYQs. The 99.99 percentile target is aspirational, not a guarantee.
 
 ## Expanded learning content
-92 expanded concepts across Number Series and Alphabet Series. Both are selectable in the Series part navigator. Recall answers are stored locally separately from timed practice. Alphanumeric Series and Continuous Pattern Series remain pending. Full editorial verification and native smoke testing remain required.
+124 expanded concepts across Number Series, Alphabet Series and Alphanumeric Series. All three are selectable in the Series part navigator. Recall answers are stored locally separately from timed practice. Continuous Pattern Series remains pending. Full editorial verification and native smoke testing remain required.

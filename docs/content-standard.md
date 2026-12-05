@@ -8,3 +8,5 @@ Initial Number Series draft contains 62 topic entries across six modules. It is 
 
 ## Expanded lesson batch
 Number Series (62) and Alphabet Series (30) now have core explanations, methods, two worked examples, pitfalls, time targets, independent recall checks and inline notes. Recall is recorded separately from theory and timed practice. These are original authored lessons awaiting independent editorial review, not official PYQs. The remaining Series parts and other chapters are not yet implemented.
+
+Alphanumeric Series: 32 additional original lessons across mixed pattern foundations, position/counting questions, and transformations/exam-style arrangements. The existing shared renderer handles all new content, notes, recall checks, progress and navigation. These authored examples are training material, not verified previous-year questions; independent editorial review remains pending.
