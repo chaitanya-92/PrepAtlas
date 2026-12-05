@@ -52,6 +52,8 @@ import lr29 from './lr/routes-and-networks.json';
 import lr30 from './lr/binary-logic.json';
 import readingComprehension from './varc/reading-comprehension.json';
 import readingPractice from './varc/reading-practice.json';
+import lrPractice from './lr-practice.json';
+import lrSets from './lr-sets.json';
 import curriculum from './curriculum.json';
 import numberPractice from './practice.json';
 export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};advanced?:{question:string;answer:string;solution:string};check:{question:string;answer:string;feedback:string;options?:string[]}};
@@ -72,7 +74,13 @@ export const learningChapters=[{title:'Series',parts},{title:'Alphabet Test',par
 export function findChapter(subject:string,title:string){return learningChapters.find(c=>c.title===title&&c.parts[0]?.modules[0]?.concepts[0]?.subject===subject)}
 export const modules=learningChapters.flatMap(c=>c.parts.flatMap(p=>p.modules));
 export const concepts=modules.flatMap(m=>m.concepts);
-export type Question={id:string;type:string;concept:string;difficulty:string;prompt:string;options:(string|number)[];answer:string|number;solution:string;expected:number;passage?:string;passageTitle?:string};
+export type DiagramSpec={kind:string;labels?:string[];relations?:string[];points?:number[][];size?:number;anchor?:number;inward?:boolean;cells?:string[][];hour?:number;minute?:number;nodes?:string[];edges?:(string|number)[][]};
+export type ReasoningSet={id:string;chapter:string;title:string;context:string;diagram?:DiagramSpec;solutionDiagram?:DiagramSpec};
+export const questionSets:ReasoningSet[]=lrSets;
+export type Question={chapter?:string;setId?:string;diagram?:DiagramSpec;id:string;type:string;concept?:string;difficulty:string;prompt:string;options:(string|number)[];answer:string|number;solution:string;expected:number;passage?:string;passageTitle?:string};
 export const practiceBanks=[{id:'number-series',title:'Number Series',subject:'Logical Reasoning',questions:numberPractice as Question[]},{id:'reading-comprehension',title:'Reading Comprehension',subject:'VARC',questions:readingPractice as Question[]}];
-export const questions:Question[]=practiceBanks.flatMap(b=>b.questions);
+const expandedLR=curriculum[0].chapters.map((title,i)=>({id:'lr-'+(i+1),title,subject:'Logical Reasoning',questions:(lrPractice as Question[]).filter(q=>q.chapter===title)}));
+practiceBanks.splice(1,0,...expandedLR);
+export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({...q,chapter:q.chapter||b.title})));
+export const questionById=new Map(questions.map(q=>[q.id,q]));
 export {curriculum};
