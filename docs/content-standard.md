@@ -12,3 +12,5 @@ Number Series (62) and Alphabet Series (30) now have core explanations, methods,
 Alphanumeric Series: 32 additional original lessons across mixed pattern foundations, position/counting questions, and transformations/exam-style arrangements. The existing shared renderer handles all new content, notes, recall checks, progress and navigation. These authored examples are training material, not verified previous-year questions; independent editorial review remains pending.
 
 Continuous Pattern Series (27), Alphabet Test (16) and Number Test (16) added. Alphabet Test and Number Test scopes are proposed initial coverage, not official exhaustive lists. Generated continuous-pattern blanks include reconstruction metadata and tests; structural validation does not establish uniqueness or educational correctness. Independent editorial review remains pending.
+
+Missing Character (24 concepts) includes diagram data and rule-level arithmetic tests for all 72 exercises. The curriculum scope is an initial authored coverage proposal, not official exhaustive syllabus. Diagrams render from structured cells without revealing recall answers.

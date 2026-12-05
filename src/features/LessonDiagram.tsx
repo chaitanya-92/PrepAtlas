@@ -1,0 +1,20 @@
+import type {LessonDiagram as Diagram} from '../content';
+type Point=[number,number];
+const points:Record<string,Point[]>={
+ triangle:[[30,104],[130,104],[80,25]],
+ circle:[[80,21],[25,84],[135,84],[80,69]],
+ square:[[30,30],[130,30],[30,110],[130,110]],
+ cross:[[80,16],[80,124],[20,70],[140,70],[80,70]]
+};
+const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
+export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='row'||d.layout==='column')return <div className="reasoning-grid-wrap"><table className="reasoning-grid" aria-label={'Missing character '+d.layout+' grid'}><tbody>{d.cells.map((row,i)=><tr key={i}>{row.map((value,j)=><td key={j} className={value==='?'?'missing-cell':''}>{value}</td>)}</tr>)}</tbody></table><small>{d.layout==='row'?'Compare rows from left to right.':'Compare columns from top to bottom.'}</small></div>;
+ const p=points[d.layout];if(!p)return null;
+ return <div className="reasoning-figures">{d.cells.map((row,i)=><figure key={i} className="reasoning-figure"><svg viewBox="0 0 160 140" role="img" aria-label={d.layout+' '+(i+1)+': '+row.map((v,j)=>accessibleLabels[d.layout][j]+' '+v).join(', ')}>
+ {d.layout==='triangle'&&<path d="M80 25 L30 104 H130 Z" className="figure-outline"/>}
+ {d.layout==='circle'&&<ellipse cx="80" cy="70" rx="57" ry="50" className="figure-outline"/>}
+ {d.layout==='square'&&<rect x="30" y="30" width="100" height="80" rx="3" className="figure-outline"/>}
+ {d.layout==='cross'&&<path d="M80 16 V124 M20 70 H140" className="figure-outline"/>}
+ {row.map((value,j)=><g key={j} className={value==='?'?'figure-node missing-node':'figure-node'}><rect x={p[j][0]-17} y={p[j][1]-12} width="34" height="24" rx="5"/><text x={p[j][0]} y={p[j][1]+4} textAnchor="middle">{value}</text></g>)}
+ </svg><figcaption>Figure {String(i+1).padStart(2,'0')}</figcaption></figure>)}</div>;
+}

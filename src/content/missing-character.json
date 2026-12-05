@@ -17,8 +17,8 @@
         "solution": "1. 4 + 7 = 11\n2. 9 + 5 = 14\n3. 6 + 12 = 18\n4. 8 + 13 = 21 (missing value)",
         "variant": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
-          "answer": "21",
-          "solution": "1. 5 + 9 = 14\n2. 10 + 7 = 17\n3. 7 + 14 = 21 (missing value)\n4. 9 + 15 = 24"
+          "answer": "7",
+          "solution": "1. 5 + 9 = 14\n2. 10 + 7 = 17\n3. 7 + 14 = 21 (missing value)\n4. 9 + 15 = 24\n5. The blank is an input, not the output. Reverse the operation using the known output 21 and other input. Missing input = 7."
         },
         "check": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
@@ -65,9 +65,9 @@
                 "17"
               ],
               [
-                "7",
+                "?",
                 "14",
-                "?"
+                "21"
               ],
               [
                 "9",
@@ -125,7 +125,8 @@
             ],
             "target": 3,
             "answer": "21",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "add",
@@ -148,8 +149,9 @@
               ]
             ],
             "target": 2,
-            "answer": "21",
-            "layout": "row"
+            "answer": "7",
+            "layout": "row",
+            "missingIndex": 0
           },
           {
             "rule": "add",
@@ -173,7 +175,8 @@
             ],
             "target": 3,
             "answer": "27",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -191,8 +194,8 @@
         "solution": "1. 17 − 5 = 12\n2. 23 − 8 = 15\n3. 31 − 12 = 19\n4. 26 − 9 = 17 (missing value)",
         "variant": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
-          "answer": "18",
-          "solution": "1. 18 − 7 = 11\n2. 24 − 10 = 14\n3. 32 − 14 = 18 (missing value)\n4. 27 − 11 = 16"
+          "answer": "32",
+          "solution": "1. 18 − 7 = 11\n2. 24 − 10 = 14\n3. 32 − 14 = 18 (missing value)\n4. 27 − 11 = 16\n5. The blank is an input, not the output. Reverse the operation using the known output 18 and other input. Missing input = 32."
         },
         "check": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
@@ -239,9 +242,9 @@
                 "14"
               ],
               [
-                "32",
+                "?",
                 "14",
-                "?"
+                "18"
               ],
               [
                 "27",
@@ -299,7 +302,8 @@
             ],
             "target": 3,
             "answer": "17",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "sub",
@@ -322,8 +326,9 @@
               ]
             ],
             "target": 2,
-            "answer": "18",
-            "layout": "row"
+            "answer": "32",
+            "layout": "row",
+            "missingIndex": 0
           },
           {
             "rule": "sub",
@@ -347,7 +352,8 @@
             ],
             "target": 3,
             "answer": "15",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -365,8 +371,8 @@
         "solution": "1. 3 × 7 = 21\n2. 5 × 8 = 40\n3. 6 × 9 = 54\n4. 7 × 12 = 84 (missing value)",
         "variant": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
-          "answer": "77",
-          "solution": "1. 4 × 9 = 36\n2. 6 × 10 = 60\n3. 7 × 11 = 77 (missing value)\n4. 8 × 14 = 112"
+          "answer": "7",
+          "solution": "1. 4 × 9 = 36\n2. 6 × 10 = 60\n3. 7 × 11 = 77 (missing value)\n4. 8 × 14 = 112\n5. The blank is an input, not the output. Reverse the operation using the known output 77 and other input. Missing input = 7."
         },
         "check": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
@@ -413,9 +419,9 @@
                 "60"
               ],
               [
-                "7",
+                "?",
                 "11",
-                "?"
+                "77"
               ],
               [
                 "8",
@@ -473,7 +479,8 @@
             ],
             "target": 3,
             "answer": "84",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "mul",
@@ -496,8 +503,9 @@
               ]
             ],
             "target": 2,
-            "answer": "77",
-            "layout": "row"
+            "answer": "7",
+            "layout": "row",
+            "missingIndex": 0
           },
           {
             "rule": "mul",
@@ -521,7 +529,8 @@
             ],
             "target": 3,
             "answer": "144",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -539,8 +548,8 @@
         "solution": "1. 42 ÷ 7 = 6\n2. 72 ÷ 8 = 9\n3. 45 ÷ 5 = 9\n4. 84 ÷ 12 = 7 (missing value)",
         "variant": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
-          "answer": "10",
-          "solution": "1. 56 ÷ 8 = 7\n2. 90 ÷ 9 = 10\n3. 60 ÷ 6 = 10 (missing value)\n4. 104 ÷ 13 = 8"
+          "answer": "6",
+          "solution": "1. 56 ÷ 8 = 7\n2. 90 ÷ 9 = 10\n3. 60 ÷ 6 = 10 (missing value)\n4. 104 ÷ 13 = 8\n5. The blank is an input, not the output. Reverse the operation using the known output 10 and other input. Missing input = 6."
         },
         "check": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
@@ -588,8 +597,8 @@
               ],
               [
                 "60",
-                "6",
-                "?"
+                "?",
+                "10"
               ],
               [
                 "104",
@@ -647,7 +656,8 @@
             ],
             "target": 3,
             "answer": "7",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "div",
@@ -670,8 +680,9 @@
               ]
             ],
             "target": 2,
-            "answer": "10",
-            "layout": "row"
+            "answer": "6",
+            "layout": "row",
+            "missingIndex": 1
           },
           {
             "rule": "div",
@@ -695,7 +706,8 @@
             ],
             "target": 3,
             "answer": "9",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -713,8 +725,8 @@
         "solution": "1. (8 + 14) ÷ 2 = 11\n2. (12 + 20) ÷ 2 = 16\n3. (18 + 30) ÷ 2 = 24\n4. (22 + 40) ÷ 2 = 31 (missing value)",
         "variant": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
-          "answer": "26",
-          "solution": "1. (10 + 16) ÷ 2 = 13\n2. (14 + 22) ÷ 2 = 18\n3. (20 + 32) ÷ 2 = 26 (missing value)\n4. (24 + 42) ÷ 2 = 33"
+          "answer": "20",
+          "solution": "1. (10 + 16) ÷ 2 = 13\n2. (14 + 22) ÷ 2 = 18\n3. (20 + 32) ÷ 2 = 26 (missing value)\n4. (24 + 42) ÷ 2 = 33\n5. The blank is an input, not the output. Reverse the operation using the known output 26 and other input. Missing input = 20."
         },
         "check": {
           "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
@@ -761,9 +773,9 @@
                 "18"
               ],
               [
-                "20",
+                "?",
                 "32",
-                "?"
+                "26"
               ],
               [
                 "24",
@@ -821,7 +833,8 @@
             ],
             "target": 3,
             "answer": "31",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "avg",
@@ -844,8 +857,9 @@
               ]
             ],
             "target": 2,
-            "answer": "26",
-            "layout": "row"
+            "answer": "20",
+            "layout": "row",
+            "missingIndex": 0
           },
           {
             "rule": "avg",
@@ -869,7 +883,8 @@
             ],
             "target": 3,
             "answer": "35",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -887,8 +902,8 @@
         "solution": "1. 5 + 8 = 13\n2. 7 + 11 = 18\n3. 9 + 14 = 23\n4. 12 + 16 = 28 (missing value)",
         "variant": {
           "question": "Find the missing character (?) in the columns. Use the same rule in each complete column.",
-          "answer": "26",
-          "solution": "1. 6 + 10 = 16\n2. 8 + 13 = 21\n3. 10 + 16 = 26 (missing value)\n4. 13 + 18 = 31"
+          "answer": "10",
+          "solution": "1. 6 + 10 = 16\n2. 8 + 13 = 21\n3. 10 + 16 = 26 (missing value)\n4. 13 + 18 = 31\n5. The blank is an input, not the output. Reverse the operation using the known output 26 and other input. Missing input = 10."
         },
         "check": {
           "question": "Find the missing character (?) in the columns. Use the same rule in each complete column.",
@@ -925,7 +940,7 @@
               [
                 "6",
                 "8",
-                "10",
+                "?",
                 "13"
               ],
               [
@@ -937,7 +952,7 @@
               [
                 "16",
                 "21",
-                "?",
+                "26",
                 "31"
               ]
             ]
@@ -989,7 +1004,8 @@
             ],
             "target": 3,
             "answer": "28",
-            "layout": "column"
+            "layout": "column",
+            "missingIndex": 2
           },
           {
             "rule": "add",
@@ -1012,8 +1028,9 @@
               ]
             ],
             "target": 2,
-            "answer": "26",
-            "layout": "column"
+            "answer": "10",
+            "layout": "column",
+            "missingIndex": 0
           },
           {
             "rule": "add",
@@ -1037,7 +1054,8 @@
             ],
             "target": 3,
             "answer": "34",
-            "layout": "column"
+            "layout": "column",
+            "missingIndex": 2
           }
         ]
       }
@@ -1169,7 +1187,8 @@
             ],
             "target": 3,
             "answer": "106",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "ss",
@@ -1193,7 +1212,8 @@
             ],
             "target": 2,
             "answer": "106",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "ss",
@@ -1217,7 +1237,8 @@
             ],
             "target": 3,
             "answer": "218",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -1343,7 +1364,8 @@
             ],
             "target": 3,
             "answer": "133",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "ds",
@@ -1367,7 +1389,8 @@
             ],
             "target": 2,
             "answer": "95",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "ds",
@@ -1391,7 +1414,8 @@
             ],
             "target": 3,
             "answer": "125",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -1517,7 +1541,8 @@
             ],
             "target": 3,
             "answer": "75",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "ma",
@@ -1541,7 +1566,8 @@
             ],
             "target": 2,
             "answer": "67",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "ma",
@@ -1565,7 +1591,8 @@
             ],
             "target": 3,
             "answer": "133",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -1691,7 +1718,8 @@
             ],
             "target": 3,
             "answer": "225",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "sq",
@@ -1715,7 +1743,8 @@
             ],
             "target": 2,
             "answer": "196",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "sq",
@@ -1739,7 +1768,8 @@
             ],
             "target": 3,
             "answer": "441",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -1865,7 +1895,8 @@
             ],
             "target": 3,
             "answer": "192",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "sd",
@@ -1889,7 +1920,8 @@
             ],
             "target": 2,
             "answer": "155",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "sd",
@@ -1913,7 +1945,8 @@
             ],
             "target": 3,
             "answer": "152",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -2055,7 +2088,8 @@
             ],
             "target": 3,
             "answer": "68",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 3
           },
           {
             "rule": "mix",
@@ -2083,7 +2117,8 @@
             ],
             "target": 2,
             "answer": "60",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 3
           },
           {
             "rule": "mix",
@@ -2111,7 +2146,8 @@
             ],
             "target": 3,
             "answer": "128",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 3
           }
         ]
       }
@@ -2243,7 +2279,8 @@
             ],
             "target": 3,
             "answer": "P",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "lp",
@@ -2267,7 +2304,8 @@
             ],
             "target": 2,
             "answer": "L",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "lp",
@@ -2291,7 +2329,8 @@
             ],
             "target": 3,
             "answer": "R",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -2417,7 +2456,8 @@
             ],
             "target": 3,
             "answer": "R",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "la",
@@ -2441,7 +2481,8 @@
             ],
             "target": 2,
             "answer": "O",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "la",
@@ -2465,7 +2506,8 @@
             ],
             "target": 3,
             "answer": "V",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -2591,7 +2633,8 @@
             ],
             "target": 3,
             "answer": "M",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "ld",
@@ -2615,7 +2658,8 @@
             ],
             "target": 2,
             "answer": "K",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "ld",
@@ -2639,7 +2683,8 @@
             ],
             "target": 3,
             "answer": "M",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       },
@@ -2749,7 +2794,8 @@
             ],
             "target": 3,
             "answer": "J",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 1
           },
           {
             "rule": "op",
@@ -2769,7 +2815,8 @@
             ],
             "target": 2,
             "answer": "N",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 1
           },
           {
             "rule": "op",
@@ -2789,7 +2836,8 @@
             ],
             "target": 3,
             "answer": "H",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 1
           }
         ]
       },
@@ -2899,7 +2947,8 @@
             ],
             "target": 3,
             "answer": "64",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 1
           },
           {
             "rule": "ln",
@@ -2919,7 +2968,8 @@
             ],
             "target": 2,
             "answer": "49",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 1
           },
           {
             "rule": "ln",
@@ -2939,7 +2989,8 @@
             ],
             "target": 3,
             "answer": "100",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 1
           }
         ]
       },
@@ -3065,7 +3116,8 @@
             ],
             "target": 3,
             "answer": "G",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "cy",
@@ -3089,7 +3141,8 @@
             ],
             "target": 2,
             "answer": "I",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           },
           {
             "rule": "cy",
@@ -3113,7 +3166,8 @@
             ],
             "target": 3,
             "answer": "M",
-            "layout": "row"
+            "layout": "row",
+            "missingIndex": 2
           }
         ]
       }
@@ -3137,8 +3191,8 @@
         "solution": "1. 4 + 8 = 12\n2. 7 + 9 = 16\n3. 12 + 5 = 17\n4. 14 + 6 = 20 (missing value)",
         "variant": {
           "question": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
-          "answer": "20",
-          "solution": "1. 5 + 10 = 15\n2. 8 + 11 = 19\n3. 13 + 7 = 20 (missing value)\n4. 15 + 8 = 23"
+          "answer": "13",
+          "solution": "1. 5 + 10 = 15\n2. 8 + 11 = 19\n3. 13 + 7 = 20 (missing value)\n4. 15 + 8 = 23\n5. The blank is an input, not the output. Reverse the operation using the known output 20 and other input. Missing input = 13."
         },
         "check": {
           "question": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
@@ -3185,9 +3239,9 @@
                 "19"
               ],
               [
-                "13",
+                "?",
                 "7",
-                "?"
+                "20"
               ],
               [
                 "15",
@@ -3245,7 +3299,8 @@
             ],
             "target": 3,
             "answer": "20",
-            "layout": "triangle"
+            "layout": "triangle",
+            "missingIndex": 2
           },
           {
             "rule": "add",
@@ -3268,8 +3323,9 @@
               ]
             ],
             "target": 2,
-            "answer": "20",
-            "layout": "triangle"
+            "answer": "13",
+            "layout": "triangle",
+            "missingIndex": 0
           },
           {
             "rule": "add",
@@ -3293,7 +3349,8 @@
             ],
             "target": 3,
             "answer": "26",
-            "layout": "triangle"
+            "layout": "triangle",
+            "missingIndex": 2
           }
         ]
       },
@@ -3311,8 +3368,8 @@
         "solution": "1. 4 × 6 = 24\n2. 5 × 9 = 45\n3. 7 × 8 = 56\n4. 9 × 12 = 108 (missing value)",
         "variant": {
           "question": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
-          "answer": "80",
-          "solution": "1. 5 × 8 = 40\n2. 6 × 11 = 66\n3. 8 × 10 = 80 (missing value)\n4. 10 × 14 = 140"
+          "answer": "8",
+          "solution": "1. 5 × 8 = 40\n2. 6 × 11 = 66\n3. 8 × 10 = 80 (missing value)\n4. 10 × 14 = 140\n5. The blank is an input, not the output. Reverse the operation using the known output 80 and other input. Missing input = 8."
         },
         "check": {
           "question": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
@@ -3359,9 +3416,9 @@
                 "66"
               ],
               [
-                "8",
+                "?",
                 "10",
-                "?"
+                "80"
               ],
               [
                 "10",
@@ -3419,7 +3476,8 @@
             ],
             "target": 3,
             "answer": "108",
-            "layout": "triangle"
+            "layout": "triangle",
+            "missingIndex": 2
           },
           {
             "rule": "mul",
@@ -3442,8 +3500,9 @@
               ]
             ],
             "target": 2,
-            "answer": "80",
-            "layout": "triangle"
+            "answer": "8",
+            "layout": "triangle",
+            "missingIndex": 0
           },
           {
             "rule": "mul",
@@ -3467,7 +3526,8 @@
             ],
             "target": 3,
             "answer": "176",
-            "layout": "triangle"
+            "layout": "triangle",
+            "missingIndex": 2
           }
         ]
       },
@@ -3609,7 +3669,8 @@
             ],
             "target": 3,
             "answer": "40",
-            "layout": "circle"
+            "layout": "circle",
+            "missingIndex": 3
           },
           {
             "rule": "sum3",
@@ -3637,7 +3698,8 @@
             ],
             "target": 2,
             "answer": "36",
-            "layout": "circle"
+            "layout": "circle",
+            "missingIndex": 3
           },
           {
             "rule": "sum3",
@@ -3665,7 +3727,8 @@
             ],
             "target": 3,
             "answer": "52",
-            "layout": "circle"
+            "layout": "circle",
+            "missingIndex": 3
           }
         ]
       },
@@ -3807,7 +3870,8 @@
             ],
             "target": 3,
             "answer": "37",
-            "layout": "circle"
+            "layout": "circle",
+            "missingIndex": 3
           },
           {
             "rule": "mms",
@@ -3835,7 +3899,8 @@
             ],
             "target": 2,
             "answer": "62",
-            "layout": "circle"
+            "layout": "circle",
+            "missingIndex": 3
           },
           {
             "rule": "mms",
@@ -3863,7 +3928,8 @@
             ],
             "target": 3,
             "answer": "85",
-            "layout": "circle"
+            "layout": "circle",
+            "missingIndex": 3
           }
         ]
       },
@@ -4005,7 +4071,8 @@
             ],
             "target": 3,
             "answer": "20",
-            "layout": "square"
+            "layout": "square",
+            "missingIndex": 3
           },
           {
             "rule": "bal",
@@ -4033,7 +4100,8 @@
             ],
             "target": 2,
             "answer": "21",
-            "layout": "square"
+            "layout": "square",
+            "missingIndex": 3
           },
           {
             "rule": "bal",
@@ -4061,7 +4129,8 @@
             ],
             "target": 3,
             "answer": "28",
-            "layout": "square"
+            "layout": "square",
+            "missingIndex": 3
           }
         ]
       },
@@ -4219,7 +4288,8 @@
             ],
             "target": 3,
             "answer": "22",
-            "layout": "cross"
+            "layout": "cross",
+            "missingIndex": 4
           },
           {
             "rule": "cross",
@@ -4251,7 +4321,8 @@
             ],
             "target": 2,
             "answer": "13",
-            "layout": "cross"
+            "layout": "cross",
+            "missingIndex": 4
           },
           {
             "rule": "cross",
@@ -4283,7 +4354,8 @@
             ],
             "target": 3,
             "answer": "14",
-            "layout": "cross"
+            "layout": "cross",
+            "missingIndex": 4
           }
         ]
       }

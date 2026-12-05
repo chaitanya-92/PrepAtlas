@@ -24,3 +24,5 @@ See docs/content-standard.md. Independent editorial review and native/browser bu
 
 ## Logical Reasoning chapters 01–03
 Series now contains all 151 planned concepts; Alphabet Test and Number Test each contain 16 proposed concepts. Shared navigation supports chapters, numbered parts, modules and concepts, with stable original IDs for saved progress. All 183 lessons include two worked examples and one recall check. This is an authored training curriculum pending independent educational review, not an official exhaustive exam syllabus. Full practice banks are still pending.
+
+Chapter 04 — Missing Character: 24 authored lessons with 72 structured number/letter matrices and triangle, circle, square and cross exercises. Eight variants require recovering a missing input. All diagrams use the shared compact lesson UI. Independent editorial review remains pending.
