@@ -53,7 +53,8 @@ import lr30 from './lr/binary-logic.json';
 import quantSpeed from './quant/arithmetic-speed.json';
 import quantPercentage from './quant/arithmetic-percentage.json';
 import curriculum from './curriculum.json';
-import questions from './practice.json';
+import seriesQuestions from './practice.json';
+import quantPractice from './quant/arithmetic-practice.json';
 export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};advanced?:{question:string;answer:string;solution:string};check:{question:string;answer:string;feedback:string;options?:string[]}};
 export type LessonDiagram={layout:string;cells:string[][]};
 export type Concept=LessonDetail & {diagrams?:{example:LessonDiagram;variant:LessonDiagram;check:LessonDiagram};id:string;title:string;clue:string;example:string;answer:string;solution:string;method:string;trap:string;seconds:number;subject:string;part:string;chapter:string;number:string;localNumber:string};
@@ -72,5 +73,6 @@ export const quantLearningChapters=[{parts:[makePart('Arithmetic','Speed Maths a
 export function chaptersFor(subject:string){return subject==='Logical Reasoning'?learningChapters:subject==='Quantitative Aptitude'?quantLearningChapters:[];}
 export const modules=[...learningChapters,...quantLearningChapters].flatMap(c=>c.parts.flatMap(p=>p.modules));
 export const concepts=modules.flatMap(m=>m.concepts);
-export {curriculum,questions};
+export const questions=[...seriesQuestions,...quantPractice];
+export {curriculum,seriesQuestions,quantPractice};
 export type Question=(typeof questions)[number];
