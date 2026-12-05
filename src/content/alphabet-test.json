@@ -1,0 +1,388 @@
+[
+  {
+    "id": "AT-A",
+    "title": "Alphabet indexing",
+    "concepts": [
+      {
+        "id": "AT-A-1",
+        "title": "Forward and reverse ranking",
+        "clue": "Count letters from a specified end",
+        "explanation": "A letter has forward position p and reverse position 27−p. The two ranks include the letter itself.",
+        "method": "Convert every reference to forward position before doing other operations.",
+        "example": "Which letter is 11th from the right of A–Z?",
+        "answer": "P",
+        "solution": "27−11=16=P.",
+        "variant": {
+          "question": "What is the rank of F from the right?",
+          "answer": "21",
+          "solution": "27−6=21."
+        },
+        "check": {
+          "question": "Which letter is 14th from the right?",
+          "answer": "M",
+          "feedback": "27−14=13."
+        },
+        "trap": "Use 27, not 26.",
+        "shortcut": "Convert every reference to forward position before doing other operations. Use 27, not 26.",
+        "seconds": 15
+      },
+      {
+        "id": "AT-A-2",
+        "title": "Relative alphabet position",
+        "clue": "Move a specified distance from a reference",
+        "explanation": "A position counted from an end is an index. A movement to its right or left is an offset, which must be applied after locating that index.",
+        "method": "Convert the reference to a forward index; add rightward or subtract leftward movement.",
+        "example": "Which letter is fifth to the right of the eighth letter from the left?",
+        "answer": "M",
+        "solution": "8+5=13=M.",
+        "variant": {
+          "question": "Which letter is fourth to the left of the sixth from the right?",
+          "answer": "Q",
+          "solution": "27−6−4=17=Q."
+        },
+        "check": {
+          "question": "Which letter is third right of the ninth from the left?",
+          "answer": "L",
+          "feedback": "9+3=12."
+        },
+        "trap": "Do not include the starting letter as one movement.",
+        "shortcut": "Convert the reference to a forward index; add rightward or subtract leftward movement. Do not include the starting letter as one movement.",
+        "seconds": 15
+      },
+      {
+        "id": "AT-A-3",
+        "title": "Letters between two letters",
+        "clue": "Exclude both endpoints",
+        "explanation": "The number of letters strictly between two distinct letters equals their absolute position difference minus one.",
+        "method": "Convert endpoints to positions and subtract the smaller from the larger, then subtract one.",
+        "example": "How many letters are between F and R?",
+        "answer": "11",
+        "solution": "18−6−1=11.",
+        "variant": {
+          "question": "How many letters lie between the fourth from left and fourth from right?",
+          "answer": "18",
+          "solution": "Positions 4 and 23; 23−4−1=18."
+        },
+        "check": {
+          "question": "How many letters between H and P?",
+          "answer": "7",
+          "feedback": "16−8−1=7."
+        },
+        "trap": "Do not count either endpoint.",
+        "shortcut": "Convert endpoints to positions and subtract the smaller from the larger, then subtract one. Do not count either endpoint.",
+        "seconds": 15
+      },
+      {
+        "id": "AT-A-4",
+        "title": "Midpoint of two letters",
+        "clue": "Equal distances from endpoints",
+        "explanation": "The midpoint position equals the average of the two letter positions. A noninteger average means the midpoint falls between two letters.",
+        "method": "Add the two indices and divide by two; check if the result is an integer.",
+        "example": "Which letter is midway between D and P?",
+        "answer": "J",
+        "solution": "(4+16)/2=10=J.",
+        "variant": {
+          "question": "Which two letters straddle the midpoint of C and N?",
+          "answer": "H, I",
+          "solution": "(3+14)/2=8.5, between H and I."
+        },
+        "check": {
+          "question": "Which letter lies midway between F and T?",
+          "answer": "M",
+          "feedback": "(6+20)/2=13."
+        },
+        "trap": "Do not round a half-integer to a single letter.",
+        "shortcut": "Add the two indices and divide by two; check if the result is an integer. Do not round a half-integer to a single letter.",
+        "seconds": 15
+      },
+      {
+        "id": "AT-A-5",
+        "title": "Opposite letters and equal ranks",
+        "clue": "Match positions from opposite ends",
+        "explanation": "A letter at position p from the left has an opposite partner at position p from the right. Their forward positions sum to 27.",
+        "method": "Subtract the forward position of the given letter from 27.",
+        "example": "Which letter has the same rank from the right as K from the left?",
+        "answer": "P",
+        "solution": "K=11; opposite position=16=P.",
+        "variant": {
+          "question": "Find the opposite letter of D.",
+          "answer": "W",
+          "solution": "27−4=23."
+        },
+        "check": {
+          "question": "Find the opposite of R.",
+          "answer": "I",
+          "feedback": "27−18=9."
+        },
+        "trap": "The opposite is not the reverse rank number itself.",
+        "shortcut": "Subtract the forward position of the given letter from 27. The opposite is not the reverse rank number itself.",
+        "seconds": 15
+      },
+      {
+        "id": "AT-A-6",
+        "title": "Modified alphabet order",
+        "clue": "Reverse a specified portion",
+        "explanation": "A partially reversed alphabet keeps untouched sections in original order. Within a reversed section, position i maps to start+end−i.",
+        "method": "Locate the reversed interval; reflect the requested position inside that interval.",
+        "example": "Reverse A–M only. What is the fourth letter in the new arrangement?",
+        "answer": "J",
+        "solution": "Within positions 1–13, original index 1+13−4=10.",
+        "variant": {
+          "question": "Reverse N–Z only. What is the 16th letter in the new arrangement?",
+          "answer": "X",
+          "solution": "14+26−16=24."
+        },
+        "check": {
+          "question": "Reverse A–M only. What is the ninth letter in the new arrangement?",
+          "answer": "E",
+          "feedback": "14−9=5."
+        },
+        "trap": "Do not reverse the untouched half.",
+        "shortcut": "Locate the reversed interval; reflect the requested position inside that interval. Do not reverse the untouched half.",
+        "seconds": 15
+      }
+    ]
+  },
+  {
+    "id": "AT-B",
+    "title": "Alphabet transformations",
+    "concepts": [
+      {
+        "id": "AT-B-1",
+        "title": "Removing specified letters",
+        "clue": "Filter then count",
+        "explanation": "Deleting letters creates a new ordered alphabet, with later indices shifted. The original index is no longer the new rank.",
+        "method": "List the surviving letters in order; count only survivors.",
+        "example": "Remove all five standard vowels. Which is fifth from the left?",
+        "answer": "G",
+        "solution": "Survivors B,C,D,F,G.",
+        "variant": {
+          "question": "Remove every letter at an even original position. Which is seventh from the left?",
+          "answer": "M",
+          "solution": "Remaining A,C,E,G,I,K,M."
+        },
+        "check": {
+          "question": "Remove A,E,I,O,U. Which is third from right?",
+          "answer": "X",
+          "feedback": "Last three consonants from right Z,Y,X."
+        },
+        "trap": "Apply deletion to the original positions, not to repeatedly reindexed positions.",
+        "shortcut": "List the surviving letters in order; count only survivors. Apply deletion to the original positions, not to repeatedly reindexed positions.",
+        "seconds": 25
+      },
+      {
+        "id": "AT-B-2",
+        "title": "Cyclic shifts and wrapping",
+        "clue": "Move beyond either alphabet end",
+        "explanation": "In a cyclic alphabet, stepping after Z returns to A and stepping before A returns to Z. Ordinary alphabet ranking does not imply this automatically.",
+        "method": "Compute p+s; add or subtract 26 until the result is between 1 and 26.",
+        "example": "With wrap, move five places right of X.",
+        "answer": "C",
+        "solution": "24+5=29; 29−26=3.",
+        "variant": {
+          "question": "With wrap, move four places left of B.",
+          "answer": "X",
+          "solution": "2−4=−2; add 26=24."
+        },
+        "check": {
+          "question": "With wrap, move three places right of Y.",
+          "answer": "B",
+          "feedback": "25+3−26=2."
+        },
+        "trap": "Only use cyclic wrapping when stated or supported.",
+        "shortcut": "Compute p+s; add or subtract 26 until the result is between 1 and 26. Only use cyclic wrapping when stated or supported.",
+        "seconds": 25
+      },
+      {
+        "id": "AT-B-3",
+        "title": "Alphabetical rearrangement of words",
+        "clue": "Sort letters within a given word",
+        "explanation": "Alphabetical sorting keeps every occurrence, including duplicate letters. The word need not remain meaningful after sorting.",
+        "method": "Write the letters in A–Z order; retain multiplicity.",
+        "example": "Arrange PLANET alphabetically. Which is fourth?",
+        "answer": "N",
+        "solution": "A E L N P T.",
+        "variant": {
+          "question": "Arrange BALLOON alphabetically. Which is fifth?",
+          "answer": "N",
+          "solution": "A B L L N O O."
+        },
+        "check": {
+          "question": "Arrange TRAIN alphabetically. Which is second?",
+          "answer": "I",
+          "feedback": "A I N R T."
+        },
+        "trap": "Do not remove duplicate letters.",
+        "shortcut": "Write the letters in A–Z order; retain multiplicity. Do not remove duplicate letters.",
+        "seconds": 25
+      },
+      {
+        "id": "AT-B-4",
+        "title": "Unchanged positions after sorting",
+        "clue": "Compare original and rearranged word",
+        "explanation": "A letter remains unchanged only when the same character occupies the same index after the specified transformation.",
+        "method": "Write the original and sorted strings aligned; count matching columns.",
+        "example": "Sort CAB alphabetically. How many positions remain unchanged?",
+        "answer": "0",
+        "solution": "CAB becomes ABC; all three positions differ.",
+        "variant": {
+          "question": "Sort BADCE alphabetically. How many positions remain unchanged?",
+          "answer": "1",
+          "solution": "BADCE becomes ABCDE; E alone stays fixed."
+        },
+        "check": {
+          "question": "Sort ABEDC alphabetically. How many positions remain unchanged?",
+          "answer": "3",
+          "feedback": "ABCDE matches A,B,D at positions 1,2,4."
+        },
+        "trap": "Count fixed positions rather than letters common to both strings.",
+        "shortcut": "Write the original and sorted strings aligned; count matching columns. Count fixed positions rather than letters common to both strings.",
+        "seconds": 25
+      },
+      {
+        "id": "AT-B-5",
+        "title": "Letter substitution and position changes",
+        "clue": "Replace letters using one consistent mapping",
+        "explanation": "An alphabet substitution changes each letter according to an explicit rule, for example moving every letter two positions forward. A simultaneous replacement uses each original letter once.",
+        "method": "Apply the mapping independently to each letter, retaining order.",
+        "example": "Replace every letter of CAT by the next letter.",
+        "answer": "DBU",
+        "solution": "C→D, A→B, T→U.",
+        "variant": {
+          "question": "Replace each letter of DOG by its opposite letter.",
+          "answer": "WLT",
+          "solution": "D→W, O→L, G→T."
+        },
+        "check": {
+          "question": "Replace every letter of MAP by the previous letter, wrapping A to Z.",
+          "answer": "LZO",
+          "feedback": "M→L, A→Z with cyclic wrap; P→O."
+        },
+        "trap": "Check wrap instructions; the last example explicitly uses wrap.",
+        "shortcut": "Apply the mapping independently to each letter, retaining order. Check wrap instructions; the last example explicitly uses wrap.",
+        "seconds": 25
+      },
+      {
+        "id": "AT-B-6",
+        "title": "Dictionary order",
+        "clue": "Compare strings lexicographically",
+        "explanation": "Dictionary order compares the first differing letter; if one word is an exact prefix of another, the shorter word comes first.",
+        "method": "Compare shared prefixes, then the first different character.",
+        "example": "Put CAR, CART, CAT, CAN in dictionary order.",
+        "answer": "CAN, CAR, CART, CAT",
+        "solution": "CAN precedes CAR; CAR is a prefix of CART; CAT follows.",
+        "variant": {
+          "question": "Arrange BAT, BALL, BANK, BAG alphabetically.",
+          "answer": "BAG, BALL, BANK, BAT",
+          "solution": "Compare third letters G,L,N,T."
+        },
+        "check": {
+          "question": "Arrange DOG, DO, DOT in dictionary order.",
+          "answer": "DO, DOG, DOT",
+          "feedback": "DO is a prefix; G before T."
+        },
+        "trap": "Compare whole words, not their lengths alone.",
+        "shortcut": "Compare shared prefixes, then the first different character. Compare whole words, not their lengths alone.",
+        "seconds": 25
+      }
+    ]
+  },
+  {
+    "id": "AT-C",
+    "title": "Word-based alphabet reasoning",
+    "concepts": [
+      {
+        "id": "AT-C-1",
+        "title": "Letter pairs with equal alphabet gaps",
+        "clue": "Position distance equals alphabet distance",
+        "explanation": "A pair qualifies when the number of intervening letters in a word equals the number of letters between them in the alphabet. For either-direction questions compare absolute distances.",
+        "method": "For each i<j, check whether j−i equals the absolute difference of alphabet positions.",
+        "example": "In ACB, count qualifying pairs in either direction.",
+        "answer": "1",
+        "solution": "C–B qualifies: both distances 1. Other pairs fail.",
+        "variant": {
+          "question": "In BADC, count qualifying pairs in either direction.",
+          "answer": "4",
+          "solution": "B–A, B–D, A–C and D–C match their alphabet and word-position distances."
+        },
+        "check": {
+          "question": "In ABD, count qualifying pairs in either direction.",
+          "answer": "1",
+          "feedback": "Only A–B qualifies."
+        },
+        "trap": "Count each unordered pair once; distinguish forward-only from either direction.",
+        "shortcut": "For each i<j, check whether j−i equals the absolute difference of alphabet positions. Count each unordered pair once; distinguish forward-only from either direction.",
+        "seconds": 25
+      },
+      {
+        "id": "AT-C-2",
+        "title": "Letter frequency and distinct letters",
+        "clue": "Tally occurrences or unique values",
+        "explanation": "Occurrence count includes repeats; distinct count includes each different letter only once. The question wording determines which is required.",
+        "method": "Build a frequency tally or cross out repeated occurrences after the first.",
+        "example": "How many distinct letters occur in BALLOON?",
+        "answer": "5",
+        "solution": "B,A,L,O,N.",
+        "variant": {
+          "question": "How many occurrences of A appear in BANANA?",
+          "answer": "3",
+          "solution": "A at positions 2,4,6."
+        },
+        "check": {
+          "question": "How many distinct letters are in LEVEL?",
+          "answer": "3",
+          "feedback": "L,E,V."
+        },
+        "trap": "Do not confuse total length with distinct count.",
+        "shortcut": "Build a frequency tally or cross out repeated occurrences after the first. Do not confuse total length with distinct count.",
+        "seconds": 25
+      },
+      {
+        "id": "AT-C-3",
+        "title": "Word formation from available letters",
+        "clue": "Respect available multiplicity",
+        "explanation": "A candidate word can be formed only if every required letter occurs at least as many times in the source letters. Order is irrelevant unless specified.",
+        "method": "Compare letter-frequency tables rather than just letter presence.",
+        "example": "Can BALLOON be formed from BALON? Answer yes or no.",
+        "answer": "No",
+        "solution": "It requires two Ls and two Os, but only one of each is supplied.",
+        "variant": {
+          "question": "Can TREAT be formed from TEATRE? Answer yes or no.",
+          "answer": "Yes",
+          "solution": "Two Ts, one R, one E and one A are available."
+        },
+        "check": {
+          "question": "Can LEVEL be formed from LEV? Answer yes or no.",
+          "answer": "No",
+          "feedback": "Two Ls and two Es are required."
+        },
+        "trap": "A repeated letter consumes a separate occurrence.",
+        "shortcut": "Compare letter-frequency tables rather than just letter presence. A repeated letter consumes a separate occurrence.",
+        "seconds": 25
+      },
+      {
+        "id": "AT-C-4",
+        "title": "Vowel and consonant arrangements",
+        "clue": "Separate letter categories",
+        "explanation": "In the standard exam convention, vowels are A,E,I,O,U. Category-based rearrangement can preserve original order or require sorting; follow the stated instruction.",
+        "method": "Extract vowels and consonants, apply the requested ordering, then join.",
+        "example": "In EDUCATION, how many vowels occur?",
+        "answer": "5",
+        "solution": "E,U,A,I,O.",
+        "variant": {
+          "question": "Put vowels first in MARKET, preserving original order within each category.",
+          "answer": "AEMRKT",
+          "solution": "Vowels A,E; consonants M,R,K,T."
+        },
+        "check": {
+          "question": "How many consonants are in REASONING?",
+          "answer": "5",
+          "feedback": "R,S,N,N,G."
+        },
+        "trap": "Do not sort within categories unless asked.",
+        "shortcut": "Extract vowels and consonants, apply the requested ordering, then join. Do not sort within categories unless asked.",
+        "seconds": 25
+      }
+    ]
+  }
+]

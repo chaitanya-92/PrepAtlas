@@ -1,0 +1,388 @@
+[
+  {
+    "id": "NT-A",
+    "title": "Digit and number foundations",
+    "concepts": [
+      {
+        "id": "NT-A-1",
+        "title": "Place value and face value",
+        "clue": "A digit versus its positional contribution",
+        "explanation": "Face value is the digit itself. Place value is the digit multiplied by its positional power of ten. They are equal only in the units place or for zero.",
+        "method": "Count places from the right starting with units; multiply by the place multiplier.",
+        "example": "Find the place value of 7 in 5724.",
+        "answer": "700",
+        "solution": "7 is in the hundreds place.",
+        "variant": {
+          "question": "Find the difference between place and face value of 4 in 4812.",
+          "answer": "3996",
+          "solution": "4000−4=3996."
+        },
+        "check": {
+          "question": "What is the place value of 6 in 9635?",
+          "answer": "600",
+          "feedback": "6 occupies hundreds."
+        },
+        "trap": "Do not report the digit alone when asked for place value.",
+        "shortcut": "Count places from the right starting with units; multiply by the place multiplier. Do not report the digit alone when asked for place value.",
+        "seconds": 15
+      },
+      {
+        "id": "NT-A-2",
+        "title": "Digit sum and product",
+        "clue": "Operate on the decimal digits",
+        "explanation": "Digit sum adds all digits; digit product multiplies them. A zero digit makes the product zero, but does not necessarily make the sum zero.",
+        "method": "Write each digit separately and perform the specified operation.",
+        "example": "Find the digit sum of 7584.",
+        "answer": "24",
+        "solution": "7+5+8+4=24.",
+        "variant": {
+          "question": "Find the digit product of 4028.",
+          "answer": "0",
+          "solution": "A zero factor makes the product zero."
+        },
+        "check": {
+          "question": "Find the digit sum of 9067.",
+          "answer": "22",
+          "feedback": "9+0+6+7=22."
+        },
+        "trap": "Keep zero in product calculations.",
+        "shortcut": "Write each digit separately and perform the specified operation. Keep zero in product calculations.",
+        "seconds": 15
+      },
+      {
+        "id": "NT-A-3",
+        "title": "Largest and smallest arrangements",
+        "clue": "Rearrange digits without losing repetitions",
+        "explanation": "Descending digits give the largest number. Ascending digits give the smallest number except that a leading zero is not allowed for a fixed-length integer.",
+        "method": "Sort digits; for the smallest value, move the smallest nonzero digit to the front if needed.",
+        "example": "Smallest four-digit number using 4,0,7,2 once each?",
+        "answer": "2047",
+        "solution": "First 2; remaining digits 0,4,7.",
+        "variant": {
+          "question": "Largest number using 5,2,5,0 once each?",
+          "answer": "5520",
+          "solution": "Descending order."
+        },
+        "check": {
+          "question": "Smallest four-digit number using 8,0,1,6?",
+          "answer": "1068",
+          "feedback": "Start 1, then 0,6,8."
+        },
+        "trap": "Do not discard zeros or repeated digits.",
+        "shortcut": "Sort digits; for the smallest value, move the smallest nonzero digit to the front if needed. Do not discard zeros or repeated digits.",
+        "seconds": 15
+      },
+      {
+        "id": "NT-A-4",
+        "title": "Digit reversal",
+        "clue": "Read digits in reverse order",
+        "explanation": "Reversal changes positional values but not digit identities. Leading zeros in the reversed string vanish when interpreted as an integer.",
+        "method": "Reverse the digit string and interpret it according to the requested format.",
+        "example": "Reverse the number 5832.",
+        "answer": "2385",
+        "solution": "Read from units to thousands.",
+        "variant": {
+          "question": "Reverse 4200 as an integer.",
+          "answer": "24",
+          "solution": "Reversed string 0024 equals 24."
+        },
+        "check": {
+          "question": "Reverse 761.",
+          "answer": "167",
+          "feedback": "Read digits backwards."
+        },
+        "trap": "A fixed-width code may retain zeros; an integer usually does not.",
+        "shortcut": "Reverse the digit string and interpret it according to the requested format. A fixed-width code may retain zeros; an integer usually does not.",
+        "seconds": 15
+      },
+      {
+        "id": "NT-A-5",
+        "title": "Swapping digit positions",
+        "clue": "Exchange two places in a number",
+        "explanation": "A swap changes only the two specified places. Other digits retain their positions and values.",
+        "method": "Mark the two positions from the correct end, then exchange them.",
+        "example": "Swap hundreds and units digits in 5724.",
+        "answer": "5427",
+        "solution": "7 and 4 exchange positions.",
+        "variant": {
+          "question": "Swap the first and last digits of 6382.",
+          "answer": "2386",
+          "solution": "6 and 2 exchange positions."
+        },
+        "check": {
+          "question": "Swap tens and units digits of 381.",
+          "answer": "318",
+          "feedback": "8 and 1 exchange."
+        },
+        "trap": "Do not reverse all digits when only two are swapped.",
+        "shortcut": "Mark the two positions from the correct end, then exchange them. Do not reverse all digits when only two are swapped.",
+        "seconds": 15
+      },
+      {
+        "id": "NT-A-6",
+        "title": "Parity and divisibility filters",
+        "clue": "Identify numbers satisfying conditions",
+        "explanation": "An even integer ends in an even digit. Divisibility by 3 or 9 follows the digit sum; divisibility by 5 follows the final digit.",
+        "method": "Use the relevant last-digit or digit-sum test; apply every requested condition.",
+        "example": "How many of 12, 25, 36, 41, 54 are divisible by both 2 and 3?",
+        "answer": "3",
+        "solution": "12,36,54 are divisible by 6.",
+        "variant": {
+          "question": "Which of 234, 452, 729 is divisible by 9? Give all.",
+          "answer": "234, 729",
+          "solution": "Digit sums 9 and 18; 452 has sum 11."
+        },
+        "check": {
+          "question": "How many of 15, 20, 27, 35 are odd multiples of 5?",
+          "answer": "2",
+          "feedback": "15 and 35."
+        },
+        "trap": "Both conditions must hold for the same number.",
+        "shortcut": "Use the relevant last-digit or digit-sum test; apply every requested condition. Both conditions must hold for the same number.",
+        "seconds": 15
+      }
+    ]
+  },
+  {
+    "id": "NT-B",
+    "title": "Ordered number arrangements",
+    "concepts": [
+      {
+        "id": "NT-B-1",
+        "title": "Position and ranking in number arrays",
+        "clue": "Count from either end",
+        "explanation": "A displayed list has positional order even if numerical values are not sorted. The kth from right is n−k+1 from left.",
+        "method": "Count entries, convert the reference rank, then move if instructed.",
+        "example": "In 42, 17, 68, 29, 53, 81, which is third from right?",
+        "answer": "29",
+        "solution": "Position 6−3+1=4.",
+        "variant": {
+          "question": "In 11, 42, 67, 25, 99, 30, which is second right of second from left?",
+          "answer": "25",
+          "solution": "Position 2+2=4."
+        },
+        "check": {
+          "question": "In 8, 14, 27, 35, 49, which is second from right?",
+          "answer": "35",
+          "feedback": "Position 4."
+        },
+        "trap": "Do not sort unless the question asks for numerical ranking.",
+        "shortcut": "Count entries, convert the reference rank, then move if instructed. Do not sort unless the question asks for numerical ranking.",
+        "seconds": 25
+      },
+      {
+        "id": "NT-B-2",
+        "title": "Ascending and descending numerical rank",
+        "clue": "Sort values before finding rank",
+        "explanation": "Numerical rank is determined by value, unlike displayed position. Smallest corresponds to ascending first; largest corresponds to descending first.",
+        "method": "Sort or select extremes; account for tied values as specified.",
+        "example": "Find the third largest of 73, 42, 95, 18, 66.",
+        "answer": "66",
+        "solution": "Descending 95,73,66,42,18.",
+        "variant": {
+          "question": "Find the second smallest of 108, 91, 150, 72, 99.",
+          "answer": "91",
+          "solution": "Ascending 72,91,99,108,150."
+        },
+        "check": {
+          "question": "Find the second largest of 13, 35, 24, 19.",
+          "answer": "24",
+          "feedback": "Descending 35,24,19,13."
+        },
+        "trap": "The third displayed value is not necessarily the third largest.",
+        "shortcut": "Sort or select extremes; account for tied values as specified. The third displayed value is not necessarily the third largest.",
+        "seconds": 25
+      },
+      {
+        "id": "NT-B-3",
+        "title": "Digit rearrangement and ranking",
+        "clue": "Transform each number before comparison",
+        "explanation": "When each number is internally sorted, its magnitude may change substantially. Ranking must be based on transformed values, but the requested answer may be the original number.",
+        "method": "Transform each entry, rank transformed values, and map back if asked.",
+        "example": "Arrange digits of 321, 564, 217, 453 ascending. Which original gives the greatest value?",
+        "answer": "564",
+        "solution": "123,456,127,345; greatest 456.",
+        "variant": {
+          "question": "Arrange digits of 713, 582, 364 descending. Which original gives the smallest value?",
+          "answer": "364",
+          "solution": "731,852,643; smallest 643."
+        },
+        "check": {
+          "question": "Reverse 351, 742, 163. Which original gives the greatest value?",
+          "answer": "163",
+          "feedback": "153,247,361; greatest 361."
+        },
+        "trap": "Do not rank the original values instead.",
+        "shortcut": "Transform each entry, rank transformed values, and map back if asked. Do not rank the original values instead.",
+        "seconds": 25
+      },
+      {
+        "id": "NT-B-4",
+        "title": "Digit-wise addition and subtraction",
+        "clue": "Change each digit independently",
+        "explanation": "Digit operations may be independent rather than ordinary whole-number arithmetic. A rule must specify what happens if the resulting digit falls outside 0–9.",
+        "method": "Apply the instruction to each original digit; use wrap only when specified.",
+        "example": "Increase each digit of 241 by 2.",
+        "answer": "463",
+        "solution": "2→4,4→6,1→3.",
+        "variant": {
+          "question": "Decrease each digit of 753 by 2.",
+          "answer": "531",
+          "solution": "7→5,5→3,3→1."
+        },
+        "check": {
+          "question": "Increase each digit of 462 by 1.",
+          "answer": "573",
+          "feedback": "4→5,6→7,2→3."
+        },
+        "trap": "Do not introduce carrying between digits in an independent digit operation.",
+        "shortcut": "Apply the instruction to each original digit; use wrap only when specified. Do not introduce carrying between digits in an independent digit operation.",
+        "seconds": 25
+      },
+      {
+        "id": "NT-B-5",
+        "title": "Comparing selected digit sums",
+        "clue": "Compare place-specific calculations",
+        "explanation": "Questions can compare the sum, product or difference of designated positions in each number. Evaluate only the requested digits.",
+        "method": "Write the specified digit columns and compute the comparison metric.",
+        "example": "Which of 352, 471, 683 has the largest sum of hundreds and units digits?",
+        "answer": "683",
+        "solution": "5,5,9 respectively.",
+        "variant": {
+          "question": "Which of 392, 746, 581 has the smallest tens-minus-units difference?",
+          "answer": "746",
+          "solution": "Differences 7,−2,7; −2 is smallest."
+        },
+        "check": {
+          "question": "Which of 234, 561, 782 has the largest hundreds-plus-units sum?",
+          "answer": "782",
+          "feedback": "6,6,9."
+        },
+        "trap": "Use signed difference if the question does not ask for absolute difference.",
+        "shortcut": "Write the specified digit columns and compute the comparison metric. Use signed difference if the question does not ask for absolute difference.",
+        "seconds": 25
+      },
+      {
+        "id": "NT-B-6",
+        "title": "Counting numbers after transformation",
+        "clue": "Filter transformed values, not originals",
+        "explanation": "A number may satisfy a condition only after the specified manipulation. Transform first, then count values meeting the filter.",
+        "method": "Make a short original-to-transformed table and apply the condition.",
+        "example": "Reverse 123, 246, 315, 480. How many reversed integers are even?",
+        "answer": "2",
+        "solution": "321,642,513,84; 642 and 84 are even.",
+        "variant": {
+          "question": "Sort digits of 321, 542, 763 ascending. How many results are odd?",
+          "answer": "3",
+          "solution": "123,245,367 all end in odd digits."
+        },
+        "check": {
+          "question": "Reverse 112, 238, 405. How many results are even?",
+          "answer": "2",
+          "feedback": "211,832,504; two even."
+        },
+        "trap": "Do not apply the filter before transforming.",
+        "shortcut": "Make a short original-to-transformed table and apply the condition. Do not apply the filter before transforming.",
+        "seconds": 25
+      }
+    ]
+  },
+  {
+    "id": "NT-C",
+    "title": "Applied number test formats",
+    "concepts": [
+      {
+        "id": "NT-C-1",
+        "title": "Number pairs satisfying a rule",
+        "clue": "Check pairs without double-counting",
+        "explanation": "Pair questions ask how many two-element combinations satisfy an arithmetic condition. Unless order matters, count each pair once.",
+        "method": "Use i<j, or match each value with the complement required by the rule.",
+        "example": "How many unordered pairs in 2, 3, 5, 7, 8 sum to 10?",
+        "answer": "2",
+        "solution": "2+8 and 3+7.",
+        "variant": {
+          "question": "How many unordered pairs in 1, 2, 4, 6, 8 have difference 2?",
+          "answer": "3",
+          "solution": "2–4,4–6,6–8."
+        },
+        "check": {
+          "question": "How many unordered pairs in 1, 4, 6, 9 sum to 10?",
+          "answer": "2",
+          "feedback": "1+9 and 4+6."
+        },
+        "trap": "Do not count reversed orders separately.",
+        "shortcut": "Use i<j, or match each value with the complement required by the rule. Do not count reversed orders separately.",
+        "seconds": 25
+      },
+      {
+        "id": "NT-C-2",
+        "title": "Number of integers in a range",
+        "clue": "Inclusive versus exclusive endpoints",
+        "explanation": "There are b−a+1 integers from a to b inclusive, for integers a≤b. Strictly between them there are b−a−1 if a<b.",
+        "method": "Translate wording into inclusive or exclusive boundaries.",
+        "example": "How many integers from 17 to 43 inclusive?",
+        "answer": "27",
+        "solution": "43−17+1=27.",
+        "variant": {
+          "question": "How many integers strictly between 25 and 51?",
+          "answer": "25",
+          "solution": "51−25−1=25."
+        },
+        "check": {
+          "question": "How many integers from 8 through 16 inclusive?",
+          "answer": "9",
+          "feedback": "16−8+1=9."
+        },
+        "trap": "Watch words including, through and between.",
+        "shortcut": "Translate wording into inclusive or exclusive boundaries. Watch words including, through and between.",
+        "seconds": 25
+      },
+      {
+        "id": "NT-C-3",
+        "title": "Counting multiples in an interval",
+        "clue": "Use quotient endpoints",
+        "explanation": "For a positive divisor k, the count of multiples in inclusive integer interval [a,b] is floor(b/k)−floor((a−1)/k).",
+        "method": "Divide the upper endpoint and one less than lower endpoint by k; take floors and subtract.",
+        "example": "How many multiples of 7 from 20 to 80 inclusive?",
+        "answer": "9",
+        "solution": "floor(80/7)=11; floor(19/7)=2; difference 9.",
+        "variant": {
+          "question": "How many multiples of 6 from 10 to 50 inclusive?",
+          "answer": "7",
+          "solution": "8−1=7."
+        },
+        "check": {
+          "question": "How many multiples of 4 from 9 to 30 inclusive?",
+          "answer": "5",
+          "feedback": "7−2=5."
+        },
+        "trap": "Do not round quotients to nearest integers.",
+        "shortcut": "Divide the upper endpoint and one less than lower endpoint by k; take floors and subtract. Do not round quotients to nearest integers.",
+        "seconds": 25
+      },
+      {
+        "id": "NT-C-4",
+        "title": "Combined number manipulation",
+        "clue": "Follow multiple instructions in sequence",
+        "explanation": "A problem may sort digits, then subtract a value, then compare results. Every later step acts on the previous step's output.",
+        "method": "Write a separate intermediate column for each transformation.",
+        "example": "For 314, 526, 781, sort digits ascending then subtract 10. Which result is greatest?",
+        "answer": "246",
+        "solution": "134−10=124; 256−10=246; 178−10=168; greatest is 246.",
+        "variant": {
+          "question": "Reverse 231, 482, 715, then add 10. Which result is smallest?",
+          "answer": "142",
+          "solution": "132+10=142; 284+10=294; 517+10=527."
+        },
+        "check": {
+          "question": "Sort digits of 421 ascending, then add 5. What is the result?",
+          "answer": "129",
+          "feedback": "124+5=129."
+        },
+        "trap": "Preserve the requested order of operations.",
+        "shortcut": "Write a separate intermediate column for each transformation. Preserve the requested order of operations.",
+        "seconds": 25
+      }
+    ]
+  }
+]
