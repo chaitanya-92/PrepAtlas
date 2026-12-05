@@ -12,11 +12,11 @@
         "shortcut": "Floor immediately above means +1, not any higher floor.",
         "trap": "Do not assume the ground floor numbering; follow the prompt.",
         "seconds": 35,
-        "example": "Floors 1–4: A=4, B immediately below A, C=1. Who is floor 2?",
+        "example": "A,B,C,D each occupy distinct floors 1–4: A=4, B immediately below A, C=1. Who is on floor 2?",
         "answer": "D",
         "solution": "A4 B3 D2 C1.",
         "variant": {
-          "question": "Floors 1–5: P=1, Q=5, R=3, S immediately above P. T floor?",
+          "question": "P,Q,R,S,T occupy distinct floors 1–5: P=1, Q=5, R=3, S immediately above P. T floor?",
           "answer": "4",
           "solution": "S=2, remaining 4."
         },
@@ -68,11 +68,11 @@
         "shortcut": "Convert exactly k days between to index difference k+1.",
         "trap": "Do not skip unscheduled days unless the question defines business-day slots.",
         "seconds": 35,
-        "example": "Monday–Thursday, A Monday, B Wednesday, C immediately after A. D day?",
+        "example": "A,B,C,D attend on distinct days Monday–Thursday. A Monday, B Wednesday, C immediately after A. D day?",
         "answer": "Thursday",
         "solution": "C Tuesday, remaining Thursday.",
         "variant": {
-          "question": "Monday–Friday: P Friday, Q Monday, R Wednesday, S immediately before P. T?",
+          "question": "P,Q,R,S,T attend on distinct days Monday–Friday: P Friday, Q Monday, R Wednesday, S immediately before P. T day?",
           "answer": "Tuesday",
           "solution": "S Thursday; T Tuesday."
         },
@@ -197,6 +197,132 @@
           "question": "Three people each choose distinct X,Y,Z; P chooses X. Can Q's choice be fixed?",
           "answer": "No",
           "feedback": "Q may choose Y or Z."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR12-2",
+    "title": "Multi-clue practice",
+    "concepts": [
+      {
+        "id": "LR12-2-1",
+        "title": "Five-floor constrained arrangement",
+        "clue": "Combine all constraints before answering",
+        "explanation": "Floor puzzles combine fixed floors, consecutive floor blocks and relative comparisons. A pair can be placed together as a block only when the clue uses 'immediately'.",
+        "method": "Index bottom to top; place fixed floors, fit adjacency blocks into consecutive empty floors, then test above/below restrictions.",
+        "shortcut": "A two-person block has fewer possible placements than two unconstrained individuals.",
+        "trap": "A person above another need not live one floor above.",
+        "seconds": 90,
+        "example": "Five people A–E occupy distinct floors 1–5, numbered from bottom to top.\n1. A occupies floor 5.\n2. B is immediately below A.\n3. C is above D.\n4. E is immediately below C.\n5. D lives on floor 1.\nWho lives on floor 2?",
+        "answer": "E",
+        "solution": "1. Draw floors 5 to 1 and place the fixed clues.\n2. Place immediate above/below blocks and apply remaining order restrictions.\n3. Unique order from bottom to top: D – E – C – B – A.\n4. Floor 2: E.",
+        "variant": {
+          "question": "Five people A–E occupy distinct floors 1–5, numbered from bottom to top.\n1. B occupies floor 1.\n2. C is immediately above B.\n3. A is below E.\n4. D is immediately above A.\n5. E lives on floor 5.\nWho lives on floor 4?",
+          "answer": "D",
+          "solution": "1. Draw floors 5 to 1 and place the fixed clues.\n2. Place immediate above/below blocks and apply remaining order restrictions.\n3. Unique order from bottom to top: B – C – A – D – E.\n4. Floor 4: D.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "verification": {
+            "solution": [
+              "B",
+              "C",
+              "A",
+              "D",
+              "E"
+            ],
+            "position": 4,
+            "validCount": 1
+          }
+        },
+        "advanced": {
+          "question": "Five people A–E occupy distinct floors 1–5, numbered from bottom to top.\n1. E occupies floor 5.\n2. D is immediately below E.\n3. A is above C.\n4. B is immediately below A.\n5. C lives on floor 1.\nWho lives on floor 3?",
+          "answer": "A",
+          "solution": "1. Draw floors 5 to 1 and place the fixed clues.\n2. Place immediate above/below blocks and apply remaining order restrictions.\n3. Unique order from bottom to top: C – B – A – D – E.\n4. Floor 3: A.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "verification": {
+            "solution": [
+              "C",
+              "B",
+              "A",
+              "D",
+              "E"
+            ],
+            "position": 3,
+            "validCount": 1
+          }
+        },
+        "check": {
+          "question": "Five people A–E occupy distinct floors 1–5, numbered from bottom to top.\n1. C occupies floor 1.\n2. A occupies floor 5.\n3. D is above B.\n4. E is immediately below D.\n5. B lives on floor 2.\nWho lives on floor 3?",
+          "answer": "E",
+          "feedback": "1. Draw floors 5 to 1 and place the fixed clues.\n2. Place immediate above/below blocks and apply remaining order restrictions.\n3. Unique order from bottom to top: C – B – E – D – A.\n4. Floor 3: E.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "verification": {
+          "kind": "enumerated",
+          "records": [
+            {
+              "solution": [
+                "D",
+                "E",
+                "C",
+                "B",
+                "A"
+              ],
+              "position": 2,
+              "validCount": 1
+            },
+            {
+              "solution": [
+                "B",
+                "C",
+                "A",
+                "D",
+                "E"
+              ],
+              "position": 4,
+              "validCount": 1
+            },
+            {
+              "solution": [
+                "C",
+                "B",
+                "A",
+                "D",
+                "E"
+              ],
+              "position": 3,
+              "validCount": 1
+            },
+            {
+              "solution": [
+                "C",
+                "B",
+                "E",
+                "D",
+                "A"
+              ],
+              "position": 3,
+              "validCount": 1
+            }
+          ]
         }
       }
     ]

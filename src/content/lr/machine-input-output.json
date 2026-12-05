@@ -16,17 +16,17 @@
         "answer": "1 8 3 6",
         "solution": "Move 1 to front; others stay ordered.",
         "variant": {
-          "question": "Input 7 4 9 2. Same rule. Step II?",
+          "question": "Input 7 4 9 2. Move smallest remaining to next front slot per step. Step II?",
           "answer": "2 4 7 9",
           "solution": "Step I 2 7 4 9; move 4 next."
         },
         "advanced": {
-          "question": "Input 6 2 8 4. Same rule. Step II?",
+          "question": "Input 6 2 8 4. Move smallest remaining to next front slot per step. Step II?",
           "answer": "2 4 6 8",
           "solution": "Move 2, then 4."
         },
         "check": {
-          "question": "Input 9 5 2 7. Same rule. Step I?",
+          "question": "Input 9 5 2 7. Move smallest remaining to next front slot per step. Step I?",
           "answer": "2 9 5 7",
           "feedback": "Move smallest 2 to front."
         }
@@ -44,17 +44,17 @@
         "answer": "9 4 2 7",
         "solution": "Move 9 first.",
         "variant": {
-          "question": "Input 6 3 8 5. Same rule. Step II?",
+          "question": "Input 6 3 8 5. Move largest remaining to next front slot per step. Step II?",
           "answer": "8 6 3 5",
           "solution": "First 8, then 6 already next."
         },
         "advanced": {
-          "question": "Input 1 7 4 9. Same rule. Step II?",
+          "question": "Input 1 7 4 9. Move largest remaining to next front slot per step. Step II?",
           "answer": "9 7 1 4",
           "solution": "First 9, then 7."
         },
         "check": {
-          "question": "Input 3 8 6 2. Same rule. Step I?",
+          "question": "Input 3 8 6 2. Move largest remaining to next front slot per step. Step I?",
           "answer": "8 3 6 2",
           "feedback": "Move 8 to front."
         }
@@ -72,17 +72,17 @@
         "answer": "ant sun dog bat",
         "solution": "Ant is first alphabetically.",
         "variant": {
-          "question": "Input pear apple plum grape. Same rule. Step II?",
+          "question": "Input pear apple plum grape. Move alphabetically earliest remaining word to next front slot per step. Step II?",
           "answer": "apple grape pear plum",
           "solution": "Apple then grape."
         },
         "advanced": {
-          "question": "Input cat car cart dog. Same rule. Step I?",
+          "question": "Input cat car cart dog. Move alphabetically earliest remaining word to next front slot per step. Step I?",
           "answer": "car cat cart dog",
           "solution": "Car precedes cart and cat."
         },
         "check": {
-          "question": "Input zebra mango apple kiwi. Same rule. Step I?",
+          "question": "Input zebra mango apple kiwi. Move alphabetically earliest remaining word to next front slot per step. Step I?",
           "answer": "apple zebra mango kiwi",
           "feedback": "Apple is earliest."
         }
@@ -100,17 +100,17 @@
         "answer": "ant 2 8 dog",
         "solution": "Move ant then 2.",
         "variant": {
-          "question": "Input cat 7 bat 3. Same rule. Step I?",
+          "question": "Input cat 7 bat 3. Odd steps place earliest remaining word, even steps place smallest remaining number, in next front slot. Step I?",
           "answer": "bat cat 7 3",
           "solution": "Earliest word bat."
         },
         "advanced": {
-          "question": "Input 6 pear 4 apple. Same rule. Step II?",
+          "question": "Input 6 pear 4 apple. Odd steps place earliest remaining word, even steps place smallest remaining number, in next front slot. Step II?",
           "answer": "apple 4 6 pear",
           "solution": "Apple then 4."
         },
         "check": {
-          "question": "Input zebra 9 ant 5. Same rule. Step I?",
+          "question": "Input zebra 9 ant 5. Odd steps place earliest remaining word, even steps place smallest remaining number, in next front slot. Step I?",
           "answer": "ant zebra 9 5",
           "feedback": "Move ant."
         }

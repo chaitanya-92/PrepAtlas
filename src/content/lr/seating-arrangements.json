@@ -12,11 +12,11 @@
         "shortcut": "Use adjacent blocks for immediate-neighbour clues.",
         "trap": "Left of does not mean immediately left of.",
         "seconds": 35,
-        "example": "Five face north. A at left end, B immediately right of A, C immediately right of B, D immediately right of C. Who is middle?",
+        "example": "Five people A,B,C,D,E face north. A at left end, B immediately right of A, C immediately right of B, D immediately right of C. Who is middle?",
         "answer": "C",
         "solution": "Seats A B C D E; third C.",
         "variant": {
-          "question": "Four face north. P at right end; Q immediately left of P; R at left end. Who is second from left?",
+          "question": "Four people P,Q,R,S face north. P at right end; Q immediately left of P; R at left end. Who is second from left?",
           "answer": "S",
           "solution": "R S Q P."
         },
@@ -259,6 +259,138 @@
           "question": "Three seats: A left of B; B left of C. How many valid orders?",
           "answer": "1",
           "feedback": "Only A B C."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR11-3",
+    "title": "Multi-clue practice",
+    "concepts": [
+      {
+        "id": "LR11-3-1",
+        "title": "Six-person linear arrangement",
+        "clue": "Combine all constraints before answering",
+        "explanation": "A multi-clue arrangement combines absolute positions, adjacency, fixed offsets and exclusions. Each clue reduces the set of valid permutations. A unique answer is guaranteed only when all feasible arrangements agree on the asked position.",
+        "method": "Place the end anchors first; translate 'second left' and 'immediately right' into seat-index offsets. Form adjacent blocks, fill forced positions, and eliminate remaining contradictions.",
+        "shortcut": "A six-person row has 720 possible orders before clues; placing anchors and blocks avoids blindly testing all 720.",
+        "trap": "Do not treat 'not at an end' as an exact location. Check every clue, even after a seemingly complete arrangement.",
+        "seconds": 90,
+        "example": "Six people A–F face north in a row.\n1. A is at the left end.\n2. B sits third to the right of A.\n3. C is immediately left of B.\n4. D is not at an end.\n5. E sits immediately right of D.\nWho sits second from the left?",
+        "answer": "F",
+        "solution": "1. Number the six seats from left to right.\n2. Apply fixed-end and relative clues, leaving unknown positions open.\n3. The unique order is A – F – C – B – D – E. Check each given clue against this order.\n4. Seat 2 is occupied by F.",
+        "variant": {
+          "question": "Six people A–F face north in a row.\n1. F is at the right end.\n2. C sits second left of F.\n3. D is immediately left of C.\n4. A is at the left end.\n5. E sits immediately right of A.\nWho sits fifth from the left?",
+          "answer": "B",
+          "solution": "1. Number the six seats from left to right.\n2. Apply fixed-end and relative clues, leaving unknown positions open.\n3. The unique order is A – E – D – C – B – F. Check each given clue against this order.\n4. Seat 5 is occupied by B.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "verification": {
+            "solution": [
+              "A",
+              "E",
+              "D",
+              "C",
+              "B",
+              "F"
+            ],
+            "position": 5,
+            "validCount": 1
+          }
+        },
+        "advanced": {
+          "question": "Six people A–F face north in a row.\n1. B is at the left end.\n2. E sits third right of B.\n3. F sits immediately left of E.\n4. A sits immediately right of E.\n5. C is not at either end.\nWho sits second from the left?",
+          "answer": "C",
+          "solution": "1. Number the six seats from left to right.\n2. Apply fixed-end and relative clues, leaving unknown positions open.\n3. The unique order is B – C – F – E – A – D. Check each given clue against this order.\n4. Seat 2 is occupied by C.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "verification": {
+            "solution": [
+              "B",
+              "C",
+              "F",
+              "E",
+              "A",
+              "D"
+            ],
+            "position": 2,
+            "validCount": 1
+          }
+        },
+        "check": {
+          "question": "Six people A–F face north in a row.\n1. D is at the right end.\n2. A sits second left of D.\n3. C is immediately right of A.\n4. B sits at the left end.\n5. F sits immediately right of B.\nWho sits third from the left?",
+          "answer": "E",
+          "feedback": "1. Number the six seats from left to right.\n2. Apply fixed-end and relative clues, leaving unknown positions open.\n3. The unique order is B – F – E – A – C – D. Check each given clue against this order.\n4. Seat 3 is occupied by E.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "verification": {
+          "kind": "enumerated",
+          "records": [
+            {
+              "solution": [
+                "A",
+                "F",
+                "C",
+                "B",
+                "D",
+                "E"
+              ],
+              "position": 2,
+              "validCount": 1
+            },
+            {
+              "solution": [
+                "A",
+                "E",
+                "D",
+                "C",
+                "B",
+                "F"
+              ],
+              "position": 5,
+              "validCount": 1
+            },
+            {
+              "solution": [
+                "B",
+                "C",
+                "F",
+                "E",
+                "A",
+                "D"
+              ],
+              "position": 2,
+              "validCount": 1
+            },
+            {
+              "solution": [
+                "B",
+                "F",
+                "E",
+                "A",
+                "C",
+                "D"
+              ],
+              "position": 3,
+              "validCount": 1
+            }
+          ]
         }
       }
     ]
