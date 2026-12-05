@@ -1,0 +1,176 @@
+[
+  {
+    "id": "LR17-1",
+    "title": "Implicit premises",
+    "concepts": [
+      {
+        "id": "LR17-1-1",
+        "title": "Assumption versus stated fact",
+        "clue": "Assumption versus stated fact",
+        "explanation": "An assumption is an unstated premise needed by a particular argument, plan or recommendation. It differs from a conclusion, which the argument seeks to establish.",
+        "method": "Identify evidence and conclusion; locate the missing bridge between them.",
+        "shortcut": "Ask what must be true for the stated reasoning to work.",
+        "trap": "Do not label a repeated explicit premise as an implicit assumption.",
+        "seconds": 35,
+        "example": "Plan: use the only available printer to print the report. Is it assumed that the printer can print?",
+        "answer": "Yes",
+        "solution": "The plan requires a functioning printer.",
+        "variant": {
+          "question": "Claim: the report is 10 pages. Is 'it is 10 pages' an unstated assumption?",
+          "answer": "No",
+          "solution": "It is explicitly stated."
+        },
+        "advanced": {
+          "question": "Plan: deliver an email using an internet-only service. Is service access assumed?",
+          "answer": "Yes",
+          "solution": "Without access the plan cannot be carried out as specified."
+        },
+        "check": {
+          "question": "Plan: unlock a door using this key. Is the key's compatibility assumed?",
+          "answer": "Yes",
+          "feedback": "A compatible key is necessary for this method."
+        }
+      },
+      {
+        "id": "LR17-1-2",
+        "title": "Negation test",
+        "clue": "Negation test",
+        "explanation": "To test a necessary assumption, negate it. If the stated reasoning can still work in the same way, the candidate is not necessary; if the reasoning collapses, it is a necessary bridge.",
+        "method": "Negate the candidate exactly, then re-evaluate the argument.",
+        "shortcut": "Negate all with at least one not, not none.",
+        "trap": "Negation test assesses necessity, not whether the candidate proves the conclusion.",
+        "seconds": 35,
+        "example": "Argument: use this elevator to reach floor 5. Assumption: the elevator serves floor 5. Necessary?",
+        "answer": "Yes",
+        "solution": "If it does not serve floor 5, this plan fails.",
+        "variant": {
+          "question": "Plan: send a text. Assumption: recipient owns the newest phone. Necessary?",
+          "answer": "No",
+          "solution": "An older compatible phone may work."
+        },
+        "advanced": {
+          "question": "Argument: a locked room is entered using only a PIN. Assumption: the PIN is accepted. Necessary?",
+          "answer": "Yes",
+          "solution": "If not accepted, the method fails."
+        },
+        "check": {
+          "question": "Plan: use a calculator. Assumption: calculator is red. Necessary?",
+          "answer": "No",
+          "feedback": "Colour is irrelevant."
+        }
+      },
+      {
+        "id": "LR17-1-3",
+        "title": "Recommendations and feasibility",
+        "clue": "Recommendations and feasibility",
+        "explanation": "A recommendation normally presumes that the recommended action is feasible and has some relevant connection to its goal. It need not guarantee success.",
+        "method": "Identify the goal and the mechanism proposed; separate necessary feasibility from certainty.",
+        "shortcut": "A useful action need not be the only or perfect action.",
+        "trap": "Do not infer that all alternatives are useless.",
+        "seconds": 35,
+        "example": "Plan: reduce page waste by printing double-sided on printer X. Is duplex printing possible on X assumed?",
+        "answer": "Yes",
+        "solution": "Otherwise specified action is infeasible.",
+        "variant": {
+          "question": "Plan: improve attendance with reminders. Is 100% attendance guaranteed as an assumption?",
+          "answer": "No",
+          "solution": "Improvement does not require perfection."
+        },
+        "advanced": {
+          "question": "Plan: replace a faulty part with an available compatible part. Is compatibility assumed?",
+          "answer": "Yes",
+          "solution": "The replacement must fit."
+        },
+        "check": {
+          "question": "Plan: increase reading time by using a library. Is library access necessary for this plan?",
+          "answer": "Yes",
+          "feedback": "The specified method requires access."
+        }
+      },
+      {
+        "id": "LR17-1-4",
+        "title": "Comparisons and representative evidence",
+        "clue": "Comparisons and representative evidence",
+        "explanation": "An argument generalising from a sample may require representativeness or absence of relevant bias. A comparison may require comparable measurements.",
+        "method": "Check whether the evidence and conclusion refer to the same population, unit and conditions.",
+        "shortcut": "Ask whether a hidden mismatch breaks the inference.",
+        "trap": "Do not assume any sample automatically represents a population.",
+        "seconds": 35,
+        "example": "Claim: all customers prefer A because only volunteers who already chose A were surveyed. Is representative sampling an important missing assumption?",
+        "answer": "Yes",
+        "solution": "Selection bias prevents the generalisation.",
+        "variant": {
+          "question": "Two teams are compared by average score on the same scale. Is common score meaning relevant?",
+          "answer": "Yes",
+          "solution": "Comparable scores are required."
+        },
+        "advanced": {
+          "question": "A survey asks 100 Pune residents. Can it establish every Indian's preference without further assumptions?",
+          "answer": "No",
+          "solution": "The sample does not establish universal preference."
+        },
+        "check": {
+          "question": "A claim compares annual costs with monthly costs. Must time units be made comparable?",
+          "answer": "Yes",
+          "feedback": "Otherwise the comparison is invalid."
+        }
+      },
+      {
+        "id": "LR17-1-5",
+        "title": "Avoiding excessive assumptions",
+        "clue": "Avoiding excessive assumptions",
+        "explanation": "A candidate may be stronger than necessary. Arguments about some, likely or improved outcomes rarely require universal success or exclusive causes.",
+        "method": "Reject assumptions containing unjustified all, always, only or guaranteed wording.",
+        "shortcut": "Look for a weaker bridge sufficient to support the stated reasoning.",
+        "trap": "Do not confuse a desirable outcome with a required assumption.",
+        "seconds": 35,
+        "example": "Plan: offer a bus option to reduce car trips. Is it assumed every driver will switch?",
+        "answer": "No",
+        "solution": "Some switching can reduce car trips.",
+        "variant": {
+          "question": "Recommend a practice test to help identify gaps. Must every answer be wrong?",
+          "answer": "No",
+          "solution": "Some errors can identify gaps."
+        },
+        "advanced": {
+          "question": "Use a map to choose a route. Must it be the only map available?",
+          "answer": "No",
+          "solution": "Other maps can exist."
+        },
+        "check": {
+          "question": "Plan: improve speed with practice. Must improvement be guaranteed for everyone?",
+          "answer": "No",
+          "feedback": "The proposal need not promise universal success."
+        }
+      },
+      {
+        "id": "LR17-1-6",
+        "title": "Multiple assumptions",
+        "clue": "Multiple assumptions",
+        "explanation": "Two candidates can differ in necessity. Evaluate each against the exact stated plan or argument rather than accepting both because both sound useful.",
+        "method": "Negate each independently and test the resulting plan.",
+        "shortcut": "A practical detail may be relevant but not necessary.",
+        "trap": "Do not treat the two candidates as a package.",
+        "seconds": 35,
+        "example": "Plan: open a file with app X. I app can read format; II app has blue logo. Which necessary?",
+        "answer": "I only",
+        "solution": "Compatibility matters; logo does not.",
+        "variant": {
+          "question": "Plan: pay using a particular valid payment card at a terminal. I terminal accepts card; II card has a picture. Which necessary?",
+          "answer": "I only",
+          "solution": "Acceptance matters."
+        },
+        "advanced": {
+          "question": "Plan: print on a specific printer using paper from an empty tray. I paper must be added; II printer must support printing. Which necessary?",
+          "answer": "Both",
+          "solution": "Both conditions are needed."
+        },
+        "check": {
+          "question": "Plan: travel by a particular scheduled bus. I bus operates; II bus is painted red. Which necessary?",
+          "answer": "I only",
+          "feedback": "Operation matters, colour not."
+        }
+      }
+    ]
+  }
+]
