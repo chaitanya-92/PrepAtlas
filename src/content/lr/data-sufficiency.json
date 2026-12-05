@@ -1,0 +1,176 @@
+[
+  {
+    "id": "LR23-1",
+    "title": "Sufficiency reasoning",
+    "concepts": [
+      {
+        "id": "LR23-1-1",
+        "title": "Unique answer versus actual calculation",
+        "clue": "Unique answer versus actual calculation",
+        "explanation": "Data sufficiency asks whether a statement determines the requested answer, not whether calculation is lengthy. A yes/no question is sufficient if the answer is fixed yes or fixed no.",
+        "method": "Test statement I alone, then II alone, then both if needed.",
+        "shortcut": "For numerical questions, seek one unique value; for yes/no, one fixed truth value.",
+        "trap": "Do not combine statements during the individual tests.",
+        "seconds": 35,
+        "example": "Find x. I x+2=7. Is I sufficient?",
+        "answer": "Yes",
+        "solution": "Unique x=5.",
+        "variant": {
+          "question": "Find x. I x²=9, x real. Is I sufficient?",
+          "answer": "No",
+          "solution": "x may be +3 or −3."
+        },
+        "advanced": {
+          "question": "Is x positive? I x=−4. Is I sufficient?",
+          "answer": "Yes",
+          "solution": "The fixed answer is no."
+        },
+        "check": {
+          "question": "Find x. I x>3. Is I sufficient?",
+          "answer": "No",
+          "feedback": "Many values."
+        }
+      },
+      {
+        "id": "LR23-1-2",
+        "title": "Independent sufficiency tests",
+        "clue": "Independent sufficiency tests",
+        "explanation": "The statements in a data sufficiency problem are evaluated separately before combining them. If both alone suffice, report that rather than requiring both.",
+        "method": "Ignore II when testing I; ignore I when testing II.",
+        "shortcut": "Use the labels I only, II only, Either, Both together, Neither as defined.",
+        "trap": "Do not carry a value from one statement into the other.",
+        "seconds": 35,
+        "example": "Find x. I x=5; II x+1=6. Which suffices?",
+        "answer": "Either",
+        "solution": "Each independently gives 5.",
+        "variant": {
+          "question": "Find x. I x>0; II x=7. Which suffices?",
+          "answer": "II only",
+          "solution": "I permits many values."
+        },
+        "advanced": {
+          "question": "Find x. I x=4; II x is even. Which suffices?",
+          "answer": "I only",
+          "solution": "II permits many even values."
+        },
+        "check": {
+          "question": "Find x. I 2x=12; II x−2=4. Which suffices?",
+          "answer": "Either",
+          "feedback": "Each fixes x=6."
+        }
+      },
+      {
+        "id": "LR23-1-3",
+        "title": "Combining insufficient statements",
+        "clue": "Combining insufficient statements",
+        "explanation": "Two individually insufficient statements may together determine a unique answer. Both must contribute compatible constraints.",
+        "method": "Solve each alone; if neither suffices, intersect their solution sets.",
+        "shortcut": "Two equations in two variables can suffice if independent.",
+        "trap": "Do not assume any two statements automatically suffice.",
+        "seconds": 35,
+        "example": "Find x,y. I x+y=10; II x−y=2. Which suffices?",
+        "answer": "Both together",
+        "solution": "Solving yields x=6,y=4.",
+        "variant": {
+          "question": "Find positive x. I x<5; II x>2, x integer. Sufficient together?",
+          "answer": "No",
+          "solution": "x can be 3 or 4."
+        },
+        "advanced": {
+          "question": "Find integer x. I x>4; II x<6. Which suffices?",
+          "answer": "Both together",
+          "solution": "Only integer 5 fits both."
+        },
+        "check": {
+          "question": "Find x. I x²=16; II x>0. Which suffices?",
+          "answer": "Both together",
+          "feedback": "Positive root 4."
+        }
+      },
+      {
+        "id": "LR23-1-4",
+        "title": "Redundant and dependent statements",
+        "clue": "Redundant and dependent statements",
+        "explanation": "Two statements may express the same constraint in different forms. Combining redundant information does not improve sufficiency.",
+        "method": "Simplify equations and compare their independent information.",
+        "shortcut": "Multiplying an equation by a nonzero constant does not add a constraint.",
+        "trap": "Do not count equations without checking dependence.",
+        "seconds": 35,
+        "example": "Find x,y. I x+y=8; II 2x+2y=16. Sufficient together?",
+        "answer": "No",
+        "solution": "Second is twice first.",
+        "variant": {
+          "question": "Find x. I x>0; II x≥1, real x. Sufficient together?",
+          "answer": "No",
+          "solution": "Many values ≥1."
+        },
+        "advanced": {
+          "question": "Find x,y. I x−y=3; II y−x=−3. Sufficient?",
+          "answer": "No",
+          "solution": "Same equation."
+        },
+        "check": {
+          "question": "Find x. I x is even; II x is divisible by 4. Sufficient together?",
+          "answer": "No",
+          "feedback": "Many multiples of 4."
+        }
+      },
+      {
+        "id": "LR23-1-5",
+        "title": "Relation and direction sufficiency",
+        "clue": "Relation and direction sufficiency",
+        "explanation": "For relational questions, the entire arrangement need not be fixed if the asked relationship is forced. Test the requested fact only.",
+        "method": "Draw minimal constraints; look for two valid arrangements with different target answers.",
+        "shortcut": "An explicitly stated target relation is sufficient even if unrelated facts remain unknown.",
+        "trap": "Do not demand a complete family tree or seating solution.",
+        "seconds": 35,
+        "example": "How is A related to C? I A father of B; II B mother of C. Which suffices?",
+        "answer": "Both together",
+        "solution": "A is maternal grandfather.",
+        "variant": {
+          "question": "Direction of A from B? I A east of B; II distance AB=4. Which suffices?",
+          "answer": "I only",
+          "solution": "Distance alone does not specify direction."
+        },
+        "advanced": {
+          "question": "Who is tallest of A,B,C? I A>B; II A>C. Which suffices?",
+          "answer": "Both together",
+          "solution": "A exceeds both."
+        },
+        "check": {
+          "question": "Rank of P from left? I P is fifth from left; II 20 people. Which suffices?",
+          "answer": "I only",
+          "feedback": "I directly states requested rank."
+        }
+      },
+      {
+        "id": "LR23-1-6",
+        "title": "Yes/no and counterexamples",
+        "clue": "Yes/no and counterexamples",
+        "explanation": "For a yes/no target, a statement may be sufficient even if the underlying value varies. All allowed values must give the same truth value.",
+        "method": "Evaluate the question over the feasible set; if both yes and no occur, insufficient.",
+        "shortcut": "Prove sufficiency by invariant truth value.",
+        "trap": "Do not confuse a no answer with insufficient data.",
+        "seconds": 35,
+        "example": "Is integer x even? I x divisible by 4. Sufficient?",
+        "answer": "Yes",
+        "solution": "All multiples of 4 are even.",
+        "variant": {
+          "question": "Is x>10? I x≥12. Sufficient?",
+          "answer": "Yes",
+          "solution": "Always yes."
+        },
+        "advanced": {
+          "question": "Is x positive? I x≤−1. Sufficient?",
+          "answer": "Yes",
+          "solution": "Always no."
+        },
+        "check": {
+          "question": "Is x divisible by 3? I x is even. Sufficient?",
+          "answer": "No",
+          "feedback": "6 yes, 4 no."
+        }
+      }
+    ]
+  }
+]
