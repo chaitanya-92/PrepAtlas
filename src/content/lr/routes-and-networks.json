@@ -1,0 +1,238 @@
+[
+  {
+    "id": "LR29-1",
+    "title": "Graph foundations",
+    "concepts": [
+      {
+        "id": "LR29-1-1",
+        "title": "Nodes, edges and adjacency",
+        "clue": "Nodes, edges and adjacency",
+        "explanation": "A network consists of nodes and links. An undirected edge connects both directions; a directed edge permits travel only in its arrow direction.",
+        "method": "List neighbours of each node from the stated edges.",
+        "shortcut": "Degree counts incident edges in an undirected graph.",
+        "trap": "Do not assume every node is directly connected to every other.",
+        "seconds": 35,
+        "example": "Undirected edges A-B, B-C, C-D. Degree of B?",
+        "answer": "2",
+        "solution": "B neighbours A,C.",
+        "variant": {
+          "question": "Undirected edges A-B,A-C,A-D. Degree of A?",
+          "answer": "3",
+          "solution": "Three incident edges."
+        },
+        "advanced": {
+          "question": "Directed edges A→B,B→C. Can C directly reach B?",
+          "answer": "No",
+          "solution": "No C→B edge."
+        },
+        "check": {
+          "question": "Undirected edges P-Q,Q-R. Is P adjacent to R?",
+          "answer": "No",
+          "feedback": "There is a path but no direct edge."
+        }
+      },
+      {
+        "id": "LR29-1-2",
+        "title": "Path and reachability",
+        "clue": "Path and reachability",
+        "explanation": "A path is a sequence of adjacent nodes. Reachability asks whether any permitted path exists. Directed paths must respect arrow directions.",
+        "method": "Trace possible neighbours from start, avoiding already visited nodes when exploring reachability.",
+        "shortcut": "A connected path may have multiple intermediate nodes.",
+        "trap": "Do not confuse direct connection with reachability.",
+        "seconds": 35,
+        "example": "Directed A→B,B→C,C→D. Can A reach D?",
+        "answer": "Yes",
+        "solution": "A-B-C-D.",
+        "variant": {
+          "question": "Directed A→B,C→B. Can B reach C?",
+          "answer": "No",
+          "solution": "B has no outgoing edge."
+        },
+        "advanced": {
+          "question": "Undirected A-B,C-D only. Can A reach D?",
+          "answer": "No",
+          "solution": "Different components."
+        },
+        "check": {
+          "question": "Undirected P-Q,Q-R,R-S. Can S reach P?",
+          "answer": "Yes",
+          "feedback": "S-R-Q-P."
+        }
+      },
+      {
+        "id": "LR29-1-3",
+        "title": "Shortest unweighted path",
+        "clue": "Shortest unweighted path",
+        "explanation": "In an unweighted network, the shortest path uses the fewest edges, not necessarily the fewest drawn bends. Breadth-first search explores distance layers.",
+        "method": "Start at source; list one-edge neighbours, then two-edge new neighbours, until target reached.",
+        "shortcut": "The first BFS layer containing target gives shortest edge count.",
+        "trap": "Do not count vertices instead of edges.",
+        "seconds": 35,
+        "example": "Edges A-B,B-C,A-D,D-C. Shortest A-C edge count?",
+        "answer": "2",
+        "solution": "Either A-B-C or A-D-C.",
+        "variant": {
+          "question": "Edges A-B,B-C,C-D,A-D. Shortest A-D?",
+          "answer": "1",
+          "solution": "Direct edge."
+        },
+        "advanced": {
+          "question": "Edges A-B,B-C,C-D,D-E,B-E. Shortest A-E?",
+          "answer": "2",
+          "solution": "A-B-E."
+        },
+        "check": {
+          "question": "Edges A-B,B-C,C-D. Shortest A-D?",
+          "answer": "3",
+          "feedback": "Three edges."
+        }
+      },
+      {
+        "id": "LR29-1-4",
+        "title": "Weighted shortest route",
+        "clue": "Weighted shortest route",
+        "explanation": "Weighted routes minimise total edge weights, which may represent cost, time or distance. Fewest edges need not be cheapest. For nonnegative weights, Dijkstra's algorithm finalises the smallest tentative distance.",
+        "method": "Compare candidate total weights; for larger graphs maintain tentative distances and relax edges.",
+        "shortcut": "A direct edge may cost more than a multi-edge path.",
+        "trap": "Do not apply ordinary BFS to unequal weights.",
+        "seconds": 35,
+        "example": "A-B=3,B-C=4,A-C=10. Shortest cost A-C?",
+        "answer": "7",
+        "solution": "3+4 beats 10.",
+        "variant": {
+          "question": "A-B=5,B-D=5,A-C=2,C-D=6. Shortest cost A-D?",
+          "answer": "8",
+          "solution": "Via C costs 8 versus 10."
+        },
+        "advanced": {
+          "question": "A-B=2,B-C=2,C-D=2,A-D=7. Shortest A-D?",
+          "answer": "6",
+          "solution": "Three-edge route costs 6."
+        },
+        "check": {
+          "question": "P-Q=4,Q-R=3,P-R=9. Shortest cost P-R?",
+          "answer": "7",
+          "feedback": "Via Q costs 7."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR29-2",
+    "title": "Advanced network reasoning",
+    "concepts": [
+      {
+        "id": "LR29-2-1",
+        "title": "Counting paths in a directed acyclic graph",
+        "clue": "Counting paths in a directed acyclic graph",
+        "explanation": "In a DAG, count routes by accumulating the number of ways to reach each vertex in topological order. At a merge, add counts from incoming neighbours.",
+        "method": "Set start count=1; propagate counts along directed edges; sum at target.",
+        "shortcut": "For layered independent choices, multiply counts across layers.",
+        "trap": "Do not count paths using edges in reverse.",
+        "seconds": 35,
+        "example": "A→B,A→C,B→D,C→D. Number of A-D paths?",
+        "answer": "2",
+        "solution": "Two intermediate choices.",
+        "variant": {
+          "question": "A→B,A→C,B→D,C→D,D→E. A-E paths?",
+          "answer": "2",
+          "solution": "Both paths merge at D."
+        },
+        "advanced": {
+          "question": "A→B,A→C,B→D,C→D,A→D. A-D paths?",
+          "answer": "3",
+          "solution": "Direct plus two via B,C."
+        },
+        "check": {
+          "question": "A→B,B→C,A→C,C→D. A-D paths?",
+          "answer": "2",
+          "feedback": "A-C-D and A-B-C-D."
+        }
+      },
+      {
+        "id": "LR29-2-2",
+        "title": "Grid routes and shortest path counting",
+        "clue": "Grid routes and shortest path counting",
+        "explanation": "In a rectangular lattice, shortest routes restricted to right and up contain a fixed number of each step. Number of orders equals (r+u)!/(r!u!). Blocked cells require excluding invalid routes.",
+        "method": "Count right and up moves; choose positions of one move type. For obstacles use dynamic programming cell by cell.",
+        "shortcut": "Two right and two up moves yield six shortest paths.",
+        "trap": "Do not count paths that revisit or use extra steps when shortest is required.",
+        "seconds": 35,
+        "example": "From (0,0) to (2,1), right/up only. Routes?",
+        "answer": "3",
+        "solution": "Choose one up among three steps.",
+        "variant": {
+          "question": "From (0,0) to (2,2), right/up only. Routes?",
+          "answer": "6",
+          "solution": "Choose two rights among four."
+        },
+        "advanced": {
+          "question": "From (0,0) to (3,2), right/up only. Routes?",
+          "answer": "10",
+          "solution": "5 choose 2=10."
+        },
+        "check": {
+          "question": "From (0,0) to (3,1), right/up only. Routes?",
+          "answer": "4",
+          "feedback": "Choose one up among four."
+        }
+      },
+      {
+        "id": "LR29-2-3",
+        "title": "Connected components and bridge edges",
+        "clue": "Connected components and bridge edges",
+        "explanation": "A connected component is a maximal group of mutually reachable nodes in an undirected graph. A bridge is an edge whose removal increases component count.",
+        "method": "Trace connected groups; test whether a removed edge has an alternative path between endpoints.",
+        "shortcut": "Every edge in a tree is a bridge.",
+        "trap": "An edge on a cycle is not a bridge.",
+        "seconds": 35,
+        "example": "Edges A-B,B-C,D-E. Components?",
+        "answer": "2",
+        "solution": "ABC and DE.",
+        "variant": {
+          "question": "Triangle A-B,B-C,C-A. Is A-B a bridge?",
+          "answer": "No",
+          "solution": "A-C-B still connects endpoints."
+        },
+        "advanced": {
+          "question": "Chain A-B,B-C,C-D. Is B-C a bridge?",
+          "answer": "Yes",
+          "solution": "Removing splits AB and CD."
+        },
+        "check": {
+          "question": "Edges P-Q,Q-R,R-P,R-S. Is R-S a bridge?",
+          "answer": "Yes",
+          "feedback": "S has no alternate connection."
+        }
+      },
+      {
+        "id": "LR29-2-4",
+        "title": "Euler paths versus Hamiltonian paths",
+        "clue": "Euler paths versus Hamiltonian paths",
+        "explanation": "An Euler trail uses every edge exactly once; a Hamiltonian path visits every vertex exactly once. In a connected undirected graph with edges, an Euler trail exists when the number of odd-degree vertices is 0 or 2.",
+        "method": "Count odd degrees for Euler questions; for Hamiltonian questions track visited vertices.",
+        "shortcut": "A closed Euler circuit requires all vertices even degree.",
+        "trap": "Do not apply Euler degree rules to Hamiltonian paths.",
+        "seconds": 35,
+        "example": "Connected graph with degrees 2,2,2,2. Euler circuit possible?",
+        "answer": "Yes",
+        "solution": "All degrees even.",
+        "variant": {
+          "question": "Connected graph has exactly two odd-degree nodes. Open Euler trail possible?",
+          "answer": "Yes",
+          "solution": "Start and end at odd nodes."
+        },
+        "advanced": {
+          "question": "Connected graph has four odd-degree nodes. Euler trail possible?",
+          "answer": "No",
+          "solution": "Needs 0 or 2 odd nodes."
+        },
+        "check": {
+          "question": "A route visits every vertex exactly once. Which type?",
+          "answer": "Hamiltonian path",
+          "feedback": "Vertex-based definition."
+        }
+      }
+    ]
+  }
+]
