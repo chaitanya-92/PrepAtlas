@@ -1,4 +1,4 @@
-import {useState} from 'react';
+import {useState,type ReactNode} from 'react';
 import {motion,AnimatePresence} from 'motion/react';
 import {BookOpen,Lightbulb,Zap,AlertTriangle,Timer,NotebookPen,CheckCircle2} from 'lucide-react';
 import {Panel} from '../shared/ui';
@@ -6,7 +6,7 @@ import type {Concept} from '../content';
 function normalized(s:string){return s.normalize('NFKC').replace(/[−–]/g,'-').trim().toUpperCase().replace(/\bAND\b/g,',').replace(/\s+/g,'')}
 function numeric(s:string){const t=s.trim().replace(/−/g,'-');if(/^[+-]?\d+(\.\d+)?$/.test(t))return Number(t);const m=t.match(/^([+-]?\d+)\s*\/\s*([+-]?\d+)$/);return m&&Number(m[2])!==0?Number(m[1])/Number(m[2]):NaN}
 function matches(a:string,b:string){if(normalized(a)===normalized(b))return true;const x=numeric(a),y=numeric(b);return Number.isFinite(x)&&Number.isFinite(y)&&Math.abs(x-y)<1e-9}
-export function ConceptLesson({concept:c,note,save,onCheck,diagram}:{concept:Concept;note:string;save:(note:string)=>void;onCheck:(correct:boolean)=>void;diagram?:React.ReactNode}){
+export function ConceptLesson({concept:c,note,save,onCheck,diagram}:{concept:Concept;note:string;save:(note:string)=>void;onCheck:(correct:boolean)=>void;diagram?:ReactNode}){
  const [input,setInput]=useState('');const [result,setResult]=useState<'correct'|'wrong'|'reveal'|null>(null);const [showVariant,setShowVariant]=useState(false);
  return <div className="lesson-course">
  <Panel><div className="lesson-section-heading"><BookOpen size={18}/><span>01 · Core concept</span></div><p>{c.explanation}</p><div className="concept-clue"><Lightbulb size={16}/><div><strong>Recognition clue</strong><p>{c.clue}</p></div></div></Panel>
