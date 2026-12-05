@@ -1,0 +1,4292 @@
+[
+  {
+    "id": "MC-A",
+    "title": "Number grids and arithmetic relationships",
+    "concepts": [
+      {
+        "id": "MC-A-1",
+        "title": "Row-wise addition",
+        "clue": "Compare complete rows",
+        "explanation": "Each row is a separate relationship: the last cell is the sum of the first two. Think of two deposits combined into one balance.",
+        "method": "Add the first two cells in each complete row; if every sum matches, apply the same operation to the incomplete row.",
+        "shortcut": "Check sums before trying multiplication; a large result alone does not prove a product.",
+        "trap": "Do not add numbers from different rows.",
+        "seconds": 15,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "21",
+        "solution": "1. 4 + 7 = 11\n2. 9 + 5 = 14\n3. 6 + 12 = 18\n4. 8 + 13 = 21 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "21",
+          "solution": "1. 5 + 9 = 14\n2. 10 + 7 = 17\n3. 7 + 14 = 21 (missing value)\n4. 9 + 15 = 24"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "27",
+          "feedback": "1. 6 + 11 = 17\n2. 11 + 9 = 20\n3. 8 + 16 = 24\n4. 10 + 17 = 27 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "4",
+                "7",
+                "11"
+              ],
+              [
+                "9",
+                "5",
+                "14"
+              ],
+              [
+                "6",
+                "12",
+                "18"
+              ],
+              [
+                "8",
+                "13",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "5",
+                "9",
+                "14"
+              ],
+              [
+                "10",
+                "7",
+                "17"
+              ],
+              [
+                "7",
+                "14",
+                "?"
+              ],
+              [
+                "9",
+                "15",
+                "24"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "6",
+                "11",
+                "17"
+              ],
+              [
+                "11",
+                "9",
+                "20"
+              ],
+              [
+                "8",
+                "16",
+                "24"
+              ],
+              [
+                "10",
+                "17",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                4,
+                7
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                8,
+                13
+              ]
+            ],
+            "target": 3,
+            "answer": "21",
+            "layout": "row"
+          },
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                5,
+                9
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                7,
+                14
+              ],
+              [
+                9,
+                15
+              ]
+            ],
+            "target": 2,
+            "answer": "21",
+            "layout": "row"
+          },
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                16
+              ],
+              [
+                10,
+                17
+              ]
+            ],
+            "target": 3,
+            "answer": "27",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-A-2",
+        "title": "Row-wise subtraction",
+        "clue": "Compare complete rows",
+        "explanation": "The third cell is the signed difference of the first two. The first value is the starting quantity and the second is the amount removed.",
+        "method": "Subtract second from first in each complete row. If the missing cell is an input, reverse the operation.",
+        "shortcut": "Compare signed gaps; if the row order is reversed, subtraction changes.",
+        "trap": "Do not silently use absolute difference.",
+        "seconds": 15,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "17",
+        "solution": "1. 17 − 5 = 12\n2. 23 − 8 = 15\n3. 31 − 12 = 19\n4. 26 − 9 = 17 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "18",
+          "solution": "1. 18 − 7 = 11\n2. 24 − 10 = 14\n3. 32 − 14 = 18 (missing value)\n4. 27 − 11 = 16"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "15",
+          "feedback": "1. 19 − 9 = 10\n2. 25 − 12 = 13\n3. 33 − 16 = 17\n4. 28 − 13 = 15 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "17",
+                "5",
+                "12"
+              ],
+              [
+                "23",
+                "8",
+                "15"
+              ],
+              [
+                "31",
+                "12",
+                "19"
+              ],
+              [
+                "26",
+                "9",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "18",
+                "7",
+                "11"
+              ],
+              [
+                "24",
+                "10",
+                "14"
+              ],
+              [
+                "32",
+                "14",
+                "?"
+              ],
+              [
+                "27",
+                "11",
+                "16"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "19",
+                "9",
+                "10"
+              ],
+              [
+                "25",
+                "12",
+                "13"
+              ],
+              [
+                "33",
+                "16",
+                "17"
+              ],
+              [
+                "28",
+                "13",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "sub",
+            "inputs": [
+              [
+                17,
+                5
+              ],
+              [
+                23,
+                8
+              ],
+              [
+                31,
+                12
+              ],
+              [
+                26,
+                9
+              ]
+            ],
+            "target": 3,
+            "answer": "17",
+            "layout": "row"
+          },
+          {
+            "rule": "sub",
+            "inputs": [
+              [
+                18,
+                7
+              ],
+              [
+                24,
+                10
+              ],
+              [
+                32,
+                14
+              ],
+              [
+                27,
+                11
+              ]
+            ],
+            "target": 2,
+            "answer": "18",
+            "layout": "row"
+          },
+          {
+            "rule": "sub",
+            "inputs": [
+              [
+                19,
+                9
+              ],
+              [
+                25,
+                12
+              ],
+              [
+                33,
+                16
+              ],
+              [
+                28,
+                13
+              ]
+            ],
+            "target": 3,
+            "answer": "15",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-A-3",
+        "title": "Row-wise multiplication",
+        "clue": "Compare complete rows",
+        "explanation": "The third entry is the product of the other two. Unlike addition, increasing one input can scale the output by a factor.",
+        "method": "Multiply the first two entries and compare with the third in all complete rows.",
+        "shortcut": "Use small multiplication facts or factor the result when an input is missing.",
+        "trap": "Do not multiply the already-computed output again.",
+        "seconds": 15,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "84",
+        "solution": "1. 3 × 7 = 21\n2. 5 × 8 = 40\n3. 6 × 9 = 54\n4. 7 × 12 = 84 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "77",
+          "solution": "1. 4 × 9 = 36\n2. 6 × 10 = 60\n3. 7 × 11 = 77 (missing value)\n4. 8 × 14 = 112"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "144",
+          "feedback": "1. 5 × 11 = 55\n2. 7 × 12 = 84\n3. 8 × 13 = 104\n4. 9 × 16 = 144 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "3",
+                "7",
+                "21"
+              ],
+              [
+                "5",
+                "8",
+                "40"
+              ],
+              [
+                "6",
+                "9",
+                "54"
+              ],
+              [
+                "7",
+                "12",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "4",
+                "9",
+                "36"
+              ],
+              [
+                "6",
+                "10",
+                "60"
+              ],
+              [
+                "7",
+                "11",
+                "?"
+              ],
+              [
+                "8",
+                "14",
+                "112"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "5",
+                "11",
+                "55"
+              ],
+              [
+                "7",
+                "12",
+                "84"
+              ],
+              [
+                "8",
+                "13",
+                "104"
+              ],
+              [
+                "9",
+                "16",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "mul",
+            "inputs": [
+              [
+                3,
+                7
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                7,
+                12
+              ]
+            ],
+            "target": 3,
+            "answer": "84",
+            "layout": "row"
+          },
+          {
+            "rule": "mul",
+            "inputs": [
+              [
+                4,
+                9
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                8,
+                14
+              ]
+            ],
+            "target": 2,
+            "answer": "77",
+            "layout": "row"
+          },
+          {
+            "rule": "mul",
+            "inputs": [
+              [
+                5,
+                11
+              ],
+              [
+                7,
+                12
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                9,
+                16
+              ]
+            ],
+            "target": 3,
+            "answer": "144",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-A-4",
+        "title": "Row-wise division",
+        "clue": "Compare complete rows",
+        "explanation": "One input is divided by another to produce an exact quotient. The order of the inputs matters.",
+        "method": "Divide the first entry by the second, check all complete rows, then solve the unknown.",
+        "shortcut": "If the quotient is given, multiply divisor by quotient to recover the dividend.",
+        "trap": "Never divide by zero or reverse the divisor and dividend.",
+        "seconds": 15,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "7",
+        "solution": "1. 42 ÷ 7 = 6\n2. 72 ÷ 8 = 9\n3. 45 ÷ 5 = 9\n4. 84 ÷ 12 = 7 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "10",
+          "solution": "1. 56 ÷ 8 = 7\n2. 90 ÷ 9 = 10\n3. 60 ÷ 6 = 10 (missing value)\n4. 104 ÷ 13 = 8"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "9",
+          "feedback": "1. 72 ÷ 9 = 8\n2. 110 ÷ 10 = 11\n3. 77 ÷ 7 = 11\n4. 126 ÷ 14 = 9 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "42",
+                "7",
+                "6"
+              ],
+              [
+                "72",
+                "8",
+                "9"
+              ],
+              [
+                "45",
+                "5",
+                "9"
+              ],
+              [
+                "84",
+                "12",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "56",
+                "8",
+                "7"
+              ],
+              [
+                "90",
+                "9",
+                "10"
+              ],
+              [
+                "60",
+                "6",
+                "?"
+              ],
+              [
+                "104",
+                "13",
+                "8"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "72",
+                "9",
+                "8"
+              ],
+              [
+                "110",
+                "10",
+                "11"
+              ],
+              [
+                "77",
+                "7",
+                "11"
+              ],
+              [
+                "126",
+                "14",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "div",
+            "inputs": [
+              [
+                42,
+                7
+              ],
+              [
+                72,
+                8
+              ],
+              [
+                45,
+                5
+              ],
+              [
+                84,
+                12
+              ]
+            ],
+            "target": 3,
+            "answer": "7",
+            "layout": "row"
+          },
+          {
+            "rule": "div",
+            "inputs": [
+              [
+                56,
+                8
+              ],
+              [
+                90,
+                9
+              ],
+              [
+                60,
+                6
+              ],
+              [
+                104,
+                13
+              ]
+            ],
+            "target": 2,
+            "answer": "10",
+            "layout": "row"
+          },
+          {
+            "rule": "div",
+            "inputs": [
+              [
+                72,
+                9
+              ],
+              [
+                110,
+                10
+              ],
+              [
+                77,
+                7
+              ],
+              [
+                126,
+                14
+              ]
+            ],
+            "target": 3,
+            "answer": "9",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-A-5",
+        "title": "Average of two values",
+        "clue": "Compare complete rows",
+        "explanation": "An output may represent the arithmetic mean of two outer values. The middle of 8 and 14 is 11, because both endpoints are three units away.",
+        "method": "Add the two input values and halve the sum; check the same relation in every row.",
+        "shortcut": "Equivalently, move half the gap from the smaller input. This is not the sum itself.",
+        "trap": "Do not divide by three when only two input values contribute.",
+        "seconds": 15,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "31",
+        "solution": "1. (8 + 14) ÷ 2 = 11\n2. (12 + 20) ÷ 2 = 16\n3. (18 + 30) ÷ 2 = 24\n4. (22 + 40) ÷ 2 = 31 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "26",
+          "solution": "1. (10 + 16) ÷ 2 = 13\n2. (14 + 22) ÷ 2 = 18\n3. (20 + 32) ÷ 2 = 26 (missing value)\n4. (24 + 42) ÷ 2 = 33"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "35",
+          "feedback": "1. (12 + 18) ÷ 2 = 15\n2. (16 + 24) ÷ 2 = 20\n3. (22 + 34) ÷ 2 = 28\n4. (26 + 44) ÷ 2 = 35 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "8",
+                "14",
+                "11"
+              ],
+              [
+                "12",
+                "20",
+                "16"
+              ],
+              [
+                "18",
+                "30",
+                "24"
+              ],
+              [
+                "22",
+                "40",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "10",
+                "16",
+                "13"
+              ],
+              [
+                "14",
+                "22",
+                "18"
+              ],
+              [
+                "20",
+                "32",
+                "?"
+              ],
+              [
+                "24",
+                "42",
+                "33"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "12",
+                "18",
+                "15"
+              ],
+              [
+                "16",
+                "24",
+                "20"
+              ],
+              [
+                "22",
+                "34",
+                "28"
+              ],
+              [
+                "26",
+                "44",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "avg",
+            "inputs": [
+              [
+                8,
+                14
+              ],
+              [
+                12,
+                20
+              ],
+              [
+                18,
+                30
+              ],
+              [
+                22,
+                40
+              ]
+            ],
+            "target": 3,
+            "answer": "31",
+            "layout": "row"
+          },
+          {
+            "rule": "avg",
+            "inputs": [
+              [
+                10,
+                16
+              ],
+              [
+                14,
+                22
+              ],
+              [
+                20,
+                32
+              ],
+              [
+                24,
+                42
+              ]
+            ],
+            "target": 2,
+            "answer": "26",
+            "layout": "row"
+          },
+          {
+            "rule": "avg",
+            "inputs": [
+              [
+                12,
+                18
+              ],
+              [
+                16,
+                24
+              ],
+              [
+                22,
+                34
+              ],
+              [
+                26,
+                44
+              ]
+            ],
+            "target": 3,
+            "answer": "35",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-A-6",
+        "title": "Column-wise relationships",
+        "clue": "Compare complete columns",
+        "explanation": "Some matrices are designed vertically rather than horizontally. Each column has two input values and their sum beneath them.",
+        "method": "Read the first two rows vertically; compare their sum with the bottom row across all columns.",
+        "shortcut": "If row rules fail, rotate your attention by 90 degrees and test columns.",
+        "trap": "Do not transpose only one column or change rules midway.",
+        "seconds": 15,
+        "example": "Find the missing character (?) in the columns. Use the same rule in each complete column.",
+        "answer": "28",
+        "solution": "1. 5 + 8 = 13\n2. 7 + 11 = 18\n3. 9 + 14 = 23\n4. 12 + 16 = 28 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the columns. Use the same rule in each complete column.",
+          "answer": "26",
+          "solution": "1. 6 + 10 = 16\n2. 8 + 13 = 21\n3. 10 + 16 = 26 (missing value)\n4. 13 + 18 = 31"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the columns. Use the same rule in each complete column.",
+          "answer": "34",
+          "feedback": "1. 7 + 12 = 19\n2. 9 + 15 = 24\n3. 11 + 18 = 29\n4. 14 + 20 = 34 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "column",
+            "cells": [
+              [
+                "5",
+                "7",
+                "9",
+                "12"
+              ],
+              [
+                "8",
+                "11",
+                "14",
+                "16"
+              ],
+              [
+                "13",
+                "18",
+                "23",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "column",
+            "cells": [
+              [
+                "6",
+                "8",
+                "10",
+                "13"
+              ],
+              [
+                "10",
+                "13",
+                "16",
+                "18"
+              ],
+              [
+                "16",
+                "21",
+                "?",
+                "31"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "column",
+            "cells": [
+              [
+                "7",
+                "9",
+                "11",
+                "14"
+              ],
+              [
+                "12",
+                "15",
+                "18",
+                "20"
+              ],
+              [
+                "19",
+                "24",
+                "29",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                5,
+                8
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                9,
+                14
+              ],
+              [
+                12,
+                16
+              ]
+            ],
+            "target": 3,
+            "answer": "28",
+            "layout": "column"
+          },
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                6,
+                10
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                10,
+                16
+              ],
+              [
+                13,
+                18
+              ]
+            ],
+            "target": 2,
+            "answer": "26",
+            "layout": "column"
+          },
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                7,
+                12
+              ],
+              [
+                9,
+                15
+              ],
+              [
+                11,
+                18
+              ],
+              [
+                14,
+                20
+              ]
+            ],
+            "target": 3,
+            "answer": "34",
+            "layout": "column"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MC-B",
+    "title": "Advanced numerical relationships",
+    "concepts": [
+      {
+        "id": "MC-B-1",
+        "title": "Square plus square",
+        "clue": "Compare complete rows",
+        "explanation": "An output can combine squares of the input cells. Squaring amplifies large inputs, so ordinary addition may produce values that are too small.",
+        "method": "Square each input separately, add the squares, and verify each complete row.",
+        "shortcut": "Recognise square values up to 40²; use nearby squares to speed calculations.",
+        "trap": "a²+b² is not (a+b)².",
+        "seconds": 25,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "106",
+        "solution": "1. 2² + 5² = 29\n2. 3² + 6² = 45\n3. 4² + 7² = 65\n4. 5² + 9² = 106 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "106",
+          "solution": "1. 3² + 7² = 58\n2. 4² + 8² = 80\n3. 5² + 9² = 106 (missing value)\n4. 6² + 11² = 157"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "218",
+          "feedback": "1. 4² + 9² = 97\n2. 5² + 10² = 125\n3. 6² + 11² = 157\n4. 7² + 13² = 218 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "2",
+                "5",
+                "29"
+              ],
+              [
+                "3",
+                "6",
+                "45"
+              ],
+              [
+                "4",
+                "7",
+                "65"
+              ],
+              [
+                "5",
+                "9",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "3",
+                "7",
+                "58"
+              ],
+              [
+                "4",
+                "8",
+                "80"
+              ],
+              [
+                "5",
+                "9",
+                "?"
+              ],
+              [
+                "6",
+                "11",
+                "157"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "4",
+                "9",
+                "97"
+              ],
+              [
+                "5",
+                "10",
+                "125"
+              ],
+              [
+                "6",
+                "11",
+                "157"
+              ],
+              [
+                "7",
+                "13",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "ss",
+            "inputs": [
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                9
+              ]
+            ],
+            "target": 3,
+            "answer": "106",
+            "layout": "row"
+          },
+          {
+            "rule": "ss",
+            "inputs": [
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "target": 2,
+            "answer": "106",
+            "layout": "row"
+          },
+          {
+            "rule": "ss",
+            "inputs": [
+              [
+                4,
+                9
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                7,
+                13
+              ]
+            ],
+            "target": 3,
+            "answer": "218",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-B-2",
+        "title": "Difference of squares",
+        "clue": "Compare complete rows",
+        "explanation": "The output is the first square minus the second square. The factorisation (a−b)(a+b) produces the same signed result.",
+        "method": "Test a²−b² on complete rows; use the factored form for the missing output.",
+        "shortcut": "Use the product of sum and difference rather than squaring two large values separately.",
+        "trap": "Keep the input order and sign.",
+        "seconds": 25,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "133",
+        "solution": "1. 8² − 3² = 55\n2. 9² − 4² = 65\n3. 11² − 5² = 96\n4. 13² − 6² = 133 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "95",
+          "solution": "1. 9² − 5² = 56\n2. 10² − 6² = 64\n3. 12² − 7² = 95 (missing value)\n4. 14² − 8² = 132"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "125",
+          "feedback": "1. 10² − 7² = 51\n2. 11² − 8² = 57\n3. 13² − 9² = 88\n4. 15² − 10² = 125 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "8",
+                "3",
+                "55"
+              ],
+              [
+                "9",
+                "4",
+                "65"
+              ],
+              [
+                "11",
+                "5",
+                "96"
+              ],
+              [
+                "13",
+                "6",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "9",
+                "5",
+                "56"
+              ],
+              [
+                "10",
+                "6",
+                "64"
+              ],
+              [
+                "12",
+                "7",
+                "?"
+              ],
+              [
+                "14",
+                "8",
+                "132"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "10",
+                "7",
+                "51"
+              ],
+              [
+                "11",
+                "8",
+                "57"
+              ],
+              [
+                "13",
+                "9",
+                "88"
+              ],
+              [
+                "15",
+                "10",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "ds",
+            "inputs": [
+              [
+                8,
+                3
+              ],
+              [
+                9,
+                4
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                13,
+                6
+              ]
+            ],
+            "target": 3,
+            "answer": "133",
+            "layout": "row"
+          },
+          {
+            "rule": "ds",
+            "inputs": [
+              [
+                9,
+                5
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                12,
+                7
+              ],
+              [
+                14,
+                8
+              ]
+            ],
+            "target": 2,
+            "answer": "95",
+            "layout": "row"
+          },
+          {
+            "rule": "ds",
+            "inputs": [
+              [
+                10,
+                7
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                13,
+                9
+              ],
+              [
+                15,
+                10
+              ]
+            ],
+            "target": 3,
+            "answer": "125",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-B-3",
+        "title": "Product with fixed adjustment",
+        "clue": "Compare complete rows",
+        "explanation": "A multiplication rule can include an additive constant. The output differs from the product by the same residual in each row.",
+        "method": "Calculate a×b and subtract it from the given result; verify that the residual is constant.",
+        "shortcut": "If products are close to outputs, check the residual instead of trying unrelated operations.",
+        "trap": "The correction is applied after multiplying.",
+        "seconds": 25,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "75",
+        "solution": "1. 3 × 5 + 3 = 18\n2. 4 × 8 + 3 = 35\n3. 7 × 6 + 3 = 45\n4. 8 × 9 + 3 = 75 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "67",
+          "solution": "1. 4 × 7 + 3 = 31\n2. 5 × 10 + 3 = 53\n3. 8 × 8 + 3 = 67 (missing value)\n4. 9 × 11 + 3 = 102"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "133",
+          "feedback": "1. 5 × 9 + 3 = 48\n2. 6 × 12 + 3 = 75\n3. 9 × 10 + 3 = 93\n4. 10 × 13 + 3 = 133 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "3",
+                "5",
+                "18"
+              ],
+              [
+                "4",
+                "8",
+                "35"
+              ],
+              [
+                "7",
+                "6",
+                "45"
+              ],
+              [
+                "8",
+                "9",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "4",
+                "7",
+                "31"
+              ],
+              [
+                "5",
+                "10",
+                "53"
+              ],
+              [
+                "8",
+                "8",
+                "?"
+              ],
+              [
+                "9",
+                "11",
+                "102"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "5",
+                "9",
+                "48"
+              ],
+              [
+                "6",
+                "12",
+                "75"
+              ],
+              [
+                "9",
+                "10",
+                "93"
+              ],
+              [
+                "10",
+                "13",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "ma",
+            "inputs": [
+              [
+                3,
+                5
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                8,
+                9
+              ]
+            ],
+            "target": 3,
+            "answer": "75",
+            "layout": "row"
+          },
+          {
+            "rule": "ma",
+            "inputs": [
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "target": 2,
+            "answer": "67",
+            "layout": "row"
+          },
+          {
+            "rule": "ma",
+            "inputs": [
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                13
+              ]
+            ],
+            "target": 3,
+            "answer": "133",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-B-4",
+        "title": "Square of sum",
+        "clue": "Compare complete rows",
+        "explanation": "The inputs are added before squaring. The cross-term 2ab makes this result larger than a²+b² for positive inputs.",
+        "method": "Add the two inputs, square the sum, and compare with all complete rows.",
+        "shortcut": "Take the square root of a given output if a missing input must be recovered.",
+        "trap": "Do not square inputs separately.",
+        "seconds": 25,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "225",
+        "solution": "1. (2 + 4)² = 36\n2. (3 + 7)² = 100\n3. (5 + 6)² = 121\n4. (7 + 8)² = 225 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "196",
+          "solution": "1. (3 + 6)² = 81\n2. (4 + 9)² = 169\n3. (6 + 8)² = 196 (missing value)\n4. (8 + 10)² = 324"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "441",
+          "feedback": "1. (4 + 8)² = 144\n2. (5 + 11)² = 256\n3. (7 + 10)² = 289\n4. (9 + 12)² = 441 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "2",
+                "4",
+                "36"
+              ],
+              [
+                "3",
+                "7",
+                "100"
+              ],
+              [
+                "5",
+                "6",
+                "121"
+              ],
+              [
+                "7",
+                "8",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "3",
+                "6",
+                "81"
+              ],
+              [
+                "4",
+                "9",
+                "169"
+              ],
+              [
+                "6",
+                "8",
+                "?"
+              ],
+              [
+                "8",
+                "10",
+                "324"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "4",
+                "8",
+                "144"
+              ],
+              [
+                "5",
+                "11",
+                "256"
+              ],
+              [
+                "7",
+                "10",
+                "289"
+              ],
+              [
+                "9",
+                "12",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "sq",
+            "inputs": [
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                7,
+                8
+              ]
+            ],
+            "target": 3,
+            "answer": "225",
+            "layout": "row"
+          },
+          {
+            "rule": "sq",
+            "inputs": [
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "target": 2,
+            "answer": "196",
+            "layout": "row"
+          },
+          {
+            "rule": "sq",
+            "inputs": [
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                9,
+                12
+              ]
+            ],
+            "target": 3,
+            "answer": "441",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-B-5",
+        "title": "Sum multiplied by difference",
+        "clue": "Compare complete rows",
+        "explanation": "A related rule combines the sum and signed difference of two values. It equals the difference of their squares, so both methods are valid.",
+        "method": "Compute the sum and the difference of the pair, then multiply them.",
+        "shortcut": "Use either (a+b)(a−b) or a²−b², whichever is faster.",
+        "trap": "These are equivalent methods, not different answer patterns.",
+        "seconds": 25,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "192",
+        "solution": "1. (12 + 8) × (12 − 8) = 80\n2. (15 + 9) × (15 − 9) = 144\n3. (17 + 11) × (17 − 11) = 168\n4. (19 + 13) × (19 − 13) = 192 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "155",
+          "solution": "1. (13 + 10) × (13 − 10) = 69\n2. (16 + 11) × (16 − 11) = 135\n3. (18 + 13) × (18 − 13) = 155 (missing value)\n4. (20 + 15) × (20 − 15) = 175"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "152",
+          "feedback": "1. (14 + 12) × (14 − 12) = 52\n2. (17 + 13) × (17 − 13) = 120\n3. (19 + 15) × (19 − 15) = 136\n4. (21 + 17) × (21 − 17) = 152 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "12",
+                "8",
+                "80"
+              ],
+              [
+                "15",
+                "9",
+                "144"
+              ],
+              [
+                "17",
+                "11",
+                "168"
+              ],
+              [
+                "19",
+                "13",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "13",
+                "10",
+                "69"
+              ],
+              [
+                "16",
+                "11",
+                "135"
+              ],
+              [
+                "18",
+                "13",
+                "?"
+              ],
+              [
+                "20",
+                "15",
+                "175"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "14",
+                "12",
+                "52"
+              ],
+              [
+                "17",
+                "13",
+                "120"
+              ],
+              [
+                "19",
+                "15",
+                "136"
+              ],
+              [
+                "21",
+                "17",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "sd",
+            "inputs": [
+              [
+                12,
+                8
+              ],
+              [
+                15,
+                9
+              ],
+              [
+                17,
+                11
+              ],
+              [
+                19,
+                13
+              ]
+            ],
+            "target": 3,
+            "answer": "192",
+            "layout": "row"
+          },
+          {
+            "rule": "sd",
+            "inputs": [
+              [
+                13,
+                10
+              ],
+              [
+                16,
+                11
+              ],
+              [
+                18,
+                13
+              ],
+              [
+                20,
+                15
+              ]
+            ],
+            "target": 2,
+            "answer": "155",
+            "layout": "row"
+          },
+          {
+            "rule": "sd",
+            "inputs": [
+              [
+                14,
+                12
+              ],
+              [
+                17,
+                13
+              ],
+              [
+                19,
+                15
+              ],
+              [
+                21,
+                17
+              ]
+            ],
+            "target": 3,
+            "answer": "152",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-B-6",
+        "title": "Three-input mixed operations",
+        "clue": "Compare complete rows",
+        "explanation": "Some rows contain three input cells and a result. A common structure is multiply the first two inputs, then add the third.",
+        "method": "Calculate a×b+c for each complete row. Test operation order rather than treating all inputs alike.",
+        "shortcut": "Estimate the product first and compare the residual with the third input.",
+        "trap": "Do not calculate a×(b+c).",
+        "seconds": 25,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "68",
+        "solution": "1. 3 × 4 + 2 = 14\n2. 5 × 6 + 3 = 33\n3. 4 × 8 + 7 = 39\n4. 7 × 9 + 5 = 68 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "60",
+          "solution": "1. 4 × 6 + 5 = 29\n2. 6 × 8 + 6 = 54\n3. 5 × 10 + 10 = 60 (missing value)\n4. 8 × 11 + 8 = 96"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "128",
+          "feedback": "1. 5 × 8 + 8 = 48\n2. 7 × 10 + 9 = 79\n3. 6 × 12 + 13 = 85\n4. 9 × 13 + 11 = 128 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "3",
+                "4",
+                "2",
+                "14"
+              ],
+              [
+                "5",
+                "6",
+                "3",
+                "33"
+              ],
+              [
+                "4",
+                "8",
+                "7",
+                "39"
+              ],
+              [
+                "7",
+                "9",
+                "5",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "4",
+                "6",
+                "5",
+                "29"
+              ],
+              [
+                "6",
+                "8",
+                "6",
+                "54"
+              ],
+              [
+                "5",
+                "10",
+                "10",
+                "?"
+              ],
+              [
+                "8",
+                "11",
+                "8",
+                "96"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "5",
+                "8",
+                "8",
+                "48"
+              ],
+              [
+                "7",
+                "10",
+                "9",
+                "79"
+              ],
+              [
+                "6",
+                "12",
+                "13",
+                "85"
+              ],
+              [
+                "9",
+                "13",
+                "11",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "mix",
+            "inputs": [
+              [
+                3,
+                4,
+                2
+              ],
+              [
+                5,
+                6,
+                3
+              ],
+              [
+                4,
+                8,
+                7
+              ],
+              [
+                7,
+                9,
+                5
+              ]
+            ],
+            "target": 3,
+            "answer": "68",
+            "layout": "row"
+          },
+          {
+            "rule": "mix",
+            "inputs": [
+              [
+                4,
+                6,
+                5
+              ],
+              [
+                6,
+                8,
+                6
+              ],
+              [
+                5,
+                10,
+                10
+              ],
+              [
+                8,
+                11,
+                8
+              ]
+            ],
+            "target": 2,
+            "answer": "60",
+            "layout": "row"
+          },
+          {
+            "rule": "mix",
+            "inputs": [
+              [
+                5,
+                8,
+                8
+              ],
+              [
+                7,
+                10,
+                9
+              ],
+              [
+                6,
+                12,
+                13
+              ],
+              [
+                9,
+                13,
+                11
+              ]
+            ],
+            "target": 3,
+            "answer": "128",
+            "layout": "row"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MC-C",
+    "title": "Letter and alphanumeric matrices",
+    "concepts": [
+      {
+        "id": "MC-C-1",
+        "title": "Constant letter movement",
+        "clue": "Compare complete rows",
+        "explanation": "Convert letters to one-based alphabet positions. Each row can contain two letters whose positions differ by a fixed shift, followed by the next letter at the same shift.",
+        "method": "Find the gap between first and second letters; extend that gap once and convert back.",
+        "shortcut": "Use nearby alphabet anchors rather than reciting the entire alphabet.",
+        "trap": "Do not count the starting letter as a movement.",
+        "seconds": 20,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "P",
+        "solution": "1. 4 + (4 − 1) = 7 → G\n2. 6 + (6 − 2) = 10 → J\n3. 8 + (8 − 5) = 11 → K\n4. 12 + (12 − 8) = 16 → P (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "L",
+          "solution": "1. 5 + (5 − 2) = 8 → H\n2. 7 + (7 − 3) = 11 → K\n3. 9 + (9 − 6) = 12 → L (missing value)\n4. 13 + (13 − 9) = 17 → Q"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "R",
+          "feedback": "1. 6 + (6 − 3) = 9 → I\n2. 8 + (8 − 4) = 12 → L\n3. 10 + (10 − 7) = 13 → M\n4. 14 + (14 − 10) = 18 → R (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "A",
+                "D",
+                "G"
+              ],
+              [
+                "B",
+                "F",
+                "J"
+              ],
+              [
+                "E",
+                "H",
+                "K"
+              ],
+              [
+                "H",
+                "L",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "B",
+                "E",
+                "H"
+              ],
+              [
+                "C",
+                "G",
+                "K"
+              ],
+              [
+                "F",
+                "I",
+                "?"
+              ],
+              [
+                "I",
+                "M",
+                "Q"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "C",
+                "F",
+                "I"
+              ],
+              [
+                "D",
+                "H",
+                "L"
+              ],
+              [
+                "G",
+                "J",
+                "M"
+              ],
+              [
+                "J",
+                "N",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "lp",
+            "inputs": [
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                8,
+                12
+              ]
+            ],
+            "target": 3,
+            "answer": "P",
+            "layout": "row"
+          },
+          {
+            "rule": "lp",
+            "inputs": [
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                9,
+                13
+              ]
+            ],
+            "target": 2,
+            "answer": "L",
+            "layout": "row"
+          },
+          {
+            "rule": "lp",
+            "inputs": [
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                10,
+                14
+              ]
+            ],
+            "target": 3,
+            "answer": "R",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-C-2",
+        "title": "Addition of alphabet positions",
+        "clue": "Compare complete rows",
+        "explanation": "A letter grid may use arithmetic on the positions A=1 through Z=26. The output represents the sum of the two positions.",
+        "method": "Convert both inputs, add their positions, convert the result to a letter.",
+        "shortcut": "Use A=1, E=5, J=10, O=15, T=20 to calculate quickly.",
+        "trap": "Do not wrap beyond Z unless the problem supports a cyclic rule.",
+        "seconds": 20,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "R",
+        "solution": "1. 2 + 5 = 7 → G\n2. 3 + 8 = 11 → K\n3. 4 + 9 = 13 → M\n4. 6 + 12 = 18 → R (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "O",
+          "solution": "1. 3 + 6 = 9 → I\n2. 4 + 9 = 13 → M\n3. 5 + 10 = 15 → O (missing value)\n4. 7 + 13 = 20 → T"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "V",
+          "feedback": "1. 4 + 7 = 11 → K\n2. 5 + 10 = 15 → O\n3. 6 + 11 = 17 → Q\n4. 8 + 14 = 22 → V (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "B",
+                "E",
+                "G"
+              ],
+              [
+                "C",
+                "H",
+                "K"
+              ],
+              [
+                "D",
+                "I",
+                "M"
+              ],
+              [
+                "F",
+                "L",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "C",
+                "F",
+                "I"
+              ],
+              [
+                "D",
+                "I",
+                "M"
+              ],
+              [
+                "E",
+                "J",
+                "?"
+              ],
+              [
+                "G",
+                "M",
+                "T"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "D",
+                "G",
+                "K"
+              ],
+              [
+                "E",
+                "J",
+                "O"
+              ],
+              [
+                "F",
+                "K",
+                "Q"
+              ],
+              [
+                "H",
+                "N",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "la",
+            "inputs": [
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                6,
+                12
+              ]
+            ],
+            "target": 3,
+            "answer": "R",
+            "layout": "row"
+          },
+          {
+            "rule": "la",
+            "inputs": [
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                13
+              ]
+            ],
+            "target": 2,
+            "answer": "O",
+            "layout": "row"
+          },
+          {
+            "rule": "la",
+            "inputs": [
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                8,
+                14
+              ]
+            ],
+            "target": 3,
+            "answer": "V",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-C-3",
+        "title": "Difference of alphabet positions",
+        "clue": "Compare complete rows",
+        "explanation": "The output letter represents the difference between the two input positions. The first position is larger in these examples.",
+        "method": "Convert to numbers, subtract in the same order, and convert back.",
+        "shortcut": "A letter near A often represents a small difference.",
+        "trap": "A result of zero is not a normal alphabet position.",
+        "seconds": 20,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "M",
+        "solution": "1. 12 − 5 = 7 → G\n2. 17 − 6 = 11 → K\n3. 19 − 8 = 11 → K\n4. 22 − 9 = 13 → M (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "K",
+          "solution": "1. 13 − 6 = 7 → G\n2. 18 − 7 = 11 → K\n3. 20 − 9 = 11 → K (missing value)\n4. 23 − 10 = 13 → M"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "M",
+          "feedback": "1. 14 − 7 = 7 → G\n2. 19 − 8 = 11 → K\n3. 21 − 10 = 11 → K\n4. 24 − 11 = 13 → M (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "L",
+                "E",
+                "G"
+              ],
+              [
+                "Q",
+                "F",
+                "K"
+              ],
+              [
+                "S",
+                "H",
+                "K"
+              ],
+              [
+                "V",
+                "I",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "M",
+                "F",
+                "G"
+              ],
+              [
+                "R",
+                "G",
+                "K"
+              ],
+              [
+                "T",
+                "I",
+                "?"
+              ],
+              [
+                "W",
+                "J",
+                "M"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "N",
+                "G",
+                "G"
+              ],
+              [
+                "S",
+                "H",
+                "K"
+              ],
+              [
+                "U",
+                "J",
+                "K"
+              ],
+              [
+                "X",
+                "K",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "ld",
+            "inputs": [
+              [
+                12,
+                5
+              ],
+              [
+                17,
+                6
+              ],
+              [
+                19,
+                8
+              ],
+              [
+                22,
+                9
+              ]
+            ],
+            "target": 3,
+            "answer": "M",
+            "layout": "row"
+          },
+          {
+            "rule": "ld",
+            "inputs": [
+              [
+                13,
+                6
+              ],
+              [
+                18,
+                7
+              ],
+              [
+                20,
+                9
+              ],
+              [
+                23,
+                10
+              ]
+            ],
+            "target": 2,
+            "answer": "K",
+            "layout": "row"
+          },
+          {
+            "rule": "ld",
+            "inputs": [
+              [
+                14,
+                7
+              ],
+              [
+                19,
+                8
+              ],
+              [
+                21,
+                10
+              ],
+              [
+                24,
+                11
+              ]
+            ],
+            "target": 3,
+            "answer": "M",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-C-4",
+        "title": "Opposite-letter mapping",
+        "clue": "Compare complete rows",
+        "explanation": "Letters equally far from opposite alphabet ends have positions summing to 27. Here each input letter is paired with its opposite.",
+        "method": "Convert the input to its position and subtract from 27.",
+        "shortcut": "Memorise A–Z, B–Y, C–X, M–N.",
+        "trap": "Use 27, not 26.",
+        "seconds": 20,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "J",
+        "solution": "1. 27 − 3 = 24 → X\n2. 27 − 8 = 19 → S\n3. 27 − 12 = 15 → O\n4. 27 − 17 = 10 → J (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "N",
+          "solution": "1. 27 − 4 = 23 → W\n2. 27 − 9 = 18 → R\n3. 27 − 13 = 14 → N (missing value)\n4. 27 − 18 = 9 → I"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "H",
+          "feedback": "1. 27 − 5 = 22 → V\n2. 27 − 10 = 17 → Q\n3. 27 − 14 = 13 → M\n4. 27 − 19 = 8 → H (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "C",
+                "X"
+              ],
+              [
+                "H",
+                "S"
+              ],
+              [
+                "L",
+                "O"
+              ],
+              [
+                "Q",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "D",
+                "W"
+              ],
+              [
+                "I",
+                "R"
+              ],
+              [
+                "M",
+                "?"
+              ],
+              [
+                "R",
+                "I"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "E",
+                "V"
+              ],
+              [
+                "J",
+                "Q"
+              ],
+              [
+                "N",
+                "M"
+              ],
+              [
+                "S",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "op",
+            "inputs": [
+              [
+                3
+              ],
+              [
+                8
+              ],
+              [
+                12
+              ],
+              [
+                17
+              ]
+            ],
+            "target": 3,
+            "answer": "J",
+            "layout": "row"
+          },
+          {
+            "rule": "op",
+            "inputs": [
+              [
+                4
+              ],
+              [
+                9
+              ],
+              [
+                13
+              ],
+              [
+                18
+              ]
+            ],
+            "target": 2,
+            "answer": "N",
+            "layout": "row"
+          },
+          {
+            "rule": "op",
+            "inputs": [
+              [
+                5
+              ],
+              [
+                10
+              ],
+              [
+                14
+              ],
+              [
+                19
+              ]
+            ],
+            "target": 3,
+            "answer": "H",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-C-5",
+        "title": "Letter-number association",
+        "clue": "Compare complete rows",
+        "explanation": "Mixed rows can link a letter to a numeric transformation of its position. Here each output is the square of the letter index.",
+        "method": "Convert the letter to its position, square it, and verify the numeric output.",
+        "shortcut": "Compare the numbers with familiar squares before searching for arbitrary codes.",
+        "trap": "Keep letters as letters and numeric outputs as numbers.",
+        "seconds": 20,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "64",
+        "solution": "1. 2² = 4\n2. 4² = 16\n3. 6² = 36\n4. 8² = 64 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "49",
+          "solution": "1. 3² = 9\n2. 5² = 25\n3. 7² = 49 (missing value)\n4. 9² = 81"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "100",
+          "feedback": "1. 4² = 16\n2. 6² = 36\n3. 8² = 64\n4. 10² = 100 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "B",
+                "4"
+              ],
+              [
+                "D",
+                "16"
+              ],
+              [
+                "F",
+                "36"
+              ],
+              [
+                "H",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "C",
+                "9"
+              ],
+              [
+                "E",
+                "25"
+              ],
+              [
+                "G",
+                "?"
+              ],
+              [
+                "I",
+                "81"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "D",
+                "16"
+              ],
+              [
+                "F",
+                "36"
+              ],
+              [
+                "H",
+                "64"
+              ],
+              [
+                "J",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "ln",
+            "inputs": [
+              [
+                2
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ]
+            ],
+            "target": 3,
+            "answer": "64",
+            "layout": "row"
+          },
+          {
+            "rule": "ln",
+            "inputs": [
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                9
+              ]
+            ],
+            "target": 2,
+            "answer": "49",
+            "layout": "row"
+          },
+          {
+            "rule": "ln",
+            "inputs": [
+              [
+                4
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                10
+              ]
+            ],
+            "target": 3,
+            "answer": "100",
+            "layout": "row"
+          }
+        ]
+      },
+      {
+        "id": "MC-C-6",
+        "title": "Cyclic letter shifts",
+        "clue": "Compare complete rows",
+        "explanation": "A letter movement may wrap after Z to A. In these rows the same forward shift is repeated twice; the sequence explicitly uses the cyclic alphabet.",
+        "method": "Convert positions, infer the forward shift modulo 26, and apply it to the last input.",
+        "shortcut": "For an index above 26, subtract 26 until it is in the alphabet.",
+        "trap": "Do not interpret a wrap as a large backward shift.",
+        "seconds": 20,
+        "example": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+        "answer": "G",
+        "solution": "1. wrap(24 + 3) = 1 → A\n2. wrap(26 + 3) = 3 → C\n3. wrap(2 + 4) = 6 → F\n4. wrap(3 + 4) = 7 → G (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "I",
+          "solution": "1. wrap(1 + 3) = 4 → D\n2. wrap(3 + 3) = 6 → F\n3. wrap(5 + 4) = 9 → I (missing value)\n4. wrap(6 + 4) = 10 → J"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the rows. Use the same rule in each complete row.",
+          "answer": "M",
+          "feedback": "1. wrap(4 + 3) = 7 → G\n2. wrap(6 + 3) = 9 → I\n3. wrap(8 + 4) = 12 → L\n4. wrap(9 + 4) = 13 → M (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "row",
+            "cells": [
+              [
+                "U",
+                "X",
+                "A"
+              ],
+              [
+                "W",
+                "Z",
+                "C"
+              ],
+              [
+                "X",
+                "B",
+                "F"
+              ],
+              [
+                "Y",
+                "C",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "row",
+            "cells": [
+              [
+                "X",
+                "A",
+                "D"
+              ],
+              [
+                "Z",
+                "C",
+                "F"
+              ],
+              [
+                "A",
+                "E",
+                "?"
+              ],
+              [
+                "B",
+                "F",
+                "J"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "row",
+            "cells": [
+              [
+                "A",
+                "D",
+                "G"
+              ],
+              [
+                "C",
+                "F",
+                "I"
+              ],
+              [
+                "D",
+                "H",
+                "L"
+              ],
+              [
+                "E",
+                "I",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "cy",
+            "inputs": [
+              [
+                21,
+                24
+              ],
+              [
+                23,
+                26
+              ],
+              [
+                24,
+                2
+              ],
+              [
+                25,
+                3
+              ]
+            ],
+            "target": 3,
+            "answer": "G",
+            "layout": "row"
+          },
+          {
+            "rule": "cy",
+            "inputs": [
+              [
+                24,
+                1
+              ],
+              [
+                26,
+                3
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                6
+              ]
+            ],
+            "target": 2,
+            "answer": "I",
+            "layout": "row"
+          },
+          {
+            "rule": "cy",
+            "inputs": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                9
+              ]
+            ],
+            "target": 3,
+            "answer": "M",
+            "layout": "row"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MC-D",
+    "title": "Figure-based and spatial missing characters",
+    "concepts": [
+      {
+        "id": "MC-D-1",
+        "title": "Triangle: sum of base values",
+        "clue": "Compare matching positions in each triangle",
+        "explanation": "A triangle may place two inputs at its base and their sum at its apex. The geometry is a layout clue, not a mathematical operation by itself.",
+        "method": "Read both base cells and add; verify the apex in the reference triangles.",
+        "shortcut": "Test simple addition first when the apex is only moderately larger.",
+        "trap": "Do not add the apex back into its own calculation.",
+        "seconds": 30,
+        "example": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
+        "answer": "20",
+        "solution": "1. 4 + 8 = 12\n2. 7 + 9 = 16\n3. 12 + 5 = 17\n4. 14 + 6 = 20 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
+          "answer": "20",
+          "solution": "1. 5 + 10 = 15\n2. 8 + 11 = 19\n3. 13 + 7 = 20 (missing value)\n4. 15 + 8 = 23"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
+          "answer": "26",
+          "feedback": "1. 6 + 12 = 18\n2. 9 + 13 = 22\n3. 14 + 9 = 23\n4. 16 + 10 = 26 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "triangle",
+            "cells": [
+              [
+                "4",
+                "8",
+                "12"
+              ],
+              [
+                "7",
+                "9",
+                "16"
+              ],
+              [
+                "12",
+                "5",
+                "17"
+              ],
+              [
+                "14",
+                "6",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "triangle",
+            "cells": [
+              [
+                "5",
+                "10",
+                "15"
+              ],
+              [
+                "8",
+                "11",
+                "19"
+              ],
+              [
+                "13",
+                "7",
+                "?"
+              ],
+              [
+                "15",
+                "8",
+                "23"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "triangle",
+            "cells": [
+              [
+                "6",
+                "12",
+                "18"
+              ],
+              [
+                "9",
+                "13",
+                "22"
+              ],
+              [
+                "14",
+                "9",
+                "23"
+              ],
+              [
+                "16",
+                "10",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                4,
+                8
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                14,
+                6
+              ]
+            ],
+            "target": 3,
+            "answer": "20",
+            "layout": "triangle"
+          },
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                5,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                13,
+                7
+              ],
+              [
+                15,
+                8
+              ]
+            ],
+            "target": 2,
+            "answer": "20",
+            "layout": "triangle"
+          },
+          {
+            "rule": "add",
+            "inputs": [
+              [
+                6,
+                12
+              ],
+              [
+                9,
+                13
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                16,
+                10
+              ]
+            ],
+            "target": 3,
+            "answer": "26",
+            "layout": "triangle"
+          }
+        ]
+      },
+      {
+        "id": "MC-D-2",
+        "title": "Triangle: product of base values",
+        "clue": "Compare matching positions in each triangle",
+        "explanation": "The apex may represent the product of the two base values. Every reference triangle must use the same relationship.",
+        "method": "Multiply left and right base values; compare with the apex.",
+        "shortcut": "When an input is blank, divide the apex by the known base value.",
+        "trap": "Do not use multiplication solely because the diagram is triangular.",
+        "seconds": 30,
+        "example": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
+        "answer": "108",
+        "solution": "1. 4 × 6 = 24\n2. 5 × 9 = 45\n3. 7 × 8 = 56\n4. 9 × 12 = 108 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
+          "answer": "80",
+          "solution": "1. 5 × 8 = 40\n2. 6 × 11 = 66\n3. 8 × 10 = 80 (missing value)\n4. 10 × 14 = 140"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the triangle figures. Use the same rule in each complete figure.",
+          "answer": "176",
+          "feedback": "1. 6 × 10 = 60\n2. 7 × 13 = 91\n3. 9 × 12 = 108\n4. 11 × 16 = 176 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "triangle",
+            "cells": [
+              [
+                "4",
+                "6",
+                "24"
+              ],
+              [
+                "5",
+                "9",
+                "45"
+              ],
+              [
+                "7",
+                "8",
+                "56"
+              ],
+              [
+                "9",
+                "12",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "triangle",
+            "cells": [
+              [
+                "5",
+                "8",
+                "40"
+              ],
+              [
+                "6",
+                "11",
+                "66"
+              ],
+              [
+                "8",
+                "10",
+                "?"
+              ],
+              [
+                "10",
+                "14",
+                "140"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "triangle",
+            "cells": [
+              [
+                "6",
+                "10",
+                "60"
+              ],
+              [
+                "7",
+                "13",
+                "91"
+              ],
+              [
+                "9",
+                "12",
+                "108"
+              ],
+              [
+                "11",
+                "16",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "mul",
+            "inputs": [
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                12
+              ]
+            ],
+            "target": 3,
+            "answer": "108",
+            "layout": "triangle"
+          },
+          {
+            "rule": "mul",
+            "inputs": [
+              [
+                5,
+                8
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                10,
+                14
+              ]
+            ],
+            "target": 2,
+            "answer": "80",
+            "layout": "triangle"
+          },
+          {
+            "rule": "mul",
+            "inputs": [
+              [
+                6,
+                10
+              ],
+              [
+                7,
+                13
+              ],
+              [
+                9,
+                12
+              ],
+              [
+                11,
+                16
+              ]
+            ],
+            "target": 3,
+            "answer": "176",
+            "layout": "triangle"
+          }
+        ]
+      },
+      {
+        "id": "MC-D-3",
+        "title": "Circle: total of three outer values",
+        "clue": "Compare matching positions in each circle",
+        "explanation": "A circle can have three outer values contributing to one centre. Their sum is unchanged by the order of addition.",
+        "method": "Add all three outer positions, then compare with the centre.",
+        "shortcut": "Combine easy pairs first, such as 7+13=20.",
+        "trap": "Include all three outer values, but exclude the centre.",
+        "seconds": 30,
+        "example": "Find the missing character (?) in the circle figures. Use the same rule in each complete figure.",
+        "answer": "40",
+        "solution": "1. 4 + 7 + 9 = 20\n2. 6 + 11 + 8 = 25\n3. 5 + 13 + 12 = 30\n4. 9 + 14 + 17 = 40 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the circle figures. Use the same rule in each complete figure.",
+          "answer": "36",
+          "solution": "1. 5 + 9 + 12 = 26\n2. 7 + 13 + 11 = 31\n3. 6 + 15 + 15 = 36 (missing value)\n4. 10 + 16 + 20 = 46"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the circle figures. Use the same rule in each complete figure.",
+          "answer": "52",
+          "feedback": "1. 6 + 11 + 15 = 32\n2. 8 + 15 + 14 = 37\n3. 7 + 17 + 18 = 42\n4. 11 + 18 + 23 = 52 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "circle",
+            "cells": [
+              [
+                "4",
+                "7",
+                "9",
+                "20"
+              ],
+              [
+                "6",
+                "11",
+                "8",
+                "25"
+              ],
+              [
+                "5",
+                "13",
+                "12",
+                "30"
+              ],
+              [
+                "9",
+                "14",
+                "17",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "circle",
+            "cells": [
+              [
+                "5",
+                "9",
+                "12",
+                "26"
+              ],
+              [
+                "7",
+                "13",
+                "11",
+                "31"
+              ],
+              [
+                "6",
+                "15",
+                "15",
+                "?"
+              ],
+              [
+                "10",
+                "16",
+                "20",
+                "46"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "circle",
+            "cells": [
+              [
+                "6",
+                "11",
+                "15",
+                "32"
+              ],
+              [
+                "8",
+                "15",
+                "14",
+                "37"
+              ],
+              [
+                "7",
+                "17",
+                "18",
+                "42"
+              ],
+              [
+                "11",
+                "18",
+                "23",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "sum3",
+            "inputs": [
+              [
+                4,
+                7,
+                9
+              ],
+              [
+                6,
+                11,
+                8
+              ],
+              [
+                5,
+                13,
+                12
+              ],
+              [
+                9,
+                14,
+                17
+              ]
+            ],
+            "target": 3,
+            "answer": "40",
+            "layout": "circle"
+          },
+          {
+            "rule": "sum3",
+            "inputs": [
+              [
+                5,
+                9,
+                12
+              ],
+              [
+                7,
+                13,
+                11
+              ],
+              [
+                6,
+                15,
+                15
+              ],
+              [
+                10,
+                16,
+                20
+              ]
+            ],
+            "target": 2,
+            "answer": "36",
+            "layout": "circle"
+          },
+          {
+            "rule": "sum3",
+            "inputs": [
+              [
+                6,
+                11,
+                15
+              ],
+              [
+                8,
+                15,
+                14
+              ],
+              [
+                7,
+                17,
+                18
+              ],
+              [
+                11,
+                18,
+                23
+              ]
+            ],
+            "target": 3,
+            "answer": "52",
+            "layout": "circle"
+          }
+        ]
+      },
+      {
+        "id": "MC-D-4",
+        "title": "Circle: product minus third value",
+        "clue": "Compare matching positions in each circle",
+        "explanation": "A centre can use a directed relationship between its outer positions: multiply top and left values, then subtract the right value.",
+        "method": "Read top, left and right in the same order; calculate top×left−right.",
+        "shortcut": "Check whether the residual from the product equals the right value.",
+        "trap": "Do not swap the subtraction input with a multiplication input.",
+        "seconds": 30,
+        "example": "Find the missing character (?) in the circle figures. Use the same rule in each complete figure.",
+        "answer": "37",
+        "solution": "1. 5 × 6 − 4 = 26\n2. 7 × 4 − 3 = 25\n3. 8 × 6 − 7 = 41\n4. 9 × 5 − 8 = 37 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the circle figures. Use the same rule in each complete figure.",
+          "answer": "62",
+          "solution": "1. 6 × 8 − 7 = 41\n2. 8 × 6 − 6 = 42\n3. 9 × 8 − 10 = 62 (missing value)\n4. 10 × 7 − 11 = 59"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the circle figures. Use the same rule in each complete figure.",
+          "answer": "85",
+          "feedback": "1. 7 × 10 − 10 = 60\n2. 9 × 8 − 9 = 63\n3. 10 × 10 − 13 = 87\n4. 11 × 9 − 14 = 85 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "circle",
+            "cells": [
+              [
+                "5",
+                "6",
+                "4",
+                "26"
+              ],
+              [
+                "7",
+                "4",
+                "3",
+                "25"
+              ],
+              [
+                "8",
+                "6",
+                "7",
+                "41"
+              ],
+              [
+                "9",
+                "5",
+                "8",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "circle",
+            "cells": [
+              [
+                "6",
+                "8",
+                "7",
+                "41"
+              ],
+              [
+                "8",
+                "6",
+                "6",
+                "42"
+              ],
+              [
+                "9",
+                "8",
+                "10",
+                "?"
+              ],
+              [
+                "10",
+                "7",
+                "11",
+                "59"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "circle",
+            "cells": [
+              [
+                "7",
+                "10",
+                "10",
+                "60"
+              ],
+              [
+                "9",
+                "8",
+                "9",
+                "63"
+              ],
+              [
+                "10",
+                "10",
+                "13",
+                "87"
+              ],
+              [
+                "11",
+                "9",
+                "14",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "mms",
+            "inputs": [
+              [
+                5,
+                6,
+                4
+              ],
+              [
+                7,
+                4,
+                3
+              ],
+              [
+                8,
+                6,
+                7
+              ],
+              [
+                9,
+                5,
+                8
+              ]
+            ],
+            "target": 3,
+            "answer": "37",
+            "layout": "circle"
+          },
+          {
+            "rule": "mms",
+            "inputs": [
+              [
+                6,
+                8,
+                7
+              ],
+              [
+                8,
+                6,
+                6
+              ],
+              [
+                9,
+                8,
+                10
+              ],
+              [
+                10,
+                7,
+                11
+              ]
+            ],
+            "target": 2,
+            "answer": "62",
+            "layout": "circle"
+          },
+          {
+            "rule": "mms",
+            "inputs": [
+              [
+                7,
+                10,
+                10
+              ],
+              [
+                9,
+                8,
+                9
+              ],
+              [
+                10,
+                10,
+                13
+              ],
+              [
+                11,
+                9,
+                14
+              ]
+            ],
+            "target": 3,
+            "answer": "85",
+            "layout": "circle"
+          }
+        ]
+      },
+      {
+        "id": "MC-D-5",
+        "title": "Square: opposite-pair totals",
+        "clue": "Compare matching positions in each square",
+        "explanation": "A square can encode balance: top-left plus bottom-right equals top-right plus bottom-left. The fourth value is determined by the other three.",
+        "method": "Compare the two diagonal totals; solve for the missing corner by subtraction.",
+        "shortcut": "Use bottom-right=top-right+bottom-left−top-left.",
+        "trap": "Opposite corners, not adjacent corners, are paired.",
+        "seconds": 30,
+        "example": "Find the missing character (?) in the square figures. Use the same rule in each complete figure.",
+        "answer": "20",
+        "solution": "1. 8 + 6 − 3 = 11\n2. 12 + 9 − 5 = 16\n3. 14 + 10 − 7 = 17\n4. 16 + 13 − 9 = 20 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the square figures. Use the same rule in each complete figure.",
+          "answer": "21",
+          "solution": "1. 10 + 9 − 4 = 15\n2. 14 + 12 − 6 = 20\n3. 16 + 13 − 8 = 21 (missing value)\n4. 18 + 16 − 10 = 24"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the square figures. Use the same rule in each complete figure.",
+          "answer": "28",
+          "feedback": "1. 12 + 12 − 5 = 19\n2. 16 + 15 − 7 = 24\n3. 18 + 16 − 9 = 25\n4. 20 + 19 − 11 = 28 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "square",
+            "cells": [
+              [
+                "3",
+                "8",
+                "6",
+                "11"
+              ],
+              [
+                "5",
+                "12",
+                "9",
+                "16"
+              ],
+              [
+                "7",
+                "14",
+                "10",
+                "17"
+              ],
+              [
+                "9",
+                "16",
+                "13",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "square",
+            "cells": [
+              [
+                "4",
+                "10",
+                "9",
+                "15"
+              ],
+              [
+                "6",
+                "14",
+                "12",
+                "20"
+              ],
+              [
+                "8",
+                "16",
+                "13",
+                "?"
+              ],
+              [
+                "10",
+                "18",
+                "16",
+                "24"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "square",
+            "cells": [
+              [
+                "5",
+                "12",
+                "12",
+                "19"
+              ],
+              [
+                "7",
+                "16",
+                "15",
+                "24"
+              ],
+              [
+                "9",
+                "18",
+                "16",
+                "25"
+              ],
+              [
+                "11",
+                "20",
+                "19",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "bal",
+            "inputs": [
+              [
+                3,
+                8,
+                6
+              ],
+              [
+                5,
+                12,
+                9
+              ],
+              [
+                7,
+                14,
+                10
+              ],
+              [
+                9,
+                16,
+                13
+              ]
+            ],
+            "target": 3,
+            "answer": "20",
+            "layout": "square"
+          },
+          {
+            "rule": "bal",
+            "inputs": [
+              [
+                4,
+                10,
+                9
+              ],
+              [
+                6,
+                14,
+                12
+              ],
+              [
+                8,
+                16,
+                13
+              ],
+              [
+                10,
+                18,
+                16
+              ]
+            ],
+            "target": 2,
+            "answer": "21",
+            "layout": "square"
+          },
+          {
+            "rule": "bal",
+            "inputs": [
+              [
+                5,
+                12,
+                12
+              ],
+              [
+                7,
+                16,
+                15
+              ],
+              [
+                9,
+                18,
+                16
+              ],
+              [
+                11,
+                20,
+                19
+              ]
+            ],
+            "target": 3,
+            "answer": "28",
+            "layout": "square"
+          }
+        ]
+      },
+      {
+        "id": "MC-D-6",
+        "title": "Cross: opposite arms and centre",
+        "clue": "Compare matching positions in each cross",
+        "explanation": "A cross may link opposite arms to a centre. Here the sum of the vertical arms minus the sum of the horizontal arms gives the centre.",
+        "method": "Calculate top+bottom−left−right in each reference cross, preserving the arm order.",
+        "shortcut": "Add the vertical pair and horizontal pair independently before subtracting.",
+        "trap": "Do not use adjacent arms or ignore negative results.",
+        "seconds": 30,
+        "example": "Find the missing character (?) in the cross figures. Use the same rule in each complete figure.",
+        "answer": "22",
+        "solution": "1. (12 + 15) − (5 + 7) = 15\n2. (14 + 18) − (6 + 9) = 17\n3. (20 + 16) − (8 + 11) = 17\n4. (22 + 19) − (7 + 12) = 22 (missing value)",
+        "variant": {
+          "question": "Find the missing character (?) in the cross figures. Use the same rule in each complete figure.",
+          "answer": "13",
+          "solution": "1. (13 + 17) − (8 + 11) = 11\n2. (15 + 20) − (9 + 13) = 13\n3. (21 + 18) − (11 + 15) = 13 (missing value)\n4. (23 + 21) − (10 + 16) = 18"
+        },
+        "check": {
+          "question": "Find the missing character (?) in the cross figures. Use the same rule in each complete figure.",
+          "answer": "14",
+          "feedback": "1. (14 + 19) − (11 + 15) = 7\n2. (16 + 22) − (12 + 17) = 9\n3. (22 + 20) − (14 + 19) = 9\n4. (24 + 23) − (13 + 20) = 14 (missing value)"
+        },
+        "diagrams": {
+          "example": {
+            "layout": "cross",
+            "cells": [
+              [
+                "12",
+                "15",
+                "5",
+                "7",
+                "15"
+              ],
+              [
+                "14",
+                "18",
+                "6",
+                "9",
+                "17"
+              ],
+              [
+                "20",
+                "16",
+                "8",
+                "11",
+                "17"
+              ],
+              [
+                "22",
+                "19",
+                "7",
+                "12",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "cross",
+            "cells": [
+              [
+                "13",
+                "17",
+                "8",
+                "11",
+                "11"
+              ],
+              [
+                "15",
+                "20",
+                "9",
+                "13",
+                "13"
+              ],
+              [
+                "21",
+                "18",
+                "11",
+                "15",
+                "?"
+              ],
+              [
+                "23",
+                "21",
+                "10",
+                "16",
+                "18"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "cross",
+            "cells": [
+              [
+                "14",
+                "19",
+                "11",
+                "15",
+                "7"
+              ],
+              [
+                "16",
+                "22",
+                "12",
+                "17",
+                "9"
+              ],
+              [
+                "22",
+                "20",
+                "14",
+                "19",
+                "9"
+              ],
+              [
+                "24",
+                "23",
+                "13",
+                "20",
+                "?"
+              ]
+            ]
+          }
+        },
+        "verification": [
+          {
+            "rule": "cross",
+            "inputs": [
+              [
+                12,
+                15,
+                5,
+                7
+              ],
+              [
+                14,
+                18,
+                6,
+                9
+              ],
+              [
+                20,
+                16,
+                8,
+                11
+              ],
+              [
+                22,
+                19,
+                7,
+                12
+              ]
+            ],
+            "target": 3,
+            "answer": "22",
+            "layout": "cross"
+          },
+          {
+            "rule": "cross",
+            "inputs": [
+              [
+                13,
+                17,
+                8,
+                11
+              ],
+              [
+                15,
+                20,
+                9,
+                13
+              ],
+              [
+                21,
+                18,
+                11,
+                15
+              ],
+              [
+                23,
+                21,
+                10,
+                16
+              ]
+            ],
+            "target": 2,
+            "answer": "13",
+            "layout": "cross"
+          },
+          {
+            "rule": "cross",
+            "inputs": [
+              [
+                14,
+                19,
+                11,
+                15
+              ],
+              [
+                16,
+                22,
+                12,
+                17
+              ],
+              [
+                22,
+                20,
+                14,
+                19
+              ],
+              [
+                24,
+                23,
+                13,
+                20
+              ]
+            ],
+            "target": 3,
+            "answer": "14",
+            "layout": "cross"
+          }
+        ]
+      }
+    ]
+  }
+]
