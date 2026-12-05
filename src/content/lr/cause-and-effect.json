@@ -1,0 +1,176 @@
+[
+  {
+    "id": "LR20-1",
+    "title": "Causal reasoning",
+    "concepts": [
+      {
+        "id": "LR20-1-1",
+        "title": "Cause before effect",
+        "clue": "Cause before effect",
+        "explanation": "A cause must precede or be part of the mechanism producing an effect. Earlier occurrence alone is not enough to establish causation.",
+        "method": "Check temporal order, mechanism and alternative explanations.",
+        "shortcut": "A later event cannot normally cause an earlier completed event.",
+        "trap": "Do not infer cause solely from sequence.",
+        "seconds": 35,
+        "example": "A switch was turned off and, in a working circuit, its connected lamp went dark. Which is cause?",
+        "answer": "Switch turned off",
+        "solution": "Stated mechanism links switching to light.",
+        "variant": {
+          "question": "A report was submitted Monday; a meeting happened Tuesday. Can Tuesday meeting cause Monday submission?",
+          "answer": "No",
+          "solution": "Temporal order precludes ordinary causation."
+        },
+        "advanced": {
+          "question": "Water froze because its temperature fell below freezing under stated conditions. Cause?",
+          "answer": "Temperature fell",
+          "solution": "Temperature change produces freezing."
+        },
+        "check": {
+          "question": "A fuse blew; current ceased in its circuit. Which is effect?",
+          "answer": "Current ceased",
+          "feedback": "Fuse interrupts circuit."
+        }
+      },
+      {
+        "id": "LR20-1-2",
+        "title": "Correlation versus causation",
+        "clue": "Correlation versus causation",
+        "explanation": "Two observations may move together without either causing the other. Association alone cannot establish a directional causal mechanism.",
+        "method": "Ask whether the data establish intervention, mechanism or control of alternatives.",
+        "shortcut": "A third factor may explain both.",
+        "trap": "Do not equate simultaneous changes with causation.",
+        "seconds": 35,
+        "example": "Ice cream sales and swimming both rise in summer. Does this alone establish ice cream causes swimming?",
+        "answer": "No",
+        "solution": "Shared seasonal factor can explain both.",
+        "variant": {
+          "question": "Two variables are correlated. Must one cause the other?",
+          "answer": "No",
+          "solution": "Correlation permits confounding or coincidence."
+        },
+        "advanced": {
+          "question": "Sales and advertising rose together. Is causation established by those facts alone?",
+          "answer": "No",
+          "solution": "Other changes may explain the association."
+        },
+        "check": {
+          "question": "Two measurements rise on the same day. Does timing alone prove cause?",
+          "answer": "No",
+          "feedback": "No mechanism or controlled evidence."
+        }
+      },
+      {
+        "id": "LR20-1-3",
+        "title": "Common cause",
+        "clue": "Common cause",
+        "explanation": "A third event can generate two effects that appear linked. Draw arrows from the common factor to each outcome.",
+        "method": "Look for a stated factor affecting both observations.",
+        "shortcut": "A←C→B is not A→B.",
+        "trap": "Do not force one effect to cause the other.",
+        "seconds": 35,
+        "example": "Heavy rain caused wet roads and increased umbrella use. Relationship?",
+        "answer": "Common cause",
+        "solution": "Rain produces both outcomes.",
+        "variant": {
+          "question": "A power cut stops a lamp and fan on the same circuit. Common cause?",
+          "answer": "Power cut",
+          "solution": "Both depend on supply."
+        },
+        "advanced": {
+          "question": "A schedule change causes two meetings to move. Are the moved meetings necessarily causes of each other?",
+          "answer": "No",
+          "solution": "Same schedule change causes both."
+        },
+        "check": {
+          "question": "A server outage stops login and file access. Common cause?",
+          "answer": "Server outage",
+          "feedback": "One shared failure."
+        }
+      },
+      {
+        "id": "LR20-1-4",
+        "title": "Independent events and insufficient information",
+        "clue": "Independent events and insufficient information",
+        "explanation": "Two statements may describe independent events, or the information may not determine whether they are linked. Distinguish established independence from absence of evidence.",
+        "method": "Check whether a common mechanism is stated; if none, avoid asserting a causal relation.",
+        "shortcut": "No demonstrated link is weaker than proven independence.",
+        "trap": "Do not assume unrelated events are statistically independent without evidence.",
+        "seconds": 35,
+        "example": "A book was returned and a distant shop opened. No link is supplied. Is causation established?",
+        "answer": "No",
+        "solution": "No mechanism or connection stated.",
+        "variant": {
+          "question": "Two independent random coin tosses yield heads. Does first result cause second?",
+          "answer": "No",
+          "solution": "Independence is stated."
+        },
+        "advanced": {
+          "question": "A laptop restarted and rain began. Is a causal link established?",
+          "answer": "No",
+          "solution": "Coincidence alone insufficient."
+        },
+        "check": {
+          "question": "Two separate processes are stated independent. Can one output be inferred as cause of other?",
+          "answer": "No",
+          "feedback": "Independence premise rules out that inference."
+        }
+      },
+      {
+        "id": "LR20-1-5",
+        "title": "Reverse causality and chain effects",
+        "clue": "Reverse causality and chain effects",
+        "explanation": "A causal chain can transmit effects through intermediate events. A→B→C makes A an indirect cause of C, not vice versa.",
+        "method": "Map arrows using stated mechanisms; distinguish direct and indirect links.",
+        "shortcut": "Follow directed paths.",
+        "trap": "Do not reverse a chain because two endpoints correlate.",
+        "seconds": 35,
+        "example": "A valve opens, water flows, tank fills. What is immediate cause of filling?",
+        "answer": "Water flows",
+        "solution": "Direct predecessor in chain.",
+        "variant": {
+          "question": "A switch activates a motor, motor moves a belt. Is switch an indirect cause of belt motion?",
+          "answer": "Yes",
+          "solution": "Path through motor."
+        },
+        "advanced": {
+          "question": "A blockage stops flow, causing a tank to empty under stated drain conditions. Is empty tank the initiating cause?",
+          "answer": "No",
+          "solution": "Blockage initiates chain."
+        },
+        "check": {
+          "question": "A causes B, B causes C. Is A an indirect cause of C under this chain?",
+          "answer": "Yes",
+          "feedback": "Directed causal path."
+        }
+      },
+      {
+        "id": "LR20-1-6",
+        "title": "Alternative explanations and intervention",
+        "clue": "Alternative explanations and intervention",
+        "explanation": "A controlled comparison can support causation when other relevant conditions are held fixed. Before-after observations alone may not isolate the intervention.",
+        "method": "Compare treatment and control; inspect possible confounders.",
+        "shortcut": "Random assignment can reduce systematic differences.",
+        "trap": "Do not infer universal certainty from one limited experiment.",
+        "seconds": 35,
+        "example": "Two identical circuits differ only in whether switch is open. Only open-switch circuit has no current. Does this support switch position as cause?",
+        "answer": "Yes",
+        "solution": "Relevant condition is isolated.",
+        "variant": {
+          "question": "Scores rise after a policy, but teaching also changes. Is policy effect isolated?",
+          "answer": "No",
+          "solution": "Teaching change is a competing explanation."
+        },
+        "advanced": {
+          "question": "A randomised controlled test finds a difference between groups. Does it generally support causal inference more than uncontrolled correlation?",
+          "answer": "Yes",
+          "solution": "Assignment helps control confounders."
+        },
+        "check": {
+          "question": "A process changes along with several other factors. Is before-after difference alone conclusive?",
+          "answer": "No",
+          "feedback": "Other factors may contribute."
+        }
+      }
+    ]
+  }
+]
