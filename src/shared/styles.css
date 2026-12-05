@@ -73,3 +73,20 @@ kbd{font:400 10px 'IBM Plex Mono',monospace;border:1px solid var(--border);borde
 .lesson-course{display:grid;gap:16px;min-width:0}.lesson-course .panel{padding:20px 24px}.lesson-course p{font-size:15px;line-height:1.75;max-width:90ch}.lesson-section-heading{display:flex;gap:9px;align-items:center;color:var(--primary);font-size:13px;font-weight:600;margin-bottom:12px}.concept-clue{display:flex;gap:12px;align-items:flex-start;background:var(--selected);padding:12px 14px;border-radius:8px;color:var(--text)}.concept-clue svg{color:var(--primary);flex:none;margin-top:3px}.concept-clue p{margin:4px 0 0}.solution-reveal{border-top:1px solid var(--border);margin-top:14px;padding-top:14px}.check-form{display:flex;align-items:center;gap:10px;margin:14px 0}.check-form input{max-width:300px}.check-form button{flex:none}.lesson-course .example{margin:14px 0}.lesson-course textarea{max-width:90ch}.lesson-main{min-width:0}.lesson-course .panel label{margin-top:15px}
 
 .alphabet-strip{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px;margin:14px 0}.alphabet-strip>div{display:grid;gap:4px;place-items:center;background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:8px 2px}.alphabet-strip strong{font:500 16px 'IBM Plex Mono',monospace;color:var(--primary)}@media(max-width:1100px){.alphabet-strip{grid-template-columns:repeat(7,minmax(0,1fr))}}
+
+/* Compact desktop density: shared typography and spacing; keep readable line height. */
+:root{font-size:13px;--type-body:13px;--type-caption:11px;--type-title:24px;--type-section:17px;--type-example:16px}
+h1{font-size:var(--type-title)}h2{font-size:var(--type-section)}h3{font-size:14px}
+p{line-height:1.6;margin:6px 0 10px}small,.field-label{font-size:var(--type-caption)}
+button{font-size:12px;padding:8px 12px;min-height:32px}
+input,select,textarea{font-size:12px;padding:8px 10px}
+label{font-size:12px;margin-bottom:10px;gap:5px}
+.sidebar{padding:14px 10px}.brand{margin-bottom:24px}.brand strong{font-size:18px}.brand-mark{width:36px;height:36px}
+.nav-list{gap:3px}.nav{font-size:12px;min-height:36px;padding:8px 10px}.mission strong{font-size:20px}
+.app{grid-template-rows:52px minmax(0,1fr)}.topbar{padding:0 14px;gap:10px}.icon-btn{padding:6px;min-width:32px}
+.page{padding:20px;gap:12px}.panel{padding:16px;border-radius:10px}.metrics,.two-columns{gap:10px}.metric{font-size:23px}
+.chapter-nav{padding:12px}.field{margin-bottom:10px;gap:5px}.select-trigger{min-height:34px;padding:7px 9px}.group-title,.concept-link{font-size:11.5px;min-height:30px;padding:6px}.search{margin-bottom:8px}
+.lesson-main{padding:18px;gap:10px}.lesson-course{gap:10px}.lesson-course .panel{padding:14px 18px}.lesson-course p{font-size:var(--type-body);line-height:1.65;max-width:100ch}.lesson-section-heading{font-size:11.5px;gap:7px;margin-bottom:8px}.lesson-section-heading svg{width:15px;height:15px}.concept-clue{padding:9px 11px;gap:8px}.lesson-course .example,.example{font-size:var(--type-example);line-height:1.6;margin:8px 0}.lesson-course .panel label{margin-top:10px}.solution-reveal{margin-top:10px;padding-top:10px}.check-form{margin:9px 0}.lesson-actions{bottom:-18px;padding:10px 0}
+.dialog-title{font-size:18px}.dialog-description{font-size:13px}.dialog-content{padding:20px}.command-search input{font-size:13px}.select-item,.menu-item,[cmdk-item]{font-size:12px;padding:7px 9px}.radio-option{min-height:38px}.options{gap:7px;margin:12px 0}.alphabet-strip{margin:10px 0}.alphabet-strip>div{padding:5px 2px}.alphabet-strip strong{font-size:14px}
+@media(max-width:850px){.nav{font-size:0}.page,.lesson-main{padding:12px}.lesson-actions{bottom:-12px}}
+@media print{.lesson-course p{font-size:11pt}.lesson-course .panel{padding:5px 0}.lesson-actions{display:none}}
