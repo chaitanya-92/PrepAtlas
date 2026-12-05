@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "CD-A",
+    "title": "Letter Coding",
+    "concepts": [
+      {
+        "id": "CD-A-1",
+        "title": "Fixed forward shift",
+        "clue": "Shift +3",
+        "explanation": "Every letter advances by a constant alphabet offset. Wrap after Z when needed.",
+        "method": "Compare corresponding original and coded positions; apply the same offset.",
+        "shortcut": "Compare corresponding original and coded positions; apply the same offset. Count movement, not the starting letter.",
+        "trap": "Count movement, not the starting letter.",
+        "seconds": 20,
+        "example": "PLAN → SODQ; MATH → PDWK. Code BIRD using the same rule. Focus: Shift +3.",
+        "answer": "ELUG",
+        "solution": "1. Rule: Shift +3.\n2. B(2) +3 → E; I(9) +3 → L; R(18) +3 → U; D(4) +3 → G\n3. Answer: ELUG.",
+        "variant": {
+          "question": "COLD → FROG; FISH → ILVK. Code DESK using the same rule.",
+          "answer": "GHVN",
+          "solution": "1. Rule: Shift +3.\n2. D(4) +3 → G; E(5) +3 → H; S(19) +3 → V; K(11) +3 → N\n3. Answer: GHVN."
+        },
+        "advanced": {
+          "question": "RING → ULQJ; LAMP → ODPS. Code WOLF using the same rule.",
+          "answer": "ZROI",
+          "solution": "1. Rule: Shift +3.\n2. W(23) +3 → Z; O(15) +3 → R; L(12) +3 → O; F(6) +3 → I\n3. Answer: ZROI."
+        },
+        "check": {
+          "question": "MINT → PLQW; GATE → JDWH. Code FROG using the same rule.",
+          "answer": "IURJ",
+          "feedback": "1. Rule: Shift +3.\n2. F(6) +3 → I; R(18) +3 → U; O(15) +3 → R; G(7) +3 → J\n3. Answer: IURJ.",
+          "options": [
+            "ELUG",
+            "FROG",
+            "IURJ",
+            "SODQ",
+            "PDWK"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Shift +3",
+          "records": [
+            {
+              "refs": [
+                [
+                  "PLAN",
+                  "SODQ"
+                ],
+                [
+                  "MATH",
+                  "PDWK"
+                ]
+              ],
+              "target": "BIRD",
+              "answer": "ELUG"
+            },
+            {
+              "refs": [
+                [
+                  "COLD",
+                  "FROG"
+                ],
+                [
+                  "FISH",
+                  "ILVK"
+                ]
+              ],
+              "target": "DESK",
+              "answer": "GHVN"
+            },
+            {
+              "refs": [
+                [
+                  "RING",
+                  "ULQJ"
+                ],
+                [
+                  "LAMP",
+                  "ODPS"
+                ]
+              ],
+              "target": "WOLF",
+              "answer": "ZROI"
+            },
+            {
+              "refs": [
+                [
+                  "MINT",
+                  "PLQW"
+                ],
+                [
+                  "GATE",
+                  "JDWH"
+                ]
+              ],
+              "target": "FROG",
+              "answer": "IURJ"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-2",
+        "title": "Fixed backward shift",
+        "clue": "Shift −2",
+        "explanation": "A negative offset moves each letter backward, with cyclic wrap before A.",
+        "method": "Find the signed difference for each reference letter.",
+        "shortcut": "Find the signed difference for each reference letter. Do not reverse the word.",
+        "trap": "Do not reverse the word.",
+        "seconds": 20,
+        "example": "BIRD → ZGPB; COLD → AMJB. Code FISH using the same rule. Focus: Shift −2.",
+        "answer": "DGQF",
+        "solution": "1. Rule: Shift −2.\n2. F−2→D; I−2→G; S−2→Q; H−2→F\n3. Answer: DGQF.",
+        "variant": {
+          "question": "DESK → BCQI; RING → PGLE. Code LAMP using the same rule.",
+          "answer": "JYKN",
+          "solution": "1. Rule: Shift −2.\n2. L−2→J; A−2→Y; M−2→K; P−2→N\n3. Answer: JYKN."
+        },
+        "advanced": {
+          "question": "WOLF → UMJD; MINT → KGLR. Code GATE using the same rule.",
+          "answer": "EYRC",
+          "solution": "1. Rule: Shift −2.\n2. G−2→E; A−2→Y; T−2→R; E−2→C\n3. Answer: EYRC."
+        },
+        "check": {
+          "question": "FROG → DPME; POND → NMLB. Code LEAF using the same rule.",
+          "answer": "JCYD",
+          "feedback": "1. Rule: Shift −2.\n2. L−2→J; E−2→C; A−2→Y; F−2→D\n3. Answer: JCYD.",
+          "options": [
+            "AMJB",
+            "JCYD",
+            "NJYL",
+            "KYRF",
+            "ZGPB"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Shift −2",
+          "records": [
+            {
+              "refs": [
+                [
+                  "BIRD",
+                  "ZGPB"
+                ],
+                [
+                  "COLD",
+                  "AMJB"
+                ]
+              ],
+              "target": "FISH",
+              "answer": "DGQF"
+            },
+            {
+              "refs": [
+                [
+                  "DESK",
+                  "BCQI"
+                ],
+                [
+                  "RING",
+                  "PGLE"
+                ]
+              ],
+              "target": "LAMP",
+              "answer": "JYKN"
+            },
+            {
+              "refs": [
+                [
+                  "WOLF",
+                  "UMJD"
+                ],
+                [
+                  "MINT",
+                  "KGLR"
+                ]
+              ],
+              "target": "GATE",
+              "answer": "EYRC"
+            },
+            {
+              "refs": [
+                [
+                  "FROG",
+                  "DPME"
+                ],
+                [
+                  "POND",
+                  "NMLB"
+                ]
+              ],
+              "target": "LEAF",
+              "answer": "JCYD"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-3",
+        "title": "Increasing positional shifts",
+        "clue": "Apply +1,+2,+3,+4",
+        "explanation": "The offset can increase with the position within a word, rather than remain constant.",
+        "method": "Record each column's shift, then apply to the target.",
+        "shortcut": "Record each column's shift, then apply to the target. Reset shifts for each new word.",
+        "trap": "Reset shifts for each new word.",
+        "seconds": 20,
+        "example": "FISH → GKVL; DESK → EGVO. Code RING using the same rule. Focus: Apply +1,+2,+3,+4.",
+        "answer": "SKQK",
+        "solution": "1. Rule: Apply +1,+2,+3,+4.\n2. R+1→S; I+2→K; N+3→Q; G+4→K\n3. Answer: SKQK.",
+        "variant": {
+          "question": "LAMP → MCPT; WOLF → XQOJ. Code MINT using the same rule.",
+          "answer": "NKQX",
+          "solution": "1. Rule: Apply +1,+2,+3,+4.\n2. M+1→N; I+2→K; N+3→Q; T+4→X\n3. Answer: NKQX."
+        },
+        "advanced": {
+          "question": "GATE → HCWI; FROG → GTRK. Code POND using the same rule.",
+          "answer": "QQQH",
+          "solution": "1. Rule: Apply +1,+2,+3,+4.\n2. P+1→Q; O+2→Q; N+3→Q; D+4→H\n3. Answer: QQQH."
+        },
+        "check": {
+          "question": "LEAF → MGDJ; STAR → TVDV. Code BEND using the same rule.",
+          "answer": "CGQH",
+          "feedback": "1. Rule: Apply +1,+2,+3,+4.\n2. B+1→C; E+2→G; N+3→Q; D+4→H\n3. Answer: CGQH.",
+          "options": [
+            "CGQH",
+            "QNDR",
+            "NCWL",
+            "CKUH",
+            "DQOH"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Apply +1,+2,+3,+4",
+          "records": [
+            {
+              "refs": [
+                [
+                  "FISH",
+                  "GKVL"
+                ],
+                [
+                  "DESK",
+                  "EGVO"
+                ]
+              ],
+              "target": "RING",
+              "answer": "SKQK"
+            },
+            {
+              "refs": [
+                [
+                  "LAMP",
+                  "MCPT"
+                ],
+                [
+                  "WOLF",
+                  "XQOJ"
+                ]
+              ],
+              "target": "MINT",
+              "answer": "NKQX"
+            },
+            {
+              "refs": [
+                [
+                  "GATE",
+                  "HCWI"
+                ],
+                [
+                  "FROG",
+                  "GTRK"
+                ]
+              ],
+              "target": "POND",
+              "answer": "QQQH"
+            },
+            {
+              "refs": [
+                [
+                  "LEAF",
+                  "MGDJ"
+                ],
+                [
+                  "STAR",
+                  "TVDV"
+                ]
+              ],
+              "target": "BEND",
+              "answer": "CGQH"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-4",
+        "title": "Decreasing positional shifts",
+        "clue": "Apply +4,+3,+2,+1",
+        "explanation": "Offsets decrease across the positions of a four-letter word.",
+        "method": "Check all four column offsets.",
+        "shortcut": "Check all four column offsets. Do not mistake decreasing offsets for backward movement.",
+        "trap": "Do not mistake decreasing offsets for backward movement.",
+        "seconds": 20,
+        "example": "RING → VLPH; LAMP → PDOQ. Code WOLF using the same rule. Focus: Apply +4,+3,+2,+1.",
+        "answer": "ARNG",
+        "solution": "1. Rule: Apply +4,+3,+2,+1.\n2. W+4→A; O+3→R; L+2→N; F+1→G\n3. Answer: ARNG.",
+        "variant": {
+          "question": "MINT → QLPU; GATE → KDVF. Code FROG using the same rule.",
+          "answer": "JUQH",
+          "solution": "1. Rule: Apply +4,+3,+2,+1.\n2. F+4→J; R+3→U; O+2→Q; G+1→H\n3. Answer: JUQH."
+        },
+        "advanced": {
+          "question": "POND → TRPE; LEAF → PHCG. Code STAR using the same rule.",
+          "answer": "WWCS",
+          "solution": "1. Rule: Apply +4,+3,+2,+1.\n2. S+4→W; T+3→W; A+2→C; R+1→S\n3. Answer: WWCS."
+        },
+        "check": {
+          "question": "BEND → FHPE; VAST → ZDUU. Code HORN using the same rule.",
+          "answer": "LRTO",
+          "feedback": "1. Rule: Apply +4,+3,+2,+1.\n2. H+4→L; O+3→R; R+2→T; N+1→O\n3. Answer: LRTO.",
+          "options": [
+            "TOCO",
+            "QDVI",
+            "FLTE",
+            "GRNE",
+            "LRTO"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Apply +4,+3,+2,+1",
+          "records": [
+            {
+              "refs": [
+                [
+                  "RING",
+                  "VLPH"
+                ],
+                [
+                  "LAMP",
+                  "PDOQ"
+                ]
+              ],
+              "target": "WOLF",
+              "answer": "ARNG"
+            },
+            {
+              "refs": [
+                [
+                  "MINT",
+                  "QLPU"
+                ],
+                [
+                  "GATE",
+                  "KDVF"
+                ]
+              ],
+              "target": "FROG",
+              "answer": "JUQH"
+            },
+            {
+              "refs": [
+                [
+                  "POND",
+                  "TRPE"
+                ],
+                [
+                  "LEAF",
+                  "PHCG"
+                ]
+              ],
+              "target": "STAR",
+              "answer": "WWCS"
+            },
+            {
+              "refs": [
+                [
+                  "BEND",
+                  "FHPE"
+                ],
+                [
+                  "VAST",
+                  "ZDUU"
+                ]
+              ],
+              "target": "HORN",
+              "answer": "LRTO"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-5",
+        "title": "Alternating shifts",
+        "clue": "Alternate +2, −1",
+        "explanation": "Odd and even positions follow different shifts.",
+        "method": "Mark odd and even positions separately.",
+        "shortcut": "Mark odd and even positions separately. Do not alternate according to the alphabet rank.",
+        "trap": "Do not alternate according to the alphabet rank.",
+        "seconds": 20,
+        "example": "WOLF → YNNE; MINT → OHPS. Code GATE using the same rule. Focus: Alternate +2, −1.",
+        "answer": "IZVD",
+        "solution": "1. Rule: Alternate +2, −1.\n2. G+2→I; A−1→Z; T+2→V; E−1→D\n3. Answer: IZVD.",
+        "variant": {
+          "question": "FROG → HQQF; POND → RNPC. Code LEAF using the same rule.",
+          "answer": "NDCE",
+          "solution": "1. Rule: Alternate +2, −1.\n2. L+2→N; E−1→D; A+2→C; F−1→E\n3. Answer: NDCE."
+        },
+        "advanced": {
+          "question": "STAR → USCQ; BEND → DDPC. Code VAST using the same rule.",
+          "answer": "XZUS",
+          "solution": "1. Rule: Alternate +2, −1.\n2. V+2→X; A−1→Z; S+2→U; T−1→S\n3. Answer: XZUS."
+        },
+        "check": {
+          "question": "HORN → JNTM; JUMP → LTOO. Code QUAD using the same rule.",
+          "answer": "STCC",
+          "feedback": "1. Rule: Alternate +2, −1.\n2. Q+2→S; U−1→T; A+2→C; D−1→C\n3. Answer: STCC.",
+          "options": [
+            "OZVG",
+            "DHTC",
+            "ENNC",
+            "STCC",
+            "RKCM"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Alternate +2, −1",
+          "records": [
+            {
+              "refs": [
+                [
+                  "WOLF",
+                  "YNNE"
+                ],
+                [
+                  "MINT",
+                  "OHPS"
+                ]
+              ],
+              "target": "GATE",
+              "answer": "IZVD"
+            },
+            {
+              "refs": [
+                [
+                  "FROG",
+                  "HQQF"
+                ],
+                [
+                  "POND",
+                  "RNPC"
+                ]
+              ],
+              "target": "LEAF",
+              "answer": "NDCE"
+            },
+            {
+              "refs": [
+                [
+                  "STAR",
+                  "USCQ"
+                ],
+                [
+                  "BEND",
+                  "DDPC"
+                ]
+              ],
+              "target": "VAST",
+              "answer": "XZUS"
+            },
+            {
+              "refs": [
+                [
+                  "HORN",
+                  "JNTM"
+                ],
+                [
+                  "JUMP",
+                  "LTOO"
+                ]
+              ],
+              "target": "QUAD",
+              "answer": "STCC"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-6",
+        "title": "Opposite alphabet",
+        "clue": "Reflect each letter",
+        "explanation": "Opposite alphabet positions sum to 27. Each character is replaced independently.",
+        "method": "Calculate 27 minus the forward rank.",
+        "shortcut": "Calculate 27 minus the forward rank. Opposite mapping is not word reversal.",
+        "trap": "Opposite mapping is not word reversal.",
+        "seconds": 20,
+        "example": "GATE → TZGV; FROG → UILT. Code POND using the same rule. Focus: Reflect each letter.",
+        "answer": "KLMW",
+        "solution": "1. Rule: Reflect each letter.\n2. P: 27−16=11→K; O: 27−15=12→L; N: 27−14=13→M; D: 27−4=23→W\n3. Answer: KLMW.",
+        "variant": {
+          "question": "LEAF → OVZU; STAR → HGZI. Code BEND using the same rule.",
+          "answer": "YVMW",
+          "solution": "1. Rule: Reflect each letter.\n2. B: 27−2=25→Y; E: 27−5=22→V; N: 27−14=13→M; D: 27−4=23→W\n3. Answer: YVMW."
+        },
+        "advanced": {
+          "question": "VAST → EZHG; HORN → SLIM. Code JUMP using the same rule.",
+          "answer": "QFNK",
+          "solution": "1. Rule: Reflect each letter.\n2. J: 27−10=17→Q; U: 27−21=6→F; M: 27−13=14→N; P: 27−16=11→K\n3. Answer: QFNK."
+        },
+        "check": {
+          "question": "QUAD → JFZW; PLAN → KOZM. Code MATH using the same rule.",
+          "answer": "NZGS",
+          "feedback": "1. Rule: Reflect each letter.\n2. M: 27−13=14→N; A: 27−1=26→Z; T: 27−20=7→G; H: 27−8=19→S\n3. Answer: NZGS.",
+          "options": [
+            "XLOW",
+            "URHS",
+            "NZGS",
+            "KOZM",
+            "YRIW"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Reflect each letter",
+          "records": [
+            {
+              "refs": [
+                [
+                  "GATE",
+                  "TZGV"
+                ],
+                [
+                  "FROG",
+                  "UILT"
+                ]
+              ],
+              "target": "POND",
+              "answer": "KLMW"
+            },
+            {
+              "refs": [
+                [
+                  "LEAF",
+                  "OVZU"
+                ],
+                [
+                  "STAR",
+                  "HGZI"
+                ]
+              ],
+              "target": "BEND",
+              "answer": "YVMW"
+            },
+            {
+              "refs": [
+                [
+                  "VAST",
+                  "EZHG"
+                ],
+                [
+                  "HORN",
+                  "SLIM"
+                ]
+              ],
+              "target": "JUMP",
+              "answer": "QFNK"
+            },
+            {
+              "refs": [
+                [
+                  "QUAD",
+                  "JFZW"
+                ],
+                [
+                  "PLAN",
+                  "KOZM"
+                ]
+              ],
+              "target": "MATH",
+              "answer": "NZGS"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-7",
+        "title": "Word reversal",
+        "clue": "Read characters backwards",
+        "explanation": "A reversal changes positions, not the identities of letters.",
+        "method": "Read the last character first and proceed left.",
+        "shortcut": "Read the last character first and proceed left. Do not reflect letters.",
+        "trap": "Do not reflect letters.",
+        "seconds": 20,
+        "example": "POND → DNOP; LEAF → FAEL. Code STAR using the same rule. Focus: Read characters backwards.",
+        "answer": "RATS",
+        "solution": "1. Rule: Read characters backwards.\n2. STAR → RATS.\n3. Answer: RATS.",
+        "variant": {
+          "question": "BEND → DNEB; VAST → TSAV. Code HORN using the same rule.",
+          "answer": "NROH",
+          "solution": "1. Rule: Read characters backwards.\n2. HORN → NROH.\n3. Answer: NROH."
+        },
+        "advanced": {
+          "question": "JUMP → PMUJ; QUAD → DAUQ. Code PLAN using the same rule.",
+          "answer": "NALP",
+          "solution": "1. Rule: Read characters backwards.\n2. PLAN → NALP.\n3. Answer: NALP."
+        },
+        "check": {
+          "question": "MATH → HTAM; BIRD → DRIB. Code COLD using the same rule.",
+          "answer": "DLOC",
+          "feedback": "1. Rule: Read characters backwards.\n2. COLD → DLOC.\n3. Answer: DLOC.",
+          "options": [
+            "HSIF",
+            "DLOC",
+            "NALP",
+            "HTAM",
+            "DRIB"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Read characters backwards",
+          "records": [
+            {
+              "refs": [
+                [
+                  "POND",
+                  "DNOP"
+                ],
+                [
+                  "LEAF",
+                  "FAEL"
+                ]
+              ],
+              "target": "STAR",
+              "answer": "RATS"
+            },
+            {
+              "refs": [
+                [
+                  "BEND",
+                  "DNEB"
+                ],
+                [
+                  "VAST",
+                  "TSAV"
+                ]
+              ],
+              "target": "HORN",
+              "answer": "NROH"
+            },
+            {
+              "refs": [
+                [
+                  "JUMP",
+                  "PMUJ"
+                ],
+                [
+                  "QUAD",
+                  "DAUQ"
+                ]
+              ],
+              "target": "PLAN",
+              "answer": "NALP"
+            },
+            {
+              "refs": [
+                [
+                  "MATH",
+                  "HTAM"
+                ],
+                [
+                  "BIRD",
+                  "DRIB"
+                ]
+              ],
+              "target": "COLD",
+              "answer": "DLOC"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-8",
+        "title": "Cyclic rotation",
+        "clue": "Move first letter to end",
+        "explanation": "Rotation moves a prefix to the end, preserving the order of other characters.",
+        "method": "Split the first letter and append it.",
+        "shortcut": "Split the first letter and append it. Do not sort or reverse the suffix.",
+        "trap": "Do not sort or reverse the suffix.",
+        "seconds": 20,
+        "example": "STAR → TARS; BEND → ENDB. Code VAST using the same rule. Focus: Move first letter to end.",
+        "answer": "ASTV",
+        "solution": "1. Rule: Move first letter to end.\n2. AST followed by V.\n3. Answer: ASTV.",
+        "variant": {
+          "question": "HORN → ORNH; JUMP → UMPJ. Code QUAD using the same rule.",
+          "answer": "UADQ",
+          "solution": "1. Rule: Move first letter to end.\n2. UAD followed by Q.\n3. Answer: UADQ."
+        },
+        "advanced": {
+          "question": "PLAN → LANP; MATH → ATHM. Code BIRD using the same rule.",
+          "answer": "IRDB",
+          "solution": "1. Rule: Move first letter to end.\n2. IRD followed by B.\n3. Answer: IRDB."
+        },
+        "check": {
+          "question": "COLD → OLDC; FISH → ISHF. Code DESK using the same rule.",
+          "answer": "ESKD",
+          "feedback": "1. Rule: Move first letter to end.\n2. ESK followed by D.\n3. Answer: ESKD.",
+          "options": [
+            "ESKD",
+            "LANP",
+            "ATHM",
+            "IRDB",
+            "OLDC"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Move first letter to end",
+          "records": [
+            {
+              "refs": [
+                [
+                  "STAR",
+                  "TARS"
+                ],
+                [
+                  "BEND",
+                  "ENDB"
+                ]
+              ],
+              "target": "VAST",
+              "answer": "ASTV"
+            },
+            {
+              "refs": [
+                [
+                  "HORN",
+                  "ORNH"
+                ],
+                [
+                  "JUMP",
+                  "UMPJ"
+                ]
+              ],
+              "target": "QUAD",
+              "answer": "UADQ"
+            },
+            {
+              "refs": [
+                [
+                  "PLAN",
+                  "LANP"
+                ],
+                [
+                  "MATH",
+                  "ATHM"
+                ]
+              ],
+              "target": "BIRD",
+              "answer": "IRDB"
+            },
+            {
+              "refs": [
+                [
+                  "COLD",
+                  "OLDC"
+                ],
+                [
+                  "FISH",
+                  "ISHF"
+                ]
+              ],
+              "target": "DESK",
+              "answer": "ESKD"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-9",
+        "title": "Adjacent position swapping",
+        "clue": "Read positions 2,1,4,3",
+        "explanation": "A permutation can exchange adjacent characters without replacing them.",
+        "method": "Label positions and read 2,1,4,3.",
+        "shortcut": "Label positions and read 2,1,4,3. Use positions, not alphabet ranks.",
+        "trap": "Use positions, not alphabet ranks.",
+        "seconds": 20,
+        "example": "VAST → AVTS; HORN → OHNR. Code JUMP using the same rule. Focus: Read positions 2,1,4,3.",
+        "answer": "UJPM",
+        "solution": "1. Rule: Read positions 2,1,4,3.\n2. Read U,J,P,M.\n3. Answer: UJPM.",
+        "variant": {
+          "question": "QUAD → UQDA; PLAN → LPNA. Code MATH using the same rule.",
+          "answer": "AMHT",
+          "solution": "1. Rule: Read positions 2,1,4,3.\n2. Read A,M,H,T.\n3. Answer: AMHT."
+        },
+        "advanced": {
+          "question": "BIRD → IBDR; COLD → OCDL. Code FISH using the same rule.",
+          "answer": "IFHS",
+          "solution": "1. Rule: Read positions 2,1,4,3.\n2. Read I,F,H,S.\n3. Answer: IFHS."
+        },
+        "check": {
+          "question": "DESK → EDKS; RING → IRGN. Code LAMP using the same rule.",
+          "answer": "ALPM",
+          "feedback": "1. Rule: Read positions 2,1,4,3.\n2. Read A,L,P,M.\n3. Answer: ALPM.",
+          "options": [
+            "LPNA",
+            "AMHT",
+            "IBDR",
+            "OCDL",
+            "ALPM"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Read positions 2,1,4,3",
+          "records": [
+            {
+              "refs": [
+                [
+                  "VAST",
+                  "AVTS"
+                ],
+                [
+                  "HORN",
+                  "OHNR"
+                ]
+              ],
+              "target": "JUMP",
+              "answer": "UJPM"
+            },
+            {
+              "refs": [
+                [
+                  "QUAD",
+                  "UQDA"
+                ],
+                [
+                  "PLAN",
+                  "LPNA"
+                ]
+              ],
+              "target": "MATH",
+              "answer": "AMHT"
+            },
+            {
+              "refs": [
+                [
+                  "BIRD",
+                  "IBDR"
+                ],
+                [
+                  "COLD",
+                  "OCDL"
+                ]
+              ],
+              "target": "FISH",
+              "answer": "IFHS"
+            },
+            {
+              "refs": [
+                [
+                  "DESK",
+                  "EDKS"
+                ],
+                [
+                  "RING",
+                  "IRGN"
+                ]
+              ],
+              "target": "LAMP",
+              "answer": "ALPM"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-10",
+        "title": "Reverse then shift",
+        "clue": "Reverse and shift +2",
+        "explanation": "A composite code combines permutation and substitution.",
+        "method": "Reverse first, then advance each letter two positions.",
+        "shortcut": "Reverse first, then advance each letter two positions. Reversal alone is incomplete.",
+        "trap": "Reversal alone is incomplete.",
+        "seconds": 20,
+        "example": "JUMP → ROWL; QUAD → FCWS. Code PLAN using the same rule. Focus: Reverse and shift +2.",
+        "answer": "PCNR",
+        "solution": "1. Rule: Reverse and shift +2.\n2. PLAN → NALP → PCNR.\n3. Answer: PCNR.",
+        "variant": {
+          "question": "MATH → JVCO; BIRD → FTKD. Code COLD using the same rule.",
+          "answer": "FNQE",
+          "solution": "1. Rule: Reverse and shift +2.\n2. COLD → DLOC → FNQE.\n3. Answer: FNQE."
+        },
+        "advanced": {
+          "question": "FISH → JUKH; DESK → MUGF. Code RING using the same rule.",
+          "answer": "IPKT",
+          "solution": "1. Rule: Reverse and shift +2.\n2. RING → GNIR → IPKT.\n3. Answer: IPKT."
+        },
+        "check": {
+          "question": "LAMP → ROCN; WOLF → HNQY. Code MINT using the same rule.",
+          "answer": "VPKO",
+          "feedback": "1. Rule: Reverse and shift +2.\n2. MINT → TNIM → VPKO.\n3. Answer: VPKO.",
+          "options": [
+            "JVCO",
+            "FTKD",
+            "FNQE",
+            "VPKO",
+            "PCNR"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Reverse and shift +2",
+          "records": [
+            {
+              "refs": [
+                [
+                  "JUMP",
+                  "ROWL"
+                ],
+                [
+                  "QUAD",
+                  "FCWS"
+                ]
+              ],
+              "target": "PLAN",
+              "answer": "PCNR"
+            },
+            {
+              "refs": [
+                [
+                  "MATH",
+                  "JVCO"
+                ],
+                [
+                  "BIRD",
+                  "FTKD"
+                ]
+              ],
+              "target": "COLD",
+              "answer": "FNQE"
+            },
+            {
+              "refs": [
+                [
+                  "FISH",
+                  "JUKH"
+                ],
+                [
+                  "DESK",
+                  "MUGF"
+                ]
+              ],
+              "target": "RING",
+              "answer": "IPKT"
+            },
+            {
+              "refs": [
+                [
+                  "LAMP",
+                  "ROCN"
+                ],
+                [
+                  "WOLF",
+                  "HNQY"
+                ]
+              ],
+              "target": "MINT",
+              "answer": "VPKO"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-11",
+        "title": "Vowel and consonant shifts",
+        "clue": "Vowels +1; consonants −1",
+        "explanation": "The shift can depend on the original letter's category. Use A,E,I,O,U as vowels.",
+        "method": "Classify each original character before shifting.",
+        "shortcut": "Classify each original character before shifting. Y is a consonant in these exercises.",
+        "trap": "Y is a consonant in these exercises.",
+        "seconds": 20,
+        "example": "PLAN → OKBM; MATH → LBSG. Code BIRD using the same rule. Focus: Vowels +1; consonants −1.",
+        "answer": "AJQC",
+        "solution": "1. Rule: Vowels +1; consonants −1.\n2. B (−1)→A; I (+1)→J; R (−1)→Q; D (−1)→C\n3. Answer: AJQC.",
+        "variant": {
+          "question": "COLD → BPKC; FISH → EJRG. Code DESK using the same rule.",
+          "answer": "CFRJ",
+          "solution": "1. Rule: Vowels +1; consonants −1.\n2. D (−1)→C; E (+1)→F; S (−1)→R; K (−1)→J\n3. Answer: CFRJ."
+        },
+        "advanced": {
+          "question": "RING → QJMF; LAMP → KBLO. Code WOLF using the same rule.",
+          "answer": "VPKE",
+          "solution": "1. Rule: Vowels +1; consonants −1.\n2. W (−1)→V; O (+1)→P; L (−1)→K; F (−1)→E\n3. Answer: VPKE."
+        },
+        "check": {
+          "question": "MINT → LJMS; GATE → FBSF. Code FROG using the same rule.",
+          "answer": "EQPF",
+          "feedback": "1. Rule: Vowels +1; consonants −1.\n2. F (−1)→E; R (−1)→Q; O (+1)→P; G (−1)→F\n3. Answer: EQPF.",
+          "options": [
+            "AJQC",
+            "BPKC",
+            "EQPF",
+            "OKBM",
+            "LBSG"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Vowels +1; consonants −1",
+          "records": [
+            {
+              "refs": [
+                [
+                  "PLAN",
+                  "OKBM"
+                ],
+                [
+                  "MATH",
+                  "LBSG"
+                ]
+              ],
+              "target": "BIRD",
+              "answer": "AJQC"
+            },
+            {
+              "refs": [
+                [
+                  "COLD",
+                  "BPKC"
+                ],
+                [
+                  "FISH",
+                  "EJRG"
+                ]
+              ],
+              "target": "DESK",
+              "answer": "CFRJ"
+            },
+            {
+              "refs": [
+                [
+                  "RING",
+                  "QJMF"
+                ],
+                [
+                  "LAMP",
+                  "KBLO"
+                ]
+              ],
+              "target": "WOLF",
+              "answer": "VPKE"
+            },
+            {
+              "refs": [
+                [
+                  "MINT",
+                  "LJMS"
+                ],
+                [
+                  "GATE",
+                  "FBSF"
+                ]
+              ],
+              "target": "FROG",
+              "answer": "EQPF"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-A-12",
+        "title": "Position-dependent reflection",
+        "clue": "Opposite letter then +1 at odd positions",
+        "explanation": "Reflection and a position-specific shift can be combined.",
+        "method": "Write opposite letters; advance only positions 1 and 3.",
+        "shortcut": "Write opposite letters; advance only positions 1 and 3. Perform reflection before the shift.",
+        "trap": "Perform reflection before the shift.",
+        "seconds": 20,
+        "example": "BIRD → ZRJW; COLD → YLPW. Code FISH using the same rule. Focus: Opposite letter then +1 at odd positions.",
+        "answer": "VRIS",
+        "solution": "1. Rule: Opposite letter then +1 at odd positions.\n2. FISH → URHS → VRIS.\n3. Answer: VRIS.",
+        "variant": {
+          "question": "DESK → XVIP; RING → JRNT. Code LAMP using the same rule.",
+          "answer": "PZOK",
+          "solution": "1. Rule: Opposite letter then +1 at odd positions.\n2. LAMP → OZNK → PZOK.\n3. Answer: PZOK."
+        },
+        "advanced": {
+          "question": "WOLF → ELPU; MINT → ORNG. Code GATE using the same rule.",
+          "answer": "UZHV",
+          "solution": "1. Rule: Opposite letter then +1 at odd positions.\n2. GATE → TZGV → UZHV.\n3. Answer: UZHV."
+        },
+        "check": {
+          "question": "FROG → VIMT; POND → LLNW. Code LEAF using the same rule.",
+          "answer": "PVAU",
+          "feedback": "1. Rule: Opposite letter then +1 at odd positions.\n2. LEAF → OVZU → PVAU.\n3. Answer: PVAU.",
+          "options": [
+            "YLPW",
+            "PVAU",
+            "LOAM",
+            "OZHS",
+            "ZRJW"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Opposite letter then +1 at odd positions",
+          "records": [
+            {
+              "refs": [
+                [
+                  "BIRD",
+                  "ZRJW"
+                ],
+                [
+                  "COLD",
+                  "YLPW"
+                ]
+              ],
+              "target": "FISH",
+              "answer": "VRIS"
+            },
+            {
+              "refs": [
+                [
+                  "DESK",
+                  "XVIP"
+                ],
+                [
+                  "RING",
+                  "JRNT"
+                ]
+              ],
+              "target": "LAMP",
+              "answer": "PZOK"
+            },
+            {
+              "refs": [
+                [
+                  "WOLF",
+                  "ELPU"
+                ],
+                [
+                  "MINT",
+                  "ORNG"
+                ]
+              ],
+              "target": "GATE",
+              "answer": "UZHV"
+            },
+            {
+              "refs": [
+                [
+                  "FROG",
+                  "VIMT"
+                ],
+                [
+                  "POND",
+                  "LLNW"
+                ]
+              ],
+              "target": "LEAF",
+              "answer": "PVAU"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

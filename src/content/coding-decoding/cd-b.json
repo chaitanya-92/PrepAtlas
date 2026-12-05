@@ -1,0 +1,285 @@
+[
+  {
+    "id": "CD-B",
+    "title": "Direct Letter Coding",
+    "concepts": [
+      {
+        "id": "CD-B-1",
+        "title": "Direct substitution table",
+        "clue": "Use the supplied key",
+        "explanation": "An arbitrary direct code assigns a replacement character to each original letter.",
+        "method": "Look up each original letter in the alphabet row, then read its code.",
+        "shortcut": "Look up each original letter in the alphabet row, then read its code. Do not infer a fixed arithmetic shift.",
+        "trap": "Do not infer a fixed arithmetic shift.",
+        "seconds": 20,
+        "example": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode PLAN.",
+        "answer": "HSQF",
+        "solution": "P→H; L→S; A→Q; N→F",
+        "variant": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode MATH.",
+          "answer": "DQZI",
+          "solution": "M→D; A→Q; T→Z; H→I"
+        },
+        "advanced": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode BIRD.",
+          "answer": "WOKR",
+          "solution": "B→W; I→O; R→K; D→R"
+        },
+        "check": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode COLD.",
+          "answer": "EGSR",
+          "feedback": "C→E; O→G; L→S; D→R",
+          "options": [
+            "WOKR",
+            "YOLI",
+            "EGSR",
+            "HSQF",
+            "DQZI"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode PLAN.",
+              "answer": "HSQF"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode MATH.",
+              "answer": "DQZI"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode BIRD.",
+              "answer": "WOKR"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode COLD.",
+              "answer": "EGSR"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-B-2",
+        "title": "Inverse direct mapping",
+        "clue": "Decode using reverse lookup",
+        "explanation": "A one-to-one substitution can be inverted. Look up each ciphertext character in the code row.",
+        "method": "Read the corresponding plaintext character for every code letter.",
+        "shortcut": "Read the corresponding plaintext character for every code letter. Do not encode the ciphertext again.",
+        "trap": "Do not encode the ciphertext again.",
+        "seconds": 20,
+        "example": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nDecode RTLA.",
+        "answer": "DESK",
+        "solution": "R→D; T→E; L→S; A→K",
+        "variant": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nDecode KOFU.",
+          "answer": "RING",
+          "solution": "K→R; O→I; F→N; U→G"
+        },
+        "advanced": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nDecode SQDH.",
+          "answer": "LAMP",
+          "solution": "S→L; Q→A; D→M; H→P"
+        },
+        "check": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nDecode VGSY.",
+          "answer": "WOLF",
+          "feedback": "V→W; G→O; S→L; Y→F",
+          "options": [
+            "BIRD",
+            "COLD",
+            "WOLF",
+            "PLAN",
+            "MATH"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nDecode RTLA.",
+              "answer": "DESK"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nDecode KOFU.",
+              "answer": "RING"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nDecode SQDH.",
+              "answer": "LAMP"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nDecode VGSY.",
+              "answer": "WOLF"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-B-3",
+        "title": "Recover partial mapping",
+        "clue": "Align known words",
+        "explanation": "Examples reveal a fixed mapping only for letters actually seen. Every repetition must be consistent.",
+        "method": "Build a small dictionary from aligned examples, then encode only known letters.",
+        "shortcut": "Build a small dictionary from aligned examples, then encode only known letters. Do not invent unseen mappings.",
+        "trap": "Do not invent unseen mappings.",
+        "seconds": 20,
+        "example": "MATH→DQZI; PLAN→HSQF; BIRD→WOKR; FROG→YKGU. Encode LAMP.",
+        "answer": "SQDH",
+        "solution": "L→S; A→Q; M→D; P→H",
+        "variant": {
+          "question": "MATH→DQZI; PLAN→HSQF; BIRD→WOKR; FROG→YKGU. Encode TRAP.",
+          "answer": "ZKQH",
+          "solution": "T→Z; R→K; A→Q; P→H"
+        },
+        "advanced": {
+          "question": "MATH→DQZI; PLAN→HSQF; BIRD→WOKR; FROG→YKGU. Encode GRAB.",
+          "answer": "UKQW",
+          "solution": "G→U; R→K; A→Q; B→W"
+        },
+        "check": {
+          "question": "MATH→DQZI; PLAN→HSQF; BIRD→WOKR; FROG→YKGU. Encode FARM.",
+          "answer": "YQKD",
+          "feedback": "F→Y; A→Q; R→K; M→D",
+          "options": [
+            "WOKR",
+            "EGSR",
+            "YQKD",
+            "HSQF",
+            "DQZI"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "MATH→DQZI; PLAN→HSQF; BIRD→WOKR; FROG→YKGU. Encode LAMP.",
+              "answer": "SQDH"
+            },
+            {
+              "question": "MATH→DQZI; PLAN→HSQF; BIRD→WOKR; FROG→YKGU. Encode TRAP.",
+              "answer": "ZKQH"
+            },
+            {
+              "question": "MATH→DQZI; PLAN→HSQF; BIRD→WOKR; FROG→YKGU. Encode GRAB.",
+              "answer": "UKQW"
+            },
+            {
+              "question": "MATH→DQZI; PLAN→HSQF; BIRD→WOKR; FROG→YKGU. Encode FARM.",
+              "answer": "YQKD"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-B-4",
+        "title": "Repeated-letter consistency",
+        "clue": "Same letter, same code",
+        "explanation": "Repeated plaintext letters must receive identical replacement characters under a fixed substitution.",
+        "method": "Compare repetition positions and apply the code table.",
+        "shortcut": "Compare repetition positions and apply the code table. A repeated letter consumes a separate position.",
+        "trap": "A repeated letter consumes a separate position.",
+        "seconds": 20,
+        "example": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode LEVEL.",
+        "answer": "STCTS",
+        "solution": "L→S; E→T; V→C; E→T; L→S",
+        "variant": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode RADAR.",
+          "answer": "KQRQK",
+          "solution": "R→K; A→Q; D→R; A→Q; R→K"
+        },
+        "advanced": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode CIVIC.",
+          "answer": "EOCOE",
+          "solution": "C→E; I→O; V→C; I→O; C→E"
+        },
+        "check": {
+          "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode REFER.",
+          "answer": "KTYTK",
+          "feedback": "R→K; E→T; F→Y; E→T; R→K",
+          "options": [
+            "EOCOE",
+            "LZQZL",
+            "KTYTK",
+            "STCTS",
+            "KQRQK"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode LEVEL.",
+              "answer": "STCTS"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode RADAR.",
+              "answer": "KQRQK"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode CIVIC.",
+              "answer": "EOCOE"
+            },
+            {
+              "question": "Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ\nCode: QWERTYUIOPASDFGHJKLZXCVBNM\nEncode REFER.",
+              "answer": "KTYTK"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-B-5",
+        "title": "Insufficient direct mapping",
+        "clue": "Unseen letter cannot be uniquely encoded",
+        "explanation": "An arbitrary bijection with many unobserved letters allows multiple completions.",
+        "method": "List observed letters; check every target character.",
+        "shortcut": "List observed letters; check every target character. Do not assume an unstated shift.",
+        "trap": "Do not assume an unstated shift.",
+        "seconds": 20,
+        "example": "Fixed arbitrary one-to-one code: MATH→DQZI; PLAN→HSQF. Can ZEBRA be uniquely encoded?",
+        "answer": "No",
+        "solution": "At least one target letter is unseen, and several unused code letters remain.",
+        "variant": {
+          "question": "Fixed arbitrary one-to-one code: MATH→DQZI; PLAN→HSQF. Can QUEEN be uniquely encoded?",
+          "answer": "No",
+          "solution": "At least one target letter is unseen, and several unused code letters remain."
+        },
+        "advanced": {
+          "question": "Fixed arbitrary one-to-one code: MATH→DQZI; PLAN→HSQF. Can XENON be uniquely encoded?",
+          "answer": "No",
+          "solution": "At least one target letter is unseen, and several unused code letters remain."
+        },
+        "check": {
+          "question": "Fixed arbitrary one-to-one code: MATH→DQZI; PLAN→HSQF. Can VIVID be uniquely encoded?",
+          "answer": "No",
+          "feedback": "At least one target letter is unseen, and several unused code letters remain.",
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Fixed arbitrary one-to-one code: MATH→DQZI; PLAN→HSQF. Can ZEBRA be uniquely encoded?",
+              "answer": "No"
+            },
+            {
+              "question": "Fixed arbitrary one-to-one code: MATH→DQZI; PLAN→HSQF. Can QUEEN be uniquely encoded?",
+              "answer": "No"
+            },
+            {
+              "question": "Fixed arbitrary one-to-one code: MATH→DQZI; PLAN→HSQF. Can XENON be uniquely encoded?",
+              "answer": "No"
+            },
+            {
+              "question": "Fixed arbitrary one-to-one code: MATH→DQZI; PLAN→HSQF. Can VIVID be uniquely encoded?",
+              "answer": "No"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

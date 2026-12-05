@@ -1,0 +1,288 @@
+[
+  {
+    "id": "CD-G",
+    "title": "Number and Symbol Message Codes",
+    "concepts": [
+      {
+        "id": "CD-G-1",
+        "title": "Shared numeric codes",
+        "clue": "Intersect number-token sets",
+        "explanation": "Numbers can be arbitrary word identifiers, not arithmetic values.",
+        "method": "Treat each multi-digit code as one token.",
+        "shortcut": "Treat each multi-digit code as one token. Do not add arbitrary identifiers.",
+        "trap": "Do not add arbitrary identifiers.",
+        "seconds": 20,
+        "example": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"37 18 42\"\n\"blue yellow white\" = \"91 42 65\"\n\"red white black\" = \"26 91 18\"\n\"green yellow black\" = \"65 37 26\"\nCode for blue?",
+        "answer": "42",
+        "solution": "Statements 1 and 2 share only blue and only 42.",
+        "variant": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"37 18 42\"\n\"pen desk chair\" = \"91 42 65\"\n\"book chair lamp\" = \"26 91 18\"\n\"paper desk lamp\" = \"65 37 26\"\nCode for pen?",
+          "answer": "42",
+          "solution": "Statements 1 and 2 share only pen and only 42."
+        },
+        "advanced": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"37 18 42\"\n\"milk rice fruit\" = \"91 42 65\"\n\"tea fruit water\" = \"26 91 18\"\n\"bread rice water\" = \"65 37 26\"\nCode for milk?",
+          "answer": "42",
+          "solution": "Statements 1 and 2 share only milk and only 42."
+        },
+        "check": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"37 18 42\"\n\"south west up\" = \"91 42 65\"\n\"north up down\" = \"26 91 18\"\n\"east west down\" = \"65 37 26\"\nCode for south?",
+          "answer": "42",
+          "feedback": "Statements 1 and 2 share only south and only 42.",
+          "options": [
+            "65",
+            "91",
+            "42",
+            "18",
+            "37"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"37 18 42\"\n\"blue yellow white\" = \"91 42 65\"\n\"red white black\" = \"26 91 18\"\n\"green yellow black\" = \"65 37 26\"\nCode for blue?",
+              "answer": "42"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"37 18 42\"\n\"pen desk chair\" = \"91 42 65\"\n\"book chair lamp\" = \"26 91 18\"\n\"paper desk lamp\" = \"65 37 26\"\nCode for pen?",
+              "answer": "42"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"37 18 42\"\n\"milk rice fruit\" = \"91 42 65\"\n\"tea fruit water\" = \"26 91 18\"\n\"bread rice water\" = \"65 37 26\"\nCode for milk?",
+              "answer": "42"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"37 18 42\"\n\"south west up\" = \"91 42 65\"\n\"north up down\" = \"26 91 18\"\n\"east west down\" = \"65 37 26\"\nCode for south?",
+              "answer": "42"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-G-2",
+        "title": "Decode numeric tokens",
+        "clue": "Reverse the inferred dictionary",
+        "explanation": "Numeric message codes can be decoded once their word correspondences are known.",
+        "method": "Identify common number and common word.",
+        "shortcut": "Identify common number and common word. Do not split a multi-digit token.",
+        "trap": "Do not split a multi-digit token.",
+        "seconds": 20,
+        "example": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"37 18 42\"\n\"blue yellow white\" = \"91 42 65\"\n\"red white black\" = \"26 91 18\"\n\"green yellow black\" = \"65 37 26\"\nWhich word is coded 18?",
+        "answer": "red",
+        "solution": "Statements 1 and 3 share red and 18.",
+        "variant": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"37 18 42\"\n\"pen desk chair\" = \"91 42 65\"\n\"book chair lamp\" = \"26 91 18\"\n\"paper desk lamp\" = \"65 37 26\"\nWhich word is coded 18?",
+          "answer": "book",
+          "solution": "Statements 1 and 3 share book and 18."
+        },
+        "advanced": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"37 18 42\"\n\"milk rice fruit\" = \"91 42 65\"\n\"tea fruit water\" = \"26 91 18\"\n\"bread rice water\" = \"65 37 26\"\nWhich word is coded 18?",
+          "answer": "tea",
+          "solution": "Statements 1 and 3 share tea and 18."
+        },
+        "check": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"37 18 42\"\n\"south west up\" = \"91 42 65\"\n\"north up down\" = \"26 91 18\"\n\"east west down\" = \"65 37 26\"\nWhich word is coded 18?",
+          "answer": "north",
+          "feedback": "Statements 1 and 3 share north and 18.",
+          "options": [
+            "west",
+            "up",
+            "north",
+            "south",
+            "east"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"37 18 42\"\n\"blue yellow white\" = \"91 42 65\"\n\"red white black\" = \"26 91 18\"\n\"green yellow black\" = \"65 37 26\"\nWhich word is coded 18?",
+              "answer": "red"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"37 18 42\"\n\"pen desk chair\" = \"91 42 65\"\n\"book chair lamp\" = \"26 91 18\"\n\"paper desk lamp\" = \"65 37 26\"\nWhich word is coded 18?",
+              "answer": "book"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"37 18 42\"\n\"milk rice fruit\" = \"91 42 65\"\n\"tea fruit water\" = \"26 91 18\"\n\"bread rice water\" = \"65 37 26\"\nWhich word is coded 18?",
+              "answer": "tea"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"37 18 42\"\n\"south west up\" = \"91 42 65\"\n\"north up down\" = \"26 91 18\"\n\"east west down\" = \"65 37 26\"\nWhich word is coded 18?",
+              "answer": "north"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-G-3",
+        "title": "Multiple numeric codes",
+        "clue": "Resolve then combine",
+        "explanation": "A target phrase may contain several code tokens. Each token maps independently.",
+        "method": "Use intersections then return tokens in target order.",
+        "shortcut": "Use intersections then return tokens in target order. Do not concatenate without separators.",
+        "trap": "Do not concatenate without separators.",
+        "seconds": 20,
+        "example": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"37 18 42\"\n\"blue yellow white\" = \"91 42 65\"\n\"red white black\" = \"26 91 18\"\n\"green yellow black\" = \"65 37 26\"\nCodes for red and blue in that order?",
+        "answer": "18, 42",
+        "solution": "1∩3 gives red=18; 1∩2 gives blue=42.",
+        "variant": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"37 18 42\"\n\"pen desk chair\" = \"91 42 65\"\n\"book chair lamp\" = \"26 91 18\"\n\"paper desk lamp\" = \"65 37 26\"\nCodes for book and pen in that order?",
+          "answer": "18, 42",
+          "solution": "1∩3 gives book=18; 1∩2 gives pen=42."
+        },
+        "advanced": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"37 18 42\"\n\"milk rice fruit\" = \"91 42 65\"\n\"tea fruit water\" = \"26 91 18\"\n\"bread rice water\" = \"65 37 26\"\nCodes for tea and milk in that order?",
+          "answer": "18, 42",
+          "solution": "1∩3 gives tea=18; 1∩2 gives milk=42."
+        },
+        "check": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"37 18 42\"\n\"south west up\" = \"91 42 65\"\n\"north up down\" = \"26 91 18\"\n\"east west down\" = \"65 37 26\"\nCodes for north and south in that order?",
+          "answer": "18, 42",
+          "feedback": "1∩3 gives north=18; 1∩2 gives south=42.",
+          "options": [
+            "65, 91",
+            "91, 26",
+            "18, 42",
+            "42, 18",
+            "37, 65"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"37 18 42\"\n\"blue yellow white\" = \"91 42 65\"\n\"red white black\" = \"26 91 18\"\n\"green yellow black\" = \"65 37 26\"\nCodes for red and blue in that order?",
+              "answer": "18, 42"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"37 18 42\"\n\"pen desk chair\" = \"91 42 65\"\n\"book chair lamp\" = \"26 91 18\"\n\"paper desk lamp\" = \"65 37 26\"\nCodes for book and pen in that order?",
+              "answer": "18, 42"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"37 18 42\"\n\"milk rice fruit\" = \"91 42 65\"\n\"tea fruit water\" = \"26 91 18\"\n\"bread rice water\" = \"65 37 26\"\nCodes for tea and milk in that order?",
+              "answer": "18, 42"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"37 18 42\"\n\"south west up\" = \"91 42 65\"\n\"north up down\" = \"26 91 18\"\n\"east west down\" = \"65 37 26\"\nCodes for north and south in that order?",
+              "answer": "18, 42"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-G-4",
+        "title": "Conditional symbol coding",
+        "clue": "Overrides before defaults",
+        "explanation": "An explicit exception can replace default numeric ranks with symbols.",
+        "method": "Test each character against the condition first.",
+        "shortcut": "Test each character against the condition first. Do not apply both default and override.",
+        "trap": "Do not apply both default and override.",
+        "seconds": 20,
+        "example": "Default A=1,…,Z=26; replace vowels with *. Encode CAT, separating tokens with spaces.",
+        "answer": "3 * 20",
+        "solution": "C→3; A→*; T→20",
+        "variant": {
+          "question": "Default A=1,…,Z=26; replace vowels with *. Encode DOG, separating tokens with spaces.",
+          "answer": "4 * 7",
+          "solution": "D→4; O→*; G→7"
+        },
+        "advanced": {
+          "question": "Default A=1,…,Z=26; replace vowels with *. Encode SUN, separating tokens with spaces.",
+          "answer": "19 * 14",
+          "solution": "S→19; U→*; N→14"
+        },
+        "check": {
+          "question": "Default A=1,…,Z=26; replace vowels with *. Encode MAP, separating tokens with spaces.",
+          "answer": "13 * 16",
+          "feedback": "M→13; A→*; P→16",
+          "options": [
+            "2 * 18 4",
+            "3 * 12 4",
+            "13 * 16",
+            "16 12 * 14",
+            "13 * 20 8"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Default A=1,…,Z=26; replace vowels with *. Encode CAT, separating tokens with spaces.",
+              "answer": "3 * 20"
+            },
+            {
+              "question": "Default A=1,…,Z=26; replace vowels with *. Encode DOG, separating tokens with spaces.",
+              "answer": "4 * 7"
+            },
+            {
+              "question": "Default A=1,…,Z=26; replace vowels with *. Encode SUN, separating tokens with spaces.",
+              "answer": "19 * 14"
+            },
+            {
+              "question": "Default A=1,…,Z=26; replace vowels with *. Encode MAP, separating tokens with spaces.",
+              "answer": "13 * 16"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-G-5",
+        "title": "Endpoint condition",
+        "clue": "Whole-word condition controls endpoints",
+        "explanation": "Some rules depend on two or more positions in the original word. Evaluate the entire condition before replacing.",
+        "method": "Check both endpoints. Replace only if both are vowels.",
+        "shortcut": "Check both endpoints. Replace only if both are vowels. Do not evaluate on already coded characters.",
+        "trap": "Do not evaluate on already coded characters.",
+        "seconds": 20,
+        "example": "Use forward ranks. If both endpoints are vowels, replace both endpoint codes with @. Encode AREA.",
+        "answer": "@ 18 5 @",
+        "solution": "Check A and A; apply the condition before encoding. Result @ 18 5 @.",
+        "variant": {
+          "question": "Use forward ranks. If both endpoints are vowels, replace both endpoint codes with @. Encode BIRD.",
+          "answer": "2 9 18 4",
+          "solution": "Check B and D; apply the condition before encoding. Result 2 9 18 4."
+        },
+        "advanced": {
+          "question": "Use forward ranks. If both endpoints are vowels, replace both endpoint codes with @. Encode ECHO.",
+          "answer": "@ 3 8 @",
+          "solution": "Check E and O; apply the condition before encoding. Result @ 3 8 @."
+        },
+        "check": {
+          "question": "Use forward ranks. If both endpoints are vowels, replace both endpoint codes with @. Encode MATH.",
+          "answer": "13 1 20 8",
+          "feedback": "Check M and H; apply the condition before encoding. Result 13 1 20 8.",
+          "options": [
+            "3 15 12 4",
+            "6 9 19 8",
+            "13 1 20 8",
+            "16 12 1 14",
+            "2 9 18 4"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Use forward ranks. If both endpoints are vowels, replace both endpoint codes with @. Encode AREA.",
+              "answer": "@ 18 5 @"
+            },
+            {
+              "question": "Use forward ranks. If both endpoints are vowels, replace both endpoint codes with @. Encode BIRD.",
+              "answer": "2 9 18 4"
+            },
+            {
+              "question": "Use forward ranks. If both endpoints are vowels, replace both endpoint codes with @. Encode ECHO.",
+              "answer": "@ 3 8 @"
+            },
+            {
+              "question": "Use forward ranks. If both endpoints are vowels, replace both endpoint codes with @. Encode MATH.",
+              "answer": "13 1 20 8"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

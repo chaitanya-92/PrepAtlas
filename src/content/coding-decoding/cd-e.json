@@ -1,0 +1,232 @@
+[
+  {
+    "id": "CD-E",
+    "title": "Substitution",
+    "concepts": [
+      {
+        "id": "CD-E-1",
+        "title": "Renamed objects",
+        "clue": "Real object → new name",
+        "explanation": "A substitution changes the label, not the object's real function.",
+        "method": "Identify the real object, then apply one lookup.",
+        "shortcut": "Identify the real object, then apply one lookup. Do not follow the renaming chain twice.",
+        "trap": "Do not follow the renaming chain twice.",
+        "seconds": 20,
+        "example": "If Pen is called Spoon, Spoon is called Cup, and Cup is called Plate, what is the coded name of the object normally used to write?",
+        "answer": "Spoon",
+        "solution": "The real object is Pen; its assigned name is Spoon.",
+        "variant": {
+          "question": "If Chair is called Table, Table is called Bed, and Bed is called Shelf, what is the coded name of the object normally used to sit?",
+          "answer": "Table",
+          "solution": "The real object is Chair; its assigned name is Table."
+        },
+        "advanced": {
+          "question": "If Clock is called Lamp, Lamp is called Mirror, and Mirror is called Bell, what is the coded name of the object that tells time?",
+          "answer": "Lamp",
+          "solution": "The real object is Clock; its assigned name is Lamp."
+        },
+        "check": {
+          "question": "If Key is called Lock, Lock is called Door, and Door is called Window, what is the coded name of the object used to unlock a lock?",
+          "answer": "Lock",
+          "feedback": "The real object is Key; its assigned name is Lock.",
+          "options": [
+            "Window",
+            "None",
+            "Lock",
+            "Key",
+            "Door"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "If Pen is called Spoon, Spoon is called Cup, and Cup is called Plate, what is the coded name of the object normally used to write?",
+              "answer": "Spoon"
+            },
+            {
+              "question": "If Chair is called Table, Table is called Bed, and Bed is called Shelf, what is the coded name of the object normally used to sit?",
+              "answer": "Table"
+            },
+            {
+              "question": "If Clock is called Lamp, Lamp is called Mirror, and Mirror is called Bell, what is the coded name of the object that tells time?",
+              "answer": "Lamp"
+            },
+            {
+              "question": "If Key is called Lock, Lock is called Door, and Door is called Window, what is the coded name of the object used to unlock a lock?",
+              "answer": "Lock"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-E-2",
+        "title": "Colour renaming",
+        "clue": "Real colour → assigned label",
+        "explanation": "Colour substitutions are fictional labels. The underlying colour remains unchanged.",
+        "method": "Identify the stated real colour, then substitute once.",
+        "shortcut": "Identify the stated real colour, then substitute once. Do not apply successive mappings.",
+        "trap": "Do not apply successive mappings.",
+        "seconds": 20,
+        "example": "Red is called Blue; Blue is called Green. What is the coded colour of a red strawberry?",
+        "answer": "Blue",
+        "solution": "Original colour Red maps to Blue.",
+        "variant": {
+          "question": "Green is called Yellow; Yellow is called Red. What is the coded colour of a green grass?",
+          "answer": "Yellow",
+          "solution": "Original colour Green maps to Yellow."
+        },
+        "advanced": {
+          "question": "Blue is called White; White is called Black. What is the coded colour of a blue sky?",
+          "answer": "White",
+          "solution": "Original colour Blue maps to White."
+        },
+        "check": {
+          "question": "White is called Black; Black is called Yellow. What is the coded colour of a white snow?",
+          "answer": "Black",
+          "feedback": "Original colour White maps to Black.",
+          "options": [
+            "Green",
+            "Yellow",
+            "Black",
+            "Red",
+            "Blue"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Red is called Blue; Blue is called Green. What is the coded colour of a red strawberry?",
+              "answer": "Blue"
+            },
+            {
+              "question": "Green is called Yellow; Yellow is called Red. What is the coded colour of a green grass?",
+              "answer": "Yellow"
+            },
+            {
+              "question": "Blue is called White; White is called Black. What is the coded colour of a blue sky?",
+              "answer": "White"
+            },
+            {
+              "question": "White is called Black; Black is called Yellow. What is the coded colour of a white snow?",
+              "answer": "Black"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-E-3",
+        "title": "Inverse renamed objects",
+        "clue": "Assigned label → real object",
+        "explanation": "A question may ask what an assigned label actually means. The direction is then inverted.",
+        "method": "Find the label on the right side of the dictionary.",
+        "shortcut": "Find the label on the right side of the dictionary. Do not apply the forward map.",
+        "trap": "Do not apply the forward map.",
+        "seconds": 20,
+        "example": "Pen is called Spoon; Spoon is called Cup; Cup is called Plate. Which real object is called Cup?",
+        "answer": "Spoon",
+        "solution": "Spoon→Cup, so reverse that pair.",
+        "variant": {
+          "question": "Chair is called Table; Table is called Bed; Bed is called Shelf. Which real object is called Bed?",
+          "answer": "Table",
+          "solution": "Table→Bed, so reverse that pair."
+        },
+        "advanced": {
+          "question": "Clock is called Lamp; Lamp is called Mirror; Mirror is called Bell. Which real object is called Mirror?",
+          "answer": "Lamp",
+          "solution": "Lamp→Mirror, so reverse that pair."
+        },
+        "check": {
+          "question": "Key is called Lock; Lock is called Door; Door is called Window. Which real object is called Door?",
+          "answer": "Lock",
+          "feedback": "Lock→Door, so reverse that pair.",
+          "options": [
+            "Window",
+            "None",
+            "Lock",
+            "Key",
+            "Door"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Pen is called Spoon; Spoon is called Cup; Cup is called Plate. Which real object is called Cup?",
+              "answer": "Spoon"
+            },
+            {
+              "question": "Chair is called Table; Table is called Bed; Bed is called Shelf. Which real object is called Bed?",
+              "answer": "Table"
+            },
+            {
+              "question": "Clock is called Lamp; Lamp is called Mirror; Mirror is called Bell. Which real object is called Mirror?",
+              "answer": "Lamp"
+            },
+            {
+              "question": "Key is called Lock; Lock is called Door; Door is called Window. Which real object is called Door?",
+              "answer": "Lock"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-E-4",
+        "title": "Repeated substitution",
+        "clue": "Apply exactly two transformations",
+        "explanation": "A chain is used repeatedly only if the instructions explicitly require multiple operations.",
+        "method": "Apply the mapping once, then map its output once more.",
+        "shortcut": "Apply the mapping once, then map its output once more. Ordinary renaming is not repeated substitution.",
+        "trap": "Ordinary renaming is not repeated substitution.",
+        "seconds": 20,
+        "example": "Mappings: Pen→Spoon, Spoon→Cup, Cup→Plate. Starting from Pen, apply exactly two mappings.",
+        "answer": "Cup",
+        "solution": "Pen→Spoon→Cup.",
+        "variant": {
+          "question": "Mappings: Chair→Table, Table→Bed, Bed→Shelf. Starting from Chair, apply exactly two mappings.",
+          "answer": "Bed",
+          "solution": "Chair→Table→Bed."
+        },
+        "advanced": {
+          "question": "Mappings: Clock→Lamp, Lamp→Mirror, Mirror→Bell. Starting from Clock, apply exactly two mappings.",
+          "answer": "Mirror",
+          "solution": "Clock→Lamp→Mirror."
+        },
+        "check": {
+          "question": "Mappings: Key→Lock, Lock→Door, Door→Window. Starting from Key, apply exactly two mappings.",
+          "answer": "Door",
+          "feedback": "Key→Lock→Door.",
+          "options": [
+            "Window",
+            "None",
+            "Door",
+            "Key",
+            "Lock"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Mappings: Pen→Spoon, Spoon→Cup, Cup→Plate. Starting from Pen, apply exactly two mappings.",
+              "answer": "Cup"
+            },
+            {
+              "question": "Mappings: Chair→Table, Table→Bed, Bed→Shelf. Starting from Chair, apply exactly two mappings.",
+              "answer": "Bed"
+            },
+            {
+              "question": "Mappings: Clock→Lamp, Lamp→Mirror, Mirror→Bell. Starting from Clock, apply exactly two mappings.",
+              "answer": "Mirror"
+            },
+            {
+              "question": "Mappings: Key→Lock, Lock→Door, Door→Window. Starting from Key, apply exactly two mappings.",
+              "answer": "Door"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

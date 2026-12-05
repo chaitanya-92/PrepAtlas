@@ -1,0 +1,285 @@
+[
+  {
+    "id": "CD-F",
+    "title": "Deciphering Message Word Codes",
+    "concepts": [
+      {
+        "id": "CD-F-1",
+        "title": "Common word and code",
+        "clue": "Intersection of two statements",
+        "explanation": "Unordered messages with exactly one shared word and one shared code force a correspondence.",
+        "method": "Intersect word sets and code sets.",
+        "shortcut": "Intersect word sets and code sets. Do not align by displayed order.",
+        "trap": "Do not align by displayed order.",
+        "seconds": 20,
+        "example": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\n\"blue yellow white\" = \"su mi le\"\n\"red white black\" = \"ti su za\"\n\"green yellow black\" = \"le ko ti\"\nCode for blue?",
+        "answer": "mi",
+        "solution": "Statements 1 and 2 share only blue and only mi.",
+        "variant": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\n\"pen desk chair\" = \"gu re fi\"\n\"book chair lamp\" = \"ve gu pa\"\n\"paper desk lamp\" = \"fi no ve\"\nCode for pen?",
+          "answer": "re",
+          "solution": "Statements 1 and 2 share only pen and only re."
+        },
+        "advanced": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\n\"milk rice fruit\" = \"mu da ne\"\n\"tea fruit water\" = \"ra mu xi\"\n\"bread rice water\" = \"ne bo ra\"\nCode for milk?",
+          "answer": "da",
+          "solution": "Statements 1 and 2 share only milk and only da."
+        },
+        "check": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\n\"south west up\" = \"pi tu lo\"\n\"north up down\" = \"wa pi ka\"\n\"east west down\" = \"lo se wa\"\nCode for south?",
+          "answer": "tu",
+          "feedback": "Statements 1 and 2 share only south and only tu.",
+          "options": [
+            "lo",
+            "pi",
+            "tu",
+            "ka",
+            "se"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\n\"blue yellow white\" = \"su mi le\"\n\"red white black\" = \"ti su za\"\n\"green yellow black\" = \"le ko ti\"\nCode for blue?",
+              "answer": "mi"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\n\"pen desk chair\" = \"gu re fi\"\n\"book chair lamp\" = \"ve gu pa\"\n\"paper desk lamp\" = \"fi no ve\"\nCode for pen?",
+              "answer": "re"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\n\"milk rice fruit\" = \"mu da ne\"\n\"tea fruit water\" = \"ra mu xi\"\n\"bread rice water\" = \"ne bo ra\"\nCode for milk?",
+              "answer": "da"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\n\"south west up\" = \"pi tu lo\"\n\"north up down\" = \"wa pi ka\"\n\"east west down\" = \"lo se wa\"\nCode for south?",
+              "answer": "tu"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-F-2",
+        "title": "Decode a message token",
+        "clue": "Shared code → shared word",
+        "explanation": "The shared-token method can be used in reverse to recover a word.",
+        "method": "Find two messages containing the token and identify the single common word.",
+        "shortcut": "Find two messages containing the token and identify the single common word. A token's position is not significant.",
+        "trap": "A token's position is not significant.",
+        "seconds": 20,
+        "example": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\n\"blue yellow white\" = \"su mi le\"\n\"red white black\" = \"ti su za\"\n\"green yellow black\" = \"le ko ti\"\nWhich word is coded za?",
+        "answer": "red",
+        "solution": "Statements 1 and 3 share red and za.",
+        "variant": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\n\"pen desk chair\" = \"gu re fi\"\n\"book chair lamp\" = \"ve gu pa\"\n\"paper desk lamp\" = \"fi no ve\"\nWhich word is coded pa?",
+          "answer": "book",
+          "solution": "Statements 1 and 3 share book and pa."
+        },
+        "advanced": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\n\"milk rice fruit\" = \"mu da ne\"\n\"tea fruit water\" = \"ra mu xi\"\n\"bread rice water\" = \"ne bo ra\"\nWhich word is coded xi?",
+          "answer": "tea",
+          "solution": "Statements 1 and 3 share tea and xi."
+        },
+        "check": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\n\"south west up\" = \"pi tu lo\"\n\"north up down\" = \"wa pi ka\"\n\"east west down\" = \"lo se wa\"\nWhich word is coded ka?",
+          "answer": "north",
+          "feedback": "Statements 1 and 3 share north and ka.",
+          "options": [
+            "west",
+            "up",
+            "north",
+            "south",
+            "east"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\n\"blue yellow white\" = \"su mi le\"\n\"red white black\" = \"ti su za\"\n\"green yellow black\" = \"le ko ti\"\nWhich word is coded za?",
+              "answer": "red"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\n\"pen desk chair\" = \"gu re fi\"\n\"book chair lamp\" = \"ve gu pa\"\n\"paper desk lamp\" = \"fi no ve\"\nWhich word is coded pa?",
+              "answer": "book"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\n\"milk rice fruit\" = \"mu da ne\"\n\"tea fruit water\" = \"ra mu xi\"\n\"bread rice water\" = \"ne bo ra\"\nWhich word is coded xi?",
+              "answer": "tea"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\n\"south west up\" = \"pi tu lo\"\n\"north up down\" = \"wa pi ka\"\n\"east west down\" = \"lo se wa\"\nWhich word is coded ka?",
+              "answer": "north"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-F-3",
+        "title": "Multiword message coding",
+        "clue": "Resolve each mapping",
+        "explanation": "Each target word can be resolved separately from reference overlaps.",
+        "method": "Find each correspondence, then output in requested order.",
+        "shortcut": "Find each correspondence, then output in requested order. Do not copy reference code order.",
+        "trap": "Do not copy reference code order.",
+        "seconds": 20,
+        "example": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\n\"blue yellow white\" = \"su mi le\"\n\"red white black\" = \"ti su za\"\n\"green yellow black\" = \"le ko ti\"\nCodes for red and blue in that order?",
+        "answer": "za, mi",
+        "solution": "1∩3 gives red=za; 1∩2 gives blue=mi.",
+        "variant": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\n\"pen desk chair\" = \"gu re fi\"\n\"book chair lamp\" = \"ve gu pa\"\n\"paper desk lamp\" = \"fi no ve\"\nCodes for book and pen in that order?",
+          "answer": "pa, re",
+          "solution": "1∩3 gives book=pa; 1∩2 gives pen=re."
+        },
+        "advanced": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\n\"milk rice fruit\" = \"mu da ne\"\n\"tea fruit water\" = \"ra mu xi\"\n\"bread rice water\" = \"ne bo ra\"\nCodes for tea and milk in that order?",
+          "answer": "xi, da",
+          "solution": "1∩3 gives tea=xi; 1∩2 gives milk=da."
+        },
+        "check": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\n\"south west up\" = \"pi tu lo\"\n\"north up down\" = \"wa pi ka\"\n\"east west down\" = \"lo se wa\"\nCodes for north and south in that order?",
+          "answer": "ka, tu",
+          "feedback": "1∩3 gives north=ka; 1∩2 gives south=tu.",
+          "options": [
+            "lo, pi",
+            "pi, wa",
+            "ka, tu",
+            "tu, ka",
+            "se, lo"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\n\"blue yellow white\" = \"su mi le\"\n\"red white black\" = \"ti su za\"\n\"green yellow black\" = \"le ko ti\"\nCodes for red and blue in that order?",
+              "answer": "za, mi"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\n\"pen desk chair\" = \"gu re fi\"\n\"book chair lamp\" = \"ve gu pa\"\n\"paper desk lamp\" = \"fi no ve\"\nCodes for book and pen in that order?",
+              "answer": "pa, re"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\n\"milk rice fruit\" = \"mu da ne\"\n\"tea fruit water\" = \"ra mu xi\"\n\"bread rice water\" = \"ne bo ra\"\nCodes for tea and milk in that order?",
+              "answer": "xi, da"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\n\"south west up\" = \"pi tu lo\"\n\"north up down\" = \"wa pi ka\"\n\"east west down\" = \"lo se wa\"\nCodes for north and south in that order?",
+              "answer": "ka, tu"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-F-4",
+        "title": "Elimination of confirmed mappings",
+        "clue": "Remove known pairs",
+        "explanation": "After determining two codes in a three-word message, the remaining pair is forced.",
+        "method": "Cross out identified words and codes.",
+        "shortcut": "Cross out identified words and codes. Only eliminate confirmed pairs.",
+        "trap": "Only eliminate confirmed pairs.",
+        "seconds": 20,
+        "example": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\n\"blue yellow white\" = \"su mi le\"\n\"red white black\" = \"ti su za\"\n\"green yellow black\" = \"le ko ti\"\nCode for green?",
+        "answer": "ko",
+        "solution": "Identify blue=mi from 1∩2 and red=za from 1∩3. Remaining code in 1 is ko.",
+        "variant": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\n\"pen desk chair\" = \"gu re fi\"\n\"book chair lamp\" = \"ve gu pa\"\n\"paper desk lamp\" = \"fi no ve\"\nCode for paper?",
+          "answer": "no",
+          "solution": "Identify pen=re from 1∩2 and book=pa from 1∩3. Remaining code in 1 is no."
+        },
+        "advanced": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\n\"milk rice fruit\" = \"mu da ne\"\n\"tea fruit water\" = \"ra mu xi\"\n\"bread rice water\" = \"ne bo ra\"\nCode for bread?",
+          "answer": "bo",
+          "solution": "Identify milk=da from 1∩2 and tea=xi from 1∩3. Remaining code in 1 is bo."
+        },
+        "check": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\n\"south west up\" = \"pi tu lo\"\n\"north up down\" = \"wa pi ka\"\n\"east west down\" = \"lo se wa\"\nCode for east?",
+          "answer": "se",
+          "feedback": "Identify south=tu from 1∩2 and north=ka from 1∩3. Remaining code in 1 is se.",
+          "options": [
+            "lo",
+            "pi",
+            "se",
+            "ka",
+            "tu"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\n\"blue yellow white\" = \"su mi le\"\n\"red white black\" = \"ti su za\"\n\"green yellow black\" = \"le ko ti\"\nCode for green?",
+              "answer": "ko"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\n\"pen desk chair\" = \"gu re fi\"\n\"book chair lamp\" = \"ve gu pa\"\n\"paper desk lamp\" = \"fi no ve\"\nCode for paper?",
+              "answer": "no"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\n\"milk rice fruit\" = \"mu da ne\"\n\"tea fruit water\" = \"ra mu xi\"\n\"bread rice water\" = \"ne bo ra\"\nCode for bread?",
+              "answer": "bo"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\n\"south west up\" = \"pi tu lo\"\n\"north up down\" = \"wa pi ka\"\n\"east west down\" = \"lo se wa\"\nCode for east?",
+              "answer": "se"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-F-5",
+        "title": "Insufficient message information",
+        "clue": "Distinguish ambiguity from uniqueness",
+        "explanation": "One unordered statement with multiple distinct words cannot identify the individual mappings.",
+        "method": "Count remaining possible assignments.",
+        "shortcut": "Count remaining possible assignments. Do not assume word order equals code order.",
+        "trap": "Do not assume word order equals code order.",
+        "seconds": 20,
+        "example": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\nCan red's exact code be uniquely determined?",
+        "answer": "No",
+        "solution": "Three distinct words and three unordered codes permit six bijections.",
+        "variant": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\nCan book's exact code be uniquely determined?",
+          "answer": "No",
+          "solution": "Three distinct words and three unordered codes permit six bijections."
+        },
+        "advanced": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\nCan tea's exact code be uniquely determined?",
+          "answer": "No",
+          "solution": "Three distinct words and three unordered codes permit six bijections."
+        },
+        "check": {
+          "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\nCan north's exact code be uniquely determined?",
+          "answer": "No",
+          "feedback": "Three distinct words and three unordered codes permit six bijections.",
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"red blue green\" = \"ko za mi\"\nCan red's exact code be uniquely determined?",
+              "answer": "No"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"book pen paper\" = \"no pa re\"\nCan book's exact code be uniquely determined?",
+              "answer": "No"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"tea milk bread\" = \"bo xi da\"\nCan tea's exact code be uniquely determined?",
+              "answer": "No"
+            },
+            {
+              "question": "Distinct words have distinct codes; word/code order may differ.\n\"north south east\" = \"se ka tu\"\nCan north's exact code be uniquely determined?",
+              "answer": "No"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

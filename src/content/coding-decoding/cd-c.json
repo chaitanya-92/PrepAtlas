@@ -1,0 +1,881 @@
+[
+  {
+    "id": "CD-C",
+    "title": "Number and Symbol Coding",
+    "concepts": [
+      {
+        "id": "CD-C-1",
+        "title": "Forward position code",
+        "clue": "A=1,…,Z=26",
+        "explanation": "Letters may be represented by their forward alphabet indices.",
+        "method": "Write each rank separated by commas.",
+        "shortcut": "Write each rank separated by commas. Do not concatenate variable-width numbers.",
+        "trap": "Do not concatenate variable-width numbers.",
+        "seconds": 20,
+        "example": "PLAN → 16, 12, 1, 14; MATH → 13, 1, 20, 8. Code BIRD using the same rule. Focus: A=1,…,Z=26.",
+        "answer": "2, 9, 18, 4",
+        "solution": "1. Rule: A=1,…,Z=26.\n2. B=2; I=9; R=18; D=4\n3. Answer: 2, 9, 18, 4.",
+        "variant": {
+          "question": "COLD → 3, 15, 12, 4; FISH → 6, 9, 19, 8. Code DESK using the same rule.",
+          "answer": "4, 5, 19, 11",
+          "solution": "1. Rule: A=1,…,Z=26.\n2. D=4; E=5; S=19; K=11\n3. Answer: 4, 5, 19, 11."
+        },
+        "advanced": {
+          "question": "RING → 18, 9, 14, 7; LAMP → 12, 1, 13, 16. Code WOLF using the same rule.",
+          "answer": "23, 15, 12, 6",
+          "solution": "1. Rule: A=1,…,Z=26.\n2. W=23; O=15; L=12; F=6\n3. Answer: 23, 15, 12, 6."
+        },
+        "check": {
+          "question": "MINT → 13, 9, 14, 20; GATE → 7, 1, 20, 5. Code FROG using the same rule.",
+          "answer": "6, 18, 15, 7",
+          "feedback": "1. Rule: A=1,…,Z=26.\n2. F=6; R=18; O=15; G=7\n3. Answer: 6, 18, 15, 7.",
+          "options": [
+            "2, 9, 18, 4",
+            "3, 15, 12, 4",
+            "6, 18, 15, 7",
+            "16, 12, 1, 14",
+            "13, 1, 20, 8"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "A=1,…,Z=26",
+          "records": [
+            {
+              "refs": [
+                [
+                  "PLAN",
+                  "16, 12, 1, 14"
+                ],
+                [
+                  "MATH",
+                  "13, 1, 20, 8"
+                ]
+              ],
+              "target": "BIRD",
+              "answer": "2, 9, 18, 4"
+            },
+            {
+              "refs": [
+                [
+                  "COLD",
+                  "3, 15, 12, 4"
+                ],
+                [
+                  "FISH",
+                  "6, 9, 19, 8"
+                ]
+              ],
+              "target": "DESK",
+              "answer": "4, 5, 19, 11"
+            },
+            {
+              "refs": [
+                [
+                  "RING",
+                  "18, 9, 14, 7"
+                ],
+                [
+                  "LAMP",
+                  "12, 1, 13, 16"
+                ]
+              ],
+              "target": "WOLF",
+              "answer": "23, 15, 12, 6"
+            },
+            {
+              "refs": [
+                [
+                  "MINT",
+                  "13, 9, 14, 20"
+                ],
+                [
+                  "GATE",
+                  "7, 1, 20, 5"
+                ]
+              ],
+              "target": "FROG",
+              "answer": "6, 18, 15, 7"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-C-2",
+        "title": "Reverse position code",
+        "clue": "Use ranks from Z",
+        "explanation": "Reverse rank equals 27 minus forward rank.",
+        "method": "Subtract every rank from 27.",
+        "shortcut": "Subtract every rank from 27. Use 27, not 26.",
+        "trap": "Use 27, not 26.",
+        "seconds": 20,
+        "example": "BIRD → 25, 18, 9, 23; COLD → 24, 12, 15, 23. Code FISH using the same rule. Focus: Use ranks from Z.",
+        "answer": "21, 18, 8, 19",
+        "solution": "1. Rule: Use ranks from Z.\n2. F: 27−6=21; I: 27−9=18; S: 27−19=8; H: 27−8=19\n3. Answer: 21, 18, 8, 19.",
+        "variant": {
+          "question": "DESK → 23, 22, 8, 16; RING → 9, 18, 13, 20. Code LAMP using the same rule.",
+          "answer": "15, 26, 14, 11",
+          "solution": "1. Rule: Use ranks from Z.\n2. L: 27−12=15; A: 27−1=26; M: 27−13=14; P: 27−16=11\n3. Answer: 15, 26, 14, 11."
+        },
+        "advanced": {
+          "question": "WOLF → 4, 12, 15, 21; MINT → 14, 18, 13, 7. Code GATE using the same rule.",
+          "answer": "20, 26, 7, 22",
+          "solution": "1. Rule: Use ranks from Z.\n2. G: 27−7=20; A: 27−1=26; T: 27−20=7; E: 27−5=22\n3. Answer: 20, 26, 7, 22."
+        },
+        "check": {
+          "question": "FROG → 21, 9, 12, 20; POND → 11, 12, 13, 23. Code LEAF using the same rule.",
+          "answer": "15, 22, 26, 21",
+          "feedback": "1. Rule: Use ranks from Z.\n2. L: 27−12=15; E: 27−5=22; A: 27−1=26; F: 27−6=21\n3. Answer: 15, 22, 26, 21.",
+          "options": [
+            "24, 12, 15, 23",
+            "15, 22, 26, 21",
+            "11, 15, 26, 13",
+            "14, 26, 7, 19",
+            "25, 18, 9, 23"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Use ranks from Z",
+          "records": [
+            {
+              "refs": [
+                [
+                  "BIRD",
+                  "25, 18, 9, 23"
+                ],
+                [
+                  "COLD",
+                  "24, 12, 15, 23"
+                ]
+              ],
+              "target": "FISH",
+              "answer": "21, 18, 8, 19"
+            },
+            {
+              "refs": [
+                [
+                  "DESK",
+                  "23, 22, 8, 16"
+                ],
+                [
+                  "RING",
+                  "9, 18, 13, 20"
+                ]
+              ],
+              "target": "LAMP",
+              "answer": "15, 26, 14, 11"
+            },
+            {
+              "refs": [
+                [
+                  "WOLF",
+                  "4, 12, 15, 21"
+                ],
+                [
+                  "MINT",
+                  "14, 18, 13, 7"
+                ]
+              ],
+              "target": "GATE",
+              "answer": "20, 26, 7, 22"
+            },
+            {
+              "refs": [
+                [
+                  "FROG",
+                  "21, 9, 12, 20"
+                ],
+                [
+                  "POND",
+                  "11, 12, 13, 23"
+                ]
+              ],
+              "target": "LEAF",
+              "answer": "15, 22, 26, 21"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-C-3",
+        "title": "Sum of letter positions",
+        "clue": "Add forward ranks",
+        "explanation": "A word code can aggregate the alphabet positions into one number.",
+        "method": "Write all positions and sum.",
+        "shortcut": "Write all positions and sum. Count repeated letters repeatedly.",
+        "trap": "Count repeated letters repeatedly.",
+        "seconds": 20,
+        "example": "FISH → 42; DESK → 39. Code RING using the same rule. Focus: Add forward ranks.",
+        "answer": "48",
+        "solution": "1. Rule: Add forward ranks.\n2. 18+9+14+7=48\n3. Answer: 48.",
+        "variant": {
+          "question": "LAMP → 42; WOLF → 56. Code MINT using the same rule.",
+          "answer": "56",
+          "solution": "1. Rule: Add forward ranks.\n2. 13+9+14+20=56\n3. Answer: 56."
+        },
+        "advanced": {
+          "question": "GATE → 33; FROG → 46. Code POND using the same rule.",
+          "answer": "49",
+          "solution": "1. Rule: Add forward ranks.\n2. 16+15+14+4=49\n3. Answer: 49."
+        },
+        "check": {
+          "question": "LEAF → 24; STAR → 58. Code BEND using the same rule.",
+          "answer": "25",
+          "feedback": "1. Rule: Add forward ranks.\n2. 2+5+14+4=25\n3. Answer: 25.",
+          "options": [
+            "25",
+            "43",
+            "42",
+            "33",
+            "34"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Add forward ranks",
+          "records": [
+            {
+              "refs": [
+                [
+                  "FISH",
+                  "42"
+                ],
+                [
+                  "DESK",
+                  "39"
+                ]
+              ],
+              "target": "RING",
+              "answer": "48"
+            },
+            {
+              "refs": [
+                [
+                  "LAMP",
+                  "42"
+                ],
+                [
+                  "WOLF",
+                  "56"
+                ]
+              ],
+              "target": "MINT",
+              "answer": "56"
+            },
+            {
+              "refs": [
+                [
+                  "GATE",
+                  "33"
+                ],
+                [
+                  "FROG",
+                  "46"
+                ]
+              ],
+              "target": "POND",
+              "answer": "49"
+            },
+            {
+              "refs": [
+                [
+                  "LEAF",
+                  "24"
+                ],
+                [
+                  "STAR",
+                  "58"
+                ]
+              ],
+              "target": "BEND",
+              "answer": "25"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-C-4",
+        "title": "Product of letter positions",
+        "clue": "Multiply forward ranks",
+        "explanation": "Multiplying the ranks yields a numerical code.",
+        "method": "Multiply the rank of each character.",
+        "shortcut": "Multiply the rank of each character. Do not use only endpoint ranks.",
+        "trap": "Do not use only endpoint ranks.",
+        "seconds": 20,
+        "example": "RING → 15876; LAMP → 2496. Code WOLF using the same rule. Focus: Multiply forward ranks.",
+        "answer": "24840",
+        "solution": "1. Rule: Multiply forward ranks.\n2. 23×15×12×6\n3. Answer: 24840.",
+        "variant": {
+          "question": "MINT → 32760; GATE → 700. Code FROG using the same rule.",
+          "answer": "11340",
+          "solution": "1. Rule: Multiply forward ranks.\n2. 6×18×15×7\n3. Answer: 11340."
+        },
+        "advanced": {
+          "question": "POND → 13440; LEAF → 360. Code STAR using the same rule.",
+          "answer": "6840",
+          "solution": "1. Rule: Multiply forward ranks.\n2. 19×20×1×18\n3. Answer: 6840."
+        },
+        "check": {
+          "question": "BEND → 560; VAST → 8360. Code HORN using the same rule.",
+          "answer": "30240",
+          "feedback": "1. Rule: Multiply forward ranks.\n2. 8×15×18×14\n3. Answer: 30240.",
+          "options": [
+            "2688",
+            "2080",
+            "1296",
+            "2160",
+            "30240"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Multiply forward ranks",
+          "records": [
+            {
+              "refs": [
+                [
+                  "RING",
+                  "15876"
+                ],
+                [
+                  "LAMP",
+                  "2496"
+                ]
+              ],
+              "target": "WOLF",
+              "answer": "24840"
+            },
+            {
+              "refs": [
+                [
+                  "MINT",
+                  "32760"
+                ],
+                [
+                  "GATE",
+                  "700"
+                ]
+              ],
+              "target": "FROG",
+              "answer": "11340"
+            },
+            {
+              "refs": [
+                [
+                  "POND",
+                  "13440"
+                ],
+                [
+                  "LEAF",
+                  "360"
+                ]
+              ],
+              "target": "STAR",
+              "answer": "6840"
+            },
+            {
+              "refs": [
+                [
+                  "BEND",
+                  "560"
+                ],
+                [
+                  "VAST",
+                  "8360"
+                ]
+              ],
+              "target": "HORN",
+              "answer": "30240"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-C-5",
+        "title": "Word length code",
+        "clue": "Count characters",
+        "explanation": "Some codes depend only on word length. Different words of equal length share a code.",
+        "method": "Count each occurrence.",
+        "shortcut": "Count each occurrence. Do not count only distinct letters.",
+        "trap": "Do not count only distinct letters.",
+        "seconds": 20,
+        "example": "A → 1; TO → 2. Code WATERMELON using the same rule. Focus: Count characters.",
+        "answer": "10",
+        "solution": "1. Rule: Count characters.\n2. WATERMELON has 10 letters.\n3. Answer: 10.",
+        "variant": {
+          "question": "COMMUNICATION → 13; CAT → 3. Code BIRD using the same rule.",
+          "answer": "4",
+          "solution": "1. Rule: Count characters.\n2. BIRD has 4 letters.\n3. Answer: 4."
+        },
+        "advanced": {
+          "question": "APPLE → 5; PLANET → 6. Code FLOWERS using the same rule.",
+          "answer": "7",
+          "solution": "1. Rule: Count characters.\n2. FLOWERS has 7 letters.\n3. Answer: 7."
+        },
+        "check": {
+          "question": "NOTEBOOK → 8; BUTTERFLY → 9. Code ELEPHANTS using the same rule.",
+          "answer": "9",
+          "feedback": "1. Rule: Count characters.\n2. ELEPHANTS has 9 letters.\n3. Answer: 9.",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "9",
+            "3"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Count characters",
+          "records": [
+            {
+              "refs": [
+                [
+                  "A",
+                  "1"
+                ],
+                [
+                  "TO",
+                  "2"
+                ]
+              ],
+              "target": "WATERMELON",
+              "answer": "10"
+            },
+            {
+              "refs": [
+                [
+                  "COMMUNICATION",
+                  "13"
+                ],
+                [
+                  "CAT",
+                  "3"
+                ]
+              ],
+              "target": "BIRD",
+              "answer": "4"
+            },
+            {
+              "refs": [
+                [
+                  "APPLE",
+                  "5"
+                ],
+                [
+                  "PLANET",
+                  "6"
+                ]
+              ],
+              "target": "FLOWERS",
+              "answer": "7"
+            },
+            {
+              "refs": [
+                [
+                  "NOTEBOOK",
+                  "8"
+                ],
+                [
+                  "BUTTERFLY",
+                  "9"
+                ]
+              ],
+              "target": "ELEPHANTS",
+              "answer": "9"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-C-6",
+        "title": "Vowel-consonant count",
+        "clue": "Vowels, then consonants",
+        "explanation": "A two-number code can describe letter category counts.",
+        "method": "Count standard vowels; subtract from total length.",
+        "shortcut": "Count standard vowels; subtract from total length. Y is treated as consonant.",
+        "trap": "Y is treated as consonant.",
+        "seconds": 20,
+        "example": "BOOK → 2, 2; STRENGTH → 1, 7. Code SKY using the same rule. Focus: Vowels, then consonants.",
+        "answer": "0, 3",
+        "solution": "1. Rule: Vowels, then consonants.\n2. 0 vowels and 3 consonants.\n3. Answer: 0, 3.",
+        "variant": {
+          "question": "APPLE → 2, 3; QUEUE → 4, 1. Code RHYTHM using the same rule.",
+          "answer": "0, 6",
+          "solution": "1. Rule: Vowels, then consonants.\n2. 0 vowels and 6 consonants.\n3. Answer: 0, 6."
+        },
+        "advanced": {
+          "question": "EDUCATION → 5, 4; TREE → 2, 2. Code RAIN using the same rule.",
+          "answer": "2, 2",
+          "solution": "1. Rule: Vowels, then consonants.\n2. 2 vowels and 2 consonants.\n3. Answer: 2, 2."
+        },
+        "check": {
+          "question": "AUDIO → 4, 1; BREAD → 2, 3. Code CAT using the same rule.",
+          "answer": "1, 2",
+          "feedback": "1. Rule: Vowels, then consonants.\n2. 1 vowels and 2 consonants.\n3. Answer: 1, 2.",
+          "options": [
+            "4, 1",
+            "0, 6",
+            "1, 2",
+            "0, 3",
+            "2, 3"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Vowels, then consonants",
+          "records": [
+            {
+              "refs": [
+                [
+                  "BOOK",
+                  "2, 2"
+                ],
+                [
+                  "STRENGTH",
+                  "1, 7"
+                ]
+              ],
+              "target": "SKY",
+              "answer": "0, 3"
+            },
+            {
+              "refs": [
+                [
+                  "APPLE",
+                  "2, 3"
+                ],
+                [
+                  "QUEUE",
+                  "4, 1"
+                ]
+              ],
+              "target": "RHYTHM",
+              "answer": "0, 6"
+            },
+            {
+              "refs": [
+                [
+                  "EDUCATION",
+                  "5, 4"
+                ],
+                [
+                  "TREE",
+                  "2, 2"
+                ]
+              ],
+              "target": "RAIN",
+              "answer": "2, 2"
+            },
+            {
+              "refs": [
+                [
+                  "AUDIO",
+                  "4, 1"
+                ],
+                [
+                  "BREAD",
+                  "2, 3"
+                ]
+              ],
+              "target": "CAT",
+              "answer": "1, 2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-C-7",
+        "title": "Endpoint arithmetic",
+        "clue": "Multiply first and last ranks",
+        "explanation": "Only the outermost letters contribute under this rule.",
+        "method": "Identify endpoints, convert to positions, multiply.",
+        "shortcut": "Identify endpoints, convert to positions, multiply. Ignore middle letters only when the rule supports it.",
+        "trap": "Ignore middle letters only when the rule supports it.",
+        "seconds": 20,
+        "example": "POND → 64; LEAF → 72. Code STAR using the same rule. Focus: Multiply first and last ranks.",
+        "answer": "342",
+        "solution": "1. Rule: Multiply first and last ranks.\n2. 19×18\n3. Answer: 342.",
+        "variant": {
+          "question": "BEND → 8; VAST → 440. Code HORN using the same rule.",
+          "answer": "112",
+          "solution": "1. Rule: Multiply first and last ranks.\n2. 8×14\n3. Answer: 112."
+        },
+        "advanced": {
+          "question": "JUMP → 160; QUAD → 68. Code PLAN using the same rule.",
+          "answer": "224",
+          "solution": "1. Rule: Multiply first and last ranks.\n2. 16×14\n3. Answer: 224."
+        },
+        "check": {
+          "question": "MATH → 104; BIRD → 8. Code COLD using the same rule.",
+          "answer": "12",
+          "feedback": "1. Rule: Multiply first and last ranks.\n2. 3×4\n3. Answer: 12.",
+          "options": [
+            "48",
+            "12",
+            "224",
+            "104",
+            "8"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Multiply first and last ranks",
+          "records": [
+            {
+              "refs": [
+                [
+                  "POND",
+                  "64"
+                ],
+                [
+                  "LEAF",
+                  "72"
+                ]
+              ],
+              "target": "STAR",
+              "answer": "342"
+            },
+            {
+              "refs": [
+                [
+                  "BEND",
+                  "8"
+                ],
+                [
+                  "VAST",
+                  "440"
+                ]
+              ],
+              "target": "HORN",
+              "answer": "112"
+            },
+            {
+              "refs": [
+                [
+                  "JUMP",
+                  "160"
+                ],
+                [
+                  "QUAD",
+                  "68"
+                ]
+              ],
+              "target": "PLAN",
+              "answer": "224"
+            },
+            {
+              "refs": [
+                [
+                  "MATH",
+                  "104"
+                ],
+                [
+                  "BIRD",
+                  "8"
+                ]
+              ],
+              "target": "COLD",
+              "answer": "12"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-C-8",
+        "title": "Square of position sum",
+        "clue": "Sum then square",
+        "explanation": "An aggregate can undergo an additional mathematical transformation.",
+        "method": "Add ranks before squaring.",
+        "shortcut": "Add ranks before squaring. The sum of squares is different.",
+        "trap": "The sum of squares is different.",
+        "seconds": 20,
+        "example": "STAR → 3364; BEND → 625. Code VAST using the same rule. Focus: Sum then square.",
+        "answer": "3844",
+        "solution": "1. Rule: Sum then square.\n2. 62²=3844.\n3. Answer: 3844.",
+        "variant": {
+          "question": "HORN → 3025; JUMP → 3600. Code QUAD using the same rule.",
+          "answer": "1849",
+          "solution": "1. Rule: Sum then square.\n2. 43²=1849.\n3. Answer: 1849."
+        },
+        "advanced": {
+          "question": "PLAN → 1849; MATH → 1764. Code BIRD using the same rule.",
+          "answer": "1089",
+          "solution": "1. Rule: Sum then square.\n2. 33²=1089.\n3. Answer: 1089."
+        },
+        "check": {
+          "question": "COLD → 1156; FISH → 1764. Code DESK using the same rule.",
+          "answer": "1521",
+          "feedback": "1. Rule: Sum then square.\n2. 39²=1521.\n3. Answer: 1521.",
+          "options": [
+            "1521",
+            "1849",
+            "1764",
+            "1089",
+            "1156"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Sum then square",
+          "records": [
+            {
+              "refs": [
+                [
+                  "STAR",
+                  "3364"
+                ],
+                [
+                  "BEND",
+                  "625"
+                ]
+              ],
+              "target": "VAST",
+              "answer": "3844"
+            },
+            {
+              "refs": [
+                [
+                  "HORN",
+                  "3025"
+                ],
+                [
+                  "JUMP",
+                  "3600"
+                ]
+              ],
+              "target": "QUAD",
+              "answer": "1849"
+            },
+            {
+              "refs": [
+                [
+                  "PLAN",
+                  "1849"
+                ],
+                [
+                  "MATH",
+                  "1764"
+                ]
+              ],
+              "target": "BIRD",
+              "answer": "1089"
+            },
+            {
+              "refs": [
+                [
+                  "COLD",
+                  "1156"
+                ],
+                [
+                  "FISH",
+                  "1764"
+                ]
+              ],
+              "target": "DESK",
+              "answer": "1521"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-C-9",
+        "title": "Symbol category coding",
+        "clue": "Vowels @, consonants #",
+        "explanation": "A many-to-one symbol code preserves category pattern rather than exact letters.",
+        "method": "Classify each character then substitute.",
+        "shortcut": "Classify each character then substitute. The original word usually cannot be uniquely recovered.",
+        "trap": "The original word usually cannot be uniquely recovered.",
+        "seconds": 20,
+        "example": "TEAM → #@@#; MOON → #@@#. Code RHYTHM using the same rule. Focus: Vowels @, consonants #.",
+        "answer": "######",
+        "solution": "1. Rule: Vowels @, consonants #.\n2. R→#; H→#; Y→#; T→#; H→#; M→#\n3. Answer: ######.",
+        "variant": {
+          "question": "QUEUE → #@@@@; AUDIO → @@#@@. Code BIRD using the same rule.",
+          "answer": "#@##",
+          "solution": "1. Rule: Vowels @, consonants #.\n2. B→#; I→@; R→#; D→#\n3. Answer: #@##."
+        },
+        "advanced": {
+          "question": "OASIS → @@#@#; APPLE → @###@. Code CAT using the same rule.",
+          "answer": "#@#",
+          "solution": "1. Rule: Vowels @, consonants #.\n2. C→#; A→@; T→#\n3. Answer: #@#."
+        },
+        "check": {
+          "question": "AREA → @#@@; SKY → ###. Code ECHO using the same rule.",
+          "answer": "@##@",
+          "feedback": "1. Rule: Vowels @, consonants #.\n2. E→@; C→#; H→#; O→@\n3. Answer: @##@.",
+          "options": [
+            "#@#",
+            "@#@@",
+            "###",
+            "#@@#",
+            "@##@"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Vowels @, consonants #",
+          "records": [
+            {
+              "refs": [
+                [
+                  "TEAM",
+                  "#@@#"
+                ],
+                [
+                  "MOON",
+                  "#@@#"
+                ]
+              ],
+              "target": "RHYTHM",
+              "answer": "######"
+            },
+            {
+              "refs": [
+                [
+                  "QUEUE",
+                  "#@@@@"
+                ],
+                [
+                  "AUDIO",
+                  "@@#@@"
+                ]
+              ],
+              "target": "BIRD",
+              "answer": "#@##"
+            },
+            {
+              "refs": [
+                [
+                  "OASIS",
+                  "@@#@#"
+                ],
+                [
+                  "APPLE",
+                  "@###@"
+                ]
+              ],
+              "target": "CAT",
+              "answer": "#@#"
+            },
+            {
+              "refs": [
+                [
+                  "AREA",
+                  "@#@@"
+                ],
+                [
+                  "SKY",
+                  "###"
+                ]
+              ],
+              "target": "ECHO",
+              "answer": "@##@"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

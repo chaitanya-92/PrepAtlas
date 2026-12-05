@@ -1,0 +1,288 @@
+[
+  {
+    "id": "CD-D",
+    "title": "Matrix Coding",
+    "concepts": [
+      {
+        "id": "CD-D-1",
+        "title": "Row-column encoding",
+        "clue": "Row first, column second",
+        "explanation": "A matrix code identifies a cell by its row and column. The alphabet is arranged in a grid, not a single sequence.",
+        "method": "Locate the row and column of each letter and concatenate the two digits.",
+        "shortcut": "Locate the row and column of each letter and concatenate the two digits. Do not reverse coordinate order.",
+        "trap": "Do not reverse coordinate order.",
+        "seconds": 20,
+        "example": "Row first; rows/columns 1–5.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode PLAN.",
+        "answer": "41 32 11 34",
+        "solution": "P→41; L→32; A→11; N→34",
+        "variant": {
+          "question": "Row first; rows/columns 1–5.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode MATH.",
+          "answer": "33 11 45 23",
+          "solution": "M→33; A→11; T→45; H→23"
+        },
+        "advanced": {
+          "question": "Row first; rows/columns 1–5.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode BIRD.",
+          "answer": "12 24 43 14",
+          "solution": "B→12; I→24; R→43; D→14"
+        },
+        "check": {
+          "question": "Row first; rows/columns 1–5.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode COLD.",
+          "answer": "13 35 32 14",
+          "feedback": "C→13; O→35; L→32; D→14",
+          "options": [
+            "12 24 43 14",
+            "21 24 44 23",
+            "13 35 32 14",
+            "41 32 11 34",
+            "33 11 45 23"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Row first; rows/columns 1–5.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode PLAN.",
+              "answer": "41 32 11 34"
+            },
+            {
+              "question": "Row first; rows/columns 1–5.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode MATH.",
+              "answer": "33 11 45 23"
+            },
+            {
+              "question": "Row first; rows/columns 1–5.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode BIRD.",
+              "answer": "12 24 43 14"
+            },
+            {
+              "question": "Row first; rows/columns 1–5.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode COLD.",
+              "answer": "13 35 32 14"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-D-2",
+        "title": "Matrix decoding",
+        "clue": "Coordinate to cell",
+        "explanation": "A two-digit coordinate identifies a row and a column, not an alphabet rank.",
+        "method": "Split into coordinate tokens; look up each cell.",
+        "shortcut": "Split into coordinate tokens; look up each cell. Do not interpret 23 as the 23rd alphabet letter.",
+        "trap": "Do not interpret 23 as the 23rd alphabet letter.",
+        "seconds": 20,
+        "example": "Row first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nDecode 21 24 44 23.",
+        "answer": "FISH",
+        "solution": "21→F; 24→I; 44→S; 23→H",
+        "variant": {
+          "question": "Row first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nDecode 14 15 44 31.",
+          "answer": "DESK",
+          "solution": "14→D; 15→E; 44→S; 31→K"
+        },
+        "advanced": {
+          "question": "Row first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nDecode 43 24 34 22.",
+          "answer": "RING",
+          "solution": "43→R; 24→I; 34→N; 22→G"
+        },
+        "check": {
+          "question": "Row first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nDecode 32 11 33 41.",
+          "answer": "LAMP",
+          "feedback": "32→L; 11→A; 33→M; 41→P",
+          "options": [
+            "BIRD",
+            "COLD",
+            "LAMP",
+            "PLAN",
+            "MATH"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Row first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nDecode 21 24 44 23.",
+              "answer": "FISH"
+            },
+            {
+              "question": "Row first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nDecode 14 15 44 31.",
+              "answer": "DESK"
+            },
+            {
+              "question": "Row first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nDecode 43 24 34 22.",
+              "answer": "RING"
+            },
+            {
+              "question": "Row first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nDecode 32 11 33 41.",
+              "answer": "LAMP"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-D-3",
+        "title": "Column-row encoding",
+        "clue": "Column first, row second",
+        "explanation": "Some tables reverse the coordinate convention. Follow the supplied order.",
+        "method": "Find the cell then output column before row.",
+        "shortcut": "Find the cell then output column before row. Do not use row-first by habit.",
+        "trap": "Do not use row-first by habit.",
+        "seconds": 20,
+        "example": "Column first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode WOLF.",
+        "answer": "35 53 23 12",
+        "solution": "W→35; O→53; L→23; F→12",
+        "variant": {
+          "question": "Column first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode MINT.",
+          "answer": "33 42 43 54",
+          "solution": "M→33; I→42; N→43; T→54"
+        },
+        "advanced": {
+          "question": "Column first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode GATE.",
+          "answer": "22 11 54 51",
+          "solution": "G→22; A→11; T→54; E→51"
+        },
+        "check": {
+          "question": "Column first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode FROG.",
+          "answer": "12 34 53 22",
+          "feedback": "F→12; R→34; O→53; G→22",
+          "options": [
+            "21 42 34 41",
+            "31 53 23 41",
+            "12 34 53 22",
+            "14 23 11 43",
+            "33 11 54 32"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Column first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode WOLF.",
+              "answer": "35 53 23 12"
+            },
+            {
+              "question": "Column first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode MINT.",
+              "answer": "33 42 43 54"
+            },
+            {
+              "question": "Column first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode GATE.",
+              "answer": "22 11 54 51"
+            },
+            {
+              "question": "Column first.\n1: A B C D E\n2: F G H I J\n3: K L M N O\n4: P Q R S T\n5: U V W X Y\nEncode FROG.",
+              "answer": "12 34 53 22"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-D-4",
+        "title": "Shuffled matrix",
+        "clue": "Use actual grid positions",
+        "explanation": "Letters may be arranged in a nonalphabetical matrix. Code depends on placement rather than rank.",
+        "method": "Locate each letter in the displayed matrix.",
+        "shortcut": "Locate each letter in the displayed matrix. Do not reuse a memorised alphabetical grid.",
+        "trap": "Do not reuse a memorised alphabetical grid.",
+        "seconds": 20,
+        "example": "Row first.\n1: Q W E R T\n2: Y U I O P\n3: A S D F G\n4: H J K L X\n5: C V B N M\nEncode BIRD.",
+        "answer": "53 23 14 33",
+        "solution": "B→53; I→23; R→14; D→33",
+        "variant": {
+          "question": "Row first.\n1: Q W E R T\n2: Y U I O P\n3: A S D F G\n4: H J K L X\n5: C V B N M\nEncode COLD.",
+          "answer": "51 24 44 33",
+          "solution": "C→51; O→24; L→44; D→33"
+        },
+        "advanced": {
+          "question": "Row first.\n1: Q W E R T\n2: Y U I O P\n3: A S D F G\n4: H J K L X\n5: C V B N M\nEncode FISH.",
+          "answer": "34 23 32 41",
+          "solution": "F→34; I→23; S→32; H→41"
+        },
+        "check": {
+          "question": "Row first.\n1: Q W E R T\n2: Y U I O P\n3: A S D F G\n4: H J K L X\n5: C V B N M\nEncode DESK.",
+          "answer": "33 13 32 43",
+          "feedback": "D→33; E→13; S→32; K→43",
+          "options": [
+            "53 23 14 33",
+            "51 24 44 33",
+            "33 13 32 43",
+            "25 44 31 54",
+            "55 31 15 41"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Row first.\n1: Q W E R T\n2: Y U I O P\n3: A S D F G\n4: H J K L X\n5: C V B N M\nEncode BIRD.",
+              "answer": "53 23 14 33"
+            },
+            {
+              "question": "Row first.\n1: Q W E R T\n2: Y U I O P\n3: A S D F G\n4: H J K L X\n5: C V B N M\nEncode COLD.",
+              "answer": "51 24 44 33"
+            },
+            {
+              "question": "Row first.\n1: Q W E R T\n2: Y U I O P\n3: A S D F G\n4: H J K L X\n5: C V B N M\nEncode FISH.",
+              "answer": "34 23 32 41"
+            },
+            {
+              "question": "Row first.\n1: Q W E R T\n2: Y U I O P\n3: A S D F G\n4: H J K L X\n5: C V B N M\nEncode DESK.",
+              "answer": "33 13 32 43"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CD-D-5",
+        "title": "Multiple coordinates per letter",
+        "clue": "Validate proposed code against every cell",
+        "explanation": "A matrix can repeat letters. Several coordinate strings may encode the same word, so test the choices rather than assume a unique code.",
+        "method": "Decode each candidate and match it to the target.",
+        "shortcut": "Decode each candidate and match it to the target. Do not assume each letter occurs exactly once.",
+        "trap": "Do not assume each letter occurs exactly once.",
+        "seconds": 20,
+        "example": "Row first.\n1: A B C A\n2: B C A B\n3: C A B C\n4: A B C A\nWhich code represents ABC? Choices: 11 12 13 / 11 11 11 / 12 12 12 / 13 13 13 / 14 14 14",
+        "answer": "11 12 13",
+        "solution": "11→A; 12→B; 13→C",
+        "variant": {
+          "question": "Row first.\n1: A B C A\n2: B C A B\n3: C A B C\n4: A B C A\nWhich code represents CAB? Choices: 11 11 11 / 12 12 12 / 13 13 13 / 14 14 14 / 13 11 12",
+          "answer": "13 11 12",
+          "solution": "13→C; 11→A; 12→B"
+        },
+        "advanced": {
+          "question": "Row first.\n1: A B C A\n2: B C A B\n3: C A B C\n4: A B C A\nWhich code represents BCA? Choices: 12 12 12 / 13 13 13 / 14 14 14 / 12 13 11 / 11 11 11",
+          "answer": "12 13 11",
+          "solution": "12→B; 13→C; 11→A"
+        },
+        "check": {
+          "question": "Row first.\n1: A B C A\n2: B C A B\n3: C A B C\n4: A B C A\nWhich code represents AAC? Choices: 13 13 13 / 14 14 14 / 11 11 13 / 11 11 11 / 12 12 12",
+          "answer": "11 11 13",
+          "feedback": "11→A; 11→A; 13→C",
+          "options": [
+            "13 13 13",
+            "14 14 14",
+            "11 11 13",
+            "11 11 11",
+            "12 12 12"
+          ]
+        },
+        "verification": {
+          "kind": "explicit",
+          "records": [
+            {
+              "question": "Row first.\n1: A B C A\n2: B C A B\n3: C A B C\n4: A B C A\nWhich code represents ABC? Choices: 11 12 13 / 11 11 11 / 12 12 12 / 13 13 13 / 14 14 14",
+              "answer": "11 12 13"
+            },
+            {
+              "question": "Row first.\n1: A B C A\n2: B C A B\n3: C A B C\n4: A B C A\nWhich code represents CAB? Choices: 11 11 11 / 12 12 12 / 13 13 13 / 14 14 14 / 13 11 12",
+              "answer": "13 11 12"
+            },
+            {
+              "question": "Row first.\n1: A B C A\n2: B C A B\n3: C A B C\n4: A B C A\nWhich code represents BCA? Choices: 12 12 12 / 13 13 13 / 14 14 14 / 12 13 11 / 11 11 11",
+              "answer": "12 13 11"
+            },
+            {
+              "question": "Row first.\n1: A B C A\n2: B C A B\n3: C A B C\n4: A B C A\nWhich code represents AAC? Choices: 13 13 13 / 14 14 14 / 11 11 13 / 11 11 11 / 12 12 12",
+              "answer": "11 11 13"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
