@@ -1,4 +1,7 @@
-import modules from './number-series.json';
+import rawModules from './number-series.json';
+import details from './number-series-lessons.json';
+export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};check:{question:string;answer:string;feedback:string}};
+const modules=rawModules.map(m=>({...m,concepts:m.concepts.map(c=>({...c,...(details as Record<string,LessonDetail>)[c.id]}))}));
 import curriculum from './curriculum.json';
 import questions from './practice.json';
 export {modules,curriculum,questions};
