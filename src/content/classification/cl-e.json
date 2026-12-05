@@ -12,25 +12,25 @@
         "shortcut": "Subtract first from second. Check signed rather than absolute differences.",
         "trap": "Check signed rather than absolute differences.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each second value equals the first plus 7). 4 : 11 / 9 : 16 / 13 : 20 / 18 : 25 / 4 : 12",
-        "answer": "4 : 12",
-        "solution": "1. Compare the four matching entries: 4 : 11, 9 : 16, 13 : 20, 18 : 25.\n2. Shared rule: Each second value equals the first plus 7.\n3. 4 : 12 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each second value equals the first plus 7). 4 : 11 / 9 : 16 / 13 : 20 / 18 : 25 / 32 : 40",
+        "answer": "32 : 40",
+        "solution": "1. Test the rule: Each second value equals the first plus 7.\n4 : 11 → expected last value 11 (matches)\n9 : 16 → expected last value 16 (matches)\n13 : 20 → expected last value 20 (matches)\n18 : 25 → expected last value 25 (matches)\n32 : 40 → expected last value 39 (does not match)\n2. Only 32 : 40 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 18 : 25 / 9 : 18 / 24 : 31 / 31 : 38 / 42 : 49",
-          "answer": "9 : 18",
-          "solution": "1. Compare the four matching entries: 18 : 25, 24 : 31, 31 : 38, 42 : 49.\n2. Shared rule: Each second value equals the first plus 7.\n3. 9 : 18 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 18 : 25 / 33 : 42 / 24 : 31 / 31 : 38 / 42 : 49",
+          "answer": "33 : 42",
+          "solution": "1. Test the rule: Each second value equals the first plus 7.\n18 : 25 → expected last value 25 (matches)\n33 : 42 → expected last value 40 (does not match)\n24 : 31 → expected last value 31 (matches)\n31 : 38 → expected last value 38 (matches)\n42 : 49 → expected last value 49 (matches)\n2. Only 33 : 42 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 42 : 49 / 55 : 62 / 4 : 11 / 13 : 23 / 9 : 16",
-          "answer": "13 : 23",
-          "solution": "1. Compare the four matching entries: 42 : 49, 55 : 62, 4 : 11, 9 : 16.\n2. Shared rule: Each second value equals the first plus 7.\n3. 13 : 23 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 42 : 49 / 55 : 62 / 4 : 11 / 34 : 44 / 9 : 16",
+          "answer": "34 : 44",
+          "solution": "1. Test the rule: Each second value equals the first plus 7.\n42 : 49 → expected last value 49 (matches)\n55 : 62 → expected last value 62 (matches)\n4 : 11 → expected last value 11 (matches)\n34 : 44 → expected last value 41 (does not match)\n9 : 16 → expected last value 16 (matches)\n2. Only 34 : 44 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "18 : 29",
-          "feedback": "1. Compare the four matching entries: 9 : 16, 13 : 20, 18 : 25, 24 : 31.\n2. Shared rule: Each second value equals the first plus 7.\n3. 18 : 29 does not satisfy that rule, so it is the odd one out.",
+          "answer": "35 : 46",
+          "feedback": "1. Test the rule: Each second value equals the first plus 7.\n35 : 46 → expected last value 42 (does not match)\n9 : 16 → expected last value 16 (matches)\n13 : 20 → expected last value 20 (matches)\n18 : 25 → expected last value 25 (matches)\n24 : 31 → expected last value 31 (matches)\n2. Only 35 : 46 fails. Select that group.",
           "options": [
-            "18 : 29",
+            "35 : 46",
             "9 : 16",
             "13 : 20",
             "18 : 25",
@@ -47,9 +47,9 @@
                 "9 : 16",
                 "13 : 20",
                 "18 : 25",
-                "4 : 12"
+                "32 : 40"
               ],
-              "answer": "4 : 12",
+              "answer": "32 : 40",
               "common": [
                 "4 : 11",
                 "9 : 16",
@@ -60,12 +60,12 @@
             {
               "options": [
                 "18 : 25",
-                "9 : 18",
+                "33 : 42",
                 "24 : 31",
                 "31 : 38",
                 "42 : 49"
               ],
-              "answer": "9 : 18",
+              "answer": "33 : 42",
               "common": [
                 "18 : 25",
                 "24 : 31",
@@ -78,10 +78,10 @@
                 "42 : 49",
                 "55 : 62",
                 "4 : 11",
-                "13 : 23",
+                "34 : 44",
                 "9 : 16"
               ],
-              "answer": "13 : 23",
+              "answer": "34 : 44",
               "common": [
                 "42 : 49",
                 "55 : 62",
@@ -91,13 +91,13 @@
             },
             {
               "options": [
-                "18 : 29",
+                "35 : 46",
                 "9 : 16",
                 "13 : 20",
                 "18 : 25",
                 "24 : 31"
               ],
-              "answer": "18 : 29",
+              "answer": "35 : 46",
               "common": [
                 "9 : 16",
                 "13 : 20",
@@ -117,26 +117,26 @@
         "shortcut": "Compare second minus first. Do not reverse input and output.",
         "trap": "Do not reverse input and output.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each second value equals the first minus 4). 9 : 6 / 9 : 5 / 14 : 10 / 21 : 17 / 30 : 26",
-        "answer": "9 : 6",
-        "solution": "1. Compare the four matching entries: 9 : 5, 14 : 10, 21 : 17, 30 : 26.\n2. Shared rule: Each second value equals the first minus 4.\n3. 9 : 6 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each second value equals the first minus 4). 32 : 29 / 9 : 5 / 14 : 10 / 21 : 17 / 30 : 26",
+        "answer": "32 : 29",
+        "solution": "1. Test the rule: Each second value equals the first minus 4.\n32 : 29 → expected last value 28 (does not match)\n9 : 5 → expected last value 5 (matches)\n14 : 10 → expected last value 10 (matches)\n21 : 17 → expected last value 17 (matches)\n30 : 26 → expected last value 26 (matches)\n2. Only 32 : 29 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 30 : 26 / 38 : 34 / 14 : 12 / 45 : 41 / 52 : 48",
-          "answer": "14 : 12",
-          "solution": "1. Compare the four matching entries: 30 : 26, 38 : 34, 45 : 41, 52 : 48.\n2. Shared rule: Each second value equals the first minus 4.\n3. 14 : 12 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 30 : 26 / 38 : 34 / 33 : 31 / 45 : 41 / 52 : 48",
+          "answer": "33 : 31",
+          "solution": "1. Test the rule: Each second value equals the first minus 4.\n30 : 26 → expected last value 26 (matches)\n38 : 34 → expected last value 34 (matches)\n33 : 31 → expected last value 29 (does not match)\n45 : 41 → expected last value 41 (matches)\n52 : 48 → expected last value 48 (matches)\n2. Only 33 : 31 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 52 : 48 / 63 : 59 / 9 : 5 / 14 : 10 / 21 : 20",
-          "answer": "21 : 20",
-          "solution": "1. Compare the four matching entries: 52 : 48, 63 : 59, 9 : 5, 14 : 10.\n2. Shared rule: Each second value equals the first minus 4.\n3. 21 : 20 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 52 : 48 / 63 : 59 / 9 : 5 / 14 : 10 / 34 : 33",
+          "answer": "34 : 33",
+          "solution": "1. Test the rule: Each second value equals the first minus 4.\n52 : 48 → expected last value 48 (matches)\n63 : 59 → expected last value 59 (matches)\n9 : 5 → expected last value 5 (matches)\n14 : 10 → expected last value 10 (matches)\n34 : 33 → expected last value 30 (does not match)\n2. Only 34 : 33 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "30 : 30",
-          "feedback": "1. Compare the four matching entries: 14 : 10, 21 : 17, 30 : 26, 38 : 34.\n2. Shared rule: Each second value equals the first minus 4.\n3. 30 : 30 does not satisfy that rule, so it is the odd one out.",
+          "answer": "35 : 35",
+          "feedback": "1. Test the rule: Each second value equals the first minus 4.\n14 : 10 → expected last value 10 (matches)\n35 : 35 → expected last value 31 (does not match)\n21 : 17 → expected last value 17 (matches)\n30 : 26 → expected last value 26 (matches)\n38 : 34 → expected last value 34 (matches)\n2. Only 35 : 35 fails. Select that group.",
           "options": [
             "14 : 10",
-            "30 : 30",
+            "35 : 35",
             "21 : 17",
             "30 : 26",
             "38 : 34"
@@ -148,13 +148,13 @@
           "sets": [
             {
               "options": [
-                "9 : 6",
+                "32 : 29",
                 "9 : 5",
                 "14 : 10",
                 "21 : 17",
                 "30 : 26"
               ],
-              "answer": "9 : 6",
+              "answer": "32 : 29",
               "common": [
                 "9 : 5",
                 "14 : 10",
@@ -166,11 +166,11 @@
               "options": [
                 "30 : 26",
                 "38 : 34",
-                "14 : 12",
+                "33 : 31",
                 "45 : 41",
                 "52 : 48"
               ],
-              "answer": "14 : 12",
+              "answer": "33 : 31",
               "common": [
                 "30 : 26",
                 "38 : 34",
@@ -184,9 +184,9 @@
                 "63 : 59",
                 "9 : 5",
                 "14 : 10",
-                "21 : 20"
+                "34 : 33"
               ],
-              "answer": "21 : 20",
+              "answer": "34 : 33",
               "common": [
                 "52 : 48",
                 "63 : 59",
@@ -197,12 +197,12 @@
             {
               "options": [
                 "14 : 10",
-                "30 : 30",
+                "35 : 35",
                 "21 : 17",
                 "30 : 26",
                 "38 : 34"
               ],
-              "answer": "30 : 30",
+              "answer": "35 : 35",
               "common": [
                 "14 : 10",
                 "21 : 17",
@@ -222,27 +222,27 @@
         "shortcut": "Multiply the first by three. Equal differences do not imply equal ratios.",
         "trap": "Equal differences do not imply equal ratios.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each second value is triple the first). 3 : 9 / 3 : 10 / 5 : 15 / 8 : 24 / 11 : 33",
-        "answer": "3 : 10",
-        "solution": "1. Compare the four matching entries: 3 : 9, 5 : 15, 8 : 24, 11 : 33.\n2. Shared rule: Each second value is triple the first.\n3. 3 : 10 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each second value is triple the first). 3 : 9 / 32 : 97 / 5 : 15 / 8 : 24 / 11 : 33",
+        "answer": "32 : 97",
+        "solution": "1. Test the rule: Each second value is triple the first.\n3 : 9 → expected last value 9 (matches)\n32 : 97 → expected last value 96 (does not match)\n5 : 15 → expected last value 15 (matches)\n8 : 24 → expected last value 24 (matches)\n11 : 33 → expected last value 33 (matches)\n2. Only 32 : 97 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 11 : 33 / 14 : 42 / 17 : 51 / 5 : 17 / 21 : 63",
-          "answer": "5 : 17",
-          "solution": "1. Compare the four matching entries: 11 : 33, 14 : 42, 17 : 51, 21 : 63.\n2. Shared rule: Each second value is triple the first.\n3. 5 : 17 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 11 : 33 / 14 : 42 / 17 : 51 / 33 : 101 / 21 : 63",
+          "answer": "33 : 101",
+          "solution": "1. Test the rule: Each second value is triple the first.\n11 : 33 → expected last value 33 (matches)\n14 : 42 → expected last value 42 (matches)\n17 : 51 → expected last value 51 (matches)\n33 : 101 → expected last value 99 (does not match)\n21 : 63 → expected last value 63 (matches)\n2. Only 33 : 101 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 8 : 27 / 21 : 63 / 25 : 75 / 3 : 9 / 5 : 15",
-          "answer": "8 : 27",
-          "solution": "1. Compare the four matching entries: 21 : 63, 25 : 75, 3 : 9, 5 : 15.\n2. Shared rule: Each second value is triple the first.\n3. 8 : 27 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 34 : 105 / 21 : 63 / 25 : 75 / 3 : 9 / 5 : 15",
+          "answer": "34 : 105",
+          "solution": "1. Test the rule: Each second value is triple the first.\n34 : 105 → expected last value 102 (does not match)\n21 : 63 → expected last value 63 (matches)\n25 : 75 → expected last value 75 (matches)\n3 : 9 → expected last value 9 (matches)\n5 : 15 → expected last value 15 (matches)\n2. Only 34 : 105 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "11 : 37",
-          "feedback": "1. Compare the four matching entries: 5 : 15, 8 : 24, 11 : 33, 14 : 42.\n2. Shared rule: Each second value is triple the first.\n3. 11 : 37 does not satisfy that rule, so it is the odd one out.",
+          "answer": "35 : 109",
+          "feedback": "1. Test the rule: Each second value is triple the first.\n5 : 15 → expected last value 15 (matches)\n8 : 24 → expected last value 24 (matches)\n35 : 109 → expected last value 105 (does not match)\n11 : 33 → expected last value 33 (matches)\n14 : 42 → expected last value 42 (matches)\n2. Only 35 : 109 fails. Select that group.",
           "options": [
             "5 : 15",
             "8 : 24",
-            "11 : 37",
+            "35 : 109",
             "11 : 33",
             "14 : 42"
           ]
@@ -254,12 +254,12 @@
             {
               "options": [
                 "3 : 9",
-                "3 : 10",
+                "32 : 97",
                 "5 : 15",
                 "8 : 24",
                 "11 : 33"
               ],
-              "answer": "3 : 10",
+              "answer": "32 : 97",
               "common": [
                 "3 : 9",
                 "5 : 15",
@@ -272,10 +272,10 @@
                 "11 : 33",
                 "14 : 42",
                 "17 : 51",
-                "5 : 17",
+                "33 : 101",
                 "21 : 63"
               ],
-              "answer": "5 : 17",
+              "answer": "33 : 101",
               "common": [
                 "11 : 33",
                 "14 : 42",
@@ -285,13 +285,13 @@
             },
             {
               "options": [
-                "8 : 27",
+                "34 : 105",
                 "21 : 63",
                 "25 : 75",
                 "3 : 9",
                 "5 : 15"
               ],
-              "answer": "8 : 27",
+              "answer": "34 : 105",
               "common": [
                 "21 : 63",
                 "25 : 75",
@@ -303,11 +303,11 @@
               "options": [
                 "5 : 15",
                 "8 : 24",
-                "11 : 37",
+                "35 : 109",
                 "11 : 33",
                 "14 : 42"
               ],
-              "answer": "11 : 37",
+              "answer": "35 : 109",
               "common": [
                 "5 : 15",
                 "8 : 24",
@@ -327,28 +327,28 @@
         "shortcut": "Divide first by four. Do not reverse the division.",
         "trap": "Do not reverse the division.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each second value equals the first divided by 4). 12 : 3 / 20 : 5 / 12 : 4 / 28 : 7 / 36 : 9",
-        "answer": "12 : 4",
-        "solution": "1. Compare the four matching entries: 12 : 3, 20 : 5, 28 : 7, 36 : 9.\n2. Shared rule: Each second value equals the first divided by 4.\n3. 12 : 4 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each second value equals the first divided by 4). 12 : 3 / 20 : 5 / 100 : 26 / 28 : 7 / 36 : 9",
+        "answer": "100 : 26",
+        "solution": "1. Test the rule: Each second value equals the first divided by 4.\n12 : 3 → expected last value 3 (matches)\n20 : 5 → expected last value 5 (matches)\n100 : 26 → expected last value 25 (does not match)\n28 : 7 → expected last value 7 (matches)\n36 : 9 → expected last value 9 (matches)\n2. Only 100 : 26 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 36 : 9 / 44 : 11 / 52 : 13 / 64 : 16 / 20 : 7",
-          "answer": "20 : 7",
-          "solution": "1. Compare the four matching entries: 36 : 9, 44 : 11, 52 : 13, 64 : 16.\n2. Shared rule: Each second value equals the first divided by 4.\n3. 20 : 7 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 36 : 9 / 44 : 11 / 52 : 13 / 64 : 16 / 104 : 28",
+          "answer": "104 : 28",
+          "solution": "1. Test the rule: Each second value equals the first divided by 4.\n36 : 9 → expected last value 9 (matches)\n44 : 11 → expected last value 11 (matches)\n52 : 13 → expected last value 13 (matches)\n64 : 16 → expected last value 16 (matches)\n104 : 28 → expected last value 26 (does not match)\n2. Only 104 : 28 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 64 : 16 / 28 : 10 / 80 : 20 / 12 : 3 / 20 : 5",
-          "answer": "28 : 10",
-          "solution": "1. Compare the four matching entries: 64 : 16, 80 : 20, 12 : 3, 20 : 5.\n2. Shared rule: Each second value equals the first divided by 4.\n3. 28 : 10 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 64 : 16 / 108 : 30 / 80 : 20 / 12 : 3 / 20 : 5",
+          "answer": "108 : 30",
+          "solution": "1. Test the rule: Each second value equals the first divided by 4.\n64 : 16 → expected last value 16 (matches)\n108 : 30 → expected last value 27 (does not match)\n80 : 20 → expected last value 20 (matches)\n12 : 3 → expected last value 3 (matches)\n20 : 5 → expected last value 5 (matches)\n2. Only 108 : 30 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "36 : 13",
-          "feedback": "1. Compare the four matching entries: 20 : 5, 28 : 7, 36 : 9, 44 : 11.\n2. Shared rule: Each second value equals the first divided by 4.\n3. 36 : 13 does not satisfy that rule, so it is the odd one out.",
+          "answer": "112 : 32",
+          "feedback": "1. Test the rule: Each second value equals the first divided by 4.\n20 : 5 → expected last value 5 (matches)\n28 : 7 → expected last value 7 (matches)\n36 : 9 → expected last value 9 (matches)\n112 : 32 → expected last value 28 (does not match)\n44 : 11 → expected last value 11 (matches)\n2. Only 112 : 32 fails. Select that group.",
           "options": [
             "20 : 5",
             "28 : 7",
             "36 : 9",
-            "36 : 13",
+            "112 : 32",
             "44 : 11"
           ]
         },
@@ -360,11 +360,11 @@
               "options": [
                 "12 : 3",
                 "20 : 5",
-                "12 : 4",
+                "100 : 26",
                 "28 : 7",
                 "36 : 9"
               ],
-              "answer": "12 : 4",
+              "answer": "100 : 26",
               "common": [
                 "12 : 3",
                 "20 : 5",
@@ -378,9 +378,9 @@
                 "44 : 11",
                 "52 : 13",
                 "64 : 16",
-                "20 : 7"
+                "104 : 28"
               ],
-              "answer": "20 : 7",
+              "answer": "104 : 28",
               "common": [
                 "36 : 9",
                 "44 : 11",
@@ -391,12 +391,12 @@
             {
               "options": [
                 "64 : 16",
-                "28 : 10",
+                "108 : 30",
                 "80 : 20",
                 "12 : 3",
                 "20 : 5"
               ],
-              "answer": "28 : 10",
+              "answer": "108 : 30",
               "common": [
                 "64 : 16",
                 "80 : 20",
@@ -409,10 +409,10 @@
                 "20 : 5",
                 "28 : 7",
                 "36 : 9",
-                "36 : 13",
+                "112 : 32",
                 "44 : 11"
               ],
-              "answer": "36 : 13",
+              "answer": "112 : 32",
               "common": [
                 "20 : 5",
                 "28 : 7",
@@ -432,29 +432,29 @@
         "shortcut": "Compare exact squares. Do not double the first value.",
         "trap": "Do not double the first value.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each second value is the square of the first). 3 : 9 / 4 : 16 / 5 : 25 / 3 : 10 / 7 : 49",
-        "answer": "3 : 10",
-        "solution": "1. Compare the four matching entries: 3 : 9, 4 : 16, 5 : 25, 7 : 49.\n2. Shared rule: Each second value is the square of the first.\n3. 3 : 10 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each second value is the square of the first). 3 : 9 / 4 : 16 / 5 : 25 / 32 : 1025 / 7 : 49",
+        "answer": "32 : 1025",
+        "solution": "1. Test the rule: Each second value is the square of the first.\n3 : 9 → expected last value 9 (matches)\n4 : 16 → expected last value 16 (matches)\n5 : 25 → expected last value 25 (matches)\n32 : 1025 → expected last value 1024 (does not match)\n7 : 49 → expected last value 49 (matches)\n2. Only 32 : 1025 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 4 : 18 / 7 : 49 / 8 : 64 / 9 : 81 / 11 : 121",
-          "answer": "4 : 18",
-          "solution": "1. Compare the four matching entries: 7 : 49, 8 : 64, 9 : 81, 11 : 121.\n2. Shared rule: Each second value is the square of the first.\n3. 4 : 18 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 33 : 1091 / 7 : 49 / 8 : 64 / 9 : 81 / 11 : 121",
+          "answer": "33 : 1091",
+          "solution": "1. Test the rule: Each second value is the square of the first.\n33 : 1091 → expected last value 1089 (does not match)\n7 : 49 → expected last value 49 (matches)\n8 : 64 → expected last value 64 (matches)\n9 : 81 → expected last value 81 (matches)\n11 : 121 → expected last value 121 (matches)\n2. Only 33 : 1091 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 11 : 121 / 12 : 144 / 5 : 28 / 3 : 9 / 4 : 16",
-          "answer": "5 : 28",
-          "solution": "1. Compare the four matching entries: 11 : 121, 12 : 144, 3 : 9, 4 : 16.\n2. Shared rule: Each second value is the square of the first.\n3. 5 : 28 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 11 : 121 / 12 : 144 / 34 : 1159 / 3 : 9 / 4 : 16",
+          "answer": "34 : 1159",
+          "solution": "1. Test the rule: Each second value is the square of the first.\n11 : 121 → expected last value 121 (matches)\n12 : 144 → expected last value 144 (matches)\n34 : 1159 → expected last value 1156 (does not match)\n3 : 9 → expected last value 9 (matches)\n4 : 16 → expected last value 16 (matches)\n2. Only 34 : 1159 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "7 : 53",
-          "feedback": "1. Compare the four matching entries: 4 : 16, 5 : 25, 7 : 49, 8 : 64.\n2. Shared rule: Each second value is the square of the first.\n3. 7 : 53 does not satisfy that rule, so it is the odd one out.",
+          "answer": "35 : 1229",
+          "feedback": "1. Test the rule: Each second value is the square of the first.\n4 : 16 → expected last value 16 (matches)\n5 : 25 → expected last value 25 (matches)\n7 : 49 → expected last value 49 (matches)\n8 : 64 → expected last value 64 (matches)\n35 : 1229 → expected last value 1225 (does not match)\n2. Only 35 : 1229 fails. Select that group.",
           "options": [
             "4 : 16",
             "5 : 25",
             "7 : 49",
             "8 : 64",
-            "7 : 53"
+            "35 : 1229"
           ]
         },
         "verification": {
@@ -466,10 +466,10 @@
                 "3 : 9",
                 "4 : 16",
                 "5 : 25",
-                "3 : 10",
+                "32 : 1025",
                 "7 : 49"
               ],
-              "answer": "3 : 10",
+              "answer": "32 : 1025",
               "common": [
                 "3 : 9",
                 "4 : 16",
@@ -479,13 +479,13 @@
             },
             {
               "options": [
-                "4 : 18",
+                "33 : 1091",
                 "7 : 49",
                 "8 : 64",
                 "9 : 81",
                 "11 : 121"
               ],
-              "answer": "4 : 18",
+              "answer": "33 : 1091",
               "common": [
                 "7 : 49",
                 "8 : 64",
@@ -497,11 +497,11 @@
               "options": [
                 "11 : 121",
                 "12 : 144",
-                "5 : 28",
+                "34 : 1159",
                 "3 : 9",
                 "4 : 16"
               ],
-              "answer": "5 : 28",
+              "answer": "34 : 1159",
               "common": [
                 "11 : 121",
                 "12 : 144",
@@ -515,9 +515,9 @@
                 "5 : 25",
                 "7 : 49",
                 "8 : 64",
-                "7 : 53"
+                "35 : 1229"
               ],
-              "answer": "7 : 53",
+              "answer": "35 : 1229",
               "common": [
                 "4 : 16",
                 "5 : 25",
@@ -537,25 +537,25 @@
         "shortcut": "Check exact cubes. Do not multiply the input by three.",
         "trap": "Do not multiply the input by three.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each second value is the cube of the first). 2 : 8 / 3 : 27 / 4 : 64 / 5 : 125 / 2 : 9",
-        "answer": "2 : 9",
-        "solution": "1. Compare the four matching entries: 2 : 8, 3 : 27, 4 : 64, 5 : 125.\n2. Shared rule: Each second value is the cube of the first.\n3. 2 : 9 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each second value is the cube of the first). 2 : 8 / 3 : 27 / 4 : 64 / 5 : 125 / 32 : 32769",
+        "answer": "32 : 32769",
+        "solution": "1. Test the rule: Each second value is the cube of the first.\n2 : 8 → expected last value 8 (matches)\n3 : 27 → expected last value 27 (matches)\n4 : 64 → expected last value 64 (matches)\n5 : 125 → expected last value 125 (matches)\n32 : 32769 → expected last value 32768 (does not match)\n2. Only 32 : 32769 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 5 : 125 / 3 : 29 / 6 : 216 / 7 : 343 / 8 : 512",
-          "answer": "3 : 29",
-          "solution": "1. Compare the four matching entries: 5 : 125, 6 : 216, 7 : 343, 8 : 512.\n2. Shared rule: Each second value is the cube of the first.\n3. 3 : 29 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 5 : 125 / 33 : 35939 / 6 : 216 / 7 : 343 / 8 : 512",
+          "answer": "33 : 35939",
+          "solution": "1. Test the rule: Each second value is the cube of the first.\n5 : 125 → expected last value 125 (matches)\n33 : 35939 → expected last value 35937 (does not match)\n6 : 216 → expected last value 216 (matches)\n7 : 343 → expected last value 343 (matches)\n8 : 512 → expected last value 512 (matches)\n2. Only 33 : 35939 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 8 : 512 / 9 : 729 / 2 : 8 / 4 : 67 / 3 : 27",
-          "answer": "4 : 67",
-          "solution": "1. Compare the four matching entries: 8 : 512, 9 : 729, 2 : 8, 3 : 27.\n2. Shared rule: Each second value is the cube of the first.\n3. 4 : 67 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 8 : 512 / 9 : 729 / 2 : 8 / 34 : 39307 / 3 : 27",
+          "answer": "34 : 39307",
+          "solution": "1. Test the rule: Each second value is the cube of the first.\n8 : 512 → expected last value 512 (matches)\n9 : 729 → expected last value 729 (matches)\n2 : 8 → expected last value 8 (matches)\n34 : 39307 → expected last value 39304 (does not match)\n3 : 27 → expected last value 27 (matches)\n2. Only 34 : 39307 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "5 : 129",
-          "feedback": "1. Compare the four matching entries: 3 : 27, 4 : 64, 5 : 125, 6 : 216.\n2. Shared rule: Each second value is the cube of the first.\n3. 5 : 129 does not satisfy that rule, so it is the odd one out.",
+          "answer": "35 : 42879",
+          "feedback": "1. Test the rule: Each second value is the cube of the first.\n35 : 42879 → expected last value 42875 (does not match)\n3 : 27 → expected last value 27 (matches)\n4 : 64 → expected last value 64 (matches)\n5 : 125 → expected last value 125 (matches)\n6 : 216 → expected last value 216 (matches)\n2. Only 35 : 42879 fails. Select that group.",
           "options": [
-            "5 : 129",
+            "35 : 42879",
             "3 : 27",
             "4 : 64",
             "5 : 125",
@@ -572,9 +572,9 @@
                 "3 : 27",
                 "4 : 64",
                 "5 : 125",
-                "2 : 9"
+                "32 : 32769"
               ],
-              "answer": "2 : 9",
+              "answer": "32 : 32769",
               "common": [
                 "2 : 8",
                 "3 : 27",
@@ -585,12 +585,12 @@
             {
               "options": [
                 "5 : 125",
-                "3 : 29",
+                "33 : 35939",
                 "6 : 216",
                 "7 : 343",
                 "8 : 512"
               ],
-              "answer": "3 : 29",
+              "answer": "33 : 35939",
               "common": [
                 "5 : 125",
                 "6 : 216",
@@ -603,10 +603,10 @@
                 "8 : 512",
                 "9 : 729",
                 "2 : 8",
-                "4 : 67",
+                "34 : 39307",
                 "3 : 27"
               ],
-              "answer": "4 : 67",
+              "answer": "34 : 39307",
               "common": [
                 "8 : 512",
                 "9 : 729",
@@ -616,13 +616,13 @@
             },
             {
               "options": [
-                "5 : 129",
+                "35 : 42879",
                 "3 : 27",
                 "4 : 64",
                 "5 : 125",
                 "6 : 216"
               ],
-              "answer": "5 : 129",
+              "answer": "35 : 42879",
               "common": [
                 "3 : 27",
                 "4 : 64",
@@ -642,26 +642,26 @@
         "shortcut": "Add all digits of the first value. Do not use place values.",
         "trap": "Do not use place values.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each second value equals the digit sum of the first). 123 : 7 / 123 : 6 / 245 : 11 / 306 : 9 / 418 : 13",
-        "answer": "123 : 7",
-        "solution": "1. Compare the four matching entries: 123 : 6, 245 : 11, 306 : 9, 418 : 13.\n2. Shared rule: Each second value equals the digit sum of the first.\n3. 123 : 7 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each second value equals the digit sum of the first). 936 : 19 / 123 : 6 / 245 : 11 / 306 : 9 / 418 : 13",
+        "answer": "936 : 19",
+        "solution": "1. Test the rule: Each second value equals the digit sum of the first.\n936 : 19 → expected last value 18 (does not match)\n123 : 6 → expected last value 6 (matches)\n245 : 11 → expected last value 11 (matches)\n306 : 9 → expected last value 9 (matches)\n418 : 13 → expected last value 13 (matches)\n2. Only 936 : 19 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 418 : 13 / 527 : 14 / 245 : 13 / 639 : 18 / 714 : 12",
-          "answer": "245 : 13",
-          "solution": "1. Compare the four matching entries: 418 : 13, 527 : 14, 639 : 18, 714 : 12.\n2. Shared rule: Each second value equals the digit sum of the first.\n3. 245 : 13 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 418 : 13 / 527 : 14 / 937 : 21 / 639 : 18 / 714 : 12",
+          "answer": "937 : 21",
+          "solution": "1. Test the rule: Each second value equals the digit sum of the first.\n418 : 13 → expected last value 13 (matches)\n527 : 14 → expected last value 14 (matches)\n937 : 21 → expected last value 19 (does not match)\n639 : 18 → expected last value 18 (matches)\n714 : 12 → expected last value 12 (matches)\n2. Only 937 : 21 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 714 : 12 / 825 : 15 / 123 : 6 / 245 : 11 / 306 : 12",
-          "answer": "306 : 12",
-          "solution": "1. Compare the four matching entries: 714 : 12, 825 : 15, 123 : 6, 245 : 11.\n2. Shared rule: Each second value equals the digit sum of the first.\n3. 306 : 12 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 714 : 12 / 825 : 15 / 123 : 6 / 245 : 11 / 938 : 23",
+          "answer": "938 : 23",
+          "solution": "1. Test the rule: Each second value equals the digit sum of the first.\n714 : 12 → expected last value 12 (matches)\n825 : 15 → expected last value 15 (matches)\n123 : 6 → expected last value 6 (matches)\n245 : 11 → expected last value 11 (matches)\n938 : 23 → expected last value 20 (does not match)\n2. Only 938 : 23 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "418 : 17",
-          "feedback": "1. Compare the four matching entries: 245 : 11, 306 : 9, 418 : 13, 527 : 14.\n2. Shared rule: Each second value equals the digit sum of the first.\n3. 418 : 17 does not satisfy that rule, so it is the odd one out.",
+          "answer": "939 : 25",
+          "feedback": "1. Test the rule: Each second value equals the digit sum of the first.\n245 : 11 → expected last value 11 (matches)\n939 : 25 → expected last value 21 (does not match)\n306 : 9 → expected last value 9 (matches)\n418 : 13 → expected last value 13 (matches)\n527 : 14 → expected last value 14 (matches)\n2. Only 939 : 25 fails. Select that group.",
           "options": [
             "245 : 11",
-            "418 : 17",
+            "939 : 25",
             "306 : 9",
             "418 : 13",
             "527 : 14"
@@ -673,13 +673,13 @@
           "sets": [
             {
               "options": [
-                "123 : 7",
+                "936 : 19",
                 "123 : 6",
                 "245 : 11",
                 "306 : 9",
                 "418 : 13"
               ],
-              "answer": "123 : 7",
+              "answer": "936 : 19",
               "common": [
                 "123 : 6",
                 "245 : 11",
@@ -691,11 +691,11 @@
               "options": [
                 "418 : 13",
                 "527 : 14",
-                "245 : 13",
+                "937 : 21",
                 "639 : 18",
                 "714 : 12"
               ],
-              "answer": "245 : 13",
+              "answer": "937 : 21",
               "common": [
                 "418 : 13",
                 "527 : 14",
@@ -709,9 +709,9 @@
                 "825 : 15",
                 "123 : 6",
                 "245 : 11",
-                "306 : 12"
+                "938 : 23"
               ],
-              "answer": "306 : 12",
+              "answer": "938 : 23",
               "common": [
                 "714 : 12",
                 "825 : 15",
@@ -722,12 +722,12 @@
             {
               "options": [
                 "245 : 11",
-                "418 : 17",
+                "939 : 25",
                 "306 : 9",
                 "418 : 13",
                 "527 : 14"
               ],
-              "answer": "418 : 17",
+              "answer": "939 : 25",
               "common": [
                 "245 : 11",
                 "306 : 9",
@@ -747,27 +747,27 @@
         "shortcut": "Subtract twice the first from the second. Apply multiplication before addition.",
         "trap": "Apply multiplication before addition.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each second value equals twice the first plus 3). 4 : 11 / 4 : 12 / 7 : 17 / 9 : 21 / 12 : 27",
-        "answer": "4 : 12",
-        "solution": "1. Compare the four matching entries: 4 : 11, 7 : 17, 9 : 21, 12 : 27.\n2. Shared rule: Each second value equals twice the first plus 3.\n3. 4 : 12 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each second value equals twice the first plus 3). 4 : 11 / 32 : 68 / 7 : 17 / 9 : 21 / 12 : 27",
+        "answer": "32 : 68",
+        "solution": "1. Test the rule: Each second value equals twice the first plus 3.\n4 : 11 → expected last value 11 (matches)\n32 : 68 → expected last value 67 (does not match)\n7 : 17 → expected last value 17 (matches)\n9 : 21 → expected last value 21 (matches)\n12 : 27 → expected last value 27 (matches)\n2. Only 32 : 68 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 12 : 27 / 16 : 35 / 21 : 45 / 7 : 19 / 25 : 53",
-          "answer": "7 : 19",
-          "solution": "1. Compare the four matching entries: 12 : 27, 16 : 35, 21 : 45, 25 : 53.\n2. Shared rule: Each second value equals twice the first plus 3.\n3. 7 : 19 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 12 : 27 / 16 : 35 / 21 : 45 / 33 : 71 / 25 : 53",
+          "answer": "33 : 71",
+          "solution": "1. Test the rule: Each second value equals twice the first plus 3.\n12 : 27 → expected last value 27 (matches)\n16 : 35 → expected last value 35 (matches)\n21 : 45 → expected last value 45 (matches)\n33 : 71 → expected last value 69 (does not match)\n25 : 53 → expected last value 53 (matches)\n2. Only 33 : 71 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 9 : 24 / 25 : 53 / 30 : 63 / 4 : 11 / 7 : 17",
-          "answer": "9 : 24",
-          "solution": "1. Compare the four matching entries: 25 : 53, 30 : 63, 4 : 11, 7 : 17.\n2. Shared rule: Each second value equals twice the first plus 3.\n3. 9 : 24 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 34 : 74 / 25 : 53 / 30 : 63 / 4 : 11 / 7 : 17",
+          "answer": "34 : 74",
+          "solution": "1. Test the rule: Each second value equals twice the first plus 3.\n34 : 74 → expected last value 71 (does not match)\n25 : 53 → expected last value 53 (matches)\n30 : 63 → expected last value 63 (matches)\n4 : 11 → expected last value 11 (matches)\n7 : 17 → expected last value 17 (matches)\n2. Only 34 : 74 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "12 : 31",
-          "feedback": "1. Compare the four matching entries: 7 : 17, 9 : 21, 12 : 27, 16 : 35.\n2. Shared rule: Each second value equals twice the first plus 3.\n3. 12 : 31 does not satisfy that rule, so it is the odd one out.",
+          "answer": "35 : 77",
+          "feedback": "1. Test the rule: Each second value equals twice the first plus 3.\n7 : 17 → expected last value 17 (matches)\n9 : 21 → expected last value 21 (matches)\n35 : 77 → expected last value 73 (does not match)\n12 : 27 → expected last value 27 (matches)\n16 : 35 → expected last value 35 (matches)\n2. Only 35 : 77 fails. Select that group.",
           "options": [
             "7 : 17",
             "9 : 21",
-            "12 : 31",
+            "35 : 77",
             "12 : 27",
             "16 : 35"
           ]
@@ -779,12 +779,12 @@
             {
               "options": [
                 "4 : 11",
-                "4 : 12",
+                "32 : 68",
                 "7 : 17",
                 "9 : 21",
                 "12 : 27"
               ],
-              "answer": "4 : 12",
+              "answer": "32 : 68",
               "common": [
                 "4 : 11",
                 "7 : 17",
@@ -797,10 +797,10 @@
                 "12 : 27",
                 "16 : 35",
                 "21 : 45",
-                "7 : 19",
+                "33 : 71",
                 "25 : 53"
               ],
-              "answer": "7 : 19",
+              "answer": "33 : 71",
               "common": [
                 "12 : 27",
                 "16 : 35",
@@ -810,13 +810,13 @@
             },
             {
               "options": [
-                "9 : 24",
+                "34 : 74",
                 "25 : 53",
                 "30 : 63",
                 "4 : 11",
                 "7 : 17"
               ],
-              "answer": "9 : 24",
+              "answer": "34 : 74",
               "common": [
                 "25 : 53",
                 "30 : 63",
@@ -828,11 +828,11 @@
               "options": [
                 "7 : 17",
                 "9 : 21",
-                "12 : 31",
+                "35 : 77",
                 "12 : 27",
                 "16 : 35"
               ],
-              "answer": "12 : 31",
+              "answer": "35 : 77",
               "common": [
                 "7 : 17",
                 "9 : 21",
@@ -852,28 +852,28 @@
         "shortcut": "Add the first two values. Do not sum all three values.",
         "trap": "Do not sum all three values.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each third value equals the sum of the first two). 2 : 7 : 9 / 4 : 9 : 13 / 2 : 7 : 10 / 5 : 12 : 17 / 6 : 15 : 21",
-        "answer": "2 : 7 : 10",
-        "solution": "1. Compare the four matching entries: 2 : 7 : 9, 4 : 9 : 13, 5 : 12 : 17, 6 : 15 : 21.\n2. Shared rule: Each third value equals the sum of the first two.\n3. 2 : 7 : 10 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each third value equals the sum of the first two). 2 : 7 : 9 / 4 : 9 : 13 / 23 : 31 : 55 / 5 : 12 : 17 / 6 : 15 : 21",
+        "answer": "23 : 31 : 55",
+        "solution": "1. Test the rule: Each third value equals the sum of the first two.\n2 : 7 : 9 → expected last value 9 (matches)\n4 : 9 : 13 → expected last value 13 (matches)\n23 : 31 : 55 → expected last value 54 (does not match)\n5 : 12 : 17 → expected last value 17 (matches)\n6 : 15 : 21 → expected last value 21 (matches)\n2. Only 23 : 31 : 55 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 6 : 15 : 21 / 8 : 13 : 21 / 11 : 17 : 28 / 12 : 19 : 31 / 4 : 9 : 15",
-          "answer": "4 : 9 : 15",
-          "solution": "1. Compare the four matching entries: 6 : 15 : 21, 8 : 13 : 21, 11 : 17 : 28, 12 : 19 : 31.\n2. Shared rule: Each third value equals the sum of the first two.\n3. 4 : 9 : 15 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 6 : 15 : 21 / 8 : 13 : 21 / 11 : 17 : 28 / 12 : 19 : 31 / 24 : 32 : 58",
+          "answer": "24 : 32 : 58",
+          "solution": "1. Test the rule: Each third value equals the sum of the first two.\n6 : 15 : 21 → expected last value 21 (matches)\n8 : 13 : 21 → expected last value 21 (matches)\n11 : 17 : 28 → expected last value 28 (matches)\n12 : 19 : 31 → expected last value 31 (matches)\n24 : 32 : 58 → expected last value 56 (does not match)\n2. Only 24 : 32 : 58 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 12 : 19 : 31 / 5 : 12 : 20 / 15 : 21 : 36 / 2 : 7 : 9 / 4 : 9 : 13",
-          "answer": "5 : 12 : 20",
-          "solution": "1. Compare the four matching entries: 12 : 19 : 31, 15 : 21 : 36, 2 : 7 : 9, 4 : 9 : 13.\n2. Shared rule: Each third value equals the sum of the first two.\n3. 5 : 12 : 20 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 12 : 19 : 31 / 25 : 33 : 61 / 15 : 21 : 36 / 2 : 7 : 9 / 4 : 9 : 13",
+          "answer": "25 : 33 : 61",
+          "solution": "1. Test the rule: Each third value equals the sum of the first two.\n12 : 19 : 31 → expected last value 31 (matches)\n25 : 33 : 61 → expected last value 58 (does not match)\n15 : 21 : 36 → expected last value 36 (matches)\n2 : 7 : 9 → expected last value 9 (matches)\n4 : 9 : 13 → expected last value 13 (matches)\n2. Only 25 : 33 : 61 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "6 : 15 : 25",
-          "feedback": "1. Compare the four matching entries: 4 : 9 : 13, 5 : 12 : 17, 6 : 15 : 21, 8 : 13 : 21.\n2. Shared rule: Each third value equals the sum of the first two.\n3. 6 : 15 : 25 does not satisfy that rule, so it is the odd one out.",
+          "answer": "26 : 34 : 64",
+          "feedback": "1. Test the rule: Each third value equals the sum of the first two.\n4 : 9 : 13 → expected last value 13 (matches)\n5 : 12 : 17 → expected last value 17 (matches)\n6 : 15 : 21 → expected last value 21 (matches)\n26 : 34 : 64 → expected last value 60 (does not match)\n8 : 13 : 21 → expected last value 21 (matches)\n2. Only 26 : 34 : 64 fails. Select that group.",
           "options": [
             "4 : 9 : 13",
             "5 : 12 : 17",
             "6 : 15 : 21",
-            "6 : 15 : 25",
+            "26 : 34 : 64",
             "8 : 13 : 21"
           ]
         },
@@ -885,11 +885,11 @@
               "options": [
                 "2 : 7 : 9",
                 "4 : 9 : 13",
-                "2 : 7 : 10",
+                "23 : 31 : 55",
                 "5 : 12 : 17",
                 "6 : 15 : 21"
               ],
-              "answer": "2 : 7 : 10",
+              "answer": "23 : 31 : 55",
               "common": [
                 "2 : 7 : 9",
                 "4 : 9 : 13",
@@ -903,9 +903,9 @@
                 "8 : 13 : 21",
                 "11 : 17 : 28",
                 "12 : 19 : 31",
-                "4 : 9 : 15"
+                "24 : 32 : 58"
               ],
-              "answer": "4 : 9 : 15",
+              "answer": "24 : 32 : 58",
               "common": [
                 "6 : 15 : 21",
                 "8 : 13 : 21",
@@ -916,12 +916,12 @@
             {
               "options": [
                 "12 : 19 : 31",
-                "5 : 12 : 20",
+                "25 : 33 : 61",
                 "15 : 21 : 36",
                 "2 : 7 : 9",
                 "4 : 9 : 13"
               ],
-              "answer": "5 : 12 : 20",
+              "answer": "25 : 33 : 61",
               "common": [
                 "12 : 19 : 31",
                 "15 : 21 : 36",
@@ -934,10 +934,10 @@
                 "4 : 9 : 13",
                 "5 : 12 : 17",
                 "6 : 15 : 21",
-                "6 : 15 : 25",
+                "26 : 34 : 64",
                 "8 : 13 : 21"
               ],
-              "answer": "6 : 15 : 25",
+              "answer": "26 : 34 : 64",
               "common": [
                 "4 : 9 : 13",
                 "5 : 12 : 17",
@@ -957,29 +957,29 @@
         "shortcut": "Multiply the first two, subtract two. Do not subtract before multiplication.",
         "trap": "Do not subtract before multiplication.",
         "seconds": 22,
-        "example": "Choose the odd one out (focus: each third value equals the first times the second minus 2). 3 : 4 : 10 / 4 : 5 : 18 / 5 : 6 : 28 / 3 : 4 : 11 / 6 : 7 : 40",
-        "answer": "3 : 4 : 11",
-        "solution": "1. Compare the four matching entries: 3 : 4 : 10, 4 : 5 : 18, 5 : 6 : 28, 6 : 7 : 40.\n2. Shared rule: Each third value equals the first times the second minus 2.\n3. 3 : 4 : 11 does not satisfy that rule, so it is the odd one out.",
+        "example": "Choose the odd one out (focus: each third value equals the first times the second minus 2). 3 : 4 : 10 / 4 : 5 : 18 / 5 : 6 : 28 / 23 : 31 : 712 / 6 : 7 : 40",
+        "answer": "23 : 31 : 712",
+        "solution": "1. Test the rule: Each third value equals the first times the second minus 2.\n3 : 4 : 10 → expected last value 10 (matches)\n4 : 5 : 18 → expected last value 18 (matches)\n5 : 6 : 28 → expected last value 28 (matches)\n23 : 31 : 712 → expected last value 711 (does not match)\n6 : 7 : 40 → expected last value 40 (matches)\n2. Only 23 : 31 : 712 fails. Select that group.",
         "variant": {
-          "question": "Choose the odd one out. 4 : 5 : 20 / 6 : 7 : 40 / 7 : 8 : 54 / 8 : 9 : 70 / 9 : 10 : 88",
-          "answer": "4 : 5 : 20",
-          "solution": "1. Compare the four matching entries: 6 : 7 : 40, 7 : 8 : 54, 8 : 9 : 70, 9 : 10 : 88.\n2. Shared rule: Each third value equals the first times the second minus 2.\n3. 4 : 5 : 20 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 24 : 32 : 768 / 6 : 7 : 40 / 7 : 8 : 54 / 8 : 9 : 70 / 9 : 10 : 88",
+          "answer": "24 : 32 : 768",
+          "solution": "1. Test the rule: Each third value equals the first times the second minus 2.\n24 : 32 : 768 → expected last value 766 (does not match)\n6 : 7 : 40 → expected last value 40 (matches)\n7 : 8 : 54 → expected last value 54 (matches)\n8 : 9 : 70 → expected last value 70 (matches)\n9 : 10 : 88 → expected last value 88 (matches)\n2. Only 24 : 32 : 768 fails. Select that group."
         },
         "advanced": {
-          "question": "Choose the odd one out. 9 : 10 : 88 / 10 : 11 : 108 / 5 : 6 : 31 / 3 : 4 : 10 / 4 : 5 : 18",
-          "answer": "5 : 6 : 31",
-          "solution": "1. Compare the four matching entries: 9 : 10 : 88, 10 : 11 : 108, 3 : 4 : 10, 4 : 5 : 18.\n2. Shared rule: Each third value equals the first times the second minus 2.\n3. 5 : 6 : 31 does not satisfy that rule, so it is the odd one out."
+          "question": "Choose the odd one out. 9 : 10 : 88 / 10 : 11 : 108 / 25 : 33 : 826 / 3 : 4 : 10 / 4 : 5 : 18",
+          "answer": "25 : 33 : 826",
+          "solution": "1. Test the rule: Each third value equals the first times the second minus 2.\n9 : 10 : 88 → expected last value 88 (matches)\n10 : 11 : 108 → expected last value 108 (matches)\n25 : 33 : 826 → expected last value 823 (does not match)\n3 : 4 : 10 → expected last value 10 (matches)\n4 : 5 : 18 → expected last value 18 (matches)\n2. Only 25 : 33 : 826 fails. Select that group."
         },
         "check": {
           "question": "Choose the odd one out.",
-          "answer": "6 : 7 : 44",
-          "feedback": "1. Compare the four matching entries: 4 : 5 : 18, 5 : 6 : 28, 6 : 7 : 40, 7 : 8 : 54.\n2. Shared rule: Each third value equals the first times the second minus 2.\n3. 6 : 7 : 44 does not satisfy that rule, so it is the odd one out.",
+          "answer": "26 : 34 : 886",
+          "feedback": "1. Test the rule: Each third value equals the first times the second minus 2.\n4 : 5 : 18 → expected last value 18 (matches)\n5 : 6 : 28 → expected last value 28 (matches)\n6 : 7 : 40 → expected last value 40 (matches)\n7 : 8 : 54 → expected last value 54 (matches)\n26 : 34 : 886 → expected last value 882 (does not match)\n2. Only 26 : 34 : 886 fails. Select that group.",
           "options": [
             "4 : 5 : 18",
             "5 : 6 : 28",
             "6 : 7 : 40",
             "7 : 8 : 54",
-            "6 : 7 : 44"
+            "26 : 34 : 886"
           ]
         },
         "verification": {
@@ -991,10 +991,10 @@
                 "3 : 4 : 10",
                 "4 : 5 : 18",
                 "5 : 6 : 28",
-                "3 : 4 : 11",
+                "23 : 31 : 712",
                 "6 : 7 : 40"
               ],
-              "answer": "3 : 4 : 11",
+              "answer": "23 : 31 : 712",
               "common": [
                 "3 : 4 : 10",
                 "4 : 5 : 18",
@@ -1004,13 +1004,13 @@
             },
             {
               "options": [
-                "4 : 5 : 20",
+                "24 : 32 : 768",
                 "6 : 7 : 40",
                 "7 : 8 : 54",
                 "8 : 9 : 70",
                 "9 : 10 : 88"
               ],
-              "answer": "4 : 5 : 20",
+              "answer": "24 : 32 : 768",
               "common": [
                 "6 : 7 : 40",
                 "7 : 8 : 54",
@@ -1022,11 +1022,11 @@
               "options": [
                 "9 : 10 : 88",
                 "10 : 11 : 108",
-                "5 : 6 : 31",
+                "25 : 33 : 826",
                 "3 : 4 : 10",
                 "4 : 5 : 18"
               ],
-              "answer": "5 : 6 : 31",
+              "answer": "25 : 33 : 826",
               "common": [
                 "9 : 10 : 88",
                 "10 : 11 : 108",
@@ -1040,9 +1040,9 @@
                 "5 : 6 : 28",
                 "6 : 7 : 40",
                 "7 : 8 : 54",
-                "6 : 7 : 44"
+                "26 : 34 : 886"
               ],
-              "answer": "6 : 7 : 44",
+              "answer": "26 : 34 : 886",
               "common": [
                 "4 : 5 : 18",
                 "5 : 6 : 28",

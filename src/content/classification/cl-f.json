@@ -14,21 +14,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each group advances by one position). ABC / DEF / GHI / JKL / ABD",
         "answer": "ABD",
-        "solution": "1. Compare the four matching entries: ABC, DEF, GHI, JKL.\n2. Shared rule: Each group advances by one position.\n3. ABD does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Convert the letters to alphabet positions.\nABC: gaps 1, 1\nDEF: gaps 1, 1\nGHI: gaps 1, 1\nJKL: gaps 1, 1\nABD: gaps 1, 2\n2. Each group advances by one position. Only ABD fails.",
         "variant": {
           "question": "Choose the odd one out. JKL / DFH / MNO / PQR / STU",
           "answer": "DFH",
-          "solution": "1. Compare the four matching entries: JKL, MNO, PQR, STU.\n2. Shared rule: Each group advances by one position.\n3. DFH does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nJKL: gaps 1, 1\nDFH: gaps 2, 2\nMNO: gaps 1, 1\nPQR: gaps 1, 1\nSTU: gaps 1, 1\n2. Each group advances by one position. Only DFH fails."
         },
         "advanced": {
           "question": "Choose the odd one out. STU / VWX / ABC / GIK / DEF",
           "answer": "GIK",
-          "solution": "1. Compare the four matching entries: STU, VWX, ABC, DEF.\n2. Shared rule: Each group advances by one position.\n3. GIK does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nSTU: gaps 1, 1\nVWX: gaps 1, 1\nABC: gaps 1, 1\nGIK: gaps 2, 2\nDEF: gaps 1, 1\n2. Each group advances by one position. Only GIK fails."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "JLN",
-          "feedback": "1. Compare the four matching entries: DEF, GHI, JKL, MNO.\n2. Shared rule: Each group advances by one position.\n3. JLN does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Convert the letters to alphabet positions.\nJLN: gaps 2, 2\nDEF: gaps 1, 1\nGHI: gaps 1, 1\nJKL: gaps 1, 1\nMNO: gaps 1, 1\n2. Each group advances by one position. Only JLN fails.",
           "options": [
             "JLN",
             "DEF",
@@ -119,21 +119,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each group advances by two positions). ACF / ACE / BDF / EGI / HJL",
         "answer": "ACF",
-        "solution": "1. Compare the four matching entries: ACE, BDF, EGI, HJL.\n2. Shared rule: Each group advances by two positions.\n3. ACF does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Convert the letters to alphabet positions.\nACF: gaps 2, 3\nACE: gaps 2, 2\nBDF: gaps 2, 2\nEGI: gaps 2, 2\nHJL: gaps 2, 2\n2. Each group advances by two positions. Only ACF fails.",
         "variant": {
           "question": "Choose the odd one out. HJL / KMO / BDG / NPR / QSU",
           "answer": "BDG",
-          "solution": "1. Compare the four matching entries: HJL, KMO, NPR, QSU.\n2. Shared rule: Each group advances by two positions.\n3. BDG does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nHJL: gaps 2, 2\nKMO: gaps 2, 2\nBDG: gaps 2, 3\nNPR: gaps 2, 2\nQSU: gaps 2, 2\n2. Each group advances by two positions. Only BDG fails."
         },
         "advanced": {
           "question": "Choose the odd one out. QSU / TVX / ACE / BDF / EHK",
           "answer": "EHK",
-          "solution": "1. Compare the four matching entries: QSU, TVX, ACE, BDF.\n2. Shared rule: Each group advances by two positions.\n3. EHK does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nQSU: gaps 2, 2\nTVX: gaps 2, 2\nACE: gaps 2, 2\nBDF: gaps 2, 2\nEHK: gaps 3, 3\n2. Each group advances by two positions. Only EHK fails."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "HKN",
-          "feedback": "1. Compare the four matching entries: BDF, EGI, HJL, KMO.\n2. Shared rule: Each group advances by two positions.\n3. HKN does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Convert the letters to alphabet positions.\nBDF: gaps 2, 2\nHKN: gaps 3, 3\nEGI: gaps 2, 2\nHJL: gaps 2, 2\nKMO: gaps 2, 2\n2. Each group advances by two positions. Only HKN fails.",
           "options": [
             "BDF",
             "HKN",
@@ -224,21 +224,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each group decreases by two positions). ECA / EDC / FDB / IGE / LJH",
         "answer": "EDC",
-        "solution": "1. Compare the four matching entries: ECA, FDB, IGE, LJH.\n2. Shared rule: Each group decreases by two positions.\n3. EDC does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Convert the letters to alphabet positions.\nECA: gaps -2, -2\nEDC: gaps -1, -1\nFDB: gaps -2, -2\nIGE: gaps -2, -2\nLJH: gaps -2, -2\n2. Each group decreases by two positions. Only EDC fails.",
         "variant": {
           "question": "Choose the odd one out. LJH / OMK / RPN / FDBA / USQ",
           "answer": "FDBA",
-          "solution": "1. Compare the four matching entries: LJH, OMK, RPN, USQ.\n2. Shared rule: Each group decreases by two positions.\n3. FDBA does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nLJH: gaps -2, -2\nOMK: gaps -2, -2\nRPN: gaps -2, -2\nFDBA: gaps -2, -2, -1\nUSQ: gaps -2, -2\n2. Each group decreases by two positions. Only FDBA fails."
         },
         "advanced": {
           "question": "Choose the odd one out. IGF / USQ / XVT / ECA / FDB",
           "answer": "IGF",
-          "solution": "1. Compare the four matching entries: USQ, XVT, ECA, FDB.\n2. Shared rule: Each group decreases by two positions.\n3. IGF does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nIGF: gaps -2, -1\nUSQ: gaps -2, -2\nXVT: gaps -2, -2\nECA: gaps -2, -2\nFDB: gaps -2, -2\n2. Each group decreases by two positions. Only IGF fails."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "LJG",
-          "feedback": "1. Compare the four matching entries: FDB, IGE, LJH, OMK.\n2. Shared rule: Each group decreases by two positions.\n3. LJG does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Convert the letters to alphabet positions.\nFDB: gaps -2, -2\nIGE: gaps -2, -2\nLJG: gaps -2, -3\nLJH: gaps -2, -2\nOMK: gaps -2, -2\n2. Each group decreases by two positions. Only LJG fails.",
           "options": [
             "FDB",
             "IGE",
@@ -329,21 +329,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each group has gaps +1 then +2). ABD / BCE / ABC / CDF / DEG",
         "answer": "ABC",
-        "solution": "1. Compare the four matching entries: ABD, BCE, CDF, DEG.\n2. Shared rule: Each group has gaps +1 then +2.\n3. ABC does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Convert the letters to alphabet positions.\nABD: gaps 1, 2\nBCE: gaps 1, 2\nABC: gaps 1, 1\nCDF: gaps 1, 2\nDEG: gaps 1, 2\n2. Each group has gaps +1 then +2. Only ABC fails.",
         "variant": {
           "question": "Choose the odd one out. DEG / EFH / FGI / GHJ / BCD",
           "answer": "BCD",
-          "solution": "1. Compare the four matching entries: DEG, EFH, FGI, GHJ.\n2. Shared rule: Each group has gaps +1 then +2.\n3. BCD does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nDEG: gaps 1, 2\nEFH: gaps 1, 2\nFGI: gaps 1, 2\nGHJ: gaps 1, 2\nBCD: gaps 1, 1\n2. Each group has gaps +1 then +2. Only BCD fails."
         },
         "advanced": {
           "question": "Choose the odd one out. GHJ / CDE / HIK / ABD / BCE",
           "answer": "CDE",
-          "solution": "1. Compare the four matching entries: GHJ, HIK, ABD, BCE.\n2. Shared rule: Each group has gaps +1 then +2.\n3. CDE does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nGHJ: gaps 1, 2\nCDE: gaps 1, 1\nHIK: gaps 1, 2\nABD: gaps 1, 2\nBCE: gaps 1, 2\n2. Each group has gaps +1 then +2. Only CDE fails."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "DEF",
-          "feedback": "1. Compare the four matching entries: BCE, CDF, DEG, EFH.\n2. Shared rule: Each group has gaps +1 then +2.\n3. DEF does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Convert the letters to alphabet positions.\nBCE: gaps 1, 2\nCDF: gaps 1, 2\nDEG: gaps 1, 2\nDEF: gaps 1, 1\nEFH: gaps 1, 2\n2. Each group has gaps +1 then +2. Only DEF fails.",
           "options": [
             "BCE",
             "CDF",
@@ -434,21 +434,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each group has gaps +3 then +1). ADE / BEF / CFG / ACE / DGH",
         "answer": "ACE",
-        "solution": "1. Compare the four matching entries: ADE, BEF, CFG, DGH.\n2. Shared rule: Each group has gaps +3 then +1.\n3. ACE does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Convert the letters to alphabet positions.\nADE: gaps 3, 1\nBEF: gaps 3, 1\nCFG: gaps 3, 1\nACE: gaps 2, 2\nDGH: gaps 3, 1\n2. Each group has gaps +3 then +1. Only ACE fails.",
         "variant": {
           "question": "Choose the odd one out. BDF / DGH / EHI / FIJ / GJK",
           "answer": "BDF",
-          "solution": "1. Compare the four matching entries: DGH, EHI, FIJ, GJK.\n2. Shared rule: Each group has gaps +3 then +1.\n3. BDF does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nBDF: gaps 2, 2\nDGH: gaps 3, 1\nEHI: gaps 3, 1\nFIJ: gaps 3, 1\nGJK: gaps 3, 1\n2. Each group has gaps +3 then +1. Only BDF fails."
         },
         "advanced": {
           "question": "Choose the odd one out. GJK / HKL / CEG / ADE / BEF",
           "answer": "CEG",
-          "solution": "1. Compare the four matching entries: GJK, HKL, ADE, BEF.\n2. Shared rule: Each group has gaps +3 then +1.\n3. CEG does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nGJK: gaps 3, 1\nHKL: gaps 3, 1\nCEG: gaps 2, 2\nADE: gaps 3, 1\nBEF: gaps 3, 1\n2. Each group has gaps +3 then +1. Only CEG fails."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "DFH",
-          "feedback": "1. Compare the four matching entries: BEF, CFG, DGH, EHI.\n2. Shared rule: Each group has gaps +3 then +1.\n3. DFH does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Convert the letters to alphabet positions.\nBEF: gaps 3, 1\nCFG: gaps 3, 1\nDGH: gaps 3, 1\nEHI: gaps 3, 1\nDFH: gaps 2, 2\n2. Each group has gaps +3 then +1. Only DFH fails.",
           "options": [
             "BEF",
             "CFG",
@@ -539,21 +539,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each letter pair has forward positions summing to 27). AZ / BY / CX / DW / AY",
         "answer": "AY",
-        "solution": "1. Compare the four matching entries: AZ, BY, CX, DW.\n2. Shared rule: Each letter pair has forward positions summing to 27.\n3. AY does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Compare all five entries.\n2. AZ, BY, CX, DW satisfy the shared rule: each letter pair has forward positions summing to 27.\n3. AY fails the rule.",
         "variant": {
           "question": "Choose the odd one out. DW / BX / EV / FU / GT",
           "answer": "BX",
-          "solution": "1. Compare the four matching entries: DW, EV, FU, GT.\n2. Shared rule: Each letter pair has forward positions summing to 27.\n3. BX does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Compare all five entries.\n2. DW, EV, FU, GT satisfy the shared rule: each letter pair has forward positions summing to 27.\n3. BX fails the rule."
         },
         "advanced": {
           "question": "Choose the odd one out. GT / HS / AZ / CW / BY",
           "answer": "CW",
-          "solution": "1. Compare the four matching entries: GT, HS, AZ, BY.\n2. Shared rule: Each letter pair has forward positions summing to 27.\n3. CW does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Compare all five entries.\n2. GT, HS, AZ, BY satisfy the shared rule: each letter pair has forward positions summing to 27.\n3. CW fails the rule."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "DV",
-          "feedback": "1. Compare the four matching entries: BY, CX, DW, EV.\n2. Shared rule: Each letter pair has forward positions summing to 27.\n3. DV does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Compare all five entries.\n2. BY, CX, DW, EV satisfy the shared rule: each letter pair has forward positions summing to 27.\n3. DV fails the rule.",
           "options": [
             "DV",
             "BY",
@@ -644,21 +644,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each group moves strictly backward). ABZ / ZWT / YPM / XSK / VQF",
         "answer": "ABZ",
-        "solution": "1. Compare the four matching entries: ZWT, YPM, XSK, VQF.\n2. Shared rule: Each group moves strictly backward.\n3. ABZ does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Convert the letters to alphabet positions.\nABZ: gaps 1, 24\nZWT: gaps -3, -3\nYPM: gaps -9, -3\nXSK: gaps -5, -8\nVQF: gaps -5, -11\n2. Each group moves strictly backward. Only ABZ fails.",
         "variant": {
           "question": "Choose the odd one out. VQF / TNE / ZAB / RJC / PHE",
           "answer": "ZAB",
-          "solution": "1. Compare the four matching entries: VQF, TNE, RJC, PHE.\n2. Shared rule: Each group moves strictly backward.\n3. ZAB does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nVQF: gaps -5, -11\nTNE: gaps -6, -9\nZAB: gaps -25, 1\nRJC: gaps -8, -7\nPHE: gaps -8, -3\n2. Each group moves strictly backward. Only ZAB fails."
         },
         "advanced": {
           "question": "Choose the odd one out. PHE / MFA / ZWT / YPM / QRS",
           "answer": "QRS",
-          "solution": "1. Compare the four matching entries: PHE, MFA, ZWT, YPM.\n2. Shared rule: Each group moves strictly backward.\n3. QRS does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nPHE: gaps -8, -3\nMFA: gaps -7, -5\nZWT: gaps -3, -3\nYPM: gaps -9, -3\nQRS: gaps 1, 1\n2. Each group moves strictly backward. Only QRS fails."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "MNO",
-          "feedback": "1. Compare the four matching entries: YPM, XSK, VQF, TNE.\n2. Shared rule: Each group moves strictly backward.\n3. MNO does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Convert the letters to alphabet positions.\nYPM: gaps -9, -3\nMNO: gaps 1, 1\nXSK: gaps -5, -8\nVQF: gaps -5, -11\nTNE: gaps -6, -9\n2. Each group moves strictly backward. Only MNO fails.",
           "options": [
             "YPM",
             "MNO",
@@ -749,21 +749,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each group contains exactly one standard vowel). BAT / DRY / PEN / PIN / DOG",
         "answer": "DRY",
-        "solution": "1. Compare the four matching entries: BAT, PEN, PIN, DOG.\n2. Shared rule: Each group contains exactly one standard vowel.\n3. DRY does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Compare all five entries.\n2. BAT, PEN, PIN, DOG satisfy the shared rule: each group contains exactly one standard vowel.\n3. DRY fails the rule.",
         "variant": {
           "question": "Choose the odd one out. DOG / SUN / CAT / SKY / HEN",
           "answer": "SKY",
-          "solution": "1. Compare the four matching entries: DOG, SUN, CAT, HEN.\n2. Shared rule: Each group contains exactly one standard vowel.\n3. SKY does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Compare all five entries.\n2. DOG, SUN, CAT, HEN satisfy the shared rule: each group contains exactly one standard vowel.\n3. SKY fails the rule."
         },
         "advanced": {
           "question": "Choose the odd one out. SEE / HEN / CUP / BAT / PEN",
           "answer": "SEE",
-          "solution": "1. Compare the four matching entries: HEN, CUP, BAT, PEN.\n2. Shared rule: Each group contains exactly one standard vowel.\n3. SEE does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Compare all five entries.\n2. HEN, CUP, BAT, PEN satisfy the shared rule: each group contains exactly one standard vowel.\n3. SEE fails the rule."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "SEA",
-          "feedback": "1. Compare the four matching entries: PEN, PIN, DOG, SUN.\n2. Shared rule: Each group contains exactly one standard vowel.\n3. SEA does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Compare all five entries.\n2. PEN, PIN, DOG, SUN satisfy the shared rule: each group contains exactly one standard vowel.\n3. SEA fails the rule.",
           "options": [
             "PEN",
             "PIN",
@@ -854,21 +854,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each three-letter group is palindromic). ABA / BCB / ABC / CDC / DED",
         "answer": "ABC",
-        "solution": "1. Compare the four matching entries: ABA, BCB, CDC, DED.\n2. Shared rule: Each three-letter group is palindromic.\n3. ABC does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Compare all five entries.\n2. ABA, BCB, CDC, DED satisfy the shared rule: each three-letter group is palindromic.\n3. ABC fails the rule.",
         "variant": {
           "question": "Choose the odd one out. DED / EFE / FGF / GHG / BCD",
           "answer": "BCD",
-          "solution": "1. Compare the four matching entries: DED, EFE, FGF, GHG.\n2. Shared rule: Each three-letter group is palindromic.\n3. BCD does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Compare all five entries.\n2. DED, EFE, FGF, GHG satisfy the shared rule: each three-letter group is palindromic.\n3. BCD fails the rule."
         },
         "advanced": {
           "question": "Choose the odd one out. GHG / CDE / HIH / ABA / BCB",
           "answer": "CDE",
-          "solution": "1. Compare the four matching entries: GHG, HIH, ABA, BCB.\n2. Shared rule: Each three-letter group is palindromic.\n3. CDE does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Compare all five entries.\n2. GHG, HIH, ABA, BCB satisfy the shared rule: each three-letter group is palindromic.\n3. CDE fails the rule."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "DEF",
-          "feedback": "1. Compare the four matching entries: BCB, CDC, DED, EFE.\n2. Shared rule: Each three-letter group is palindromic.\n3. DEF does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Compare all five entries.\n2. BCB, CDC, DED, EFE satisfy the shared rule: each three-letter group is palindromic.\n3. DEF fails the rule.",
           "options": [
             "BCB",
             "CDC",
@@ -959,21 +959,21 @@
         "seconds": 20,
         "example": "Choose the odd one out (focus: each group advances by two positions with wrap). XZB / YAC / ZBD / XZA / WYA",
         "answer": "XZA",
-        "solution": "1. Compare the four matching entries: XZB, YAC, ZBD, WYA.\n2. Shared rule: Each group advances by two positions with wrap.\n3. XZA does not satisfy that rule, so it is the odd one out.",
+        "solution": "1. Convert the letters to alphabet positions.\nXZB: gaps 2, 2\nYAC: gaps 2, 2\nZBD: gaps 2, 2\nXZA: gaps 2, 1\nWYA: gaps 2, 2\n2. Each group advances by two positions with wrap. Only XZA fails.",
         "variant": {
           "question": "Choose the odd one out. YAD / WYA / ACE / BDF / CEG",
           "answer": "YAD",
-          "solution": "1. Compare the four matching entries: WYA, ACE, BDF, CEG.\n2. Shared rule: Each group advances by two positions with wrap.\n3. YAD does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nYAD: gaps 2, 3\nWYA: gaps 2, 2\nACE: gaps 2, 2\nBDF: gaps 2, 2\nCEG: gaps 2, 2\n2. Each group advances by two positions with wrap. Only YAD fails."
         },
         "advanced": {
           "question": "Choose the odd one out. CEG / DFH / ZBC / XZB / YAC",
           "answer": "ZBC",
-          "solution": "1. Compare the four matching entries: CEG, DFH, XZB, YAC.\n2. Shared rule: Each group advances by two positions with wrap.\n3. ZBC does not satisfy that rule, so it is the odd one out."
+          "solution": "1. Convert the letters to alphabet positions.\nCEG: gaps 2, 2\nDFH: gaps 2, 2\nZBC: gaps 2, 1\nXZB: gaps 2, 2\nYAC: gaps 2, 2\n2. Each group advances by two positions with wrap. Only ZBC fails."
         },
         "check": {
           "question": "Choose the odd one out.",
           "answer": "WYZ",
-          "feedback": "1. Compare the four matching entries: YAC, ZBD, WYA, ACE.\n2. Shared rule: Each group advances by two positions with wrap.\n3. WYZ does not satisfy that rule, so it is the odd one out.",
+          "feedback": "1. Convert the letters to alphabet positions.\nYAC: gaps 2, 2\nZBD: gaps 2, 2\nWYA: gaps 2, 2\nACE: gaps 2, 2\nWYZ: gaps 2, 1\n2. Each group advances by two positions with wrap. Only WYZ fails.",
           "options": [
             "YAC",
             "ZBD",
