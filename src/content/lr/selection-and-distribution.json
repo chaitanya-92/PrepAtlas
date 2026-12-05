@@ -1,0 +1,176 @@
+[
+  {
+    "id": "LR27-1",
+    "title": "Selection constraints",
+    "concepts": [
+      {
+        "id": "LR27-1-1",
+        "title": "Exactly, at least and at most",
+        "clue": "Exactly, at least and at most",
+        "explanation": "Exactly k fixes count k. At least k gives a lower bound and at most k an upper bound. Use integer counts to combine constraints.",
+        "method": "Translate wording to equalities or inequalities before choosing.",
+        "shortcut": "Exactly k is both at least and at most k.",
+        "trap": "Do not interpret at least as exactly.",
+        "seconds": 35,
+        "example": "Select exactly 3 from A,B,C,D. If A and B selected and C excluded, who else?",
+        "answer": "D",
+        "solution": "Third must be D.",
+        "variant": {
+          "question": "At least 2 selected from 4. Can 3 be selected?",
+          "answer": "Yes",
+          "solution": "3 satisfies lower bound."
+        },
+        "advanced": {
+          "question": "At most 2 selected from 4. Can all 4 be selected?",
+          "answer": "No",
+          "solution": "Exceeds upper bound."
+        },
+        "check": {
+          "question": "Exactly 2 selected from A,B,C. A excluded. Who selected?",
+          "answer": "B, C",
+          "feedback": "Both remaining required."
+        }
+      },
+      {
+        "id": "LR27-1-2",
+        "title": "Mutual inclusion and exclusion",
+        "clue": "Mutual inclusion and exclusion",
+        "explanation": "If selecting A requires B, that is an implication. If A and B cannot coexist, selection of either excludes the other.",
+        "method": "Write implication and incompatibility edges; propagate chosen and excluded status.",
+        "shortcut": "Not B implies not A for A⇒B.",
+        "trap": "Do not interpret A requires B as B requires A.",
+        "seconds": 35,
+        "example": "Exactly 2 of A,B,C; A requires B; A selected. Who else?",
+        "answer": "B",
+        "solution": "Dependency forces B.",
+        "variant": {
+          "question": "A and B cannot coexist. A selected. Is B selected?",
+          "answer": "No",
+          "solution": "Mutual exclusion."
+        },
+        "advanced": {
+          "question": "A requires B; B not selected. A selected?",
+          "answer": "No",
+          "solution": "Contrapositive."
+        },
+        "check": {
+          "question": "Exactly 1 of P,Q. P excluded. Who selected?",
+          "answer": "Q",
+          "feedback": "Exactly one."
+        }
+      },
+      {
+        "id": "LR27-1-3",
+        "title": "Group selection and quotas",
+        "clue": "Group selection and quotas",
+        "explanation": "A selection can require fixed quotas from groups. Track remaining capacities and minimums simultaneously.",
+        "method": "Count selected and available members in each category.",
+        "shortcut": "If remaining quota equals remaining eligible people, all are forced.",
+        "trap": "Do not satisfy total count while violating category quota.",
+        "seconds": 35,
+        "example": "Select 2 from A,B,C and 1 from X,Y. A and B selected, X excluded. Final selection?",
+        "answer": "A, B, Y",
+        "solution": "Quota forces Y.",
+        "variant": {
+          "question": "Select 3 total, at least 2 from group G. Can only 1 G be selected?",
+          "answer": "No",
+          "solution": "Fails quota."
+        },
+        "advanced": {
+          "question": "Choose exactly one from A,B and one from C,D. A,D selected. Is selection valid?",
+          "answer": "Yes",
+          "solution": "One per group."
+        },
+        "check": {
+          "question": "Select exactly 2 from group A,B,C. C excluded. Who?",
+          "answer": "A, B",
+          "feedback": "Both remaining."
+        }
+      },
+      {
+        "id": "LR27-1-4",
+        "title": "Distribution with capacities",
+        "clue": "Distribution with capacities",
+        "explanation": "Distribution assigns items to recipients or bins. Capacity constrains maximum allocation; some puzzles also require exact counts or unique assignments.",
+        "method": "Draw bins with remaining capacity; place forced items before flexible ones.",
+        "shortcut": "Total capacity must be at least total items if all items distributed.",
+        "trap": "Do not assume every bin is full unless totals require it.",
+        "seconds": 35,
+        "example": "6 items, 3 bins capacity 2 each. All items assigned. Items per bin?",
+        "answer": "2",
+        "solution": "Total capacity exactly six.",
+        "variant": {
+          "question": "5 items, 2 bins capacity 2 each. Feasible?",
+          "answer": "No",
+          "solution": "Capacity only four."
+        },
+        "advanced": {
+          "question": "7 identical items; bin A has 3 and B has 2; rest in C. C count?",
+          "answer": "2",
+          "solution": "7−3−2."
+        },
+        "check": {
+          "question": "4 items, 2 bins each exactly 2. A has one. How many more must A receive?",
+          "answer": "1",
+          "feedback": "2−1."
+        }
+      },
+      {
+        "id": "LR27-1-5",
+        "title": "Distinct allocation and pigeonhole",
+        "clue": "Distinct allocation and pigeonhole",
+        "explanation": "If n items occupy k bins, at least one bin contains at least ceil(n/k) items. The bound does not specify which bin.",
+        "method": "Divide item count by bin count and round up for guaranteed maximum lower bound.",
+        "shortcut": "If n>k, some bin has at least two.",
+        "trap": "Do not claim every bin meets the bound.",
+        "seconds": 35,
+        "example": "7 objects in 3 boxes. At least how many in some box?",
+        "answer": "3",
+        "solution": "Ceil(7/3)=3.",
+        "variant": {
+          "question": "13 people distributed among 12 birth months. Must two share a month?",
+          "answer": "Yes",
+          "solution": "13>12."
+        },
+        "advanced": {
+          "question": "10 objects in 4 boxes. Minimum guaranteed largest box count?",
+          "answer": "3",
+          "solution": "Ceil(10/4)=3."
+        },
+        "check": {
+          "question": "9 objects in 4 boxes. At least how many in some box?",
+          "answer": "3",
+          "feedback": "Ceil(9/4)=3."
+        }
+      },
+      {
+        "id": "LR27-1-6",
+        "title": "Conditional allocation and feasibility",
+        "clue": "Conditional allocation and feasibility",
+        "explanation": "Items may be compatible with only some recipients. A feasible allocation meets all constraints, while uniqueness requires only one valid assignment.",
+        "method": "List eligible bins for each item and place singleton choices; propagate exclusions.",
+        "shortcut": "When one item has only one eligible slot, assign it first.",
+        "trap": "Do not force an arbitrary choice without checking alternatives.",
+        "seconds": 35,
+        "example": "A,B,C assigned distinct X,Y,Z. A only X; B cannot Z. C receives?",
+        "answer": "Z",
+        "solution": "A X, B Y, C Z.",
+        "variant": {
+          "question": "P,Q assigned distinct 1,2. Both eligible for both. Unique?",
+          "answer": "No",
+          "solution": "Two assignments."
+        },
+        "advanced": {
+          "question": "A,B,C each assigned one of X,Y,Z uniquely. A X; B Y. C?",
+          "answer": "Z",
+          "solution": "Remaining slot."
+        },
+        "check": {
+          "question": "P,Q,R distinct 1,2,3. P only 2; Q only 1. R?",
+          "answer": "3",
+          "feedback": "Only remaining slot."
+        }
+      }
+    ]
+  }
+]
