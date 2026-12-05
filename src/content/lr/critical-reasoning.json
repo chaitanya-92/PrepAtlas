@@ -1,0 +1,232 @@
+[
+  {
+    "id": "LR21-1",
+    "title": "Argument structure and evaluation",
+    "concepts": [
+      {
+        "id": "LR21-1-1",
+        "title": "Premise, conclusion and inference",
+        "clue": "Premise, conclusion and inference",
+        "explanation": "A premise is evidence offered for a claim. A conclusion is the claim the author wants accepted. An inference is a claim justified by the supplied information, whether or not explicitly stated.",
+        "method": "Underline evidence and conclusion indicators such as because and therefore; paraphrase the conclusion.",
+        "shortcut": "Ask which claim the other statements support.",
+        "trap": "Do not confuse the topic with the conclusion.",
+        "seconds": 35,
+        "example": "All three measured samples were below the limit. Therefore these samples passed the limit test. What is conclusion?",
+        "answer": "These samples passed the limit test",
+        "solution": "The measurement is evidence; passing is the claim supported.",
+        "variant": {
+          "question": "The room is dark because the lamp failed. Which part is the explanation offered?",
+          "answer": "The lamp failed",
+          "solution": "Because introduces the proposed reason."
+        },
+        "advanced": {
+          "question": "The file is compressed; compressed files occupy less space than their uncompressed originals under the stated conditions. Does smaller size follow?",
+          "answer": "Yes",
+          "solution": "Apply the stated rule."
+        },
+        "check": {
+          "question": "The bus is full, so we will take the next bus. What is conclusion?",
+          "answer": "We will take the next bus",
+          "feedback": "The full bus motivates the decision."
+        }
+      },
+      {
+        "id": "LR21-1-2",
+        "title": "Strengthening an argument",
+        "clue": "Strengthening an argument",
+        "explanation": "A strengthening choice makes a conclusion more credible by adding relevant evidence, supporting a missing link or reducing an alternative explanation. It need not prove the conclusion.",
+        "method": "Identify the central reasoning gap; choose evidence that directly narrows it.",
+        "shortcut": "A controlled comparison often strengthens a causal claim.",
+        "trap": "Repeating the conclusion is not new evidence.",
+        "seconds": 35,
+        "example": "Claim: reminders improve punctuality. Which strengthens more: controlled comparison shows improvement, or reminders are blue?",
+        "answer": "Controlled comparison shows improvement",
+        "solution": "Direct evidence addresses effect.",
+        "variant": {
+          "question": "Claim: a smaller container uses less material. Would a verified equal-thickness comparison showing less material strengthen it?",
+          "answer": "Yes",
+          "solution": "Directly tests the claim."
+        },
+        "advanced": {
+          "question": "Claim: a new route reduces average travel time. Does matched traffic-condition data showing a reduction strengthen it?",
+          "answer": "Yes",
+          "solution": "Controls a relevant confounder."
+        },
+        "check": {
+          "question": "Claim: a tool saves time. Does a reliable trial showing faster completion strengthen it?",
+          "answer": "Yes",
+          "feedback": "Evidence directly supports conclusion."
+        }
+      },
+      {
+        "id": "LR21-1-3",
+        "title": "Weakening an argument",
+        "clue": "Weakening an argument",
+        "explanation": "A weakening choice reduces support for the conclusion. It may expose a competing explanation, measurement error, unrepresentative sample or logical exception.",
+        "method": "Find the evidence-to-claim bridge; attack that bridge rather than merely expressing disagreement.",
+        "shortcut": "A plausible competing cause weakens a causal inference.",
+        "trap": "Weakening does not require proving the opposite.",
+        "seconds": 35,
+        "example": "Claim: a new teaching tool caused score gains. Scores also rose equally in a group without it. Weakens?",
+        "answer": "Yes",
+        "solution": "An alternative trend explains gains.",
+        "variant": {
+          "question": "Claim: all products are sound based on a sample. Sample excluded every returned product. Weakens?",
+          "answer": "Yes",
+          "solution": "Sample may be biased."
+        },
+        "advanced": {
+          "question": "Claim: a shortcut reduced travel time. The second trip had much lighter traffic. Weakens?",
+          "answer": "Yes",
+          "solution": "Traffic is a competing cause."
+        },
+        "check": {
+          "question": "Claim: every registered participant attended. A verified registered participant was absent. Weakens?",
+          "answer": "Yes",
+          "feedback": "A counterexample refutes universal claim."
+        }
+      },
+      {
+        "id": "LR21-1-4",
+        "title": "Necessary and sufficient assumptions",
+        "clue": "Necessary and sufficient assumptions",
+        "explanation": "A necessary assumption must hold for a specified argument's reasoning to work; a sufficient assumption, together with premises, guarantees its conclusion. These need not be identical.",
+        "method": "Test necessity by negation; test sufficiency by deriving the conclusion.",
+        "shortcut": "A⇒B makes B necessary for A and A sufficient for B.",
+        "trap": "Do not reverse a conditional.",
+        "seconds": 35,
+        "example": "If a valid pass suffices for entry, does entry necessarily imply valid pass?",
+        "answer": "No",
+        "solution": "Other entry permissions could exist.",
+        "variant": {
+          "question": "If membership is necessary for entry, does entry imply membership?",
+          "answer": "Yes",
+          "solution": "Entry requires membership."
+        },
+        "advanced": {
+          "question": "All A are B. Is being A sufficient for being B?",
+          "answer": "Yes",
+          "solution": "Subset relation."
+        },
+        "check": {
+          "question": "All A are B. Is being B necessary for being A?",
+          "answer": "Yes",
+          "feedback": "Every A is B."
+        }
+      },
+      {
+        "id": "LR21-1-5",
+        "title": "Resolving an apparent paradox",
+        "clue": "Resolving an apparent paradox",
+        "explanation": "A paradox question presents facts that seem inconsistent. A good resolution explains how both can be true without denying either given fact.",
+        "method": "Identify the hidden assumption creating tension; find a distinction in population, timing, units or circumstances.",
+        "shortcut": "Check totals versus averages and rates versus counts.",
+        "trap": "Do not choose an answer that merely restates one side.",
+        "seconds": 35,
+        "example": "Total sales rise while average sales per shop fall. Can additional shops explain both?",
+        "answer": "Yes",
+        "solution": "More shops can raise total despite lower mean.",
+        "variant": {
+          "question": "Travel distance increases while travel time falls. Can increased average speed explain both?",
+          "answer": "Yes",
+          "solution": "Time=distance/speed."
+        },
+        "advanced": {
+          "question": "Attendance count rises but attendance percentage falls. Can a larger eligible group explain both?",
+          "answer": "Yes",
+          "solution": "Denominator rises more quickly."
+        },
+        "check": {
+          "question": "Revenue rises while profit falls. Can higher costs explain both?",
+          "answer": "Yes",
+          "feedback": "Profit equals revenue minus costs."
+        }
+      },
+      {
+        "id": "LR21-1-6",
+        "title": "Evaluating an argument",
+        "clue": "Evaluating an argument",
+        "explanation": "An evaluate question asks what information would change the strength of a claim depending on the answer. It differs from strengthen or weaken because the information may go either way.",
+        "method": "Find the crucial uncertainty and test the implications of yes and no.",
+        "shortcut": "Ask whether answering the question could distinguish rival explanations.",
+        "trap": "Do not select irrelevant facts.",
+        "seconds": 35,
+        "example": "Claim: a policy caused fewer errors. Would knowing whether error rates also fell without the policy help evaluate it?",
+        "answer": "Yes",
+        "solution": "Distinguishes policy effect from shared trend.",
+        "variant": {
+          "question": "Claim: a tool is cheaper over one year. Would annual maintenance costs be useful?",
+          "answer": "Yes",
+          "solution": "Total cost includes maintenance."
+        },
+        "advanced": {
+          "question": "Claim: a room is quieter. Would the wall colour alone evaluate noise?",
+          "answer": "No",
+          "solution": "Colour does not measure noise."
+        },
+        "check": {
+          "question": "Claim: a route is quicker. Would comparable journey-time measurements help?",
+          "answer": "Yes",
+          "feedback": "They test the proposed advantage."
+        }
+      },
+      {
+        "id": "LR21-1-7",
+        "title": "Logical flaws and counterexamples",
+        "clue": "Logical flaws and counterexamples",
+        "explanation": "A valid argument cannot have true premises and false conclusion. Common flaws include converse inference, unsupported generalisation and circular reasoning.",
+        "method": "Try to construct a countermodel where premises hold but conclusion fails.",
+        "shortcut": "One counterexample is enough to refute a universal claim.",
+        "trap": "Do not confuse truth of conclusion with valid reasoning.",
+        "seconds": 35,
+        "example": "All A are B; X is B; therefore X is A. Flaw?",
+        "answer": "Affirming the consequent",
+        "solution": "Membership in B does not imply A.",
+        "variant": {
+          "question": "One worker arrived late; therefore all workers are late. Flaw?",
+          "answer": "Hasty generalisation",
+          "solution": "One case does not establish all."
+        },
+        "advanced": {
+          "question": "A is reliable because A is trustworthy, with no independent reason. Flaw?",
+          "answer": "Circular reasoning",
+          "solution": "Restates the claim."
+        },
+        "check": {
+          "question": "If P then Q; Q true; therefore P true. Valid?",
+          "answer": "No",
+          "feedback": "Converse inference is invalid."
+        }
+      },
+      {
+        "id": "LR21-1-8",
+        "title": "Inference versus author attitude",
+        "clue": "Inference versus author attitude",
+        "explanation": "An inference follows from evidence; the author's attitude is the stance conveyed by language and reasoning. Neither should be expanded beyond the text.",
+        "method": "Separate explicit evaluation from neutral description; distinguish certainty and qualification.",
+        "shortcut": "Words may, likely and some limit the claim.",
+        "trap": "Do not assign emotion or certainty unsupported by wording.",
+        "seconds": 35,
+        "example": "Text: The proposal may reduce costs, but evidence is preliminary. Is author certain it will work?",
+        "answer": "No",
+        "solution": "The claim is qualified.",
+        "variant": {
+          "question": "Text: The report lists five options without evaluating them. Is a preference established?",
+          "answer": "No",
+          "solution": "No evaluative statement."
+        },
+        "advanced": {
+          "question": "Text: The author calls the data insufficient for a firm conclusion. Attitude toward certainty?",
+          "answer": "Cautious",
+          "solution": "Author limits inference."
+        },
+        "check": {
+          "question": "Text: Results suggest improvement, not proof. Is proof claimed?",
+          "answer": "No",
+          "feedback": "The text explicitly distinguishes suggestion from proof."
+        }
+      }
+    ]
+  }
+]
