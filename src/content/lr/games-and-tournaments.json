@@ -1,0 +1,238 @@
+[
+  {
+    "id": "LR28-1",
+    "title": "Tournament fundamentals",
+    "concepts": [
+      {
+        "id": "LR28-1-1",
+        "title": "Round-robin match counts",
+        "clue": "Round-robin match counts",
+        "explanation": "In a single round robin every unordered pair of teams plays once. With n teams, matches=n(n−1)/2. A double round robin doubles that count.",
+        "method": "Count pairs rather than teams' individual fixtures; divide total appearances by two.",
+        "shortcut": "Each team plays n−1 matches in a single round robin.",
+        "trap": "Do not count A versus B and B versus A twice in a single round robin.",
+        "seconds": 35,
+        "example": "Six teams play each other once. Total matches?",
+        "answer": "15",
+        "solution": "6×5/2=15.",
+        "variant": {
+          "question": "Eight teams play each other twice. Total matches?",
+          "answer": "56",
+          "solution": "8×7=56."
+        },
+        "advanced": {
+          "question": "A single round robin has 21 matches. Number of teams?",
+          "answer": "7",
+          "solution": "7×6/2=21."
+        },
+        "check": {
+          "question": "Ten teams play each other once. Matches?",
+          "answer": "45",
+          "feedback": "10×9/2."
+        }
+      },
+      {
+        "id": "LR28-1-2",
+        "title": "Knockout tournaments and byes",
+        "clue": "Knockout tournaments and byes",
+        "explanation": "In single-elimination play each completed match eliminates one contestant. To determine one winner from n contestants, n−1 eliminations are needed. Byes do not eliminate opponents.",
+        "method": "Count eliminations; use bracket size only for rounds and byes.",
+        "shortcut": "For a full 2^k bracket, rounds=k.",
+        "trap": "A bye is not a played match.",
+        "seconds": 35,
+        "example": "16 players in single elimination. Matches?",
+        "answer": "15",
+        "solution": "All but one eliminated.",
+        "variant": {
+          "question": "10 players in a single-elimination tournament with byes. Matches?",
+          "answer": "9",
+          "solution": "Nine players eliminated."
+        },
+        "advanced": {
+          "question": "For a 16-slot bracket with 12 participants and first-round byes only, how many byes?",
+          "answer": "4",
+          "solution": "16−12=4."
+        },
+        "check": {
+          "question": "32 players, full knockout bracket. Number of rounds?",
+          "answer": "5",
+          "feedback": "32=2⁵."
+        }
+      },
+      {
+        "id": "LR28-1-3",
+        "title": "League points tables",
+        "clue": "League points tables",
+        "explanation": "Points depend on the stated scoring scheme. For 3 points per win, 1 per draw and 0 per loss, points=3W+D. Games=W+D+L.",
+        "method": "Write each team's played, won, drawn and lost figures; calculate using the specified scheme.",
+        "shortcut": "Every draw contributes one draw to each participating team.",
+        "trap": "Do not use a familiar scoring rule if the question states another.",
+        "seconds": 35,
+        "example": "Under 3/1/0 scoring, 4 wins, 2 draws, 1 loss. Points?",
+        "answer": "14",
+        "solution": "3×4+2.",
+        "variant": {
+          "question": "Team has 10 games, 6 wins, 1 draw. Losses?",
+          "answer": "3",
+          "solution": "10−6−1."
+        },
+        "advanced": {
+          "question": "Under 2/1/0 scoring, 5 wins and 3 draws. Points?",
+          "answer": "13",
+          "solution": "2×5+3."
+        },
+        "check": {
+          "question": "Under 3/1/0, 3 wins and 4 draws. Points?",
+          "answer": "13",
+          "feedback": "9+4."
+        }
+      },
+      {
+        "id": "LR28-1-4",
+        "title": "Inferring wins and draws",
+        "clue": "Inferring wins and draws",
+        "explanation": "With total games and points, possible W,D,L satisfy nonnegative integer equations. Additional information is needed if several triples satisfy the equations.",
+        "method": "Use G=W+D+L and P=3W+D; enumerate feasible W, then D and L.",
+        "shortcut": "If losses known, W+D=G−L; subtract from P to get 2W.",
+        "trap": "Do not assume points uniquely determine wins.",
+        "seconds": 35,
+        "example": "Under 3/1/0, 6 matches, 0 losses, 14 points. Wins?",
+        "answer": "4",
+        "solution": "W+D=6;3W+D=14;2W=8.",
+        "variant": {
+          "question": "Under 3/1/0, 5 matches, 0 losses, 11 points. Draws?",
+          "answer": "2",
+          "solution": "W=3,D=2."
+        },
+        "advanced": {
+          "question": "Under 3/1/0, 4 matches and 6 points. Are wins uniquely fixed?",
+          "answer": "No",
+          "solution": "W=2,D=0,L=2 and W=1,D=3,L=0 both produce six points."
+        },
+        "check": {
+          "question": "Under 3/1/0, 5 matches, 0 losses, 9 points. Wins?",
+          "answer": "2",
+          "feedback": "2W=9−5=4."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR28-2",
+    "title": "Results and strategy",
+    "concepts": [
+      {
+        "id": "LR28-2-1",
+        "title": "Wins, losses and draws across teams",
+        "clue": "Wins, losses and draws across teams",
+        "explanation": "In a closed league, every decisive match contributes one win and one loss. A drawn match contributes two team-draws. Summing team statistics checks consistency.",
+        "method": "Sum wins, losses and draws over all teams; verify total played appearances equals twice matches.",
+        "shortcut": "Decisive matches=total wins; drawn matches=total draws/2.",
+        "trap": "Do not confuse team-draw count with drawn-match count.",
+        "seconds": 35,
+        "example": "A league records 12 total wins and 8 total team-draws. Total matches?",
+        "answer": "16",
+        "solution": "12 decisive + 4 drawn.",
+        "variant": {
+          "question": "League has 15 matches, 3 draws. Total team wins?",
+          "answer": "12",
+          "solution": "12 decisive matches."
+        },
+        "advanced": {
+          "question": "Four teams each play 3 matches. Sum of played columns?",
+          "answer": "12",
+          "solution": "4×3=12; six games."
+        },
+        "check": {
+          "question": "A closed league has total team-draw count 10. Drawn matches?",
+          "answer": "5",
+          "feedback": "Each match counted twice."
+        }
+      },
+      {
+        "id": "LR28-2-2",
+        "title": "Qualification and tie-breaks",
+        "clue": "Qualification and tie-breaks",
+        "explanation": "Ranking may depend on points, then stated tie-break criteria. A higher primary score beats any secondary advantage. If all supplied tie-breaks are tied, rank may remain unresolved.",
+        "method": "Sort by the stated primary metric, then compare tied teams on secondary metrics in order.",
+        "shortcut": "Never use goal difference unless the rules permit it.",
+        "trap": "Do not infer qualification from a partial table.",
+        "seconds": 35,
+        "example": "A has 12 points, B 11, B better goal difference. Ranking by points first, who ranks higher?",
+        "answer": "A",
+        "solution": "Primary points decide.",
+        "variant": {
+          "question": "A and B both 10 points; A goal difference +3, B +5. Goal difference tie-break. Higher?",
+          "answer": "B",
+          "solution": "+5 exceeds +3."
+        },
+        "advanced": {
+          "question": "Top two qualify; A=15,B=12,C=8,D=6 points. Qualifiers?",
+          "answer": "A, B",
+          "solution": "Highest two."
+        },
+        "check": {
+          "question": "A and B tied on all supplied metrics. Can their unique ranks be determined?",
+          "answer": "No",
+          "feedback": "No further tie-break supplied."
+        }
+      },
+      {
+        "id": "LR28-2-3",
+        "title": "Scheduling rounds and constraints",
+        "clue": "Scheduling rounds and constraints",
+        "explanation": "A team plays at most one match per round in a conventional round-robin schedule. For even n, a round can host n/2 matches; for odd n, floor(n/2) with at least one bye.",
+        "method": "Divide match count by maximum simultaneous fixtures to obtain a lower bound; standard round-robin schedules achieve n−1 rounds for even n and n for odd n.",
+        "shortcut": "Odd team count requires a bye in each full round.",
+        "trap": "Do not count fixtures as rounds.",
+        "seconds": 35,
+        "example": "Eight teams, single round robin, one game per team per round. Minimum rounds?",
+        "answer": "7",
+        "solution": "28 matches /4 per round=7.",
+        "variant": {
+          "question": "Five teams, same rule. Minimum rounds?",
+          "answer": "5",
+          "solution": "10 matches /2 per round=5."
+        },
+        "advanced": {
+          "question": "Six teams, maximum fixtures per round?",
+          "answer": "3",
+          "solution": "Three pairs."
+        },
+        "check": {
+          "question": "Seven teams, maximum fixtures per round?",
+          "answer": "3",
+          "feedback": "One team sits out."
+        }
+      },
+      {
+        "id": "LR28-2-4",
+        "title": "Game states and winning strategies",
+        "clue": "Game states and winning strategies",
+        "explanation": "In finite deterministic two-player games, classify a position as winning if a legal move reaches a losing position; it is losing if every legal move reaches a winning position. Work backward from terminal states.",
+        "method": "Identify terminal rule, then compute winning and losing states recursively.",
+        "shortcut": "For taking 1 or 2 tokens with last move wins, multiples of 3 are losing.",
+        "trap": "Check normal versus misère rules; last move loses changes the pattern.",
+        "seconds": 35,
+        "example": "Take 1 or 2 stones; last move wins. Starting with 3, is first player winning under perfect play?",
+        "answer": "No",
+        "solution": "Either move lets opponent take remaining 1 or 2.",
+        "variant": {
+          "question": "Same game with 4 stones. Best first move?",
+          "answer": "1",
+          "solution": "Leave losing state 3."
+        },
+        "advanced": {
+          "question": "Take 1–3 stones, last move wins. Starting with 8, first player winning?",
+          "answer": "No",
+          "solution": "Multiples of 4 are losing."
+        },
+        "check": {
+          "question": "Take 1 or 2, last wins. With 7 stones, winning first move?",
+          "answer": "1",
+          "feedback": "Leave 6, a multiple of 3."
+        }
+      }
+    ]
+  }
+]
