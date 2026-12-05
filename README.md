@@ -35,3 +35,6 @@ Chapter 07 — Coding-Decoding: 53 original concepts, 159 worked examples, 53 re
 
 ## Logical Reasoning curriculum coverage
 All 30 planned LR chapters are registered in the learning navigator. Chapters 08–30 contain 171 original core concept lessons, 513 worked examples and 171 recall assessments. Including the earlier 415 entries, LR contains 586 concept entries. This is initial theory coverage across every planned chapter, not an independently reviewed exhaustive mastery course. Advanced multi-clue banks, fuller diagram coverage, exam-format tests and editorial verification are still needed. VARC is the next subject in the roadmap.
+
+## Expanded LR practice
+790 new five-option training questions across all 30 LR chapters, plus the original 30 Number Series MCQs. 46 four-question shared-stimulus sets (184 questions included in the 790), covering linear/circular seating, floor and attribute puzzles, Venn surveys, message coding and league tables. Chapter/type/level filters, complete-set selection, scratchpad, timer, review, revision and diagrams. Generated variants are not official PYQs; difficulty labels are internal training labels. Six verbal-logic chapters start with five new authored MCQs each, and many concepts still need dedicated fresh drills. Automated verification is not independent human review.
