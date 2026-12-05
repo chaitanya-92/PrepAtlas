@@ -23,3 +23,6 @@ Coding-Decoding follows the eight question categories published for R.S. Aggarwa
 
 ### LR core coverage milestone
 All 30 planned Logical Reasoning chapters have lessons. Chapters 08–30 use three worked examples and one recall per entry. Multi-clue linear and floor examples have been enumerated for uniqueness. A permanent structural test checks all new entries and the registered curriculum order. This does not certify every possible inference or all exam-level difficulty ranges. Content is original, not copied from R.S. Aggarwal; exact book-edition coverage is unverified. Full timed banks, comprehensive visual explanations and independent editorial review remain future work.
+
+### Quant first batch
+Original arithmetic foundations: 15 lessons, three worked examples and recall per lesson, two distinct timed MCQs each. All 90 numeric answers checked against fixed reference values; regression test added. Internal speed targets and provisional difficulty labels are not official exam standards. Not PYQs or exhaustive coverage; independent editorial review pending.
