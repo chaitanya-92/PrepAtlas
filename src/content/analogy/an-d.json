@@ -31,10 +31,10 @@
           "feedback": "1. Reference: ACE → 1, 3, 5 using convert each letter to forward position.\n2. Target: MOP → 13, 15, 16 by the same mapping.",
           "options": [
             "1, 3, 5",
+            "13, 15, 16",
             "2, 4, 6",
             "7, 9, 11",
-            "10, 12, 14",
-            "13, 15, 16"
+            "10, 12, 14"
           ]
         },
         "verification": {
@@ -85,8 +85,8 @@
           "options": [
             "GHI",
             "JKL",
-            "MNO",
             "PQR",
+            "MNO",
             "DEF"
           ]
         },
@@ -138,8 +138,8 @@
           "options": [
             "HIJ",
             "KLM",
-            "NOP",
             "BCD",
+            "NOP",
             "EFG"
           ]
         },
@@ -190,10 +190,10 @@
           "feedback": "1. Reference: ABC → BDF using apply shifts +1,+2,+3.\n2. Target: MNO → NPR by the same mapping.",
           "options": [
             "KMO",
-            "NPR",
             "BDF",
             "EGI",
-            "HJL"
+            "HJL",
+            "NPR"
           ]
         },
         "verification": {
@@ -296,10 +296,10 @@
           "feedback": "1. Reference: BCDE → DBFD using alternate +2,−1.\n2. Target: RSTU → TRVT by the same mapping.",
           "options": [
             "DBFD",
+            "TRVT",
             "HFJH",
             "LJNL",
-            "PNRP",
-            "TRVT"
+            "PNRP"
           ]
         },
         "verification": {
@@ -350,8 +350,8 @@
           "options": [
             "WLT",
             "NZK",
-            "HFM",
             "UZM",
+            "HFM",
             "ZYX"
           ]
         },
@@ -403,8 +403,8 @@
           "options": [
             "20, 19, 18",
             "17, 16, 15",
-            "14, 13, 12",
             "26, 25, 24",
+            "14, 13, 12",
             "23, 22, 21"
           ]
         },
@@ -455,10 +455,10 @@
           "feedback": "1. Reference: CF → ED using first +2, second −2.\n2. Target: PQ → RO by the same mapping.",
           "options": [
             "LK",
-            "RO",
             "ED",
             "FG",
-            "IJ"
+            "IJ",
+            "RO"
           ]
         },
         "verification": {
@@ -561,10 +561,10 @@
           "feedback": "1. Reference: ABCD → BDFH using apply +1,+2,+3,+4.\n2. Target: QRST → RTVX by the same mapping.",
           "options": [
             "BDFH",
+            "RTVX",
             "FHJL",
             "JLNP",
-            "NPRT",
-            "RTVX"
+            "NPRT"
           ]
         },
         "verification": {
@@ -604,9 +604,9 @@
           "solution": "1. Reference: ABCD → BCDA using rotate left by one position.\n2. Target: PLAN → LANP by the same mapping."
         },
         "advanced": {
-          "question": "ABCD : BCDA :: BIRD : ? (Rotate left by one position)",
-          "answer": "IRDB",
-          "solution": "1. Reference: ABCD → BCDA using rotate left by one position.\n2. Target: BIRD → IRDB by the same mapping."
+          "question": "ABCD : DCBA :: MATH : ? (reverse order)",
+          "answer": "HTAM",
+          "solution": "Read the characters from last to first; this is reversal, not rotation."
         },
         "check": {
           "question": "ABCD : BCDA :: CODE : ? (Rotate left by one position)",
@@ -615,8 +615,8 @@
           "options": [
             "ATHM",
             "LANP",
-            "IRDB",
             "ODEC",
+            "IRDB",
             "BCDA"
           ]
         },
@@ -668,8 +668,8 @@
           "options": [
             "KJML",
             "ONQP",
-            "SRUT",
             "CBED",
+            "SRUT",
             "GFIH"
           ]
         },
@@ -720,10 +720,10 @@
           "feedback": "1. Reference: XYZ → CDE using shift forward by 5 with wrap.\n2. Target: ZAB → EFG by the same mapping.",
           "options": [
             "ZAB",
-            "EFG",
             "CDE",
             "BCD",
-            "ABC"
+            "ABC",
+            "EFG"
           ]
         },
         "verification": {

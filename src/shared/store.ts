@@ -3,10 +3,11 @@ export type Attempt={id:string; questionId:string; answer:number|null; correct:b
 export type Task={id:string; text:string; done:boolean; day:string};
 export type Revision={questionId:string; stage:number; due:string};
 export type Recall={attempts:number;correct:number;lastCorrect:boolean;at:string};
-export type State={recall:Record<string,Recall>;completed:string[]; selected:string; notes:Record<string,string>; attempts:Attempt[]; tasks:Task[]; revisions:Revision[]; study:Record<string,number>; goalMinutes:number; examDate:string; theme:'light'|'dark'};
+export type BookPractice={done:boolean;pages:string;attempted:number;correct:number;minutes:number;review:string};
+export type State={bookPractice:Record<string,BookPractice>;recall:Record<string,Recall>;completed:string[]; selected:string; notes:Record<string,string>; attempts:Attempt[]; tasks:Task[]; revisions:Revision[]; study:Record<string,number>; goalMinutes:number; examDate:string; theme:'light'|'dark'};
 export const day=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
 export const later=(days:number)=>{const d=new Date();d.setDate(d.getDate()+days);return day(d)};
-const defaults:State={recall:{},completed:[],selected:'1A-1',notes:{},attempts:[],tasks:[],revisions:[],study:{},goalMinutes:600,examDate:'',theme:'light'};
+const defaults:State={bookPractice:{},recall:{},completed:[],selected:'1A-1',notes:{},attempts:[],tasks:[],revisions:[],study:{},goalMinutes:600,examDate:'',theme:'light'};
 const key='prepatlas.v1';
 export function useStore(){const [state,set]=useState<State>(()=>{try{return {...defaults,...JSON.parse(localStorage.getItem(key)||'{}')}}catch{return defaults}});const [error,setError]=useState(false);useEffect(()=>{try{localStorage.setItem(key,JSON.stringify(state));setError(false)}catch{setError(true)}},[state]);return {state,set,error};}
 export function stats(a:Attempt[]){const attempted=a.filter(x=>x.answer!==null);const correct=attempted.filter(x=>x.correct).length;return {attempted:attempted.length,correct,accuracy:attempted.length?Math.round(correct/attempted.length*100):null,average:attempted.length?Math.round(attempted.reduce((s,x)=>s+x.seconds,0)/attempted.length):null};}

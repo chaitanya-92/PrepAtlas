@@ -6,9 +6,15 @@ import continuousModules from './continuous-pattern-series.json';
 import alphabetTest from './alphabet-test.json';
 import numberTest from './number-test.json';
 import missingCharacter from './missing-character.json';
+import analogy1 from './analogy/an-a.json';
+import analogy2 from './analogy/an-b.json';
+import analogy3 from './analogy/an-c.json';
+import analogy4 from './analogy/an-d.json';
+import analogy5 from './analogy/an-e.json';
+import analogy6 from './analogy/an-f.json';
 import curriculum from './curriculum.json';
 import questions from './practice.json';
-export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};check:{question:string;answer:string;feedback:string}};
+export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};advanced?:{question:string;answer:string;solution:string};check:{question:string;answer:string;feedback:string;options?:string[]}};
 export type LessonDiagram={layout:string;cells:string[][]};
 export type Concept=LessonDetail & {diagrams?:{example:LessonDiagram;variant:LessonDiagram;check:LessonDiagram};id:string;title:string;clue:string;example:string;answer:string;solution:string;method:string;trap:string;seconds:number;part:string;chapter:string;number:string;localNumber:string};
 type RawConcept=Omit<Concept,'part'|'chapter'|'number'|'localNumber'>;
@@ -21,7 +27,7 @@ function makePart(chapter:string,title:string,partIndex:number,raw:RawModule[]){
 }
 const numberModules=rawModules.map(m=>({...m,concepts:m.concepts.map(c=>({...c,...(details as Record<string,LessonDetail>)[c.id]}))}));
 export const parts=[makePart('Series','Number Series',1,numberModules),makePart('Series','Alphabet Series',2,alphabetModules),makePart('Series','Alphanumeric Series',3,alphanumericModules),makePart('Series','Continuous Pattern Series',4,continuousModules)];
-export const learningChapters=[{title:'Series',parts},{title:'Alphabet Test',parts:[makePart('Alphabet Test','Alphabet Test',1,alphabetTest)]},{title:'Number Test',parts:[makePart('Number Test','Number Test',1,numberTest)]},{title:'Missing Character',parts:[makePart('Missing Character','Missing Character',1,missingCharacter)]}];
+export const learningChapters=[{title:'Series',parts},{title:'Alphabet Test',parts:[makePart('Alphabet Test','Alphabet Test',1,alphabetTest)]},{title:'Number Test',parts:[makePart('Number Test','Number Test',1,numberTest)]},{title:'Missing Character',parts:[makePart('Missing Character','Missing Character',1,missingCharacter)]},{title:'Analogy',parts:[makePart('Analogy',"Analogy Fundamentals",1,analogy1),makePart('Analogy',"Word Analogy",2,analogy2),makePart('Analogy',"Number Analogy",3,analogy3),makePart('Analogy',"Alphabet Analogy",4,analogy4),makePart('Analogy',"Alphanumeric and Advanced Mixed Analogy",5,analogy5),makePart('Analogy',"Examination Question Formats",6,analogy6)]}];
 export const modules=learningChapters.flatMap(c=>c.parts.flatMap(p=>p.modules));
 export const concepts=modules.flatMap(m=>m.concepts);
 export {curriculum,questions};

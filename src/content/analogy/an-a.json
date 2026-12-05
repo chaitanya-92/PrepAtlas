@@ -14,26 +14,27 @@
         "seconds": 10,
         "example": "Key : Lock :: Password : ?",
         "answer": "Account",
-        "solution": "1. Key → Lock: Same relationship between pairs.\n2. Apply the same directed relationship to Password.\n3. Password → Account.",
+        "solution": "A key grants access through a lock; a password grants access to an account. The relationship is credential or access tool → protected target.",
         "variant": {
-          "question": "Key : Lock :: Ticket : ?",
-          "answer": "Gate",
-          "solution": "1. Key → Lock: Same relationship between pairs.\n2. Apply the same directed relationship to Ticket.\n3. Ticket → Gate."
-        },
-        "advanced": {
           "question": "Key : Lock :: PIN : ?",
           "answer": "Safe",
-          "solution": "1. Key → Lock: Same relationship between pairs.\n2. Apply the same directed relationship to PIN.\n3. PIN → Safe."
+          "solution": "Both are means of accessing a protected target."
+        },
+        "advanced": {
+          "question": "Key : Lock :: Passcode : ?",
+          "answer": "Device",
+          "solution": "The passcode grants access to the protected device."
         },
         "check": {
-          "question": "Key : Lock :: Passcode : ? Choose: Lock / Account / Gate / Device.",
-          "answer": "Device",
-          "feedback": "1. Key → Lock: Same relationship between pairs.\n2. Apply the same directed relationship to Passcode.\n3. Passcode → Device.",
+          "question": "Key : Lock :: Ticket : ? — match: same relationship between pairs.",
+          "answer": "Gate",
+          "feedback": "A ticket permits entry through a gate, as a key permits access through a lock.",
           "options": [
-            "Lock",
-            "Account",
+            "Book",
             "Gate",
-            "Device"
+            "Wheel",
+            "Bread",
+            "Temperature"
           ]
         }
       },
@@ -60,14 +61,15 @@
           "solution": "1. Scissors → Cutting: Object → usual function.\n2. Apply the same directed relationship to Eraser.\n3. Eraser → Erasing."
         },
         "check": {
-          "question": "Scissors : Cutting :: Whistle : ? Choose: Sweeping / Sewing / Signalling / Cutting.",
+          "question": "Scissors : Cutting :: Whistle : ? — match: object → usual function.",
           "answer": "Signalling",
           "feedback": "1. Scissors → Cutting: Object → usual function.\n2. Apply the same directed relationship to Whistle.\n3. Whistle → Signalling.",
           "options": [
             "Sweeping",
             "Sewing",
             "Signalling",
-            "Cutting"
+            "Cutting",
+            "No matching relationship"
           ]
         }
       },
@@ -94,14 +96,15 @@
           "solution": "1. Bicycle → Pedal: Whole → component.\n2. Apply the same directed relationship to Tree.\n3. Tree → Branch."
         },
         "check": {
-          "question": "Bicycle : Pedal :: Clock : ? Choose: Room / Hand / Pedal / Page.",
+          "question": "Bicycle : Pedal :: Clock : ? — match: whole → component.",
           "answer": "Hand",
           "feedback": "1. Bicycle → Pedal: Whole → component.\n2. Apply the same directed relationship to Clock.\n3. Clock → Hand.",
           "options": [
             "Room",
-            "Hand",
             "Pedal",
-            "Page"
+            "Page",
+            "Hand",
+            "No matching relationship"
           ]
         }
       },
@@ -128,14 +131,15 @@
           "solution": "1. Saw → Wood: Tool → material typically acted on.\n2. Apply the same directed relationship to Chisel.\n3. Chisel → Stone."
         },
         "check": {
-          "question": "Saw : Wood :: Shovel : ? Choose: Soil / Wood / Paper / Fabric.",
+          "question": "Saw : Wood :: Shovel : ? — match: tool → material typically acted on.",
           "answer": "Soil",
           "feedback": "1. Saw → Wood: Tool → material typically acted on.\n2. Apply the same directed relationship to Shovel.\n3. Shovel → Soil.",
           "options": [
-            "Soil",
             "Wood",
             "Paper",
-            "Fabric"
+            "Fabric",
+            "No matching relationship",
+            "Soil"
           ]
         }
       },
@@ -162,14 +166,15 @@
           "solution": "1. Rose → Flower: Specific object → immediate category.\n2. Apply the same directed relationship to Salmon.\n3. Salmon → Fish."
         },
         "check": {
-          "question": "Rose : Flower :: Oak : ? Choose: Flower / Fruit / Bird / Tree.",
+          "question": "Rose : Flower :: Oak : ? — match: specific object → immediate category.",
           "answer": "Tree",
           "feedback": "1. Rose → Flower: Specific object → immediate category.\n2. Apply the same directed relationship to Oak.\n3. Oak → Tree.",
           "options": [
+            "Tree",
             "Flower",
             "Fruit",
             "Bird",
-            "Tree"
+            "No matching relationship"
           ]
         }
       },
@@ -196,14 +201,15 @@
           "solution": "1. Librarian → Library: Person → typical workplace.\n2. Apply the same directed relationship to Teacher.\n3. Teacher → Classroom."
         },
         "check": {
-          "question": "Librarian : Library :: Pharmacist : ? Choose: Kitchen / Garage / Pharmacy / Library.",
+          "question": "Librarian : Library :: Pharmacist : ? — match: person → typical workplace.",
           "answer": "Pharmacy",
           "feedback": "1. Librarian → Library: Person → typical workplace.\n2. Apply the same directed relationship to Pharmacist.\n3. Pharmacist → Pharmacy.",
           "options": [
             "Kitchen",
-            "Garage",
             "Pharmacy",
-            "Library"
+            "Garage",
+            "Library",
+            "No matching relationship"
           ]
         }
       }
