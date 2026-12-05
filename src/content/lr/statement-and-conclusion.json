@@ -1,0 +1,176 @@
+[
+  {
+    "id": "LR16-1",
+    "title": "Deduction and evidence",
+    "concepts": [
+      {
+        "id": "LR16-1-1",
+        "title": "Necessary conclusion",
+        "clue": "Necessary conclusion",
+        "explanation": "A conclusion follows when it must be true whenever the statement is true. Treat the given premise as true for the exercise, even if it is fictional.",
+        "method": "Identify exactly what the statement asserts and test whether denial of the conclusion contradicts it.",
+        "shortcut": "Look for a counterexample rather than a plausible story.",
+        "trap": "Do not use extra world knowledge to strengthen the statement.",
+        "seconds": 35,
+        "example": "All registered entrants received badges. Mira is registered. Did Mira receive a badge?",
+        "answer": "Yes",
+        "solution": "Mira belongs to the stated group.",
+        "variant": {
+          "question": "Some offices are closed. Are all offices closed?",
+          "answer": "No",
+          "solution": "Some does not mean all."
+        },
+        "advanced": {
+          "question": "Every file in folder A is encrypted. File X is in A. Is X encrypted?",
+          "answer": "Yes",
+          "solution": "Universal rule applies."
+        },
+        "check": {
+          "question": "All buses on route X stop at station P. Bus 7 runs route X. Does it stop at P?",
+          "answer": "Yes",
+          "feedback": "Direct application."
+        }
+      },
+      {
+        "id": "LR16-1-2",
+        "title": "Quantifier scope",
+        "clue": "Quantifier scope",
+        "explanation": "Words all, some, none and only impose distinct logical constraints. A conclusion cannot expand a limited claim into a universal one.",
+        "method": "Circle quantifiers and preserve their scope when paraphrasing.",
+        "shortcut": "Some implies at least one, not necessarily fewer than all.",
+        "trap": "Do not change 'some' into 'most'.",
+        "seconds": 35,
+        "example": "Some students passed. Must most have passed?",
+        "answer": "No",
+        "solution": "Only at least one is guaranteed.",
+        "variant": {
+          "question": "No member is absent. Are all members present, assuming present/absent exhaust possibilities?",
+          "answer": "Yes",
+          "solution": "None absent means all present."
+        },
+        "advanced": {
+          "question": "Only members may enter. Is every entrant a member?",
+          "answer": "Yes",
+          "solution": "Entry implies membership."
+        },
+        "check": {
+          "question": "Some files are backups. Must every file be a backup?",
+          "answer": "No",
+          "feedback": "The statement is particular."
+        }
+      },
+      {
+        "id": "LR16-1-3",
+        "title": "Conditional conclusions",
+        "clue": "Conditional conclusions",
+        "explanation": "If P then Q makes P sufficient for Q and Q necessary for P. Contraposition is valid; the converse and inverse generally are not.",
+        "method": "Write P⇒Q and compare the conclusion to that arrow.",
+        "shortcut": "Not Q implies not P.",
+        "trap": "Q alone does not imply P.",
+        "seconds": 35,
+        "example": "If the alarm is armed, the light is on. Light off. Is alarm armed?",
+        "answer": "No",
+        "solution": "Contrapositive.",
+        "variant": {
+          "question": "If a ticket is valid, entry is allowed. Entry allowed. Is ticket necessarily valid?",
+          "answer": "No",
+          "solution": "Other reasons may allow entry."
+        },
+        "advanced": {
+          "question": "If P then Q; P true. Q true?",
+          "answer": "Yes",
+          "solution": "Modus ponens."
+        },
+        "check": {
+          "question": "If X then Y; Y false. X false?",
+          "answer": "Yes",
+          "feedback": "Contraposition."
+        }
+      },
+      {
+        "id": "LR16-1-4",
+        "title": "Evidence versus prediction",
+        "clue": "Evidence versus prediction",
+        "explanation": "A statement about a current or past observation cannot guarantee a future outcome without an explicit law or premise.",
+        "method": "Separate recorded facts from forecasts and probabilities.",
+        "shortcut": "Use tense and certainty words as clues.",
+        "trap": "Do not infer certainty from a trend.",
+        "seconds": 35,
+        "example": "Sales rose last month. Must sales rise next month?",
+        "answer": "No",
+        "solution": "Past rise does not guarantee future rise.",
+        "variant": {
+          "question": "A train arrived late today. Must it be late tomorrow?",
+          "answer": "No",
+          "solution": "One observation gives no necessity."
+        },
+        "advanced": {
+          "question": "A trial improved average scores. Must every participant have improved?",
+          "answer": "No",
+          "solution": "Average change permits individual declines."
+        },
+        "check": {
+          "question": "The report lists 12 completed tasks. Does it establish 12 were completed, assuming report true?",
+          "answer": "Yes",
+          "feedback": "That is directly asserted."
+        }
+      },
+      {
+        "id": "LR16-1-5",
+        "title": "Comparative and numerical inference",
+        "clue": "Comparative and numerical inference",
+        "explanation": "Comparative claims constrain relative values but often leave magnitudes unknown. Percentage change and absolute totals are different.",
+        "method": "Translate numerical facts precisely; calculate only what the premises determine.",
+        "shortcut": "A higher proportion need not imply a higher count.",
+        "trap": "Do not infer exact differences from a ranking alone.",
+        "seconds": 35,
+        "example": "A scored more than B. Must A be 10 marks ahead?",
+        "answer": "No",
+        "solution": "The difference is unspecified.",
+        "variant": {
+          "question": "Team X won 8 of 10 games. Did X lose or draw exactly 2 games combined?",
+          "answer": "Yes",
+          "solution": "10−8=2 nonwins."
+        },
+        "advanced": {
+          "question": "A has 60% of 100; B 50% of 200. Who has more?",
+          "answer": "B",
+          "solution": "A=60,B=100."
+        },
+        "check": {
+          "question": "P has 15 units; Q has twice P. Q units?",
+          "answer": "30",
+          "feedback": "2×15."
+        }
+      },
+      {
+        "id": "LR16-1-6",
+        "title": "Multiple conclusions and outside facts",
+        "clue": "Multiple conclusions and outside facts",
+        "explanation": "Test each conclusion independently. A conclusion may be factually true in the real world yet not follow from the supplied statement.",
+        "method": "Mark each as follows or not follows; use only the given premises.",
+        "shortcut": "Ask whether the premises can hold while that conclusion fails.",
+        "trap": "Do not treat unrelated familiar facts as deductions.",
+        "seconds": 35,
+        "example": "All A are B. X is A. I X is B; II all B are A. Which follows?",
+        "answer": "I only",
+        "solution": "Direct inclusion, not converse.",
+        "variant": {
+          "question": "Some A are B. I some B are A; II all A are B. Which follows?",
+          "answer": "I only",
+          "solution": "Overlap symmetric, universal not forced."
+        },
+        "advanced": {
+          "question": "If P then Q; not Q. I not P; II P. Which follows?",
+          "answer": "I only",
+          "solution": "Contrapositive."
+        },
+        "check": {
+          "question": "All A are B; all B are C. I all A are C; II all C are A. Which follows?",
+          "answer": "I only",
+          "feedback": "Only forward transitivity."
+        }
+      }
+    ]
+  }
+]
