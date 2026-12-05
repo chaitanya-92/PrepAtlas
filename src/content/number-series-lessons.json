@@ -1,0 +1,870 @@
+{
+  "1A-1": {
+    "explanation": "A constant amount is added at each step. Imagine depositing the same ₹7 every day: the balance increases linearly, not proportionally.",
+    "shortcut": "Find any two adjacent gaps; if they agree, check the remaining gaps. This does not work if the gaps themselves change.",
+    "variant": {
+      "question": "18, 31, 44, ?, 70",
+      "answer": "57",
+      "solution": "31−18=13; 44+13=57; 57+13=70."
+    },
+    "check": {
+      "question": "−9, −2, 5, 12, ?",
+      "answer": "19",
+      "feedback": "Add 7."
+    }
+  },
+  "1A-2": {
+    "explanation": "A fixed amount is removed from the current term. The signed difference is negative, even if all terms remain positive.",
+    "shortcut": "Use mental subtraction from the final term. If the size of each loss changes, inspect second differences instead.",
+    "variant": {
+      "question": "112, 95, ?, 61, 44",
+      "answer": "78",
+      "solution": "112−95=17; 95−17=78; 78−17=61."
+    },
+    "check": {
+      "question": "54, 45, 36, 27, ?",
+      "answer": "18",
+      "feedback": "Subtract 9."
+    }
+  },
+  "1A-3": {
+    "explanation": "A fixed factor scales each nonzero term. Doubling a population each round is a geometric pattern; the absolute increase grows.",
+    "shortcut": "Compare ratios, not differences. A ratio test requires a nonzero preceding term.",
+    "variant": {
+      "question": "5, 20, ?, 320, 1280",
+      "answer": "80",
+      "solution": "20÷5=4; 20×4=80; 80×4=320."
+    },
+    "check": {
+      "question": "6, 18, 54, 162, ?",
+      "answer": "486",
+      "feedback": "Multiply by 3."
+    }
+  },
+  "1A-4": {
+    "explanation": "Division by the same nonzero divisor is multiplication by its reciprocal. Each term is a fixed fraction of the last.",
+    "shortcut": "For ÷2 or ÷4 use repeated halving. Do not round a fractional term unless asked.",
+    "variant": {
+      "question": "243, 81, 27, 9, 3, 1, ?",
+      "answer": "1/3",
+      "solution": "Each term is divided by 3, even after reaching 1."
+    },
+    "check": {
+      "question": "625, 125, 25, 5, ?",
+      "answer": "1",
+      "feedback": "Divide by 5."
+    }
+  },
+  "1A-5": {
+    "explanation": "An arithmetic progression has constant signed difference d. Term n lies n−1 jumps after the first term: aₙ=a+(n−1)d. Sum of n terms = n(first+last)/2.",
+    "shortcut": "Use the average of two neighbours for one missing consecutive AP term. This shortcut fails if the neighbours are not equally spaced in position.",
+    "variant": {
+      "question": "Find the sum of the first 15 terms of 4, 7, 10, ...",
+      "answer": "375",
+      "solution": "15th term=4+14×3=46. Sum=15×(4+46)/2=375."
+    },
+    "check": {
+      "question": "Find the 12th term of 5, 9, 13, ...",
+      "answer": "49",
+      "feedback": "5+11×4=49."
+    }
+  },
+  "1A-6": {
+    "explanation": "A geometric progression has constant ratio r: aₙ=ar^(n−1). Finite sum for r≠1 is a(rⁿ−1)/(r−1); for r=1 it is na. The infinite sum converges only when |r|<1.",
+    "shortcut": "For three consecutive positive GP terms, middle=√(first×last). Negative ratios may require the negative root; use surrounding terms.",
+    "variant": {
+      "question": "2, −6, 18, −54, ?",
+      "answer": "162",
+      "solution": "The signed ratio is −3; −54×−3=162."
+    },
+    "check": {
+      "question": "Find the 7th term of 2, 4, 8, ...",
+      "answer": "128",
+      "feedback": "2×2⁶=128."
+    }
+  },
+  "1A-7": {
+    "explanation": "The reciprocals of a harmonic progression form an AP. If reciprocal first term is a and difference d, term n is 1/[a+(n−1)d], provided denominator is nonzero.",
+    "shortcut": "With a fixed numerator, inspect denominators first. Changing numerators require actual reciprocals.",
+    "variant": {
+      "question": "3/5, 3/8, 3/11, 3/14, ?",
+      "answer": "3/17",
+      "solution": "Reciprocals 5/3,8/3,11/3,14/3 have constant gap 1."
+    },
+    "check": {
+      "question": "1/2, 1/5, 1/8, 1/11, ?",
+      "answer": "1/14",
+      "feedback": "Reciprocal gap is 3."
+    }
+  },
+  "1A-8": {
+    "explanation": "Negative signs and zero are ordinary terms. In an AP, signed gaps stay constant; in a GP with negative ratio, signs alternate.",
+    "shortcut": "Write the signed operation explicitly. A ratio involving division by zero is undefined.",
+    "variant": {
+      "question": "−4, 12, −36, 108, ?",
+      "answer": "−324",
+      "solution": "12÷−4=−3; multiply 108 by −3."
+    },
+    "check": {
+      "question": "−15, −10, −5, 0, ?",
+      "answer": "5",
+      "feedback": "Add 5."
+    }
+  },
+  "1A-9": {
+    "explanation": "Fractions and decimals can follow addition, multiplication or reciprocal rules. Convert to a common denominator or common integer scale to expose ordinary patterns.",
+    "shortcut": "×1.25 means add one-quarter; ×1.5 means add half. Scaling preserves AP/GP but may change digit-based rules.",
+    "variant": {
+      "question": "1/4, 1/2, 3/4, 1, ?",
+      "answer": "5/4",
+      "solution": "Numerators over denominator 4 are 1,2,3,4,5."
+    },
+    "check": {
+      "question": "0.12, 0.24, 0.48, 0.96, ?",
+      "answer": "1.92",
+      "feedback": "Double 0.96."
+    }
+  },
+  "1B-1": {
+    "explanation": "Increasing gaps make a sequence grow faster even without multiplication. Consecutive gaps may form an AP or another simple family.",
+    "shortcut": "If gaps grow by the same amount, calculate just the last gap and its increment; verify earlier gaps first.",
+    "variant": {
+      "question": "6, 10, 17, 27, 40, ?",
+      "answer": "56",
+      "solution": "Gaps 4,7,10,13 grow by 3; next 16; 40+16=56."
+    },
+    "check": {
+      "question": "2, 5, 10, 17, 26, ?",
+      "answer": "37",
+      "feedback": "Gaps 3,5,7,9,11."
+    }
+  },
+  "1B-2": {
+    "explanation": "Decreasing differences describe the change in gaps, not necessarily the direction of the original sequence. Positive gaps can shrink while terms still increase.",
+    "shortcut": "Subtract successive gaps to see the negative increment. Stop if the proposed next gap contradicts the observed rule.",
+    "variant": {
+      "question": "8, 26, 40, 50, 56, ?",
+      "answer": "58",
+      "solution": "Gaps 18,14,10,6; next 2; 56+2=58."
+    },
+    "check": {
+      "question": "5, 20, 32, 41, 47, ?",
+      "answer": "50",
+      "feedback": "Gaps 15,12,9,6,3."
+    }
+  },
+  "1B-3": {
+    "explanation": "When the first differences are not equal, subtract those differences. A constant second difference is the signature of a quadratic-type sequence at equally spaced integer positions.",
+    "shortcut": "Extend the bottom row then add upward. A few coincidental equal second gaps do not prove the pattern; verify all available transitions.",
+    "variant": {
+      "question": "7, 15, 27, 43, 63, ?",
+      "answer": "87",
+      "solution": "First gaps 8,12,16,20; second gaps all 4. Next gap 24; 63+24=87."
+    },
+    "check": {
+      "question": "4, 10, 20, 34, 52, ?",
+      "answer": "74",
+      "feedback": "Second difference 4; next gap 22."
+    }
+  },
+  "1B-4": {
+    "explanation": "Third differences are differences of second differences. A constant third difference is characteristic of cubic-type sequences on equally spaced positions.",
+    "shortcut": "Build the rows only when simpler patterns fail. A short series may fit several rules.",
+    "variant": {
+      "question": "1, 4, 11, 23, 41, 66, ?",
+      "answer": "99",
+      "solution": "First gaps 3,7,12,18,25; second 4,5,6,7; third 1. Extend second to 8, first to 33."
+    },
+    "check": {
+      "question": "3, 6, 14, 29, 53, ?",
+      "answer": "88",
+      "feedback": "First 3,8,15,24; second 5,7,9; third 2; next 35."
+    }
+  },
+  "1B-5": {
+    "explanation": "The gaps are perfect squares, sometimes of consecutive or skipped roots. The original terms may not themselves be squares.",
+    "shortcut": "Recognise 1,4,9,16,25,36,49,64. Check the roots' pattern instead of assuming consecutive squares.",
+    "variant": {
+      "question": "10, 19, 35, 60, 96, ?",
+      "answer": "145",
+      "solution": "Add 3²,4²,5²,6²,7²; 96+49=145."
+    },
+    "check": {
+      "question": "1, 5, 14, 30, 55, ?",
+      "answer": "91",
+      "feedback": "Next gap 6²=36."
+    }
+  },
+  "1B-6": {
+    "explanation": "Each step adds a cube. Cubic gaps grow quickly and can look like mixed multiplication.",
+    "shortcut": "Memorise cubes through at least 10³. Verify whether cubes occur in terms or gaps.",
+    "variant": {
+      "question": "3, 4, 12, 39, 103, ?",
+      "answer": "228",
+      "solution": "Add 1³,2³,3³,4³,5³; 103+125=228."
+    },
+    "check": {
+      "question": "4, 12, 39, 103, ?",
+      "answer": "228",
+      "feedback": "Next gap 125."
+    }
+  },
+  "1B-7": {
+    "explanation": "Consecutive prime gaps create irregular increments. A prime has exactly two positive divisors.",
+    "shortcut": "Check gap list for 2,3,5,7,11,13,17,19. Do not treat all odd numbers as prime.",
+    "variant": {
+      "question": "10, 13, 18, 25, 36, 49, ?",
+      "answer": "66",
+      "solution": "Gaps 3,5,7,11,13; next prime 17."
+    },
+    "check": {
+      "question": "1, 3, 6, 11, 18, 29, ?",
+      "answer": "42",
+      "feedback": "Next prime gap 13."
+    }
+  },
+  "1B-8": {
+    "explanation": "Sometimes the first differences form a GP rather than an AP. The terms may also have an equivalent multiply-and-adjust rule.",
+    "shortcut": "Test ratios of gaps before building third or fourth difference rows. This requires nonzero gaps.",
+    "variant": {
+      "question": "4, 7, 16, 43, 124, ?",
+      "answer": "367",
+      "solution": "Gaps 3,9,27,81; next 243; 124+243=367."
+    },
+    "check": {
+      "question": "5, 7, 11, 19, 35, ?",
+      "answer": "67",
+      "feedback": "Gap doubles from 16 to 32."
+    }
+  },
+  "1B-9": {
+    "explanation": "Two or more gaps repeat in a fixed cycle. Alternating addition and subtraction often produces a zigzag sequence.",
+    "shortcut": "Mark operation positions and repeat the correct one. If each lane has its own rule, split odd and even terms instead.",
+    "variant": {
+      "question": "12, 18, 14, 20, 16, 22, ?",
+      "answer": "18",
+      "solution": "+6,−4 repeats; 22−4=18."
+    },
+    "check": {
+      "question": "7, 11, 8, 12, 9, 13, ?",
+      "answer": "10",
+      "feedback": "Repeat +4,−3."
+    }
+  },
+  "1C-1": {
+    "explanation": "Perfect squares are n×n. Consecutive squares differ by consecutive odd numbers: (n+1)²−n²=2n+1.",
+    "shortcut": "If terms are familiar squares, work with their roots. Roots can skip or reverse.",
+    "variant": {
+      "question": "121, 144, 169, 196, ?",
+      "answer": "225",
+      "solution": "Roots 11,12,13,14,15."
+    },
+    "check": {
+      "question": "64, 81, 100, 121, ?",
+      "answer": "144",
+      "feedback": "12²."
+    }
+  },
+  "1C-2": {
+    "explanation": "Perfect cubes equal n×n×n. The differences between consecutive cubes are quadratic, so direct recognition is faster.",
+    "shortcut": "Memorise cubes 1–20. If the terms are near cubes, check a fixed adjustment.",
+    "variant": {
+      "question": "512, 343, 216, 125, ?",
+      "answer": "64",
+      "solution": "Roots decrease 8,7,6,5,4."
+    },
+    "check": {
+      "question": "8, 27, 64, 125, ?",
+      "answer": "216",
+      "feedback": "6³."
+    }
+  },
+  "1C-3": {
+    "explanation": "Prime numbers have exactly two positive divisors, 1 and themselves. 1 is neither prime nor composite; 2 is the only even prime.",
+    "shortcut": "Check divisibility by primes up to the square root. A skip pattern may select every other prime.",
+    "variant": {
+      "question": "41, 43, 47, 53, 59, ?",
+      "answer": "61",
+      "solution": "60 is composite; 61 has no prime divisor ≤√61."
+    },
+    "check": {
+      "question": "2, 3, 5, 7, 11, ?",
+      "answer": "13",
+      "feedback": "Next prime."
+    }
+  },
+  "1C-4": {
+    "explanation": "Factorial n! multiplies all positive integers from 1 to n. Consecutive factorials differ by an increasing multiplier; 0!=1.",
+    "shortcut": "If 24,120,720 appear together, test factorials. A scaled factorial series can use the same ratios.",
+    "variant": {
+      "question": "4, 12, 48, 240, 1440, ?",
+      "answer": "10080",
+      "solution": "These are 2×2!, 2×3!, ..., 2×6!; next multiply by 7."
+    },
+    "check": {
+      "question": "6, 24, 120, 720, ?",
+      "answer": "5040",
+      "feedback": "7!."
+    }
+  },
+  "1C-5": {
+    "explanation": "A Fibonacci-style recurrence adds the preceding two terms, regardless of starting values. Other recurrences may include a fixed adjustment or three previous terms.",
+    "shortcut": "Test a+b against c in several consecutive triples. Do not assume every recurrence is Fibonacci.",
+    "variant": {
+      "question": "2, 4, 7, 12, 20, ?",
+      "answer": "33",
+      "solution": "Each term is sum of previous two plus 1; 12+20+1=33."
+    },
+    "check": {
+      "question": "3, 5, 8, 13, 21, ?",
+      "answer": "34",
+      "feedback": "13+21."
+    }
+  },
+  "1C-6": {
+    "explanation": "Triangular numbers are cumulative totals of consecutive natural numbers: Tₙ=n(n+1)/2.",
+    "shortcut": "Recognise gaps 2,3,4,5… or compute distant terms directly. Starting at a later triangular number changes the index.",
+    "variant": {
+      "question": "Find the 20th triangular number.",
+      "answer": "210",
+      "solution": "20×21/2=210."
+    },
+    "check": {
+      "question": "6, 10, 15, 21, 28, ?",
+      "answer": "36",
+      "feedback": "Next gap 8."
+    }
+  },
+  "1C-7": {
+    "explanation": "The products of consecutive integers are n(n+1). These equal twice the triangular numbers.",
+    "shortcut": "Factor familiar terms into adjacent integers; use n(n+1) for distant positions.",
+    "variant": {
+      "question": "20, 30, 42, 56, 72, ?",
+      "answer": "90",
+      "solution": "4×5 through 8×9; next 9×10."
+    },
+    "check": {
+      "question": "6, 12, 20, 30, ?",
+      "answer": "42",
+      "feedback": "6×7."
+    }
+  },
+  "1C-8": {
+    "explanation": "Higher powers include n⁴ and n⁵. Distinguish changing base with fixed exponent from fixed base with changing exponent.",
+    "shortcut": "For fourth powers, square the square. Do not confuse 2⁴,3⁴ with 2⁴,2⁵.",
+    "variant": {
+      "question": "16, 81, 256, 625, 1296, ?",
+      "answer": "2401",
+      "solution": "7⁴=49²=2401."
+    },
+    "check": {
+      "question": "1, 32, 243, 1024, ?",
+      "answer": "3125",
+      "feedback": "5⁵."
+    }
+  },
+  "1C-9": {
+    "explanation": "Terms close to powers may follow n²±k, n³±k or n²±n. Compare the term with its nearest familiar power and inspect the adjustment.",
+    "shortcut": "Check both the power base and adjustment. A few nearby powers can occur by coincidence.",
+    "variant": {
+      "question": "5, 11, 19, 29, 41, ?",
+      "answer": "55",
+      "solution": "2²+1,3²+2,4²+3,5²+4,6²+5; next 7²+6."
+    },
+    "check": {
+      "question": "9, 28, 65, 126, ?",
+      "answer": "217",
+      "feedback": "Cubes 2³ through 6³ plus 1."
+    }
+  },
+  "1C-10": {
+    "explanation": "A sequence can skip roots or primes. Identify the sequence of indices rather than assuming consecutive terms.",
+    "shortcut": "Write underlying roots or prime positions. Check the same skip across all terms.",
+    "variant": {
+      "question": "2, 5, 11, 17, 23, ?",
+      "answer": "31",
+      "solution": "Select 1st,3rd,5th,7th,9th,11th primes."
+    },
+    "check": {
+      "question": "9, 25, 49, 81, ?",
+      "answer": "121",
+      "feedback": "Squares of odd roots 3,5,7,9,11."
+    }
+  },
+  "1C-11": {
+    "explanation": "Composite numbers have more than two positive divisors. They include odd numbers such as 9,15 and 21.",
+    "shortcut": "Check divisibility, including odd composites. Exclude 1 and all primes.",
+    "variant": {
+      "question": "14, 15, 16, 18, 20, ?",
+      "answer": "21",
+      "solution": "Consecutive composite numbers; skip 17 and 19."
+    },
+    "check": {
+      "question": "8, 9, 10, 12, 14, ?",
+      "answer": "15",
+      "feedback": "Next composite."
+    }
+  },
+  "1C-12": {
+    "explanation": "A cumulative sum records the running total of another sequence. First differences recover all added terms except the initial contribution.",
+    "shortcut": "Find the hidden additions, then extend them. The answer is the new total, not the next addition.",
+    "variant": {
+      "question": "1, 5, 14, 30, 55, ?",
+      "answer": "91",
+      "solution": "Running sums of squares 1,4,9,16,25,36."
+    },
+    "check": {
+      "question": "3, 9, 18, 30, 45, ?",
+      "answer": "63",
+      "feedback": "Next underlying addition is 18."
+    }
+  },
+  "1D-1": {
+    "explanation": "An affine recurrence multiplies each term by a constant, then adds a constant: next=rx+k. The ratio of consecutive terms is not generally exactly r.",
+    "shortcut": "Estimate r, then calculate next−r×current for every transition.",
+    "variant": {
+      "question": "6, 19, 58, 175, ?",
+      "answer": "526",
+      "solution": "×3+1; 175×3+1=526."
+    },
+    "check": {
+      "question": "3, 8, 18, 38, ?",
+      "answer": "78",
+      "feedback": "×2+2."
+    }
+  },
+  "1D-2": {
+    "explanation": "A multiplicative sequence can subtract a fixed correction after scaling. The residual is negative.",
+    "shortcut": "Compute signed residuals; do not subtract before multiplying unless the rule says so.",
+    "variant": {
+      "question": "9, 16, 30, 58, 114, ?",
+      "answer": "226",
+      "solution": "×2−2; 114×2−2=226."
+    },
+    "check": {
+      "question": "4, 11, 32, 95, ?",
+      "answer": "284",
+      "feedback": "×3−1."
+    }
+  },
+  "1D-3": {
+    "explanation": "A shrinking sequence may divide by a constant and then add or subtract an offset. This is a fractional affine recurrence.",
+    "shortcut": "Estimate the divisor, then compare the result with the actual next value.",
+    "variant": {
+      "question": "80, 38, 17, 6.5, ?",
+      "answer": "1.25",
+      "solution": "÷2−2; 6.5÷2−2=1.25."
+    },
+    "check": {
+      "question": "100, 53, 29.5, 17.75, ?",
+      "answer": "11.875",
+      "feedback": "÷2+3."
+    }
+  },
+  "1D-4": {
+    "explanation": "Multipliers may form their own arithmetic sequence, such as 2,3,4,5. The resulting sequence often grows factorially.",
+    "shortcut": "Write ratios in order; extend their pattern. Check for residuals if ratios are not exact.",
+    "variant": {
+      "question": "2, 6, 24, 120, 720, ?",
+      "answer": "5040",
+      "solution": "Multiply by 3,4,5,6,7."
+    },
+    "check": {
+      "question": "5, 10, 30, 120, ?",
+      "answer": "600",
+      "feedback": "Next multiplier 5."
+    }
+  },
+  "1D-5": {
+    "explanation": "A descending multiplier can produce growing terms until it becomes 1 or smaller. The direction of the ratios matters more than the direction of terms.",
+    "shortcut": "Compute ratios from left to right; never assume the next factor continues increasing.",
+    "variant": {
+      "question": "3, 15, 60, 180, 360, ?",
+      "answer": "360",
+      "solution": "Multiply by 5,4,3,2,1."
+    },
+    "check": {
+      "question": "2, 12, 60, 240, ?",
+      "answer": "720",
+      "feedback": "Next multiplier 3."
+    }
+  },
+  "1D-6": {
+    "explanation": "Both multiplier and adjustment may change independently. For next=r×current+k, calculate the likely multiplier and then its residual.",
+    "shortcut": "Make a two-row table of r and k. Do not force exact ratios when terms are nearly multiples.",
+    "variant": {
+      "question": "3, 7, 16, 35, 74, ?",
+      "answer": "153",
+      "solution": "×2+1, ×2+2, ×2+3, ×2+4, then ×2+5."
+    },
+    "check": {
+      "question": "2, 5, 16, 65, 326, ?",
+      "answer": "1957",
+      "feedback": "×2+1, ×3+1, ×4+1, ×5+1, ×6+1."
+    }
+  },
+  "1D-7": {
+    "explanation": "Different operations can alternate on successive transitions, such as multiplication then addition. This is not the same as two independent series.",
+    "shortcut": "Label transition numbers and look for an operation cycle. Verify at least two cycles.",
+    "variant": {
+      "question": "8, 16, 13, 26, 23, 46, ?",
+      "answer": "43",
+      "solution": "×2,−3 repeat; 46−3=43."
+    },
+    "check": {
+      "question": "4, 12, 17, 51, 56, ?",
+      "answer": "168",
+      "feedback": "×3,+5 repeat."
+    }
+  },
+  "1D-8": {
+    "explanation": "Two independent series are interleaved: positions 1,3,5,… and 2,4,6,… can obey unrelated rules.",
+    "shortcut": "Split by parity immediately when high and low terms alternate. If one alternating operation explains everything, prefer it.",
+    "variant": {
+      "question": "2, 100, 5, 90, 8, 80, 11, ?",
+      "answer": "70",
+      "solution": "Odd +3; even −10; blank is even."
+    },
+    "check": {
+      "question": "6, 40, 12, 35, 24, 30, ?",
+      "answer": "48",
+      "feedback": "Odd lane doubles."
+    }
+  },
+  "1D-9": {
+    "explanation": "Three interleaved lanes use positions 1,4,7,…; 2,5,8,…; 3,6,9,… . Each lane can have its own rule.",
+    "shortcut": "Use index modulo 3. Avoid splitting a short sequence into too many arbitrary lanes.",
+    "variant": {
+      "question": "1, 20, 100, 3, 25, 90, 9, 30, 80, 27, ?",
+      "answer": "35",
+      "solution": "First lane ×3; second +5; third −10. Position 11 is second lane."
+    },
+    "check": {
+      "question": "2, 9, 50, 4, 12, 45, 8, 15, 40, ?",
+      "answer": "16",
+      "feedback": "First lane doubles."
+    }
+  },
+  "1D-10": {
+    "explanation": "A multiplicative recurrence combines two earlier terms. Consecutive ratios then depend on preceding terms rather than a fixed factor.",
+    "shortcut": "Test a×b=c on several triples; use factorisation if values become large.",
+    "variant": {
+      "question": "2, 5, 10, 50, 500, ?",
+      "answer": "25000",
+      "solution": "50×500=25000."
+    },
+    "check": {
+      "question": "3, 2, 6, 12, 72, ?",
+      "answer": "864",
+      "feedback": "12×72."
+    }
+  },
+  "1D-11": {
+    "explanation": "A subtraction recurrence combines two previous terms in a fixed order; reversing that order changes signs.",
+    "shortcut": "Write the earlier and later terms explicitly. Check the same order in every triple.",
+    "variant": {
+      "question": "20, 13, 7, 6, 1, 5, ?",
+      "answer": "−4",
+      "solution": "Earlier minus later: 1−5=−4."
+    },
+    "check": {
+      "question": "15, 9, 6, 3, 3, 0, ?",
+      "answer": "3",
+      "feedback": "3−0."
+    }
+  },
+  "1D-12": {
+    "explanation": "Squaring the current term produces extremely rapid growth. Sometimes the rule includes a constant adjustment.",
+    "shortcut": "Check current² against next. Distinguish from ordinary square-number families.",
+    "variant": {
+      "question": "2, 5, 26, 677, ?",
+      "answer": "458330",
+      "solution": "Square and add 1; 677²+1=458330."
+    },
+    "check": {
+      "question": "3, 9, 81, ?",
+      "answer": "6561",
+      "feedback": "81²."
+    }
+  },
+  "1D-13": {
+    "explanation": "A fixed percentage change is a fixed ratio: growth by p% multiplies by 1+p/100; decline by p% multiplies by 1−p/100.",
+    "shortcut": "Convert easy percentages into fractions. Do not add the same absolute amount each time.",
+    "variant": {
+      "question": "200, 180, 162, 145.8, ?",
+      "answer": "131.22",
+      "solution": "Multiply by 0.9 each time."
+    },
+    "check": {
+      "question": "64, 80, 100, 125, ?",
+      "answer": "156.25",
+      "feedback": "Multiply by 1.25."
+    }
+  },
+  "1D-14": {
+    "explanation": "A periodic series repeats a finite block. For term n and period k, remainder of n÷k selects the position; remainder 0 selects the last item.",
+    "shortcut": "Use the shortest repeating block that matches the full sequence.",
+    "variant": {
+      "question": "Find term 52 of 4, 9, 2, 7 repeated.",
+      "answer": "7",
+      "solution": "52 is divisible by 4; choose the fourth element."
+    },
+    "check": {
+      "question": "2, 8, 5, 2, 8, 5, 2, ?",
+      "answer": "8",
+      "feedback": "Repeat block of three."
+    }
+  },
+  "1E-1": {
+    "explanation": "Digit-sum recurrences use the decimal digits of the current number. The gap often equals their sum.",
+    "shortcut": "Compute the actual gap and compare with the sum of all digits; only use this after simpler checks.",
+    "variant": {
+      "question": "15, 21, 24, 30, 33, ?",
+      "answer": "39",
+      "solution": "Add digit sums 6,3,6,3,6."
+    },
+    "check": {
+      "question": "41, 46, 56, 67, ?",
+      "answer": "80",
+      "feedback": "67+6+7."
+    }
+  },
+  "1E-2": {
+    "explanation": "Digit-product patterns multiply the digits, then may add the product to the current number.",
+    "shortcut": "A zero digit makes the entire product zero. If a sequence stops changing, check whether a zero appeared.",
+    "variant": {
+      "question": "13, 16, 22, 26, 38, ?",
+      "answer": "62",
+      "solution": "Add products 3,6,4,12,24."
+    },
+    "check": {
+      "question": "21, 23, 29, 47, ?",
+      "answer": "75",
+      "feedback": "47+4×7."
+    }
+  },
+  "1E-3": {
+    "explanation": "A two-digit gap may equal the difference of its digits. A rule may use signed or absolute difference, so verify which.",
+    "shortcut": "Compare gap with |tens−units|. Do not switch between signed and absolute subtraction mid-pattern.",
+    "variant": {
+      "question": "16, 21, 22, 22, ?",
+      "answer": "22",
+      "solution": "Add absolute differences 5,1,0,0."
+    },
+    "check": {
+      "question": "28, 34, 35, 37, ?",
+      "answer": "41",
+      "feedback": "37+|3−7|."
+    }
+  },
+  "1E-4": {
+    "explanation": "Reversal reads digits from right to left. Reversal with a fixed adjustment can create an apparently irregular sequence.",
+    "shortcut": "Reverse exactly, then apply the adjustment. Leading zeros are lost in ordinary numeric notation.",
+    "variant": {
+      "question": "14, 43, 36, 65, ?",
+      "answer": "58",
+      "solution": "Reverse then add 2: 41+2,34+2,63+2,56+2."
+    },
+    "check": {
+      "question": "12, 22, 23, 33, ?",
+      "answer": "34",
+      "feedback": "Reverse and add 1: 21+1,22+1,32+1,33+1."
+    }
+  },
+  "1E-5": {
+    "explanation": "Concatenation joins digit strings. It changes length rather than adding numerical values.",
+    "shortcut": "Read the appended or prepended block. Avoid arithmetic when each term retains the previous digits.",
+    "variant": {
+      "question": "2, 24, 246, 2468, ?",
+      "answer": "246810",
+      "solution": "Append consecutive even numbers 4,6,8,10."
+    },
+    "check": {
+      "question": "9, 98, 987, 9876, ?",
+      "answer": "98765",
+      "feedback": "Append 5."
+    }
+  },
+  "1E-6": {
+    "explanation": "Digits in different positions can have independent patterns. Tens and units may move in opposite directions or wrap.",
+    "shortcut": "Inspect digit columns; check whether simple addition also explains the sequence.",
+    "variant": {
+      "question": "13, 25, 37, 49, ?",
+      "answer": "51",
+      "solution": "Tens increase 1; units increase 2 modulo 10: 3,5,7,9,1."
+    },
+    "check": {
+      "question": "81, 72, 63, 54, ?",
+      "answer": "45",
+      "feedback": "Tens −1, units +1."
+    }
+  },
+  "1E-7": {
+    "explanation": "Rearrangement preserves the same digits while permuting positions, for example a cyclic rotation or fixed swap.",
+    "shortcut": "Track positions rather than numerical magnitudes. Verify repeated digits do not hide the transformation.",
+    "variant": {
+      "question": "4567, 7456, 6745, 5674, ?",
+      "answer": "4567",
+      "solution": "Rotate right one position each time."
+    },
+    "check": {
+      "question": "123, 231, 312, ?",
+      "answer": "123",
+      "feedback": "Rotate left."
+    }
+  },
+  "1E-8": {
+    "explanation": "Digit-based recurrence may replace the entire term with a function of its digits rather than add a gap. Sum of squared digits is a common training example.",
+    "shortcut": "Square individual digits then add; do not square the digit sum.",
+    "variant": {
+      "question": "23, 13, 10, 1, ?",
+      "answer": "1",
+      "solution": "2²+3²=13; 1²+3²=10; 1²+0²=1; 1²=1."
+    },
+    "check": {
+      "question": "12, 5, 25, 29, ?",
+      "answer": "85",
+      "feedback": "2²+9²=85."
+    }
+  },
+  "1F-1": {
+    "explanation": "Next-term problems ask for the operation after the last known term. Use the simplest rule that fits all available terms.",
+    "shortcut": "Start with differences or ratios based on growth; stop if the pattern is not consistent.",
+    "variant": {
+      "question": "11, 17, 25, 35, 47, ?",
+      "answer": "61",
+      "solution": "Gaps 6,8,10,12,14."
+    },
+    "check": {
+      "question": "5, 13, 29, 61, ?",
+      "answer": "125",
+      "feedback": "×2+3."
+    }
+  },
+  "1F-2": {
+    "explanation": "An internal blank breaks adjacent differences. Use intact pairs on either side to infer the rule, then reconstruct the missing value.",
+    "shortcut": "For a missing AP middle term, average its neighbours; otherwise verify both incoming and outgoing operations.",
+    "variant": {
+      "question": "9, 14, ?, 30, 41, 54",
+      "answer": "21",
+      "solution": "Gaps 5,7,9,11,13; 14+7=21 and 21+9=30."
+    },
+    "check": {
+      "question": "4, 9, ?, 39, 79",
+      "answer": "19",
+      "feedback": "×2+1."
+    }
+  },
+  "1F-3": {
+    "explanation": "A missing first term requires reversing the relationship inferred from later terms.",
+    "shortcut": "Undo addition/subtraction before division when reversing multiplication-plus-addition.",
+    "variant": {
+      "question": "?, 13, 27, 55, 111",
+      "answer": "6",
+      "solution": "Rule ×2+1; (13−1)/2=6."
+    },
+    "check": {
+      "question": "?, 15, 31, 63, 127",
+      "answer": "7",
+      "feedback": "(15−1)/2=7."
+    }
+  },
+  "1F-4": {
+    "explanation": "Multiple blanks should be solved as one consistent sequence. Check the proposed answer tuple across all positions.",
+    "shortcut": "Reconstruct the whole series on scratch paper, not independent guesses for each blank.",
+    "variant": {
+      "question": "2, ?, 18, 54, ?, 486",
+      "answer": "6 and 162",
+      "solution": "Multiply by 3 throughout."
+    },
+    "check": {
+      "question": "5, ?, 15, ?, 25",
+      "answer": "10 and 20",
+      "feedback": "Add 5."
+    }
+  },
+  "1F-5": {
+    "explanation": "A wrong-term question gives a sequence containing one inconsistent value. Reconstruct the intended series and compare positions.",
+    "shortcut": "One wrong middle term often corrupts two adjacent relationships. Do not assume the first two terms are always correct.",
+    "variant": {
+      "question": "3, 6, 12, 25, 48, 96",
+      "answer": "25",
+      "solution": "Expected 3,6,12,24,48,96."
+    },
+    "check": {
+      "question": "2, 5, 11, 24, 47, 95",
+      "answer": "24",
+      "feedback": "Expected ×2+1 yields 23 at position 4."
+    }
+  },
+  "1F-6": {
+    "explanation": "Replacement questions ask for the correct value at the erroneous position, not the erroneous value itself.",
+    "shortcut": "State both internally, then return only the requested one.",
+    "variant": {
+      "question": "4, 9, 16, 26, 36, 49",
+      "answer": "25",
+      "solution": "Squares 2² through 7²; replace 26 with 25."
+    },
+    "check": {
+      "question": "7, 14, 21, 29, 35",
+      "answer": "28",
+      "feedback": "Replace 29 with 28."
+    }
+  },
+  "1F-7": {
+    "explanation": "Distant terms need a position formula or cycle calculation instead of repeated manual operations. Indexing starts at the first term unless stated.",
+    "shortcut": "Count n−1 transitions from the first term. A formula with shifted base needs corresponding shifted index.",
+    "variant": {
+      "question": "Find the 15th term of 3, 8, 15, 24, ...",
+      "answer": "255",
+      "solution": "aₙ=(n+1)²−1; 16²−1=255."
+    },
+    "check": {
+      "question": "Find the 10th term of 1, 4, 9, 16, ...",
+      "answer": "100",
+      "feedback": "10²."
+    }
+  },
+  "1F-8": {
+    "explanation": "A parallel series transfers the same transition rule to a new starting value. The resulting values differ even if the operations are identical.",
+    "shortcut": "Write the sequence of operations explicitly; do not transfer numerical gaps unless the operation is additive.",
+    "variant": {
+      "question": "I: 2, 5, 11, 23. II: 4, 9, 19, ?",
+      "answer": "39",
+      "solution": "Both use ×2+1."
+    },
+    "check": {
+      "question": "I: 3, 7, 15, 31. II: 5, 11, 23, ?",
+      "answer": "47",
+      "feedback": "×2+1."
+    }
+  },
+  "1F-9": {
+    "explanation": "When the rule is supplied, evaluate the first few positions and eliminate incompatible options. Check indexing and order of operations.",
+    "shortcut": "Use the cheapest discriminating term first; verify the selected option fully.",
+    "variant": {
+      "question": "Give the first four terms of n³−1, n=1,2,3,4.",
+      "answer": "0, 7, 26, 63",
+      "solution": "Compute 1³−1,2³−1,3³−1,4³−1."
+    },
+    "check": {
+      "question": "Give first three terms of n²+3, n=1,2,3.",
+      "answer": "4, 7, 12",
+      "feedback": "Evaluate the supplied rule."
+    }
+  },
+  "1F-10": {
+    "explanation": "A finite sequence can admit many continuations. Competitive exams usually expect a conventional simple rule and unambiguous options, not arbitrary polynomial interpolation.",
+    "shortcut": "Prefer a supported simple pattern; if two conventional answers fit equally well, flag ambiguity rather than inventing certainty.",
+    "variant": {
+      "question": "2, 4, 8, ? — give two plausible continuations.",
+      "answer": "16 and 14",
+      "solution": "×2 gives 16; gaps +2,+4,+6 give 14."
+    },
+    "check": {
+      "question": "1, 3, 6, ? — give the triangular continuation.",
+      "answer": "10",
+      "feedback": "Gaps +2,+3,+4."
+    }
+  }
+}
