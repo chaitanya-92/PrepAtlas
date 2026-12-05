@@ -1,0 +1,204 @@
+[
+  {
+    "id": "LR15-1",
+    "title": "Symbols and chains",
+    "concepts": [
+      {
+        "id": "LR15-1-1",
+        "title": "Strict and non-strict comparisons",
+        "clue": "Strict and non-strict comparisons",
+        "explanation": "A>B excludes equality; A≥B allows equality. A=B fixes the two values to be identical. Reverse comparisons by reversing the sign.",
+        "method": "Translate each relation to a directed comparison before joining chains.",
+        "shortcut": "A>B is identical to B<A.",
+        "trap": "Do not replace ≥ by > without evidence.",
+        "seconds": 35,
+        "example": "A≥B. Must A>B?",
+        "answer": "No",
+        "solution": "Equality is allowed.",
+        "variant": {
+          "question": "P<Q. Is Q>P?",
+          "answer": "Yes",
+          "solution": "Reverse direction of the same strict comparison."
+        },
+        "advanced": {
+          "question": "X=Y and Y<Z. Is X<Z?",
+          "answer": "Yes",
+          "solution": "Replace Y by X."
+        },
+        "check": {
+          "question": "A≤B. Is B≥A?",
+          "answer": "Yes",
+          "feedback": "Equivalent reversed comparison."
+        }
+      },
+      {
+        "id": "LR15-1-2",
+        "title": "Transitive chains",
+        "clue": "Transitive chains",
+        "explanation": "A monotone chain carries comparison through intermediate values. If all links point in one direction and at least one is strict, the endpoints satisfy a strict inequality.",
+        "method": "Join aligned symbols; track whether any link is strict.",
+        "shortcut": "A≥B>C implies A>C.",
+        "trap": "A>B<C does not compare A and C.",
+        "seconds": 35,
+        "example": "A>B≥C. Is A>C?",
+        "answer": "Yes",
+        "solution": "Strict first link makes chain strict.",
+        "variant": {
+          "question": "P≤Q≤R. Must P<R?",
+          "answer": "No",
+          "solution": "All three may equal."
+        },
+        "advanced": {
+          "question": "A=B<C≤D. Is A<D?",
+          "answer": "Yes",
+          "solution": "B<C is strict."
+        },
+        "check": {
+          "question": "X≥Y>Z. Is X>Z?",
+          "answer": "Yes",
+          "feedback": "One strict link."
+        }
+      },
+      {
+        "id": "LR15-1-3",
+        "title": "Equality propagation",
+        "clue": "Equality propagation",
+        "explanation": "Equal variables can substitute for each other in all comparison statements. This may connect two chains that appear separate.",
+        "method": "Merge equal nodes, then test the requested endpoint relation.",
+        "shortcut": "A=B and B=C imply A=C.",
+        "trap": "Equality does not imply a strict difference.",
+        "seconds": 35,
+        "example": "A=B>C=D. Is A>D?",
+        "answer": "Yes",
+        "solution": "A=B>C=D.",
+        "variant": {
+          "question": "P=Q; R≤P. Is R≤Q?",
+          "answer": "Yes",
+          "solution": "Substitute equal P and Q."
+        },
+        "advanced": {
+          "question": "X=Y, Y=Z, Z≤W. Is W≥X?",
+          "answer": "Yes",
+          "solution": "All first three equal."
+        },
+        "check": {
+          "question": "A=B and B≥C. Is A≥C?",
+          "answer": "Yes",
+          "feedback": "Substitution."
+        }
+      },
+      {
+        "id": "LR15-1-4",
+        "title": "Branching and incomparable variables",
+        "clue": "Branching and incomparable variables",
+        "explanation": "A shared upper or lower bound does not order the bounded variables. A>B and C>B allow A<C, A=C or A>C.",
+        "method": "Build a directed graph; look for a monotone path between endpoints.",
+        "shortcut": "Try small numerical counterexamples.",
+        "trap": "Do not concatenate opposite-pointing inequalities.",
+        "seconds": 35,
+        "example": "A>B<C. Is A>C guaranteed?",
+        "answer": "No",
+        "solution": "A=2,B=1,C=3 is a counterexample.",
+        "variant": {
+          "question": "P≥Q and R≥Q. Is P≥R guaranteed?",
+          "answer": "No",
+          "solution": "P and R independently exceed Q."
+        },
+        "advanced": {
+          "question": "X<Y>Z. Is X=Z possible?",
+          "answer": "Yes",
+          "solution": "Both may equal 1 while Y=2."
+        },
+        "check": {
+          "question": "A>B and C>B. Can A=C?",
+          "answer": "Yes",
+          "feedback": "A=C=2,B=1."
+        }
+      },
+      {
+        "id": "LR15-1-5",
+        "title": "Coded inequalities",
+        "clue": "Coded inequalities",
+        "explanation": "A legend assigns ordinary relations to arbitrary symbols. Decode symbols first, then use standard comparison logic.",
+        "method": "Write the legend and replace every code with its relation.",
+        "shortcut": "Use the decoded chain rather than visual similarity of symbols.",
+        "trap": "Do not interpret arithmetic-looking signs by their usual meanings.",
+        "seconds": 35,
+        "example": "@ means ≥, # means >. A@B#C. Is A>C?",
+        "answer": "Yes",
+        "solution": "A≥B>C.",
+        "variant": {
+          "question": "* means <, $ means =. P*Q$R. Is P<R?",
+          "answer": "Yes",
+          "solution": "P<Q=R."
+        },
+        "advanced": {
+          "question": "% means ≤, & means ≥. X%Y&Z. Is X≤Z forced?",
+          "answer": "No",
+          "solution": "Both may lie below Y independently."
+        },
+        "check": {
+          "question": "@ means >, # means =. P@Q#R. Is P>R?",
+          "answer": "Yes",
+          "feedback": "P>Q=R."
+        }
+      },
+      {
+        "id": "LR15-1-6",
+        "title": "Either-or conclusions",
+        "clue": "Either-or conclusions",
+        "explanation": "Complementary comparisons cover every possible order: A>B versus A≤B, for example. A>B versus A<B excludes equality and is not exhaustive.",
+        "method": "Find the exact logical negation of the first conclusion.",
+        "shortcut": "For ordered real numbers exactly one of > and ≤ holds.",
+        "trap": "Do not treat > and < as complements.",
+        "seconds": 35,
+        "example": "Either A>B or A≤B. Exactly one true?",
+        "answer": "Yes",
+        "solution": "These are negations.",
+        "variant": {
+          "question": "Either X<Y or X>Y. Always exactly one?",
+          "answer": "No",
+          "solution": "X=Y is possible."
+        },
+        "advanced": {
+          "question": "Either P=Q or P≠Q. Exactly one?",
+          "answer": "Yes",
+          "solution": "Equality and its negation."
+        },
+        "check": {
+          "question": "Either A≥B or A<B. Exactly one?",
+          "answer": "Yes",
+          "feedback": "Complementary."
+        }
+      },
+      {
+        "id": "LR15-1-7",
+        "title": "Multiple conclusions",
+        "clue": "Multiple conclusions",
+        "explanation": "Each conclusion must be tested against all constraints. A valid first conclusion does not make the second valid automatically.",
+        "method": "Simplify equality and monotone chains, then test each conclusion independently.",
+        "shortcut": "Show counterexample for a conclusion not forced.",
+        "trap": "A possible comparison is not a necessary comparison.",
+        "seconds": 35,
+        "example": "A>B≥C. I A>C; II B>C. Which follows?",
+        "answer": "I only",
+        "solution": "I forced; B=C permitted.",
+        "variant": {
+          "question": "P=Q<R≤S. I P<S; II Q<R. Which follows?",
+          "answer": "Both",
+          "solution": "Strict link forces both."
+        },
+        "advanced": {
+          "question": "X>Y<Z. I X>Z; II Z>X. Which follows individually?",
+          "answer": "Neither",
+          "solution": "X and Z incomparable."
+        },
+        "check": {
+          "question": "A≤B<C. I A<C; II C>B. Which follows?",
+          "answer": "Both",
+          "feedback": "Both follow from the chain."
+        }
+      }
+    ]
+  }
+]
