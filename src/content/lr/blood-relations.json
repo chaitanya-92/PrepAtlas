@@ -1,0 +1,266 @@
+[
+  {
+    "id": "LR08-1",
+    "title": "Family foundations",
+    "concepts": [
+      {
+        "id": "LR08-1-1",
+        "title": "Parent and child",
+        "clue": "Parent and child",
+        "explanation": "A parent is one generation above a child. Father and mother specify gender; parent alone does not.",
+        "method": "Draw parent above child; label direction before answering.",
+        "shortcut": "Count generations with arrows, not names.",
+        "trap": "A person's child is not necessarily a son.",
+        "seconds": 30,
+        "example": "R is the mother of S. How is S related to R?",
+        "answer": "Child",
+        "solution": "Mother-to-child is one generation down; gender of S is not stated.",
+        "variant": {
+          "question": "P is Q's son. How is Q related to P?",
+          "answer": "Parent",
+          "solution": "Reverse the son relationship; Q's gender is unknown."
+        },
+        "advanced": {
+          "question": "A is B's father and B is C's mother. How is A related to C?",
+          "answer": "Maternal grandfather",
+          "solution": "A is the father of C's mother."
+        },
+        "check": {
+          "question": "M is N's daughter. How is N related to M?",
+          "answer": "Parent",
+          "feedback": "N is one generation above M; gender is unknown."
+        }
+      },
+      {
+        "id": "LR08-1-2",
+        "title": "Sibling and spouse",
+        "clue": "Sibling and spouse",
+        "explanation": "Siblings share a parent; spouses are married partners. Spouse links do not change generation.",
+        "method": "Use a horizontal line for a spouse and a common parent for siblings.",
+        "shortcut": "Follow the chain in the requested direction.",
+        "trap": "A sibling's spouse is not a blood sibling.",
+        "seconds": 30,
+        "example": "R is S's brother. How is R related to S?",
+        "answer": "Brother",
+        "solution": "The given relationship states R is male sibling.",
+        "variant": {
+          "question": "A is B's sister; B is C's husband. How is A related to C?",
+          "answer": "Sister-in-law",
+          "solution": "A is the sister of C's spouse."
+        },
+        "advanced": {
+          "question": "P is Q's wife and Q is R's brother. How is P related to R?",
+          "answer": "Sister-in-law",
+          "solution": "P is the wife of R's brother."
+        },
+        "check": {
+          "question": "X is Y's sister and Y is Z's sister. Assume all share the same parents. How is X related to Z?",
+          "answer": "Sister",
+          "feedback": "X and Z are siblings; X is female."
+        }
+      },
+      {
+        "id": "LR08-1-3",
+        "title": "Grandparents and generations",
+        "clue": "Grandparents and generations",
+        "explanation": "Grandparents are two parent steps upward; grandchildren are two child steps downward. Maternal and paternal distinguish the intermediate parent.",
+        "method": "Trace the parent chain and mark the intermediate person's gender.",
+        "shortcut": "Count upward or downward steps first, then identify side.",
+        "trap": "Do not call a mother's father paternal grandfather.",
+        "seconds": 30,
+        "example": "A is B's mother; B is C's father. How is A related to C?",
+        "answer": "Paternal grandmother",
+        "solution": "A is the mother of C's father.",
+        "variant": {
+          "question": "D is E's father; E is F's mother. How is D related to F?",
+          "answer": "Maternal grandfather",
+          "solution": "D is the father of F's mother."
+        },
+        "advanced": {
+          "question": "K is L's daughter; L is M's son. How is K related to M?",
+          "answer": "Granddaughter",
+          "solution": "K is female and two generations below M."
+        },
+        "check": {
+          "question": "R is S's father; S is T's father. How is R related to T?",
+          "answer": "Paternal grandfather",
+          "feedback": "Father of the father."
+        }
+      },
+      {
+        "id": "LR08-1-4",
+        "title": "Uncle, aunt, nephew, niece",
+        "clue": "Uncle, aunt, nephew, niece",
+        "explanation": "A parent's sibling is an uncle or aunt; a sibling's child is a nephew or niece. Side depends on the parent in the path.",
+        "method": "Locate the shared parent or sibling link before naming the relation.",
+        "shortcut": "Parent then sibling gives uncle or aunt; reverse gives nephew or niece.",
+        "trap": "A cousin is not a nephew.",
+        "seconds": 30,
+        "example": "A is B's brother; B is C's mother. How is A related to C?",
+        "answer": "Maternal uncle",
+        "solution": "Brother of the mother.",
+        "variant": {
+          "question": "D is E's sister; E is F's father. How is D related to F?",
+          "answer": "Paternal aunt",
+          "solution": "Sister of the father."
+        },
+        "advanced": {
+          "question": "P is Q's daughter; Q is R's brother. How is P related to R?",
+          "answer": "Niece",
+          "solution": "Female child of R's sibling."
+        },
+        "check": {
+          "question": "X is Y's son; Y is Z's sister. How is X related to Z?",
+          "answer": "Nephew",
+          "feedback": "Male child of Z's sibling."
+        }
+      },
+      {
+        "id": "LR08-1-5",
+        "title": "Cousins and in-laws",
+        "clue": "Cousins and in-laws",
+        "explanation": "Children of siblings are first cousins. A spouse's parent is a parent-in-law; a child's spouse is a child-in-law.",
+        "method": "Trace a shared grandparent for cousins; trace marriage for in-laws.",
+        "shortcut": "Use precise relationship labels and known gender only.",
+        "trap": "A spouse is not a blood relative by that link.",
+        "seconds": 30,
+        "example": "A and B are siblings. C is A's child; D is B's child. How are C and D related?",
+        "answer": "First cousins",
+        "solution": "Their parents are siblings.",
+        "variant": {
+          "question": "P is Q's wife; R is Q's father. How is R related to P?",
+          "answer": "Father-in-law",
+          "solution": "R is the father of P's spouse."
+        },
+        "advanced": {
+          "question": "M is N's mother; N is O's husband. How is M related to O?",
+          "answer": "Mother-in-law",
+          "solution": "M is the mother of O's spouse."
+        },
+        "check": {
+          "question": "X is Y's son; Y is X's father. How is Y related to X?",
+          "answer": "Father",
+          "feedback": "The relationship explicitly identifies Y as the father."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR08-2",
+    "title": "Chains and coded relations",
+    "concepts": [
+      {
+        "id": "LR08-2-1",
+        "title": "Pointing and photograph questions",
+        "clue": "Pointing and photograph questions",
+        "explanation": "First-person descriptions must be anchored to the speaker. Translate my, his and her into actual names before following the chain.",
+        "method": "Rewrite every phrase as a simple relation; read from the person asked about to the reference.",
+        "shortcut": "Only son or only daughter can eliminate alternate siblings.",
+        "trap": "Do not assume the speaker's gender.",
+        "seconds": 30,
+        "example": "A woman says: This boy is the son of my only daughter. How is the boy related to her?",
+        "answer": "Grandson",
+        "solution": "Her daughter's son is her grandson.",
+        "variant": {
+          "question": "A man says: She is the mother of my mother. How is she related to him?",
+          "answer": "Maternal grandmother",
+          "solution": "Mother of mother."
+        },
+        "advanced": {
+          "question": "A woman says: He is the son of my father's only son. Her father's only son is her brother. How is he related to her?",
+          "answer": "Nephew",
+          "solution": "Brother's son."
+        },
+        "check": {
+          "question": "A man says: She is the daughter of my only son. How is she related to him?",
+          "answer": "Granddaughter",
+          "feedback": "Son's daughter."
+        }
+      },
+      {
+        "id": "LR08-2-2",
+        "title": "Symbol-coded relationships",
+        "clue": "Symbol-coded relationships",
+        "explanation": "A symbol is a defined directional relation, not an arithmetic operation. Parse each adjacent pair independently.",
+        "method": "Write A→B for each code and build the chain; answer in the direction asked.",
+        "shortcut": "Use the symbol legend exactly; do not reuse conventions from another question.",
+        "trap": "A+B and B+A need not mean the same relation.",
+        "seconds": 30,
+        "example": "+ means father of, * means mother of. A+B*C. How is A related to C?",
+        "answer": "Maternal grandfather",
+        "solution": "A is father of B; B is mother of C.",
+        "variant": {
+          "question": "+ means sister of, * means father of. A+B*C. How is A related to C?",
+          "answer": "Paternal aunt",
+          "solution": "A is sister of C's father."
+        },
+        "advanced": {
+          "question": "+ means son of, * means brother of. A+B*C. How is A related to C?",
+          "answer": "Nephew",
+          "solution": "A is son of C's brother."
+        },
+        "check": {
+          "question": "+ means mother of, * means father of. P+Q*R. How is P related to R?",
+          "answer": "Paternal grandmother",
+          "feedback": "Mother of father."
+        }
+      },
+      {
+        "id": "LR08-2-3",
+        "title": "Gender and data sufficiency",
+        "clue": "Gender and data sufficiency",
+        "explanation": "A family chain can determine generation while leaving gender or side unspecified. Never add an unstated fact.",
+        "method": "List known gender and relationships; test whether two valid family trees give different answers.",
+        "shortcut": "Use parent, sibling or grandparent if gender is not fixed.",
+        "trap": "Do not infer gender from a name.",
+        "seconds": 30,
+        "example": "A is a sibling of B; B is mother of C. Is A necessarily C's uncle?",
+        "answer": "No",
+        "solution": "A could be C's aunt.",
+        "variant": {
+          "question": "P is Q's parent; Q is R's father. Is P necessarily male?",
+          "answer": "No",
+          "solution": "P may be grandfather or grandmother."
+        },
+        "advanced": {
+          "question": "A is B's parent; B is C's parent. How is A related to C?",
+          "answer": "Grandparent",
+          "solution": "Two generations above; gender and side unknown."
+        },
+        "check": {
+          "question": "X is Y's child. Is X necessarily a daughter?",
+          "answer": "No",
+          "feedback": "X's gender is unspecified."
+        }
+      },
+      {
+        "id": "LR08-2-4",
+        "title": "Family counting and constraints",
+        "clue": "Family counting and constraints",
+        "explanation": "Count distinct individuals rather than occurrences of a relation. A person can be a parent and child simultaneously.",
+        "method": "Draw distinct nodes, merge identities only when forced, and count once.",
+        "shortcut": "Two generations of links may contain only three individuals.",
+        "trap": "Do not count father, son and brother as automatically different people.",
+        "seconds": 30,
+        "example": "A father, his son and his son's son are distinct. How many people?",
+        "answer": "3",
+        "solution": "Three nodes in a chain.",
+        "variant": {
+          "question": "A couple has two distinct children. Each child has one distinct child. How many people in this family description?",
+          "answer": "6",
+          "solution": "2 adults + 2 children + 2 grandchildren."
+        },
+        "advanced": {
+          "question": "A couple has three children; all three share the same parents. How many parent-child links exist?",
+          "answer": "6",
+          "solution": "Each of two parents links to three children."
+        },
+        "check": {
+          "question": "Two parents and their four distinct children are listed. How many people?",
+          "answer": "6",
+          "feedback": "2+4."
+        }
+      }
+    ]
+  }
+]
