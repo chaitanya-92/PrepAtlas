@@ -1,0 +1,294 @@
+[
+  {
+    "id": "LR30-1",
+    "title": "Truth values and operators",
+    "concepts": [
+      {
+        "id": "LR30-1-1",
+        "title": "Propositions and negation",
+        "clue": "Propositions and negation",
+        "explanation": "A proposition has a definite truth value, true or false, in the stated model. Negation reverses that value. Questions and commands are not propositions merely because they are sentences.",
+        "method": "Assign T or F to each proposition, then apply NOT.",
+        "shortcut": "Double negation restores the original value.",
+        "trap": "Do not confuse a false proposition with a sentence lacking a truth value.",
+        "seconds": 35,
+        "example": "P is true. NOT P?",
+        "answer": "False",
+        "solution": "Negation flips truth.",
+        "variant": {
+          "question": "P is false. NOT NOT P?",
+          "answer": "False",
+          "solution": "Two negations restore P."
+        },
+        "advanced": {
+          "question": "Is the command 'Close the door' a proposition?",
+          "answer": "No",
+          "solution": "It is not truth-evaluable as a claim."
+        },
+        "check": {
+          "question": "P is false. NOT P?",
+          "answer": "True",
+          "feedback": "Negation flips false."
+        }
+      },
+      {
+        "id": "LR30-1-2",
+        "title": "AND and OR",
+        "clue": "AND and OR",
+        "explanation": "AND is true only when both inputs are true. Inclusive OR is true when at least one input is true, including both.",
+        "method": "Evaluate each operand; use the corresponding truth table.",
+        "shortcut": "False AND anything is false; true OR anything is true.",
+        "trap": "Inclusive OR does not mean exactly one.",
+        "seconds": 35,
+        "example": "P true, Q false. P AND Q?",
+        "answer": "False",
+        "solution": "Both must be true.",
+        "variant": {
+          "question": "P false, Q true. P OR Q?",
+          "answer": "True",
+          "solution": "At least one true."
+        },
+        "advanced": {
+          "question": "P and Q both true. P OR Q?",
+          "answer": "True",
+          "solution": "Inclusive OR allows both."
+        },
+        "check": {
+          "question": "P and Q both false. P OR Q?",
+          "answer": "False",
+          "feedback": "Neither true."
+        }
+      },
+      {
+        "id": "LR30-1-3",
+        "title": "Exclusive OR and equivalence",
+        "clue": "Exclusive OR and equivalence",
+        "explanation": "XOR is true when exactly one input is true. Biconditional P iff Q is true when both have the same truth value.",
+        "method": "Compare truth values: different gives XOR true, same gives equivalence true.",
+        "shortcut": "XOR is the negation of equivalence for two Boolean inputs.",
+        "trap": "Do not confuse XOR with inclusive OR.",
+        "seconds": 35,
+        "example": "P true,Q true. XOR?",
+        "answer": "False",
+        "solution": "Both true, not exactly one.",
+        "variant": {
+          "question": "P false,Q true. XOR?",
+          "answer": "True",
+          "solution": "Exactly one."
+        },
+        "advanced": {
+          "question": "P false,Q false. P iff Q?",
+          "answer": "True",
+          "solution": "Same truth value."
+        },
+        "check": {
+          "question": "P true,Q false. P iff Q?",
+          "answer": "False",
+          "feedback": "Different values."
+        }
+      },
+      {
+        "id": "LR30-1-4",
+        "title": "Implication and contraposition",
+        "clue": "Implication and contraposition",
+        "explanation": "Material implication P⇒Q is false only when P is true and Q is false. Its contrapositive not Q⇒not P is equivalent. Converse and inverse are not generally equivalent.",
+        "method": "Check antecedent and consequent; test the sole false case.",
+        "shortcut": "P⇒Q equals NOT P OR Q.",
+        "trap": "Do not infer P from Q alone.",
+        "seconds": 35,
+        "example": "P true,Q false. P⇒Q?",
+        "answer": "False",
+        "solution": "Only false case.",
+        "variant": {
+          "question": "P false,Q false. P⇒Q?",
+          "answer": "True",
+          "solution": "False antecedent."
+        },
+        "advanced": {
+          "question": "If P⇒Q and not Q, must not P follow?",
+          "answer": "Yes",
+          "solution": "Contrapositive."
+        },
+        "check": {
+          "question": "If P⇒Q and Q true, must P follow?",
+          "answer": "No",
+          "feedback": "Converse invalid."
+        }
+      },
+      {
+        "id": "LR30-1-5",
+        "title": "De Morgan's laws and compound expressions",
+        "clue": "De Morgan's laws and compound expressions",
+        "explanation": "NOT(P AND Q) equals NOT P OR NOT Q; NOT(P OR Q) equals NOT P AND NOT Q. Negation swaps AND and OR while negating operands.",
+        "method": "Simplify parentheses; distribute negation using De Morgan; evaluate.",
+        "shortcut": "NOT(P AND Q) means at least one false.",
+        "trap": "Do not negate each term while keeping the original connective.",
+        "seconds": 35,
+        "example": "P true,Q false. NOT(P AND Q)?",
+        "answer": "True",
+        "solution": "AND false; negate.",
+        "variant": {
+          "question": "P true,Q false. NOT(P OR Q)?",
+          "answer": "False",
+          "solution": "OR true; negate."
+        },
+        "advanced": {
+          "question": "Is NOT(P OR Q) equivalent to NOT P AND NOT Q?",
+          "answer": "Yes",
+          "solution": "De Morgan's law."
+        },
+        "check": {
+          "question": "P false,Q false. NOT(P OR Q)?",
+          "answer": "True",
+          "feedback": "OR false."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR30-2",
+    "title": "Truth-teller and liar puzzles",
+    "concepts": [
+      {
+        "id": "LR30-2-1",
+        "title": "Single truth-teller or liar",
+        "clue": "Single truth-teller or liar",
+        "explanation": "Under classic puzzle rules, a truth-teller always makes true statements and a liar always makes false statements. Evaluate the statement against the speaker's assumed type.",
+        "method": "Try T and L for each speaker; require statement truth to match their type.",
+        "shortcut": "A truth-teller's claim must hold; a liar's claim must fail.",
+        "trap": "Do not use real-world behavioural assumptions.",
+        "seconds": 35,
+        "example": "A is either always truthful or always lying. A says '2+2=4'. Type?",
+        "answer": "Truth-teller",
+        "solution": "Statement true.",
+        "variant": {
+          "question": "B says '3 is even' under the same rule. Type?",
+          "answer": "Liar",
+          "solution": "Statement false."
+        },
+        "advanced": {
+          "question": "C says '5 is prime'. Type?",
+          "answer": "Truth-teller",
+          "solution": "Statement true."
+        },
+        "check": {
+          "question": "D says '10 is odd'. Type?",
+          "answer": "Liar",
+          "feedback": "Statement false."
+        }
+      },
+      {
+        "id": "LR30-2-2",
+        "title": "Two-person truth and lie constraints",
+        "clue": "Two-person truth and lie constraints",
+        "explanation": "Each claim creates a relation between speaker's type and the proposition stated. Solve all constraints simultaneously; more than one solution may remain.",
+        "method": "Assign T=1,L=0; evaluate both speakers' claims; test four possible assignments.",
+        "shortcut": "A says B is liar means A=NOT B.",
+        "trap": "Do not assume exactly one liar unless given or forced.",
+        "seconds": 35,
+        "example": "A says B is a liar. B says A is truthful. Is any assignment consistent?",
+        "answer": "No",
+        "solution": "A=not B, B=A contradict.",
+        "variant": {
+          "question": "A says B is truthful. B says A is truthful. How many type assignments fit?",
+          "answer": "2",
+          "solution": "Both truthful or both lying."
+        },
+        "advanced": {
+          "question": "A says B is a liar; B says 2+2=4. Type of A?",
+          "answer": "Liar",
+          "solution": "B truthful, so A's claim false."
+        },
+        "check": {
+          "question": "A says B is truthful; B says 1=0. Type of A?",
+          "answer": "Liar",
+          "feedback": "B liar, A's statement false."
+        }
+      },
+      {
+        "id": "LR30-2-3",
+        "title": "Exactly one truthful statement",
+        "clue": "Exactly one truthful statement",
+        "explanation": "Some puzzles specify the number of true claims rather than the types of their speakers. Evaluate truth of each statement in candidate worlds, then count.",
+        "method": "Test each candidate; keep only worlds meeting the exact truth count.",
+        "shortcut": "Do not treat 'exactly one' as 'at least one'.",
+        "trap": "Truth of a statement and truthfulness of a person differ unless explicitly linked.",
+        "seconds": 35,
+        "example": "Exactly one of P and Q is true. P is true. Q?",
+        "answer": "False",
+        "solution": "Exactly one excludes Q.",
+        "variant": {
+          "question": "A box is either red or blue. Claims: red; not red; blue. Exactly one is true. Colour?",
+          "answer": "Red",
+          "solution": "Red gives T,F,F; blue gives F,T,T."
+        },
+        "advanced": {
+          "question": "Exactly two of P,Q,R are true. P false. Q and R?",
+          "answer": "Both true",
+          "solution": "Both remaining required."
+        },
+        "check": {
+          "question": "Exactly one of P,Q,R true; Q and R false. P?",
+          "answer": "True",
+          "feedback": "Only P can meet count."
+        }
+      },
+      {
+        "id": "LR30-2-4",
+        "title": "Self-reference and consistency",
+        "clue": "Self-reference and consistency",
+        "explanation": "A puzzle may contain a self-referential claim with no consistent truth assignment under strict two-type rules. Detect contradiction rather than forcing a type.",
+        "method": "Evaluate the sentence under each possible speaker type; reject inconsistent cases.",
+        "shortcut": "A strict liar cannot truthfully state that they are a liar.",
+        "trap": "Do not assume every puzzle has a solution.",
+        "seconds": 35,
+        "example": "A is either always truthful or always lying. A says 'I am a liar'. Consistent?",
+        "answer": "No",
+        "solution": "Truthful gives false claim, liar gives true claim.",
+        "variant": {
+          "question": "A says 'I am truthful'. Consistent types count?",
+          "answer": "2",
+          "solution": "Truthful says true; liar says false."
+        },
+        "advanced": {
+          "question": "A says 'I am a liar and 2+2=4'. Consistent?",
+          "answer": "No",
+          "solution": "Equivalent to I am a liar."
+        },
+        "check": {
+          "question": "A says 'I am truthful or 1=0'. How many consistent types?",
+          "answer": "2",
+          "feedback": "Equivalent to I am truthful."
+        }
+      },
+      {
+        "id": "LR30-2-5",
+        "title": "Truth-table enumeration and deductions",
+        "clue": "Truth-table enumeration and deductions",
+        "explanation": "A truth table lists all assignments to n Boolean variables, 2^n rows. Constraints eliminate rows; a conclusion is necessary if true in every surviving row.",
+        "method": "Enumerate all assignments for small n and evaluate each constraint systematically.",
+        "shortcut": "If P OR Q and not P, then Q follows.",
+        "trap": "Do not infer a conclusion from one satisfying assignment.",
+        "seconds": 35,
+        "example": "How many rows for three Boolean variables?",
+        "answer": "8",
+        "solution": "2³=8.",
+        "variant": {
+          "question": "P OR Q true; P false. Q?",
+          "answer": "True",
+          "solution": "Only Q can make OR true."
+        },
+        "advanced": {
+          "question": "P AND Q false. Must both be false?",
+          "answer": "No",
+          "solution": "One false is enough."
+        },
+        "check": {
+          "question": "P XOR Q true and P false. Q?",
+          "answer": "True",
+          "feedback": "Exactly one true."
+        }
+      }
+    ]
+  }
+]
