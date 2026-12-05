@@ -1,0 +1,1268 @@
+[
+  {
+    "id": "CL-D",
+    "title": "Choosing the Odd Numeral",
+    "concepts": [
+      {
+        "id": "CL-D-1",
+        "title": "Even numbers",
+        "clue": "All four are even integers",
+        "explanation": "Even numbers divide by two without remainder. Their final digit is 0,2,4,6 or 8.",
+        "method": "Inspect the units digit.",
+        "shortcut": "Inspect the units digit. Zero is even.",
+        "trap": "Zero is even.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are even integers). 14 / 28 / 17 / 36 / 50",
+        "answer": "17",
+        "solution": "1. Compare the four matching entries: 14, 28, 36, 50.\n2. Shared rule: All four are even integers.\n3. 17 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 50 / 62 / 74 / 86 / 39",
+          "answer": "39",
+          "solution": "1. Compare the four matching entries: 50, 62, 74, 86.\n2. Shared rule: All four are even integers.\n3. 39 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 86 / 65 / 98 / 14 / 28",
+          "answer": "65",
+          "solution": "1. Compare the four matching entries: 86, 98, 14, 28.\n2. Shared rule: All four are even integers.\n3. 65 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "91",
+          "feedback": "1. Compare the four matching entries: 28, 36, 50, 62.\n2. Shared rule: All four are even integers.\n3. 91 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "28",
+            "36",
+            "50",
+            "91",
+            "62"
+          ]
+        },
+        "verification": {
+          "rule": "All four are even integers",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "14",
+                "28",
+                "17",
+                "36",
+                "50"
+              ],
+              "answer": "17",
+              "common": [
+                "14",
+                "28",
+                "36",
+                "50"
+              ]
+            },
+            {
+              "options": [
+                "50",
+                "62",
+                "74",
+                "86",
+                "39"
+              ],
+              "answer": "39",
+              "common": [
+                "50",
+                "62",
+                "74",
+                "86"
+              ]
+            },
+            {
+              "options": [
+                "86",
+                "65",
+                "98",
+                "14",
+                "28"
+              ],
+              "answer": "65",
+              "common": [
+                "86",
+                "98",
+                "14",
+                "28"
+              ]
+            },
+            {
+              "options": [
+                "28",
+                "36",
+                "50",
+                "91",
+                "62"
+              ],
+              "answer": "91",
+              "common": [
+                "28",
+                "36",
+                "50",
+                "62"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-2",
+        "title": "Prime numbers",
+        "clue": "All four are prime",
+        "explanation": "A prime has exactly two positive divisors. Test divisors no greater than its square root.",
+        "method": "Eliminate obvious composites, then check small prime factors.",
+        "shortcut": "Eliminate obvious composites, then check small prime factors. 1 is not prime.",
+        "trap": "1 is not prime.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are prime). 11 / 17 / 23 / 21 / 31",
+        "answer": "21",
+        "solution": "1. Compare the four matching entries: 11, 17, 23, 31.\n2. Shared rule: All four are prime.\n3. 21 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 39 / 31 / 37 / 43 / 53",
+          "answer": "39",
+          "solution": "1. Compare the four matching entries: 31, 37, 43, 53.\n2. Shared rule: All four are prime.\n3. 39 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 53 / 61 / 49 / 11 / 17",
+          "answer": "49",
+          "solution": "1. Compare the four matching entries: 53, 61, 11, 17.\n2. Shared rule: All four are prime.\n3. 49 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "57",
+          "feedback": "1. Compare the four matching entries: 17, 23, 31, 37.\n2. Shared rule: All four are prime.\n3. 57 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "17",
+            "23",
+            "31",
+            "37",
+            "57"
+          ]
+        },
+        "verification": {
+          "rule": "All four are prime",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "11",
+                "17",
+                "23",
+                "21",
+                "31"
+              ],
+              "answer": "21",
+              "common": [
+                "11",
+                "17",
+                "23",
+                "31"
+              ]
+            },
+            {
+              "options": [
+                "39",
+                "31",
+                "37",
+                "43",
+                "53"
+              ],
+              "answer": "39",
+              "common": [
+                "31",
+                "37",
+                "43",
+                "53"
+              ]
+            },
+            {
+              "options": [
+                "53",
+                "61",
+                "49",
+                "11",
+                "17"
+              ],
+              "answer": "49",
+              "common": [
+                "53",
+                "61",
+                "11",
+                "17"
+              ]
+            },
+            {
+              "options": [
+                "17",
+                "23",
+                "31",
+                "37",
+                "57"
+              ],
+              "answer": "57",
+              "common": [
+                "17",
+                "23",
+                "31",
+                "37"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-3",
+        "title": "Composite numbers",
+        "clue": "All four are composite integers",
+        "explanation": "Composite numbers have a positive divisor other than 1 and themselves.",
+        "method": "Look for any nontrivial factor.",
+        "shortcut": "Look for any nontrivial factor. Odd numbers can be composite.",
+        "trap": "Odd numbers can be composite.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are composite integers). 9 / 15 / 21 / 25 / 11",
+        "answer": "11",
+        "solution": "1. Compare the four matching entries: 9, 15, 21, 25.\n2. Shared rule: All four are composite integers.\n3. 11 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 25 / 17 / 27 / 33 / 35",
+          "answer": "17",
+          "solution": "1. Compare the four matching entries: 25, 27, 33, 35.\n2. Shared rule: All four are composite integers.\n3. 17 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 35 / 49 / 9 / 23 / 15",
+          "answer": "23",
+          "solution": "1. Compare the four matching entries: 35, 49, 9, 15.\n2. Shared rule: All four are composite integers.\n3. 23 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "31",
+          "feedback": "1. Compare the four matching entries: 15, 21, 25, 27.\n2. Shared rule: All four are composite integers.\n3. 31 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "31",
+            "15",
+            "21",
+            "25",
+            "27"
+          ]
+        },
+        "verification": {
+          "rule": "All four are composite integers",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "9",
+                "15",
+                "21",
+                "25",
+                "11"
+              ],
+              "answer": "11",
+              "common": [
+                "9",
+                "15",
+                "21",
+                "25"
+              ]
+            },
+            {
+              "options": [
+                "25",
+                "17",
+                "27",
+                "33",
+                "35"
+              ],
+              "answer": "17",
+              "common": [
+                "25",
+                "27",
+                "33",
+                "35"
+              ]
+            },
+            {
+              "options": [
+                "35",
+                "49",
+                "9",
+                "23",
+                "15"
+              ],
+              "answer": "23",
+              "common": [
+                "35",
+                "49",
+                "9",
+                "15"
+              ]
+            },
+            {
+              "options": [
+                "31",
+                "15",
+                "21",
+                "25",
+                "27"
+              ],
+              "answer": "31",
+              "common": [
+                "15",
+                "21",
+                "25",
+                "27"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-4",
+        "title": "Perfect squares",
+        "clue": "All four are perfect squares",
+        "explanation": "An integer square is n² for an integer n.",
+        "method": "Recognise squares or check whether the square root is integral.",
+        "shortcut": "Recognise squares or check whether the square root is integral. Numbers ending in a possible square digit are not necessarily squares.",
+        "trap": "Numbers ending in a possible square digit are not necessarily squares.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are perfect squares). 15 / 16 / 25 / 36 / 49",
+        "answer": "15",
+        "solution": "1. Compare the four matching entries: 16, 25, 36, 49.\n2. Shared rule: All four are perfect squares.\n3. 15 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 49 / 64 / 26 / 81 / 100",
+          "answer": "26",
+          "solution": "1. Compare the four matching entries: 49, 64, 81, 100.\n2. Shared rule: All four are perfect squares.\n3. 26 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 100 / 121 / 16 / 25 / 50",
+          "answer": "50",
+          "solution": "1. Compare the four matching entries: 100, 121, 16, 25.\n2. Shared rule: All four are perfect squares.\n3. 50 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "82",
+          "feedback": "1. Compare the four matching entries: 25, 36, 49, 64.\n2. Shared rule: All four are perfect squares.\n3. 82 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "25",
+            "82",
+            "36",
+            "49",
+            "64"
+          ]
+        },
+        "verification": {
+          "rule": "All four are perfect squares",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "15",
+                "16",
+                "25",
+                "36",
+                "49"
+              ],
+              "answer": "15",
+              "common": [
+                "16",
+                "25",
+                "36",
+                "49"
+              ]
+            },
+            {
+              "options": [
+                "49",
+                "64",
+                "26",
+                "81",
+                "100"
+              ],
+              "answer": "26",
+              "common": [
+                "49",
+                "64",
+                "81",
+                "100"
+              ]
+            },
+            {
+              "options": [
+                "100",
+                "121",
+                "16",
+                "25",
+                "50"
+              ],
+              "answer": "50",
+              "common": [
+                "100",
+                "121",
+                "16",
+                "25"
+              ]
+            },
+            {
+              "options": [
+                "25",
+                "82",
+                "36",
+                "49",
+                "64"
+              ],
+              "answer": "82",
+              "common": [
+                "25",
+                "36",
+                "49",
+                "64"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-5",
+        "title": "Perfect cubes",
+        "clue": "All four are perfect cubes",
+        "explanation": "A cube is the product of three equal integer factors.",
+        "method": "Check familiar cubes or exact cube roots.",
+        "shortcut": "Check familiar cubes or exact cube roots. Do not confuse squares with cubes.",
+        "trap": "Do not confuse squares with cubes.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are perfect cubes). 8 / 16 / 27 / 64 / 125",
+        "answer": "16",
+        "solution": "1. Compare the four matching entries: 8, 27, 64, 125.\n2. Shared rule: All four are perfect cubes.\n3. 16 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 125 / 216 / 343 / 81 / 512",
+          "answer": "81",
+          "solution": "1. Compare the four matching entries: 125, 216, 343, 512.\n2. Shared rule: All four are perfect cubes.\n3. 81 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 144 / 512 / 729 / 8 / 27",
+          "answer": "144",
+          "solution": "1. Compare the four matching entries: 512, 729, 8, 27.\n2. Shared rule: All four are perfect cubes.\n3. 144 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "625",
+          "feedback": "1. Compare the four matching entries: 27, 64, 125, 216.\n2. Shared rule: All four are perfect cubes.\n3. 625 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "27",
+            "64",
+            "625",
+            "125",
+            "216"
+          ]
+        },
+        "verification": {
+          "rule": "All four are perfect cubes",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "8",
+                "16",
+                "27",
+                "64",
+                "125"
+              ],
+              "answer": "16",
+              "common": [
+                "8",
+                "27",
+                "64",
+                "125"
+              ]
+            },
+            {
+              "options": [
+                "125",
+                "216",
+                "343",
+                "81",
+                "512"
+              ],
+              "answer": "81",
+              "common": [
+                "125",
+                "216",
+                "343",
+                "512"
+              ]
+            },
+            {
+              "options": [
+                "144",
+                "512",
+                "729",
+                "8",
+                "27"
+              ],
+              "answer": "144",
+              "common": [
+                "512",
+                "729",
+                "8",
+                "27"
+              ]
+            },
+            {
+              "options": [
+                "27",
+                "64",
+                "625",
+                "125",
+                "216"
+              ],
+              "answer": "625",
+              "common": [
+                "27",
+                "64",
+                "125",
+                "216"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-6",
+        "title": "Divisibility and multiples",
+        "clue": "All four are multiples of 7",
+        "explanation": "Divisibility requires an exact integer quotient. A set can share a divisor without forming a sequence.",
+        "method": "Divide each option by seven.",
+        "shortcut": "Divide each option by seven. A nearby multiple does not qualify.",
+        "trap": "A nearby multiple does not qualify.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are multiples of 7). 21 / 35 / 22 / 42 / 56",
+        "answer": "22",
+        "solution": "1. Compare the four matching entries: 21, 35, 42, 56.\n2. Shared rule: All four are multiples of 7.\n3. 22 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 56 / 63 / 77 / 91 / 36",
+          "answer": "36",
+          "solution": "1. Compare the four matching entries: 56, 63, 77, 91.\n2. Shared rule: All four are multiples of 7.\n3. 36 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 91 / 64 / 105 / 21 / 35",
+          "answer": "64",
+          "solution": "1. Compare the four matching entries: 91, 105, 21, 35.\n2. Shared rule: All four are multiples of 7.\n3. 64 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "106",
+          "feedback": "1. Compare the four matching entries: 35, 42, 56, 63.\n2. Shared rule: All four are multiples of 7.\n3. 106 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "35",
+            "42",
+            "56",
+            "106",
+            "63"
+          ]
+        },
+        "verification": {
+          "rule": "All four are multiples of 7",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "21",
+                "35",
+                "22",
+                "42",
+                "56"
+              ],
+              "answer": "22",
+              "common": [
+                "21",
+                "35",
+                "42",
+                "56"
+              ]
+            },
+            {
+              "options": [
+                "56",
+                "63",
+                "77",
+                "91",
+                "36"
+              ],
+              "answer": "36",
+              "common": [
+                "56",
+                "63",
+                "77",
+                "91"
+              ]
+            },
+            {
+              "options": [
+                "91",
+                "64",
+                "105",
+                "21",
+                "35"
+              ],
+              "answer": "64",
+              "common": [
+                "91",
+                "105",
+                "21",
+                "35"
+              ]
+            },
+            {
+              "options": [
+                "35",
+                "42",
+                "56",
+                "106",
+                "63"
+              ],
+              "answer": "106",
+              "common": [
+                "35",
+                "42",
+                "56",
+                "63"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-7",
+        "title": "Digit-sum property",
+        "clue": "All four have digit sum 12",
+        "explanation": "The digit sum ignores place value and adds all digits individually.",
+        "method": "Add the digits of each option.",
+        "shortcut": "Add the digits of each option. Do not sum the numbers together.",
+        "trap": "Do not sum the numbers together.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four have digit sum 12). 39 / 48 / 57 / 38 / 66",
+        "answer": "38",
+        "solution": "1. Compare the four matching entries: 39, 48, 57, 66.\n2. Shared rule: All four have digit sum 12.\n3. 38 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 56 / 66 / 75 / 84 / 93",
+          "answer": "56",
+          "solution": "1. Compare the four matching entries: 66, 75, 84, 93.\n2. Shared rule: All four have digit sum 12.\n3. 56 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 93 / 129 / 83 / 39 / 48",
+          "answer": "83",
+          "solution": "1. Compare the four matching entries: 93, 129, 39, 48.\n2. Shared rule: All four have digit sum 12.\n3. 83 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "128",
+          "feedback": "1. Compare the four matching entries: 48, 57, 66, 75.\n2. Shared rule: All four have digit sum 12.\n3. 128 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "48",
+            "57",
+            "66",
+            "75",
+            "128"
+          ]
+        },
+        "verification": {
+          "rule": "All four have digit sum 12",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "39",
+                "48",
+                "57",
+                "38",
+                "66"
+              ],
+              "answer": "38",
+              "common": [
+                "39",
+                "48",
+                "57",
+                "66"
+              ]
+            },
+            {
+              "options": [
+                "56",
+                "66",
+                "75",
+                "84",
+                "93"
+              ],
+              "answer": "56",
+              "common": [
+                "66",
+                "75",
+                "84",
+                "93"
+              ]
+            },
+            {
+              "options": [
+                "93",
+                "129",
+                "83",
+                "39",
+                "48"
+              ],
+              "answer": "83",
+              "common": [
+                "93",
+                "129",
+                "39",
+                "48"
+              ]
+            },
+            {
+              "options": [
+                "48",
+                "57",
+                "66",
+                "75",
+                "128"
+              ],
+              "answer": "128",
+              "common": [
+                "48",
+                "57",
+                "66",
+                "75"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-8",
+        "title": "Digit-product property",
+        "clue": "All four have digit product 24",
+        "explanation": "A digit product multiplies each decimal digit, including zero.",
+        "method": "Multiply the digits in each option.",
+        "shortcut": "Multiply the digits in each option. Any zero digit makes the product zero.",
+        "trap": "Any zero digit makes the product zero.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four have digit product 24). 38 / 46 / 64 / 83 / 28",
+        "answer": "28",
+        "solution": "1. Compare the four matching entries: 38, 46, 64, 83.\n2. Shared rule: All four have digit product 24.\n3. 28 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 83 / 45 / 234 / 243 / 324",
+          "answer": "45",
+          "solution": "1. Compare the four matching entries: 83, 234, 243, 324.\n2. Shared rule: All four have digit product 24.\n3. 45 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 324 / 432 / 38 / 233 / 46",
+          "answer": "233",
+          "solution": "1. Compare the four matching entries: 324, 432, 38, 46.\n2. Shared rule: All four have digit product 24.\n3. 233 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "4230",
+          "feedback": "1. Compare the four matching entries: 46, 64, 83, 234.\n2. Shared rule: All four have digit product 24.\n3. 4230 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "4230",
+            "46",
+            "64",
+            "83",
+            "234"
+          ]
+        },
+        "verification": {
+          "rule": "All four have digit product 24",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "38",
+                "46",
+                "64",
+                "83",
+                "28"
+              ],
+              "answer": "28",
+              "common": [
+                "38",
+                "46",
+                "64",
+                "83"
+              ]
+            },
+            {
+              "options": [
+                "83",
+                "45",
+                "234",
+                "243",
+                "324"
+              ],
+              "answer": "45",
+              "common": [
+                "83",
+                "234",
+                "243",
+                "324"
+              ]
+            },
+            {
+              "options": [
+                "324",
+                "432",
+                "38",
+                "233",
+                "46"
+              ],
+              "answer": "233",
+              "common": [
+                "324",
+                "432",
+                "38",
+                "46"
+              ]
+            },
+            {
+              "options": [
+                "4230",
+                "46",
+                "64",
+                "83",
+                "234"
+              ],
+              "answer": "4230",
+              "common": [
+                "46",
+                "64",
+                "83",
+                "234"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-9",
+        "title": "Palindrome numbers",
+        "clue": "All four read the same in reverse",
+        "explanation": "A palindrome preserves its full digit string under reversal.",
+        "method": "Compare outer digits and move inward.",
+        "shortcut": "Compare outer digits and move inward. Do not simply count repeated digits.",
+        "trap": "Do not simply count repeated digits.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four read the same in reverse). 123 / 121 / 232 / 343 / 454",
+        "answer": "123",
+        "solution": "1. Compare the four matching entries: 121, 232, 343, 454.\n2. Shared rule: All four read the same in reverse.\n3. 123 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 454 / 565 / 245 / 676 / 787",
+          "answer": "245",
+          "solution": "1. Compare the four matching entries: 454, 565, 676, 787.\n2. Shared rule: All four read the same in reverse.\n3. 245 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 787 / 898 / 121 / 232 / 567",
+          "answer": "567",
+          "solution": "1. Compare the four matching entries: 787, 898, 121, 232.\n2. Shared rule: All four read the same in reverse.\n3. 567 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "891",
+          "feedback": "1. Compare the four matching entries: 232, 343, 454, 565.\n2. Shared rule: All four read the same in reverse.\n3. 891 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "232",
+            "891",
+            "343",
+            "454",
+            "565"
+          ]
+        },
+        "verification": {
+          "rule": "All four read the same in reverse",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "123",
+                "121",
+                "232",
+                "343",
+                "454"
+              ],
+              "answer": "123",
+              "common": [
+                "121",
+                "232",
+                "343",
+                "454"
+              ]
+            },
+            {
+              "options": [
+                "454",
+                "565",
+                "245",
+                "676",
+                "787"
+              ],
+              "answer": "245",
+              "common": [
+                "454",
+                "565",
+                "676",
+                "787"
+              ]
+            },
+            {
+              "options": [
+                "787",
+                "898",
+                "121",
+                "232",
+                "567"
+              ],
+              "answer": "567",
+              "common": [
+                "787",
+                "898",
+                "121",
+                "232"
+              ]
+            },
+            {
+              "options": [
+                "232",
+                "891",
+                "343",
+                "454",
+                "565"
+              ],
+              "answer": "891",
+              "common": [
+                "232",
+                "343",
+                "454",
+                "565"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-10",
+        "title": "Triangular numbers",
+        "clue": "All four are triangular numbers",
+        "explanation": "Triangular number Tn=n(n+1)/2. A positive integer n is triangular if 8n+1 is an odd perfect square.",
+        "method": "Recall common triangular values or use the square test.",
+        "shortcut": "Recall common triangular values or use the square test. Do not confuse triangular values with squares.",
+        "trap": "Do not confuse triangular values with squares.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are triangular numbers). 6 / 7 / 10 / 15 / 21",
+        "answer": "7",
+        "solution": "1. Compare the four matching entries: 6, 10, 15, 21.\n2. Shared rule: All four are triangular numbers.\n3. 7 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 21 / 28 / 36 / 16 / 45",
+          "answer": "16",
+          "solution": "1. Compare the four matching entries: 21, 28, 36, 45.\n2. Shared rule: All four are triangular numbers.\n3. 16 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 29 / 45 / 55 / 6 / 10",
+          "answer": "29",
+          "solution": "1. Compare the four matching entries: 45, 55, 6, 10.\n2. Shared rule: All four are triangular numbers.\n3. 29 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "46",
+          "feedback": "1. Compare the four matching entries: 10, 15, 21, 28.\n2. Shared rule: All four are triangular numbers.\n3. 46 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "10",
+            "15",
+            "46",
+            "21",
+            "28"
+          ]
+        },
+        "verification": {
+          "rule": "All four are triangular numbers",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "6",
+                "7",
+                "10",
+                "15",
+                "21"
+              ],
+              "answer": "7",
+              "common": [
+                "6",
+                "10",
+                "15",
+                "21"
+              ]
+            },
+            {
+              "options": [
+                "21",
+                "28",
+                "36",
+                "16",
+                "45"
+              ],
+              "answer": "16",
+              "common": [
+                "21",
+                "28",
+                "36",
+                "45"
+              ]
+            },
+            {
+              "options": [
+                "29",
+                "45",
+                "55",
+                "6",
+                "10"
+              ],
+              "answer": "29",
+              "common": [
+                "45",
+                "55",
+                "6",
+                "10"
+              ]
+            },
+            {
+              "options": [
+                "10",
+                "15",
+                "46",
+                "21",
+                "28"
+              ],
+              "answer": "46",
+              "common": [
+                "10",
+                "15",
+                "21",
+                "28"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-11",
+        "title": "Factorial numbers",
+        "clue": "All four are factorial values",
+        "explanation": "Factorials multiply consecutive positive integers from one up to a chosen index.",
+        "method": "Recognise 6,24,120,720 and their increasing ratios.",
+        "shortcut": "Recognise 6,24,120,720 and their increasing ratios. Not every number divisible by a factorial is a factorial.",
+        "trap": "Not every number divisible by a factorial is a factorial.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are factorial values). 6 / 24 / 12 / 120 / 720",
+        "answer": "12",
+        "solution": "1. Compare the four matching entries: 6, 24, 120, 720.\n2. Shared rule: All four are factorial values.\n3. 12 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 720 / 5040 / 40320 / 362880 / 48",
+          "answer": "48",
+          "solution": "1. Compare the four matching entries: 720, 5040, 40320, 362880.\n2. Shared rule: All four are factorial values.\n3. 48 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 362880 / 240 / 3628800 / 6 / 24",
+          "answer": "240",
+          "solution": "1. Compare the four matching entries: 362880, 3628800, 6, 24.\n2. Shared rule: All four are factorial values.\n3. 240 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "1440",
+          "feedback": "1. Compare the four matching entries: 24, 120, 720, 5040.\n2. Shared rule: All four are factorial values.\n3. 1440 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "24",
+            "120",
+            "720",
+            "1440",
+            "5040"
+          ]
+        },
+        "verification": {
+          "rule": "All four are factorial values",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "6",
+                "24",
+                "12",
+                "120",
+                "720"
+              ],
+              "answer": "12",
+              "common": [
+                "6",
+                "24",
+                "120",
+                "720"
+              ]
+            },
+            {
+              "options": [
+                "720",
+                "5040",
+                "40320",
+                "362880",
+                "48"
+              ],
+              "answer": "48",
+              "common": [
+                "720",
+                "5040",
+                "40320",
+                "362880"
+              ]
+            },
+            {
+              "options": [
+                "362880",
+                "240",
+                "3628800",
+                "6",
+                "24"
+              ],
+              "answer": "240",
+              "common": [
+                "362880",
+                "3628800",
+                "6",
+                "24"
+              ]
+            },
+            {
+              "options": [
+                "24",
+                "120",
+                "720",
+                "1440",
+                "5040"
+              ],
+              "answer": "1440",
+              "common": [
+                "24",
+                "120",
+                "720",
+                "5040"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-D-12",
+        "title": "Combined numerical conditions",
+        "clue": "All four are divisible by both 3 and 5",
+        "explanation": "An item may satisfy multiple conditions simultaneously. Divisibility by both three and five is equivalent to divisibility by fifteen.",
+        "method": "Check final digit 0 or 5, then digit sum divisible by three.",
+        "shortcut": "Check final digit 0 or 5, then digit sum divisible by three. Passing just one condition is insufficient.",
+        "trap": "Passing just one condition is insufficient.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: all four are divisible by both 3 and 5). 15 / 30 / 45 / 20 / 60",
+        "answer": "20",
+        "solution": "1. Compare the four matching entries: 15, 30, 45, 60.\n2. Shared rule: All four are divisible by both 3 and 5.\n3. 20 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 33 / 60 / 75 / 90 / 105",
+          "answer": "33",
+          "solution": "1. Compare the four matching entries: 60, 75, 90, 105.\n2. Shared rule: All four are divisible by both 3 and 5.\n3. 33 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 105 / 120 / 55 / 15 / 30",
+          "answer": "55",
+          "solution": "1. Compare the four matching entries: 105, 120, 15, 30.\n2. Shared rule: All four are divisible by both 3 and 5.\n3. 55 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "102",
+          "feedback": "1. Compare the four matching entries: 30, 45, 60, 75.\n2. Shared rule: All four are divisible by both 3 and 5.\n3. 102 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "30",
+            "45",
+            "60",
+            "75",
+            "102"
+          ]
+        },
+        "verification": {
+          "rule": "All four are divisible by both 3 and 5",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "15",
+                "30",
+                "45",
+                "20",
+                "60"
+              ],
+              "answer": "20",
+              "common": [
+                "15",
+                "30",
+                "45",
+                "60"
+              ]
+            },
+            {
+              "options": [
+                "33",
+                "60",
+                "75",
+                "90",
+                "105"
+              ],
+              "answer": "33",
+              "common": [
+                "60",
+                "75",
+                "90",
+                "105"
+              ]
+            },
+            {
+              "options": [
+                "105",
+                "120",
+                "55",
+                "15",
+                "30"
+              ],
+              "answer": "55",
+              "common": [
+                "105",
+                "120",
+                "15",
+                "30"
+              ]
+            },
+            {
+              "options": [
+                "30",
+                "45",
+                "60",
+                "75",
+                "102"
+              ],
+              "answer": "102",
+              "common": [
+                "30",
+                "45",
+                "60",
+                "75"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

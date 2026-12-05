@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "CL-F",
+    "title": "Choosing the Odd Letter Group",
+    "concepts": [
+      {
+        "id": "CL-F-1",
+        "title": "Consecutive letters",
+        "clue": "Each group advances by one position",
+        "explanation": "Letter groups can share a fixed forward gap.",
+        "method": "Convert each adjacent letter gap to a number.",
+        "shortcut": "Convert each adjacent letter gap to a number. Do not count the first letter as a step.",
+        "trap": "Do not count the first letter as a step.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each group advances by one position). ABC / DEF / GHI / JKL / ABD",
+        "answer": "ABD",
+        "solution": "1. Compare the four matching entries: ABC, DEF, GHI, JKL.\n2. Shared rule: Each group advances by one position.\n3. ABD does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. JKL / DFH / MNO / PQR / STU",
+          "answer": "DFH",
+          "solution": "1. Compare the four matching entries: JKL, MNO, PQR, STU.\n2. Shared rule: Each group advances by one position.\n3. DFH does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. STU / VWX / ABC / GIK / DEF",
+          "answer": "GIK",
+          "solution": "1. Compare the four matching entries: STU, VWX, ABC, DEF.\n2. Shared rule: Each group advances by one position.\n3. GIK does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "JLN",
+          "feedback": "1. Compare the four matching entries: DEF, GHI, JKL, MNO.\n2. Shared rule: Each group advances by one position.\n3. JLN does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "JLN",
+            "DEF",
+            "GHI",
+            "JKL",
+            "MNO"
+          ]
+        },
+        "verification": {
+          "rule": "Each group advances by one position",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "ABC",
+                "DEF",
+                "GHI",
+                "JKL",
+                "ABD"
+              ],
+              "answer": "ABD",
+              "common": [
+                "ABC",
+                "DEF",
+                "GHI",
+                "JKL"
+              ]
+            },
+            {
+              "options": [
+                "JKL",
+                "DFH",
+                "MNO",
+                "PQR",
+                "STU"
+              ],
+              "answer": "DFH",
+              "common": [
+                "JKL",
+                "MNO",
+                "PQR",
+                "STU"
+              ]
+            },
+            {
+              "options": [
+                "STU",
+                "VWX",
+                "ABC",
+                "GIK",
+                "DEF"
+              ],
+              "answer": "GIK",
+              "common": [
+                "STU",
+                "VWX",
+                "ABC",
+                "DEF"
+              ]
+            },
+            {
+              "options": [
+                "JLN",
+                "DEF",
+                "GHI",
+                "JKL",
+                "MNO"
+              ],
+              "answer": "JLN",
+              "common": [
+                "DEF",
+                "GHI",
+                "JKL",
+                "MNO"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-2",
+        "title": "Constant forward gaps",
+        "clue": "Each group advances by two positions",
+        "explanation": "A nonconsecutive letter group can have a constant skip.",
+        "method": "Compare both position differences.",
+        "shortcut": "Compare both position differences. Do not confuse two-position movement with skipping two letters.",
+        "trap": "Do not confuse two-position movement with skipping two letters.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each group advances by two positions). ACF / ACE / BDF / EGI / HJL",
+        "answer": "ACF",
+        "solution": "1. Compare the four matching entries: ACE, BDF, EGI, HJL.\n2. Shared rule: Each group advances by two positions.\n3. ACF does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. HJL / KMO / BDG / NPR / QSU",
+          "answer": "BDG",
+          "solution": "1. Compare the four matching entries: HJL, KMO, NPR, QSU.\n2. Shared rule: Each group advances by two positions.\n3. BDG does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. QSU / TVX / ACE / BDF / EHK",
+          "answer": "EHK",
+          "solution": "1. Compare the four matching entries: QSU, TVX, ACE, BDF.\n2. Shared rule: Each group advances by two positions.\n3. EHK does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "HKN",
+          "feedback": "1. Compare the four matching entries: BDF, EGI, HJL, KMO.\n2. Shared rule: Each group advances by two positions.\n3. HKN does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "BDF",
+            "HKN",
+            "EGI",
+            "HJL",
+            "KMO"
+          ]
+        },
+        "verification": {
+          "rule": "Each group advances by two positions",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "ACF",
+                "ACE",
+                "BDF",
+                "EGI",
+                "HJL"
+              ],
+              "answer": "ACF",
+              "common": [
+                "ACE",
+                "BDF",
+                "EGI",
+                "HJL"
+              ]
+            },
+            {
+              "options": [
+                "HJL",
+                "KMO",
+                "BDG",
+                "NPR",
+                "QSU"
+              ],
+              "answer": "BDG",
+              "common": [
+                "HJL",
+                "KMO",
+                "NPR",
+                "QSU"
+              ]
+            },
+            {
+              "options": [
+                "QSU",
+                "TVX",
+                "ACE",
+                "BDF",
+                "EHK"
+              ],
+              "answer": "EHK",
+              "common": [
+                "QSU",
+                "TVX",
+                "ACE",
+                "BDF"
+              ]
+            },
+            {
+              "options": [
+                "BDF",
+                "HKN",
+                "EGI",
+                "HJL",
+                "KMO"
+              ],
+              "answer": "HKN",
+              "common": [
+                "BDF",
+                "EGI",
+                "HJL",
+                "KMO"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-3",
+        "title": "Constant backward gaps",
+        "clue": "Each group decreases by two positions",
+        "explanation": "Backward letter progressions use signed differences.",
+        "method": "Subtract each previous position from the next.",
+        "shortcut": "Subtract each previous position from the next. Do not discard the negative sign.",
+        "trap": "Do not discard the negative sign.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each group decreases by two positions). ECA / EDC / FDB / IGE / LJH",
+        "answer": "EDC",
+        "solution": "1. Compare the four matching entries: ECA, FDB, IGE, LJH.\n2. Shared rule: Each group decreases by two positions.\n3. EDC does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. LJH / OMK / RPN / FDBA / USQ",
+          "answer": "FDBA",
+          "solution": "1. Compare the four matching entries: LJH, OMK, RPN, USQ.\n2. Shared rule: Each group decreases by two positions.\n3. FDBA does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. IGF / USQ / XVT / ECA / FDB",
+          "answer": "IGF",
+          "solution": "1. Compare the four matching entries: USQ, XVT, ECA, FDB.\n2. Shared rule: Each group decreases by two positions.\n3. IGF does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "LJG",
+          "feedback": "1. Compare the four matching entries: FDB, IGE, LJH, OMK.\n2. Shared rule: Each group decreases by two positions.\n3. LJG does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "FDB",
+            "IGE",
+            "LJG",
+            "LJH",
+            "OMK"
+          ]
+        },
+        "verification": {
+          "rule": "Each group decreases by two positions",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "ECA",
+                "EDC",
+                "FDB",
+                "IGE",
+                "LJH"
+              ],
+              "answer": "EDC",
+              "common": [
+                "ECA",
+                "FDB",
+                "IGE",
+                "LJH"
+              ]
+            },
+            {
+              "options": [
+                "LJH",
+                "OMK",
+                "RPN",
+                "FDBA",
+                "USQ"
+              ],
+              "answer": "FDBA",
+              "common": [
+                "LJH",
+                "OMK",
+                "RPN",
+                "USQ"
+              ]
+            },
+            {
+              "options": [
+                "IGF",
+                "USQ",
+                "XVT",
+                "ECA",
+                "FDB"
+              ],
+              "answer": "IGF",
+              "common": [
+                "USQ",
+                "XVT",
+                "ECA",
+                "FDB"
+              ]
+            },
+            {
+              "options": [
+                "FDB",
+                "IGE",
+                "LJG",
+                "LJH",
+                "OMK"
+              ],
+              "answer": "LJG",
+              "common": [
+                "FDB",
+                "IGE",
+                "LJH",
+                "OMK"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-4",
+        "title": "Increasing gaps",
+        "clue": "Each group has gaps +1 then +2",
+        "explanation": "The two adjacent shifts need not match; compare their ordered pattern.",
+        "method": "Record both shifts.",
+        "shortcut": "Record both shifts. Do not classify groups only by their first gap.",
+        "trap": "Do not classify groups only by their first gap.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each group has gaps +1 then +2). ABD / BCE / ABC / CDF / DEG",
+        "answer": "ABC",
+        "solution": "1. Compare the four matching entries: ABD, BCE, CDF, DEG.\n2. Shared rule: Each group has gaps +1 then +2.\n3. ABC does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. DEG / EFH / FGI / GHJ / BCD",
+          "answer": "BCD",
+          "solution": "1. Compare the four matching entries: DEG, EFH, FGI, GHJ.\n2. Shared rule: Each group has gaps +1 then +2.\n3. BCD does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. GHJ / CDE / HIK / ABD / BCE",
+          "answer": "CDE",
+          "solution": "1. Compare the four matching entries: GHJ, HIK, ABD, BCE.\n2. Shared rule: Each group has gaps +1 then +2.\n3. CDE does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "DEF",
+          "feedback": "1. Compare the four matching entries: BCE, CDF, DEG, EFH.\n2. Shared rule: Each group has gaps +1 then +2.\n3. DEF does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "BCE",
+            "CDF",
+            "DEG",
+            "DEF",
+            "EFH"
+          ]
+        },
+        "verification": {
+          "rule": "Each group has gaps +1 then +2",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "ABD",
+                "BCE",
+                "ABC",
+                "CDF",
+                "DEG"
+              ],
+              "answer": "ABC",
+              "common": [
+                "ABD",
+                "BCE",
+                "CDF",
+                "DEG"
+              ]
+            },
+            {
+              "options": [
+                "DEG",
+                "EFH",
+                "FGI",
+                "GHJ",
+                "BCD"
+              ],
+              "answer": "BCD",
+              "common": [
+                "DEG",
+                "EFH",
+                "FGI",
+                "GHJ"
+              ]
+            },
+            {
+              "options": [
+                "GHJ",
+                "CDE",
+                "HIK",
+                "ABD",
+                "BCE"
+              ],
+              "answer": "CDE",
+              "common": [
+                "GHJ",
+                "HIK",
+                "ABD",
+                "BCE"
+              ]
+            },
+            {
+              "options": [
+                "BCE",
+                "CDF",
+                "DEG",
+                "DEF",
+                "EFH"
+              ],
+              "answer": "DEF",
+              "common": [
+                "BCE",
+                "CDF",
+                "DEG",
+                "EFH"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-5",
+        "title": "Decreasing gaps",
+        "clue": "Each group has gaps +3 then +1",
+        "explanation": "The internal gaps decrease in a predictable way.",
+        "method": "Compare first and second gap.",
+        "shortcut": "Compare first and second gap. Check both, not just the total distance.",
+        "trap": "Check both, not just the total distance.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each group has gaps +3 then +1). ADE / BEF / CFG / ACE / DGH",
+        "answer": "ACE",
+        "solution": "1. Compare the four matching entries: ADE, BEF, CFG, DGH.\n2. Shared rule: Each group has gaps +3 then +1.\n3. ACE does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. BDF / DGH / EHI / FIJ / GJK",
+          "answer": "BDF",
+          "solution": "1. Compare the four matching entries: DGH, EHI, FIJ, GJK.\n2. Shared rule: Each group has gaps +3 then +1.\n3. BDF does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. GJK / HKL / CEG / ADE / BEF",
+          "answer": "CEG",
+          "solution": "1. Compare the four matching entries: GJK, HKL, ADE, BEF.\n2. Shared rule: Each group has gaps +3 then +1.\n3. CEG does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "DFH",
+          "feedback": "1. Compare the four matching entries: BEF, CFG, DGH, EHI.\n2. Shared rule: Each group has gaps +3 then +1.\n3. DFH does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "BEF",
+            "CFG",
+            "DGH",
+            "EHI",
+            "DFH"
+          ]
+        },
+        "verification": {
+          "rule": "Each group has gaps +3 then +1",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "ADE",
+                "BEF",
+                "CFG",
+                "ACE",
+                "DGH"
+              ],
+              "answer": "ACE",
+              "common": [
+                "ADE",
+                "BEF",
+                "CFG",
+                "DGH"
+              ]
+            },
+            {
+              "options": [
+                "BDF",
+                "DGH",
+                "EHI",
+                "FIJ",
+                "GJK"
+              ],
+              "answer": "BDF",
+              "common": [
+                "DGH",
+                "EHI",
+                "FIJ",
+                "GJK"
+              ]
+            },
+            {
+              "options": [
+                "GJK",
+                "HKL",
+                "CEG",
+                "ADE",
+                "BEF"
+              ],
+              "answer": "CEG",
+              "common": [
+                "GJK",
+                "HKL",
+                "ADE",
+                "BEF"
+              ]
+            },
+            {
+              "options": [
+                "BEF",
+                "CFG",
+                "DGH",
+                "EHI",
+                "DFH"
+              ],
+              "answer": "DFH",
+              "common": [
+                "BEF",
+                "CFG",
+                "DGH",
+                "EHI"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-6",
+        "title": "Opposite-letter pairs",
+        "clue": "Each letter pair has forward positions summing to 27",
+        "explanation": "Opposite partners are reflections across the alphabet midpoint.",
+        "method": "Add the two positions.",
+        "shortcut": "Add the two positions. Use 27, not 26.",
+        "trap": "Use 27, not 26.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each letter pair has forward positions summing to 27). AZ / BY / CX / DW / AY",
+        "answer": "AY",
+        "solution": "1. Compare the four matching entries: AZ, BY, CX, DW.\n2. Shared rule: Each letter pair has forward positions summing to 27.\n3. AY does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. DW / BX / EV / FU / GT",
+          "answer": "BX",
+          "solution": "1. Compare the four matching entries: DW, EV, FU, GT.\n2. Shared rule: Each letter pair has forward positions summing to 27.\n3. BX does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. GT / HS / AZ / CW / BY",
+          "answer": "CW",
+          "solution": "1. Compare the four matching entries: GT, HS, AZ, BY.\n2. Shared rule: Each letter pair has forward positions summing to 27.\n3. CW does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "DV",
+          "feedback": "1. Compare the four matching entries: BY, CX, DW, EV.\n2. Shared rule: Each letter pair has forward positions summing to 27.\n3. DV does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "DV",
+            "BY",
+            "CX",
+            "DW",
+            "EV"
+          ]
+        },
+        "verification": {
+          "rule": "Each letter pair has forward positions summing to 27",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "AZ",
+                "BY",
+                "CX",
+                "DW",
+                "AY"
+              ],
+              "answer": "AY",
+              "common": [
+                "AZ",
+                "BY",
+                "CX",
+                "DW"
+              ]
+            },
+            {
+              "options": [
+                "DW",
+                "BX",
+                "EV",
+                "FU",
+                "GT"
+              ],
+              "answer": "BX",
+              "common": [
+                "DW",
+                "EV",
+                "FU",
+                "GT"
+              ]
+            },
+            {
+              "options": [
+                "GT",
+                "HS",
+                "AZ",
+                "CW",
+                "BY"
+              ],
+              "answer": "CW",
+              "common": [
+                "GT",
+                "HS",
+                "AZ",
+                "BY"
+              ]
+            },
+            {
+              "options": [
+                "DV",
+                "BY",
+                "CX",
+                "DW",
+                "EV"
+              ],
+              "answer": "DV",
+              "common": [
+                "BY",
+                "CX",
+                "DW",
+                "EV"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-7",
+        "title": "Reverse alphabetical ordering",
+        "clue": "Each group moves strictly backward",
+        "explanation": "A descending order may use unequal gaps; the direction is the shared property.",
+        "method": "Check that every next letter has lower rank.",
+        "shortcut": "Check that every next letter has lower rank. One forward step breaks the rule.",
+        "trap": "One forward step breaks the rule.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each group moves strictly backward). ABZ / ZWT / YPM / XSK / VQF",
+        "answer": "ABZ",
+        "solution": "1. Compare the four matching entries: ZWT, YPM, XSK, VQF.\n2. Shared rule: Each group moves strictly backward.\n3. ABZ does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. VQF / TNE / ZAB / RJC / PHE",
+          "answer": "ZAB",
+          "solution": "1. Compare the four matching entries: VQF, TNE, RJC, PHE.\n2. Shared rule: Each group moves strictly backward.\n3. ZAB does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. PHE / MFA / ZWT / YPM / QRS",
+          "answer": "QRS",
+          "solution": "1. Compare the four matching entries: PHE, MFA, ZWT, YPM.\n2. Shared rule: Each group moves strictly backward.\n3. QRS does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "MNO",
+          "feedback": "1. Compare the four matching entries: YPM, XSK, VQF, TNE.\n2. Shared rule: Each group moves strictly backward.\n3. MNO does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "YPM",
+            "MNO",
+            "XSK",
+            "VQF",
+            "TNE"
+          ]
+        },
+        "verification": {
+          "rule": "Each group moves strictly backward",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "ABZ",
+                "ZWT",
+                "YPM",
+                "XSK",
+                "VQF"
+              ],
+              "answer": "ABZ",
+              "common": [
+                "ZWT",
+                "YPM",
+                "XSK",
+                "VQF"
+              ]
+            },
+            {
+              "options": [
+                "VQF",
+                "TNE",
+                "ZAB",
+                "RJC",
+                "PHE"
+              ],
+              "answer": "ZAB",
+              "common": [
+                "VQF",
+                "TNE",
+                "RJC",
+                "PHE"
+              ]
+            },
+            {
+              "options": [
+                "PHE",
+                "MFA",
+                "ZWT",
+                "YPM",
+                "QRS"
+              ],
+              "answer": "QRS",
+              "common": [
+                "PHE",
+                "MFA",
+                "ZWT",
+                "YPM"
+              ]
+            },
+            {
+              "options": [
+                "YPM",
+                "MNO",
+                "XSK",
+                "VQF",
+                "TNE"
+              ],
+              "answer": "MNO",
+              "common": [
+                "YPM",
+                "XSK",
+                "VQF",
+                "TNE"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-8",
+        "title": "Vowel and consonant structure",
+        "clue": "Each group contains exactly one standard vowel",
+        "explanation": "A letter group can be classified by category count rather than by position gaps.",
+        "method": "Count A,E,I,O,U in each group.",
+        "shortcut": "Count A,E,I,O,U in each group. Treat Y as a consonant in these exercises.",
+        "trap": "Treat Y as a consonant in these exercises.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each group contains exactly one standard vowel). BAT / DRY / PEN / PIN / DOG",
+        "answer": "DRY",
+        "solution": "1. Compare the four matching entries: BAT, PEN, PIN, DOG.\n2. Shared rule: Each group contains exactly one standard vowel.\n3. DRY does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. DOG / SUN / CAT / SKY / HEN",
+          "answer": "SKY",
+          "solution": "1. Compare the four matching entries: DOG, SUN, CAT, HEN.\n2. Shared rule: Each group contains exactly one standard vowel.\n3. SKY does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. SEE / HEN / CUP / BAT / PEN",
+          "answer": "SEE",
+          "solution": "1. Compare the four matching entries: HEN, CUP, BAT, PEN.\n2. Shared rule: Each group contains exactly one standard vowel.\n3. SEE does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "SEA",
+          "feedback": "1. Compare the four matching entries: PEN, PIN, DOG, SUN.\n2. Shared rule: Each group contains exactly one standard vowel.\n3. SEA does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "PEN",
+            "PIN",
+            "SEA",
+            "DOG",
+            "SUN"
+          ]
+        },
+        "verification": {
+          "rule": "Each group contains exactly one standard vowel",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "BAT",
+                "DRY",
+                "PEN",
+                "PIN",
+                "DOG"
+              ],
+              "answer": "DRY",
+              "common": [
+                "BAT",
+                "PEN",
+                "PIN",
+                "DOG"
+              ]
+            },
+            {
+              "options": [
+                "DOG",
+                "SUN",
+                "CAT",
+                "SKY",
+                "HEN"
+              ],
+              "answer": "SKY",
+              "common": [
+                "DOG",
+                "SUN",
+                "CAT",
+                "HEN"
+              ]
+            },
+            {
+              "options": [
+                "SEE",
+                "HEN",
+                "CUP",
+                "BAT",
+                "PEN"
+              ],
+              "answer": "SEE",
+              "common": [
+                "HEN",
+                "CUP",
+                "BAT",
+                "PEN"
+              ]
+            },
+            {
+              "options": [
+                "PEN",
+                "PIN",
+                "SEA",
+                "DOG",
+                "SUN"
+              ],
+              "answer": "SEA",
+              "common": [
+                "PEN",
+                "PIN",
+                "DOG",
+                "SUN"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-9",
+        "title": "Repeated letters and symmetry",
+        "clue": "Each three-letter group is palindromic",
+        "explanation": "A palindrome has equal first and last characters.",
+        "method": "Compare outer letters.",
+        "shortcut": "Compare outer letters. The middle letter may differ.",
+        "trap": "The middle letter may differ.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each three-letter group is palindromic). ABA / BCB / ABC / CDC / DED",
+        "answer": "ABC",
+        "solution": "1. Compare the four matching entries: ABA, BCB, CDC, DED.\n2. Shared rule: Each three-letter group is palindromic.\n3. ABC does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. DED / EFE / FGF / GHG / BCD",
+          "answer": "BCD",
+          "solution": "1. Compare the four matching entries: DED, EFE, FGF, GHG.\n2. Shared rule: Each three-letter group is palindromic.\n3. BCD does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. GHG / CDE / HIH / ABA / BCB",
+          "answer": "CDE",
+          "solution": "1. Compare the four matching entries: GHG, HIH, ABA, BCB.\n2. Shared rule: Each three-letter group is palindromic.\n3. CDE does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "DEF",
+          "feedback": "1. Compare the four matching entries: BCB, CDC, DED, EFE.\n2. Shared rule: Each three-letter group is palindromic.\n3. DEF does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "BCB",
+            "CDC",
+            "DED",
+            "DEF",
+            "EFE"
+          ]
+        },
+        "verification": {
+          "rule": "Each three-letter group is palindromic",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "ABA",
+                "BCB",
+                "ABC",
+                "CDC",
+                "DED"
+              ],
+              "answer": "ABC",
+              "common": [
+                "ABA",
+                "BCB",
+                "CDC",
+                "DED"
+              ]
+            },
+            {
+              "options": [
+                "DED",
+                "EFE",
+                "FGF",
+                "GHG",
+                "BCD"
+              ],
+              "answer": "BCD",
+              "common": [
+                "DED",
+                "EFE",
+                "FGF",
+                "GHG"
+              ]
+            },
+            {
+              "options": [
+                "GHG",
+                "CDE",
+                "HIH",
+                "ABA",
+                "BCB"
+              ],
+              "answer": "CDE",
+              "common": [
+                "GHG",
+                "HIH",
+                "ABA",
+                "BCB"
+              ]
+            },
+            {
+              "options": [
+                "BCB",
+                "CDC",
+                "DED",
+                "DEF",
+                "EFE"
+              ],
+              "answer": "DEF",
+              "common": [
+                "BCB",
+                "CDC",
+                "DED",
+                "EFE"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-F-10",
+        "title": "Cyclic letter groups",
+        "clue": "Each group advances by two positions with wrap",
+        "explanation": "A cyclic alphabet returns to A after Z. Compare signed shifts modulo 26.",
+        "method": "Convert the difference modulo 26.",
+        "shortcut": "Convert the difference modulo 26. Do not reject a forward wrap.",
+        "trap": "Do not reject a forward wrap.",
+        "seconds": 20,
+        "example": "Choose the odd one out (focus: each group advances by two positions with wrap). XZB / YAC / ZBD / XZA / WYA",
+        "answer": "XZA",
+        "solution": "1. Compare the four matching entries: XZB, YAC, ZBD, WYA.\n2. Shared rule: Each group advances by two positions with wrap.\n3. XZA does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. YAD / WYA / ACE / BDF / CEG",
+          "answer": "YAD",
+          "solution": "1. Compare the four matching entries: WYA, ACE, BDF, CEG.\n2. Shared rule: Each group advances by two positions with wrap.\n3. YAD does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. CEG / DFH / ZBC / XZB / YAC",
+          "answer": "ZBC",
+          "solution": "1. Compare the four matching entries: CEG, DFH, XZB, YAC.\n2. Shared rule: Each group advances by two positions with wrap.\n3. ZBC does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "WYZ",
+          "feedback": "1. Compare the four matching entries: YAC, ZBD, WYA, ACE.\n2. Shared rule: Each group advances by two positions with wrap.\n3. WYZ does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "YAC",
+            "ZBD",
+            "WYA",
+            "ACE",
+            "WYZ"
+          ]
+        },
+        "verification": {
+          "rule": "Each group advances by two positions with wrap",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "XZB",
+                "YAC",
+                "ZBD",
+                "XZA",
+                "WYA"
+              ],
+              "answer": "XZA",
+              "common": [
+                "XZB",
+                "YAC",
+                "ZBD",
+                "WYA"
+              ]
+            },
+            {
+              "options": [
+                "YAD",
+                "WYA",
+                "ACE",
+                "BDF",
+                "CEG"
+              ],
+              "answer": "YAD",
+              "common": [
+                "WYA",
+                "ACE",
+                "BDF",
+                "CEG"
+              ]
+            },
+            {
+              "options": [
+                "CEG",
+                "DFH",
+                "ZBC",
+                "XZB",
+                "YAC"
+              ],
+              "answer": "ZBC",
+              "common": [
+                "CEG",
+                "DFH",
+                "XZB",
+                "YAC"
+              ]
+            },
+            {
+              "options": [
+                "YAC",
+                "ZBD",
+                "WYA",
+                "ACE",
+                "WYZ"
+              ],
+              "answer": "WYZ",
+              "common": [
+                "YAC",
+                "ZBD",
+                "WYA",
+                "ACE"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

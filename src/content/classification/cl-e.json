@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "CL-E",
+    "title": "Choosing the Odd Numeral Pair or Group",
+    "concepts": [
+      {
+        "id": "CL-E-1",
+        "title": "Constant addition pairs",
+        "clue": "Each second value equals the first plus 7",
+        "explanation": "A constant difference defines the relation between ordered numeric pairs.",
+        "method": "Subtract first from second.",
+        "shortcut": "Subtract first from second. Check signed rather than absolute differences.",
+        "trap": "Check signed rather than absolute differences.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each second value equals the first plus 7). 4 : 11 / 9 : 16 / 13 : 20 / 18 : 25 / 4 : 12",
+        "answer": "4 : 12",
+        "solution": "1. Compare the four matching entries: 4 : 11, 9 : 16, 13 : 20, 18 : 25.\n2. Shared rule: Each second value equals the first plus 7.\n3. 4 : 12 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 18 : 25 / 9 : 18 / 24 : 31 / 31 : 38 / 42 : 49",
+          "answer": "9 : 18",
+          "solution": "1. Compare the four matching entries: 18 : 25, 24 : 31, 31 : 38, 42 : 49.\n2. Shared rule: Each second value equals the first plus 7.\n3. 9 : 18 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 42 : 49 / 55 : 62 / 4 : 11 / 13 : 23 / 9 : 16",
+          "answer": "13 : 23",
+          "solution": "1. Compare the four matching entries: 42 : 49, 55 : 62, 4 : 11, 9 : 16.\n2. Shared rule: Each second value equals the first plus 7.\n3. 13 : 23 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "18 : 29",
+          "feedback": "1. Compare the four matching entries: 9 : 16, 13 : 20, 18 : 25, 24 : 31.\n2. Shared rule: Each second value equals the first plus 7.\n3. 18 : 29 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "18 : 29",
+            "9 : 16",
+            "13 : 20",
+            "18 : 25",
+            "24 : 31"
+          ]
+        },
+        "verification": {
+          "rule": "Each second value equals the first plus 7",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "4 : 11",
+                "9 : 16",
+                "13 : 20",
+                "18 : 25",
+                "4 : 12"
+              ],
+              "answer": "4 : 12",
+              "common": [
+                "4 : 11",
+                "9 : 16",
+                "13 : 20",
+                "18 : 25"
+              ]
+            },
+            {
+              "options": [
+                "18 : 25",
+                "9 : 18",
+                "24 : 31",
+                "31 : 38",
+                "42 : 49"
+              ],
+              "answer": "9 : 18",
+              "common": [
+                "18 : 25",
+                "24 : 31",
+                "31 : 38",
+                "42 : 49"
+              ]
+            },
+            {
+              "options": [
+                "42 : 49",
+                "55 : 62",
+                "4 : 11",
+                "13 : 23",
+                "9 : 16"
+              ],
+              "answer": "13 : 23",
+              "common": [
+                "42 : 49",
+                "55 : 62",
+                "4 : 11",
+                "9 : 16"
+              ]
+            },
+            {
+              "options": [
+                "18 : 29",
+                "9 : 16",
+                "13 : 20",
+                "18 : 25",
+                "24 : 31"
+              ],
+              "answer": "18 : 29",
+              "common": [
+                "9 : 16",
+                "13 : 20",
+                "18 : 25",
+                "24 : 31"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-2",
+        "title": "Constant subtraction pairs",
+        "clue": "Each second value equals the first minus 4",
+        "explanation": "Subtraction pairs use the same negative change.",
+        "method": "Compare second minus first.",
+        "shortcut": "Compare second minus first. Do not reverse input and output.",
+        "trap": "Do not reverse input and output.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each second value equals the first minus 4). 9 : 6 / 9 : 5 / 14 : 10 / 21 : 17 / 30 : 26",
+        "answer": "9 : 6",
+        "solution": "1. Compare the four matching entries: 9 : 5, 14 : 10, 21 : 17, 30 : 26.\n2. Shared rule: Each second value equals the first minus 4.\n3. 9 : 6 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 30 : 26 / 38 : 34 / 14 : 12 / 45 : 41 / 52 : 48",
+          "answer": "14 : 12",
+          "solution": "1. Compare the four matching entries: 30 : 26, 38 : 34, 45 : 41, 52 : 48.\n2. Shared rule: Each second value equals the first minus 4.\n3. 14 : 12 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 52 : 48 / 63 : 59 / 9 : 5 / 14 : 10 / 21 : 20",
+          "answer": "21 : 20",
+          "solution": "1. Compare the four matching entries: 52 : 48, 63 : 59, 9 : 5, 14 : 10.\n2. Shared rule: Each second value equals the first minus 4.\n3. 21 : 20 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "30 : 30",
+          "feedback": "1. Compare the four matching entries: 14 : 10, 21 : 17, 30 : 26, 38 : 34.\n2. Shared rule: Each second value equals the first minus 4.\n3. 30 : 30 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "14 : 10",
+            "30 : 30",
+            "21 : 17",
+            "30 : 26",
+            "38 : 34"
+          ]
+        },
+        "verification": {
+          "rule": "Each second value equals the first minus 4",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "9 : 6",
+                "9 : 5",
+                "14 : 10",
+                "21 : 17",
+                "30 : 26"
+              ],
+              "answer": "9 : 6",
+              "common": [
+                "9 : 5",
+                "14 : 10",
+                "21 : 17",
+                "30 : 26"
+              ]
+            },
+            {
+              "options": [
+                "30 : 26",
+                "38 : 34",
+                "14 : 12",
+                "45 : 41",
+                "52 : 48"
+              ],
+              "answer": "14 : 12",
+              "common": [
+                "30 : 26",
+                "38 : 34",
+                "45 : 41",
+                "52 : 48"
+              ]
+            },
+            {
+              "options": [
+                "52 : 48",
+                "63 : 59",
+                "9 : 5",
+                "14 : 10",
+                "21 : 20"
+              ],
+              "answer": "21 : 20",
+              "common": [
+                "52 : 48",
+                "63 : 59",
+                "9 : 5",
+                "14 : 10"
+              ]
+            },
+            {
+              "options": [
+                "14 : 10",
+                "30 : 30",
+                "21 : 17",
+                "30 : 26",
+                "38 : 34"
+              ],
+              "answer": "30 : 30",
+              "common": [
+                "14 : 10",
+                "21 : 17",
+                "30 : 26",
+                "38 : 34"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-3",
+        "title": "Constant multiplication pairs",
+        "clue": "Each second value is triple the first",
+        "explanation": "A fixed scaling factor links both values.",
+        "method": "Multiply the first by three.",
+        "shortcut": "Multiply the first by three. Equal differences do not imply equal ratios.",
+        "trap": "Equal differences do not imply equal ratios.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each second value is triple the first). 3 : 9 / 3 : 10 / 5 : 15 / 8 : 24 / 11 : 33",
+        "answer": "3 : 10",
+        "solution": "1. Compare the four matching entries: 3 : 9, 5 : 15, 8 : 24, 11 : 33.\n2. Shared rule: Each second value is triple the first.\n3. 3 : 10 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 11 : 33 / 14 : 42 / 17 : 51 / 5 : 17 / 21 : 63",
+          "answer": "5 : 17",
+          "solution": "1. Compare the four matching entries: 11 : 33, 14 : 42, 17 : 51, 21 : 63.\n2. Shared rule: Each second value is triple the first.\n3. 5 : 17 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 8 : 27 / 21 : 63 / 25 : 75 / 3 : 9 / 5 : 15",
+          "answer": "8 : 27",
+          "solution": "1. Compare the four matching entries: 21 : 63, 25 : 75, 3 : 9, 5 : 15.\n2. Shared rule: Each second value is triple the first.\n3. 8 : 27 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "11 : 37",
+          "feedback": "1. Compare the four matching entries: 5 : 15, 8 : 24, 11 : 33, 14 : 42.\n2. Shared rule: Each second value is triple the first.\n3. 11 : 37 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "5 : 15",
+            "8 : 24",
+            "11 : 37",
+            "11 : 33",
+            "14 : 42"
+          ]
+        },
+        "verification": {
+          "rule": "Each second value is triple the first",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "3 : 9",
+                "3 : 10",
+                "5 : 15",
+                "8 : 24",
+                "11 : 33"
+              ],
+              "answer": "3 : 10",
+              "common": [
+                "3 : 9",
+                "5 : 15",
+                "8 : 24",
+                "11 : 33"
+              ]
+            },
+            {
+              "options": [
+                "11 : 33",
+                "14 : 42",
+                "17 : 51",
+                "5 : 17",
+                "21 : 63"
+              ],
+              "answer": "5 : 17",
+              "common": [
+                "11 : 33",
+                "14 : 42",
+                "17 : 51",
+                "21 : 63"
+              ]
+            },
+            {
+              "options": [
+                "8 : 27",
+                "21 : 63",
+                "25 : 75",
+                "3 : 9",
+                "5 : 15"
+              ],
+              "answer": "8 : 27",
+              "common": [
+                "21 : 63",
+                "25 : 75",
+                "3 : 9",
+                "5 : 15"
+              ]
+            },
+            {
+              "options": [
+                "5 : 15",
+                "8 : 24",
+                "11 : 37",
+                "11 : 33",
+                "14 : 42"
+              ],
+              "answer": "11 : 37",
+              "common": [
+                "5 : 15",
+                "8 : 24",
+                "11 : 33",
+                "14 : 42"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-4",
+        "title": "Exact division pairs",
+        "clue": "Each second value equals the first divided by 4",
+        "explanation": "The quotient links the pair in a fixed order.",
+        "method": "Divide first by four.",
+        "shortcut": "Divide first by four. Do not reverse the division.",
+        "trap": "Do not reverse the division.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each second value equals the first divided by 4). 12 : 3 / 20 : 5 / 12 : 4 / 28 : 7 / 36 : 9",
+        "answer": "12 : 4",
+        "solution": "1. Compare the four matching entries: 12 : 3, 20 : 5, 28 : 7, 36 : 9.\n2. Shared rule: Each second value equals the first divided by 4.\n3. 12 : 4 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 36 : 9 / 44 : 11 / 52 : 13 / 64 : 16 / 20 : 7",
+          "answer": "20 : 7",
+          "solution": "1. Compare the four matching entries: 36 : 9, 44 : 11, 52 : 13, 64 : 16.\n2. Shared rule: Each second value equals the first divided by 4.\n3. 20 : 7 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 64 : 16 / 28 : 10 / 80 : 20 / 12 : 3 / 20 : 5",
+          "answer": "28 : 10",
+          "solution": "1. Compare the four matching entries: 64 : 16, 80 : 20, 12 : 3, 20 : 5.\n2. Shared rule: Each second value equals the first divided by 4.\n3. 28 : 10 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "36 : 13",
+          "feedback": "1. Compare the four matching entries: 20 : 5, 28 : 7, 36 : 9, 44 : 11.\n2. Shared rule: Each second value equals the first divided by 4.\n3. 36 : 13 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "20 : 5",
+            "28 : 7",
+            "36 : 9",
+            "36 : 13",
+            "44 : 11"
+          ]
+        },
+        "verification": {
+          "rule": "Each second value equals the first divided by 4",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "12 : 3",
+                "20 : 5",
+                "12 : 4",
+                "28 : 7",
+                "36 : 9"
+              ],
+              "answer": "12 : 4",
+              "common": [
+                "12 : 3",
+                "20 : 5",
+                "28 : 7",
+                "36 : 9"
+              ]
+            },
+            {
+              "options": [
+                "36 : 9",
+                "44 : 11",
+                "52 : 13",
+                "64 : 16",
+                "20 : 7"
+              ],
+              "answer": "20 : 7",
+              "common": [
+                "36 : 9",
+                "44 : 11",
+                "52 : 13",
+                "64 : 16"
+              ]
+            },
+            {
+              "options": [
+                "64 : 16",
+                "28 : 10",
+                "80 : 20",
+                "12 : 3",
+                "20 : 5"
+              ],
+              "answer": "28 : 10",
+              "common": [
+                "64 : 16",
+                "80 : 20",
+                "12 : 3",
+                "20 : 5"
+              ]
+            },
+            {
+              "options": [
+                "20 : 5",
+                "28 : 7",
+                "36 : 9",
+                "36 : 13",
+                "44 : 11"
+              ],
+              "answer": "36 : 13",
+              "common": [
+                "20 : 5",
+                "28 : 7",
+                "36 : 9",
+                "44 : 11"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-5",
+        "title": "Square relationships",
+        "clue": "Each second value is the square of the first",
+        "explanation": "The output is generated by multiplying the input by itself.",
+        "method": "Compare exact squares.",
+        "shortcut": "Compare exact squares. Do not double the first value.",
+        "trap": "Do not double the first value.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each second value is the square of the first). 3 : 9 / 4 : 16 / 5 : 25 / 3 : 10 / 7 : 49",
+        "answer": "3 : 10",
+        "solution": "1. Compare the four matching entries: 3 : 9, 4 : 16, 5 : 25, 7 : 49.\n2. Shared rule: Each second value is the square of the first.\n3. 3 : 10 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 4 : 18 / 7 : 49 / 8 : 64 / 9 : 81 / 11 : 121",
+          "answer": "4 : 18",
+          "solution": "1. Compare the four matching entries: 7 : 49, 8 : 64, 9 : 81, 11 : 121.\n2. Shared rule: Each second value is the square of the first.\n3. 4 : 18 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 11 : 121 / 12 : 144 / 5 : 28 / 3 : 9 / 4 : 16",
+          "answer": "5 : 28",
+          "solution": "1. Compare the four matching entries: 11 : 121, 12 : 144, 3 : 9, 4 : 16.\n2. Shared rule: Each second value is the square of the first.\n3. 5 : 28 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "7 : 53",
+          "feedback": "1. Compare the four matching entries: 4 : 16, 5 : 25, 7 : 49, 8 : 64.\n2. Shared rule: Each second value is the square of the first.\n3. 7 : 53 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "4 : 16",
+            "5 : 25",
+            "7 : 49",
+            "8 : 64",
+            "7 : 53"
+          ]
+        },
+        "verification": {
+          "rule": "Each second value is the square of the first",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "3 : 9",
+                "4 : 16",
+                "5 : 25",
+                "3 : 10",
+                "7 : 49"
+              ],
+              "answer": "3 : 10",
+              "common": [
+                "3 : 9",
+                "4 : 16",
+                "5 : 25",
+                "7 : 49"
+              ]
+            },
+            {
+              "options": [
+                "4 : 18",
+                "7 : 49",
+                "8 : 64",
+                "9 : 81",
+                "11 : 121"
+              ],
+              "answer": "4 : 18",
+              "common": [
+                "7 : 49",
+                "8 : 64",
+                "9 : 81",
+                "11 : 121"
+              ]
+            },
+            {
+              "options": [
+                "11 : 121",
+                "12 : 144",
+                "5 : 28",
+                "3 : 9",
+                "4 : 16"
+              ],
+              "answer": "5 : 28",
+              "common": [
+                "11 : 121",
+                "12 : 144",
+                "3 : 9",
+                "4 : 16"
+              ]
+            },
+            {
+              "options": [
+                "4 : 16",
+                "5 : 25",
+                "7 : 49",
+                "8 : 64",
+                "7 : 53"
+              ],
+              "answer": "7 : 53",
+              "common": [
+                "4 : 16",
+                "5 : 25",
+                "7 : 49",
+                "8 : 64"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-6",
+        "title": "Cube relationships",
+        "clue": "Each second value is the cube of the first",
+        "explanation": "The output is the third power of the input.",
+        "method": "Check exact cubes.",
+        "shortcut": "Check exact cubes. Do not multiply the input by three.",
+        "trap": "Do not multiply the input by three.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each second value is the cube of the first). 2 : 8 / 3 : 27 / 4 : 64 / 5 : 125 / 2 : 9",
+        "answer": "2 : 9",
+        "solution": "1. Compare the four matching entries: 2 : 8, 3 : 27, 4 : 64, 5 : 125.\n2. Shared rule: Each second value is the cube of the first.\n3. 2 : 9 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 5 : 125 / 3 : 29 / 6 : 216 / 7 : 343 / 8 : 512",
+          "answer": "3 : 29",
+          "solution": "1. Compare the four matching entries: 5 : 125, 6 : 216, 7 : 343, 8 : 512.\n2. Shared rule: Each second value is the cube of the first.\n3. 3 : 29 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 8 : 512 / 9 : 729 / 2 : 8 / 4 : 67 / 3 : 27",
+          "answer": "4 : 67",
+          "solution": "1. Compare the four matching entries: 8 : 512, 9 : 729, 2 : 8, 3 : 27.\n2. Shared rule: Each second value is the cube of the first.\n3. 4 : 67 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "5 : 129",
+          "feedback": "1. Compare the four matching entries: 3 : 27, 4 : 64, 5 : 125, 6 : 216.\n2. Shared rule: Each second value is the cube of the first.\n3. 5 : 129 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "5 : 129",
+            "3 : 27",
+            "4 : 64",
+            "5 : 125",
+            "6 : 216"
+          ]
+        },
+        "verification": {
+          "rule": "Each second value is the cube of the first",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "2 : 8",
+                "3 : 27",
+                "4 : 64",
+                "5 : 125",
+                "2 : 9"
+              ],
+              "answer": "2 : 9",
+              "common": [
+                "2 : 8",
+                "3 : 27",
+                "4 : 64",
+                "5 : 125"
+              ]
+            },
+            {
+              "options": [
+                "5 : 125",
+                "3 : 29",
+                "6 : 216",
+                "7 : 343",
+                "8 : 512"
+              ],
+              "answer": "3 : 29",
+              "common": [
+                "5 : 125",
+                "6 : 216",
+                "7 : 343",
+                "8 : 512"
+              ]
+            },
+            {
+              "options": [
+                "8 : 512",
+                "9 : 729",
+                "2 : 8",
+                "4 : 67",
+                "3 : 27"
+              ],
+              "answer": "4 : 67",
+              "common": [
+                "8 : 512",
+                "9 : 729",
+                "2 : 8",
+                "3 : 27"
+              ]
+            },
+            {
+              "options": [
+                "5 : 129",
+                "3 : 27",
+                "4 : 64",
+                "5 : 125",
+                "6 : 216"
+              ],
+              "answer": "5 : 129",
+              "common": [
+                "3 : 27",
+                "4 : 64",
+                "5 : 125",
+                "6 : 216"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-7",
+        "title": "Digit transformation pairs",
+        "clue": "Each second value equals the digit sum of the first",
+        "explanation": "A decimal number can map to a function of its digits.",
+        "method": "Add all digits of the first value.",
+        "shortcut": "Add all digits of the first value. Do not use place values.",
+        "trap": "Do not use place values.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each second value equals the digit sum of the first). 123 : 7 / 123 : 6 / 245 : 11 / 306 : 9 / 418 : 13",
+        "answer": "123 : 7",
+        "solution": "1. Compare the four matching entries: 123 : 6, 245 : 11, 306 : 9, 418 : 13.\n2. Shared rule: Each second value equals the digit sum of the first.\n3. 123 : 7 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 418 : 13 / 527 : 14 / 245 : 13 / 639 : 18 / 714 : 12",
+          "answer": "245 : 13",
+          "solution": "1. Compare the four matching entries: 418 : 13, 527 : 14, 639 : 18, 714 : 12.\n2. Shared rule: Each second value equals the digit sum of the first.\n3. 245 : 13 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 714 : 12 / 825 : 15 / 123 : 6 / 245 : 11 / 306 : 12",
+          "answer": "306 : 12",
+          "solution": "1. Compare the four matching entries: 714 : 12, 825 : 15, 123 : 6, 245 : 11.\n2. Shared rule: Each second value equals the digit sum of the first.\n3. 306 : 12 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "418 : 17",
+          "feedback": "1. Compare the four matching entries: 245 : 11, 306 : 9, 418 : 13, 527 : 14.\n2. Shared rule: Each second value equals the digit sum of the first.\n3. 418 : 17 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "245 : 11",
+            "418 : 17",
+            "306 : 9",
+            "418 : 13",
+            "527 : 14"
+          ]
+        },
+        "verification": {
+          "rule": "Each second value equals the digit sum of the first",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "123 : 7",
+                "123 : 6",
+                "245 : 11",
+                "306 : 9",
+                "418 : 13"
+              ],
+              "answer": "123 : 7",
+              "common": [
+                "123 : 6",
+                "245 : 11",
+                "306 : 9",
+                "418 : 13"
+              ]
+            },
+            {
+              "options": [
+                "418 : 13",
+                "527 : 14",
+                "245 : 13",
+                "639 : 18",
+                "714 : 12"
+              ],
+              "answer": "245 : 13",
+              "common": [
+                "418 : 13",
+                "527 : 14",
+                "639 : 18",
+                "714 : 12"
+              ]
+            },
+            {
+              "options": [
+                "714 : 12",
+                "825 : 15",
+                "123 : 6",
+                "245 : 11",
+                "306 : 12"
+              ],
+              "answer": "306 : 12",
+              "common": [
+                "714 : 12",
+                "825 : 15",
+                "123 : 6",
+                "245 : 11"
+              ]
+            },
+            {
+              "options": [
+                "245 : 11",
+                "418 : 17",
+                "306 : 9",
+                "418 : 13",
+                "527 : 14"
+              ],
+              "answer": "418 : 17",
+              "common": [
+                "245 : 11",
+                "306 : 9",
+                "418 : 13",
+                "527 : 14"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-8",
+        "title": "Mixed operations pairs",
+        "clue": "Each second value equals twice the first plus 3",
+        "explanation": "An affine rule combines multiplication and a fixed residual.",
+        "method": "Subtract twice the first from the second.",
+        "shortcut": "Subtract twice the first from the second. Apply multiplication before addition.",
+        "trap": "Apply multiplication before addition.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each second value equals twice the first plus 3). 4 : 11 / 4 : 12 / 7 : 17 / 9 : 21 / 12 : 27",
+        "answer": "4 : 12",
+        "solution": "1. Compare the four matching entries: 4 : 11, 7 : 17, 9 : 21, 12 : 27.\n2. Shared rule: Each second value equals twice the first plus 3.\n3. 4 : 12 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 12 : 27 / 16 : 35 / 21 : 45 / 7 : 19 / 25 : 53",
+          "answer": "7 : 19",
+          "solution": "1. Compare the four matching entries: 12 : 27, 16 : 35, 21 : 45, 25 : 53.\n2. Shared rule: Each second value equals twice the first plus 3.\n3. 7 : 19 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 9 : 24 / 25 : 53 / 30 : 63 / 4 : 11 / 7 : 17",
+          "answer": "9 : 24",
+          "solution": "1. Compare the four matching entries: 25 : 53, 30 : 63, 4 : 11, 7 : 17.\n2. Shared rule: Each second value equals twice the first plus 3.\n3. 9 : 24 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "12 : 31",
+          "feedback": "1. Compare the four matching entries: 7 : 17, 9 : 21, 12 : 27, 16 : 35.\n2. Shared rule: Each second value equals twice the first plus 3.\n3. 12 : 31 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "7 : 17",
+            "9 : 21",
+            "12 : 31",
+            "12 : 27",
+            "16 : 35"
+          ]
+        },
+        "verification": {
+          "rule": "Each second value equals twice the first plus 3",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "4 : 11",
+                "4 : 12",
+                "7 : 17",
+                "9 : 21",
+                "12 : 27"
+              ],
+              "answer": "4 : 12",
+              "common": [
+                "4 : 11",
+                "7 : 17",
+                "9 : 21",
+                "12 : 27"
+              ]
+            },
+            {
+              "options": [
+                "12 : 27",
+                "16 : 35",
+                "21 : 45",
+                "7 : 19",
+                "25 : 53"
+              ],
+              "answer": "7 : 19",
+              "common": [
+                "12 : 27",
+                "16 : 35",
+                "21 : 45",
+                "25 : 53"
+              ]
+            },
+            {
+              "options": [
+                "9 : 24",
+                "25 : 53",
+                "30 : 63",
+                "4 : 11",
+                "7 : 17"
+              ],
+              "answer": "9 : 24",
+              "common": [
+                "25 : 53",
+                "30 : 63",
+                "4 : 11",
+                "7 : 17"
+              ]
+            },
+            {
+              "options": [
+                "7 : 17",
+                "9 : 21",
+                "12 : 31",
+                "12 : 27",
+                "16 : 35"
+              ],
+              "answer": "12 : 31",
+              "common": [
+                "7 : 17",
+                "9 : 21",
+                "12 : 27",
+                "16 : 35"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-9",
+        "title": "Additive number triplets",
+        "clue": "Each third value equals the sum of the first two",
+        "explanation": "Group relationships use matching positions within every triplet.",
+        "method": "Add the first two values.",
+        "shortcut": "Add the first two values. Do not sum all three values.",
+        "trap": "Do not sum all three values.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each third value equals the sum of the first two). 2 : 7 : 9 / 4 : 9 : 13 / 2 : 7 : 10 / 5 : 12 : 17 / 6 : 15 : 21",
+        "answer": "2 : 7 : 10",
+        "solution": "1. Compare the four matching entries: 2 : 7 : 9, 4 : 9 : 13, 5 : 12 : 17, 6 : 15 : 21.\n2. Shared rule: Each third value equals the sum of the first two.\n3. 2 : 7 : 10 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 6 : 15 : 21 / 8 : 13 : 21 / 11 : 17 : 28 / 12 : 19 : 31 / 4 : 9 : 15",
+          "answer": "4 : 9 : 15",
+          "solution": "1. Compare the four matching entries: 6 : 15 : 21, 8 : 13 : 21, 11 : 17 : 28, 12 : 19 : 31.\n2. Shared rule: Each third value equals the sum of the first two.\n3. 4 : 9 : 15 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 12 : 19 : 31 / 5 : 12 : 20 / 15 : 21 : 36 / 2 : 7 : 9 / 4 : 9 : 13",
+          "answer": "5 : 12 : 20",
+          "solution": "1. Compare the four matching entries: 12 : 19 : 31, 15 : 21 : 36, 2 : 7 : 9, 4 : 9 : 13.\n2. Shared rule: Each third value equals the sum of the first two.\n3. 5 : 12 : 20 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "6 : 15 : 25",
+          "feedback": "1. Compare the four matching entries: 4 : 9 : 13, 5 : 12 : 17, 6 : 15 : 21, 8 : 13 : 21.\n2. Shared rule: Each third value equals the sum of the first two.\n3. 6 : 15 : 25 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "4 : 9 : 13",
+            "5 : 12 : 17",
+            "6 : 15 : 21",
+            "6 : 15 : 25",
+            "8 : 13 : 21"
+          ]
+        },
+        "verification": {
+          "rule": "Each third value equals the sum of the first two",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "2 : 7 : 9",
+                "4 : 9 : 13",
+                "2 : 7 : 10",
+                "5 : 12 : 17",
+                "6 : 15 : 21"
+              ],
+              "answer": "2 : 7 : 10",
+              "common": [
+                "2 : 7 : 9",
+                "4 : 9 : 13",
+                "5 : 12 : 17",
+                "6 : 15 : 21"
+              ]
+            },
+            {
+              "options": [
+                "6 : 15 : 21",
+                "8 : 13 : 21",
+                "11 : 17 : 28",
+                "12 : 19 : 31",
+                "4 : 9 : 15"
+              ],
+              "answer": "4 : 9 : 15",
+              "common": [
+                "6 : 15 : 21",
+                "8 : 13 : 21",
+                "11 : 17 : 28",
+                "12 : 19 : 31"
+              ]
+            },
+            {
+              "options": [
+                "12 : 19 : 31",
+                "5 : 12 : 20",
+                "15 : 21 : 36",
+                "2 : 7 : 9",
+                "4 : 9 : 13"
+              ],
+              "answer": "5 : 12 : 20",
+              "common": [
+                "12 : 19 : 31",
+                "15 : 21 : 36",
+                "2 : 7 : 9",
+                "4 : 9 : 13"
+              ]
+            },
+            {
+              "options": [
+                "4 : 9 : 13",
+                "5 : 12 : 17",
+                "6 : 15 : 21",
+                "6 : 15 : 25",
+                "8 : 13 : 21"
+              ],
+              "answer": "6 : 15 : 25",
+              "common": [
+                "4 : 9 : 13",
+                "5 : 12 : 17",
+                "6 : 15 : 21",
+                "8 : 13 : 21"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-E-10",
+        "title": "Product-adjusted triplets",
+        "clue": "Each third value equals the first times the second minus 2",
+        "explanation": "A triplet can combine multiplication and subtraction in a fixed order.",
+        "method": "Multiply the first two, subtract two.",
+        "shortcut": "Multiply the first two, subtract two. Do not subtract before multiplication.",
+        "trap": "Do not subtract before multiplication.",
+        "seconds": 22,
+        "example": "Choose the odd one out (focus: each third value equals the first times the second minus 2). 3 : 4 : 10 / 4 : 5 : 18 / 5 : 6 : 28 / 3 : 4 : 11 / 6 : 7 : 40",
+        "answer": "3 : 4 : 11",
+        "solution": "1. Compare the four matching entries: 3 : 4 : 10, 4 : 5 : 18, 5 : 6 : 28, 6 : 7 : 40.\n2. Shared rule: Each third value equals the first times the second minus 2.\n3. 3 : 4 : 11 does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. 4 : 5 : 20 / 6 : 7 : 40 / 7 : 8 : 54 / 8 : 9 : 70 / 9 : 10 : 88",
+          "answer": "4 : 5 : 20",
+          "solution": "1. Compare the four matching entries: 6 : 7 : 40, 7 : 8 : 54, 8 : 9 : 70, 9 : 10 : 88.\n2. Shared rule: Each third value equals the first times the second minus 2.\n3. 4 : 5 : 20 does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. 9 : 10 : 88 / 10 : 11 : 108 / 5 : 6 : 31 / 3 : 4 : 10 / 4 : 5 : 18",
+          "answer": "5 : 6 : 31",
+          "solution": "1. Compare the four matching entries: 9 : 10 : 88, 10 : 11 : 108, 3 : 4 : 10, 4 : 5 : 18.\n2. Shared rule: Each third value equals the first times the second minus 2.\n3. 5 : 6 : 31 does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "6 : 7 : 44",
+          "feedback": "1. Compare the four matching entries: 4 : 5 : 18, 5 : 6 : 28, 6 : 7 : 40, 7 : 8 : 54.\n2. Shared rule: Each third value equals the first times the second minus 2.\n3. 6 : 7 : 44 does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "4 : 5 : 18",
+            "5 : 6 : 28",
+            "6 : 7 : 40",
+            "7 : 8 : 54",
+            "6 : 7 : 44"
+          ]
+        },
+        "verification": {
+          "rule": "Each third value equals the first times the second minus 2",
+          "kind": "computed",
+          "sets": [
+            {
+              "options": [
+                "3 : 4 : 10",
+                "4 : 5 : 18",
+                "5 : 6 : 28",
+                "3 : 4 : 11",
+                "6 : 7 : 40"
+              ],
+              "answer": "3 : 4 : 11",
+              "common": [
+                "3 : 4 : 10",
+                "4 : 5 : 18",
+                "5 : 6 : 28",
+                "6 : 7 : 40"
+              ]
+            },
+            {
+              "options": [
+                "4 : 5 : 20",
+                "6 : 7 : 40",
+                "7 : 8 : 54",
+                "8 : 9 : 70",
+                "9 : 10 : 88"
+              ],
+              "answer": "4 : 5 : 20",
+              "common": [
+                "6 : 7 : 40",
+                "7 : 8 : 54",
+                "8 : 9 : 70",
+                "9 : 10 : 88"
+              ]
+            },
+            {
+              "options": [
+                "9 : 10 : 88",
+                "10 : 11 : 108",
+                "5 : 6 : 31",
+                "3 : 4 : 10",
+                "4 : 5 : 18"
+              ],
+              "answer": "5 : 6 : 31",
+              "common": [
+                "9 : 10 : 88",
+                "10 : 11 : 108",
+                "3 : 4 : 10",
+                "4 : 5 : 18"
+              ]
+            },
+            {
+              "options": [
+                "4 : 5 : 18",
+                "5 : 6 : 28",
+                "6 : 7 : 40",
+                "7 : 8 : 54",
+                "6 : 7 : 44"
+              ],
+              "answer": "6 : 7 : 44",
+              "common": [
+                "4 : 5 : 18",
+                "5 : 6 : 28",
+                "6 : 7 : 40",
+                "7 : 8 : 54"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

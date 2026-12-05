@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "CL-C",
+    "title": "Choosing the Odd Pair of Words",
+    "concepts": [
+      {
+        "id": "CL-C-1",
+        "title": "Synonym pairs",
+        "clue": "Each pair contains near-synonyms",
+        "explanation": "A pair is classified by the relation between its terms, not by the overall topic.",
+        "method": "Read each pair as similar in meaning.",
+        "shortcut": "Read each pair as similar in meaning. Check that the pair is not an antonym.",
+        "trap": "Check that the pair is not an antonym.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair contains near-synonyms). Begin : Commence / End : Finish / Hot : Cold / Rapid : Swift / Brave : Courageous",
+        "answer": "Hot : Cold",
+        "solution": "1. Compare the four matching entries: Begin : Commence, End : Finish, Rapid : Swift, Brave : Courageous.\n2. Shared rule: Each pair contains near-synonyms.\n3. Hot : Cold does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Brave : Courageous / Quiet : Silent / Large : Big / Small : Little / Early : Late",
+          "answer": "Early : Late",
+          "solution": "1. Compare the four matching entries: Brave : Courageous, Quiet : Silent, Large : Big, Small : Little.\n2. Shared rule: Each pair contains near-synonyms.\n3. Early : Late does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Small : Little / Win : Lose / Buy : Purchase / Begin : Commence / End : Finish",
+          "answer": "Win : Lose",
+          "solution": "1. Compare the four matching entries: Small : Little, Buy : Purchase, Begin : Commence, End : Finish.\n2. Shared rule: Each pair contains near-synonyms.\n3. Win : Lose does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Accept : Reject",
+          "feedback": "1. Compare the four matching entries: End : Finish, Rapid : Swift, Brave : Courageous, Quiet : Silent.\n2. Shared rule: Each pair contains near-synonyms.\n3. Accept : Reject does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "End : Finish",
+            "Rapid : Swift",
+            "Brave : Courageous",
+            "Accept : Reject",
+            "Quiet : Silent"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair contains near-synonyms",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Begin : Commence",
+                "End : Finish",
+                "Hot : Cold",
+                "Rapid : Swift",
+                "Brave : Courageous"
+              ],
+              "answer": "Hot : Cold",
+              "common": [
+                "Begin : Commence",
+                "End : Finish",
+                "Rapid : Swift",
+                "Brave : Courageous"
+              ]
+            },
+            {
+              "options": [
+                "Brave : Courageous",
+                "Quiet : Silent",
+                "Large : Big",
+                "Small : Little",
+                "Early : Late"
+              ],
+              "answer": "Early : Late",
+              "common": [
+                "Brave : Courageous",
+                "Quiet : Silent",
+                "Large : Big",
+                "Small : Little"
+              ]
+            },
+            {
+              "options": [
+                "Small : Little",
+                "Win : Lose",
+                "Buy : Purchase",
+                "Begin : Commence",
+                "End : Finish"
+              ],
+              "answer": "Win : Lose",
+              "common": [
+                "Small : Little",
+                "Buy : Purchase",
+                "Begin : Commence",
+                "End : Finish"
+              ]
+            },
+            {
+              "options": [
+                "End : Finish",
+                "Rapid : Swift",
+                "Brave : Courageous",
+                "Accept : Reject",
+                "Quiet : Silent"
+              ],
+              "answer": "Accept : Reject",
+              "common": [
+                "End : Finish",
+                "Rapid : Swift",
+                "Brave : Courageous",
+                "Quiet : Silent"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-2",
+        "title": "Antonym pairs",
+        "clue": "Each pair contains opposites",
+        "explanation": "Antonyms describe opposing meanings. Four pairs may use entirely different subject matter but share this relationship.",
+        "method": "Check opposite meaning for both terms in each pair.",
+        "shortcut": "Check opposite meaning for both terms in each pair. A near-synonym pair fails the opposition rule.",
+        "trap": "A near-synonym pair fails the opposition rule.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair contains opposites). Open : Closed / Full : Empty / Light : Dark / Begin : Commence / Early : Late",
+        "answer": "Begin : Commence",
+        "solution": "1. Compare the four matching entries: Open : Closed, Full : Empty, Light : Dark, Early : Late.\n2. Shared rule: Each pair contains opposites.\n3. Begin : Commence does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Rapid : Swift / Early : Late / True : False / Accept : Reject / Rise : Fall",
+          "answer": "Rapid : Swift",
+          "solution": "1. Compare the four matching entries: Early : Late, True : False, Accept : Reject, Rise : Fall.\n2. Shared rule: Each pair contains opposites.\n3. Rapid : Swift does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Rise : Fall / Expand : Contract / Large : Big / Open : Closed / Full : Empty",
+          "answer": "Large : Big",
+          "solution": "1. Compare the four matching entries: Rise : Fall, Expand : Contract, Open : Closed, Full : Empty.\n2. Shared rule: Each pair contains opposites.\n3. Large : Big does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Quiet : Silent",
+          "feedback": "1. Compare the four matching entries: Full : Empty, Light : Dark, Early : Late, True : False.\n2. Shared rule: Each pair contains opposites.\n3. Quiet : Silent does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Full : Empty",
+            "Light : Dark",
+            "Early : Late",
+            "True : False",
+            "Quiet : Silent"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair contains opposites",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Open : Closed",
+                "Full : Empty",
+                "Light : Dark",
+                "Begin : Commence",
+                "Early : Late"
+              ],
+              "answer": "Begin : Commence",
+              "common": [
+                "Open : Closed",
+                "Full : Empty",
+                "Light : Dark",
+                "Early : Late"
+              ]
+            },
+            {
+              "options": [
+                "Rapid : Swift",
+                "Early : Late",
+                "True : False",
+                "Accept : Reject",
+                "Rise : Fall"
+              ],
+              "answer": "Rapid : Swift",
+              "common": [
+                "Early : Late",
+                "True : False",
+                "Accept : Reject",
+                "Rise : Fall"
+              ]
+            },
+            {
+              "options": [
+                "Rise : Fall",
+                "Expand : Contract",
+                "Large : Big",
+                "Open : Closed",
+                "Full : Empty"
+              ],
+              "answer": "Large : Big",
+              "common": [
+                "Rise : Fall",
+                "Expand : Contract",
+                "Open : Closed",
+                "Full : Empty"
+              ]
+            },
+            {
+              "options": [
+                "Full : Empty",
+                "Light : Dark",
+                "Early : Late",
+                "True : False",
+                "Quiet : Silent"
+              ],
+              "answer": "Quiet : Silent",
+              "common": [
+                "Full : Empty",
+                "Light : Dark",
+                "Early : Late",
+                "True : False"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-3",
+        "title": "Worker and tool pairs",
+        "clue": "Each pair goes from worker to characteristic tool",
+        "explanation": "The second item is a tool used by the first. Direction and semantic role both matter.",
+        "method": "Say 'the worker uses this tool'.",
+        "shortcut": "Say 'the worker uses this tool'. A workplace or output is a different relation.",
+        "trap": "A workplace or output is a different relation.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair goes from worker to characteristic tool). Carpenter : Saw / Surgeon : Scalpel / Painter : Brush / Photographer : Camera / Chef : Kitchen",
+        "answer": "Chef : Kitchen",
+        "solution": "1. Compare the four matching entries: Carpenter : Saw, Surgeon : Scalpel, Painter : Brush, Photographer : Camera.\n2. Shared rule: Each pair goes from worker to characteristic tool.\n3. Chef : Kitchen does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Photographer : Camera / Author : Book / Tailor : Needle / Gardener : Spade / Barber : Razor",
+          "answer": "Author : Book",
+          "solution": "1. Compare the four matching entries: Photographer : Camera, Tailor : Needle, Gardener : Spade, Barber : Razor.\n2. Shared rule: Each pair goes from worker to characteristic tool.\n3. Author : Book does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Barber : Razor / Mechanic : Wrench / Carpenter : Saw / Teacher : School / Surgeon : Scalpel",
+          "answer": "Teacher : School",
+          "solution": "1. Compare the four matching entries: Barber : Razor, Mechanic : Wrench, Carpenter : Saw, Surgeon : Scalpel.\n2. Shared rule: Each pair goes from worker to characteristic tool.\n3. Teacher : School does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Baker : Bread",
+          "feedback": "1. Compare the four matching entries: Surgeon : Scalpel, Painter : Brush, Photographer : Camera, Tailor : Needle.\n2. Shared rule: Each pair goes from worker to characteristic tool.\n3. Baker : Bread does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Baker : Bread",
+            "Surgeon : Scalpel",
+            "Painter : Brush",
+            "Photographer : Camera",
+            "Tailor : Needle"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair goes from worker to characteristic tool",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Carpenter : Saw",
+                "Surgeon : Scalpel",
+                "Painter : Brush",
+                "Photographer : Camera",
+                "Chef : Kitchen"
+              ],
+              "answer": "Chef : Kitchen",
+              "common": [
+                "Carpenter : Saw",
+                "Surgeon : Scalpel",
+                "Painter : Brush",
+                "Photographer : Camera"
+              ]
+            },
+            {
+              "options": [
+                "Photographer : Camera",
+                "Author : Book",
+                "Tailor : Needle",
+                "Gardener : Spade",
+                "Barber : Razor"
+              ],
+              "answer": "Author : Book",
+              "common": [
+                "Photographer : Camera",
+                "Tailor : Needle",
+                "Gardener : Spade",
+                "Barber : Razor"
+              ]
+            },
+            {
+              "options": [
+                "Barber : Razor",
+                "Mechanic : Wrench",
+                "Carpenter : Saw",
+                "Teacher : School",
+                "Surgeon : Scalpel"
+              ],
+              "answer": "Teacher : School",
+              "common": [
+                "Barber : Razor",
+                "Mechanic : Wrench",
+                "Carpenter : Saw",
+                "Surgeon : Scalpel"
+              ]
+            },
+            {
+              "options": [
+                "Baker : Bread",
+                "Surgeon : Scalpel",
+                "Painter : Brush",
+                "Photographer : Camera",
+                "Tailor : Needle"
+              ],
+              "answer": "Baker : Bread",
+              "common": [
+                "Surgeon : Scalpel",
+                "Painter : Brush",
+                "Photographer : Camera",
+                "Tailor : Needle"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-4",
+        "title": "Instrument and function pairs",
+        "clue": "Each pair goes from tool to its usual action",
+        "explanation": "A tool-function pair specifies an action rather than the user, product or measured quantity.",
+        "method": "Translate each into 'used for doing'.",
+        "shortcut": "Translate each into 'used for doing'. Do not confuse action with the material used.",
+        "trap": "Do not confuse action with the material used.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair goes from tool to its usual action). Carpenter : Saw / Knife : Cutting / Broom : Sweeping / Pen : Writing / Comb : Combing",
+        "answer": "Carpenter : Saw",
+        "solution": "1. Compare the four matching entries: Knife : Cutting, Broom : Sweeping, Pen : Writing, Comb : Combing.\n2. Shared rule: Each pair goes from tool to its usual action.\n3. Carpenter : Saw does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Comb : Combing / Needle : Sewing / Painter : Brush / Shovel : Digging / Eraser : Erasing",
+          "answer": "Painter : Brush",
+          "solution": "1. Compare the four matching entries: Comb : Combing, Needle : Sewing, Shovel : Digging, Eraser : Erasing.\n2. Shared rule: Each pair goes from tool to its usual action.\n3. Painter : Brush does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Eraser : Erasing / Whistle : Signalling / Knife : Cutting / Broom : Sweeping / Chef : Kitchen",
+          "answer": "Chef : Kitchen",
+          "solution": "1. Compare the four matching entries: Eraser : Erasing, Whistle : Signalling, Knife : Cutting, Broom : Sweeping.\n2. Shared rule: Each pair goes from tool to its usual action.\n3. Chef : Kitchen does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Author : Book",
+          "feedback": "1. Compare the four matching entries: Broom : Sweeping, Pen : Writing, Comb : Combing, Needle : Sewing.\n2. Shared rule: Each pair goes from tool to its usual action.\n3. Author : Book does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Broom : Sweeping",
+            "Author : Book",
+            "Pen : Writing",
+            "Comb : Combing",
+            "Needle : Sewing"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair goes from tool to its usual action",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Carpenter : Saw",
+                "Knife : Cutting",
+                "Broom : Sweeping",
+                "Pen : Writing",
+                "Comb : Combing"
+              ],
+              "answer": "Carpenter : Saw",
+              "common": [
+                "Knife : Cutting",
+                "Broom : Sweeping",
+                "Pen : Writing",
+                "Comb : Combing"
+              ]
+            },
+            {
+              "options": [
+                "Comb : Combing",
+                "Needle : Sewing",
+                "Painter : Brush",
+                "Shovel : Digging",
+                "Eraser : Erasing"
+              ],
+              "answer": "Painter : Brush",
+              "common": [
+                "Comb : Combing",
+                "Needle : Sewing",
+                "Shovel : Digging",
+                "Eraser : Erasing"
+              ]
+            },
+            {
+              "options": [
+                "Eraser : Erasing",
+                "Whistle : Signalling",
+                "Knife : Cutting",
+                "Broom : Sweeping",
+                "Chef : Kitchen"
+              ],
+              "answer": "Chef : Kitchen",
+              "common": [
+                "Eraser : Erasing",
+                "Whistle : Signalling",
+                "Knife : Cutting",
+                "Broom : Sweeping"
+              ]
+            },
+            {
+              "options": [
+                "Broom : Sweeping",
+                "Author : Book",
+                "Pen : Writing",
+                "Comb : Combing",
+                "Needle : Sewing"
+              ],
+              "answer": "Author : Book",
+              "common": [
+                "Broom : Sweeping",
+                "Pen : Writing",
+                "Comb : Combing",
+                "Needle : Sewing"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-5",
+        "title": "Part and whole pairs",
+        "clue": "Each pair goes from component to whole",
+        "explanation": "Part-whole relations express physical inclusion in the direction from part to container.",
+        "method": "Check that the first item is a component of the second.",
+        "shortcut": "Check that the first item is a component of the second. A reversed pair is not equivalent.",
+        "trap": "A reversed pair is not equivalent.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair goes from component to whole). Page : Book / Book : Page / Wheel : Car / Petal : Flower / Lens : Camera",
+        "answer": "Book : Page",
+        "solution": "1. Compare the four matching entries: Page : Book, Wheel : Car, Petal : Flower, Lens : Camera.\n2. Shared rule: Each pair goes from component to whole.\n3. Book : Page does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Lens : Camera / Roof : House / Branch : Tree / Car : Wheel / Key : Keyboard",
+          "answer": "Car : Wheel",
+          "solution": "1. Compare the four matching entries: Lens : Camera, Roof : House, Branch : Tree, Key : Keyboard.\n2. Shared rule: Each pair goes from component to whole.\n3. Car : Wheel does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Tree : Branch / Key : Keyboard / Finger : Hand / Page : Book / Wheel : Car",
+          "answer": "Tree : Branch",
+          "solution": "1. Compare the four matching entries: Key : Keyboard, Finger : Hand, Page : Book, Wheel : Car.\n2. Shared rule: Each pair goes from component to whole.\n3. Tree : Branch does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Hand : Finger",
+          "feedback": "1. Compare the four matching entries: Wheel : Car, Petal : Flower, Lens : Camera, Roof : House.\n2. Shared rule: Each pair goes from component to whole.\n3. Hand : Finger does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Wheel : Car",
+            "Petal : Flower",
+            "Hand : Finger",
+            "Lens : Camera",
+            "Roof : House"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair goes from component to whole",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Page : Book",
+                "Book : Page",
+                "Wheel : Car",
+                "Petal : Flower",
+                "Lens : Camera"
+              ],
+              "answer": "Book : Page",
+              "common": [
+                "Page : Book",
+                "Wheel : Car",
+                "Petal : Flower",
+                "Lens : Camera"
+              ]
+            },
+            {
+              "options": [
+                "Lens : Camera",
+                "Roof : House",
+                "Branch : Tree",
+                "Car : Wheel",
+                "Key : Keyboard"
+              ],
+              "answer": "Car : Wheel",
+              "common": [
+                "Lens : Camera",
+                "Roof : House",
+                "Branch : Tree",
+                "Key : Keyboard"
+              ]
+            },
+            {
+              "options": [
+                "Tree : Branch",
+                "Key : Keyboard",
+                "Finger : Hand",
+                "Page : Book",
+                "Wheel : Car"
+              ],
+              "answer": "Tree : Branch",
+              "common": [
+                "Key : Keyboard",
+                "Finger : Hand",
+                "Page : Book",
+                "Wheel : Car"
+              ]
+            },
+            {
+              "options": [
+                "Wheel : Car",
+                "Petal : Flower",
+                "Hand : Finger",
+                "Lens : Camera",
+                "Roof : House"
+              ],
+              "answer": "Hand : Finger",
+              "common": [
+                "Wheel : Car",
+                "Petal : Flower",
+                "Lens : Camera",
+                "Roof : House"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-6",
+        "title": "Producer and product pairs",
+        "clue": "Each pair goes from producer to output",
+        "explanation": "The output is made by the producer. A producer can use tools and work in places, but those relations differ.",
+        "method": "Read 'the first makes the second'.",
+        "shortcut": "Read 'the first makes the second'. Do not accept a tool or workplace as a product.",
+        "trap": "Do not accept a tool or workplace as a product.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair goes from producer to output). Baker : Bread / Author : Novel / Baker : Oven / Potter : Pot / Composer : Music",
+        "answer": "Baker : Oven",
+        "solution": "1. Compare the four matching entries: Baker : Bread, Author : Novel, Potter : Pot, Composer : Music.\n2. Shared rule: Each pair goes from producer to output.\n3. Baker : Oven does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Composer : Music / Sculptor : Statue / Tailor : Clothes / Carpenter : Furniture / Author : Pen",
+          "answer": "Author : Pen",
+          "solution": "1. Compare the four matching entries: Composer : Music, Sculptor : Statue, Tailor : Clothes, Carpenter : Furniture.\n2. Shared rule: Each pair goes from producer to output.\n3. Author : Pen does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Carpenter : Furniture / Potter : Wheel / Painter : Painting / Baker : Bread / Author : Novel",
+          "answer": "Potter : Wheel",
+          "solution": "1. Compare the four matching entries: Carpenter : Furniture, Painter : Painting, Baker : Bread, Author : Novel.\n2. Shared rule: Each pair goes from producer to output.\n3. Potter : Wheel does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Composer : Studio",
+          "feedback": "1. Compare the four matching entries: Author : Novel, Potter : Pot, Composer : Music, Sculptor : Statue.\n2. Shared rule: Each pair goes from producer to output.\n3. Composer : Studio does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Author : Novel",
+            "Potter : Pot",
+            "Composer : Music",
+            "Composer : Studio",
+            "Sculptor : Statue"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair goes from producer to output",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Baker : Bread",
+                "Author : Novel",
+                "Baker : Oven",
+                "Potter : Pot",
+                "Composer : Music"
+              ],
+              "answer": "Baker : Oven",
+              "common": [
+                "Baker : Bread",
+                "Author : Novel",
+                "Potter : Pot",
+                "Composer : Music"
+              ]
+            },
+            {
+              "options": [
+                "Composer : Music",
+                "Sculptor : Statue",
+                "Tailor : Clothes",
+                "Carpenter : Furniture",
+                "Author : Pen"
+              ],
+              "answer": "Author : Pen",
+              "common": [
+                "Composer : Music",
+                "Sculptor : Statue",
+                "Tailor : Clothes",
+                "Carpenter : Furniture"
+              ]
+            },
+            {
+              "options": [
+                "Carpenter : Furniture",
+                "Potter : Wheel",
+                "Painter : Painting",
+                "Baker : Bread",
+                "Author : Novel"
+              ],
+              "answer": "Potter : Wheel",
+              "common": [
+                "Carpenter : Furniture",
+                "Painter : Painting",
+                "Baker : Bread",
+                "Author : Novel"
+              ]
+            },
+            {
+              "options": [
+                "Author : Novel",
+                "Potter : Pot",
+                "Composer : Music",
+                "Composer : Studio",
+                "Sculptor : Statue"
+              ],
+              "answer": "Composer : Studio",
+              "common": [
+                "Author : Novel",
+                "Potter : Pot",
+                "Composer : Music",
+                "Sculptor : Statue"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-7",
+        "title": "Animal and young pairs",
+        "clue": "Each pair goes from species to young animal",
+        "explanation": "Young animals often have conventional names. Match the same species and direction.",
+        "method": "Check whether the second term names offspring.",
+        "shortcut": "Check whether the second term names offspring. A female counterpart is not an offspring term.",
+        "trap": "A female counterpart is not an offspring term.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair goes from species to young animal). Dog : Puppy / Cat : Kitten / Horse : Foal / Lion : Lioness / Sheep : Lamb",
+        "answer": "Lion : Lioness",
+        "solution": "1. Compare the four matching entries: Dog : Puppy, Cat : Kitten, Horse : Foal, Sheep : Lamb.\n2. Shared rule: Each pair goes from species to young animal.\n3. Lion : Lioness does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Ram : Ewe / Sheep : Lamb / Deer : Fawn / Goat : Kid / Cow : Calf",
+          "answer": "Ram : Ewe",
+          "solution": "1. Compare the four matching entries: Sheep : Lamb, Deer : Fawn, Goat : Kid, Cow : Calf.\n2. Shared rule: Each pair goes from species to young animal.\n3. Ram : Ewe does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Cow : Calf / Duck : Duckling / Stallion : Mare / Dog : Puppy / Cat : Kitten",
+          "answer": "Stallion : Mare",
+          "solution": "1. Compare the four matching entries: Cow : Calf, Duck : Duckling, Dog : Puppy, Cat : Kitten.\n2. Shared rule: Each pair goes from species to young animal.\n3. Stallion : Mare does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Rooster : Hen",
+          "feedback": "1. Compare the four matching entries: Cat : Kitten, Horse : Foal, Sheep : Lamb, Deer : Fawn.\n2. Shared rule: Each pair goes from species to young animal.\n3. Rooster : Hen does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Cat : Kitten",
+            "Horse : Foal",
+            "Sheep : Lamb",
+            "Deer : Fawn",
+            "Rooster : Hen"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair goes from species to young animal",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Dog : Puppy",
+                "Cat : Kitten",
+                "Horse : Foal",
+                "Lion : Lioness",
+                "Sheep : Lamb"
+              ],
+              "answer": "Lion : Lioness",
+              "common": [
+                "Dog : Puppy",
+                "Cat : Kitten",
+                "Horse : Foal",
+                "Sheep : Lamb"
+              ]
+            },
+            {
+              "options": [
+                "Ram : Ewe",
+                "Sheep : Lamb",
+                "Deer : Fawn",
+                "Goat : Kid",
+                "Cow : Calf"
+              ],
+              "answer": "Ram : Ewe",
+              "common": [
+                "Sheep : Lamb",
+                "Deer : Fawn",
+                "Goat : Kid",
+                "Cow : Calf"
+              ]
+            },
+            {
+              "options": [
+                "Cow : Calf",
+                "Duck : Duckling",
+                "Stallion : Mare",
+                "Dog : Puppy",
+                "Cat : Kitten"
+              ],
+              "answer": "Stallion : Mare",
+              "common": [
+                "Cow : Calf",
+                "Duck : Duckling",
+                "Dog : Puppy",
+                "Cat : Kitten"
+              ]
+            },
+            {
+              "options": [
+                "Cat : Kitten",
+                "Horse : Foal",
+                "Sheep : Lamb",
+                "Deer : Fawn",
+                "Rooster : Hen"
+              ],
+              "answer": "Rooster : Hen",
+              "common": [
+                "Cat : Kitten",
+                "Horse : Foal",
+                "Sheep : Lamb",
+                "Deer : Fawn"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-8",
+        "title": "Animal and dwelling pairs",
+        "clue": "Each pair goes from animal to customary dwelling",
+        "explanation": "A conventional shelter is associated with an animal. This relationship differs from sound, movement or offspring.",
+        "method": "Check whether the second word names a place of shelter.",
+        "shortcut": "Check whether the second word names a place of shelter. Do not confuse a habitat with an animal sound.",
+        "trap": "Do not confuse a habitat with an animal sound.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair goes from animal to customary dwelling). Bird : Nest / Rabbit : Burrow / Bee : Hive / Horse : Stable / Dog : Bark",
+        "answer": "Dog : Bark",
+        "solution": "1. Compare the four matching entries: Bird : Nest, Rabbit : Burrow, Bee : Hive, Horse : Stable.\n2. Shared rule: Each pair goes from animal to customary dwelling.\n3. Dog : Bark does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Horse : Stable / Cat : Meow / Dog : Kennel / Hen : Coop / Lion : Den",
+          "answer": "Cat : Meow",
+          "solution": "1. Compare the four matching entries: Horse : Stable, Dog : Kennel, Hen : Coop, Lion : Den.\n2. Shared rule: Each pair goes from animal to customary dwelling.\n3. Cat : Meow does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Lion : Den / Pig : Sty / Bird : Nest / Cow : Moo / Rabbit : Burrow",
+          "answer": "Cow : Moo",
+          "solution": "1. Compare the four matching entries: Lion : Den, Pig : Sty, Bird : Nest, Rabbit : Burrow.\n2. Shared rule: Each pair goes from animal to customary dwelling.\n3. Cow : Moo does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Frog : Croak",
+          "feedback": "1. Compare the four matching entries: Rabbit : Burrow, Bee : Hive, Horse : Stable, Dog : Kennel.\n2. Shared rule: Each pair goes from animal to customary dwelling.\n3. Frog : Croak does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Frog : Croak",
+            "Rabbit : Burrow",
+            "Bee : Hive",
+            "Horse : Stable",
+            "Dog : Kennel"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair goes from animal to customary dwelling",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Bird : Nest",
+                "Rabbit : Burrow",
+                "Bee : Hive",
+                "Horse : Stable",
+                "Dog : Bark"
+              ],
+              "answer": "Dog : Bark",
+              "common": [
+                "Bird : Nest",
+                "Rabbit : Burrow",
+                "Bee : Hive",
+                "Horse : Stable"
+              ]
+            },
+            {
+              "options": [
+                "Horse : Stable",
+                "Cat : Meow",
+                "Dog : Kennel",
+                "Hen : Coop",
+                "Lion : Den"
+              ],
+              "answer": "Cat : Meow",
+              "common": [
+                "Horse : Stable",
+                "Dog : Kennel",
+                "Hen : Coop",
+                "Lion : Den"
+              ]
+            },
+            {
+              "options": [
+                "Lion : Den",
+                "Pig : Sty",
+                "Bird : Nest",
+                "Cow : Moo",
+                "Rabbit : Burrow"
+              ],
+              "answer": "Cow : Moo",
+              "common": [
+                "Lion : Den",
+                "Pig : Sty",
+                "Bird : Nest",
+                "Rabbit : Burrow"
+              ]
+            },
+            {
+              "options": [
+                "Frog : Croak",
+                "Rabbit : Burrow",
+                "Bee : Hive",
+                "Horse : Stable",
+                "Dog : Kennel"
+              ],
+              "answer": "Frog : Croak",
+              "common": [
+                "Rabbit : Burrow",
+                "Bee : Hive",
+                "Horse : Stable",
+                "Dog : Kennel"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-9",
+        "title": "Country and capital pairs",
+        "clue": "Each pair goes from country to its capital",
+        "explanation": "Geography pairs can be classified using a stable factual mapping. Country-currency and country-capital are different relations.",
+        "method": "Check both the country and the type of its partner.",
+        "shortcut": "Check both the country and the type of its partner. Largest city is not always the capital.",
+        "trap": "Largest city is not always the capital.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair goes from country to its capital). Japan : Yen / India : New Delhi / Japan : Tokyo / France : Paris / Italy : Rome",
+        "answer": "Japan : Yen",
+        "solution": "1. Compare the four matching entries: India : New Delhi, Japan : Tokyo, France : Paris, Italy : Rome.\n2. Shared rule: Each pair goes from country to its capital.\n3. Japan : Yen does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Italy : Rome / Canada : Ottawa / India : Rupee / Kenya : Nairobi / Peru : Lima",
+          "answer": "India : Rupee",
+          "solution": "1. Compare the four matching entries: Italy : Rome, Canada : Ottawa, Kenya : Nairobi, Peru : Lima.\n2. Shared rule: Each pair goes from country to its capital.\n3. India : Rupee does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Peru : Lima / Egypt : Cairo / India : New Delhi / Japan : Tokyo / France : Euro",
+          "answer": "France : Euro",
+          "solution": "1. Compare the four matching entries: Peru : Lima, Egypt : Cairo, India : New Delhi, Japan : Tokyo.\n2. Shared rule: Each pair goes from country to its capital.\n3. France : Euro does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Canada : Dollar",
+          "feedback": "1. Compare the four matching entries: Japan : Tokyo, France : Paris, Italy : Rome, Canada : Ottawa.\n2. Shared rule: Each pair goes from country to its capital.\n3. Canada : Dollar does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Japan : Tokyo",
+            "Canada : Dollar",
+            "France : Paris",
+            "Italy : Rome",
+            "Canada : Ottawa"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair goes from country to its capital",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Japan : Yen",
+                "India : New Delhi",
+                "Japan : Tokyo",
+                "France : Paris",
+                "Italy : Rome"
+              ],
+              "answer": "Japan : Yen",
+              "common": [
+                "India : New Delhi",
+                "Japan : Tokyo",
+                "France : Paris",
+                "Italy : Rome"
+              ]
+            },
+            {
+              "options": [
+                "Italy : Rome",
+                "Canada : Ottawa",
+                "India : Rupee",
+                "Kenya : Nairobi",
+                "Peru : Lima"
+              ],
+              "answer": "India : Rupee",
+              "common": [
+                "Italy : Rome",
+                "Canada : Ottawa",
+                "Kenya : Nairobi",
+                "Peru : Lima"
+              ]
+            },
+            {
+              "options": [
+                "Peru : Lima",
+                "Egypt : Cairo",
+                "India : New Delhi",
+                "Japan : Tokyo",
+                "France : Euro"
+              ],
+              "answer": "France : Euro",
+              "common": [
+                "Peru : Lima",
+                "Egypt : Cairo",
+                "India : New Delhi",
+                "Japan : Tokyo"
+              ]
+            },
+            {
+              "options": [
+                "Japan : Tokyo",
+                "Canada : Dollar",
+                "France : Paris",
+                "Italy : Rome",
+                "Canada : Ottawa"
+              ],
+              "answer": "Canada : Dollar",
+              "common": [
+                "Japan : Tokyo",
+                "France : Paris",
+                "Italy : Rome",
+                "Canada : Ottawa"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "CL-C-10",
+        "title": "Quantity and unit pairs",
+        "clue": "Each pair goes from physical quantity to corresponding SI base unit",
+        "explanation": "The unit describes the standard scale for measuring a particular base quantity.",
+        "method": "Check quantity-to-unit direction and compatibility.",
+        "shortcut": "Check quantity-to-unit direction and compatibility. Do not confuse instrument with unit.",
+        "trap": "Do not confuse instrument with unit.",
+        "seconds": 12,
+        "example": "Choose the odd one out (focus: each pair goes from physical quantity to corresponding si base unit). Length : Metre / Time : Clock / Mass : Kilogram / Time : Second / Electric current : Ampere",
+        "answer": "Time : Clock",
+        "solution": "1. Compare the four matching entries: Length : Metre, Mass : Kilogram, Time : Second, Electric current : Ampere.\n2. Shared rule: Each pair goes from physical quantity to corresponding SI base unit.\n3. Time : Clock does not satisfy that rule, so it is the odd one out.",
+        "variant": {
+          "question": "Choose the odd one out. Electric current : Ampere / Temperature : Kelvin / Amount of substance : Mole / Temperature : Thermometer / Luminous intensity : Candela",
+          "answer": "Temperature : Thermometer",
+          "solution": "1. Compare the four matching entries: Electric current : Ampere, Temperature : Kelvin, Amount of substance : Mole, Luminous intensity : Candela.\n2. Shared rule: Each pair goes from physical quantity to corresponding SI base unit.\n3. Temperature : Thermometer does not satisfy that rule, so it is the odd one out."
+        },
+        "advanced": {
+          "question": "Choose the odd one out. Mass : Balance / Luminous intensity : Candela / Length : Metre / Mass : Kilogram / Time : Second",
+          "answer": "Mass : Balance",
+          "solution": "1. Compare the four matching entries: Luminous intensity : Candela, Length : Metre, Mass : Kilogram, Time : Second.\n2. Shared rule: Each pair goes from physical quantity to corresponding SI base unit.\n3. Mass : Balance does not satisfy that rule, so it is the odd one out."
+        },
+        "check": {
+          "question": "Choose the odd one out.",
+          "answer": "Current : Ammeter",
+          "feedback": "1. Compare the four matching entries: Time : Second, Electric current : Ampere, Temperature : Kelvin, Amount of substance : Mole.\n2. Shared rule: Each pair goes from physical quantity to corresponding SI base unit.\n3. Current : Ammeter does not satisfy that rule, so it is the odd one out.",
+          "options": [
+            "Time : Second",
+            "Electric current : Ampere",
+            "Current : Ammeter",
+            "Temperature : Kelvin",
+            "Amount of substance : Mole"
+          ]
+        },
+        "verification": {
+          "rule": "Each pair goes from physical quantity to corresponding SI base unit",
+          "kind": "semantic",
+          "sets": [
+            {
+              "options": [
+                "Length : Metre",
+                "Time : Clock",
+                "Mass : Kilogram",
+                "Time : Second",
+                "Electric current : Ampere"
+              ],
+              "answer": "Time : Clock",
+              "common": [
+                "Length : Metre",
+                "Mass : Kilogram",
+                "Time : Second",
+                "Electric current : Ampere"
+              ]
+            },
+            {
+              "options": [
+                "Electric current : Ampere",
+                "Temperature : Kelvin",
+                "Amount of substance : Mole",
+                "Temperature : Thermometer",
+                "Luminous intensity : Candela"
+              ],
+              "answer": "Temperature : Thermometer",
+              "common": [
+                "Electric current : Ampere",
+                "Temperature : Kelvin",
+                "Amount of substance : Mole",
+                "Luminous intensity : Candela"
+              ]
+            },
+            {
+              "options": [
+                "Mass : Balance",
+                "Luminous intensity : Candela",
+                "Length : Metre",
+                "Mass : Kilogram",
+                "Time : Second"
+              ],
+              "answer": "Mass : Balance",
+              "common": [
+                "Luminous intensity : Candela",
+                "Length : Metre",
+                "Mass : Kilogram",
+                "Time : Second"
+              ]
+            },
+            {
+              "options": [
+                "Time : Second",
+                "Electric current : Ampere",
+                "Current : Ammeter",
+                "Temperature : Kelvin",
+                "Amount of substance : Mole"
+              ],
+              "answer": "Current : Ammeter",
+              "common": [
+                "Time : Second",
+                "Electric current : Ampere",
+                "Temperature : Kelvin",
+                "Amount of substance : Mole"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
