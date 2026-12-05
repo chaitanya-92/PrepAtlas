@@ -1,0 +1,722 @@
+[
+  {
+    "id": "2A",
+    "title": "Alphabet foundations",
+    "concepts": [
+      {
+        "id": "2A-1",
+        "title": "Forward alphabet positions",
+        "clue": "A=1 through Z=26",
+        "explanation": "Every letter can be represented by its one-based position. This turns letter sequences into numerical sequences and makes a fixed gap easy to recognise.",
+        "method": "Convert the letters to positions and compare gaps; convert the resulting position back to a letter.",
+        "example": "A, D, G, J, ?",
+        "answer": "M",
+        "solution": "Positions 1,4,7,10 advance by 3; 13=M.",
+        "variant": {
+          "question": "D, H, L, P, ?",
+          "answer": "T",
+          "solution": "Positions 4,8,12,16 advance by 4 to 20."
+        },
+        "check": {
+          "question": "Which letter is at position 19?",
+          "answer": "S",
+          "feedback": "S=19."
+        },
+        "trap": "Use anchors E=5, J=10, O=15, T=20, Y=25. Do not count A as zero.",
+        "shortcut": "Use anchors E=5, J=10, O=15, T=20, Y=25. Do not count A as zero.",
+        "seconds": 10
+      },
+      {
+        "id": "2A-2",
+        "title": "Reverse alphabet positions",
+        "clue": "Count from Z towards A",
+        "explanation": "Reverse position is 27 minus forward position. For example, C is third from the left and 24th from the right.",
+        "method": "Find the forward position, subtract it from 27, then verify the required direction.",
+        "example": "What is the eighth letter from the right?",
+        "answer": "S",
+        "solution": "27−8=19=S.",
+        "variant": {
+          "question": "Which letter has reverse position 4?",
+          "answer": "W",
+          "solution": "27−4=23=W."
+        },
+        "check": {
+          "question": "What is the reverse position of G?",
+          "answer": "20",
+          "feedback": "27−7=20."
+        },
+        "trap": "Use 27, not 26; both endpoints are counted.",
+        "shortcut": "Use 27, not 26; both endpoints are counted.",
+        "seconds": 10
+      },
+      {
+        "id": "2A-3",
+        "title": "Opposite letter pairs",
+        "clue": "A–Z, B–Y, C–X",
+        "explanation": "Opposite letters have forward positions whose sum is 27. They occupy matching positions when the alphabet is read in opposite directions.",
+        "method": "Find the position of the first letter and subtract from 27 to locate its partner.",
+        "example": "AZ, BY, CX, DW, ?",
+        "answer": "EV",
+        "solution": "First letter +1; second −1. E and V form an opposite pair.",
+        "variant": {
+          "question": "What is the opposite of H?",
+          "answer": "S",
+          "solution": "27−8=19=S."
+        },
+        "check": {
+          "question": "What is the opposite of M?",
+          "answer": "N",
+          "feedback": "27−13=14=N."
+        },
+        "trap": "An opposite pair is not a mirror image of a printed letter.",
+        "shortcut": "An opposite pair is not a mirror image of a printed letter.",
+        "seconds": 10
+      },
+      {
+        "id": "2A-4",
+        "title": "EJOTY and position shortcuts",
+        "clue": "Anchors every five letters",
+        "explanation": "E=5, J=10, O=15, T=20 and Y=25 are convenient memory anchors. Letters around each anchor can be located with only one or two steps.",
+        "method": "Choose the nearest known anchor and count the signed offset.",
+        "example": "Find the forward position of R.",
+        "answer": "18",
+        "solution": "R is two before T=20.",
+        "variant": {
+          "question": "Find the forward position of L.",
+          "answer": "12",
+          "solution": "L is two after J=10."
+        },
+        "check": {
+          "question": "Which letter has position 23?",
+          "answer": "W",
+          "feedback": "Y=25; move back two."
+        },
+        "trap": "These anchors are forward positions, not reverse positions.",
+        "shortcut": "These anchors are forward positions, not reverse positions.",
+        "seconds": 10
+      }
+    ]
+  },
+  {
+    "id": "2B",
+    "title": "Letter movements and gaps",
+    "concepts": [
+      {
+        "id": "2B-1",
+        "title": "Constant forward gaps",
+        "clue": "Equal positive position differences",
+        "explanation": "The letters form an arithmetic progression of positions. Each next letter is obtained by advancing a fixed number of steps.",
+        "method": "Subtract consecutive positions; verify that each gap is the same.",
+        "example": "C, F, I, L, O, ?",
+        "answer": "R",
+        "solution": "Positions 3,6,9,12,15; add 3 to reach 18.",
+        "variant": {
+          "question": "D, H, L, P, ?",
+          "answer": "T",
+          "solution": "The gap is +4."
+        },
+        "check": {
+          "question": "B, D, F, H, ?",
+          "answer": "J",
+          "feedback": "Move forward two."
+        },
+        "trap": "Count the movement, excluding the starting letter.",
+        "shortcut": "Count the movement, excluding the starting letter.",
+        "seconds": 15
+      },
+      {
+        "id": "2B-2",
+        "title": "Constant backward gaps",
+        "clue": "Equal negative position differences",
+        "explanation": "Each term moves back by a fixed distance. The position differences are negative even though every letter position is positive.",
+        "method": "Convert the letters and subtract the same gap.",
+        "example": "Y, V, S, P, M, ?",
+        "answer": "J",
+        "solution": "25,22,19,16,13; next 10.",
+        "variant": {
+          "question": "W, S, O, K, ?",
+          "answer": "G",
+          "solution": "Subtract 4 from K=11."
+        },
+        "check": {
+          "question": "Z, X, V, T, ?",
+          "answer": "R",
+          "feedback": "Move back two."
+        },
+        "trap": "Do not reverse the entire list; extend the backward movement.",
+        "shortcut": "Do not reverse the entire list; extend the backward movement.",
+        "seconds": 15
+      },
+      {
+        "id": "2B-3",
+        "title": "Increasing letter gaps",
+        "clue": "First differences grow",
+        "explanation": "The distance between successive letters increases. The difference row may itself be arithmetic, even when letter positions are not.",
+        "method": "Calculate gaps and inspect their increments.",
+        "example": "A, C, F, J, O, ?",
+        "answer": "U",
+        "solution": "Gaps 2,3,4,5; next 6; 15+6=21.",
+        "variant": {
+          "question": "B, D, G, K, P, ?",
+          "answer": "V",
+          "solution": "Gaps 2,3,4,5; next 6; 16+6=22."
+        },
+        "check": {
+          "question": "C, D, F, I, M, ?",
+          "answer": "R",
+          "feedback": "Gaps 1,2,3,4; next 5."
+        },
+        "trap": "The next gap is not the final letter position; add it to the last position.",
+        "shortcut": "The next gap is not the final letter position; add it to the last position.",
+        "seconds": 15
+      },
+      {
+        "id": "2B-4",
+        "title": "Decreasing letter gaps",
+        "clue": "Distances shrink",
+        "explanation": "The gaps may become smaller while the letters continue moving forward. It is the increment, not the letter position, that decreases.",
+        "method": "Write the gaps and calculate the decrement.",
+        "example": "A, G, L, P, S, ?",
+        "answer": "U",
+        "solution": "Gaps 6,5,4,3; next 2.",
+        "variant": {
+          "question": "B, H, M, Q, T, ?",
+          "answer": "V",
+          "solution": "Gaps 6,5,4,3; next 2."
+        },
+        "check": {
+          "question": "C, H, L, O, Q, ?",
+          "answer": "R",
+          "feedback": "Gaps 5,4,3,2; next 1."
+        },
+        "trap": "A decreasing difference does not automatically mean backward movement.",
+        "shortcut": "A decreasing difference does not automatically mean backward movement.",
+        "seconds": 15
+      },
+      {
+        "id": "2B-5",
+        "title": "Second-order letter gaps",
+        "clue": "Difference of differences",
+        "explanation": "When letter gaps change consistently, a second-difference row exposes their underlying rule. This is the letter version of a quadratic number series.",
+        "method": "Convert to positions; subtract twice; extend the lowest row then add upwards.",
+        "example": "A, B, E, J, Q, ?",
+        "answer": "Z",
+        "solution": "Gaps 1,3,5,7; second gap 2; next 9 gives 26.",
+        "variant": {
+          "question": "A, D, I, P, ?",
+          "answer": "Y",
+          "solution": "Positions 1,4,9,16; next gap 9 gives 25."
+        },
+        "check": {
+          "question": "B, E, J, Q, ?",
+          "answer": "Z",
+          "feedback": "Gaps 3,5,7; next 9."
+        },
+        "trap": "Verify the second difference across all available terms.",
+        "shortcut": "Verify the second difference across all available terms.",
+        "seconds": 15
+      },
+      {
+        "id": "2B-6",
+        "title": "Alternating forward and backward movement",
+        "clue": "A cycle of signed shifts",
+        "explanation": "Successive transitions alternate between two fixed operations. For example, moving four forward and two backward makes a zigzag progression.",
+        "method": "Label the transition positions and apply the correct next phase.",
+        "example": "C, G, E, I, G, K, ?",
+        "answer": "I",
+        "solution": "+4,−2 repeats; K−2=I.",
+        "variant": {
+          "question": "D, J, F, L, H, N, ?",
+          "answer": "J",
+          "solution": "+6,−4 repeats."
+        },
+        "check": {
+          "question": "B, F, C, G, D, ?",
+          "answer": "H",
+          "feedback": "+4,−3 repeats."
+        },
+        "trap": "Distinguish adjacent-operation cycles from odd/even independent sequences.",
+        "shortcut": "Distinguish adjacent-operation cycles from odd/even independent sequences.",
+        "seconds": 15
+      }
+    ]
+  },
+  {
+    "id": "2C",
+    "title": "Interleaving and letter groups",
+    "concepts": [
+      {
+        "id": "2C-1",
+        "title": "Odd-even independent sequences",
+        "clue": "Two interleaved lanes",
+        "explanation": "Odd-indexed terms can follow a rule completely different from even-indexed terms. A high-low zigzag often signals this structure.",
+        "method": "Split positions 1,3,5,... and 2,4,6,...; extend the lane containing the blank.",
+        "example": "A, Z, C, W, E, T, G, ?",
+        "answer": "Q",
+        "solution": "Odd +2; even Z,W,T,Q move −3.",
+        "variant": {
+          "question": "B, Y, D, V, F, S, ?",
+          "answer": "H",
+          "solution": "The next odd letter is H."
+        },
+        "check": {
+          "question": "C, X, F, U, I, R, ?",
+          "answer": "L",
+          "feedback": "Odd lane +3."
+        },
+        "trap": "Count the position of the blank before choosing a lane.",
+        "shortcut": "Count the position of the blank before choosing a lane.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-2",
+        "title": "Three interwoven sequences",
+        "clue": "Every third position forms a lane",
+        "explanation": "A repeating three-lane arrangement may contain different shifts in each lane. Consecutive letters in the displayed list need not be directly related.",
+        "method": "Separate positions modulo 3 and verify each lane.",
+        "example": "A, M, Z, C, N, X, E, O, V, ?",
+        "answer": "G",
+        "solution": "First lane +2; second +1; third −2; position 10 belongs to first lane.",
+        "variant": {
+          "question": "B, J, Y, E, L, W, H, N, U, ?",
+          "answer": "K",
+          "solution": "First lane advances by 3."
+        },
+        "check": {
+          "question": "A, K, Z, B, M, X, C, O, V, D, ?",
+          "answer": "Q",
+          "feedback": "Position 11 belongs to second lane, +2."
+        },
+        "trap": "Avoid inventing extra lanes when a simpler adjacent rule fits.",
+        "shortcut": "Avoid inventing extra lanes when a simpler adjacent rule fits.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-3",
+        "title": "Double-letter series",
+        "clue": "Each term contains two letters",
+        "explanation": "Two-letter terms can be viewed as two position columns. The shifts may match, oppose or differ.",
+        "method": "Write the first and second letters in separate columns.",
+        "example": "AB, DE, GH, JK, ?",
+        "answer": "MN",
+        "solution": "Both columns +3.",
+        "variant": {
+          "question": "AZ, CX, EV, GT, ?",
+          "answer": "IR",
+          "solution": "First +2; second −2."
+        },
+        "check": {
+          "question": "BC, EF, HI, KL, ?",
+          "answer": "NO",
+          "feedback": "Both +3."
+        },
+        "trap": "A letter pair is not a number or word unless specified.",
+        "shortcut": "A letter pair is not a number or word unless specified.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-4",
+        "title": "Triple-letter series",
+        "clue": "Each term contains three letters",
+        "explanation": "Triple groups can use three separate shift rules. Solving one column at a time avoids confusion.",
+        "method": "Make three columns; extend each rule independently.",
+        "example": "ABC, CEG, EHK, GKO, ?",
+        "answer": "INS",
+        "solution": "First +2, middle +3, last +4.",
+        "variant": {
+          "question": "ACE, BDF, CEG, ?",
+          "answer": "DFH",
+          "solution": "All columns +1."
+        },
+        "check": {
+          "question": "ADG, BEH, CFI, ?",
+          "answer": "DGJ",
+          "feedback": "All columns +1."
+        },
+        "trap": "Do not assume that every column shares one shift.",
+        "shortcut": "Do not assume that every column shares one shift.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-5",
+        "title": "Four-letter and larger groups",
+        "clue": "Multiple letter columns",
+        "explanation": "Long groups may shift as a block or follow distinct column patterns. The group length determines the number of columns.",
+        "method": "Compare each position and preserve the group length.",
+        "example": "ABCD, CDEF, EFGH, GHIJ, ?",
+        "answer": "IJKL",
+        "solution": "Each column +2.",
+        "variant": {
+          "question": "ABZY, CDXW, EFVU, ?",
+          "answer": "GHTS",
+          "solution": "First two +2; last two −2."
+        },
+        "check": {
+          "question": "ABCD, BCDE, CDEF, ?",
+          "answer": "DEFG",
+          "feedback": "Every column +1."
+        },
+        "trap": "Check every column, not just the first and last.",
+        "shortcut": "Check every column, not just the first and last.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-6",
+        "title": "Independent progression within groups",
+        "clue": "Different column shifts",
+        "explanation": "Each position inside the group may follow its own AP of letter positions. Some columns may remain fixed.",
+        "method": "Use a table of columns and label each signed shift.",
+        "example": "ABZ, CDX, EFV, GHT, ?",
+        "answer": "IJR",
+        "solution": "Columns +2,+2,−2.",
+        "variant": {
+          "question": "AZ, BW, CT, DQ, ?",
+          "answer": "EN",
+          "solution": "First +1; second −3."
+        },
+        "check": {
+          "question": "AMZ, BNY, COX, ?",
+          "answer": "DPW",
+          "feedback": "Columns +1,+1,−1."
+        },
+        "trap": "Never copy one column's rule to another without checking.",
+        "shortcut": "Never copy one column's rule to another without checking.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-7",
+        "title": "Internal letter-gap patterns",
+        "clue": "Distance within a group changes",
+        "explanation": "Sometimes the first letter of each group progresses normally while the internal distance grows. The pattern is between letters inside the same group.",
+        "method": "Inspect the starting letter and internal gap separately.",
+        "example": "AB, BD, CF, DH, ?",
+        "answer": "EJ",
+        "solution": "Starts A,B,C,D,E; internal gaps 1,2,3,4,5.",
+        "variant": {
+          "question": "AC, BD, CE, DF, ?",
+          "answer": "EG",
+          "solution": "Starting letter +1; internal gap remains 2."
+        },
+        "check": {
+          "question": "AB, AC, AD, AE, ?",
+          "answer": "AF",
+          "feedback": "First fixed; second +1."
+        },
+        "trap": "Do not confuse internal gaps with inter-group gaps.",
+        "shortcut": "Do not confuse internal gaps with inter-group gaps.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-8",
+        "title": "Reversal of letter groups",
+        "clue": "Read group backwards",
+        "explanation": "A reversal changes the order of letters but keeps their identities. A series may alternate a forward block with its reversal.",
+        "method": "Pair the groups and compare them in reverse order.",
+        "example": "ABC, CBA, DEF, FED, GHI, ?",
+        "answer": "IHG",
+        "solution": "Each ordinary block is followed by its reversal.",
+        "variant": {
+          "question": "AB, BA, CD, DC, EF, ?",
+          "answer": "FE",
+          "solution": "Reverse the latest group."
+        },
+        "check": {
+          "question": "PQR, RQP, STU, ?",
+          "answer": "UTS",
+          "feedback": "Reverse STU."
+        },
+        "trap": "Group reversal is not opposite-alphabet substitution.",
+        "shortcut": "Group reversal is not opposite-alphabet substitution.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-9",
+        "title": "Rotation of letter groups",
+        "clue": "Shift positions cyclically",
+        "explanation": "Rotation moves one end character to the opposite end and leaves the other characters in relative order. Repeated rotations eventually restore the original group.",
+        "method": "Identify left or right rotation and check the fixed direction.",
+        "example": "ABCD, BCDA, CDAB, DABC, ?",
+        "answer": "ABCD",
+        "solution": "Rotate left one position.",
+        "variant": {
+          "question": "WXYZ, ZWXY, YZWX, ?",
+          "answer": "XYZW",
+          "solution": "Rotate right one position."
+        },
+        "check": {
+          "question": "ABC, BCA, CAB, ?",
+          "answer": "ABC",
+          "feedback": "Rotate left."
+        },
+        "trap": "Rotation preserves the set and count of letters.",
+        "shortcut": "Rotation preserves the set and count of letters.",
+        "seconds": 20
+      },
+      {
+        "id": "2C-10",
+        "title": "Changing order within groups",
+        "clue": "Fixed position permutation",
+        "explanation": "A permutation rearranges positions, such as swapping adjacent pairs. Base groups can change while the permutation remains fixed.",
+        "method": "Identify the position mapping from several complete pairs.",
+        "example": "ABCD, BADC, CDAB, DCBA, EFGH, ?",
+        "answer": "FEHG",
+        "solution": "Swap positions 1↔2 and 3↔4 in each base group.",
+        "variant": {
+          "question": "ABCD, BADC, EFGH, FEHG, IJKL, ?",
+          "answer": "JILK",
+          "solution": "Swap adjacent pairs of IJKL."
+        },
+        "check": {
+          "question": "AB, BA, BC, CB, CD, ?",
+          "answer": "DC",
+          "feedback": "Reverse each consecutive pair."
+        },
+        "trap": "Check a permutation on more than one group before using it.",
+        "shortcut": "Check a permutation on more than one group before using it.",
+        "seconds": 20
+      }
+    ]
+  },
+  {
+    "id": "2D",
+    "title": "Special and cyclic patterns",
+    "concepts": [
+      {
+        "id": "2D-1",
+        "title": "Cyclic patterns across Z and A",
+        "clue": "Wrap after Z or before A",
+        "explanation": "Alphabet movements can be treated cyclically when the rule specifies wrapping. Forward from Z returns to A; backward from A returns to Z.",
+        "method": "Add or subtract 26 until the new position is between 1 and 26.",
+        "example": "V, X, Z, B, D, ?",
+        "answer": "F",
+        "solution": "+2 with wrap.",
+        "variant": {
+          "question": "C, A, Y, W, ?",
+          "answer": "U",
+          "solution": "−2 with wrap."
+        },
+        "check": {
+          "question": "X, A, D, G, ?",
+          "answer": "J",
+          "feedback": "+3 with wrap."
+        },
+        "trap": "Use wrapping only if it is specified or clearly supported.",
+        "shortcut": "Use wrapping only if it is specified or clearly supported.",
+        "seconds": 20
+      },
+      {
+        "id": "2D-2",
+        "title": "Vowel-based series",
+        "clue": "A, E, I, O, U",
+        "explanation": "The standard five vowels may repeat in a fixed cycle or reverse order. Their positions within the vowel list matter more than ordinary letter gaps.",
+        "method": "Write A,E,I,O,U and extend the observed vowel order.",
+        "example": "A, E, I, O, U, A, E, ?",
+        "answer": "I",
+        "solution": "Repeat the five-vowel block.",
+        "variant": {
+          "question": "U, O, I, E, A, U, ?",
+          "answer": "O",
+          "solution": "Repeat reverse vowel order."
+        },
+        "check": {
+          "question": "E, I, O, U, A, ?",
+          "answer": "E",
+          "feedback": "Cycle through the five vowels."
+        },
+        "trap": "Follow the question's convention if it treats Y specially.",
+        "shortcut": "Follow the question's convention if it treats Y specially.",
+        "seconds": 20
+      },
+      {
+        "id": "2D-3",
+        "title": "Consonant-based series",
+        "clue": "Skip ordinary vowels",
+        "explanation": "A consonant-only sequence omits A,E,I,O,U. Adjacent consonants can therefore have gaps of one or two ordinary alphabet positions.",
+        "method": "List consonants in alphabet order and count within that list.",
+        "example": "B, C, D, F, G, H, ?",
+        "answer": "J",
+        "solution": "The next consonant after H is J.",
+        "variant": {
+          "question": "P, Q, R, S, T, V, ?",
+          "answer": "W",
+          "solution": "U is skipped."
+        },
+        "check": {
+          "question": "K, L, M, N, P, ?",
+          "answer": "Q",
+          "feedback": "Next consonant."
+        },
+        "trap": "Do not count omitted vowels as terms.",
+        "shortcut": "Do not count omitted vowels as terms.",
+        "seconds": 20
+      },
+      {
+        "id": "2D-4",
+        "title": "Prime-number alphabet positions",
+        "clue": "Letters at prime indices",
+        "explanation": "Prime positions ≤26 are 2,3,5,7,11,13,17,19,23. These correspond to B,C,E,G,K,M,Q,S,W.",
+        "method": "Recognise the prime list and translate the next prime to a letter.",
+        "example": "B, C, E, G, K, M, ?",
+        "answer": "Q",
+        "solution": "Next prime after 13 is 17.",
+        "variant": {
+          "question": "G, K, M, Q, S, ?",
+          "answer": "W",
+          "solution": "Next prime position 23."
+        },
+        "check": {
+          "question": "B, C, E, G, ?",
+          "answer": "K",
+          "feedback": "Prime position 11."
+        },
+        "trap": "A is position 1; 1 is not prime.",
+        "shortcut": "A is position 1; 1 is not prime.",
+        "seconds": 20
+      },
+      {
+        "id": "2D-5",
+        "title": "Square and cube alphabet positions",
+        "clue": "Special powers as positions",
+        "explanation": "Square positions within the alphabet are 1,4,9,16,25. Cubes within 1–26 are 1 and 8; later powers require a stated adjustment or wrapping.",
+        "method": "Translate to numbers and identify square or cube values.",
+        "example": "A, D, I, P, ?",
+        "answer": "Y",
+        "solution": "Positions 1² through 5².",
+        "variant": {
+          "question": "B, E, J, Q, ?",
+          "answer": "Z",
+          "solution": "Positions n²+1 for n=1 through 5."
+        },
+        "check": {
+          "question": "Y, P, I, D, ?",
+          "answer": "A",
+          "feedback": "Square positions in reverse order."
+        },
+        "trap": "Do not map 27 directly to a letter without a cyclic rule.",
+        "shortcut": "Do not map 27 directly to a letter without a cyclic rule.",
+        "seconds": 20
+      },
+      {
+        "id": "2D-6",
+        "title": "Increasing and decreasing group lengths",
+        "clue": "Group size changes",
+        "explanation": "A term's length can be a pattern in its own right, while the letter identity advances. Track both properties separately.",
+        "method": "Write the letter rule and length rule independently.",
+        "example": "A, BB, CCC, DDDD, ?",
+        "answer": "EEEEE",
+        "solution": "Letter +1 and repetition +1.",
+        "variant": {
+          "question": "AAAA, BBB, CC, ?",
+          "answer": "D",
+          "solution": "Letter +1, length −1."
+        },
+        "check": {
+          "question": "A, AB, ABC, ABCD, ?",
+          "answer": "ABCDE",
+          "feedback": "Append the next letter."
+        },
+        "trap": "Verify the exact number of repetitions.",
+        "shortcut": "Verify the exact number of repetitions.",
+        "seconds": 20
+      }
+    ]
+  },
+  {
+    "id": "2E",
+    "title": "Examination question formats",
+    "concepts": [
+      {
+        "id": "2E-1",
+        "title": "Missing alphabet series",
+        "clue": "A blank inside a sequence",
+        "explanation": "An internal blank interrupts the ordinary differences. Intact transitions elsewhere reveal the rule, which must work both into and out of the missing group.",
+        "method": "Convert to positions or columns, reconstruct the blank and verify both sides.",
+        "example": "B, E, ?, K, N",
+        "answer": "H",
+        "solution": "Constant +3; E+3=H and H+3=K.",
+        "variant": {
+          "question": "AD, CF, ?, GJ, IL",
+          "answer": "EH",
+          "solution": "Both columns advance by 2."
+        },
+        "check": {
+          "question": "C, F, ?, L, O",
+          "answer": "I",
+          "feedback": "+3 throughout."
+        },
+        "trap": "Do not treat terms on either side of a blank as adjacent.",
+        "shortcut": "Do not treat terms on either side of a blank as adjacent.",
+        "seconds": 20
+      },
+      {
+        "id": "2E-2",
+        "title": "Wrong alphabet series",
+        "clue": "One inconsistent letter or group",
+        "explanation": "A wrong term disrupts an otherwise consistent rule. Reconstruct the intended progression before identifying the mismatch.",
+        "method": "Find a rule from unaffected transitions, then compare each expected term.",
+        "example": "Find the wrong term: A, D, G, K, M, P",
+        "answer": "K",
+        "solution": "Expected A,D,G,J,M,P.",
+        "variant": {
+          "question": "Find the wrong group: AZ, BY, CW, DW, EV",
+          "answer": "CW",
+          "solution": "Expected CX in position 3."
+        },
+        "check": {
+          "question": "Find the wrong term: B, E, H, L, N, Q",
+          "answer": "L",
+          "feedback": "Expected K in position 4."
+        },
+        "trap": "Return the erroneous term, not its replacement, unless asked.",
+        "shortcut": "Return the erroneous term, not its replacement, unless asked.",
+        "seconds": 20
+      },
+      {
+        "id": "2E-3",
+        "title": "Multiple missing letter groups",
+        "clue": "More than one blank",
+        "explanation": "Multiple blanks must fit a single consistent progression. A valid tuple completes all missing positions in their original order.",
+        "method": "Reconstruct each column through all positions and verify the complete sequence.",
+        "example": "AB, ?, EF, ?, IJ",
+        "answer": "CD, GH",
+        "solution": "Each column advances two.",
+        "variant": {
+          "question": "A, ?, E, G, ?, K",
+          "answer": "C, I",
+          "solution": "Positions +2 throughout."
+        },
+        "check": {
+          "question": "AZ, ?, CX, ?, EV",
+          "answer": "BY, DW",
+          "feedback": "First +1, second −1."
+        },
+        "trap": "Provide answers in blank order.",
+        "shortcut": "Provide answers in blank order.",
+        "seconds": 20
+      },
+      {
+        "id": "2E-4",
+        "title": "Position of the nth repeating letter",
+        "clue": "Period and remainder",
+        "explanation": "A periodic letter block repeats without changing. Its nth position is determined by the remainder of n divided by the block length.",
+        "method": "Find the shortest repeated block; remainder zero means its final position.",
+        "example": "Find the 47th letter in ABCD repeated.",
+        "answer": "C",
+        "solution": "47 leaves remainder 3 when divided by 4.",
+        "variant": {
+          "question": "Find the 100th letter in PQR repeated.",
+          "answer": "P",
+          "solution": "100 mod 3=1."
+        },
+        "check": {
+          "question": "Find the 36th letter in ABC repeated.",
+          "answer": "C",
+          "feedback": "36 mod 3=0; choose last letter."
+        },
+        "trap": "Do not interpret remainder zero as a zero-based alphabet position.",
+        "shortcut": "Do not interpret remainder zero as a zero-based alphabet position.",
+        "seconds": 20
+      }
+    ]
+  }
+]
