@@ -1,5 +1,20 @@
 # PrepAtlas
 
-A desktop-first preparation workspace for MAH MBA CET and the JBIMS goal. Content quality, verified answers, accuracy and solving speed take priority over application size.
+Desktop-first, local-first MAH MBA CET study workspace for the JBIMS goal. Midnight & Indigo design, original content drafts, no invented admission probabilities.
 
-Initial development: Midnight & Indigo design system, Logical Reasoning curriculum, Number Series learning, practice and progress tracking.
+## Run locally
+Node.js 22 recommended. 
+```sh
+npm install
+npm run dev
+```
+Open http://127.0.0.1:5173. Run `npm test` and `npm run build` to check the project. Native development scaffold: install Rust and the OS prerequisites from https://v2.tauri.app/start/prerequisites/ then run `npm run desktop:dev`. Native bundling is disabled until installer assets and packaging are tested.
+
+## Initial scope
+- Dashboard with actual local progress, study timer and configurable exam date.
+- Curriculum browser; 62 concise Number Series reference drafts across six modules. Other chapters are outlines only.
+- Original 30-question training set, 12 easy / 12 medium / 6 hard, timed answers and post-submit solutions.
+- Daily tasks, notes, print view, mistake log, scheduled revision and subtype analytics.
+- Local webview/browser storage, JSON export. No account, cloud sync, AI API, real mock series or official exam prediction yet.
+
+See docs/content-standard.md. Independent editorial review and native/browser build validation are pending. Do not label draft content as complete or official PYQs. The 99.99 percentile target is aspirational, not a guarantee.

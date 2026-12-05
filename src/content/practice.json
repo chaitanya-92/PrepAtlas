@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ns-1",
+    "type": "AP",
+    "concept": "1A-1",
+    "difficulty": "Easy",
+    "prompt": "8, 17, 26, 35, 44, ?",
+    "options": [
+      57,
+      49,
+      61,
+      53
+    ],
+    "answer": 53,
+    "solution": "Add 9 each time.",
+    "expected": 15
+  },
+  {
+    "id": "ns-2",
+    "type": "AP",
+    "concept": "1A-2",
+    "difficulty": "Easy",
+    "prompt": "104, 91, 78, 65, 52, ?",
+    "options": [
+      39,
+      42,
+      36,
+      45
+    ],
+    "answer": 39,
+    "solution": "Subtract 13 each time.",
+    "expected": 15
+  },
+  {
+    "id": "ns-3",
+    "type": "GP",
+    "concept": "1A-3",
+    "difficulty": "Easy",
+    "prompt": "4, 12, 36, 108, 324, ?",
+    "options": [
+      1108,
+      972,
+      1040,
+      904
+    ],
+    "answer": 972,
+    "solution": "Multiply by 3.",
+    "expected": 15
+  },
+  {
+    "id": "ns-4",
+    "type": "GP",
+    "concept": "1A-4",
+    "difficulty": "Easy",
+    "prompt": "1024, 512, 256, 128, 64, ?",
+    "options": [
+      30,
+      36,
+      32,
+      34
+    ],
+    "answer": 32,
+    "solution": "Divide by 2.",
+    "expected": 15
+  },
+  {
+    "id": "ns-5",
+    "type": "Signed AP",
+    "concept": "1A-8",
+    "difficulty": "Easy",
+    "prompt": "-21, -14, -7, 0, 7, ?",
+    "options": [
+      15,
+      13,
+      16,
+      14
+    ],
+    "answer": 14,
+    "solution": "Add 7, including across zero.",
+    "expected": 15
+  },
+  {
+    "id": "ns-6",
+    "type": "Decimal GP",
+    "concept": "1A-9",
+    "difficulty": "Easy",
+    "prompt": "8, 12, 18, 27, 40.5, ?",
+    "options": [
+      60.75,
+      64.75,
+      56.75,
+      68.75
+    ],
+    "answer": 60.75,
+    "solution": "Multiply by 1.5.",
+    "expected": 15
+  },
+  {
+    "id": "ns-7",
+    "type": "Squares",
+    "concept": "1C-1",
+    "difficulty": "Easy",
+    "prompt": "36, 49, 64, 81, 100, ?",
+    "options": [
+      137,
+      121,
+      129,
+      113
+    ],
+    "answer": 121,
+    "solution": "Consecutive squares 6² to 11².",
+    "expected": 20
+  },
+  {
+    "id": "ns-8",
+    "type": "Cubes",
+    "concept": "1C-2",
+    "difficulty": "Easy",
+    "prompt": "1, 8, 27, 64, 125, ?",
+    "options": [
+      201,
+      246,
+      216,
+      231
+    ],
+    "answer": 216,
+    "solution": "Consecutive cubes 1³ to 6³.",
+    "expected": 20
+  },
+  {
+    "id": "ns-9",
+    "type": "Primes",
+    "concept": "1C-3",
+    "difficulty": "Easy",
+    "prompt": "13, 17, 19, 23, 29, ?",
+    "options": [
+      33,
+      29,
+      35,
+      31
+    ],
+    "answer": 31,
+    "solution": "Next consecutive prime is 31.",
+    "expected": 20
+  },
+  {
+    "id": "ns-10",
+    "type": "Factorials",
+    "concept": "1C-4",
+    "difficulty": "Easy",
+    "prompt": "1, 2, 6, 24, 120, ?",
+    "options": [
+      720,
+      770,
+      670,
+      820
+    ],
+    "answer": 720,
+    "solution": "Multiply by 2, 3, 4, 5, then 6.",
+    "expected": 20
+  },
+  {
+    "id": "ns-11",
+    "type": "Fibonacci-style",
+    "concept": "1C-5",
+    "difficulty": "Easy",
+    "prompt": "4, 7, 11, 18, 29, ?",
+    "options": [
+      53,
+      47,
+      50,
+      44
+    ],
+    "answer": 47,
+    "solution": "Add the preceding two terms: 18 + 29.",
+    "expected": 20
+  },
+  {
+    "id": "ns-12",
+    "type": "Triangular",
+    "concept": "1C-6",
+    "difficulty": "Easy",
+    "prompt": "3, 6, 10, 15, 21, ?",
+    "options": [
+      26,
+      32,
+      28,
+      30
+    ],
+    "answer": 28,
+    "solution": "Add 3, 4, 5, 6, then 7.",
+    "expected": 20
+  },
+  {
+    "id": "ns-13",
+    "type": "Increasing gaps",
+    "concept": "1B-1",
+    "difficulty": "Medium",
+    "prompt": "4, 9, 16, 25, 36, ?",
+    "options": [
+      52,
+      46,
+      55,
+      49
+    ],
+    "answer": 49,
+    "solution": "Gaps 5, 7, 9, 11, 13.",
+    "expected": 20
+  },
+  {
+    "id": "ns-14",
+    "type": "Decreasing gaps",
+    "concept": "1B-2",
+    "difficulty": "Medium",
+    "prompt": "11, 32, 50, 65, 77, ?",
+    "options": [
+      86,
+      92,
+      80,
+      98
+    ],
+    "answer": 86,
+    "solution": "Gaps 21, 18, 15, 12, 9.",
+    "expected": 20
+  },
+  {
+    "id": "ns-15",
+    "type": "Square gaps",
+    "concept": "1B-5",
+    "difficulty": "Medium",
+    "prompt": "3, 7, 16, 32, 57, ?",
+    "options": [
+      107,
+      93,
+      100,
+      86
+    ],
+    "answer": 93,
+    "solution": "Add 2², 3², 4², 5², 6².",
+    "expected": 20
+  },
+  {
+    "id": "ns-16",
+    "type": "Geometric gaps",
+    "concept": "1B-8",
+    "difficulty": "Medium",
+    "prompt": "4, 7, 13, 25, 49, ?",
+    "options": [
+      90,
+      111,
+      97,
+      104
+    ],
+    "answer": 97,
+    "solution": "Gaps 3, 6, 12, 24, 48.",
+    "expected": 20
+  },
+  {
+    "id": "ns-17",
+    "type": "Mixed × and +",
+    "concept": "1D-1",
+    "difficulty": "Medium",
+    "prompt": "6, 15, 33, 69, 141, ?",
+    "options": [
+      305,
+      265,
+      325,
+      285
+    ],
+    "answer": 285,
+    "solution": "Double then add 3.",
+    "expected": 20
+  },
+  {
+    "id": "ns-18",
+    "type": "Mixed × and −",
+    "concept": "1D-2",
+    "difficulty": "Medium",
+    "prompt": "4, 11, 32, 95, 284, ?",
+    "options": [
+      851,
+      911,
+      791,
+      971
+    ],
+    "answer": 851,
+    "solution": "Triple then subtract 1.",
+    "expected": 20
+  },
+  {
+    "id": "ns-19",
+    "type": "Increasing multipliers",
+    "concept": "1D-4",
+    "difficulty": "Medium",
+    "prompt": "3, 6, 18, 72, 360, ?",
+    "options": [
+      2462,
+      2160,
+      2311,
+      2009
+    ],
+    "answer": 2160,
+    "solution": "Multiply by 2, 3, 4, 5, 6.",
+    "expected": 20
+  },
+  {
+    "id": "ns-20",
+    "type": "Alternating operations",
+    "concept": "1D-7",
+    "difficulty": "Medium",
+    "prompt": "4, 12, 17, 51, 56, 168, ?",
+    "options": [
+      161,
+      197,
+      173,
+      185
+    ],
+    "answer": 173,
+    "solution": "Alternate ×3 and +5.",
+    "expected": 25
+  },
+  {
+    "id": "ns-21",
+    "type": "Independent series",
+    "concept": "1D-8",
+    "difficulty": "Medium",
+    "prompt": "4, 80, 8, 73, 16, 66, 32, ?",
+    "options": [
+      63,
+      55,
+      67,
+      59
+    ],
+    "answer": 59,
+    "solution": "Odd terms double; even terms subtract 7.",
+    "expected": 25
+  },
+  {
+    "id": "ns-22",
+    "type": "Missing middle",
+    "concept": "1F-2",
+    "difficulty": "Medium",
+    "prompt": "Find the missing number: 6, 13, ?, 39, 58, 81",
+    "options": [
+      24,
+      26,
+      22,
+      28
+    ],
+    "answer": 24,
+    "solution": "Differences 7, 11, 15, 19, 23.",
+    "expected": 20
+  },
+  {
+    "id": "ns-23",
+    "type": "Wrong term",
+    "concept": "1F-5",
+    "difficulty": "Medium",
+    "prompt": "Find the wrong number: 3, 8, 18, 39, 78, 158",
+    "options": [
+      18,
+      39,
+      3,
+      8
+    ],
+    "answer": 39,
+    "solution": "Rule ×2+2 gives 3, 8, 18, 38, 78, 158.",
+    "expected": 25
+  },
+  {
+    "id": "ns-24",
+    "type": "Digit sum",
+    "concept": "1E-1",
+    "difficulty": "Medium",
+    "prompt": "16, 23, 28, 38, 49, ?",
+    "options": [
+      58,
+      70,
+      62,
+      66
+    ],
+    "answer": 62,
+    "solution": "Add the digit sum of the preceding term.",
+    "expected": 25
+  },
+  {
+    "id": "ns-25",
+    "type": "Changing multiplier and adjustment",
+    "concept": "1D-6",
+    "difficulty": "Hard",
+    "prompt": "3, 7, 23, 95, 479, ?",
+    "options": [
+      3081,
+      2677,
+      3283,
+      2879
+    ],
+    "answer": 2879,
+    "solution": "Multiply by 2, 3, 4, 5, 6 and add 1, 2, 3, 4, 5.",
+    "expected": 35
+  },
+  {
+    "id": "ns-26",
+    "type": "Square adjustments",
+    "concept": "1D-6",
+    "difficulty": "Hard",
+    "prompt": "3, 7, 18, 45, 106, ?",
+    "options": [
+      237,
+      254,
+      220,
+      271
+    ],
+    "answer": 237,
+    "solution": "Double then add 1², 2², 3², 4², 5².",
+    "expected": 35
+  },
+  {
+    "id": "ns-27",
+    "type": "Third differences",
+    "concept": "1B-4",
+    "difficulty": "Hard",
+    "prompt": "4, 8, 18, 37, 68, ?",
+    "options": [
+      130,
+      114,
+      122,
+      106
+    ],
+    "answer": 114,
+    "solution": "First gaps 4,10,19,31; second 6,9,12; third 3. Next gap 46.",
+    "expected": 35
+  },
+  {
+    "id": "ns-28",
+    "type": "Three independent series",
+    "concept": "1D-9",
+    "difficulty": "Hard",
+    "prompt": "3, 11, 100, 6, 15, 90, 12, 19, 80, ?",
+    "options": [
+      22,
+      28,
+      24,
+      26
+    ],
+    "answer": 24,
+    "solution": "Every third position: ×2, +4, −10. Tenth term in first lane.",
+    "expected": 35
+  },
+  {
+    "id": "ns-29",
+    "type": "Digit product",
+    "concept": "1E-2",
+    "difficulty": "Hard",
+    "prompt": "14, 18, 26, 38, 62, ?",
+    "options": [
+      79,
+      69,
+      84,
+      74
+    ],
+    "answer": 74,
+    "solution": "Add the product of all digits.",
+    "expected": 35
+  },
+  {
+    "id": "ns-30",
+    "type": "Digit reversal",
+    "concept": "1E-4",
+    "difficulty": "Hard",
+    "prompt": "14, 43, 36, 65, 58, ?",
+    "options": [
+      87,
+      93,
+      81,
+      99
+    ],
+    "answer": 87,
+    "solution": "Reverse the digits, then add 2.",
+    "expected": 35
+  }
+]
