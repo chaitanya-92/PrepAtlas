@@ -1,0 +1,238 @@
+[
+  {
+    "id": "LR13-1",
+    "title": "Ordering machines",
+    "concepts": [
+      {
+        "id": "LR13-1-1",
+        "title": "Ascending number placement",
+        "clue": "Ascending number placement",
+        "explanation": "An input-output machine transforms a list in steps. Here each step places the smallest remaining number next in the sorted prefix, preserving the order of other elements.",
+        "method": "Track the fixed prefix and unsorted suffix; move the minimum of the suffix into the next slot.",
+        "shortcut": "Stop once the specified step is reached.",
+        "trap": "Do not sort the whole list in one step.",
+        "seconds": 35,
+        "example": "Input 8 3 6 1. Move smallest remaining to next front slot per step. Step I?",
+        "answer": "1 8 3 6",
+        "solution": "Move 1 to front; others stay ordered.",
+        "variant": {
+          "question": "Input 7 4 9 2. Same rule. Step II?",
+          "answer": "2 4 7 9",
+          "solution": "Step I 2 7 4 9; move 4 next."
+        },
+        "advanced": {
+          "question": "Input 6 2 8 4. Same rule. Step II?",
+          "answer": "2 4 6 8",
+          "solution": "Move 2, then 4."
+        },
+        "check": {
+          "question": "Input 9 5 2 7. Same rule. Step I?",
+          "answer": "2 9 5 7",
+          "feedback": "Move smallest 2 to front."
+        }
+      },
+      {
+        "id": "LR13-1-2",
+        "title": "Descending number placement",
+        "clue": "Descending number placement",
+        "explanation": "A machine may place the largest remaining number in each next prefix position. The rest preserve their relative order.",
+        "method": "Find the maximum of the unfixed suffix; insert it at the next prefix slot.",
+        "shortcut": "Track fixed prefix separately.",
+        "trap": "Do not reverse the suffix.",
+        "seconds": 35,
+        "example": "Input 4 9 2 7. Move largest remaining to next front slot. Step I?",
+        "answer": "9 4 2 7",
+        "solution": "Move 9 first.",
+        "variant": {
+          "question": "Input 6 3 8 5. Same rule. Step II?",
+          "answer": "8 6 3 5",
+          "solution": "First 8, then 6 already next."
+        },
+        "advanced": {
+          "question": "Input 1 7 4 9. Same rule. Step II?",
+          "answer": "9 7 1 4",
+          "solution": "First 9, then 7."
+        },
+        "check": {
+          "question": "Input 3 8 6 2. Same rule. Step I?",
+          "answer": "8 3 6 2",
+          "feedback": "Move 8 to front."
+        }
+      },
+      {
+        "id": "LR13-1-3",
+        "title": "Alphabetical word placement",
+        "clue": "Alphabetical word placement",
+        "explanation": "A word machine can place the lexicographically earliest remaining word in each next position. Compare words letter by letter.",
+        "method": "Select the alphabetically first unfixed word and move it to the prefix.",
+        "shortcut": "If one word is a prefix of another, the shorter comes first.",
+        "trap": "Do not sort by word length unless stated.",
+        "seconds": 35,
+        "example": "Input sun ant dog bat. Move earliest word to front. Step I?",
+        "answer": "ant sun dog bat",
+        "solution": "Ant is first alphabetically.",
+        "variant": {
+          "question": "Input pear apple plum grape. Same rule. Step II?",
+          "answer": "apple grape pear plum",
+          "solution": "Apple then grape."
+        },
+        "advanced": {
+          "question": "Input cat car cart dog. Same rule. Step I?",
+          "answer": "car cat cart dog",
+          "solution": "Car precedes cart and cat."
+        },
+        "check": {
+          "question": "Input zebra mango apple kiwi. Same rule. Step I?",
+          "answer": "apple zebra mango kiwi",
+          "feedback": "Apple is earliest."
+        }
+      },
+      {
+        "id": "LR13-1-4",
+        "title": "Alternating word and number placement",
+        "clue": "Alternating word and number placement",
+        "explanation": "A mixed machine may alternately place a word and number. The category schedule and each sorting rule must both be inferred.",
+        "method": "Track fixed positions; on word step pick earliest word, on number step pick smallest number.",
+        "shortcut": "Separate candidates by category rather than comparing numbers with words.",
+        "trap": "Do not place two words consecutively if the machine alternates.",
+        "seconds": 35,
+        "example": "Input 8 dog 2 ant. Odd step earliest word, even step smallest number, to prefix. Step II?",
+        "answer": "ant 2 8 dog",
+        "solution": "Move ant then 2.",
+        "variant": {
+          "question": "Input cat 7 bat 3. Same rule. Step I?",
+          "answer": "bat cat 7 3",
+          "solution": "Earliest word bat."
+        },
+        "advanced": {
+          "question": "Input 6 pear 4 apple. Same rule. Step II?",
+          "answer": "apple 4 6 pear",
+          "solution": "Apple then 4."
+        },
+        "check": {
+          "question": "Input zebra 9 ant 5. Same rule. Step I?",
+          "answer": "ant zebra 9 5",
+          "feedback": "Move ant."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR13-2",
+    "title": "Transformations and inference",
+    "concepts": [
+      {
+        "id": "LR13-2-1",
+        "title": "Digit transformation machines",
+        "clue": "Digit transformation machines",
+        "explanation": "A step can transform numbers rather than move them. For example, applying digit sum independently replaces each token by one result.",
+        "method": "Identify whether the multiset changes; calculate each token's transformation independently.",
+        "shortcut": "Compare old and new values at matching positions.",
+        "trap": "Do not assume every machine is a sorting machine.",
+        "seconds": 35,
+        "example": "Input 23 51 76. Replace each number by digit sum. Output?",
+        "answer": "5 6 13",
+        "solution": "2+3,5+1,7+6.",
+        "variant": {
+          "question": "Input 48 92 105. Same rule. Output?",
+          "answer": "12 11 6",
+          "solution": "Digit sums 12,11,6."
+        },
+        "advanced": {
+          "question": "Input 19 29 39. Apply digit sum twice. Output?",
+          "answer": "1 2 3",
+          "solution": "First 10,11,12 then 1,2,3."
+        },
+        "check": {
+          "question": "Input 34 72 80. Digit sum output?",
+          "answer": "7 9 8",
+          "feedback": "3+4,7+2,8+0."
+        }
+      },
+      {
+        "id": "LR13-2-2",
+        "title": "Position-based transformation",
+        "clue": "Position-based transformation",
+        "explanation": "Some machines operate on alternating positions. A position is counted from the current list at the start of a step, not by value parity.",
+        "method": "Write indices; apply the operation to the stated slots only.",
+        "shortcut": "Keep unchanged tokens in their original positions.",
+        "trap": "Odd index is not odd number.",
+        "seconds": 35,
+        "example": "Input 4 7 2 9. Add 2 to odd positions. Output?",
+        "answer": "6 7 4 9",
+        "solution": "Change indices 1,3.",
+        "variant": {
+          "question": "Input 1 8 5 6. Double even positions. Output?",
+          "answer": "1 16 5 12",
+          "solution": "Change indices 2,4."
+        },
+        "advanced": {
+          "question": "Input 3 6 8 1. Add 1 to odd, subtract 1 from even positions. Output?",
+          "answer": "4 5 9 0",
+          "solution": "Apply independently."
+        },
+        "check": {
+          "question": "Input 9 4 3 7. Double odd positions. Output?",
+          "answer": "18 4 6 7",
+          "feedback": "Positions 1 and 3."
+        }
+      },
+      {
+        "id": "LR13-2-3",
+        "title": "Identifying step rules",
+        "clue": "Identifying step rules",
+        "explanation": "Compare input and successive outputs. A movement preserves tokens; arithmetic changes values. More than one rule can fit a single example.",
+        "method": "Compare multisets, then trace which token moved or changed. Verify against all shown steps.",
+        "shortcut": "Prefer a rule explaining every transition.",
+        "trap": "Do not assume a unique rule from one short example.",
+        "seconds": 35,
+        "example": "Input 8 2 5; I 2 8 5; II 2 5 8. Which sorting direction fits?",
+        "answer": "Ascending",
+        "solution": "Smallest remaining moves to prefix.",
+        "variant": {
+          "question": "Input 4 9 6; I 9 4 6; II 9 6 4. Direction?",
+          "answer": "Descending",
+          "solution": "Largest remaining moves to prefix."
+        },
+        "advanced": {
+          "question": "Input 12 34; I 3 7. Is it a pure rearrangement?",
+          "answer": "No",
+          "solution": "Tokens changed by digit sum."
+        },
+        "check": {
+          "question": "Input 7 3 5; I 3 7 5; II 3 5 7. Final order?",
+          "answer": "Ascending",
+          "feedback": "2 transitions establish ascending placement."
+        }
+      },
+      {
+        "id": "LR13-2-4",
+        "title": "Step counts and position questions",
+        "clue": "Step counts and position questions",
+        "explanation": "The number of scheduled placement steps differs from the number of visible changes. A token already in its correct prefix position may create an unchanged step.",
+        "method": "Follow the question's convention: count every scheduled step or only actual changes.",
+        "shortcut": "Once all positions are fixed, no additional placement is necessary.",
+        "trap": "Do not count a silent step as a visible move.",
+        "seconds": 35,
+        "example": "Input 3 1 2. One scheduled minimum placement per slot. After two steps?",
+        "answer": "1 2 3",
+        "solution": "First 1, then 2.",
+        "variant": {
+          "question": "Input 1 2 3. Ascending placement. How many moves actually change the list?",
+          "answer": "0",
+          "solution": "Already sorted."
+        },
+        "advanced": {
+          "question": "Input 4 1 3 2. Scheduled ascending placement. Which is position 2 after Step II?",
+          "answer": "2",
+          "solution": "Prefix 1,2."
+        },
+        "check": {
+          "question": "Input 6 4 2. Ascending placement. After Step I, position 3?",
+          "answer": "4",
+          "feedback": "List 2 6 4."
+        }
+      }
+    ]
+  }
+]
