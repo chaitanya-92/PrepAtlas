@@ -1,0 +1,756 @@
+[
+  {
+    "id": "3A",
+    "title": "Mixed pattern foundations",
+    "concepts": [
+      {
+        "id": "3A-1",
+        "title": "Letter-number combinations",
+        "clue": "Letters and numbers advance together",
+        "explanation": "Treat every group as two columns: a letter position and a numerical value. Each may follow a simple progression, even when the combined terms look complicated.",
+        "method": "Separate letters and numbers, find each rule, then join the results.",
+        "example": "A2, C5, E8, G11, ?",
+        "answer": "I14",
+        "solution": "Letters advance 2; numbers increase 3.",
+        "variant": {
+          "question": "B3, D6, F12, H24, ?",
+          "answer": "J48",
+          "solution": "Letters +2; numbers double."
+        },
+        "check": {
+          "question": "C4, F8, I12, L16, ?",
+          "answer": "O20",
+          "feedback": "Letters +3; numbers +4."
+        },
+        "trap": "Do not use numerical differences on entire strings.",
+        "shortcut": "Separate letters and numbers, find each rule, then join the results. Do not use numerical differences on entire strings.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-2",
+        "title": "Letter-number-symbol combinations",
+        "clue": "Three independent components",
+        "explanation": "A symbol can alternate or repeat while letters and numbers follow separate rules. Preserve the original arrangement of components in the answer.",
+        "method": "Make three columns and extend each independently.",
+        "example": "A1#, C3@, E5#, G7@, ?",
+        "answer": "I9#",
+        "solution": "Letters +2, numbers +2, symbols alternate # and @.",
+        "variant": {
+          "question": "B2%, D4&, F8%, H16&, ?",
+          "answer": "J32%",
+          "solution": "Letters +2, numbers double, symbols alternate."
+        },
+        "check": {
+          "question": "A2*, B4+, C6*, D8+, ?",
+          "answer": "E10*",
+          "feedback": "Letters +1; numbers +2; symbols alternate."
+        },
+        "trap": "Count symbol phase separately; preserve punctuation.",
+        "shortcut": "Make three columns and extend each independently. Count symbol phase separately; preserve punctuation.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-3",
+        "title": "Independent letter and number progression",
+        "clue": "Unrelated component rules",
+        "explanation": "The letter and number can follow entirely unrelated rules. A forward letter progression may be paired with declining numbers or alternating signs.",
+        "method": "Convert the letters to positions; write the two sequences separately.",
+        "example": "B40, E35, H30, K25, ?",
+        "answer": "N20",
+        "solution": "Letters +3, numbers −5.",
+        "variant": {
+          "question": "Z2, W6, T18, Q54, ?",
+          "answer": "N162",
+          "solution": "Letters −3, numbers ×3."
+        },
+        "check": {
+          "question": "D100, F90, H80, J70, ?",
+          "answer": "L60",
+          "feedback": "Letters +2, numbers −10."
+        },
+        "trap": "Do not assume a letter's position equals its paired number.",
+        "shortcut": "Convert the letters to positions; write the two sequences separately. Do not assume a letter's position equals its paired number.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-4",
+        "title": "Dependent letter and number progression",
+        "clue": "Number derived from the letter",
+        "explanation": "In a dependent series, the number is calculated from the corresponding letter position, not from the preceding number. Test a consistent mapping such as doubling or squaring the position.",
+        "method": "Find position p and compare the paired value with p, 2p, p² or p±k.",
+        "example": "B4, D8, F12, H16, ?",
+        "answer": "J20",
+        "solution": "Numbers equal twice the letter positions; letters advance by 2.",
+        "variant": {
+          "question": "A2, C10, E26, G50, ?",
+          "answer": "I82",
+          "solution": "Number equals p²+1; I=9 so 82."
+        },
+        "check": {
+          "question": "C9, E25, G49, I81, ?",
+          "answer": "K121",
+          "feedback": "Number equals p²."
+        },
+        "trap": "Verify dependency for all pairs; similar-looking independent progressions may also fit.",
+        "shortcut": "Find position p and compare the paired value with p, 2p, p² or p±k. Verify dependency for all pairs; similar-looking independent progressions may also fit.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-5",
+        "title": "Alphabet positions converted into numbers",
+        "clue": "One-based positional mapping",
+        "explanation": "A=1 through Z=26 provides a shared numeric representation. This allows mixed sequences to alternate a letter with its position or a transformation of that position.",
+        "method": "Translate each letter to its forward position before comparing.",
+        "example": "C, 3, F, 6, I, 9, L, ?",
+        "answer": "12",
+        "solution": "Every letter is followed by its position; L=12.",
+        "variant": {
+          "question": "B, 4, D, 8, F, 12, H, ?",
+          "answer": "16",
+          "solution": "Each letter is followed by twice its position."
+        },
+        "check": {
+          "question": "E, 5, J, 10, O, 15, T, ?",
+          "answer": "20",
+          "feedback": "T is position 20."
+        },
+        "trap": "A has position 1, not 0.",
+        "shortcut": "Translate each letter to its forward position before comparing. A has position 1, not 0.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-6",
+        "title": "Numbers converted into letters",
+        "clue": "Map numeric positions back to A–Z",
+        "explanation": "A number may be followed by the letter at that position or at a transformed position. Ensure the resulting position is in range unless cyclic wrapping is specified.",
+        "method": "Apply the numeric rule, then map the final position to its letter.",
+        "example": "2, B, 5, E, 8, H, 11, ?",
+        "answer": "K",
+        "solution": "11 maps to K.",
+        "variant": {
+          "question": "1, C, 3, E, 5, G, 7, ?",
+          "answer": "I",
+          "solution": "Letter position equals number+2."
+        },
+        "check": {
+          "question": "4, D, 8, H, 12, L, 16, ?",
+          "answer": "P",
+          "feedback": "16 maps to P."
+        },
+        "trap": "Do not wrap positions above 26 unless the rule permits it.",
+        "shortcut": "Apply the numeric rule, then map the final position to its letter. Do not wrap positions above 26 unless the rule permits it.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-7",
+        "title": "Square and cube based alphanumeric series",
+        "clue": "Special powers in paired values",
+        "explanation": "Numbers may represent squares or cubes of letter positions or a separate consecutive base. Recognise small powers before attempting complicated differences.",
+        "method": "Compare numbers with p² and p³, then verify the letter progression.",
+        "example": "A1, B8, C27, D64, ?",
+        "answer": "E125",
+        "solution": "Number is cube of letter position; 5³=125.",
+        "variant": {
+          "question": "B4, D16, F36, H64, ?",
+          "answer": "J100",
+          "solution": "Number is square of letter position; 10²=100."
+        },
+        "check": {
+          "question": "A1, C9, E25, G49, ?",
+          "answer": "I81",
+          "feedback": "9²=81."
+        },
+        "trap": "Distinguish powers of letter positions from unrelated power sequences.",
+        "shortcut": "Compare numbers with p² and p³, then verify the letter progression. Distinguish powers of letter positions from unrelated power sequences.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-8",
+        "title": "Opposite alphabet-number combinations",
+        "clue": "Forward and reverse positions",
+        "explanation": "Reverse position is 27 minus forward position. In mixed series, the number may represent this reverse index while letters progress forward.",
+        "method": "Check if letter position plus paired number equals 27.",
+        "example": "A26, C24, E22, G20, ?",
+        "answer": "I18",
+        "solution": "I=9; reverse position 18.",
+        "variant": {
+          "question": "Z1, W4, T7, Q10, ?",
+          "answer": "N13",
+          "solution": "N=14; reverse position 13."
+        },
+        "check": {
+          "question": "B25, D23, F21, H19, ?",
+          "answer": "J17",
+          "feedback": "27−10=17."
+        },
+        "trap": "Use 27 rather than 26.",
+        "shortcut": "Check if letter position plus paired number equals 27. Use 27 rather than 26.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-9",
+        "title": "Alternating alphanumeric groups",
+        "clue": "Different formats at odd and even positions",
+        "explanation": "Alternating groups may put letters first at odd positions and numbers first at even positions. The underlying letter and number patterns may remain constant.",
+        "method": "Separate values from formatting, identify the next group order.",
+        "example": "A1, 2B, C3, 4D, E5, ?",
+        "answer": "6F",
+        "solution": "Letters and numbers advance one; even terms put number first.",
+        "variant": {
+          "question": "B2, 4D, F6, 8H, ?",
+          "answer": "J10",
+          "solution": "Both values advance two; odd terms start with a letter."
+        },
+        "check": {
+          "question": "C3, 4D, E5, 6F, ?",
+          "answer": "G7",
+          "feedback": "Next group starts with the letter."
+        },
+        "trap": "Preserve the required order of components.",
+        "shortcut": "Separate values from formatting, identify the next group order. Preserve the required order of components.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-10",
+        "title": "Missing alphanumeric groups",
+        "clue": "Internal missing group",
+        "explanation": "A blank removes one entire mixed term. Infer each component rule from intact neighbouring groups and confirm both incoming and outgoing transitions.",
+        "method": "Reconstruct the letter column and the number column separately.",
+        "example": "A3, C6, ?, G12, I15",
+        "answer": "E9",
+        "solution": "Letters +2; numbers +3; E9 fits both sides.",
+        "variant": {
+          "question": "B2, D4, ?, H16, J32",
+          "answer": "F8",
+          "solution": "Letters +2; numbers double."
+        },
+        "check": {
+          "question": "C5, F10, ?, L20, O25",
+          "answer": "I15",
+          "feedback": "Letters +3; numbers +5."
+        },
+        "trap": "Do not treat groups separated by a blank as consecutive.",
+        "shortcut": "Reconstruct the letter column and the number column separately. Do not treat groups separated by a blank as consecutive.",
+        "seconds": 15
+      },
+      {
+        "id": "3A-11",
+        "title": "Wrong alphanumeric groups",
+        "clue": "One inconsistent component",
+        "explanation": "A group may contain a wrong letter, wrong number or both. Establish each column rule using unaffected terms, then compare against the expected groups.",
+        "method": "Write expected groups and identify the inconsistent one.",
+        "example": "Find the wrong group: A2, C4, E7, G8, I10",
+        "answer": "E7",
+        "solution": "Expected E6 under +2 in both columns.",
+        "variant": {
+          "question": "Find the wrong group: B3, D6, G12, H24, J48",
+          "answer": "G12",
+          "solution": "Expected F12, letters +2 and numbers double."
+        },
+        "check": {
+          "question": "Find the wrong group: A1, B4, C9, D15, E25",
+          "answer": "D15",
+          "feedback": "D should pair with 16."
+        },
+        "trap": "Return the erroneous group unless asked for its replacement.",
+        "shortcut": "Write expected groups and identify the inconsistent one. Return the erroneous group unless asked for its replacement.",
+        "seconds": 15
+      }
+    ]
+  },
+  {
+    "id": "3B",
+    "title": "Position and counting questions",
+    "concepts": [
+      {
+        "id": "3B-1",
+        "title": "Position from the left",
+        "clue": "Count tokens from the left edge",
+        "explanation": "A mixed arrangement is an ordered list of individual tokens. The first token has position 1. Letters, numbers and symbols count equally unless the question says otherwise.",
+        "method": "Mark one-based indices from left to right.",
+        "example": "A 7 # D 2 K @ 9 M — which is fifth from the left?",
+        "answer": "2",
+        "solution": "A1, 7 at 2, #3, D4, 2 at 5.",
+        "variant": {
+          "question": "P 4 * Q 8 R # 3 — sixth from the left?",
+          "answer": "R",
+          "solution": "R occupies position 6."
+        },
+        "check": {
+          "question": "B 5 @ C 9 — fourth from the left?",
+          "answer": "C",
+          "feedback": "C is fourth."
+        },
+        "trap": "Do not skip symbols when counting all elements.",
+        "shortcut": "Mark one-based indices from left to right. Do not skip symbols when counting all elements.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-2",
+        "title": "Position from the right",
+        "clue": "Count from the opposite end",
+        "explanation": "For n elements, the kth from the right is position n−k+1 from the left. This converts either direction to a common index.",
+        "method": "Count the total and convert right positions to left positions.",
+        "example": "A 7 # D 2 K @ 9 M — fourth from the right?",
+        "answer": "K",
+        "solution": "9−4+1=6; K is sixth from left.",
+        "variant": {
+          "question": "P 4 * Q 8 R # 3 — third from right?",
+          "answer": "R",
+          "solution": "8−3+1=6."
+        },
+        "check": {
+          "question": "B 5 @ C 9 — second from right?",
+          "answer": "C",
+          "feedback": "5−2+1=4."
+        },
+        "trap": "Use n−k+1, not n−k.",
+        "shortcut": "Count the total and convert right positions to left positions. Use n−k+1, not n−k.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-3",
+        "title": "Position relative to another element",
+        "clue": "Nested left and right movements",
+        "explanation": "First locate the reference element or position, then move the stated number of spaces in the requested direction. Positions and movement are different quantities.",
+        "method": "Convert the reference to a left index, then add for right or subtract for left.",
+        "example": "A 7 # D 2 K @ 9 M — second right of fourth from left?",
+        "answer": "K",
+        "solution": "Fourth is D; 4+2=6, K.",
+        "variant": {
+          "question": "P 4 * Q 8 R # 3 — second left of third from right?",
+          "answer": "Q",
+          "solution": "Third from right is position 6; 6−2=4."
+        },
+        "check": {
+          "question": "B 5 @ C 9 K — first right of third from left?",
+          "answer": "C",
+          "feedback": "Position 3+1=4."
+        },
+        "trap": "A movement of one reaches the immediate neighbour, not the starting element.",
+        "shortcut": "Convert the reference to a left index, then add for right or subtract for left. A movement of one reaches the immediate neighbour, not the starting element.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-4",
+        "title": "Number of elements between two positions",
+        "clue": "Exclude both endpoints",
+        "explanation": "The number of elements strictly between positions i and j equals their absolute difference minus one, provided the positions are distinct.",
+        "method": "Convert both positions to the same direction, subtract and exclude endpoints.",
+        "example": "A 7 # D 2 K @ 9 M — how many elements between 7 and @?",
+        "answer": "4",
+        "solution": "Positions 2 and 7; 7−2−1=4.",
+        "variant": {
+          "question": "P 4 * Q 8 R # 3 — how many between second from left and second from right?",
+          "answer": "4",
+          "solution": "Positions 2 and 7; four between."
+        },
+        "check": {
+          "question": "B 5 @ C 9 K — how many between B and K?",
+          "answer": "4",
+          "feedback": "6−1−1=4."
+        },
+        "trap": "Never count the endpoints themselves.",
+        "shortcut": "Convert both positions to the same direction, subtract and exclude endpoints. Never count the endpoints themselves.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-5",
+        "title": "Middle-element identification",
+        "clue": "Odd or even total length",
+        "explanation": "An odd-length sequence has one middle position (n+1)/2. An even-length sequence has two central positions n/2 and n/2+1.",
+        "method": "Count tokens, check parity, then find central position or pair.",
+        "example": "A 7 # D 2 K @ 9 M — middle element?",
+        "answer": "2",
+        "solution": "Nine elements; position 5.",
+        "variant": {
+          "question": "P 4 * Q 8 R # 3 — central pair in left-to-right order?",
+          "answer": "Q, 8",
+          "solution": "Eight elements; positions 4 and 5."
+        },
+        "check": {
+          "question": "B 5 @ C 9 — middle element?",
+          "answer": "@",
+          "feedback": "Five elements; position 3."
+        },
+        "trap": "Even-length sequences do not have one unique middle element.",
+        "shortcut": "Count tokens, check parity, then find central position or pair. Even-length sequences do not have one unique middle element.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-6",
+        "title": "Immediate preceding elements",
+        "clue": "Neighbour directly to the left",
+        "explanation": "An element immediately preceding another is exactly one position to its left. Banking-style questions may ask how many letters are preceded by numbers.",
+        "method": "Scan each target token and inspect its left neighbour only.",
+        "example": "A 7 # D 2 K @ 9 M — what immediately precedes K?",
+        "answer": "2",
+        "solution": "K is position 6; 2 is position 5.",
+        "variant": {
+          "question": "3 A # B 5 C 7 D — how many letters are immediately preceded by numbers?",
+          "answer": "3",
+          "solution": "A, C and D follow 3, 5 and 7."
+        },
+        "check": {
+          "question": "8 P @ Q 4 R — how many letters immediately follow numbers?",
+          "answer": "2",
+          "feedback": "P and R."
+        },
+        "trap": "Do not reverse the direction of preceding.",
+        "shortcut": "Scan each target token and inspect its left neighbour only. Do not reverse the direction of preceding.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-7",
+        "title": "Immediate succeeding elements",
+        "clue": "Neighbour directly to the right",
+        "explanation": "An element immediately succeeding another occupies the next position. Scan the target elements, not every possible pair of matching types.",
+        "method": "Locate each target and inspect the next token.",
+        "example": "A 7 # D 2 K @ 9 M — what immediately succeeds D?",
+        "answer": "2",
+        "solution": "D is position 4; 2 is position 5.",
+        "variant": {
+          "question": "A 2 B # C 5 D @ — how many letters are immediately followed by numbers?",
+          "answer": "2",
+          "solution": "A and C."
+        },
+        "check": {
+          "question": "P # Q 4 R 8 S — how many letters are followed immediately by numbers?",
+          "answer": "2",
+          "feedback": "Q and R."
+        },
+        "trap": "The final element cannot have a succeeding element.",
+        "shortcut": "Locate each target and inspect the next token. The final element cannot have a succeeding element.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-8",
+        "title": "Combined preceding and succeeding conditions",
+        "clue": "Check both neighbours simultaneously",
+        "explanation": "A target may need a specific type on its left and another on its right. Both conditions must hold for the same occurrence.",
+        "method": "Look at each target as the centre of a three-token window.",
+        "example": "2 A # 4 B @ C 7 D * — how many letters are preceded by a number and followed by a symbol?",
+        "answer": "3",
+        "solution": "A, B and D satisfy both conditions.",
+        "variant": {
+          "question": "# 2 A 5 B 7 @ 8 C 4 — how many letters are preceded and followed by numbers?",
+          "answer": "3",
+          "solution": "A between 2/5, B between 5/7, C between 8/4."
+        },
+        "check": {
+          "question": "3 P # Q 4 R @ S — how many letters are preceded by a number and followed by a symbol?",
+          "answer": "2",
+          "feedback": "P and R."
+        },
+        "trap": "Do not count a letter if only one condition holds.",
+        "shortcut": "Look at each target as the centre of a three-token window. Do not count a letter if only one condition holds.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-9",
+        "title": "Counting letters, numbers and symbols",
+        "clue": "Filter by token type",
+        "explanation": "A sequence may contain many types of tokens. Count occurrences matching the specified category, including repetitions. A multi-digit number is one token when separated by spaces.",
+        "method": "Scan once, tally only the requested type.",
+        "example": "A 7 # D 2 K @ 9 M — how many symbols?",
+        "answer": "2",
+        "solution": "# and @.",
+        "variant": {
+          "question": "P 12 * Q 8 R # 3 — how many number tokens?",
+          "answer": "3",
+          "solution": "12, 8 and 3."
+        },
+        "check": {
+          "question": "B 5 @ C 9 K — how many letters?",
+          "answer": "3",
+          "feedback": "B,C,K."
+        },
+        "trap": "Do not count digits inside a number unless asked.",
+        "shortcut": "Scan once, tally only the requested type. Do not count digits inside a number unless asked.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-10",
+        "title": "Vowel and consonant conditions",
+        "clue": "Filter letters by vowel status",
+        "explanation": "Standard English exam conventions use A,E,I,O,U as vowels. The remaining letters are consonants unless another convention is stated.",
+        "method": "Mark vowels first and check the required adjacent conditions.",
+        "example": "A 7 E # K I @ O 9 U — how many vowels are immediately followed by a number?",
+        "answer": "2",
+        "solution": "A→7 and O→9.",
+        "variant": {
+          "question": "3 E # B 4 I @ T 8 A — how many vowels immediately follow numbers?",
+          "answer": "3",
+          "solution": "E, I and A."
+        },
+        "check": {
+          "question": "A # B E 7 I C — how many vowels occur?",
+          "answer": "3",
+          "feedback": "A,E,I."
+        },
+        "trap": "Do not count numeric or symbol tokens as consonants.",
+        "shortcut": "Mark vowels first and check the required adjacent conditions. Do not count numeric or symbol tokens as consonants.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-11",
+        "title": "Odd and even number conditions",
+        "clue": "Filter integers by parity",
+        "explanation": "Even integers are divisible by two; odd integers are not. Zero is even. For multi-digit integers, parity depends on the last digit.",
+        "method": "Inspect each integer token and apply the requested neighbour filter.",
+        "example": "A 12 # B 7 C 0 D 9 — how many even numbers?",
+        "answer": "2",
+        "solution": "12 and 0.",
+        "variant": {
+          "question": "3 P 8 Q 11 R 4 S — how many odd numbers are followed by a letter?",
+          "answer": "2",
+          "solution": "3 and 11."
+        },
+        "check": {
+          "question": "A 2 B 5 C 8 D — how many even numbers immediately follow letters?",
+          "answer": "2",
+          "feedback": "2 and 8."
+        },
+        "trap": "Parity applies to whole integers; zero is not odd.",
+        "shortcut": "Inspect each integer token and apply the requested neighbour filter. Parity applies to whole integers; zero is not odd.",
+        "seconds": 20
+      },
+      {
+        "id": "3B-12",
+        "title": "Prime-number conditions",
+        "clue": "Filter by primality",
+        "explanation": "A prime is a positive integer greater than 1 with exactly two positive divisors. Small prime tokens include 2,3,5,7,11,13,17 and 19.",
+        "method": "Identify prime tokens before checking any adjacency requirement.",
+        "example": "A 1 B 2 # 9 C 11 D 15 — how many primes?",
+        "answer": "2",
+        "solution": "2 and 11.",
+        "variant": {
+          "question": "3 P 4 Q 5 R 7 # — how many prime numbers are followed by a letter?",
+          "answer": "2",
+          "solution": "3→P and 5→R."
+        },
+        "check": {
+          "question": "A 2 B 4 C 7 D — how many prime numbers?",
+          "answer": "2",
+          "feedback": "2 and 7."
+        },
+        "trap": "1 is not prime; odd numbers can be composite.",
+        "shortcut": "Identify prime tokens before checking any adjacency requirement. 1 is not prime; odd numbers can be composite.",
+        "seconds": 20
+      }
+    ]
+  },
+  {
+    "id": "3C",
+    "title": "Transformations and exam-style arrangements",
+    "concepts": [
+      {
+        "id": "3C-1",
+        "title": "Removing selected elements",
+        "clue": "Delete before reindexing",
+        "explanation": "Removal changes the arrangement length and shifts later positions. Count positions only after applying the deletion condition to the full original sequence.",
+        "method": "Filter the specified tokens, rewrite the surviving list, then count.",
+        "example": "A 7 # D 2 K @ 9 M — remove all symbols; fourth from left?",
+        "answer": "2",
+        "solution": "Remaining A 7 D 2 K 9 M; fourth is 2.",
+        "variant": {
+          "question": "P 4 * Q 8 R # 3 — remove numbers; third from right?",
+          "answer": "Q",
+          "solution": "Remaining P * Q R #; third from right is Q."
+        },
+        "check": {
+          "question": "B 5 @ C 9 K — remove letters; second from left?",
+          "answer": "@",
+          "feedback": "Remaining 5 @ 9."
+        },
+        "trap": "Do not count original positions after deletion.",
+        "shortcut": "Filter the specified tokens, rewrite the surviving list, then count. Do not count original positions after deletion.",
+        "seconds": 30
+      },
+      {
+        "id": "3C-2",
+        "title": "Replacing selected elements",
+        "clue": "Change values without changing positions",
+        "explanation": "A replacement changes a token but usually preserves the number of tokens. Apply each specified mapping simultaneously unless the instructions require sequential operations.",
+        "method": "Write the mapping and apply it to original tokens only.",
+        "example": "A 3 B 4 C — replace every number with its double; fourth element?",
+        "answer": "8",
+        "solution": "A 6 B 8 C.",
+        "variant": {
+          "question": "D 2 F 5 H — replace letters with their forward positions; third element?",
+          "answer": "6",
+          "solution": "4 2 6 5 8."
+        },
+        "check": {
+          "question": "A 2 B 4 — replace all numbers with their successors; last element?",
+          "answer": "5",
+          "feedback": "2→3,4→5."
+        },
+        "trap": "Avoid repeatedly replacing the same token unless instructed.",
+        "shortcut": "Write the mapping and apply it to original tokens only. Avoid repeatedly replacing the same token unless instructed.",
+        "seconds": 30
+      },
+      {
+        "id": "3C-3",
+        "title": "Interchanging elements",
+        "clue": "Swap specified positions",
+        "explanation": "An interchange exchanges two tokens and leaves all other tokens in place. Multiple simultaneous swaps should be read from the original arrangement.",
+        "method": "Mark the original indices, then swap the stated pairs.",
+        "example": "A 7 # D 2 K — interchange second and fifth; new second element?",
+        "answer": "2",
+        "solution": "7 and 2 swap.",
+        "variant": {
+          "question": "P 4 * Q 8 R — swap first with last; fourth from right?",
+          "answer": "*",
+          "solution": "New R 4 * Q 8 P; fourth from right is position 3."
+        },
+        "check": {
+          "question": "B 5 @ C 9 — swap second and fourth; new fourth?",
+          "answer": "5",
+          "feedback": "5 moves to position 4."
+        },
+        "trap": "Swapping is not inserting or shifting intermediate elements.",
+        "shortcut": "Mark the original indices, then swap the stated pairs. Swapping is not inserting or shifting intermediate elements.",
+        "seconds": 30
+      },
+      {
+        "id": "3C-4",
+        "title": "Reversing the complete sequence",
+        "clue": "Reverse token order",
+        "explanation": "Reversal flips the order of all tokens, so original left position i becomes n−i+1. It does not reverse digits inside a token unless explicitly stated.",
+        "method": "Use original right indexing as the new left indexing.",
+        "example": "A 7 # D 2 K — reverse; second from left?",
+        "answer": "2",
+        "solution": "New K 2 D # 7 A.",
+        "variant": {
+          "question": "P 12 * Q 8 R — reverse; fourth from left?",
+          "answer": "*",
+          "solution": "New R 8 Q * 12 P."
+        },
+        "check": {
+          "question": "B 5 @ C 9 — reverse; third from right?",
+          "answer": "@",
+          "feedback": "Middle token remains at position 3."
+        },
+        "trap": "Keep multi-digit numbers intact.",
+        "shortcut": "Use original right indexing as the new left indexing. Keep multi-digit numbers intact.",
+        "seconds": 30
+      },
+      {
+        "id": "3C-5",
+        "title": "Rearranging elements in ascending or descending order",
+        "clue": "Sort only the specified category",
+        "explanation": "Sorting may involve only numbers or only letters while other positions remain fixed. Carefully distinguish sorting all elements from sorting a subset within its existing slots.",
+        "method": "Extract specified tokens, sort, and refill their original slots.",
+        "example": "D 8 # B 3 A — sort letters alphabetically, keep other positions fixed; fourth element?",
+        "answer": "B",
+        "solution": "Sorted letters A,B,D occupy positions 1,4,6.",
+        "variant": {
+          "question": "P 9 * Q 2 R 5 — sort numbers ascending within numeric slots; second element?",
+          "answer": "2",
+          "solution": "Numbers 2,5,9 refill positions 2,5,7."
+        },
+        "check": {
+          "question": "C 8 A 2 B — sort letters descending in their slots; last letter?",
+          "answer": "A",
+          "feedback": "Letters C,B,A."
+        },
+        "trap": "Never move fixed-category tokens unless explicitly required.",
+        "shortcut": "Extract specified tokens, sort, and refill their original slots. Never move fixed-category tokens unless explicitly required.",
+        "seconds": 30
+      },
+      {
+        "id": "3C-6",
+        "title": "Pair formation within the sequence",
+        "clue": "Compare index gaps with alphabet gaps",
+        "explanation": "A qualifying letter pair has the same number of intervening letters in the given word as in the alphabet. Equivalently, position distance equals alphabet-position distance. Count both directions if requested.",
+        "method": "For each pair, compare absolute position difference with absolute alphabet difference.",
+        "example": "In B D C, how many letter pairs match alphabet distance in either direction?",
+        "answer": "1",
+        "solution": "D and C are adjacent and differ by one; B–D and B–C do not match their index distances.",
+        "variant": {
+          "question": "In A C B, how many pairs match in either direction?",
+          "answer": "1",
+          "solution": "C and B are adjacent and differ by one."
+        },
+        "check": {
+          "question": "In A B D, how many pairs match in either direction?",
+          "answer": "1",
+          "feedback": "A and B are adjacent and differ by one."
+        },
+        "trap": "Count unordered pairs once; use the stated direction convention.",
+        "shortcut": "For each pair, compare absolute position difference with absolute alphabet difference. Count unordered pairs once; use the stated direction convention.",
+        "seconds": 30
+      },
+      {
+        "id": "3C-7",
+        "title": "Digit manipulation in three-digit arrangements",
+        "clue": "Transform each number separately",
+        "explanation": "Banking-style questions may rearrange, reverse or modify digits inside several three-digit numbers before comparing the results. Keep each number independent.",
+        "method": "Transform all numbers using the same rule, then perform the requested ranking.",
+        "example": "231, 475, 162, 384 — arrange digits of each ascending; which original gives the greatest result?",
+        "answer": "475",
+        "solution": "Results 123,457,126,348; greatest 457.",
+        "variant": {
+          "question": "321, 562, 417, 835 — reverse each; which original gives the smallest result?",
+          "answer": "321",
+          "solution": "Results 123,265,714,538; smallest 123."
+        },
+        "check": {
+          "question": "315, 642, 281 — arrange digits ascending; which original gives the smallest result?",
+          "answer": "281",
+          "feedback": "135,246,128; smallest 128."
+        },
+        "trap": "Rank transformed values, but return the original if the question asks for it.",
+        "shortcut": "Transform all numbers using the same rule, then perform the requested ranking. Rank transformed values, but return the original if the question asks for it.",
+        "seconds": 30
+      },
+      {
+        "id": "3C-8",
+        "title": "Multiple simultaneous transformations",
+        "clue": "Apply several conditions in order",
+        "explanation": "A question can combine filtering, replacement and reversal. Transformation order matters because an early operation can change which tokens meet a later condition.",
+        "method": "Rewrite the arrangement after each stated operation; reindex only at the end.",
+        "example": "A 3 # B 8 C — remove symbols, double numbers, reverse; third from left?",
+        "answer": "B",
+        "solution": "A 3 B 8 C → A 6 B 16 C → C 16 B 6 A.",
+        "variant": {
+          "question": "D 2 @ F 5 H — remove letters, then reverse; second from left?",
+          "answer": "@",
+          "solution": "2 @ 5 → 5 @ 2."
+        },
+        "check": {
+          "question": "A 4 # B 7 — remove symbols, then reverse; first from right?",
+          "answer": "A",
+          "feedback": "A 4 B 7 → 7 B 4 A."
+        },
+        "trap": "Do not change the operation order.",
+        "shortcut": "Rewrite the arrangement after each stated operation; reindex only at the end. Do not change the operation order.",
+        "seconds": 30
+      },
+      {
+        "id": "3C-9",
+        "title": "Advanced IBPS-style mixed sequence sets",
+        "clue": "Several independent questions share one arrangement",
+        "explanation": "Banking-style arrangements frequently reuse the same mixed sequence for multiple queries. Each question should be solved from the original arrangement unless it explicitly carries forward a transformation.",
+        "method": "Index the arrangement once; read each condition independently and use a short tally for counts.",
+        "example": "A 4 # E 7 B @ 2 I 9 K * — how many letters are immediately preceded by a number and followed by a symbol?",
+        "answer": "2",
+        "solution": "B follows 7 and precedes @; K follows 9 and precedes *. Both conditions hold for two letters.",
+        "variant": {
+          "question": "A 4 # E 7 B @ 2 I 9 K * — remove symbols; fifth from right?",
+          "answer": "B",
+          "solution": "Remaining A 4 E 7 B 2 I 9 K; fifth from right is B."
+        },
+        "check": {
+          "question": "A 4 # E 7 B @ 2 I 9 K * — second left of fourth from right?",
+          "answer": "@",
+          "feedback": "Fourth from right is I (position 9); two left is @ (position 7)."
+        },
+        "trap": "Return to the original arrangement for each independent question.",
+        "shortcut": "Index the arrangement once; read each condition independently and use a short tally for counts. Return to the original arrangement for each independent question.",
+        "seconds": 30
+      }
+    ]
+  }
+]
