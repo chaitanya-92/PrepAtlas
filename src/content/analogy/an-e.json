@@ -1,0 +1,538 @@
+[
+  {
+    "id": "AN-E",
+    "title": "Alphanumeric and Advanced Mixed Analogy",
+    "concepts": [
+      {
+        "id": "AN-E-1",
+        "title": "Letter-to-number analogy",
+        "clue": "Double the forward position",
+        "explanation": "Convert the input letter to p, then apply a numerical operation. The output need not be a letter.",
+        "method": "Write the reference mapping (double the forward position); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (double the forward position); apply it to corresponding target positions. Do not use reverse rank by default.",
+        "trap": "Do not use reverse rank by default.",
+        "seconds": 15,
+        "example": "B : 4 :: D : ? (Double the forward position)",
+        "answer": "8",
+        "solution": "1. Reference: B → 4 using double the forward position.\n2. Target: D → 8 by the same mapping.",
+        "variant": {
+          "question": "B : 4 :: G : ? (Double the forward position)",
+          "answer": "14",
+          "solution": "1. Reference: B → 4 using double the forward position.\n2. Target: G → 14 by the same mapping."
+        },
+        "advanced": {
+          "question": "B : 4 :: K : ? (Double the forward position)",
+          "answer": "22",
+          "solution": "1. Reference: B → 4 using double the forward position.\n2. Target: K → 22 by the same mapping."
+        },
+        "check": {
+          "question": "B : 4 :: P : ? (Double the forward position)",
+          "answer": "32",
+          "feedback": "1. Reference: B → 4 using double the forward position.\n2. Target: P → 32 by the same mapping.",
+          "options": [
+            "4",
+            "8",
+            "14",
+            "22",
+            "32"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Double the forward position",
+          "inputs": [
+            "B",
+            "D",
+            "G",
+            "K",
+            "P"
+          ],
+          "outputs": [
+            "4",
+            "8",
+            "14",
+            "22",
+            "32"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-2",
+        "title": "Number-to-letter analogy",
+        "clue": "Map n+2 to a letter",
+        "explanation": "A numerical input can first be adjusted before converting to a letter. Check the resulting range.",
+        "method": "Write the reference mapping (map n+2 to a letter); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (map n+2 to a letter); apply it to corresponding target positions. Do not map the unadjusted number.",
+        "trap": "Do not map the unadjusted number.",
+        "seconds": 15,
+        "example": "3 : E :: 6 : ? (Map n+2 to a letter)",
+        "answer": "H",
+        "solution": "1. Reference: 3 → E using map n+2 to a letter.\n2. Target: 6 → H by the same mapping.",
+        "variant": {
+          "question": "3 : E :: 10 : ? (Map n+2 to a letter)",
+          "answer": "L",
+          "solution": "1. Reference: 3 → E using map n+2 to a letter.\n2. Target: 10 → L by the same mapping."
+        },
+        "advanced": {
+          "question": "3 : E :: 15 : ? (Map n+2 to a letter)",
+          "answer": "Q",
+          "solution": "1. Reference: 3 → E using map n+2 to a letter.\n2. Target: 15 → Q by the same mapping."
+        },
+        "check": {
+          "question": "3 : E :: 21 : ? (Map n+2 to a letter)",
+          "answer": "W",
+          "feedback": "1. Reference: 3 → E using map n+2 to a letter.\n2. Target: 21 → W by the same mapping.",
+          "options": [
+            "H",
+            "L",
+            "Q",
+            "W",
+            "E"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Map n+2 to a letter",
+          "inputs": [
+            "3",
+            "6",
+            "10",
+            "15",
+            "21"
+          ],
+          "outputs": [
+            "E",
+            "H",
+            "L",
+            "Q",
+            "W"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-3",
+        "title": "Letter-number combination analogy",
+        "clue": "Shift letter +2 and double number",
+        "explanation": "The two components of a mixed group may follow independent transformations.",
+        "method": "Write the reference mapping (shift letter +2 and double number); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (shift letter +2 and double number); apply it to corresponding target positions. Do not use the letter shift on the number.",
+        "trap": "Do not use the letter shift on the number.",
+        "seconds": 15,
+        "example": "A3 : C6 :: C4 : ? (Shift letter +2 and double number)",
+        "answer": "E8",
+        "solution": "1. Reference: A3 → C6 using shift letter +2 and double number.\n2. Target: C4 → E8 by the same mapping.",
+        "variant": {
+          "question": "A3 : C6 :: F7 : ? (Shift letter +2 and double number)",
+          "answer": "H14",
+          "solution": "1. Reference: A3 → C6 using shift letter +2 and double number.\n2. Target: F7 → H14 by the same mapping."
+        },
+        "advanced": {
+          "question": "A3 : C6 :: J9 : ? (Shift letter +2 and double number)",
+          "answer": "L18",
+          "solution": "1. Reference: A3 → C6 using shift letter +2 and double number.\n2. Target: J9 → L18 by the same mapping."
+        },
+        "check": {
+          "question": "A3 : C6 :: N12 : ? (Shift letter +2 and double number)",
+          "answer": "P24",
+          "feedback": "1. Reference: A3 → C6 using shift letter +2 and double number.\n2. Target: N12 → P24 by the same mapping.",
+          "options": [
+            "H14",
+            "L18",
+            "P24",
+            "C6",
+            "E8"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Shift letter +2 and double number",
+          "inputs": [
+            "A3",
+            "C4",
+            "F7",
+            "J9",
+            "N12"
+          ],
+          "outputs": [
+            "C6",
+            "E8",
+            "H14",
+            "L18",
+            "P24"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-4",
+        "title": "Alphabet-position arithmetic",
+        "clue": "Sum letter positions",
+        "explanation": "Each letter contributes its forward index; add the values to get the code.",
+        "method": "Write the reference mapping (sum letter positions); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (sum letter positions); apply it to corresponding target positions. Do not multiply unless the reference demonstrates that rule.",
+        "trap": "Do not multiply unless the reference demonstrates that rule.",
+        "seconds": 15,
+        "example": "CAT : 24 :: DOG : ? (Sum letter positions)",
+        "answer": "26",
+        "solution": "1. Reference: CAT → 24 using sum letter positions.\n2. Target: DOG → 26 by the same mapping.",
+        "variant": {
+          "question": "CAT : 24 :: BAT : ? (Sum letter positions)",
+          "answer": "23",
+          "solution": "1. Reference: CAT → 24 using sum letter positions.\n2. Target: BAT → 23 by the same mapping."
+        },
+        "advanced": {
+          "question": "CAT : 24 :: MAP : ? (Sum letter positions)",
+          "answer": "30",
+          "solution": "1. Reference: CAT → 24 using sum letter positions.\n2. Target: MAP → 30 by the same mapping."
+        },
+        "check": {
+          "question": "CAT : 24 :: SUN : ? (Sum letter positions)",
+          "answer": "54",
+          "feedback": "1. Reference: CAT → 24 using sum letter positions.\n2. Target: SUN → 54 by the same mapping.",
+          "options": [
+            "30",
+            "54",
+            "24",
+            "26",
+            "23"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Sum letter positions",
+          "inputs": [
+            "CAT",
+            "DOG",
+            "BAT",
+            "MAP",
+            "SUN"
+          ],
+          "outputs": [
+            "24",
+            "26",
+            "23",
+            "30",
+            "54"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-5",
+        "title": "Letter-number-symbol analogy",
+        "clue": "Shift +1, add 2, swap # and @",
+        "explanation": "A mixed term may have three independent transformations. Preserve component order.",
+        "method": "Write the reference mapping (shift +1, add 2, swap # and @); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (shift +1, add 2, swap # and @); apply it to corresponding target positions. Do not treat punctuation as an arithmetic operator.",
+        "trap": "Do not treat punctuation as an arithmetic operator.",
+        "seconds": 15,
+        "example": "A2# : B4@ :: C4@ : ? (Shift +1, add 2, swap # and @)",
+        "answer": "D6#",
+        "solution": "1. Reference: A2# → B4@ using shift +1, add 2, swap # and @.\n2. Target: C4@ → D6# by the same mapping.",
+        "variant": {
+          "question": "A2# : B4@ :: E6# : ? (Shift +1, add 2, swap # and @)",
+          "answer": "F8@",
+          "solution": "1. Reference: A2# → B4@ using shift +1, add 2, swap # and @.\n2. Target: E6# → F8@ by the same mapping."
+        },
+        "advanced": {
+          "question": "A2# : B4@ :: G8@ : ? (Shift +1, add 2, swap # and @)",
+          "answer": "H10#",
+          "solution": "1. Reference: A2# → B4@ using shift +1, add 2, swap # and @.\n2. Target: G8@ → H10# by the same mapping."
+        },
+        "check": {
+          "question": "A2# : B4@ :: J10# : ? (Shift +1, add 2, swap # and @)",
+          "answer": "K12@",
+          "feedback": "1. Reference: A2# → B4@ using shift +1, add 2, swap # and @.\n2. Target: J10# → K12@ by the same mapping.",
+          "options": [
+            "K12@",
+            "B4@",
+            "D6#",
+            "F8@",
+            "H10#"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Shift +1, add 2, swap # and @",
+          "inputs": [
+            "A2#",
+            "C4@",
+            "E6#",
+            "G8@",
+            "J10#"
+          ],
+          "outputs": [
+            "B4@",
+            "D6#",
+            "F8@",
+            "H10#",
+            "K12@"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-6",
+        "title": "Word-length analogy",
+        "clue": "Count all letters",
+        "explanation": "A code can express length rather than letter values. Repeated letters still count.",
+        "method": "Write the reference mapping (count all letters); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (count all letters); apply it to corresponding target positions. Do not count only distinct letters.",
+        "trap": "Do not count only distinct letters.",
+        "seconds": 15,
+        "example": "TREE : 4 :: APPLE : ? (Count all letters)",
+        "answer": "5",
+        "solution": "1. Reference: TREE → 4 using count all letters.\n2. Target: APPLE → 5 by the same mapping.",
+        "variant": {
+          "question": "TREE : 4 :: PLANET : ? (Count all letters)",
+          "answer": "6",
+          "solution": "1. Reference: TREE → 4 using count all letters.\n2. Target: PLANET → 6 by the same mapping."
+        },
+        "advanced": {
+          "question": "TREE : 4 :: ELEPHANT : ? (Count all letters)",
+          "answer": "8",
+          "solution": "1. Reference: TREE → 4 using count all letters.\n2. Target: ELEPHANT → 8 by the same mapping."
+        },
+        "check": {
+          "question": "TREE : 4 :: NOTEBOOKS : ? (Count all letters)",
+          "answer": "9",
+          "feedback": "1. Reference: TREE → 4 using count all letters.\n2. Target: NOTEBOOKS → 9 by the same mapping.",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8",
+            "9"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Count all letters",
+          "inputs": [
+            "TREE",
+            "APPLE",
+            "PLANET",
+            "ELEPHANT",
+            "NOTEBOOKS"
+          ],
+          "outputs": [
+            "4",
+            "5",
+            "6",
+            "8",
+            "9"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-7",
+        "title": "Vowel and consonant count analogy",
+        "clue": "Report vowels then consonants",
+        "explanation": "Use A,E,I,O,U as vowels in these exercises. Count both classes in the given order.",
+        "method": "Write the reference mapping (report vowels then consonants); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (report vowels then consonants); apply it to corresponding target positions. Y is treated as a consonant here.",
+        "trap": "Y is treated as a consonant here.",
+        "seconds": 15,
+        "example": "CAT : 1, 2 :: APPLE : ? (Report vowels then consonants)",
+        "answer": "2, 3",
+        "solution": "1. Reference: CAT → 1, 2 using report vowels then consonants.\n2. Target: APPLE → 2, 3 by the same mapping.",
+        "variant": {
+          "question": "CAT : 1, 2 :: QUEUE : ? (Report vowels then consonants)",
+          "answer": "4, 1",
+          "solution": "1. Reference: CAT → 1, 2 using report vowels then consonants.\n2. Target: QUEUE → 4, 1 by the same mapping."
+        },
+        "advanced": {
+          "question": "CAT : 1, 2 :: RHYTHM : ? (Report vowels then consonants)",
+          "answer": "0, 6",
+          "solution": "1. Reference: CAT → 1, 2 using report vowels then consonants.\n2. Target: RHYTHM → 0, 6 by the same mapping."
+        },
+        "check": {
+          "question": "CAT : 1, 2 :: EDUCATION : ? (Report vowels then consonants)",
+          "answer": "5, 4",
+          "feedback": "1. Reference: CAT → 1, 2 using report vowels then consonants.\n2. Target: EDUCATION → 5, 4 by the same mapping.",
+          "options": [
+            "2, 3",
+            "4, 1",
+            "0, 6",
+            "5, 4",
+            "1, 2"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Report vowels then consonants",
+          "inputs": [
+            "CAT",
+            "APPLE",
+            "QUEUE",
+            "RHYTHM",
+            "EDUCATION"
+          ],
+          "outputs": [
+            "1, 2",
+            "2, 3",
+            "4, 1",
+            "0, 6",
+            "5, 4"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-8",
+        "title": "Word-to-number coding analogy",
+        "clue": "Sum positions then multiply by two",
+        "explanation": "A numeric word code can combine several arithmetic operations on positions. Here the total is doubled.",
+        "method": "Write the reference mapping (sum positions then multiply by two); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (sum positions then multiply by two); apply it to corresponding target positions. Do not double only the last letter.",
+        "trap": "Do not double only the last letter.",
+        "seconds": 15,
+        "example": "CAT : 48 :: DOG : ? (Sum positions then multiply by two)",
+        "answer": "52",
+        "solution": "1. Reference: CAT → 48 using sum positions then multiply by two.\n2. Target: DOG → 52 by the same mapping.",
+        "variant": {
+          "question": "CAT : 48 :: HAT : ? (Sum positions then multiply by two)",
+          "answer": "58",
+          "solution": "1. Reference: CAT → 48 using sum positions then multiply by two.\n2. Target: HAT → 58 by the same mapping."
+        },
+        "advanced": {
+          "question": "CAT : 48 :: PEN : ? (Sum positions then multiply by two)",
+          "answer": "70",
+          "solution": "1. Reference: CAT → 48 using sum positions then multiply by two.\n2. Target: PEN → 70 by the same mapping."
+        },
+        "check": {
+          "question": "CAT : 48 :: BIRD : ? (Sum positions then multiply by two)",
+          "answer": "66",
+          "feedback": "1. Reference: CAT → 48 using sum positions then multiply by two.\n2. Target: BIRD → 66 by the same mapping.",
+          "options": [
+            "58",
+            "70",
+            "66",
+            "48",
+            "52"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Sum positions then multiply by two",
+          "inputs": [
+            "CAT",
+            "DOG",
+            "HAT",
+            "PEN",
+            "BIRD"
+          ],
+          "outputs": [
+            "48",
+            "52",
+            "58",
+            "70",
+            "66"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-9",
+        "title": "Combined transformation analogy",
+        "clue": "Reverse then shift +2",
+        "explanation": "Perform the position permutation before applying the alphabet shift. This example uses cyclic shifts.",
+        "method": "Write the reference mapping (reverse then shift +2); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (reverse then shift +2); apply it to corresponding target positions. Preserve the order of operations and letters.",
+        "trap": "Preserve the order of operations and letters.",
+        "seconds": 15,
+        "example": "CAT : VCE :: DOG : ? (Reverse then shift +2)",
+        "answer": "IQF",
+        "solution": "1. Reference: CAT → VCE using reverse then shift +2.\n2. Target: DOG → IQF by the same mapping.",
+        "variant": {
+          "question": "CAT : VCE :: MAP : ? (Reverse then shift +2)",
+          "answer": "RCO",
+          "solution": "1. Reference: CAT → VCE using reverse then shift +2.\n2. Target: MAP → RCO by the same mapping."
+        },
+        "advanced": {
+          "question": "CAT : VCE :: SUN : ? (Reverse then shift +2)",
+          "answer": "PWU",
+          "solution": "1. Reference: CAT → VCE using reverse then shift +2.\n2. Target: SUN → PWU by the same mapping."
+        },
+        "check": {
+          "question": "CAT : VCE :: BOX : ? (Reverse then shift +2)",
+          "answer": "ZQD",
+          "feedback": "1. Reference: CAT → VCE using reverse then shift +2.\n2. Target: BOX → ZQD by the same mapping.",
+          "options": [
+            "PWU",
+            "ZQD",
+            "VCE",
+            "IQF",
+            "RCO"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Reverse then shift +2",
+          "inputs": [
+            "CAT",
+            "DOG",
+            "MAP",
+            "SUN",
+            "BOX"
+          ],
+          "outputs": [
+            "VCE",
+            "IQF",
+            "RCO",
+            "PWU",
+            "ZQD"
+          ]
+        }
+      },
+      {
+        "id": "AN-E-10",
+        "title": "Advanced multiple-rule analogy",
+        "clue": "Opposite letter and square of number",
+        "explanation": "Mixed groups can combine alphabet reflection and numerical powers. Solve the two components independently.",
+        "method": "Write the reference mapping (opposite letter and square of number); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (opposite letter and square of number); apply it to corresponding target positions. Do not square the letter position unless required.",
+        "trap": "Do not square the letter position unless required.",
+        "seconds": 15,
+        "example": "A2 : Z4 :: C3 : ? (Opposite letter and square of number)",
+        "answer": "X9",
+        "solution": "1. Reference: A2 → Z4 using opposite letter and square of number.\n2. Target: C3 → X9 by the same mapping.",
+        "variant": {
+          "question": "A2 : Z4 :: F4 : ? (Opposite letter and square of number)",
+          "answer": "U16",
+          "solution": "1. Reference: A2 → Z4 using opposite letter and square of number.\n2. Target: F4 → U16 by the same mapping."
+        },
+        "advanced": {
+          "question": "A2 : Z4 :: J5 : ? (Opposite letter and square of number)",
+          "answer": "Q25",
+          "solution": "1. Reference: A2 → Z4 using opposite letter and square of number.\n2. Target: J5 → Q25 by the same mapping."
+        },
+        "check": {
+          "question": "A2 : Z4 :: P6 : ? (Opposite letter and square of number)",
+          "answer": "K36",
+          "feedback": "1. Reference: A2 → Z4 using opposite letter and square of number.\n2. Target: P6 → K36 by the same mapping.",
+          "options": [
+            "K36",
+            "Z4",
+            "X9",
+            "U16",
+            "Q25"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Opposite letter and square of number",
+          "inputs": [
+            "A2",
+            "C3",
+            "F4",
+            "J5",
+            "P6"
+          ],
+          "outputs": [
+            "Z4",
+            "X9",
+            "U16",
+            "Q25",
+            "K36"
+          ]
+        }
+      }
+    ]
+  }
+]

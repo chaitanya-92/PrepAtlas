@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "AN-C",
+    "title": "Number Analogy",
+    "concepts": [
+      {
+        "id": "AN-C-1",
+        "title": "Addition-based analogy",
+        "clue": "Add a fixed constant",
+        "explanation": "The output differs from the input by a fixed amount. Subtract input from output to recover the constant.",
+        "method": "Test add a fixed constant on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test add a fixed constant on the reference pair, then calculate the target using the same operation. Check the difference, not just whether both values grow.",
+        "trap": "Check the difference, not just whether both values grow.",
+        "seconds": 10,
+        "example": "4 : 11 :: 12 : ? (add a fixed constant)",
+        "answer": "19",
+        "solution": "1. First pair: 4+7 = 11.\n2. Apply the same rule: 12+7 = 19.",
+        "variant": {
+          "question": "4 : 11 :: 25 : ? (add a fixed constant)",
+          "answer": "32",
+          "solution": "1. First pair: 4+7 = 11.\n2. Apply the same rule: 25+7 = 32."
+        },
+        "advanced": {
+          "question": "4 : 11 :: 38 : ? (add a fixed constant)",
+          "answer": "45",
+          "solution": "1. First pair: 4+7 = 11.\n2. Apply the same rule: 38+7 = 45."
+        },
+        "check": {
+          "question": "4 : 11 :: 51 : ? (add a fixed constant)",
+          "answer": "58",
+          "feedback": "1. First pair: 4+7 = 11.\n2. Apply the same rule: 51+7 = 58.",
+          "options": [
+            "59",
+            "60",
+            "57",
+            "58"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Add a fixed constant",
+          "inputs": [
+            4,
+            12,
+            25,
+            38,
+            51
+          ],
+          "outputs": [
+            11,
+            19,
+            32,
+            45,
+            58
+          ]
+        }
+      },
+      {
+        "id": "AN-C-2",
+        "title": "Subtraction-based analogy",
+        "clue": "Subtract a fixed constant",
+        "explanation": "The input is reduced by the same amount in each pair. Signed differences matter.",
+        "method": "Test subtract a fixed constant on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test subtract a fixed constant on the reference pair, then calculate the target using the same operation. Do not use absolute difference when the order is specified.",
+        "trap": "Do not use absolute difference when the order is specified.",
+        "seconds": 10,
+        "example": "18 : 12 :: 27 : ? (subtract a fixed constant)",
+        "answer": "21",
+        "solution": "1. First pair: 18−6 = 12.\n2. Apply the same rule: 27−6 = 21.",
+        "variant": {
+          "question": "18 : 12 :: 39 : ? (subtract a fixed constant)",
+          "answer": "33",
+          "solution": "1. First pair: 18−6 = 12.\n2. Apply the same rule: 39−6 = 33."
+        },
+        "advanced": {
+          "question": "18 : 12 :: 54 : ? (subtract a fixed constant)",
+          "answer": "48",
+          "solution": "1. First pair: 18−6 = 12.\n2. Apply the same rule: 54−6 = 48."
+        },
+        "check": {
+          "question": "18 : 12 :: 63 : ? (subtract a fixed constant)",
+          "answer": "57",
+          "feedback": "1. First pair: 18−6 = 12.\n2. Apply the same rule: 63−6 = 57.",
+          "options": [
+            "59",
+            "56",
+            "57",
+            "58"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Subtract a fixed constant",
+          "inputs": [
+            18,
+            27,
+            39,
+            54,
+            63
+          ],
+          "outputs": [
+            12,
+            21,
+            33,
+            48,
+            57
+          ]
+        }
+      },
+      {
+        "id": "AN-C-3",
+        "title": "Multiplication-based analogy",
+        "clue": "Multiply by a fixed factor",
+        "explanation": "A constant factor relates input to output. Division reveals the factor for nonzero inputs.",
+        "method": "Test multiply by a fixed factor on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test multiply by a fixed factor on the reference pair, then calculate the target using the same operation. An additive relation may also fit a single pair; use options.",
+        "trap": "An additive relation may also fit a single pair; use options.",
+        "seconds": 10,
+        "example": "3 : 12 :: 7 : ? (multiply by a fixed factor)",
+        "answer": "28",
+        "solution": "1. First pair: 3×4 = 12.\n2. Apply the same rule: 7×4 = 28.",
+        "variant": {
+          "question": "3 : 12 :: 11 : ? (multiply by a fixed factor)",
+          "answer": "44",
+          "solution": "1. First pair: 3×4 = 12.\n2. Apply the same rule: 11×4 = 44."
+        },
+        "advanced": {
+          "question": "3 : 12 :: 16 : ? (multiply by a fixed factor)",
+          "answer": "64",
+          "solution": "1. First pair: 3×4 = 12.\n2. Apply the same rule: 16×4 = 64."
+        },
+        "check": {
+          "question": "3 : 12 :: 23 : ? (multiply by a fixed factor)",
+          "answer": "92",
+          "feedback": "1. First pair: 3×4 = 12.\n2. Apply the same rule: 23×4 = 92.",
+          "options": [
+            "91",
+            "92",
+            "93",
+            "94"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Multiply by a fixed factor",
+          "inputs": [
+            3,
+            7,
+            11,
+            16,
+            23
+          ],
+          "outputs": [
+            12,
+            28,
+            44,
+            64,
+            92
+          ]
+        }
+      },
+      {
+        "id": "AN-C-4",
+        "title": "Division-based analogy",
+        "clue": "Divide by a fixed divisor",
+        "explanation": "The output is a constant fraction of the input. The divisor must be nonzero.",
+        "method": "Test divide by a fixed divisor on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test divide by a fixed divisor on the reference pair, then calculate the target using the same operation. Do not reverse the dividend and divisor.",
+        "trap": "Do not reverse the dividend and divisor.",
+        "seconds": 10,
+        "example": "18 : 6 :: 27 : ? (divide by a fixed divisor)",
+        "answer": "9",
+        "solution": "1. First pair: 18÷3 = 6.\n2. Apply the same rule: 27÷3 = 9.",
+        "variant": {
+          "question": "18 : 6 :: 42 : ? (divide by a fixed divisor)",
+          "answer": "14",
+          "solution": "1. First pair: 18÷3 = 6.\n2. Apply the same rule: 42÷3 = 14."
+        },
+        "advanced": {
+          "question": "18 : 6 :: 63 : ? (divide by a fixed divisor)",
+          "answer": "21",
+          "solution": "1. First pair: 18÷3 = 6.\n2. Apply the same rule: 63÷3 = 21."
+        },
+        "check": {
+          "question": "18 : 6 :: 81 : ? (divide by a fixed divisor)",
+          "answer": "27",
+          "feedback": "1. First pair: 18÷3 = 6.\n2. Apply the same rule: 81÷3 = 27.",
+          "options": [
+            "27",
+            "28",
+            "29",
+            "26"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Divide by a fixed divisor",
+          "inputs": [
+            18,
+            27,
+            42,
+            63,
+            81
+          ],
+          "outputs": [
+            6,
+            9,
+            14,
+            21,
+            27
+          ]
+        }
+      },
+      {
+        "id": "AN-C-5",
+        "title": "Ratio and proportion analogy",
+        "clue": "Multiply by three-halves",
+        "explanation": "Equal ratios indicate proportional scaling. Use b/a=d/c with nonzero denominators.",
+        "method": "Test multiply by three-halves on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test multiply by three-halves on the reference pair, then calculate the target using the same operation. Do not confuse equal ratios with equal differences.",
+        "trap": "Do not confuse equal ratios with equal differences.",
+        "seconds": 10,
+        "example": "6 : 9 :: 10 : ? (multiply by three-halves)",
+        "answer": "15",
+        "solution": "1. First pair: 6×3/2 = 9.\n2. Apply the same rule: 10×3/2 = 15.",
+        "variant": {
+          "question": "6 : 9 :: 14 : ? (multiply by three-halves)",
+          "answer": "21",
+          "solution": "1. First pair: 6×3/2 = 9.\n2. Apply the same rule: 14×3/2 = 21."
+        },
+        "advanced": {
+          "question": "6 : 9 :: 22 : ? (multiply by three-halves)",
+          "answer": "33",
+          "solution": "1. First pair: 6×3/2 = 9.\n2. Apply the same rule: 22×3/2 = 33."
+        },
+        "check": {
+          "question": "6 : 9 :: 30 : ? (multiply by three-halves)",
+          "answer": "45",
+          "feedback": "1. First pair: 6×3/2 = 9.\n2. Apply the same rule: 30×3/2 = 45.",
+          "options": [
+            "46",
+            "47",
+            "44",
+            "45"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Multiply by three-halves",
+          "inputs": [
+            6,
+            10,
+            14,
+            22,
+            30
+          ],
+          "outputs": [
+            9,
+            15,
+            21,
+            33,
+            45
+          ]
+        }
+      },
+      {
+        "id": "AN-C-6",
+        "title": "Square-based analogy",
+        "clue": "Square the input",
+        "explanation": "A square multiplies a number by itself. Recognise familiar square values first.",
+        "method": "Test square the input on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test square the input on the reference pair, then calculate the target using the same operation. Squaring is not doubling.",
+        "trap": "Squaring is not doubling.",
+        "seconds": 20,
+        "example": "4 : 16 :: 7 : ? (square the input)",
+        "answer": "49",
+        "solution": "1. First pair: 4² = 16.\n2. Apply the same rule: 7² = 49.",
+        "variant": {
+          "question": "4 : 16 :: 9 : ? (square the input)",
+          "answer": "81",
+          "solution": "1. First pair: 4² = 16.\n2. Apply the same rule: 9² = 81."
+        },
+        "advanced": {
+          "question": "4 : 16 :: 12 : ? (square the input)",
+          "answer": "144",
+          "solution": "1. First pair: 4² = 16.\n2. Apply the same rule: 12² = 144."
+        },
+        "check": {
+          "question": "4 : 16 :: 15 : ? (square the input)",
+          "answer": "225",
+          "feedback": "1. First pair: 4² = 16.\n2. Apply the same rule: 15² = 225.",
+          "options": [
+            "227",
+            "224",
+            "225",
+            "226"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Square the input",
+          "inputs": [
+            4,
+            7,
+            9,
+            12,
+            15
+          ],
+          "outputs": [
+            16,
+            49,
+            81,
+            144,
+            225
+          ]
+        }
+      },
+      {
+        "id": "AN-C-7",
+        "title": "Cube-based analogy",
+        "clue": "Cube the input",
+        "explanation": "A cube multiplies the input by itself three times. Compare with memorised cubes.",
+        "method": "Test cube the input on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test cube the input on the reference pair, then calculate the target using the same operation. Cubing is not multiplying by three.",
+        "trap": "Cubing is not multiplying by three.",
+        "seconds": 20,
+        "example": "2 : 8 :: 4 : ? (cube the input)",
+        "answer": "64",
+        "solution": "1. First pair: 2³ = 8.\n2. Apply the same rule: 4³ = 64.",
+        "variant": {
+          "question": "2 : 8 :: 5 : ? (cube the input)",
+          "answer": "125",
+          "solution": "1. First pair: 2³ = 8.\n2. Apply the same rule: 5³ = 125."
+        },
+        "advanced": {
+          "question": "2 : 8 :: 7 : ? (cube the input)",
+          "answer": "343",
+          "solution": "1. First pair: 2³ = 8.\n2. Apply the same rule: 7³ = 343."
+        },
+        "check": {
+          "question": "2 : 8 :: 9 : ? (cube the input)",
+          "answer": "729",
+          "feedback": "1. First pair: 2³ = 8.\n2. Apply the same rule: 9³ = 729.",
+          "options": [
+            "728",
+            "729",
+            "730",
+            "731"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Cube the input",
+          "inputs": [
+            2,
+            4,
+            5,
+            7,
+            9
+          ],
+          "outputs": [
+            8,
+            64,
+            125,
+            343,
+            729
+          ]
+        }
+      },
+      {
+        "id": "AN-C-8",
+        "title": "Square-root and cube-root analogy",
+        "clue": "Take the exact root",
+        "explanation": "Roots reverse powers. A square root of a nonnegative value is conventionally the nonnegative root.",
+        "method": "Test take the exact root on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test take the exact root on the reference pair, then calculate the target using the same operation. Check whether the given values are squares or cubes.",
+        "trap": "Check whether the given values are squares or cubes.",
+        "seconds": 20,
+        "example": "36 : 6 :: 49 : ? (take the exact root)",
+        "answer": "7",
+        "solution": "1. First pair: √36 = 6.\n2. Apply the same rule: √49 = 7.",
+        "variant": {
+          "question": "36 : 6 :: 81 : ? (take the exact root)",
+          "answer": "9",
+          "solution": "1. First pair: √36 = 6.\n2. Apply the same rule: √81 = 9."
+        },
+        "advanced": {
+          "question": "36 : 6 :: 144 : ? (take the exact root)",
+          "answer": "12",
+          "solution": "1. First pair: √36 = 6.\n2. Apply the same rule: √144 = 12."
+        },
+        "check": {
+          "question": "36 : 6 :: 225 : ? (take the exact root)",
+          "answer": "15",
+          "feedback": "1. First pair: √36 = 6.\n2. Apply the same rule: √225 = 15.",
+          "options": [
+            "15",
+            "16",
+            "17",
+            "14"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Take the exact root",
+          "inputs": [
+            36,
+            49,
+            81,
+            144,
+            225
+          ],
+          "outputs": [
+            6,
+            7,
+            9,
+            12,
+            15
+          ]
+        }
+      },
+      {
+        "id": "AN-C-9",
+        "title": "Higher-power analogy",
+        "clue": "Raise to fourth power",
+        "explanation": "A fourth power is the square of a square. Exponents count factors, not additions.",
+        "method": "Test raise to fourth power on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test raise to fourth power on the reference pair, then calculate the target using the same operation. Do not confuse fixed-base powers with fixed-exponent powers.",
+        "trap": "Do not confuse fixed-base powers with fixed-exponent powers.",
+        "seconds": 20,
+        "example": "2 : 16 :: 3 : ? (raise to fourth power)",
+        "answer": "81",
+        "solution": "1. First pair: 2⁴ = 16.\n2. Apply the same rule: 3⁴ = 81.",
+        "variant": {
+          "question": "2 : 16 :: 4 : ? (raise to fourth power)",
+          "answer": "256",
+          "solution": "1. First pair: 2⁴ = 16.\n2. Apply the same rule: 4⁴ = 256."
+        },
+        "advanced": {
+          "question": "2 : 16 :: 5 : ? (raise to fourth power)",
+          "answer": "625",
+          "solution": "1. First pair: 2⁴ = 16.\n2. Apply the same rule: 5⁴ = 625."
+        },
+        "check": {
+          "question": "2 : 16 :: 6 : ? (raise to fourth power)",
+          "answer": "1296",
+          "feedback": "1. First pair: 2⁴ = 16.\n2. Apply the same rule: 6⁴ = 1296.",
+          "options": [
+            "1297",
+            "1298",
+            "1295",
+            "1296"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Raise to fourth power",
+          "inputs": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "outputs": [
+            16,
+            81,
+            256,
+            625,
+            1296
+          ]
+        }
+      },
+      {
+        "id": "AN-C-10",
+        "title": "Squares with addition or subtraction",
+        "clue": "Square then add three",
+        "explanation": "A residual after squaring may be constant. Compare the output with n².",
+        "method": "Test square then add three on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test square then add three on the reference pair, then calculate the target using the same operation. Apply the correction after squaring.",
+        "trap": "Apply the correction after squaring.",
+        "seconds": 20,
+        "example": "3 : 12 :: 5 : ? (square then add three)",
+        "answer": "28",
+        "solution": "1. First pair: 3²+3 = 12.\n2. Apply the same rule: 5²+3 = 28.",
+        "variant": {
+          "question": "3 : 12 :: 7 : ? (square then add three)",
+          "answer": "52",
+          "solution": "1. First pair: 3²+3 = 12.\n2. Apply the same rule: 7²+3 = 52."
+        },
+        "advanced": {
+          "question": "3 : 12 :: 9 : ? (square then add three)",
+          "answer": "84",
+          "solution": "1. First pair: 3²+3 = 12.\n2. Apply the same rule: 9²+3 = 84."
+        },
+        "check": {
+          "question": "3 : 12 :: 12 : ? (square then add three)",
+          "answer": "147",
+          "feedback": "1. First pair: 3²+3 = 12.\n2. Apply the same rule: 12²+3 = 147.",
+          "options": [
+            "149",
+            "146",
+            "147",
+            "148"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Square then add three",
+          "inputs": [
+            3,
+            5,
+            7,
+            9,
+            12
+          ],
+          "outputs": [
+            12,
+            28,
+            52,
+            84,
+            147
+          ]
+        }
+      },
+      {
+        "id": "AN-C-11",
+        "title": "Cubes with addition or subtraction",
+        "clue": "Cube then subtract two",
+        "explanation": "The output can be a nearby cube with a fixed offset. Calculate the difference from the exact cube.",
+        "method": "Test cube then subtract two on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test cube then subtract two on the reference pair, then calculate the target using the same operation. Keep the sign of the adjustment.",
+        "trap": "Keep the sign of the adjustment.",
+        "seconds": 20,
+        "example": "2 : 6 :: 3 : ? (cube then subtract two)",
+        "answer": "25",
+        "solution": "1. First pair: 2³−2 = 6.\n2. Apply the same rule: 3³−2 = 25.",
+        "variant": {
+          "question": "2 : 6 :: 4 : ? (cube then subtract two)",
+          "answer": "62",
+          "solution": "1. First pair: 2³−2 = 6.\n2. Apply the same rule: 4³−2 = 62."
+        },
+        "advanced": {
+          "question": "2 : 6 :: 6 : ? (cube then subtract two)",
+          "answer": "214",
+          "solution": "1. First pair: 2³−2 = 6.\n2. Apply the same rule: 6³−2 = 214."
+        },
+        "check": {
+          "question": "2 : 6 :: 8 : ? (cube then subtract two)",
+          "answer": "510",
+          "feedback": "1. First pair: 2³−2 = 6.\n2. Apply the same rule: 8³−2 = 510.",
+          "options": [
+            "509",
+            "510",
+            "511",
+            "512"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Cube then subtract two",
+          "inputs": [
+            2,
+            3,
+            4,
+            6,
+            8
+          ],
+          "outputs": [
+            6,
+            25,
+            62,
+            214,
+            510
+          ]
+        }
+      },
+      {
+        "id": "AN-C-12",
+        "title": "Prime-number relationships",
+        "clue": "Next greater prime",
+        "explanation": "A prime has exactly two positive divisors. Find the next prime strictly greater than the input.",
+        "method": "Test next greater prime on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test next greater prime on the reference pair, then calculate the target using the same operation. One is not prime; odd composites are common.",
+        "trap": "One is not prime; odd composites are common.",
+        "seconds": 20,
+        "example": "7 : 11 :: 13 : ? (next greater prime)",
+        "answer": "17",
+        "solution": "1. First pair: Next prime after 7 = 11.\n2. Apply the same rule: Next prime after 13 = 17.",
+        "variant": {
+          "question": "7 : 11 :: 19 : ? (next greater prime)",
+          "answer": "23",
+          "solution": "1. First pair: Next prime after 7 = 11.\n2. Apply the same rule: Next prime after 19 = 23."
+        },
+        "advanced": {
+          "question": "7 : 11 :: 29 : ? (next greater prime)",
+          "answer": "31",
+          "solution": "1. First pair: Next prime after 7 = 11.\n2. Apply the same rule: Next prime after 29 = 31."
+        },
+        "check": {
+          "question": "7 : 11 :: 37 : ? (next greater prime)",
+          "answer": "41",
+          "feedback": "1. First pair: Next prime after 7 = 11.\n2. Apply the same rule: Next prime after 37 = 41.",
+          "options": [
+            "41",
+            "42",
+            "43",
+            "40"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Next greater prime",
+          "inputs": [
+            7,
+            13,
+            19,
+            29,
+            37
+          ],
+          "outputs": [
+            11,
+            17,
+            23,
+            31,
+            41
+          ]
+        }
+      },
+      {
+        "id": "AN-C-13",
+        "title": "Factorial relationships",
+        "clue": "Calculate n factorial",
+        "explanation": "Factorial multiplies the positive integers up to n; 0!=1.",
+        "method": "Test calculate n factorial on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test calculate n factorial on the reference pair, then calculate the target using the same operation. Factorial is not a fixed multiplier.",
+        "trap": "Factorial is not a fixed multiplier.",
+        "seconds": 20,
+        "example": "3 : 6 :: 4 : ? (calculate n factorial)",
+        "answer": "24",
+        "solution": "1. First pair: 3! = 6.\n2. Apply the same rule: 4! = 24.",
+        "variant": {
+          "question": "3 : 6 :: 5 : ? (calculate n factorial)",
+          "answer": "120",
+          "solution": "1. First pair: 3! = 6.\n2. Apply the same rule: 5! = 120."
+        },
+        "advanced": {
+          "question": "3 : 6 :: 6 : ? (calculate n factorial)",
+          "answer": "720",
+          "solution": "1. First pair: 3! = 6.\n2. Apply the same rule: 6! = 720."
+        },
+        "check": {
+          "question": "3 : 6 :: 7 : ? (calculate n factorial)",
+          "answer": "5040",
+          "feedback": "1. First pair: 3! = 6.\n2. Apply the same rule: 7! = 5040.",
+          "options": [
+            "5041",
+            "5042",
+            "5039",
+            "5040"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Calculate n factorial",
+          "inputs": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "outputs": [
+            6,
+            24,
+            120,
+            720,
+            5040
+          ]
+        }
+      },
+      {
+        "id": "AN-C-14",
+        "title": "Factors and multiples",
+        "clue": "Count positive divisors",
+        "explanation": "A factor divides a number exactly. Count divisor pairs, counting the square root once for a perfect square.",
+        "method": "Test count positive divisors on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test count positive divisors on the reference pair, then calculate the target using the same operation. Do not count only prime factors.",
+        "trap": "Do not count only prime factors.",
+        "seconds": 20,
+        "example": "12 : 6 :: 18 : ? (count positive divisors)",
+        "answer": "6",
+        "solution": "1. First pair: Number of positive divisors of 12 = 6.\n2. Apply the same rule: Number of positive divisors of 18 = 6.",
+        "variant": {
+          "question": "12 : 6 :: 24 : ? (count positive divisors)",
+          "answer": "8",
+          "solution": "1. First pair: Number of positive divisors of 12 = 6.\n2. Apply the same rule: Number of positive divisors of 24 = 8."
+        },
+        "advanced": {
+          "question": "12 : 6 :: 25 : ? (count positive divisors)",
+          "answer": "3",
+          "solution": "1. First pair: Number of positive divisors of 12 = 6.\n2. Apply the same rule: Number of positive divisors of 25 = 3."
+        },
+        "check": {
+          "question": "12 : 6 :: 36 : ? (count positive divisors)",
+          "answer": "9",
+          "feedback": "1. First pair: Number of positive divisors of 12 = 6.\n2. Apply the same rule: Number of positive divisors of 36 = 9.",
+          "options": [
+            "11",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Count positive divisors",
+          "inputs": [
+            12,
+            18,
+            24,
+            25,
+            36
+          ],
+          "outputs": [
+            6,
+            6,
+            8,
+            3,
+            9
+          ]
+        }
+      },
+      {
+        "id": "AN-C-15",
+        "title": "Digit-sum analogy",
+        "clue": "Sum decimal digits",
+        "explanation": "Add each digit independently rather than adding the whole number to itself.",
+        "method": "Test sum decimal digits on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test sum decimal digits on the reference pair, then calculate the target using the same operation. Include every digit, including zero.",
+        "trap": "Include every digit, including zero.",
+        "seconds": 20,
+        "example": "237 : 12 :: 451 : ? (sum decimal digits)",
+        "answer": "10",
+        "solution": "1. First pair: 2+3+7 = 12.\n2. Apply the same rule: 4+5+1 = 10.",
+        "variant": {
+          "question": "237 : 12 :: 908 : ? (sum decimal digits)",
+          "answer": "17",
+          "solution": "1. First pair: 2+3+7 = 12.\n2. Apply the same rule: 9+0+8 = 17."
+        },
+        "advanced": {
+          "question": "237 : 12 :: 675 : ? (sum decimal digits)",
+          "answer": "18",
+          "solution": "1. First pair: 2+3+7 = 12.\n2. Apply the same rule: 6+7+5 = 18."
+        },
+        "check": {
+          "question": "237 : 12 :: 824 : ? (sum decimal digits)",
+          "answer": "14",
+          "feedback": "1. First pair: 2+3+7 = 12.\n2. Apply the same rule: 8+2+4 = 14.",
+          "options": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Sum decimal digits",
+          "inputs": [
+            237,
+            451,
+            908,
+            675,
+            824
+          ],
+          "outputs": [
+            12,
+            10,
+            17,
+            18,
+            14
+          ]
+        }
+      },
+      {
+        "id": "AN-C-16",
+        "title": "Digit-product analogy",
+        "clue": "Multiply decimal digits",
+        "explanation": "The product combines every digit as a factor. Any zero digit makes the product zero.",
+        "method": "Test multiply decimal digits on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test multiply decimal digits on the reference pair, then calculate the target using the same operation. Do not omit a zero factor.",
+        "trap": "Do not omit a zero factor.",
+        "seconds": 20,
+        "example": "234 : 24 :: 315 : ? (multiply decimal digits)",
+        "answer": "15",
+        "solution": "1. First pair: 2×3×4 = 24.\n2. Apply the same rule: 3×1×5 = 15.",
+        "variant": {
+          "question": "234 : 24 :: 406 : ? (multiply decimal digits)",
+          "answer": "0",
+          "solution": "1. First pair: 2×3×4 = 24.\n2. Apply the same rule: 4×0×6 = 0."
+        },
+        "advanced": {
+          "question": "234 : 24 :: 527 : ? (multiply decimal digits)",
+          "answer": "70",
+          "solution": "1. First pair: 2×3×4 = 24.\n2. Apply the same rule: 5×2×7 = 70."
+        },
+        "check": {
+          "question": "234 : 24 :: 682 : ? (multiply decimal digits)",
+          "answer": "96",
+          "feedback": "1. First pair: 2×3×4 = 24.\n2. Apply the same rule: 6×8×2 = 96.",
+          "options": [
+            "96",
+            "97",
+            "98",
+            "95"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Multiply decimal digits",
+          "inputs": [
+            234,
+            315,
+            406,
+            527,
+            682
+          ],
+          "outputs": [
+            24,
+            15,
+            0,
+            70,
+            96
+          ]
+        }
+      },
+      {
+        "id": "AN-C-17",
+        "title": "Digit-difference analogy",
+        "clue": "Absolute difference of two digits",
+        "explanation": "For two-digit inputs, subtract the smaller digit from the larger. The absolute value is independent of digit order.",
+        "method": "Test absolute difference of two digits on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test absolute difference of two digits on the reference pair, then calculate the target using the same operation. A signed difference is a different rule.",
+        "trap": "A signed difference is a different rule.",
+        "seconds": 20,
+        "example": "73 : 4 :: 28 : ? (absolute difference of two digits)",
+        "answer": "6",
+        "solution": "1. First pair: |7−3| = 4.\n2. Apply the same rule: |2−8| = 6.",
+        "variant": {
+          "question": "73 : 4 :: 96 : ? (absolute difference of two digits)",
+          "answer": "3",
+          "solution": "1. First pair: |7−3| = 4.\n2. Apply the same rule: |9−6| = 3."
+        },
+        "advanced": {
+          "question": "73 : 4 :: 51 : ? (absolute difference of two digits)",
+          "answer": "4",
+          "solution": "1. First pair: |7−3| = 4.\n2. Apply the same rule: |5−1| = 4."
+        },
+        "check": {
+          "question": "73 : 4 :: 84 : ? (absolute difference of two digits)",
+          "answer": "4",
+          "feedback": "1. First pair: |7−3| = 4.\n2. Apply the same rule: |8−4| = 4.",
+          "options": [
+            "5",
+            "6",
+            "3",
+            "4"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Absolute difference of two digits",
+          "inputs": [
+            73,
+            28,
+            96,
+            51,
+            84
+          ],
+          "outputs": [
+            4,
+            6,
+            3,
+            4,
+            4
+          ]
+        }
+      },
+      {
+        "id": "AN-C-18",
+        "title": "Digit-reversal analogy",
+        "clue": "Reverse the digits",
+        "explanation": "Read the decimal digits from right to left. A leading zero disappears when the result is an integer.",
+        "method": "Test reverse the digits on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test reverse the digits on the reference pair, then calculate the target using the same operation. Do not sort the digits.",
+        "trap": "Do not sort the digits.",
+        "seconds": 20,
+        "example": "123 : 321 :: 470 : ? (reverse the digits)",
+        "answer": "74",
+        "solution": "1. First pair: Reverse 123 = 321.\n2. Apply the same rule: Reverse 470 = 74.",
+        "variant": {
+          "question": "123 : 321 :: 816 : ? (reverse the digits)",
+          "answer": "618",
+          "solution": "1. First pair: Reverse 123 = 321.\n2. Apply the same rule: Reverse 816 = 618."
+        },
+        "advanced": {
+          "question": "123 : 321 :: 905 : ? (reverse the digits)",
+          "answer": "509",
+          "solution": "1. First pair: Reverse 123 = 321.\n2. Apply the same rule: Reverse 905 = 509."
+        },
+        "check": {
+          "question": "123 : 321 :: 642 : ? (reverse the digits)",
+          "answer": "246",
+          "feedback": "1. First pair: Reverse 123 = 321.\n2. Apply the same rule: Reverse 642 = 246.",
+          "options": [
+            "248",
+            "245",
+            "246",
+            "247"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Reverse the digits",
+          "inputs": [
+            123,
+            470,
+            816,
+            905,
+            642
+          ],
+          "outputs": [
+            321,
+            74,
+            618,
+            509,
+            246
+          ]
+        }
+      },
+      {
+        "id": "AN-C-19",
+        "title": "Digit-rearrangement and concatenation",
+        "clue": "Sort digits descending",
+        "explanation": "Rearranging a number uses the same digits in a new order. Descending order gives the greatest number.",
+        "method": "Test sort digits descending on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test sort digits descending on the reference pair, then calculate the target using the same operation. Keep duplicate digits and zero.",
+        "trap": "Keep duplicate digits and zero.",
+        "seconds": 20,
+        "example": "312 : 321 :: 506 : ? (sort digits descending)",
+        "answer": "650",
+        "solution": "1. First pair: Sort digits of 312 descending = 321.\n2. Apply the same rule: Sort digits of 506 descending = 650.",
+        "variant": {
+          "question": "312 : 321 :: 184 : ? (sort digits descending)",
+          "answer": "841",
+          "solution": "1. First pair: Sort digits of 312 descending = 321.\n2. Apply the same rule: Sort digits of 184 descending = 841."
+        },
+        "advanced": {
+          "question": "312 : 321 :: 727 : ? (sort digits descending)",
+          "answer": "772",
+          "solution": "1. First pair: Sort digits of 312 descending = 321.\n2. Apply the same rule: Sort digits of 727 descending = 772."
+        },
+        "check": {
+          "question": "312 : 321 :: 391 : ? (sort digits descending)",
+          "answer": "931",
+          "feedback": "1. First pair: Sort digits of 312 descending = 321.\n2. Apply the same rule: Sort digits of 391 descending = 931.",
+          "options": [
+            "930",
+            "931",
+            "932",
+            "933"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Sort digits descending",
+          "inputs": [
+            312,
+            506,
+            184,
+            727,
+            391
+          ],
+          "outputs": [
+            321,
+            650,
+            841,
+            772,
+            931
+          ]
+        }
+      },
+      {
+        "id": "AN-C-20",
+        "title": "Mixed arithmetic operations",
+        "clue": "Multiply by three then add two",
+        "explanation": "An affine transformation combines a scale and offset. Recover the offset after the multiplication.",
+        "method": "Test multiply by three then add two on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test multiply by three then add two on the reference pair, then calculate the target using the same operation. 3x+2 is not 3(x+2).",
+        "trap": "3x+2 is not 3(x+2).",
+        "seconds": 20,
+        "example": "4 : 14 :: 8 : ? (multiply by three then add two)",
+        "answer": "26",
+        "solution": "1. First pair: 4×3+2 = 14.\n2. Apply the same rule: 8×3+2 = 26.",
+        "variant": {
+          "question": "4 : 14 :: 11 : ? (multiply by three then add two)",
+          "answer": "35",
+          "solution": "1. First pair: 4×3+2 = 14.\n2. Apply the same rule: 11×3+2 = 35."
+        },
+        "advanced": {
+          "question": "4 : 14 :: 15 : ? (multiply by three then add two)",
+          "answer": "47",
+          "solution": "1. First pair: 4×3+2 = 14.\n2. Apply the same rule: 15×3+2 = 47."
+        },
+        "check": {
+          "question": "4 : 14 :: 21 : ? (multiply by three then add two)",
+          "answer": "65",
+          "feedback": "1. First pair: 4×3+2 = 14.\n2. Apply the same rule: 21×3+2 = 65.",
+          "options": [
+            "65",
+            "66",
+            "67",
+            "64"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Multiply by three then add two",
+          "inputs": [
+            4,
+            8,
+            11,
+            15,
+            21
+          ],
+          "outputs": [
+            14,
+            26,
+            35,
+            47,
+            65
+          ]
+        }
+      },
+      {
+        "id": "AN-C-21",
+        "title": "Fractional and decimal analogy",
+        "clue": "Multiply by one-quarter",
+        "explanation": "Decimals and fractions can express a fixed ratio. Multiplying by 0.25 is equivalent to dividing by four.",
+        "method": "Test multiply by one-quarter on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test multiply by one-quarter on the reference pair, then calculate the target using the same operation. Do not round without instruction.",
+        "trap": "Do not round without instruction.",
+        "seconds": 20,
+        "example": "5 : 1.25 :: 9 : ? (multiply by one-quarter)",
+        "answer": "2.25",
+        "solution": "1. First pair: 5÷4 = 1.25.\n2. Apply the same rule: 9÷4 = 2.25.",
+        "variant": {
+          "question": "5 : 1.25 :: 14 : ? (multiply by one-quarter)",
+          "answer": "3.5",
+          "solution": "1. First pair: 5÷4 = 1.25.\n2. Apply the same rule: 14÷4 = 3.5."
+        },
+        "advanced": {
+          "question": "5 : 1.25 :: 19 : ? (multiply by one-quarter)",
+          "answer": "4.75",
+          "solution": "1. First pair: 5÷4 = 1.25.\n2. Apply the same rule: 19÷4 = 4.75."
+        },
+        "check": {
+          "question": "5 : 1.25 :: 26 : ? (multiply by one-quarter)",
+          "answer": "6.5",
+          "feedback": "1. First pair: 5÷4 = 1.25.\n2. Apply the same rule: 26÷4 = 6.5.",
+          "options": [
+            "7.5",
+            "8.5",
+            "5.5",
+            "6.5"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Multiply by one-quarter",
+          "inputs": [
+            5,
+            9,
+            14,
+            19,
+            26
+          ],
+          "outputs": [
+            1.25,
+            2.25,
+            3.5,
+            4.75,
+            6.5
+          ]
+        }
+      },
+      {
+        "id": "AN-C-22",
+        "title": "Number triplets and group relationships",
+        "clue": "Third value equals sum of squares",
+        "explanation": "A triple can contain two inputs and one result. Treat corresponding positions consistently across groups.",
+        "method": "Test third value equals sum of squares on the reference pair, then calculate the target using the same operation.",
+        "shortcut": "Test third value equals sum of squares on the reference pair, then calculate the target using the same operation. Do not treat all three numbers as an unordered set.",
+        "trap": "Do not treat all three numbers as an unordered set.",
+        "seconds": 20,
+        "example": "2, 3 : 13 :: 4, 5 : ? (third value equals sum of squares)",
+        "answer": "41",
+        "solution": "1. First pair: 2²+3² = 13.\n2. Apply the same rule: 4²+5² = 41.",
+        "variant": {
+          "question": "2, 3 : 13 :: 5, 7 : ? (third value equals sum of squares)",
+          "answer": "74",
+          "solution": "1. First pair: 2²+3² = 13.\n2. Apply the same rule: 5²+7² = 74."
+        },
+        "advanced": {
+          "question": "2, 3 : 13 :: 6, 8 : ? (third value equals sum of squares)",
+          "answer": "100",
+          "solution": "1. First pair: 2²+3² = 13.\n2. Apply the same rule: 6²+8² = 100."
+        },
+        "check": {
+          "question": "2, 3 : 13 :: 9, 10 : ? (third value equals sum of squares)",
+          "answer": "181",
+          "feedback": "1. First pair: 2²+3² = 13.\n2. Apply the same rule: 9²+10² = 181.",
+          "options": [
+            "183",
+            "180",
+            "181",
+            "182"
+          ]
+        },
+        "verification": {
+          "kind": "numeric",
+          "rule": "Third value equals sum of squares",
+          "inputs": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "outputs": [
+            13,
+            41,
+            74,
+            100,
+            181
+          ]
+        }
+      }
+    ]
+  }
+]

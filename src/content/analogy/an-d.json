@@ -1,0 +1,750 @@
+[
+  {
+    "id": "AN-D",
+    "title": "Alphabet Analogy",
+    "concepts": [
+      {
+        "id": "AN-D-1",
+        "title": "Alphabet-position analogy",
+        "clue": "Convert each letter to forward position",
+        "explanation": "A=1 through Z=26. A pair can connect a letter group to its positions in order.",
+        "method": "Write the reference mapping (convert each letter to forward position); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (convert each letter to forward position); apply it to corresponding target positions. A is position 1, not zero.",
+        "trap": "A is position 1, not zero.",
+        "seconds": 15,
+        "example": "ACE : 1, 3, 5 :: BDF : ? (Convert each letter to forward position)",
+        "answer": "2, 4, 6",
+        "solution": "1. Reference: ACE → 1, 3, 5 using convert each letter to forward position.\n2. Target: BDF → 2, 4, 6 by the same mapping.",
+        "variant": {
+          "question": "ACE : 1, 3, 5 :: GIK : ? (Convert each letter to forward position)",
+          "answer": "7, 9, 11",
+          "solution": "1. Reference: ACE → 1, 3, 5 using convert each letter to forward position.\n2. Target: GIK → 7, 9, 11 by the same mapping."
+        },
+        "advanced": {
+          "question": "ACE : 1, 3, 5 :: JLN : ? (Convert each letter to forward position)",
+          "answer": "10, 12, 14",
+          "solution": "1. Reference: ACE → 1, 3, 5 using convert each letter to forward position.\n2. Target: JLN → 10, 12, 14 by the same mapping."
+        },
+        "check": {
+          "question": "ACE : 1, 3, 5 :: MOP : ? (Convert each letter to forward position)",
+          "answer": "13, 15, 16",
+          "feedback": "1. Reference: ACE → 1, 3, 5 using convert each letter to forward position.\n2. Target: MOP → 13, 15, 16 by the same mapping.",
+          "options": [
+            "1, 3, 5",
+            "2, 4, 6",
+            "7, 9, 11",
+            "10, 12, 14",
+            "13, 15, 16"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Convert each letter to forward position",
+          "inputs": [
+            "ACE",
+            "BDF",
+            "GIK",
+            "JLN",
+            "MOP"
+          ],
+          "outputs": [
+            "1, 3, 5",
+            "2, 4, 6",
+            "7, 9, 11",
+            "10, 12, 14",
+            "13, 15, 16"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-2",
+        "title": "Forward letter shifting",
+        "clue": "Shift each letter forward by 3",
+        "explanation": "A constant positive movement maps each letter to a new position.",
+        "method": "Write the reference mapping (shift each letter forward by 3); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (shift each letter forward by 3); apply it to corresponding target positions. Count movement, not the starting letter.",
+        "trap": "Count movement, not the starting letter.",
+        "seconds": 15,
+        "example": "ABC : DEF :: DEF : ? (Shift each letter forward by 3)",
+        "answer": "GHI",
+        "solution": "1. Reference: ABC → DEF using shift each letter forward by 3.\n2. Target: DEF → GHI by the same mapping.",
+        "variant": {
+          "question": "ABC : DEF :: GHI : ? (Shift each letter forward by 3)",
+          "answer": "JKL",
+          "solution": "1. Reference: ABC → DEF using shift each letter forward by 3.\n2. Target: GHI → JKL by the same mapping."
+        },
+        "advanced": {
+          "question": "ABC : DEF :: JKL : ? (Shift each letter forward by 3)",
+          "answer": "MNO",
+          "solution": "1. Reference: ABC → DEF using shift each letter forward by 3.\n2. Target: JKL → MNO by the same mapping."
+        },
+        "check": {
+          "question": "ABC : DEF :: MNO : ? (Shift each letter forward by 3)",
+          "answer": "PQR",
+          "feedback": "1. Reference: ABC → DEF using shift each letter forward by 3.\n2. Target: MNO → PQR by the same mapping.",
+          "options": [
+            "GHI",
+            "JKL",
+            "MNO",
+            "PQR",
+            "DEF"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Shift each letter forward by 3",
+          "inputs": [
+            "ABC",
+            "DEF",
+            "GHI",
+            "JKL",
+            "MNO"
+          ],
+          "outputs": [
+            "DEF",
+            "GHI",
+            "JKL",
+            "MNO",
+            "PQR"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-3",
+        "title": "Backward letter shifting",
+        "clue": "Shift each letter backward by 2",
+        "explanation": "A constant negative shift subtracts the same number of alphabet positions.",
+        "method": "Write the reference mapping (shift each letter backward by 2); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (shift each letter backward by 2); apply it to corresponding target positions. Do not reverse the group order.",
+        "trap": "Do not reverse the group order.",
+        "seconds": 15,
+        "example": "DEF : BCD :: GHI : ? (Shift each letter backward by 2)",
+        "answer": "EFG",
+        "solution": "1. Reference: DEF → BCD using shift each letter backward by 2.\n2. Target: GHI → EFG by the same mapping.",
+        "variant": {
+          "question": "DEF : BCD :: JKL : ? (Shift each letter backward by 2)",
+          "answer": "HIJ",
+          "solution": "1. Reference: DEF → BCD using shift each letter backward by 2.\n2. Target: JKL → HIJ by the same mapping."
+        },
+        "advanced": {
+          "question": "DEF : BCD :: MNO : ? (Shift each letter backward by 2)",
+          "answer": "KLM",
+          "solution": "1. Reference: DEF → BCD using shift each letter backward by 2.\n2. Target: MNO → KLM by the same mapping."
+        },
+        "check": {
+          "question": "DEF : BCD :: PQR : ? (Shift each letter backward by 2)",
+          "answer": "NOP",
+          "feedback": "1. Reference: DEF → BCD using shift each letter backward by 2.\n2. Target: PQR → NOP by the same mapping.",
+          "options": [
+            "HIJ",
+            "KLM",
+            "NOP",
+            "BCD",
+            "EFG"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Shift each letter backward by 2",
+          "inputs": [
+            "DEF",
+            "GHI",
+            "JKL",
+            "MNO",
+            "PQR"
+          ],
+          "outputs": [
+            "BCD",
+            "EFG",
+            "HIJ",
+            "KLM",
+            "NOP"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-4",
+        "title": "Increasing letter shifts",
+        "clue": "Apply shifts +1,+2,+3",
+        "explanation": "A multi-letter analogy may use a different shift in each column, increasing across positions.",
+        "method": "Write the reference mapping (apply shifts +1,+2,+3); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (apply shifts +1,+2,+3); apply it to corresponding target positions. Do not apply the final shift to every letter.",
+        "trap": "Do not apply the final shift to every letter.",
+        "seconds": 15,
+        "example": "ABC : BDF :: DEF : ? (Apply shifts +1,+2,+3)",
+        "answer": "EGI",
+        "solution": "1. Reference: ABC → BDF using apply shifts +1,+2,+3.\n2. Target: DEF → EGI by the same mapping.",
+        "variant": {
+          "question": "ABC : BDF :: GHI : ? (Apply shifts +1,+2,+3)",
+          "answer": "HJL",
+          "solution": "1. Reference: ABC → BDF using apply shifts +1,+2,+3.\n2. Target: GHI → HJL by the same mapping."
+        },
+        "advanced": {
+          "question": "ABC : BDF :: JKL : ? (Apply shifts +1,+2,+3)",
+          "answer": "KMO",
+          "solution": "1. Reference: ABC → BDF using apply shifts +1,+2,+3.\n2. Target: JKL → KMO by the same mapping."
+        },
+        "check": {
+          "question": "ABC : BDF :: MNO : ? (Apply shifts +1,+2,+3)",
+          "answer": "NPR",
+          "feedback": "1. Reference: ABC → BDF using apply shifts +1,+2,+3.\n2. Target: MNO → NPR by the same mapping.",
+          "options": [
+            "KMO",
+            "NPR",
+            "BDF",
+            "EGI",
+            "HJL"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Apply shifts +1,+2,+3",
+          "inputs": [
+            "ABC",
+            "DEF",
+            "GHI",
+            "JKL",
+            "MNO"
+          ],
+          "outputs": [
+            "BDF",
+            "EGI",
+            "HJL",
+            "KMO",
+            "NPR"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-5",
+        "title": "Decreasing letter shifts",
+        "clue": "Apply shifts +3,+2,+1",
+        "explanation": "Decreasing shifts change the offset across the group, not the order of letters.",
+        "method": "Write the reference mapping (apply shifts +3,+2,+1); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (apply shifts +3,+2,+1); apply it to corresponding target positions. The shifts decrease while all letters move forward.",
+        "trap": "The shifts decrease while all letters move forward.",
+        "seconds": 15,
+        "example": "ABC : DDD :: DEF : ? (Apply shifts +3,+2,+1)",
+        "answer": "GGG",
+        "solution": "1. Reference: ABC → DDD using apply shifts +3,+2,+1.\n2. Target: DEF → GGG by the same mapping.",
+        "variant": {
+          "question": "ABC : DDD :: GHI : ? (Apply shifts +3,+2,+1)",
+          "answer": "JJJ",
+          "solution": "1. Reference: ABC → DDD using apply shifts +3,+2,+1.\n2. Target: GHI → JJJ by the same mapping."
+        },
+        "advanced": {
+          "question": "ABC : DDD :: JKL : ? (Apply shifts +3,+2,+1)",
+          "answer": "MMM",
+          "solution": "1. Reference: ABC → DDD using apply shifts +3,+2,+1.\n2. Target: JKL → MMM by the same mapping."
+        },
+        "check": {
+          "question": "ABC : DDD :: MNO : ? (Apply shifts +3,+2,+1)",
+          "answer": "PPP",
+          "feedback": "1. Reference: ABC → DDD using apply shifts +3,+2,+1.\n2. Target: MNO → PPP by the same mapping.",
+          "options": [
+            "PPP",
+            "DDD",
+            "GGG",
+            "JJJ",
+            "MMM"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Apply shifts +3,+2,+1",
+          "inputs": [
+            "ABC",
+            "DEF",
+            "GHI",
+            "JKL",
+            "MNO"
+          ],
+          "outputs": [
+            "DDD",
+            "GGG",
+            "JJJ",
+            "MMM",
+            "PPP"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-6",
+        "title": "Alternating letter shifts",
+        "clue": "Alternate +2,−1",
+        "explanation": "The shift cycle repeats across letter positions. Odd and even positions use different offsets.",
+        "method": "Write the reference mapping (alternate +2,−1); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (alternate +2,−1); apply it to corresponding target positions. Start the cycle at the first letter of each group.",
+        "trap": "Start the cycle at the first letter of each group.",
+        "seconds": 15,
+        "example": "BCDE : DBFD :: FGHI : ? (Alternate +2,−1)",
+        "answer": "HFJH",
+        "solution": "1. Reference: BCDE → DBFD using alternate +2,−1.\n2. Target: FGHI → HFJH by the same mapping.",
+        "variant": {
+          "question": "BCDE : DBFD :: JKLM : ? (Alternate +2,−1)",
+          "answer": "LJNL",
+          "solution": "1. Reference: BCDE → DBFD using alternate +2,−1.\n2. Target: JKLM → LJNL by the same mapping."
+        },
+        "advanced": {
+          "question": "BCDE : DBFD :: NOPQ : ? (Alternate +2,−1)",
+          "answer": "PNRP",
+          "solution": "1. Reference: BCDE → DBFD using alternate +2,−1.\n2. Target: NOPQ → PNRP by the same mapping."
+        },
+        "check": {
+          "question": "BCDE : DBFD :: RSTU : ? (Alternate +2,−1)",
+          "answer": "TRVT",
+          "feedback": "1. Reference: BCDE → DBFD using alternate +2,−1.\n2. Target: RSTU → TRVT by the same mapping.",
+          "options": [
+            "DBFD",
+            "HFJH",
+            "LJNL",
+            "PNRP",
+            "TRVT"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Alternate +2,−1",
+          "inputs": [
+            "BCDE",
+            "FGHI",
+            "JKLM",
+            "NOPQ",
+            "RSTU"
+          ],
+          "outputs": [
+            "DBFD",
+            "HFJH",
+            "LJNL",
+            "PNRP",
+            "TRVT"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-7",
+        "title": "Opposite-alphabet analogy",
+        "clue": "Replace letters by opposite partners",
+        "explanation": "Opposite letter positions sum to 27; replace each independently.",
+        "method": "Write the reference mapping (replace letters by opposite partners); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (replace letters by opposite partners); apply it to corresponding target positions. Do not reverse the order of the group.",
+        "trap": "Do not reverse the order of the group.",
+        "seconds": 15,
+        "example": "ABC : ZYX :: DOG : ? (Replace letters by opposite partners)",
+        "answer": "WLT",
+        "solution": "1. Reference: ABC → ZYX using replace letters by opposite partners.\n2. Target: DOG → WLT by the same mapping.",
+        "variant": {
+          "question": "ABC : ZYX :: MAP : ? (Replace letters by opposite partners)",
+          "answer": "NZK",
+          "solution": "1. Reference: ABC → ZYX using replace letters by opposite partners.\n2. Target: MAP → NZK by the same mapping."
+        },
+        "advanced": {
+          "question": "ABC : ZYX :: SUN : ? (Replace letters by opposite partners)",
+          "answer": "HFM",
+          "solution": "1. Reference: ABC → ZYX using replace letters by opposite partners.\n2. Target: SUN → HFM by the same mapping."
+        },
+        "check": {
+          "question": "ABC : ZYX :: FAN : ? (Replace letters by opposite partners)",
+          "answer": "UZM",
+          "feedback": "1. Reference: ABC → ZYX using replace letters by opposite partners.\n2. Target: FAN → UZM by the same mapping.",
+          "options": [
+            "WLT",
+            "NZK",
+            "HFM",
+            "UZM",
+            "ZYX"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Replace letters by opposite partners",
+          "inputs": [
+            "ABC",
+            "DOG",
+            "MAP",
+            "SUN",
+            "FAN"
+          ],
+          "outputs": [
+            "ZYX",
+            "WLT",
+            "NZK",
+            "HFM",
+            "UZM"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-8",
+        "title": "Reverse-position analogy",
+        "clue": "Convert to ranks from Z",
+        "explanation": "Reverse rank is 27 minus forward rank. Output is a number, not an opposite letter.",
+        "method": "Write the reference mapping (convert to ranks from z); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (convert to ranks from z); apply it to corresponding target positions. Use 27 rather than 26.",
+        "trap": "Use 27 rather than 26.",
+        "seconds": 15,
+        "example": "ABC : 26, 25, 24 :: DEF : ? (Convert to ranks from Z)",
+        "answer": "23, 22, 21",
+        "solution": "1. Reference: ABC → 26, 25, 24 using convert to ranks from z.\n2. Target: DEF → 23, 22, 21 by the same mapping.",
+        "variant": {
+          "question": "ABC : 26, 25, 24 :: GHI : ? (Convert to ranks from Z)",
+          "answer": "20, 19, 18",
+          "solution": "1. Reference: ABC → 26, 25, 24 using convert to ranks from z.\n2. Target: GHI → 20, 19, 18 by the same mapping."
+        },
+        "advanced": {
+          "question": "ABC : 26, 25, 24 :: JKL : ? (Convert to ranks from Z)",
+          "answer": "17, 16, 15",
+          "solution": "1. Reference: ABC → 26, 25, 24 using convert to ranks from z.\n2. Target: JKL → 17, 16, 15 by the same mapping."
+        },
+        "check": {
+          "question": "ABC : 26, 25, 24 :: MNO : ? (Convert to ranks from Z)",
+          "answer": "14, 13, 12",
+          "feedback": "1. Reference: ABC → 26, 25, 24 using convert to ranks from z.\n2. Target: MNO → 14, 13, 12 by the same mapping.",
+          "options": [
+            "20, 19, 18",
+            "17, 16, 15",
+            "14, 13, 12",
+            "26, 25, 24",
+            "23, 22, 21"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Convert to ranks from Z",
+          "inputs": [
+            "ABC",
+            "DEF",
+            "GHI",
+            "JKL",
+            "MNO"
+          ],
+          "outputs": [
+            "26, 25, 24",
+            "23, 22, 21",
+            "20, 19, 18",
+            "17, 16, 15",
+            "14, 13, 12"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-9",
+        "title": "Double-letter analogy",
+        "clue": "First +2, second −2",
+        "explanation": "Two-letter groups may use separate column shifts. Compare each column independently.",
+        "method": "Write the reference mapping (first +2, second −2); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (first +2, second −2); apply it to corresponding target positions. Do not assume both letters move the same way.",
+        "trap": "Do not assume both letters move the same way.",
+        "seconds": 15,
+        "example": "CF : ED :: DI : ? (First +2, second −2)",
+        "answer": "FG",
+        "solution": "1. Reference: CF → ED using first +2, second −2.\n2. Target: DI → FG by the same mapping.",
+        "variant": {
+          "question": "CF : ED :: GL : ? (First +2, second −2)",
+          "answer": "IJ",
+          "solution": "1. Reference: CF → ED using first +2, second −2.\n2. Target: GL → IJ by the same mapping."
+        },
+        "advanced": {
+          "question": "CF : ED :: JM : ? (First +2, second −2)",
+          "answer": "LK",
+          "solution": "1. Reference: CF → ED using first +2, second −2.\n2. Target: JM → LK by the same mapping."
+        },
+        "check": {
+          "question": "CF : ED :: PQ : ? (First +2, second −2)",
+          "answer": "RO",
+          "feedback": "1. Reference: CF → ED using first +2, second −2.\n2. Target: PQ → RO by the same mapping.",
+          "options": [
+            "LK",
+            "RO",
+            "ED",
+            "FG",
+            "IJ"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "First +2, second −2",
+          "inputs": [
+            "CF",
+            "DI",
+            "GL",
+            "JM",
+            "PQ"
+          ],
+          "outputs": [
+            "ED",
+            "FG",
+            "IJ",
+            "LK",
+            "RO"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-10",
+        "title": "Triple-letter analogy",
+        "clue": "Apply +1,+3,−1",
+        "explanation": "Each of three positions can carry its own offset. Keep original order.",
+        "method": "Write the reference mapping (apply +1,+3,−1); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (apply +1,+3,−1); apply it to corresponding target positions. Do not reuse the first offset for all three columns.",
+        "trap": "Do not reuse the first offset for all three columns.",
+        "seconds": 15,
+        "example": "BCD : CFC :: EFG : ? (Apply +1,+3,−1)",
+        "answer": "FIF",
+        "solution": "1. Reference: BCD → CFC using apply +1,+3,−1.\n2. Target: EFG → FIF by the same mapping.",
+        "variant": {
+          "question": "BCD : CFC :: HIJ : ? (Apply +1,+3,−1)",
+          "answer": "ILI",
+          "solution": "1. Reference: BCD → CFC using apply +1,+3,−1.\n2. Target: HIJ → ILI by the same mapping."
+        },
+        "advanced": {
+          "question": "BCD : CFC :: KLM : ? (Apply +1,+3,−1)",
+          "answer": "LOL",
+          "solution": "1. Reference: BCD → CFC using apply +1,+3,−1.\n2. Target: KLM → LOL by the same mapping."
+        },
+        "check": {
+          "question": "BCD : CFC :: NOP : ? (Apply +1,+3,−1)",
+          "answer": "ORO",
+          "feedback": "1. Reference: BCD → CFC using apply +1,+3,−1.\n2. Target: NOP → ORO by the same mapping.",
+          "options": [
+            "ORO",
+            "CFC",
+            "FIF",
+            "ILI",
+            "LOL"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Apply +1,+3,−1",
+          "inputs": [
+            "BCD",
+            "EFG",
+            "HIJ",
+            "KLM",
+            "NOP"
+          ],
+          "outputs": [
+            "CFC",
+            "FIF",
+            "ILI",
+            "LOL",
+            "ORO"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-11",
+        "title": "Multiple-letter group analogy",
+        "clue": "Apply +1,+2,+3,+4",
+        "explanation": "Longer letter groups extend independent column transformations. Record each offset before solving.",
+        "method": "Write the reference mapping (apply +1,+2,+3,+4); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (apply +1,+2,+3,+4); apply it to corresponding target positions. Do not drop a character when translating.",
+        "trap": "Do not drop a character when translating.",
+        "seconds": 15,
+        "example": "ABCD : BDFH :: EFGH : ? (Apply +1,+2,+3,+4)",
+        "answer": "FHJL",
+        "solution": "1. Reference: ABCD → BDFH using apply +1,+2,+3,+4.\n2. Target: EFGH → FHJL by the same mapping.",
+        "variant": {
+          "question": "ABCD : BDFH :: IJKL : ? (Apply +1,+2,+3,+4)",
+          "answer": "JLNP",
+          "solution": "1. Reference: ABCD → BDFH using apply +1,+2,+3,+4.\n2. Target: IJKL → JLNP by the same mapping."
+        },
+        "advanced": {
+          "question": "ABCD : BDFH :: MNOP : ? (Apply +1,+2,+3,+4)",
+          "answer": "NPRT",
+          "solution": "1. Reference: ABCD → BDFH using apply +1,+2,+3,+4.\n2. Target: MNOP → NPRT by the same mapping."
+        },
+        "check": {
+          "question": "ABCD : BDFH :: QRST : ? (Apply +1,+2,+3,+4)",
+          "answer": "RTVX",
+          "feedback": "1. Reference: ABCD → BDFH using apply +1,+2,+3,+4.\n2. Target: QRST → RTVX by the same mapping.",
+          "options": [
+            "BDFH",
+            "FHJL",
+            "JLNP",
+            "NPRT",
+            "RTVX"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Apply +1,+2,+3,+4",
+          "inputs": [
+            "ABCD",
+            "EFGH",
+            "IJKL",
+            "MNOP",
+            "QRST"
+          ],
+          "outputs": [
+            "BDFH",
+            "FHJL",
+            "JLNP",
+            "NPRT",
+            "RTVX"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-12",
+        "title": "Letter reversal and rotation",
+        "clue": "Rotate left by one position",
+        "explanation": "Rotation moves the first character to the end while preserving the order of remaining characters. Reversal would flip all positions.",
+        "method": "Write the reference mapping (rotate left by one position); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (rotate left by one position); apply it to corresponding target positions. Do not confuse rotation with reversal.",
+        "trap": "Do not confuse rotation with reversal.",
+        "seconds": 15,
+        "example": "ABCD : BCDA :: MATH : ? (Rotate left by one position)",
+        "answer": "ATHM",
+        "solution": "1. Reference: ABCD → BCDA using rotate left by one position.\n2. Target: MATH → ATHM by the same mapping.",
+        "variant": {
+          "question": "ABCD : BCDA :: PLAN : ? (Rotate left by one position)",
+          "answer": "LANP",
+          "solution": "1. Reference: ABCD → BCDA using rotate left by one position.\n2. Target: PLAN → LANP by the same mapping."
+        },
+        "advanced": {
+          "question": "ABCD : BCDA :: BIRD : ? (Rotate left by one position)",
+          "answer": "IRDB",
+          "solution": "1. Reference: ABCD → BCDA using rotate left by one position.\n2. Target: BIRD → IRDB by the same mapping."
+        },
+        "check": {
+          "question": "ABCD : BCDA :: CODE : ? (Rotate left by one position)",
+          "answer": "ODEC",
+          "feedback": "1. Reference: ABCD → BCDA using rotate left by one position.\n2. Target: CODE → ODEC by the same mapping.",
+          "options": [
+            "ATHM",
+            "LANP",
+            "IRDB",
+            "ODEC",
+            "BCDA"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Rotate left by one position",
+          "inputs": [
+            "ABCD",
+            "MATH",
+            "PLAN",
+            "BIRD",
+            "CODE"
+          ],
+          "outputs": [
+            "BCDA",
+            "ATHM",
+            "LANP",
+            "IRDB",
+            "ODEC"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-13",
+        "title": "Letter rearrangement and substitution",
+        "clue": "Swap adjacent pairs then shift +1",
+        "explanation": "A transformation can first permute positions and then replace letters. Apply the operations in order.",
+        "method": "Write the reference mapping (swap adjacent pairs then shift +1); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (swap adjacent pairs then shift +1); apply it to corresponding target positions. Do not sort letters instead of swapping specified pairs.",
+        "trap": "Do not sort letters instead of swapping specified pairs.",
+        "seconds": 15,
+        "example": "ABCD : CBED :: EFGH : ? (Swap adjacent pairs then shift +1)",
+        "answer": "GFIH",
+        "solution": "1. Reference: ABCD → CBED using swap adjacent pairs then shift +1.\n2. Target: EFGH → GFIH by the same mapping.",
+        "variant": {
+          "question": "ABCD : CBED :: IJKL : ? (Swap adjacent pairs then shift +1)",
+          "answer": "KJML",
+          "solution": "1. Reference: ABCD → CBED using swap adjacent pairs then shift +1.\n2. Target: IJKL → KJML by the same mapping."
+        },
+        "advanced": {
+          "question": "ABCD : CBED :: MNOP : ? (Swap adjacent pairs then shift +1)",
+          "answer": "ONQP",
+          "solution": "1. Reference: ABCD → CBED using swap adjacent pairs then shift +1.\n2. Target: MNOP → ONQP by the same mapping."
+        },
+        "check": {
+          "question": "ABCD : CBED :: QRST : ? (Swap adjacent pairs then shift +1)",
+          "answer": "SRUT",
+          "feedback": "1. Reference: ABCD → CBED using swap adjacent pairs then shift +1.\n2. Target: QRST → SRUT by the same mapping.",
+          "options": [
+            "KJML",
+            "ONQP",
+            "SRUT",
+            "CBED",
+            "GFIH"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Swap adjacent pairs then shift +1",
+          "inputs": [
+            "ABCD",
+            "EFGH",
+            "IJKL",
+            "MNOP",
+            "QRST"
+          ],
+          "outputs": [
+            "CBED",
+            "GFIH",
+            "KJML",
+            "ONQP",
+            "SRUT"
+          ]
+        }
+      },
+      {
+        "id": "AN-D-14",
+        "title": "Cyclic alphabet analogy",
+        "clue": "Shift forward by 5 with wrap",
+        "explanation": "After Z, the alphabet returns to A. Calculate offsets modulo 26.",
+        "method": "Write the reference mapping (shift forward by 5 with wrap); apply it to corresponding target positions.",
+        "shortcut": "Write the reference mapping (shift forward by 5 with wrap); apply it to corresponding target positions. Do not interpret wrap as a backward jump.",
+        "trap": "Do not interpret wrap as a backward jump.",
+        "seconds": 15,
+        "example": "XYZ : CDE :: WXY : ? (Shift forward by 5 with wrap)",
+        "answer": "BCD",
+        "solution": "1. Reference: XYZ → CDE using shift forward by 5 with wrap.\n2. Target: WXY → BCD by the same mapping.",
+        "variant": {
+          "question": "XYZ : CDE :: VWX : ? (Shift forward by 5 with wrap)",
+          "answer": "ABC",
+          "solution": "1. Reference: XYZ → CDE using shift forward by 5 with wrap.\n2. Target: VWX → ABC by the same mapping."
+        },
+        "advanced": {
+          "question": "XYZ : CDE :: UVW : ? (Shift forward by 5 with wrap)",
+          "answer": "ZAB",
+          "solution": "1. Reference: XYZ → CDE using shift forward by 5 with wrap.\n2. Target: UVW → ZAB by the same mapping."
+        },
+        "check": {
+          "question": "XYZ : CDE :: ZAB : ? (Shift forward by 5 with wrap)",
+          "answer": "EFG",
+          "feedback": "1. Reference: XYZ → CDE using shift forward by 5 with wrap.\n2. Target: ZAB → EFG by the same mapping.",
+          "options": [
+            "ZAB",
+            "EFG",
+            "CDE",
+            "BCD",
+            "ABC"
+          ]
+        },
+        "verification": {
+          "kind": "transform",
+          "rule": "Shift forward by 5 with wrap",
+          "inputs": [
+            "XYZ",
+            "WXY",
+            "VWX",
+            "UVW",
+            "ZAB"
+          ],
+          "outputs": [
+            "CDE",
+            "BCD",
+            "ABC",
+            "ZAB",
+            "EFG"
+          ]
+        }
+      }
+    ]
+  }
+]

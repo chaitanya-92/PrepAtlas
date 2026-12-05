@@ -1,0 +1,288 @@
+[
+  {
+    "id": "AN-F",
+    "title": "Examination Question Formats",
+    "concepts": [
+      {
+        "id": "AN-F-1",
+        "title": "Direct or simple analogy",
+        "clue": "Direct relationship",
+        "explanation": "A standard analogy gives a complete pair and the first term of a second pair. Select the missing term using the same direction.",
+        "method": "State a precise relationship, then check the second pair.",
+        "shortcut": "State a precise relationship, then check the second pair. Avoid choosing a merely associated word.",
+        "trap": "Avoid choosing a merely associated word.",
+        "seconds": 25,
+        "example": "Pen : Writing :: Brush : ?",
+        "answer": "Painting",
+        "solution": "Pen is used for writing; brush is used for painting.",
+        "variant": {
+          "question": "Knife : Cutting :: Broom : ?",
+          "answer": "Sweeping",
+          "solution": "Both pairs connect tool to action."
+        },
+        "advanced": {
+          "question": "Oar : Rowing :: Pedal : ?",
+          "answer": "Pedalling",
+          "solution": "Both describe characteristic actions."
+        },
+        "check": {
+          "question": "Comb : Combing :: Eraser : ?",
+          "answer": "Erasing",
+          "feedback": "Tool to action."
+        }
+      },
+      {
+        "id": "AN-F-2",
+        "title": "Completing an analogous pair",
+        "clue": "Complete an unknown term",
+        "explanation": "A missing second term must satisfy the same relationship as the reference pair. The reference can contain numbers or letters.",
+        "method": "Identify operation and apply it to the known target.",
+        "shortcut": "Identify operation and apply it to the known target. Check the order of both pairs.",
+        "trap": "Check the order of both pairs.",
+        "seconds": 25,
+        "example": "4 : 16 :: 7 : ? (square rule)",
+        "answer": "49",
+        "solution": "4²=16; 7²=49.",
+        "variant": {
+          "question": "3 : 9 :: 8 : ? (square rule)",
+          "answer": "64",
+          "solution": "8²=64."
+        },
+        "advanced": {
+          "question": "5 : 25 :: 13 : ? (square rule)",
+          "answer": "169",
+          "solution": "13²=169."
+        },
+        "check": {
+          "question": "6 : 36 :: 11 : ? (square rule)",
+          "answer": "121",
+          "feedback": "11²=121."
+        }
+      },
+      {
+        "id": "AN-F-3",
+        "title": "Choosing a similar pair",
+        "clue": "Match the whole relationship",
+        "explanation": "Here the answer is a complete pair rather than one missing term. Both direction and category must match.",
+        "method": "Describe the given pair; test every candidate pair as a unit.",
+        "shortcut": "Describe the given pair; test every candidate pair as a unit. A pair with one matching word may have the wrong relationship.",
+        "trap": "A pair with one matching word may have the wrong relationship.",
+        "seconds": 25,
+        "example": "Wheel : Car. Choose similar: Page : Book / Book : Page / Car : Road",
+        "answer": "Page : Book",
+        "solution": "Component → containing whole.",
+        "variant": {
+          "question": "Bird : Nest. Choose similar: Hive : Bee / Rabbit : Burrow / Bird : Fly",
+          "answer": "Rabbit : Burrow",
+          "solution": "Animal → dwelling."
+        },
+        "advanced": {
+          "question": "Author : Book. Choose similar: Painter : Brush / Baker : Bread / Bread : Flour",
+          "answer": "Baker : Bread",
+          "solution": "Producer → product."
+        },
+        "check": {
+          "question": "Petal : Flower. Choose similar: Tree : Leaf / Key : Keyboard / Rose : Garden",
+          "answer": "Key : Keyboard",
+          "feedback": "Component → whole."
+        }
+      },
+      {
+        "id": "AN-F-4",
+        "title": "Choosing a similar word",
+        "clue": "Shared category or relation",
+        "explanation": "A set of words can share a category or characteristic. Select an additional member at the same level of specificity.",
+        "method": "Identify the narrowest shared category, then eliminate outside words.",
+        "shortcut": "Identify the narrowest shared category, then eliminate outside words. Do not choose a broad category name when an example is requested.",
+        "trap": "Do not choose a broad category name when an example is requested.",
+        "seconds": 25,
+        "example": "Rose, Lily, Tulip. Choose: Lotus / Oak / Mango",
+        "answer": "Lotus",
+        "solution": "All are flowers.",
+        "variant": {
+          "question": "Copper, Iron, Zinc. Choose: Silver / Wood / Glass",
+          "answer": "Silver",
+          "solution": "All are metals."
+        },
+        "advanced": {
+          "question": "Violin, Cello, Viola. Choose: Double bass / Flute / Drum",
+          "answer": "Double bass",
+          "solution": "All are bowed string instruments."
+        },
+        "check": {
+          "question": "Eagle, Sparrow, Crow. Choose: Pigeon / Bat / Butterfly",
+          "answer": "Pigeon",
+          "feedback": "All are birds."
+        }
+      },
+      {
+        "id": "AN-F-5",
+        "title": "Double analogy",
+        "clue": "Two missing terms",
+        "explanation": "A double analogy may omit one term from each pair and require a pair of replacements. The replacements must jointly satisfy the stated relationship.",
+        "method": "Read the choices as ordered tuples; test both pairs simultaneously.",
+        "shortcut": "Read the choices as ordered tuples; test both pairs simultaneously. Do not solve one blank independently of the other.",
+        "trap": "Do not solve one blank independently of the other.",
+        "seconds": 25,
+        "example": "? : Book :: Baker : ? (creator → product)",
+        "answer": "Author, Bread",
+        "solution": "Author creates books; baker makes bread.",
+        "variant": {
+          "question": "? : Nest :: Bee : ? (animal → dwelling)",
+          "answer": "Bird, Hive",
+          "solution": "Bird lives in nest; bee lives in hive."
+        },
+        "advanced": {
+          "question": "? : 49 :: 12 : ? (square rule)",
+          "answer": "7, 144",
+          "solution": "7²=49; 12²=144; positive inputs."
+        },
+        "check": {
+          "question": "? : Puppy :: Cat : ? (species → young)",
+          "answer": "Dog, Kitten",
+          "feedback": "Dog–puppy and cat–kitten."
+        }
+      },
+      {
+        "id": "AN-F-6",
+        "title": "Multiple-word analogy",
+        "clue": "Three related terms",
+        "explanation": "Some analogies compare groups of three words. Identify the role of every position, not merely a single pair.",
+        "method": "Label each role, then fill the missing role in the target group.",
+        "shortcut": "Label each role, then fill the missing role in the target group. Do not reverse producer, tool and product.",
+        "trap": "Do not reverse producer, tool and product.",
+        "seconds": 25,
+        "example": "Carpenter : Saw : Furniture :: Tailor : Needle : ?",
+        "answer": "Clothes",
+        "solution": "Worker, tool, product.",
+        "variant": {
+          "question": "Author : Pen : Book :: Painter : Brush : ?",
+          "answer": "Painting",
+          "solution": "Creator, tool, product."
+        },
+        "advanced": {
+          "question": "Farmer : Field : Crop :: Baker : Bakery : ?",
+          "answer": "Bread",
+          "solution": "Worker, workplace, product."
+        },
+        "check": {
+          "question": "Chef : Kitchen : Meal :: Potter : Workshop : ?",
+          "answer": "Pot",
+          "feedback": "Worker, workplace, product."
+        }
+      },
+      {
+        "id": "AN-F-7",
+        "title": "Detecting analogous relationships",
+        "clue": "Identify matching relationship",
+        "explanation": "This format asks which pair has an equivalent relation, sometimes among several unrelated examples.",
+        "method": "Use a short relational sentence for the reference and compare candidate sentences.",
+        "shortcut": "Use a short relational sentence for the reference and compare candidate sentences. Similarity of words is weaker evidence than similarity of relationships.",
+        "trap": "Similarity of words is weaker evidence than similarity of relationships.",
+        "seconds": 25,
+        "example": "Thermometer : Temperature. Match: Clock : Time / Clock : Wall / Clock : Hand",
+        "answer": "Clock : Time",
+        "solution": "Instrument → measured quantity.",
+        "variant": {
+          "question": "Lion : Lioness. Match: Ram : Ewe / Dog : Puppy / Cat : Meow",
+          "answer": "Ram : Ewe",
+          "solution": "Male → female."
+        },
+        "advanced": {
+          "question": "Sugar : Sweet. Match: Salt : Salty / Salt : Shaker / Sweet : Sugar",
+          "answer": "Salt : Salty",
+          "solution": "Object → typical taste."
+        },
+        "check": {
+          "question": "Sparrow : Bird. Match: Trout : Fish / Fish : Water / Bird : Nest",
+          "answer": "Trout : Fish",
+          "feedback": "Example → category."
+        }
+      },
+      {
+        "id": "AN-F-8",
+        "title": "Missing first or middle element",
+        "clue": "Invert the reference operation",
+        "explanation": "A missing input requires reversing the operation inferred from the complete pair. In verbal analogies, reverse the role description.",
+        "method": "Recover the unknown using the inverse rule, then verify forward.",
+        "shortcut": "Recover the unknown using the inverse rule, then verify forward. Subtract offsets before dividing when inverting an affine rule.",
+        "trap": "Subtract offsets before dividing when inverting an affine rule.",
+        "seconds": 25,
+        "example": "? : 35 :: 9 : 45 (multiply by 5)",
+        "answer": "7",
+        "solution": "35÷5=7.",
+        "variant": {
+          "question": "? : 27 :: 4 : 64 (positive cubes)",
+          "answer": "3",
+          "solution": "Cube root of 27 is 3."
+        },
+        "advanced": {
+          "question": "8 : ? :: 11 : 34 (multiply by 3 then add 1)",
+          "answer": "25",
+          "solution": "8×3+1=25."
+        },
+        "check": {
+          "question": "? : 22 :: 9 : 28 (multiply by 3 then add 1)",
+          "answer": "7",
+          "feedback": "(22−1)÷3=7."
+        }
+      },
+      {
+        "id": "AN-F-9",
+        "title": "Multiple missing elements",
+        "clue": "Solve a tuple of blanks",
+        "explanation": "Multiple blanks require a known relationship or enough constraints to identify both values. Return them in their original order.",
+        "method": "Use the reference rule for every blank; verify each completed pair.",
+        "shortcut": "Use the reference rule for every blank; verify each completed pair. A single unconstrained pair may not determine two blanks.",
+        "trap": "A single unconstrained pair may not determine two blanks.",
+        "seconds": 25,
+        "example": "3 : 9 :: 5 : ? :: ? : 81 (positive squares)",
+        "answer": "25, 9",
+        "solution": "5²=25 and √81=9.",
+        "variant": {
+          "question": "4 : 12 :: ? : 21 :: 10 : ? (multiply by 3)",
+          "answer": "7, 30",
+          "solution": "21÷3=7; 10×3=30."
+        },
+        "advanced": {
+          "question": "2 : 8 :: 5 : ? :: ? : 216 (positive cubes)",
+          "answer": "125, 6",
+          "solution": "5³=125; ∛216=6."
+        },
+        "check": {
+          "question": "6 : 13 :: ? : 19 :: 11 : ? (2n+1)",
+          "answer": "9, 23",
+          "feedback": "(19−1)÷2=9; 2×11+1=23."
+        }
+      },
+      {
+        "id": "AN-F-10",
+        "title": "Advanced mixed and ambiguous analogy questions",
+        "clue": "Check competing plausible rules",
+        "explanation": "A single numeric pair can fit many rules. An analogy is not mathematically unique without additional constraints or suitable options. Prefer transparent intended rules and flag genuine ambiguity.",
+        "method": "Compare plausible rules; use explicit constraints or more reference pairs.",
+        "shortcut": "Compare plausible rules; use explicit constraints or more reference pairs. Do not pretend one rule is uniquely implied by a single pair.",
+        "trap": "Do not pretend one rule is uniquely implied by a single pair.",
+        "seconds": 25,
+        "example": "2 : 4 :: 3 : ? — give doubling and squaring results in that order.",
+        "answer": "6, 9",
+        "solution": "Doubling gives 6; squaring gives 9. Both fit 2:4.",
+        "variant": {
+          "question": "3 : 9 :: 5 : ? — give tripling and squaring results.",
+          "answer": "15, 25",
+          "solution": "Tripling gives 15; squaring gives 25."
+        },
+        "advanced": {
+          "question": "2 : 5 and 4 : 9. Under affine rule 2n+1, 7 : ?",
+          "answer": "15",
+          "solution": "Both reference pairs fit 2n+1; 7×2+1=15."
+        },
+        "check": {
+          "question": "4 : 16 :: 6 : ? — give ×4 and square results in that order.",
+          "answer": "24, 36",
+          "feedback": "Both fit the reference pair."
+        }
+      }
+    ]
+  }
+]

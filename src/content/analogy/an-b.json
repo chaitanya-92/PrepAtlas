@@ -1,0 +1,960 @@
+[
+  {
+    "id": "AN-B",
+    "title": "Word Analogy",
+    "concepts": [
+      {
+        "id": "AN-B-1",
+        "title": "Synonyms",
+        "clue": "Near-equivalent meaning",
+        "explanation": "Synonyms share a meaning in a particular context. They need not be interchangeable in every sentence.",
+        "method": "Say the first pair as a sentence expressing \"Near-equivalent meaning\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Near-equivalent meaning\". Replace its first term with the new term and preserve the direction. Check meaning rather than spelling or sound.",
+        "trap": "Check meaning rather than spelling or sound.",
+        "seconds": 10,
+        "example": "Happy : Joyful :: Begin : ?",
+        "answer": "Commence",
+        "solution": "1. Happy → Joyful: Near-equivalent meaning.\n2. Apply the same directed relationship to Begin.\n3. Begin → Commence.",
+        "variant": {
+          "question": "Happy : Joyful :: Rapid : ?",
+          "answer": "Swift",
+          "solution": "1. Happy → Joyful: Near-equivalent meaning.\n2. Apply the same directed relationship to Rapid.\n3. Rapid → Swift."
+        },
+        "advanced": {
+          "question": "Happy : Joyful :: Quiet : ?",
+          "answer": "Silent",
+          "solution": "1. Happy → Joyful: Near-equivalent meaning.\n2. Apply the same directed relationship to Quiet.\n3. Quiet → Silent."
+        },
+        "check": {
+          "question": "Happy : Joyful :: Brave : ? Choose: Joyful / Commence / Swift / Courageous.",
+          "answer": "Courageous",
+          "feedback": "1. Happy → Joyful: Near-equivalent meaning.\n2. Apply the same directed relationship to Brave.\n3. Brave → Courageous.",
+          "options": [
+            "Joyful",
+            "Commence",
+            "Swift",
+            "Courageous"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-2",
+        "title": "Antonyms",
+        "clue": "Opposite meaning",
+        "explanation": "Antonyms express opposing properties or actions. Keep the same grammatical role and sense of the word.",
+        "method": "Say the first pair as a sentence expressing \"Opposite meaning\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Opposite meaning\". Replace its first term with the new term and preserve the direction. A word can have multiple opposites depending on context.",
+        "trap": "A word can have multiple opposites depending on context.",
+        "seconds": 10,
+        "example": "Hot : Cold :: Early : ?",
+        "answer": "Late",
+        "solution": "1. Hot → Cold: Opposite meaning.\n2. Apply the same directed relationship to Early.\n3. Early → Late.",
+        "variant": {
+          "question": "Hot : Cold :: Accept : ?",
+          "answer": "Reject",
+          "solution": "1. Hot → Cold: Opposite meaning.\n2. Apply the same directed relationship to Accept.\n3. Accept → Reject."
+        },
+        "advanced": {
+          "question": "Hot : Cold :: Expand : ?",
+          "answer": "Contract",
+          "solution": "1. Hot → Cold: Opposite meaning.\n2. Apply the same directed relationship to Expand.\n3. Expand → Contract."
+        },
+        "check": {
+          "question": "Hot : Cold :: Victory : ? Choose: Late / Reject / Defeat / Cold.",
+          "answer": "Defeat",
+          "feedback": "1. Hot → Cold: Opposite meaning.\n2. Apply the same directed relationship to Victory.\n3. Victory → Defeat.",
+          "options": [
+            "Late",
+            "Reject",
+            "Defeat",
+            "Cold"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-3",
+        "title": "Degree of intensity",
+        "clue": "Milder to stronger expression",
+        "explanation": "Some words describe the same quality at different intensities. The direction moves from a weaker degree to a stronger one.",
+        "method": "Say the first pair as a sentence expressing \"Milder to stronger expression\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Milder to stronger expression\". Replace its first term with the new term and preserve the direction. Do not mistake intensity for an opposite.",
+        "trap": "Do not mistake intensity for an opposite.",
+        "seconds": 10,
+        "example": "Warm : Hot :: Cool : ?",
+        "answer": "Cold",
+        "solution": "1. Warm → Hot: Milder to stronger expression.\n2. Apply the same directed relationship to Cool.\n3. Cool → Cold.",
+        "variant": {
+          "question": "Warm : Hot :: Annoyed : ?",
+          "answer": "Furious",
+          "solution": "1. Warm → Hot: Milder to stronger expression.\n2. Apply the same directed relationship to Annoyed.\n3. Annoyed → Furious."
+        },
+        "advanced": {
+          "question": "Warm : Hot :: Worried : ?",
+          "answer": "Alarmed",
+          "solution": "Both describe a move to a stronger degree of the same quality."
+        },
+        "check": {
+          "question": "Warm : Hot :: Concerned : ? Choose: Furious / Terrified / Hot / Cold.",
+          "answer": "Terrified",
+          "feedback": "1. Warm → Hot: Milder to stronger expression.\n2. Apply the same directed relationship to Concerned.\n3. Concerned → Terrified.",
+          "options": [
+            "Furious",
+            "Terrified",
+            "Hot",
+            "Cold"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-4",
+        "title": "Person and profession",
+        "clue": "Practitioner to field",
+        "explanation": "A practitioner works in a particular professional discipline. Distinguish the discipline from the workplace or instrument.",
+        "method": "Say the first pair as a sentence expressing \"Practitioner to field\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Practitioner to field\". Replace its first term with the new term and preserve the direction. A practitioner may work in many places.",
+        "trap": "A practitioner may work in many places.",
+        "seconds": 10,
+        "example": "Physician : Medicine :: Architect : ?",
+        "answer": "Architecture",
+        "solution": "1. Physician → Medicine: Practitioner to field.\n2. Apply the same directed relationship to Architect.\n3. Architect → Architecture.",
+        "variant": {
+          "question": "Physician : Medicine :: Lawyer : ?",
+          "answer": "Law",
+          "solution": "1. Physician → Medicine: Practitioner to field.\n2. Apply the same directed relationship to Lawyer.\n3. Lawyer → Law."
+        },
+        "advanced": {
+          "question": "Physician : Medicine :: Chemist : ?",
+          "answer": "Chemistry",
+          "solution": "1. Physician → Medicine: Practitioner to field.\n2. Apply the same directed relationship to Chemist.\n3. Chemist → Chemistry."
+        },
+        "check": {
+          "question": "Physician : Medicine :: Accountant : ? Choose: Accounting / Medicine / Architecture / Law.",
+          "answer": "Accounting",
+          "feedback": "1. Physician → Medicine: Practitioner to field.\n2. Apply the same directed relationship to Accountant.\n3. Accountant → Accounting.",
+          "options": [
+            "Accounting",
+            "Medicine",
+            "Architecture",
+            "Law"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-5",
+        "title": "Profession and workplace",
+        "clue": "Worker to typical workplace",
+        "explanation": "The second term identifies a conventional location where the person performs the job.",
+        "method": "Say the first pair as a sentence expressing \"Worker to typical workplace\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Worker to typical workplace\". Replace its first term with the new term and preserve the direction. A workplace is not the same as the field of study.",
+        "trap": "A workplace is not the same as the field of study.",
+        "seconds": 10,
+        "example": "Librarian : Library :: Chef : ?",
+        "answer": "Kitchen",
+        "solution": "1. Librarian → Library: Worker to typical workplace.\n2. Apply the same directed relationship to Chef.\n3. Chef → Kitchen.",
+        "variant": {
+          "question": "Librarian : Library :: Mechanic : ?",
+          "answer": "Garage",
+          "solution": "1. Librarian → Library: Worker to typical workplace.\n2. Apply the same directed relationship to Mechanic.\n3. Mechanic → Garage."
+        },
+        "advanced": {
+          "question": "Librarian : Library :: Teacher : ?",
+          "answer": "Classroom",
+          "solution": "1. Librarian → Library: Worker to typical workplace.\n2. Apply the same directed relationship to Teacher.\n3. Teacher → Classroom."
+        },
+        "check": {
+          "question": "Librarian : Library :: Pharmacist : ? Choose: Library / Kitchen / Garage / Pharmacy.",
+          "answer": "Pharmacy",
+          "feedback": "1. Librarian → Library: Worker to typical workplace.\n2. Apply the same directed relationship to Pharmacist.\n3. Pharmacist → Pharmacy.",
+          "options": [
+            "Library",
+            "Kitchen",
+            "Garage",
+            "Pharmacy"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-6",
+        "title": "Worker and instrument",
+        "clue": "Worker to characteristic tool",
+        "explanation": "Many professions use specialised tools. Choose an instrument associated with the worker's core task rather than the product produced.",
+        "method": "Say the first pair as a sentence expressing \"Worker to characteristic tool\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Worker to characteristic tool\". Replace its first term with the new term and preserve the direction. A workplace or raw material is not an instrument.",
+        "trap": "A workplace or raw material is not an instrument.",
+        "seconds": 10,
+        "example": "Carpenter : Saw :: Surgeon : ?",
+        "answer": "Scalpel",
+        "solution": "1. Carpenter → Saw: Worker to characteristic tool.\n2. Apply the same directed relationship to Surgeon.\n3. Surgeon → Scalpel.",
+        "variant": {
+          "question": "Carpenter : Saw :: Painter : ?",
+          "answer": "Brush",
+          "solution": "1. Carpenter → Saw: Worker to characteristic tool.\n2. Apply the same directed relationship to Painter.\n3. Painter → Brush."
+        },
+        "advanced": {
+          "question": "Carpenter : Saw :: Photographer : ?",
+          "answer": "Camera",
+          "solution": "1. Carpenter → Saw: Worker to characteristic tool.\n2. Apply the same directed relationship to Photographer.\n3. Photographer → Camera."
+        },
+        "check": {
+          "question": "Carpenter : Saw :: Tailor : ? Choose: Scalpel / Brush / Needle / Saw.",
+          "answer": "Needle",
+          "feedback": "1. Carpenter → Saw: Worker to characteristic tool.\n2. Apply the same directed relationship to Tailor.\n3. Tailor → Needle.",
+          "options": [
+            "Scalpel",
+            "Brush",
+            "Needle",
+            "Saw"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-7",
+        "title": "Instrument and function",
+        "clue": "Instrument to main action",
+        "explanation": "An instrument is designed to perform an action. Match the action, not the object acted upon.",
+        "method": "Say the first pair as a sentence expressing \"Instrument to main action\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Instrument to main action\". Replace its first term with the new term and preserve the direction. Avoid a secondary function if a primary function is available.",
+        "trap": "Avoid a secondary function if a primary function is available.",
+        "seconds": 10,
+        "example": "Knife : Cutting :: Broom : ?",
+        "answer": "Sweeping",
+        "solution": "1. Knife → Cutting: Instrument to main action.\n2. Apply the same directed relationship to Broom.\n3. Broom → Sweeping.",
+        "variant": {
+          "question": "Knife : Cutting :: Pen : ?",
+          "answer": "Writing",
+          "solution": "1. Knife → Cutting: Instrument to main action.\n2. Apply the same directed relationship to Pen.\n3. Pen → Writing."
+        },
+        "advanced": {
+          "question": "Knife : Cutting :: Comb : ?",
+          "answer": "Combing",
+          "solution": "1. Knife → Cutting: Instrument to main action.\n2. Apply the same directed relationship to Comb.\n3. Comb → Combing."
+        },
+        "check": {
+          "question": "Knife : Cutting :: Hammer : ? Choose: Writing / Driving nails / Cutting / Sweeping.",
+          "answer": "Driving nails",
+          "feedback": "1. Knife → Cutting: Instrument to main action.\n2. Apply the same directed relationship to Hammer.\n3. Hammer → Driving nails.",
+          "options": [
+            "Writing",
+            "Driving nails",
+            "Cutting",
+            "Sweeping"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-8",
+        "title": "Instrument and measurement",
+        "clue": "Instrument to measured quantity",
+        "explanation": "A measuring device is linked to the physical quantity it measures, not to a unit or a numerical reading.",
+        "method": "Say the first pair as a sentence expressing \"Instrument to measured quantity\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Instrument to measured quantity\". Replace its first term with the new term and preserve the direction. Temperature is a quantity; Celsius is a scale.",
+        "trap": "Temperature is a quantity; Celsius is a scale.",
+        "seconds": 10,
+        "example": "Thermometer : Temperature :: Barometer : ?",
+        "answer": "Pressure",
+        "solution": "1. Thermometer → Temperature: Instrument to measured quantity.\n2. Apply the same directed relationship to Barometer.\n3. Barometer → Pressure.",
+        "variant": {
+          "question": "Thermometer : Temperature :: Speedometer : ?",
+          "answer": "Speed",
+          "solution": "1. Thermometer → Temperature: Instrument to measured quantity.\n2. Apply the same directed relationship to Speedometer.\n3. Speedometer → Speed."
+        },
+        "advanced": {
+          "question": "Thermometer : Temperature :: Voltmeter : ?",
+          "answer": "Voltage",
+          "solution": "1. Thermometer → Temperature: Instrument to measured quantity.\n2. Apply the same directed relationship to Voltmeter.\n3. Voltmeter → Voltage."
+        },
+        "check": {
+          "question": "Thermometer : Temperature :: Ammeter : ? Choose: Current / Temperature / Pressure / Speed.",
+          "answer": "Current",
+          "feedback": "1. Thermometer → Temperature: Instrument to measured quantity.\n2. Apply the same directed relationship to Ammeter.\n3. Ammeter → Current.",
+          "options": [
+            "Current",
+            "Temperature",
+            "Pressure",
+            "Speed"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-9",
+        "title": "Object and purpose",
+        "clue": "Object to intended purpose",
+        "explanation": "The purpose explains why an object is used. It can differ from its immediate mechanical action.",
+        "method": "Say the first pair as a sentence expressing \"Object to intended purpose\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Object to intended purpose\". Replace its first term with the new term and preserve the direction. Keep the level of purpose consistent.",
+        "trap": "Keep the level of purpose consistent.",
+        "seconds": 10,
+        "example": "Umbrella : Rain protection :: Helmet : ?",
+        "answer": "Head protection",
+        "solution": "1. Umbrella → Rain protection: Object to intended purpose.\n2. Apply the same directed relationship to Helmet.\n3. Helmet → Head protection.",
+        "variant": {
+          "question": "Umbrella : Rain protection :: Alarm : ?",
+          "answer": "Warning",
+          "solution": "1. Umbrella → Rain protection: Object to intended purpose.\n2. Apply the same directed relationship to Alarm.\n3. Alarm → Warning."
+        },
+        "advanced": {
+          "question": "Umbrella : Rain protection :: Lock : ?",
+          "answer": "Security",
+          "solution": "1. Umbrella → Rain protection: Object to intended purpose.\n2. Apply the same directed relationship to Lock.\n3. Lock → Security."
+        },
+        "check": {
+          "question": "Umbrella : Rain protection :: Refrigerator : ? Choose: Rain protection / Head protection / Warning / Food preservation.",
+          "answer": "Food preservation",
+          "feedback": "1. Umbrella → Rain protection: Object to intended purpose.\n2. Apply the same directed relationship to Refrigerator.\n3. Refrigerator → Food preservation.",
+          "options": [
+            "Rain protection",
+            "Head protection",
+            "Warning",
+            "Food preservation"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-10",
+        "title": "Object and raw material",
+        "clue": "Product to typical source material",
+        "explanation": "A manufactured product is associated with a material from which it is commonly made. Some products admit several materials, so options matter.",
+        "method": "Say the first pair as a sentence expressing \"Product to typical source material\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Product to typical source material\". Replace its first term with the new term and preserve the direction. Do not confuse the maker with the material.",
+        "trap": "Do not confuse the maker with the material.",
+        "seconds": 10,
+        "example": "Paper : Wood pulp :: Glass : ?",
+        "answer": "Silica sand",
+        "solution": "1. Paper → Wood pulp: Product to typical source material.\n2. Apply the same directed relationship to Glass.\n3. Glass → Silica sand.",
+        "variant": {
+          "question": "Paper : Wood pulp :: Brick : ?",
+          "answer": "Clay",
+          "solution": "1. Paper → Wood pulp: Product to typical source material.\n2. Apply the same directed relationship to Brick.\n3. Brick → Clay."
+        },
+        "advanced": {
+          "question": "Paper : Wood pulp :: Leather : ?",
+          "answer": "Animal hide",
+          "solution": "1. Paper → Wood pulp: Product to typical source material.\n2. Apply the same directed relationship to Leather.\n3. Leather → Animal hide."
+        },
+        "check": {
+          "question": "Paper : Wood pulp :: Steel : ? Choose: Silica sand / Clay / Iron / Wood pulp.",
+          "answer": "Iron",
+          "feedback": "1. Paper → Wood pulp: Product to typical source material.\n2. Apply the same directed relationship to Steel.\n3. Steel → Iron.",
+          "options": [
+            "Silica sand",
+            "Clay",
+            "Iron",
+            "Wood pulp"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-11",
+        "title": "Producer and product",
+        "clue": "Creator to output",
+        "explanation": "The second term is a typical output made by the first person or organism.",
+        "method": "Say the first pair as a sentence expressing \"Creator to output\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Creator to output\". Replace its first term with the new term and preserve the direction. Do not reverse the maker-product order.",
+        "trap": "Do not reverse the maker-product order.",
+        "seconds": 10,
+        "example": "Author : Book :: Composer : ?",
+        "answer": "Music",
+        "solution": "1. Author → Book: Creator to output.\n2. Apply the same directed relationship to Composer.\n3. Composer → Music.",
+        "variant": {
+          "question": "Author : Book :: Potter : ?",
+          "answer": "Pot",
+          "solution": "1. Author → Book: Creator to output.\n2. Apply the same directed relationship to Potter.\n3. Potter → Pot."
+        },
+        "advanced": {
+          "question": "Author : Book :: Baker : ?",
+          "answer": "Bread",
+          "solution": "1. Author → Book: Creator to output.\n2. Apply the same directed relationship to Baker.\n3. Baker → Bread."
+        },
+        "check": {
+          "question": "Author : Book :: Sculptor : ? Choose: Pot / Sculpture / Book / Music.",
+          "answer": "Sculpture",
+          "feedback": "1. Author → Book: Creator to output.\n2. Apply the same directed relationship to Sculptor.\n3. Sculptor → Sculpture.",
+          "options": [
+            "Pot",
+            "Sculpture",
+            "Book",
+            "Music"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-12",
+        "title": "Part and whole",
+        "clue": "Component to containing whole",
+        "explanation": "A component is physically or functionally included in a larger whole.",
+        "method": "Say the first pair as a sentence expressing \"Component to containing whole\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Component to containing whole\". Replace its first term with the new term and preserve the direction. A member of a group is related but not necessarily a physical component.",
+        "trap": "A member of a group is related but not necessarily a physical component.",
+        "seconds": 10,
+        "example": "Wheel : Car :: Page : ?",
+        "answer": "Book",
+        "solution": "1. Wheel → Car: Component to containing whole.\n2. Apply the same directed relationship to Page.\n3. Page → Book.",
+        "variant": {
+          "question": "Wheel : Car :: Petal : ?",
+          "answer": "Flower",
+          "solution": "1. Wheel → Car: Component to containing whole.\n2. Apply the same directed relationship to Petal.\n3. Petal → Flower."
+        },
+        "advanced": {
+          "question": "Wheel : Car :: Key : ?",
+          "answer": "Keyboard",
+          "solution": "1. Wheel → Car: Component to containing whole.\n2. Apply the same directed relationship to Key.\n3. Key → Keyboard."
+        },
+        "check": {
+          "question": "Wheel : Car :: Lens : ? Choose: Camera / Car / Book / Flower.",
+          "answer": "Camera",
+          "feedback": "1. Wheel → Car: Component to containing whole.\n2. Apply the same directed relationship to Lens.\n3. Lens → Camera.",
+          "options": [
+            "Camera",
+            "Car",
+            "Book",
+            "Flower"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-13",
+        "title": "Member and group",
+        "clue": "Individual to collective group",
+        "explanation": "The first term is an individual member of the collection named by the second.",
+        "method": "Say the first pair as a sentence expressing \"Individual to collective group\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Individual to collective group\". Replace its first term with the new term and preserve the direction. Do not confuse membership with material composition.",
+        "trap": "Do not confuse membership with material composition.",
+        "seconds": 10,
+        "example": "Soldier : Army :: Player : ?",
+        "answer": "Team",
+        "solution": "1. Soldier → Army: Individual to collective group.\n2. Apply the same directed relationship to Player.\n3. Player → Team.",
+        "variant": {
+          "question": "Soldier : Army :: Singer : ?",
+          "answer": "Choir",
+          "solution": "1. Soldier → Army: Individual to collective group.\n2. Apply the same directed relationship to Singer.\n3. Singer → Choir."
+        },
+        "advanced": {
+          "question": "Soldier : Army :: Sailor : ?",
+          "answer": "Crew",
+          "solution": "1. Soldier → Army: Individual to collective group.\n2. Apply the same directed relationship to Sailor.\n3. Sailor → Crew."
+        },
+        "check": {
+          "question": "Soldier : Army :: Musician : ? Choose: Army / Team / Choir / Orchestra.",
+          "answer": "Orchestra",
+          "feedback": "1. Soldier → Army: Individual to collective group.\n2. Apply the same directed relationship to Musician.\n3. Musician → Orchestra.",
+          "options": [
+            "Army",
+            "Team",
+            "Choir",
+            "Orchestra"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-14",
+        "title": "Object and category",
+        "clue": "Example to immediate class",
+        "explanation": "The second term names the class to which the first belongs. Use the same category level on both sides.",
+        "method": "Say the first pair as a sentence expressing \"Example to immediate class\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Example to immediate class\". Replace its first term with the new term and preserve the direction. Choose a precise category rather than any true broad label.",
+        "trap": "Choose a precise category rather than any true broad label.",
+        "seconds": 10,
+        "example": "Mango : Fruit :: Rose : ?",
+        "answer": "Flower",
+        "solution": "1. Mango → Fruit: Example to immediate class.\n2. Apply the same directed relationship to Rose.\n3. Rose → Flower.",
+        "variant": {
+          "question": "Mango : Fruit :: Eagle : ?",
+          "answer": "Bird",
+          "solution": "1. Mango → Fruit: Example to immediate class.\n2. Apply the same directed relationship to Eagle.\n3. Eagle → Bird."
+        },
+        "advanced": {
+          "question": "Mango : Fruit :: Trout : ?",
+          "answer": "Fish",
+          "solution": "1. Mango → Fruit: Example to immediate class.\n2. Apply the same directed relationship to Trout.\n3. Trout → Fish."
+        },
+        "check": {
+          "question": "Mango : Fruit :: Copper : ? Choose: Flower / Bird / Metal / Fruit.",
+          "answer": "Metal",
+          "feedback": "1. Mango → Fruit: Example to immediate class.\n2. Apply the same directed relationship to Copper.\n3. Copper → Metal.",
+          "options": [
+            "Flower",
+            "Bird",
+            "Metal",
+            "Fruit"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-15",
+        "title": "Male and female",
+        "clue": "Male animal to female counterpart",
+        "explanation": "Some animals have conventional sex-specific names. Match the male term to the female of the same species.",
+        "method": "Say the first pair as a sentence expressing \"Male animal to female counterpart\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Male animal to female counterpart\". Replace its first term with the new term and preserve the direction. Do not choose a young animal or an unrelated species.",
+        "trap": "Do not choose a young animal or an unrelated species.",
+        "seconds": 10,
+        "example": "Lion : Lioness :: Bull : ?",
+        "answer": "Cow",
+        "solution": "1. Lion → Lioness: Male animal to female counterpart.\n2. Apply the same directed relationship to Bull.\n3. Bull → Cow.",
+        "variant": {
+          "question": "Lion : Lioness :: Ram : ?",
+          "answer": "Ewe",
+          "solution": "1. Lion → Lioness: Male animal to female counterpart.\n2. Apply the same directed relationship to Ram.\n3. Ram → Ewe."
+        },
+        "advanced": {
+          "question": "Lion : Lioness :: Stallion : ?",
+          "answer": "Mare",
+          "solution": "1. Lion → Lioness: Male animal to female counterpart.\n2. Apply the same directed relationship to Stallion.\n3. Stallion → Mare."
+        },
+        "check": {
+          "question": "Lion : Lioness :: Rooster : ? Choose: Ewe / Hen / Lioness / Cow.",
+          "answer": "Hen",
+          "feedback": "1. Lion → Lioness: Male animal to female counterpart.\n2. Apply the same directed relationship to Rooster.\n3. Rooster → Hen.",
+          "options": [
+            "Ewe",
+            "Hen",
+            "Lioness",
+            "Cow"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-16",
+        "title": "Animal and offspring",
+        "clue": "Adult species to young",
+        "explanation": "Species often have standard terms for their young. The relation is parent species to juvenile name, regardless of sex.",
+        "method": "Say the first pair as a sentence expressing \"Adult species to young\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Adult species to young\". Replace its first term with the new term and preserve the direction. A generic word such as baby is less precise than the expected animal term.",
+        "trap": "A generic word such as baby is less precise than the expected animal term.",
+        "seconds": 10,
+        "example": "Dog : Puppy :: Cat : ?",
+        "answer": "Kitten",
+        "solution": "1. Dog → Puppy: Adult species to young.\n2. Apply the same directed relationship to Cat.\n3. Cat → Kitten.",
+        "variant": {
+          "question": "Dog : Puppy :: Horse : ?",
+          "answer": "Foal",
+          "solution": "1. Dog → Puppy: Adult species to young.\n2. Apply the same directed relationship to Horse.\n3. Horse → Foal."
+        },
+        "advanced": {
+          "question": "Dog : Puppy :: Sheep : ?",
+          "answer": "Lamb",
+          "solution": "1. Dog → Puppy: Adult species to young.\n2. Apply the same directed relationship to Sheep.\n3. Sheep → Lamb."
+        },
+        "check": {
+          "question": "Dog : Puppy :: Deer : ? Choose: Fawn / Puppy / Kitten / Foal.",
+          "answer": "Fawn",
+          "feedback": "1. Dog → Puppy: Adult species to young.\n2. Apply the same directed relationship to Deer.\n3. Deer → Fawn.",
+          "options": [
+            "Fawn",
+            "Puppy",
+            "Kitten",
+            "Foal"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-17",
+        "title": "Animal and habitat",
+        "clue": "Animal to typical dwelling",
+        "explanation": "A dwelling is a conventional place where an animal lives or shelters. It is not necessarily the entire ecosystem.",
+        "method": "Say the first pair as a sentence expressing \"Animal to typical dwelling\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Animal to typical dwelling\". Replace its first term with the new term and preserve the direction. Many animals have multiple habitats; choose the conventional dwelling.",
+        "trap": "Many animals have multiple habitats; choose the conventional dwelling.",
+        "seconds": 10,
+        "example": "Bird : Nest :: Rabbit : ?",
+        "answer": "Burrow",
+        "solution": "1. Bird → Nest: Animal to typical dwelling.\n2. Apply the same directed relationship to Rabbit.\n3. Rabbit → Burrow.",
+        "variant": {
+          "question": "Bird : Nest :: Bee : ?",
+          "answer": "Hive",
+          "solution": "1. Bird → Nest: Animal to typical dwelling.\n2. Apply the same directed relationship to Bee.\n3. Bee → Hive."
+        },
+        "advanced": {
+          "question": "Bird : Nest :: Horse : ?",
+          "answer": "Stable",
+          "solution": "1. Bird → Nest: Animal to typical dwelling.\n2. Apply the same directed relationship to Horse.\n3. Horse → Stable."
+        },
+        "check": {
+          "question": "Bird : Nest :: Dog : ? Choose: Nest / Burrow / Hive / Kennel.",
+          "answer": "Kennel",
+          "feedback": "1. Bird → Nest: Animal to typical dwelling.\n2. Apply the same directed relationship to Dog.\n3. Dog → Kennel.",
+          "options": [
+            "Nest",
+            "Burrow",
+            "Hive",
+            "Kennel"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-18",
+        "title": "Animal and sound",
+        "clue": "Animal to characteristic vocalisation",
+        "explanation": "The second term names a typical sound associated with the animal. Match the conventional sound word.",
+        "method": "Say the first pair as a sentence expressing \"Animal to characteristic vocalisation\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Animal to characteristic vocalisation\". Replace its first term with the new term and preserve the direction. Do not confuse sound with movement.",
+        "trap": "Do not confuse sound with movement.",
+        "seconds": 10,
+        "example": "Dog : Bark :: Cat : ?",
+        "answer": "Meow",
+        "solution": "1. Dog → Bark: Animal to characteristic vocalisation.\n2. Apply the same directed relationship to Cat.\n3. Cat → Meow.",
+        "variant": {
+          "question": "Dog : Bark :: Cow : ?",
+          "answer": "Moo",
+          "solution": "1. Dog → Bark: Animal to characteristic vocalisation.\n2. Apply the same directed relationship to Cow.\n3. Cow → Moo."
+        },
+        "advanced": {
+          "question": "Dog : Bark :: Lion : ?",
+          "answer": "Roar",
+          "solution": "1. Dog → Bark: Animal to characteristic vocalisation.\n2. Apply the same directed relationship to Lion.\n3. Lion → Roar."
+        },
+        "check": {
+          "question": "Dog : Bark :: Frog : ? Choose: Meow / Moo / Croak / Bark.",
+          "answer": "Croak",
+          "feedback": "1. Dog → Bark: Animal to characteristic vocalisation.\n2. Apply the same directed relationship to Frog.\n3. Frog → Croak.",
+          "options": [
+            "Meow",
+            "Moo",
+            "Croak",
+            "Bark"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-19",
+        "title": "Animal and movement",
+        "clue": "Animal to characteristic locomotion",
+        "explanation": "Animals have characteristic modes of movement, even though several modes can be possible.",
+        "method": "Say the first pair as a sentence expressing \"Animal to characteristic locomotion\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Animal to characteristic locomotion\". Replace its first term with the new term and preserve the direction. Prefer the conventional movement specified by the relation.",
+        "trap": "Prefer the conventional movement specified by the relation.",
+        "seconds": 10,
+        "example": "Snake : Slither :: Fish : ?",
+        "answer": "Swim",
+        "solution": "1. Snake → Slither: Animal to characteristic locomotion.\n2. Apply the same directed relationship to Fish.\n3. Fish → Swim.",
+        "variant": {
+          "question": "Snake : Slither :: Bird : ?",
+          "answer": "Fly",
+          "solution": "1. Snake → Slither: Animal to characteristic locomotion.\n2. Apply the same directed relationship to Bird.\n3. Bird → Fly."
+        },
+        "advanced": {
+          "question": "Snake : Slither :: Kangaroo : ?",
+          "answer": "Hop",
+          "solution": "1. Snake → Slither: Animal to characteristic locomotion.\n2. Apply the same directed relationship to Kangaroo.\n3. Kangaroo → Hop."
+        },
+        "check": {
+          "question": "Snake : Slither :: Horse : ? Choose: Fly / Gallop / Slither / Swim.",
+          "answer": "Gallop",
+          "feedback": "1. Snake → Slither: Animal to characteristic locomotion.\n2. Apply the same directed relationship to Horse.\n3. Horse → Gallop.",
+          "options": [
+            "Fly",
+            "Gallop",
+            "Slither",
+            "Swim"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-20",
+        "title": "Cause and effect",
+        "clue": "Cause to possible consequence",
+        "explanation": "The first term can produce the second. The relation need not imply the effect always occurs.",
+        "method": "Say the first pair as a sentence expressing \"Cause to possible consequence\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Cause to possible consequence\". Replace its first term with the new term and preserve the direction. Do not treat association as a guaranteed causal law.",
+        "trap": "Do not treat association as a guaranteed causal law.",
+        "seconds": 10,
+        "example": "Infection : Fever :: Friction : ?",
+        "answer": "Heat",
+        "solution": "1. Infection → Fever: Cause to possible consequence.\n2. Apply the same directed relationship to Friction.\n3. Friction → Heat.",
+        "variant": {
+          "question": "Infection : Fever :: Rain : ?",
+          "answer": "Flooding",
+          "solution": "1. Infection → Fever: Cause to possible consequence.\n2. Apply the same directed relationship to Rain.\n3. Rain → Flooding."
+        },
+        "advanced": {
+          "question": "Infection : Fever :: Drought : ?",
+          "answer": "Crop failure",
+          "solution": "1. Infection → Fever: Cause to possible consequence.\n2. Apply the same directed relationship to Drought.\n3. Drought → Crop failure."
+        },
+        "check": {
+          "question": "Infection : Fever :: Impact : ? Choose: Dent / Fever / Heat / Flooding.",
+          "answer": "Dent",
+          "feedback": "1. Infection → Fever: Cause to possible consequence.\n2. Apply the same directed relationship to Impact.\n3. Impact → Dent.",
+          "options": [
+            "Dent",
+            "Fever",
+            "Heat",
+            "Flooding"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-21",
+        "title": "Action and result",
+        "clue": "Process to typical outcome",
+        "explanation": "The first term is an action or process; the second is a common outcome of that action.",
+        "method": "Say the first pair as a sentence expressing \"Process to typical outcome\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Process to typical outcome\". Replace its first term with the new term and preserve the direction. A possible outcome is not a guaranteed result.",
+        "trap": "A possible outcome is not a guaranteed result.",
+        "seconds": 10,
+        "example": "Freezing water : Ice formation :: Studying : ?",
+        "answer": "Learning",
+        "solution": "Freezing water produces ice; studying can produce learning.",
+        "variant": {
+          "question": "Heating : Ice melting :: Planting : ?",
+          "answer": "Growth",
+          "solution": "1. Heating → Ice melting: Process to typical outcome.\n2. Apply the same directed relationship to Planting.\n3. Planting → Growth."
+        },
+        "advanced": {
+          "question": "Heating : Ice melting :: Practising : ?",
+          "answer": "Improvement",
+          "solution": "1. Heating → Ice melting: Process to typical outcome.\n2. Apply the same directed relationship to Practising.\n3. Practising → Improvement."
+        },
+        "check": {
+          "question": "Heating : Ice melting :: Cooking : ? Choose: Ice melting / Learning / Growth / Prepared food.",
+          "answer": "Prepared food",
+          "feedback": "1. Heating → Ice melting: Process to typical outcome.\n2. Apply the same directed relationship to Cooking.\n3. Cooking → Prepared food.",
+          "options": [
+            "Ice melting",
+            "Learning",
+            "Growth",
+            "Prepared food"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-22",
+        "title": "Problem and remedy",
+        "clue": "Need to typical corrective response",
+        "explanation": "The second term is a response intended to address the first problem or need.",
+        "method": "Say the first pair as a sentence expressing \"Need to typical corrective response\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Need to typical corrective response\". Replace its first term with the new term and preserve the direction. Avoid claiming that one remedy works in every situation.",
+        "trap": "Avoid claiming that one remedy works in every situation.",
+        "seconds": 10,
+        "example": "Thirst : Water :: Hunger : ?",
+        "answer": "Food",
+        "solution": "1. Thirst → Water: Need to typical corrective response.\n2. Apply the same directed relationship to Hunger.\n3. Hunger → Food.",
+        "variant": {
+          "question": "Thirst : Water :: Darkness : ?",
+          "answer": "Light",
+          "solution": "1. Thirst → Water: Need to typical corrective response.\n2. Apply the same directed relationship to Darkness.\n3. Darkness → Light."
+        },
+        "advanced": {
+          "question": "Thirst : Water :: Cold weather : ?",
+          "answer": "Warm clothing",
+          "solution": "1. Thirst → Water: Need to typical corrective response.\n2. Apply the same directed relationship to Cold weather.\n3. Cold weather → Warm clothing."
+        },
+        "check": {
+          "question": "Thirst : Water :: Ignorance : ? Choose: Food / Light / Education / Water.",
+          "answer": "Education",
+          "feedback": "1. Thirst → Water: Need to typical corrective response.\n2. Apply the same directed relationship to Ignorance.\n3. Ignorance → Education.",
+          "options": [
+            "Food",
+            "Light",
+            "Education",
+            "Water"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-23",
+        "title": "Sequence and developmental stages",
+        "clue": "Earlier stage to later stage",
+        "explanation": "The pair expresses chronological development of the same entity. It is not merely two events occurring near each other.",
+        "method": "Say the first pair as a sentence expressing \"Earlier stage to later stage\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Earlier stage to later stage\". Replace its first term with the new term and preserve the direction. Check direction in time.",
+        "trap": "Check direction in time.",
+        "seconds": 10,
+        "example": "Seed : Seedling :: Egg : ?",
+        "answer": "Chick",
+        "solution": "1. Seed → Seedling: Earlier stage to later stage.\n2. Apply the same directed relationship to Egg.\n3. Egg → Chick.",
+        "variant": {
+          "question": "Seed : Seedling :: Caterpillar : ?",
+          "answer": "Butterfly",
+          "solution": "1. Seed → Seedling: Earlier stage to later stage.\n2. Apply the same directed relationship to Caterpillar.\n3. Caterpillar → Butterfly."
+        },
+        "advanced": {
+          "question": "Seed : Seedling :: Infant : ?",
+          "answer": "Adult",
+          "solution": "1. Seed → Seedling: Earlier stage to later stage.\n2. Apply the same directed relationship to Infant.\n3. Infant → Adult."
+        },
+        "check": {
+          "question": "Seed : Seedling :: Bud : ? Choose: Butterfly / Flower / Seedling / Chick.",
+          "answer": "Flower",
+          "feedback": "1. Seed → Seedling: Earlier stage to later stage.\n2. Apply the same directed relationship to Bud.\n3. Bud → Flower.",
+          "options": [
+            "Butterfly",
+            "Flower",
+            "Seedling",
+            "Chick"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-24",
+        "title": "Country and capital",
+        "clue": "Country to national capital",
+        "explanation": "The capital is the designated seat of government or official capital of a country. Learn stable facts and check disputed or changing cases separately.",
+        "method": "Say the first pair as a sentence expressing \"Country to national capital\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Country to national capital\". Replace its first term with the new term and preserve the direction. Largest city is not necessarily the capital.",
+        "trap": "Largest city is not necessarily the capital.",
+        "seconds": 10,
+        "example": "India : New Delhi :: Japan : ?",
+        "answer": "Tokyo",
+        "solution": "1. India → New Delhi: Country to national capital.\n2. Apply the same directed relationship to Japan.\n3. Japan → Tokyo.",
+        "variant": {
+          "question": "India : New Delhi :: France : ?",
+          "answer": "Paris",
+          "solution": "1. India → New Delhi: Country to national capital.\n2. Apply the same directed relationship to France.\n3. France → Paris."
+        },
+        "advanced": {
+          "question": "India : New Delhi :: Italy : ?",
+          "answer": "Rome",
+          "solution": "1. India → New Delhi: Country to national capital.\n2. Apply the same directed relationship to Italy.\n3. Italy → Rome."
+        },
+        "check": {
+          "question": "India : New Delhi :: Canada : ? Choose: Ottawa / New Delhi / Tokyo / Paris.",
+          "answer": "Ottawa",
+          "feedback": "1. India → New Delhi: Country to national capital.\n2. Apply the same directed relationship to Canada.\n3. Canada → Ottawa.",
+          "options": [
+            "Ottawa",
+            "New Delhi",
+            "Tokyo",
+            "Paris"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-25",
+        "title": "Country and currency",
+        "clue": "Country to official currency",
+        "explanation": "The second term identifies the currency used by the named country. Countries can share currencies; the direction matters.",
+        "method": "Say the first pair as a sentence expressing \"Country to official currency\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Country to official currency\". Replace its first term with the new term and preserve the direction. Do not confuse currency with its symbol or a denomination.",
+        "trap": "Do not confuse currency with its symbol or a denomination.",
+        "seconds": 10,
+        "example": "Japan : Yen :: India : ?",
+        "answer": "Indian rupee",
+        "solution": "1. Japan → Yen: Country to official currency.\n2. Apply the same directed relationship to India.\n3. India → Indian rupee.",
+        "variant": {
+          "question": "Japan : Yen :: United Kingdom : ?",
+          "answer": "Pound sterling",
+          "solution": "1. Japan → Yen: Country to official currency.\n2. Apply the same directed relationship to United Kingdom.\n3. United Kingdom → Pound sterling."
+        },
+        "advanced": {
+          "question": "Japan : Yen :: Switzerland : ?",
+          "answer": "Swiss franc",
+          "solution": "1. Japan → Yen: Country to official currency.\n2. Apply the same directed relationship to Switzerland.\n3. Switzerland → Swiss franc."
+        },
+        "check": {
+          "question": "Japan : Yen :: Canada : ? Choose: Yen / Indian rupee / Pound sterling / Canadian dollar.",
+          "answer": "Canadian dollar",
+          "feedback": "1. Japan → Yen: Country to official currency.\n2. Apply the same directed relationship to Canada.\n3. Canada → Canadian dollar.",
+          "options": [
+            "Yen",
+            "Indian rupee",
+            "Pound sterling",
+            "Canadian dollar"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-26",
+        "title": "Subject and field of study",
+        "clue": "Discipline to object of study",
+        "explanation": "A discipline is named for the phenomena it investigates. Match the specific subject matter rather than the occupation.",
+        "method": "Say the first pair as a sentence expressing \"Discipline to object of study\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Discipline to object of study\". Replace its first term with the new term and preserve the direction. Botany is a discipline; botanist is a person.",
+        "trap": "Botany is a discipline; botanist is a person.",
+        "seconds": 10,
+        "example": "Botany : Plants :: Zoology : ?",
+        "answer": "Animals",
+        "solution": "1. Botany → Plants: Discipline to object of study.\n2. Apply the same directed relationship to Zoology.\n3. Zoology → Animals.",
+        "variant": {
+          "question": "Botany : Plants :: Geology : ?",
+          "answer": "Earth",
+          "solution": "1. Botany → Plants: Discipline to object of study.\n2. Apply the same directed relationship to Geology.\n3. Geology → Earth."
+        },
+        "advanced": {
+          "question": "Botany : Plants :: Ornithology : ?",
+          "answer": "Birds",
+          "solution": "1. Botany → Plants: Discipline to object of study.\n2. Apply the same directed relationship to Ornithology.\n3. Ornithology → Birds."
+        },
+        "check": {
+          "question": "Botany : Plants :: Entomology : ? Choose: Animals / Earth / Insects / Plants.",
+          "answer": "Insects",
+          "feedback": "1. Botany → Plants: Discipline to object of study.\n2. Apply the same directed relationship to Entomology.\n3. Entomology → Insects.",
+          "options": [
+            "Animals",
+            "Earth",
+            "Insects",
+            "Plants"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-27",
+        "title": "Quantity and unit",
+        "clue": "Physical quantity to SI unit",
+        "explanation": "A quantity describes what is measured; a unit defines the standard scale. These examples use SI units.",
+        "method": "Say the first pair as a sentence expressing \"Physical quantity to SI unit\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Physical quantity to SI unit\". Replace its first term with the new term and preserve the direction. Do not substitute the measuring instrument for the unit.",
+        "trap": "Do not substitute the measuring instrument for the unit.",
+        "seconds": 10,
+        "example": "Mass : Kilogram :: Length : ?",
+        "answer": "Metre",
+        "solution": "1. Mass → Kilogram: Physical quantity to SI unit.\n2. Apply the same directed relationship to Length.\n3. Length → Metre.",
+        "variant": {
+          "question": "Mass : Kilogram :: Time : ?",
+          "answer": "Second",
+          "solution": "1. Mass → Kilogram: Physical quantity to SI unit.\n2. Apply the same directed relationship to Time.\n3. Time → Second."
+        },
+        "advanced": {
+          "question": "Mass : Kilogram :: Electric current : ?",
+          "answer": "Ampere",
+          "solution": "1. Mass → Kilogram: Physical quantity to SI unit.\n2. Apply the same directed relationship to Electric current.\n3. Electric current → Ampere."
+        },
+        "check": {
+          "question": "Mass : Kilogram :: Temperature : ? Choose: Second / Kelvin / Kilogram / Metre.",
+          "answer": "Kelvin",
+          "feedback": "1. Mass → Kilogram: Physical quantity to SI unit.\n2. Apply the same directed relationship to Temperature.\n3. Temperature → Kelvin.",
+          "options": [
+            "Second",
+            "Kelvin",
+            "Kilogram",
+            "Metre"
+          ]
+        }
+      },
+      {
+        "id": "AN-B-28",
+        "title": "Object and characteristic property",
+        "clue": "Object to defining or typical property",
+        "explanation": "The second term describes a characteristic of the first. Prefer the same kind of property across the analogy.",
+        "method": "Say the first pair as a sentence expressing \"Object to defining or typical property\". Replace its first term with the new term and preserve the direction.",
+        "shortcut": "Say the first pair as a sentence expressing \"Object to defining or typical property\". Replace its first term with the new term and preserve the direction. A typical property may have exceptions under different conditions.",
+        "trap": "A typical property may have exceptions under different conditions.",
+        "seconds": 10,
+        "example": "Ice : Cold :: Fire : ?",
+        "answer": "Hot",
+        "solution": "1. Ice → Cold: Object to defining or typical property.\n2. Apply the same directed relationship to Fire.\n3. Fire → Hot.",
+        "variant": {
+          "question": "Ice : Cold :: Sugar : ?",
+          "answer": "Sweet",
+          "solution": "1. Ice → Cold: Object to defining or typical property.\n2. Apply the same directed relationship to Sugar.\n3. Sugar → Sweet."
+        },
+        "advanced": {
+          "question": "Ice : Cold :: Lemon : ?",
+          "answer": "Sour",
+          "solution": "1. Ice → Cold: Object to defining or typical property.\n2. Apply the same directed relationship to Lemon.\n3. Lemon → Sour."
+        },
+        "check": {
+          "question": "Ice : Cold :: Salt : ? Choose: Salty / Cold / Hot / Sweet.",
+          "answer": "Salty",
+          "feedback": "1. Ice → Cold: Object to defining or typical property.\n2. Apply the same directed relationship to Salt.\n3. Salt → Salty.",
+          "options": [
+            "Salty",
+            "Cold",
+            "Hot",
+            "Sweet"
+          ]
+        }
+      }
+    ]
+  }
+]
