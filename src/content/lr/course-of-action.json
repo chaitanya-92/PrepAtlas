@@ -1,0 +1,148 @@
+[
+  {
+    "id": "LR19-1",
+    "title": "Practical response selection",
+    "concepts": [
+      {
+        "id": "LR19-1-1",
+        "title": "Address the stated problem",
+        "clue": "Address the stated problem",
+        "explanation": "A course of action should respond to the problem described, not to an invented unrelated concern. In exam questions, select actions under the stated facts and constraints.",
+        "method": "Identify immediate problem, likely mechanism and intended outcome.",
+        "shortcut": "Check whether the action can reasonably reduce the problem.",
+        "trap": "Do not choose unrelated actions just because they sound beneficial.",
+        "seconds": 35,
+        "example": "A report has missing required fields. Action: ask the author to complete them before submission. Appropriate?",
+        "answer": "Yes",
+        "solution": "Directly addresses missing fields.",
+        "variant": {
+          "question": "A library has a broken return scanner. Action: repaint its roof. Appropriate?",
+          "answer": "No",
+          "solution": "Unrelated to scanner."
+        },
+        "advanced": {
+          "question": "A classroom lacks chairs. Action: arrange adequate seating. Appropriate?",
+          "answer": "Yes",
+          "solution": "Addresses shortage."
+        },
+        "check": {
+          "question": "A meeting link is invalid. Action: send a corrected link. Appropriate?",
+          "answer": "Yes",
+          "feedback": "Targets the issue."
+        }
+      },
+      {
+        "id": "LR19-1-2",
+        "title": "Immediate versus long-term actions",
+        "clue": "Immediate versus long-term actions",
+        "explanation": "Immediate actions contain an urgent problem; long-term actions reduce recurrence. Both may be appropriate if they address distinct time horizons.",
+        "method": "Separate urgent containment from preventive action.",
+        "shortcut": "Stabilise first, then improve the process.",
+        "trap": "Do not substitute a long-term review for an urgent response.",
+        "seconds": 35,
+        "example": "A website is offline due to a known failed deployment. Immediate action under approved procedure: restore last working version. Appropriate?",
+        "answer": "Yes",
+        "solution": "Restores service.",
+        "variant": {
+          "question": "After restoration, investigate root cause and add tests. Appropriate?",
+          "answer": "Yes",
+          "solution": "Reduces recurrence."
+        },
+        "advanced": {
+          "question": "A report is due today and a known typo remains. Action: only discuss next year's writing policy. Sufficient immediate response?",
+          "answer": "No",
+          "solution": "Does not fix today's typo."
+        },
+        "check": {
+          "question": "A recurring scheduling conflict causes delays. Action: resolve today's conflict and review scheduling process. Appropriate?",
+          "answer": "Yes",
+          "feedback": "Both horizons addressed."
+        }
+      },
+      {
+        "id": "LR19-1-3",
+        "title": "Feasibility and proportionality",
+        "clue": "Feasibility and proportionality",
+        "explanation": "An action must be possible with stated resources and reasonably matched to the problem. Excessive action can create unnecessary costs.",
+        "method": "Check constraints and choose targeted actions.",
+        "shortcut": "Prefer repair of a small known fault over unnecessary replacement.",
+        "trap": "Do not assume unspecified authority or resources.",
+        "seconds": 35,
+        "example": "A single file has a typo. Action: correct the typo. Appropriate?",
+        "answer": "Yes",
+        "solution": "Targeted and feasible.",
+        "variant": {
+          "question": "A single file has a typo. Action: delete every project file. Appropriate?",
+          "answer": "No",
+          "solution": "Disproportionate."
+        },
+        "advanced": {
+          "question": "A tool requires an unavailable licence. Action: use it immediately without acquiring access. Feasible?",
+          "answer": "No",
+          "solution": "Stated constraint prevents use."
+        },
+        "check": {
+          "question": "A form lacks a signature. Action: obtain the required signature from authorised person. Appropriate?",
+          "answer": "Yes",
+          "feedback": "Targets requirement."
+        }
+      },
+      {
+        "id": "LR19-1-4",
+        "title": "Evidence gathering before decision",
+        "clue": "Evidence gathering before decision",
+        "explanation": "When the cause or facts are uncertain, a reversible evidence-gathering action can be appropriate before committing to a costly remedy.",
+        "method": "Identify missing information; gather targeted evidence and reassess.",
+        "shortcut": "Investigate when multiple explanations fit.",
+        "trap": "Do not punish or replace on an unsupported guess.",
+        "seconds": 35,
+        "example": "A device is slow; cause unknown. Action: inspect logs and resource usage. Appropriate?",
+        "answer": "Yes",
+        "solution": "Gathers diagnostic evidence.",
+        "variant": {
+          "question": "A shipment is late; reason unknown. Action: immediately accuse a named worker without evidence. Appropriate?",
+          "answer": "No",
+          "solution": "Unsupported blame."
+        },
+        "advanced": {
+          "question": "A survey has inconsistent counts. Action: check source records. Appropriate?",
+          "answer": "Yes",
+          "solution": "Verifies discrepancy."
+        },
+        "check": {
+          "question": "A process has unexplained errors. Action: reproduce and document them before redesign. Appropriate?",
+          "answer": "Yes",
+          "feedback": "Evidence first."
+        }
+      },
+      {
+        "id": "LR19-1-5",
+        "title": "Multiple courses of action",
+        "clue": "Multiple courses of action",
+        "explanation": "Several actions can be complementary, mutually exclusive or dependent on prior conditions. Evaluate each separately against problem and constraints.",
+        "method": "Test relevance and feasibility, then check whether actions conflict.",
+        "shortcut": "Containment and prevention may both follow.",
+        "trap": "Do not assume exactly one action is correct.",
+        "seconds": 35,
+        "example": "A database backup failed. I investigate failure; II rerun approved backup after correction. Which appropriate?",
+        "answer": "Both",
+        "solution": "Diagnosis and restoration.",
+        "variant": {
+          "question": "A typo in a memo. I fix typo; II destroy unrelated documents. Which appropriate?",
+          "answer": "I only",
+          "solution": "II unrelated and excessive."
+        },
+        "advanced": {
+          "question": "A booking confirmation missing. I check booking records; II contact support if unresolved. Which appropriate?",
+          "answer": "Both",
+          "solution": "Sequential sensible actions."
+        },
+        "check": {
+          "question": "A door label is wrong. I correct label; II replace all building doors. Which appropriate?",
+          "answer": "I only",
+          "feedback": "Local fix suffices."
+        }
+      }
+    ]
+  }
+]
