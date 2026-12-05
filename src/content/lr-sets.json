@@ -1,0 +1,1296 @@
+[
+  {
+    "id": "arr-1",
+    "chapter": "Seating Arrangements",
+    "title": "Six-person arrangement 1",
+    "context": "Six people A, B, C, D, E, F sit in one row facing north.\n• E sits at the left end.\n• A sits third right of E.\n• D sits immediately left of A.\n• F sits immediately left of C.\n• C is at the right end.",
+    "diagram": {
+      "kind": "seats",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "seats",
+      "labels": [
+        "E",
+        "B",
+        "D",
+        "A",
+        "F",
+        "C"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "clues": [
+        [
+          "at",
+          "E",
+          0
+        ],
+        [
+          "offset",
+          "A",
+          "E",
+          3
+        ],
+        [
+          "offset",
+          "D",
+          "A",
+          -1
+        ],
+        [
+          "offset",
+          "F",
+          "C",
+          -1
+        ],
+        [
+          "at",
+          "C",
+          5
+        ]
+      ],
+      "order": [
+        "E",
+        "B",
+        "D",
+        "A",
+        "F",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "arr-2",
+    "chapter": "Seating Arrangements",
+    "title": "Six-person arrangement 2",
+    "context": "Six people B, C, D, E, F, G sit in one row facing north.\n• F sits at the left end.\n• B sits third right of F.\n• E sits immediately left of B.\n• G sits immediately left of D.\n• D is at the right end.",
+    "diagram": {
+      "kind": "seats",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "seats",
+      "labels": [
+        "F",
+        "C",
+        "E",
+        "B",
+        "G",
+        "D"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "clues": [
+        [
+          "at",
+          "F",
+          0
+        ],
+        [
+          "offset",
+          "B",
+          "F",
+          3
+        ],
+        [
+          "offset",
+          "E",
+          "B",
+          -1
+        ],
+        [
+          "offset",
+          "G",
+          "D",
+          -1
+        ],
+        [
+          "at",
+          "D",
+          5
+        ]
+      ],
+      "order": [
+        "F",
+        "C",
+        "E",
+        "B",
+        "G",
+        "D"
+      ]
+    }
+  },
+  {
+    "id": "arr-3",
+    "chapter": "Seating Arrangements",
+    "title": "Six-person arrangement 3",
+    "context": "Six people C, D, E, F, G, H sit in one row facing north.\n• G sits at the left end.\n• C sits third right of G.\n• F sits immediately left of C.\n• H sits immediately left of E.\n• E is at the right end.",
+    "diagram": {
+      "kind": "seats",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "seats",
+      "labels": [
+        "G",
+        "D",
+        "F",
+        "C",
+        "H",
+        "E"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "clues": [
+        [
+          "at",
+          "G",
+          0
+        ],
+        [
+          "offset",
+          "C",
+          "G",
+          3
+        ],
+        [
+          "offset",
+          "F",
+          "C",
+          -1
+        ],
+        [
+          "offset",
+          "H",
+          "E",
+          -1
+        ],
+        [
+          "at",
+          "E",
+          5
+        ]
+      ],
+      "order": [
+        "G",
+        "D",
+        "F",
+        "C",
+        "H",
+        "E"
+      ]
+    }
+  },
+  {
+    "id": "arr-4",
+    "chapter": "Seating Arrangements",
+    "title": "Six-person arrangement 4",
+    "context": "Six people D, E, F, G, H, I sit in one row facing north.\n• E sits at the left end.\n• I sits third right of E.\n• D sits immediately left of I.\n• F sits immediately left of H.\n• H is at the right end.",
+    "diagram": {
+      "kind": "seats",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "seats",
+      "labels": [
+        "E",
+        "G",
+        "D",
+        "I",
+        "F",
+        "H"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "clues": [
+        [
+          "at",
+          "E",
+          0
+        ],
+        [
+          "offset",
+          "I",
+          "E",
+          3
+        ],
+        [
+          "offset",
+          "D",
+          "I",
+          -1
+        ],
+        [
+          "offset",
+          "F",
+          "H",
+          -1
+        ],
+        [
+          "at",
+          "H",
+          5
+        ]
+      ],
+      "order": [
+        "E",
+        "G",
+        "D",
+        "I",
+        "F",
+        "H"
+      ]
+    }
+  },
+  {
+    "id": "arr-5",
+    "chapter": "Seating Arrangements",
+    "title": "Six-person arrangement 5",
+    "context": "Six people E, F, G, H, I, J sit in one row facing north.\n• H sits at the left end.\n• G sits third right of H.\n• J sits immediately left of G.\n• I sits immediately left of F.\n• F is at the right end.",
+    "diagram": {
+      "kind": "seats",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "seats",
+      "labels": [
+        "H",
+        "E",
+        "J",
+        "G",
+        "I",
+        "F"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "clues": [
+        [
+          "at",
+          "H",
+          0
+        ],
+        [
+          "offset",
+          "G",
+          "H",
+          3
+        ],
+        [
+          "offset",
+          "J",
+          "G",
+          -1
+        ],
+        [
+          "offset",
+          "I",
+          "F",
+          -1
+        ],
+        [
+          "at",
+          "F",
+          5
+        ]
+      ],
+      "order": [
+        "H",
+        "E",
+        "J",
+        "G",
+        "I",
+        "F"
+      ]
+    }
+  },
+  {
+    "id": "arr-6",
+    "chapter": "Seating Arrangements",
+    "title": "Six-person arrangement 6",
+    "context": "Six people F, G, H, I, J, K sit in one row facing north.\n• I sits at the left end.\n• H sits third right of I.\n• K sits immediately left of H.\n• J sits immediately left of G.\n• G is at the right end.",
+    "diagram": {
+      "kind": "seats",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "seats",
+      "labels": [
+        "I",
+        "F",
+        "K",
+        "H",
+        "J",
+        "G"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K"
+      ],
+      "clues": [
+        [
+          "at",
+          "I",
+          0
+        ],
+        [
+          "offset",
+          "H",
+          "I",
+          3
+        ],
+        [
+          "offset",
+          "K",
+          "H",
+          -1
+        ],
+        [
+          "offset",
+          "J",
+          "G",
+          -1
+        ],
+        [
+          "at",
+          "G",
+          5
+        ]
+      ],
+      "order": [
+        "I",
+        "F",
+        "K",
+        "H",
+        "J",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "arr-7",
+    "chapter": "Seating Arrangements",
+    "title": "Six-person arrangement 7",
+    "context": "Six people G, H, I, J, K, L sit in one row facing north.\n• J sits at the left end.\n• I sits third right of J.\n• L sits immediately left of I.\n• K sits immediately left of H.\n• H is at the right end.",
+    "diagram": {
+      "kind": "seats",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "seats",
+      "labels": [
+        "J",
+        "G",
+        "L",
+        "I",
+        "K",
+        "H"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L"
+      ],
+      "clues": [
+        [
+          "at",
+          "J",
+          0
+        ],
+        [
+          "offset",
+          "I",
+          "J",
+          3
+        ],
+        [
+          "offset",
+          "L",
+          "I",
+          -1
+        ],
+        [
+          "offset",
+          "K",
+          "H",
+          -1
+        ],
+        [
+          "at",
+          "H",
+          5
+        ]
+      ],
+      "order": [
+        "J",
+        "G",
+        "L",
+        "I",
+        "K",
+        "H"
+      ]
+    }
+  },
+  {
+    "id": "arr-8",
+    "chapter": "Seating Arrangements",
+    "title": "Six-person arrangement 8",
+    "context": "Six people H, I, J, K, L, M sit in one row facing north.\n• H sits at the left end.\n• L sits third right of H.\n• J sits immediately left of L.\n• I sits immediately left of K.\n• K is at the right end.",
+    "diagram": {
+      "kind": "seats",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "seats",
+      "labels": [
+        "H",
+        "M",
+        "J",
+        "L",
+        "I",
+        "K"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M"
+      ],
+      "clues": [
+        [
+          "at",
+          "H",
+          0
+        ],
+        [
+          "offset",
+          "L",
+          "H",
+          3
+        ],
+        [
+          "offset",
+          "J",
+          "L",
+          -1
+        ],
+        [
+          "offset",
+          "I",
+          "K",
+          -1
+        ],
+        [
+          "at",
+          "K",
+          5
+        ]
+      ],
+      "order": [
+        "H",
+        "M",
+        "J",
+        "L",
+        "I",
+        "K"
+      ]
+    }
+  },
+  {
+    "id": "venn-1",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set survey 1",
+    "context": "Of 64 students, 30 take A, 28 take B, 25 take C; 12 take A and B, 10 take A and C, 9 take B and C, 4 take all three. Pair counts include the triple.",
+    "verification": {
+      "kind": "venn3",
+      "total": 64,
+      "A": 30,
+      "B": 28,
+      "C": 25,
+      "ab": 12,
+      "ac": 10,
+      "bc": 9,
+      "t": 4,
+      "regions": [
+        12,
+        11,
+        10,
+        8,
+        6,
+        5,
+        4,
+        8
+      ]
+    }
+  },
+  {
+    "id": "venn-2",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set survey 2",
+    "context": "Of 67 students, 32 take A, 29 take B, 26 take C; 13 take A and B, 11 take A and C, 10 take B and C, 5 take all three. Pair counts include the triple.",
+    "verification": {
+      "kind": "venn3",
+      "total": 67,
+      "A": 32,
+      "B": 29,
+      "C": 26,
+      "ab": 13,
+      "ac": 11,
+      "bc": 10,
+      "t": 5,
+      "regions": [
+        13,
+        11,
+        10,
+        8,
+        6,
+        5,
+        5,
+        9
+      ]
+    }
+  },
+  {
+    "id": "venn-3",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set survey 3",
+    "context": "Of 68 students, 34 take A, 30 take B, 27 take C; 14 take A and B, 12 take A and C, 11 take B and C, 4 take all three. Pair counts include the triple.",
+    "verification": {
+      "kind": "venn3",
+      "total": 68,
+      "A": 34,
+      "B": 30,
+      "C": 27,
+      "ab": 14,
+      "ac": 12,
+      "bc": 11,
+      "t": 4,
+      "regions": [
+        12,
+        9,
+        8,
+        10,
+        8,
+        7,
+        4,
+        10
+      ]
+    }
+  },
+  {
+    "id": "venn-4",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set survey 4",
+    "context": "Of 77 students, 36 take A, 31 take B, 28 take C; 12 take A and B, 13 take A and C, 9 take B and C, 5 take all three. Pair counts include the triple.",
+    "verification": {
+      "kind": "venn3",
+      "total": 77,
+      "A": 36,
+      "B": 31,
+      "C": 28,
+      "ab": 12,
+      "ac": 13,
+      "bc": 9,
+      "t": 5,
+      "regions": [
+        16,
+        15,
+        11,
+        7,
+        8,
+        4,
+        5,
+        11
+      ]
+    }
+  },
+  {
+    "id": "venn-5",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set survey 5",
+    "context": "Of 82 students, 38 take A, 32 take B, 29 take C; 13 take A and B, 10 take A and C, 10 take B and C, 4 take all three. Pair counts include the triple.",
+    "verification": {
+      "kind": "venn3",
+      "total": 82,
+      "A": 38,
+      "B": 32,
+      "C": 29,
+      "ab": 13,
+      "ac": 10,
+      "bc": 10,
+      "t": 4,
+      "regions": [
+        19,
+        13,
+        13,
+        9,
+        6,
+        6,
+        4,
+        12
+      ]
+    }
+  },
+  {
+    "id": "venn-6",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set survey 6",
+    "context": "Of 85 students, 40 take A, 33 take B, 30 take C; 14 take A and B, 11 take A and C, 11 take B and C, 5 take all three. Pair counts include the triple.",
+    "verification": {
+      "kind": "venn3",
+      "total": 85,
+      "A": 40,
+      "B": 33,
+      "C": 30,
+      "ab": 14,
+      "ac": 11,
+      "bc": 11,
+      "t": 5,
+      "regions": [
+        20,
+        13,
+        13,
+        9,
+        6,
+        6,
+        5,
+        13
+      ]
+    }
+  },
+  {
+    "id": "venn-7",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set survey 7",
+    "context": "Of 92 students, 42 take A, 34 take B, 31 take C; 12 take A and B, 12 take A and C, 9 take B and C, 4 take all three. Pair counts include the triple.",
+    "verification": {
+      "kind": "venn3",
+      "total": 92,
+      "A": 42,
+      "B": 34,
+      "C": 31,
+      "ab": 12,
+      "ac": 12,
+      "bc": 9,
+      "t": 4,
+      "regions": [
+        22,
+        17,
+        14,
+        8,
+        8,
+        5,
+        4,
+        14
+      ]
+    }
+  },
+  {
+    "id": "venn-8",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set survey 8",
+    "context": "Of 95 students, 44 take A, 35 take B, 32 take C; 13 take A and B, 13 take A and C, 10 take B and C, 5 take all three. Pair counts include the triple.",
+    "verification": {
+      "kind": "venn3",
+      "total": 95,
+      "A": 44,
+      "B": 35,
+      "C": 32,
+      "ab": 13,
+      "ac": 13,
+      "bc": 10,
+      "t": 5,
+      "regions": [
+        23,
+        17,
+        14,
+        8,
+        8,
+        5,
+        5,
+        15
+      ]
+    }
+  },
+  {
+    "id": "floor-1",
+    "chapter": "Puzzles",
+    "title": "Six-floor puzzle 1",
+    "context": "Six people A–F occupy distinct floors 1–6, bottom to top.\n• F lives on floor 6.\n• B is immediately above A.\n• D lives on floor 4.\n• C is immediately below D.\n• E is immediately below F.",
+    "diagram": {
+      "kind": "floors",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "floors",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "clues": [
+        [
+          "at",
+          "F",
+          5
+        ],
+        [
+          "offset",
+          "B",
+          "A",
+          1
+        ],
+        [
+          "at",
+          "D",
+          3
+        ],
+        [
+          "offset",
+          "C",
+          "D",
+          -1
+        ],
+        [
+          "offset",
+          "E",
+          "F",
+          -1
+        ]
+      ],
+      "order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    }
+  },
+  {
+    "id": "floor-2",
+    "chapter": "Puzzles",
+    "title": "Six-floor puzzle 2",
+    "context": "Six people A–F occupy distinct floors 1–6, bottom to top.\n• A lives on floor 6.\n• C is immediately above B.\n• E lives on floor 4.\n• D is immediately below E.\n• F is immediately below A.",
+    "diagram": {
+      "kind": "floors",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "floors",
+      "labels": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "A"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "clues": [
+        [
+          "at",
+          "A",
+          5
+        ],
+        [
+          "offset",
+          "C",
+          "B",
+          1
+        ],
+        [
+          "at",
+          "E",
+          3
+        ],
+        [
+          "offset",
+          "D",
+          "E",
+          -1
+        ],
+        [
+          "offset",
+          "F",
+          "A",
+          -1
+        ]
+      ],
+      "order": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "A"
+      ]
+    }
+  },
+  {
+    "id": "floor-3",
+    "chapter": "Puzzles",
+    "title": "Six-floor puzzle 3",
+    "context": "Six people A–F occupy distinct floors 1–6, bottom to top.\n• B lives on floor 6.\n• D is immediately above C.\n• F lives on floor 4.\n• E is immediately below F.\n• A is immediately below B.",
+    "diagram": {
+      "kind": "floors",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "floors",
+      "labels": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "A",
+        "B"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "clues": [
+        [
+          "at",
+          "B",
+          5
+        ],
+        [
+          "offset",
+          "D",
+          "C",
+          1
+        ],
+        [
+          "at",
+          "F",
+          3
+        ],
+        [
+          "offset",
+          "E",
+          "F",
+          -1
+        ],
+        [
+          "offset",
+          "A",
+          "B",
+          -1
+        ]
+      ],
+      "order": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "A",
+        "B"
+      ]
+    }
+  },
+  {
+    "id": "floor-4",
+    "chapter": "Puzzles",
+    "title": "Six-floor puzzle 4",
+    "context": "Six people A–F occupy distinct floors 1–6, bottom to top.\n• C lives on floor 6.\n• E is immediately above D.\n• A lives on floor 4.\n• F is immediately below A.\n• B is immediately below C.",
+    "diagram": {
+      "kind": "floors",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "floors",
+      "labels": [
+        "D",
+        "E",
+        "F",
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "clues": [
+        [
+          "at",
+          "C",
+          5
+        ],
+        [
+          "offset",
+          "E",
+          "D",
+          1
+        ],
+        [
+          "at",
+          "A",
+          3
+        ],
+        [
+          "offset",
+          "F",
+          "A",
+          -1
+        ],
+        [
+          "offset",
+          "B",
+          "C",
+          -1
+        ]
+      ],
+      "order": [
+        "D",
+        "E",
+        "F",
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "floor-5",
+    "chapter": "Puzzles",
+    "title": "Six-floor puzzle 5",
+    "context": "Six people A–F occupy distinct floors 1–6, bottom to top.\n• D lives on floor 6.\n• F is immediately above E.\n• B lives on floor 4.\n• A is immediately below B.\n• C is immediately below D.",
+    "diagram": {
+      "kind": "floors",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "floors",
+      "labels": [
+        "E",
+        "F",
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "clues": [
+        [
+          "at",
+          "D",
+          5
+        ],
+        [
+          "offset",
+          "F",
+          "E",
+          1
+        ],
+        [
+          "at",
+          "B",
+          3
+        ],
+        [
+          "offset",
+          "A",
+          "B",
+          -1
+        ],
+        [
+          "offset",
+          "C",
+          "D",
+          -1
+        ]
+      ],
+      "order": [
+        "E",
+        "F",
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  {
+    "id": "floor-6",
+    "chapter": "Puzzles",
+    "title": "Six-floor puzzle 6",
+    "context": "Six people A–F occupy distinct floors 1–6, bottom to top.\n• E lives on floor 6.\n• A is immediately above F.\n• C lives on floor 4.\n• B is immediately below C.\n• D is immediately below E.",
+    "diagram": {
+      "kind": "floors",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "solutionDiagram": {
+      "kind": "floors",
+      "labels": [
+        "F",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "verification": {
+      "kind": "permutation",
+      "names": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "clues": [
+        [
+          "at",
+          "E",
+          5
+        ],
+        [
+          "offset",
+          "A",
+          "F",
+          1
+        ],
+        [
+          "at",
+          "C",
+          3
+        ],
+        [
+          "offset",
+          "B",
+          "C",
+          -1
+        ],
+        [
+          "offset",
+          "D",
+          "E",
+          -1
+        ]
+      ],
+      "order": [
+        "F",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    }
+  }
+]
