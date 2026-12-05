@@ -1,0 +1,266 @@
+[
+  {
+    "id": "LR09-1",
+    "title": "Compass and movement",
+    "concepts": [
+      {
+        "id": "LR09-1-1",
+        "title": "Cardinal directions and coordinates",
+        "clue": "Cardinal directions and coordinates",
+        "explanation": "North is positive y, east positive x; south and west are negative. Track horizontal and vertical movement separately.",
+        "method": "Draw axes, add signed displacement components, locate the final point.",
+        "shortcut": "Cancel equal opposite moves before calculating.",
+        "trap": "Distance travelled is not displacement.",
+        "seconds": 30,
+        "example": "Move 5 m north, 3 m east, 5 m south. Where are you from start?",
+        "answer": "East",
+        "solution": "North and south cancel; x=3.",
+        "variant": {
+          "question": "Move 7 m west then 2 m east. Net distance and direction?",
+          "answer": "5 m west",
+          "solution": "−7+2=−5."
+        },
+        "advanced": {
+          "question": "Move 6 m east, 4 m north, 6 m west. Where from start?",
+          "answer": "North",
+          "solution": "East and west cancel; y=4."
+        },
+        "check": {
+          "question": "Move 9 m south and 4 m north. Net displacement?",
+          "answer": "5 m south",
+          "feedback": "−9+4=−5."
+        }
+      },
+      {
+        "id": "LR09-1-2",
+        "title": "Left and right turns",
+        "clue": "Left and right turns",
+        "explanation": "Turns depend on current facing, not the observer's page. Right is clockwise and left anticlockwise for a 90-degree turn.",
+        "method": "Update facing after each turn; use N,E,S,W in clockwise order.",
+        "shortcut": "Track orientation before moving.",
+        "trap": "A right turn from south points west.",
+        "seconds": 30,
+        "example": "Facing north, turn right twice. Final facing?",
+        "answer": "South",
+        "solution": "N→E→S.",
+        "variant": {
+          "question": "Facing west, turn left once. Facing?",
+          "answer": "South",
+          "solution": "W→S."
+        },
+        "advanced": {
+          "question": "Facing east, turn left, then right, then right. Final facing?",
+          "answer": "South",
+          "solution": "E→N→E→S."
+        },
+        "check": {
+          "question": "Facing south, turn left twice. Facing?",
+          "answer": "North",
+          "feedback": "S→E→N."
+        }
+      },
+      {
+        "id": "LR09-1-3",
+        "title": "Diagonal directions and relative position",
+        "clue": "Diagonal directions and relative position",
+        "explanation": "A displacement with both nonzero components points to a quadrant: NE, SE, SW or NW. Exact angle depends on the component ratio.",
+        "method": "Determine signs of x and y; name the quadrant.",
+        "shortcut": "Do not need lengths for the quadrant alone.",
+        "trap": "East of B does not mean B is east of A.",
+        "seconds": 30,
+        "example": "A is north of B; C is east of A. C is in which direction from B?",
+        "answer": "North-east",
+        "solution": "Positive x and y.",
+        "variant": {
+          "question": "P is west of Q; R is south of P. R from Q?",
+          "answer": "South-west",
+          "solution": "Negative x and y."
+        },
+        "advanced": {
+          "question": "X is south of Y and Z is east of X. Z from Y?",
+          "answer": "South-east",
+          "solution": "Positive x, negative y."
+        },
+        "check": {
+          "question": "M is north of N and west of P; P lies at same latitude as M. M from N?",
+          "answer": "North",
+          "feedback": "Direct north relation already given."
+        }
+      },
+      {
+        "id": "LR09-1-4",
+        "title": "Shortest distance",
+        "clue": "Shortest distance",
+        "explanation": "The shortest straight-line distance is the magnitude of displacement. With perpendicular components x and y, distance is √(x²+y²).",
+        "method": "Cancel opposite moves; apply Pythagoras to remaining components.",
+        "shortcut": "Memorise 3-4-5, 5-12-13, 8-15-17.",
+        "trap": "Do not add the two perpendicular legs for shortest distance.",
+        "seconds": 30,
+        "example": "Walk 3 km east and 4 km north. Shortest distance?",
+        "answer": "5",
+        "solution": "√(9+16)=5 km.",
+        "variant": {
+          "question": "Walk 12 m west and 5 m south. Shortest distance in metres?",
+          "answer": "13",
+          "solution": "√(144+25)=13."
+        },
+        "advanced": {
+          "question": "Walk 20 m east, 15 m north, 12 m west. Shortest distance in metres?",
+          "answer": "17",
+          "solution": "Net x=8,y=15; √289=17."
+        },
+        "check": {
+          "question": "Walk 6 m east, 8 m south. Straight distance in metres?",
+          "answer": "10",
+          "feedback": "√(36+64)=10."
+        }
+      },
+      {
+        "id": "LR09-1-5",
+        "title": "Path length versus displacement",
+        "clue": "Path length versus displacement",
+        "explanation": "Total path length adds every segment, whereas displacement uses the net vector. Returning to the start gives zero displacement but nonzero travel.",
+        "method": "Maintain two totals: distance sum and signed components.",
+        "shortcut": "A closed route has zero displacement.",
+        "trap": "Do not confuse distance with direction.",
+        "seconds": 30,
+        "example": "Walk 5 m north, 5 east, 5 south, 5 west. Total distance and displacement magnitude in metres?",
+        "answer": "20, 0",
+        "solution": "Four legs of 5; return to start.",
+        "variant": {
+          "question": "Walk 10 m east then 4 west. Total distance in metres?",
+          "answer": "14",
+          "solution": "10+4."
+        },
+        "advanced": {
+          "question": "Walk 8 m south then 8 north. Displacement magnitude?",
+          "answer": "0",
+          "solution": "Opposite equal moves cancel."
+        },
+        "check": {
+          "question": "Walk 7 m north and 7 m south. Total distance?",
+          "answer": "14",
+          "feedback": "7+7."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR09-2",
+    "title": "Relative directions and advanced turns",
+    "concepts": [
+      {
+        "id": "LR09-2-1",
+        "title": "Movement with changing facing",
+        "clue": "Movement with changing facing",
+        "explanation": "A route can mix turning and walking. A turn changes facing without adding distance; a walk changes coordinates along current facing.",
+        "method": "Maintain a row for facing and a row for x,y.",
+        "shortcut": "Update facing before applying a movement.",
+        "trap": "Do not count turning as a distance segment.",
+        "seconds": 30,
+        "example": "Face north, walk 4 m, turn right, walk 3 m. Shortest distance?",
+        "answer": "5",
+        "solution": "Net (3,4), distance 5.",
+        "variant": {
+          "question": "Face east, walk 8 m, turn left, walk 6 m. Net direction?",
+          "answer": "North-east",
+          "solution": "East then north."
+        },
+        "advanced": {
+          "question": "Face south, walk 5 m, turn right, walk 12 m. Distance from start?",
+          "answer": "13",
+          "solution": "West 12 and south 5."
+        },
+        "check": {
+          "question": "Face west, walk 4 m, turn left, walk 3 m. Net direction?",
+          "answer": "South-west",
+          "feedback": "West then south."
+        }
+      },
+      {
+        "id": "LR09-2-2",
+        "title": "Angles and U-turns",
+        "clue": "Angles and U-turns",
+        "explanation": "A clockwise turn adds its angle to compass bearing, measured clockwise from north. A 180-degree turn reverses direction.",
+        "method": "Compute bearing modulo 360; map multiples of 45 degrees to compass directions.",
+        "shortcut": "Right 270° equals left 90°.",
+        "trap": "Do not equate turning angle with final bearing.",
+        "seconds": 30,
+        "example": "Face north; turn clockwise 135°. Facing?",
+        "answer": "South-east",
+        "solution": "Bearing 135°.",
+        "variant": {
+          "question": "Face east; turn anticlockwise 135°. Facing?",
+          "answer": "North-west",
+          "solution": "90−135=−45=315°."
+        },
+        "advanced": {
+          "question": "Face south; turn clockwise 270°. Facing?",
+          "answer": "East",
+          "solution": "180+270=450≡90°."
+        },
+        "check": {
+          "question": "Face west; turn 180°. Facing?",
+          "answer": "East",
+          "feedback": "270+180≡90°."
+        }
+      },
+      {
+        "id": "LR09-2-3",
+        "title": "Shadow questions",
+        "clue": "Shadow questions",
+        "explanation": "Under an explicit idealised assumption that the sun is due east or west, a shadow points in the opposite direction. Actual sunrise and sunset azimuths vary with date and location.",
+        "method": "Use the direction stated in the question, then relate it to facing.",
+        "shortcut": "If sun is due east, shadow is due west.",
+        "trap": "Do not assume exact east/west without an idealised premise.",
+        "seconds": 30,
+        "example": "Sun is due east. Which direction does a vertical pole's shadow point?",
+        "answer": "West",
+        "solution": "Shadow is opposite the sun.",
+        "variant": {
+          "question": "Sun is due west; a person's shadow lies directly ahead. Facing?",
+          "answer": "East",
+          "solution": "Shadow points east."
+        },
+        "advanced": {
+          "question": "Sun is due east; shadow lies directly to a person's right. Facing?",
+          "answer": "South",
+          "solution": "Right of south is west."
+        },
+        "check": {
+          "question": "Sun is due west; shadow lies directly behind a person. Facing?",
+          "answer": "West",
+          "feedback": "Shadow points east, behind west-facing person."
+        }
+      },
+      {
+        "id": "LR09-2-4",
+        "title": "Coordinate inference and missing directions",
+        "clue": "Coordinate inference and missing directions",
+        "explanation": "A relative-position chain can be solved by assigning one reference point the origin. Translate each relation to a vector, then compare endpoints.",
+        "method": "Write coordinates for all points; subtract reference coordinates from target.",
+        "shortcut": "Use the same origin throughout.",
+        "trap": "Do not compare absolute coordinates when asked relative to another point.",
+        "seconds": 30,
+        "example": "B is 4 m east of A; C is 3 m north of B. C from A?",
+        "answer": "North-east",
+        "solution": "A=(0,0),C=(4,3).",
+        "variant": {
+          "question": "P is 5 m north of Q; R is 12 m east of P. Distance QR?",
+          "answer": "13",
+          "solution": "√(5²+12²)=13."
+        },
+        "advanced": {
+          "question": "A=(2,3), B=(−1,3). A from B?",
+          "answer": "East",
+          "solution": "x difference +3, same y."
+        },
+        "check": {
+          "question": "A=(0,0), B=(3,4). A from B?",
+          "answer": "South-west",
+          "feedback": "Subtract B from A: (−3,−4)."
+        }
+      }
+    ]
+  }
+]
