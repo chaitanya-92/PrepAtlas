@@ -14,16 +14,16 @@
         "seconds": 15,
         "example": "A A _ A A A A A A A _ A — fill the blanks in left-to-right order.",
         "answer": "A, A",
-        "solution": "Completed sequence: A A A A A A A A A A A A. Use the surrounding run; confirm it is a constant pattern. Missing positions 3, 11 give A, A.",
+        "solution": "1. Group the sequence: A / A / A / A / A / A / A / A / A / A / A / A.\n2. Use the surrounding run; confirm it is a constant pattern.\n3. Read missing slots 3, 11 from left to right: A, A.",
         "variant": {
           "question": "P P P _ P P P P P P _ P — fill the blanks in left-to-right order.",
           "answer": "P, P",
-          "solution": "Completed sequence: P P P P P P P P P P P P. Use the surrounding run; confirm it is a constant pattern. Missing positions 4, 11 give P, P."
+          "solution": "1. Group the sequence: P / P / P / P / P / P / P / P / P / P / P / P.\n2. Use the surrounding run; confirm it is a constant pattern.\n3. Read missing slots 4, 11 from left to right: P, P."
         },
         "check": {
           "question": "K K K K _ K K K K K _ K — fill the blanks in left-to-right order.",
           "answer": "K, K",
-          "feedback": "Completed sequence: K K K K K K K K K K K K. Use the surrounding run; confirm it is a constant pattern. Missing positions 5, 11 give K, K."
+          "feedback": "1. Group the sequence: K / K / K / K / K / K / K / K / K / K / K / K.\n2. Use the surrounding run; confirm it is a constant pattern.\n3. Read missing slots 5, 11 from left to right: K, K."
         },
         "verification": [
           {
@@ -99,16 +99,16 @@
         "seconds": 15,
         "example": "A B _ B A B A B A B _ B — fill the blanks in left-to-right order.",
         "answer": "A, A",
-        "solution": "Completed sequence: A B A B A B A B A B A B. Split into two-character blocks or use odd/even positions. Missing positions 3, 11 give A, A.",
+        "solution": "1. Group the sequence: A B / A B / A B / A B / A B / A B.\n2. Split into two-character blocks or use odd/even positions.\n3. Read missing slots 3, 11 from left to right: A, A.",
         "variant": {
           "question": "P Q P _ P Q P Q P Q _ Q — fill the blanks in left-to-right order.",
           "answer": "Q, P",
-          "solution": "Completed sequence: P Q P Q P Q P Q P Q P Q. Split into two-character blocks or use odd/even positions. Missing positions 4, 11 give Q, P."
+          "solution": "1. Group the sequence: P Q / P Q / P Q / P Q / P Q / P Q.\n2. Split into two-character blocks or use odd/even positions.\n3. Read missing slots 4, 11 from left to right: Q, P."
         },
         "check": {
           "question": "K L K L _ L K L K L _ L — fill the blanks in left-to-right order.",
           "answer": "K, K",
-          "feedback": "Completed sequence: K L K L K L K L K L K L. Split into two-character blocks or use odd/even positions. Missing positions 5, 11 give K, K."
+          "feedback": "1. Group the sequence: K L / K L / K L / K L / K L / K L.\n2. Split into two-character blocks or use odd/even positions.\n3. Read missing slots 5, 11 from left to right: K, K."
         },
         "verification": [
           {
@@ -184,16 +184,16 @@
         "seconds": 15,
         "example": "A B _ A B C A B C A _ C — fill the blanks in left-to-right order.",
         "answer": "C, B",
-        "solution": "Completed sequence: A B C A B C A B C A B C. Mark groups of three from the first position and compare matching columns. Missing positions 3, 11 give C, B.",
+        "solution": "1. Group the sequence: A B C / A B C / A B C / A B C.\n2. Mark groups of three from the first position and compare matching columns.\n3. Read missing slots 3, 11 from left to right: C, B.",
         "variant": {
           "question": "P Q R _ Q R P Q R P _ R — fill the blanks in left-to-right order.",
           "answer": "P, Q",
-          "solution": "Completed sequence: P Q R P Q R P Q R P Q R. Mark groups of three from the first position and compare matching columns. Missing positions 4, 11 give P, Q."
+          "solution": "1. Group the sequence: P Q R / P Q R / P Q R / P Q R.\n2. Mark groups of three from the first position and compare matching columns.\n3. Read missing slots 4, 11 from left to right: P, Q."
         },
         "check": {
           "question": "K L M K _ M K L M K _ M — fill the blanks in left-to-right order.",
           "answer": "L, L",
-          "feedback": "Completed sequence: K L M K L M K L M K L M. Mark groups of three from the first position and compare matching columns. Missing positions 5, 11 give L, L."
+          "feedback": "1. Group the sequence: K L M / K L M / K L M / K L M.\n2. Mark groups of three from the first position and compare matching columns.\n3. Read missing slots 5, 11 from left to right: L, L."
         },
         "verification": [
           {
@@ -269,16 +269,16 @@
         "seconds": 15,
         "example": "A B _ D A B C D A B C D A B _ D — fill the blanks in left-to-right order.",
         "answer": "C, C",
-        "solution": "Completed sequence: A B C D A B C D A B C D A B C D. Align positions 1–4, 5–8, 9–12 and compare. Missing positions 3, 15 give C, C.",
+        "solution": "1. Group the sequence: A B C D / A B C D / A B C D / A B C D.\n2. Align positions 1–4, 5–8, 9–12 and compare.\n3. Read missing slots 3, 15 from left to right: C, C.",
         "variant": {
           "question": "P Q R _ P Q R S P Q R S P Q _ S — fill the blanks in left-to-right order.",
           "answer": "S, R",
-          "solution": "Completed sequence: P Q R S P Q R S P Q R S P Q R S. Align positions 1–4, 5–8, 9–12 and compare. Missing positions 4, 15 give S, R."
+          "solution": "1. Group the sequence: P Q R S / P Q R S / P Q R S / P Q R S.\n2. Align positions 1–4, 5–8, 9–12 and compare.\n3. Read missing slots 4, 15 from left to right: S, R."
         },
         "check": {
           "question": "K L M N _ L M N K L M N K L _ N — fill the blanks in left-to-right order.",
           "answer": "K, M",
-          "feedback": "Completed sequence: K L M N K L M N K L M N K L M N. Align positions 1–4, 5–8, 9–12 and compare. Missing positions 5, 15 give K, M."
+          "feedback": "1. Group the sequence: K L M N / K L M N / K L M N / K L M N.\n2. Align positions 1–4, 5–8, 9–12 and compare.\n3. Read missing slots 5, 15 from left to right: K, M."
         },
         "verification": [
           {
@@ -366,16 +366,16 @@
         "seconds": 15,
         "example": "A A _ A A B A A B A A B A _ B — fill the blanks in left-to-right order.",
         "answer": "B, A",
-        "solution": "Completed sequence: A A B A A B A A B A A B A A B. Write the candidate block and align each occurrence from the original start. Missing positions 3, 14 give B, A.",
+        "solution": "1. Group the sequence: A A B / A A B / A A B / A A B / A A B.\n2. Write the candidate block and align each occurrence from the original start.\n3. Read missing slots 3, 14 from left to right: B, A.",
         "variant": {
           "question": "P P Q _ P Q P P Q P P Q P _ Q — fill the blanks in left-to-right order.",
           "answer": "P, P",
-          "solution": "Completed sequence: P P Q P P Q P P Q P P Q P P Q. Write the candidate block and align each occurrence from the original start. Missing positions 4, 14 give P, P."
+          "solution": "1. Group the sequence: P P Q / P P Q / P P Q / P P Q / P P Q.\n2. Write the candidate block and align each occurrence from the original start.\n3. Read missing slots 4, 14 from left to right: P, P."
         },
         "check": {
           "question": "K K L K _ L K K L K K L K _ L — fill the blanks in left-to-right order.",
           "answer": "K, K",
-          "feedback": "Completed sequence: K K L K K L K K L K K L K K L. Write the candidate block and align each occurrence from the original start. Missing positions 5, 14 give K, K."
+          "feedback": "1. Group the sequence: K K L / K K L / K K L / K K L / K K L.\n2. Write the candidate block and align each occurrence from the original start.\n3. Read missing slots 5, 14 from left to right: K, K."
         },
         "verification": [
           {
@@ -460,16 +460,16 @@
         "seconds": 15,
         "example": "A B _ B A B C _ A B C B A _ C B A B C B — fill the blanks in left-to-right order.",
         "answer": "C, B, B",
-        "solution": "Completed sequence: A B C B A B C B A B C B A B C B A B C B. Number every blank, reconstruct the full sequence, then read blanks left to right. Missing positions 3, 8, 14 give C, B, B.",
+        "solution": "1. Group the sequence: A B C B / A B C B / A B C B / A B C B / A B C B.\n2. Number every blank, reconstruct the full sequence, then read blanks left to right.\n3. Read missing slots 3, 8, 14 from left to right: C, B, B.",
         "variant": {
           "question": "P Q _ Q P Q R _ P Q R Q P _ R Q P Q R Q — fill the blanks in left-to-right order.",
           "answer": "R, Q, Q",
-          "solution": "Completed sequence: P Q R Q P Q R Q P Q R Q P Q R Q P Q R Q. Number every blank, reconstruct the full sequence, then read blanks left to right. Missing positions 3, 8, 14 give R, Q, Q."
+          "solution": "1. Group the sequence: P Q R Q / P Q R Q / P Q R Q / P Q R Q / P Q R Q.\n2. Number every blank, reconstruct the full sequence, then read blanks left to right.\n3. Read missing slots 3, 8, 14 from left to right: R, Q, Q."
         },
         "check": {
           "question": "K L _ L K L M _ K L M L K _ M L K L M L — fill the blanks in left-to-right order.",
           "answer": "M, L, L",
-          "feedback": "Completed sequence: K L M L K L M L K L M L K L M L K L M L. Number every blank, reconstruct the full sequence, then read blanks left to right. Missing positions 3, 8, 14 give M, L, L."
+          "feedback": "1. Group the sequence: K L M L / K L M L / K L M L / K L M L / K L M L.\n2. Number every blank, reconstruct the full sequence, then read blanks left to right.\n3. Read missing slots 3, 8, 14 from left to right: M, L, L."
         },
         "verification": [
           {
@@ -572,16 +572,16 @@
         "seconds": 15,
         "example": "A B _ C A B A C A B A C A B A C A B _ C — fill the blanks in left-to-right order.",
         "answer": "A, A",
-        "solution": "Completed sequence: A B A C A B A C A B A C A B A C A B A C. Test period 1, then 2, then 3 and so on; reject any column conflict. Missing positions 3, 19 give A, A.",
+        "solution": "1. Group the sequence: A B A C / A B A C / A B A C / A B A C / A B A C.\n2. Test period 1, then 2, then 3 and so on; reject any column conflict.\n3. Read missing slots 3, 19 from left to right: A, A.",
         "variant": {
           "question": "P Q P _ P Q P R P Q P R P Q P R P Q _ R — fill the blanks in left-to-right order.",
           "answer": "R, P",
-          "solution": "Completed sequence: P Q P R P Q P R P Q P R P Q P R P Q P R. Test period 1, then 2, then 3 and so on; reject any column conflict. Missing positions 4, 19 give R, P."
+          "solution": "1. Group the sequence: P Q P R / P Q P R / P Q P R / P Q P R / P Q P R.\n2. Test period 1, then 2, then 3 and so on; reject any column conflict.\n3. Read missing slots 4, 19 from left to right: R, P."
         },
         "check": {
           "question": "K L K M _ L K M K L K M K L K M K L _ M — fill the blanks in left-to-right order.",
           "answer": "K, K",
-          "feedback": "Completed sequence: K L K M K L K M K L K M K L K M K L K M. Test period 1, then 2, then 3 and so on; reject any column conflict. Missing positions 5, 19 give K, K."
+          "feedback": "1. Group the sequence: K L K M / K L K M / K L K M / K L K M / K L K M.\n2. Test period 1, then 2, then 3 and so on; reject any column conflict.\n3. Read missing slots 5, 19 from left to right: K, K."
         },
         "verification": [
           {
@@ -687,16 +687,16 @@
         "seconds": 25,
         "example": "A B _ C C C D D D D A A A _ A — fill the blanks in left-to-right order.",
         "answer": "B, A",
-        "solution": "Completed sequence: A B B C C C D D D D A A A A A. Segment at changes of letter, write the run lengths, then complete the current run. Missing positions 3, 14 give B, A.",
+        "solution": "1. Group the sequence: A / B B / C C C / D D D D / A A A A A.\n2. Segment at changes of letter, write the run lengths, then complete the current run.\n3. Read missing slots 3, 14 from left to right: B, A.",
         "variant": {
           "question": "P Q Q _ R R S S S S P P P _ P — fill the blanks in left-to-right order.",
           "answer": "R, P",
-          "solution": "Completed sequence: P Q Q R R R S S S S P P P P P. Segment at changes of letter, write the run lengths, then complete the current run. Missing positions 4, 14 give R, P."
+          "solution": "1. Group the sequence: P / Q Q / R R R / S S S S / P P P P P.\n2. Segment at changes of letter, write the run lengths, then complete the current run.\n3. Read missing slots 4, 14 from left to right: R, P."
         },
         "check": {
           "question": "K L L M _ M N N N N K K K _ K — fill the blanks in left-to-right order.",
           "answer": "M, K",
-          "feedback": "Completed sequence: K L L M M M N N N N K K K K K. Segment at changes of letter, write the run lengths, then complete the current run. Missing positions 5, 14 give M, K."
+          "feedback": "1. Group the sequence: K / L L / M M M / N N N N / K K K K K.\n2. Segment at changes of letter, write the run lengths, then complete the current run.\n3. Read missing slots 5, 14 from left to right: M, K."
         },
         "verification": [
           {
@@ -781,16 +781,16 @@
         "seconds": 25,
         "example": "A A _ A A B B B B C C C D _ A — fill the blanks in left-to-right order.",
         "answer": "A, D",
-        "solution": "Completed sequence: A A A A A B B B B C C C D D A. Write each maximal run and count its length. Missing positions 3, 14 give A, D.",
+        "solution": "1. Group the sequence: A A A A A / B B B B / C C C / D D / A.\n2. Write each maximal run and count its length.\n3. Read missing slots 3, 14 from left to right: A, D.",
         "variant": {
           "question": "P P P _ P Q Q Q Q R R R S _ P — fill the blanks in left-to-right order.",
           "answer": "P, S",
-          "solution": "Completed sequence: P P P P P Q Q Q Q R R R S S P. Write each maximal run and count its length. Missing positions 4, 14 give P, S."
+          "solution": "1. Group the sequence: P P P P P / Q Q Q Q / R R R / S S / P.\n2. Write each maximal run and count its length.\n3. Read missing slots 4, 14 from left to right: P, S."
         },
         "check": {
           "question": "K K K K _ L L L L M M M N _ K — fill the blanks in left-to-right order.",
           "answer": "K, N",
-          "feedback": "Completed sequence: K K K K K L L L L M M M N N K. Write each maximal run and count its length. Missing positions 5, 14 give K, N."
+          "feedback": "1. Group the sequence: K K K K K / L L L L / M M M / N N / K.\n2. Write each maximal run and count its length.\n3. Read missing slots 5, 14 from left to right: K, N."
         },
         "verification": [
           {
@@ -873,18 +873,18 @@
         "shortcut": "The last block contains all earlier prefix characters in order.",
         "trap": "Do not treat the concatenation as one alphabet progression.",
         "seconds": 25,
-        "example": "A A _ A B C A B C D A B C _ A — fill the blanks in left-to-right order.",
-        "answer": "B, D",
-        "solution": "Completed sequence: A A B A B C A B C D A B C D A. Write blocks of lengths 1,2,3,4 and align their prefixes. Missing positions 3, 14 give B, D.",
+        "example": "A A _ A B C A B _ D — fill the blanks in left-to-right order.",
+        "answer": "B, C",
+        "solution": "1. Group the sequence: A / A B / A B C / A B C D.\n2. Write blocks of lengths 1,2,3,4 and align their prefixes.\n3. Read missing slots 3, 9 from left to right: B, C.",
         "variant": {
-          "question": "P P Q _ Q R P Q R S P Q R _ P — fill the blanks in left-to-right order.",
-          "answer": "P, S",
-          "solution": "Completed sequence: P P Q P Q R P Q R S P Q R S P. Write blocks of lengths 1,2,3,4 and align their prefixes. Missing positions 4, 14 give P, S."
+          "question": "P P Q _ Q R P Q _ S — fill the blanks in left-to-right order.",
+          "answer": "P, R",
+          "solution": "1. Group the sequence: P / P Q / P Q R / P Q R S.\n2. Write blocks of lengths 1,2,3,4 and align their prefixes.\n3. Read missing slots 4, 9 from left to right: P, R."
         },
         "check": {
-          "question": "K K L K _ M K L M N K L M _ K — fill the blanks in left-to-right order.",
-          "answer": "L, N",
-          "feedback": "Completed sequence: K K L K L M K L M N K L M N K. Write blocks of lengths 1,2,3,4 and align their prefixes. Missing positions 5, 14 give L, N."
+          "question": "K K L K _ M K L _ N — fill the blanks in left-to-right order.",
+          "answer": "L, M",
+          "feedback": "1. Group the sequence: K / K L / K L M / K L M N.\n2. Write blocks of lengths 1,2,3,4 and align their prefixes.\n3. Read missing slots 5, 9 from left to right: L, M."
         },
         "verification": [
           {
@@ -898,16 +898,11 @@
               "A",
               "B",
               "C",
-              "D",
-              "A",
-              "B",
-              "C",
-              "D",
-              "A"
+              "D"
             ],
             "indices": [
               2,
-              13
+              8
             ]
           },
           {
@@ -921,16 +916,11 @@
               "P",
               "Q",
               "R",
-              "S",
-              "P",
-              "Q",
-              "R",
-              "S",
-              "P"
+              "S"
             ],
             "indices": [
               3,
-              13
+              8
             ]
           },
           {
@@ -944,16 +934,11 @@
               "K",
               "L",
               "M",
-              "N",
-              "K",
-              "L",
-              "M",
-              "N",
-              "K"
+              "N"
             ],
             "indices": [
               4,
-              13
+              8
             ]
           }
         ]
@@ -969,16 +954,16 @@
         "seconds": 25,
         "example": "A B _ D B C D C _ D — fill the blanks in left-to-right order.",
         "answer": "C, D",
-        "solution": "Completed sequence: A B C D B C D C D D. Separate groups with lengths decreasing by one, then compare suffixes. Missing positions 3, 9 give C, D.",
+        "solution": "1. Group the sequence: A B C D / B C D / C D / D.\n2. Separate groups with lengths decreasing by one, then compare suffixes.\n3. Read missing slots 3, 9 from left to right: C, D.",
         "variant": {
           "question": "P Q R _ Q R S R _ S — fill the blanks in left-to-right order.",
           "answer": "S, S",
-          "solution": "Completed sequence: P Q R S Q R S R S S. Separate groups with lengths decreasing by one, then compare suffixes. Missing positions 4, 9 give S, S."
+          "solution": "1. Group the sequence: P Q R S / Q R S / R S / S.\n2. Separate groups with lengths decreasing by one, then compare suffixes.\n3. Read missing slots 4, 9 from left to right: S, S."
         },
         "check": {
           "question": "K L M N _ M N M _ N — fill the blanks in left-to-right order.",
           "answer": "L, N",
-          "feedback": "Completed sequence: K L M N L M N M N N. Separate groups with lengths decreasing by one, then compare suffixes. Missing positions 5, 9 give L, N."
+          "feedback": "1. Group the sequence: K L M N / L M N / M N / N.\n2. Separate groups with lengths decreasing by one, then compare suffixes.\n3. Read missing slots 5, 9 from left to right: L, N."
         },
         "verification": [
           {
@@ -1048,16 +1033,16 @@
         "seconds": 25,
         "example": "A B _ A B A A A B A A A _ B — fill the blanks in left-to-right order.",
         "answer": "A, A",
-        "solution": "Completed sequence: A B A A B A A A B A A A A B. Find the separator, count the repeated characters between separators, and extend. Missing positions 3, 13 give A, A.",
+        "solution": "1. Group the sequence: A B / A A B / A A A B / A A A A B.\n2. Find the separator, count the repeated characters between separators, and extend.\n3. Read missing slots 3, 13 from left to right: A, A.",
         "variant": {
           "question": "P Q P _ Q P P P Q P P P _ Q — fill the blanks in left-to-right order.",
           "answer": "P, P",
-          "solution": "Completed sequence: P Q P P Q P P P Q P P P P Q. Find the separator, count the repeated characters between separators, and extend. Missing positions 4, 13 give P, P."
+          "solution": "1. Group the sequence: P Q / P P Q / P P P Q / P P P P Q.\n2. Find the separator, count the repeated characters between separators, and extend.\n3. Read missing slots 4, 13 from left to right: P, P."
         },
         "check": {
           "question": "K L K K _ K K K L K K K _ L — fill the blanks in left-to-right order.",
           "answer": "L, K",
-          "feedback": "Completed sequence: K L K K L K K K L K K K K L. Find the separator, count the repeated characters between separators, and extend. Missing positions 5, 13 give L, K."
+          "feedback": "1. Group the sequence: K L / K K L / K K K L / K K K K L.\n2. Find the separator, count the repeated characters between separators, and extend.\n3. Read missing slots 5, 13 from left to right: L, K."
         },
         "verification": [
           {
@@ -1139,16 +1124,16 @@
         "seconds": 25,
         "example": "A A _ B B A A B B B A A B B B A A B _ B — fill the blanks in left-to-right order.",
         "answer": "B, B",
-        "solution": "Completed sequence: A A B B B A A B B B A A B B B A A B B B. Segment repeated characters, compare pairs of run lengths. Missing positions 3, 19 give B, B.",
+        "solution": "1. Group the sequence: A A / B B B / A A / B B B / A A / B B B / A A / B B B.\n2. Segment repeated characters, compare pairs of run lengths.\n3. Read missing slots 3, 19 from left to right: B, B.",
         "variant": {
           "question": "P P Q _ Q P P Q Q Q P P Q Q Q P P Q _ Q — fill the blanks in left-to-right order.",
           "answer": "Q, Q",
-          "solution": "Completed sequence: P P Q Q Q P P Q Q Q P P Q Q Q P P Q Q Q. Segment repeated characters, compare pairs of run lengths. Missing positions 4, 19 give Q, Q."
+          "solution": "1. Group the sequence: P P / Q Q Q / P P / Q Q Q / P P / Q Q Q / P P / Q Q Q.\n2. Segment repeated characters, compare pairs of run lengths.\n3. Read missing slots 4, 19 from left to right: Q, Q."
         },
         "check": {
           "question": "K K L L _ K K L L L K K L L L K K L _ L — fill the blanks in left-to-right order.",
           "answer": "L, L",
-          "feedback": "Completed sequence: K K L L L K K L L L K K L L L K K L L L. Segment repeated characters, compare pairs of run lengths. Missing positions 5, 19 give L, L."
+          "feedback": "1. Group the sequence: K K / L L L / K K / L L L / K K / L L L / K K / L L L.\n2. Segment repeated characters, compare pairs of run lengths.\n3. Read missing slots 5, 19 from left to right: L, L."
         },
         "verification": [
           {
@@ -1254,16 +1239,16 @@
         "seconds": 25,
         "example": "A B _ C B A A B C C B A A B C C _ A — fill the blanks in left-to-right order.",
         "answer": "C, B",
-        "solution": "Completed sequence: A B C C B A A B C C B A A B C C B A. Divide into equal groups; reverse alternate groups mentally. Missing positions 3, 17 give C, B.",
+        "solution": "1. Group the sequence: A B C / C B A / A B C / C B A / A B C / C B A.\n2. Divide into equal groups; reverse alternate groups mentally.\n3. Read missing slots 3, 17 from left to right: C, B.",
         "variant": {
           "question": "P Q R _ Q P P Q R R Q P P Q R R _ P — fill the blanks in left-to-right order.",
           "answer": "R, Q",
-          "solution": "Completed sequence: P Q R R Q P P Q R R Q P P Q R R Q P. Divide into equal groups; reverse alternate groups mentally. Missing positions 4, 17 give R, Q."
+          "solution": "1. Group the sequence: P Q R / R Q P / P Q R / R Q P / P Q R / R Q P.\n2. Divide into equal groups; reverse alternate groups mentally.\n3. Read missing slots 4, 17 from left to right: R, Q."
         },
         "check": {
           "question": "K L M M _ K K L M M L K K L M M _ K — fill the blanks in left-to-right order.",
           "answer": "L, L",
-          "feedback": "Completed sequence: K L M M L K K L M M L K K L M M L K. Divide into equal groups; reverse alternate groups mentally. Missing positions 5, 17 give L, L."
+          "feedback": "1. Group the sequence: K L M / M L K / K L M / M L K / K L M / M L K.\n2. Divide into equal groups; reverse alternate groups mentally.\n3. Read missing slots 5, 17 from left to right: L, L."
         },
         "verification": [
           {
@@ -1357,16 +1342,16 @@
         "seconds": 25,
         "example": "A B _ D B A A B C D B A A B C D B A A B C D _ A — fill the blanks in left-to-right order.",
         "answer": "C, B",
-        "solution": "Completed sequence: A B C D B A A B C D B A A B C D B A A B C D B A. Identify both blocks and test the alternating order. Missing positions 3, 23 give C, B.",
+        "solution": "1. Group the sequence: A B C / D B A / A B C / D B A / A B C / D B A / A B C / D B A.\n2. Identify both blocks and test the alternating order.\n3. Read missing slots 3, 23 from left to right: C, B.",
         "variant": {
           "question": "P Q R _ Q P P Q R S Q P P Q R S Q P P Q R S _ P — fill the blanks in left-to-right order.",
           "answer": "S, Q",
-          "solution": "Completed sequence: P Q R S Q P P Q R S Q P P Q R S Q P P Q R S Q P. Identify both blocks and test the alternating order. Missing positions 4, 23 give S, Q."
+          "solution": "1. Group the sequence: P Q R / S Q P / P Q R / S Q P / P Q R / S Q P / P Q R / S Q P.\n2. Identify both blocks and test the alternating order.\n3. Read missing slots 4, 23 from left to right: S, Q."
         },
         "check": {
           "question": "K L M N _ K K L M N L K K L M N L K K L M N _ K — fill the blanks in left-to-right order.",
           "answer": "L, L",
-          "feedback": "Completed sequence: K L M N L K K L M N L K K L M N L K K L M N L K. Identify both blocks and test the alternating order. Missing positions 5, 23 give L, L."
+          "feedback": "1. Group the sequence: K L M / N L K / K L M / N L K / K L M / N L K / K L M / N L K.\n2. Identify both blocks and test the alternating order.\n3. Read missing slots 5, 23 from left to right: L, L."
         },
         "verification": [
           {
@@ -1478,16 +1463,16 @@
         "seconds": 25,
         "example": "A B _ B A A B C B A A B C _ A — fill the blanks in left-to-right order.",
         "answer": "C, B",
-        "solution": "Completed sequence: A B C B A A B C B A A B C B A. Find the centre of the block; match positions equidistant from it. Missing positions 3, 14 give C, B.",
+        "solution": "1. Group the sequence: A B C B A / A B C B A / A B C B A.\n2. Find the centre of the block; match positions equidistant from it.\n3. Read missing slots 3, 14 from left to right: C, B.",
         "variant": {
           "question": "P Q R _ P P Q R Q P P Q R _ P — fill the blanks in left-to-right order.",
           "answer": "Q, Q",
-          "solution": "Completed sequence: P Q R Q P P Q R Q P P Q R Q P. Find the centre of the block; match positions equidistant from it. Missing positions 4, 14 give Q, Q."
+          "solution": "1. Group the sequence: P Q R Q P / P Q R Q P / P Q R Q P.\n2. Find the centre of the block; match positions equidistant from it.\n3. Read missing slots 4, 14 from left to right: Q, Q."
         },
         "check": {
           "question": "K L M L _ K L M L K K L M _ K — fill the blanks in left-to-right order.",
           "answer": "K, L",
-          "feedback": "Completed sequence: K L M L K K L M L K K L M L K. Find the centre of the block; match positions equidistant from it. Missing positions 5, 14 give K, L."
+          "feedback": "1. Group the sequence: K L M L K / K L M L K / K L M L K.\n2. Find the centre of the block; match positions equidistant from it.\n3. Read missing slots 5, 14 from left to right: K, L."
         },
         "verification": [
           {
@@ -1572,16 +1557,16 @@
         "seconds": 25,
         "example": "A B _ D B C D A C D A B D A B C A B _ D — fill the blanks in left-to-right order.",
         "answer": "C, C",
-        "solution": "Completed sequence: A B C D B C D A C D A B D A B C A B C D. Compare groups of equal length and identify the rotation direction. Missing positions 3, 19 give C, C.",
+        "solution": "1. Group the sequence: A B C D / B C D A / C D A B / D A B C / A B C D.\n2. Compare groups of equal length and identify the rotation direction.\n3. Read missing slots 3, 19 from left to right: C, C.",
         "variant": {
           "question": "P Q R _ Q R S P R S P Q S P Q R P Q _ S — fill the blanks in left-to-right order.",
           "answer": "S, R",
-          "solution": "Completed sequence: P Q R S Q R S P R S P Q S P Q R P Q R S. Compare groups of equal length and identify the rotation direction. Missing positions 4, 19 give S, R."
+          "solution": "1. Group the sequence: P Q R S / Q R S P / R S P Q / S P Q R / P Q R S.\n2. Compare groups of equal length and identify the rotation direction.\n3. Read missing slots 4, 19 from left to right: S, R."
         },
         "check": {
           "question": "K L M N _ M N K M N K L N K L M K L _ N — fill the blanks in left-to-right order.",
           "answer": "L, M",
-          "feedback": "Completed sequence: K L M N L M N K M N K L N K L M K L M N. Compare groups of equal length and identify the rotation direction. Missing positions 5, 19 give L, M."
+          "feedback": "1. Group the sequence: K L M N / L M N K / M N K L / N K L M / K L M N.\n2. Compare groups of equal length and identify the rotation direction.\n3. Read missing slots 5, 19 from left to right: L, M."
         },
         "verification": [
           {
@@ -1681,16 +1666,16 @@
         "seconds": 25,
         "example": "A B _ B C D C D A D A B A _ C — fill the blanks in left-to-right order.",
         "answer": "C, B",
-        "solution": "Completed sequence: A B C B C D C D A D A B A B C. Write the groups separately and check shared suffix/prefix. Missing positions 3, 14 give C, B.",
+        "solution": "1. Group the sequence: A B C / B C D / C D A / D A B / A B C.\n2. Write the groups separately and check shared suffix/prefix.\n3. Read missing slots 3, 14 from left to right: C, B.",
         "variant": {
           "question": "P Q R _ R S R S P S P Q P _ R — fill the blanks in left-to-right order.",
           "answer": "Q, Q",
-          "solution": "Completed sequence: P Q R Q R S R S P S P Q P Q R. Write the groups separately and check shared suffix/prefix. Missing positions 4, 14 give Q, Q."
+          "solution": "1. Group the sequence: P Q R / Q R S / R S P / S P Q / P Q R.\n2. Write the groups separately and check shared suffix/prefix.\n3. Read missing slots 4, 14 from left to right: Q, Q."
         },
         "check": {
           "question": "K L M L _ N M N K N K L K _ M — fill the blanks in left-to-right order.",
           "answer": "M, L",
-          "feedback": "Completed sequence: K L M L M N M N K N K L K L M. Write the groups separately and check shared suffix/prefix. Missing positions 5, 14 give M, L."
+          "feedback": "1. Group the sequence: K L M / L M N / M N K / N K L / K L M.\n2. Write the groups separately and check shared suffix/prefix.\n3. Read missing slots 5, 14 from left to right: M, L."
         },
         "verification": [
           {
@@ -1775,16 +1760,16 @@
         "seconds": 25,
         "example": "A C _ D A C B D A C B D A C B D A C _ D — fill the blanks in left-to-right order.",
         "answer": "B, B",
-        "solution": "Completed sequence: A C B D A C B D A C B D A C B D A C B D. Extract odd and even positions independently, then reinsert them. Missing positions 3, 19 give B, B.",
+        "solution": "1. Group the sequence: A C B D / A C B D / A C B D / A C B D / A C B D.\n2. Extract odd and even positions independently, then reinsert them.\n3. Read missing slots 3, 19 from left to right: B, B.",
         "variant": {
           "question": "P R Q _ P R Q S P R Q S P R Q S P R _ S — fill the blanks in left-to-right order.",
           "answer": "S, Q",
-          "solution": "Completed sequence: P R Q S P R Q S P R Q S P R Q S P R Q S. Extract odd and even positions independently, then reinsert them. Missing positions 4, 19 give S, Q."
+          "solution": "1. Group the sequence: P R Q S / P R Q S / P R Q S / P R Q S / P R Q S.\n2. Extract odd and even positions independently, then reinsert them.\n3. Read missing slots 4, 19 from left to right: S, Q."
         },
         "check": {
           "question": "K M L N _ M L N K M L N K M L N K M _ N — fill the blanks in left-to-right order.",
           "answer": "K, L",
-          "feedback": "Completed sequence: K M L N K M L N K M L N K M L N K M L N. Extract odd and even positions independently, then reinsert them. Missing positions 5, 19 give K, L."
+          "feedback": "1. Group the sequence: K M L N / K M L N / K M L N / K M L N / K M L N.\n2. Extract odd and even positions independently, then reinsert them.\n3. Read missing slots 5, 19 from left to right: K, L."
         },
         "verification": [
           {
@@ -1890,16 +1875,16 @@
         "seconds": 25,
         "example": "1 12 _ 1 12 3 1 12 3 1 _ 3 — fill the blanks in left-to-right order.",
         "answer": "3, 12",
-        "solution": "Completed sequence: 1 12 3 1 12 3 1 12 3 1 12 3. Split on token boundaries and test the period. Missing positions 3, 11 give 3, 12.",
+        "solution": "1. Group the sequence: 1 12 3 / 1 12 3 / 1 12 3 / 1 12 3.\n2. Split on token boundaries and test the period.\n3. Read missing slots 3, 11 from left to right: 3, 12.",
         "variant": {
           "question": "16 27 18 _ 27 18 16 27 18 16 _ 18 — fill the blanks in left-to-right order.",
           "answer": "16, 27",
-          "solution": "Completed sequence: 16 27 18 16 27 18 16 27 18 16 27 18. Split on token boundaries and test the period. Missing positions 4, 11 give 16, 27."
+          "solution": "1. Group the sequence: 16 27 18 / 16 27 18 / 16 27 18 / 16 27 18.\n2. Split on token boundaries and test the period.\n3. Read missing slots 4, 11 from left to right: 16, 27."
         },
         "check": {
           "question": "11 22 13 11 _ 13 11 22 13 11 _ 13 — fill the blanks in left-to-right order.",
           "answer": "22, 22",
-          "feedback": "Completed sequence: 11 22 13 11 22 13 11 22 13 11 22 13. Split on token boundaries and test the period. Missing positions 5, 11 give 22, 22."
+          "feedback": "1. Group the sequence: 11 22 13 / 11 22 13 / 11 22 13 / 11 22 13.\n2. Split on token boundaries and test the period.\n3. Read missing slots 5, 11 from left to right: 22, 22."
         },
         "verification": [
           {
@@ -1975,16 +1960,16 @@
         "seconds": 25,
         "example": "# @ _ % # @ * % # @ * % # @ _ % — fill the blanks in left-to-right order.",
         "answer": "*, *",
-        "solution": "Completed sequence: # @ * % # @ * % # @ * % # @ * %. Compare symbol shapes and align matching columns. Missing positions 3, 15 give *, *.",
+        "solution": "1. Group the sequence: # @ * % / # @ * % / # @ * % / # @ * %.\n2. Compare symbol shapes and align matching columns.\n3. Read missing slots 3, 15 from left to right: *, *.",
         "variant": {
           "question": "! $ & _ ! $ & + ! $ & + ! $ _ + — fill the blanks in left-to-right order.",
           "answer": "+, &",
-          "solution": "Completed sequence: ! $ & + ! $ & + ! $ & + ! $ & +. Compare symbol shapes and align matching columns. Missing positions 4, 15 give +, &."
+          "solution": "1. Group the sequence: ! $ & + / ! $ & + / ! $ & + / ! $ & +.\n2. Compare symbol shapes and align matching columns.\n3. Read missing slots 4, 15 from left to right: +, &."
         },
         "check": {
           "question": "% * @ # _ * @ # % * @ # % * _ # — fill the blanks in left-to-right order.",
           "answer": "%, @",
-          "feedback": "Completed sequence: % * @ # % * @ # % * @ # % * @ #. Compare symbol shapes and align matching columns. Missing positions 5, 15 give %, @."
+          "feedback": "1. Group the sequence: % * @ # / % * @ # / % * @ # / % * @ #.\n2. Compare symbol shapes and align matching columns.\n3. Read missing slots 5, 15 from left to right: %, @."
         },
         "verification": [
           {
@@ -2072,16 +2057,16 @@
         "seconds": 25,
         "example": "A 2 _ A 2 # A 2 # A _ # — fill the blanks in left-to-right order.",
         "answer": "#, 2",
-        "solution": "Completed sequence: A 2 # A 2 # A 2 # A 2 #. Separate the periodic unit and match its columns. Missing positions 3, 11 give #, 2.",
+        "solution": "1. Group the sequence: A 2 # / A 2 # / A 2 # / A 2 #.\n2. Separate the periodic unit and match its columns.\n3. Read missing slots 3, 11 from left to right: #, 2.",
         "variant": {
           "question": "P 17 # _ 17 # P 17 # P _ # — fill the blanks in left-to-right order.",
           "answer": "P, 17",
-          "solution": "Completed sequence: P 17 # P 17 # P 17 # P 17 #. Separate the periodic unit and match its columns. Missing positions 4, 11 give P, 17."
+          "solution": "1. Group the sequence: P 17 # / P 17 # / P 17 # / P 17 #.\n2. Separate the periodic unit and match its columns.\n3. Read missing slots 4, 11 from left to right: P, 17."
         },
         "check": {
           "question": "K 12 # K _ # K 12 # K _ # — fill the blanks in left-to-right order.",
           "answer": "12, 12",
-          "feedback": "Completed sequence: K 12 # K 12 # K 12 # K 12 #. Separate the periodic unit and match its columns. Missing positions 5, 11 give 12, 12."
+          "feedback": "1. Group the sequence: K 12 # / K 12 # / K 12 # / K 12 #.\n2. Separate the periodic unit and match its columns.\n3. Read missing slots 5, 11 from left to right: 12, 12."
         },
         "verification": [
           {
@@ -2157,16 +2142,16 @@
         "seconds": 25,
         "example": "1 2 _ 3 3 3 4 4 4 4 1 1 1 _ 1 — fill the blanks in left-to-right order.",
         "answer": "2, 1",
-        "solution": "Completed sequence: 1 2 2 3 3 3 4 4 4 4 1 1 1 1 1. Count repetitions per group; inspect values and lengths separately. Missing positions 3, 14 give 2, 1.",
+        "solution": "1. Group the sequence: 1 / 2 2 / 3 3 3 / 4 4 4 4 / 1 1 1 1 1.\n2. Count repetitions per group; inspect values and lengths separately.\n3. Read missing slots 3, 14 from left to right: 2, 1.",
         "variant": {
           "question": "16 17 17 _ 18 18 19 19 19 19 16 16 16 _ 16 — fill the blanks in left-to-right order.",
           "answer": "18, 16",
-          "solution": "Completed sequence: 16 17 17 18 18 18 19 19 19 19 16 16 16 16 16. Count repetitions per group; inspect values and lengths separately. Missing positions 4, 14 give 18, 16."
+          "solution": "1. Group the sequence: 16 / 17 17 / 18 18 18 / 19 19 19 19 / 16 16 16 16 16.\n2. Count repetitions per group; inspect values and lengths separately.\n3. Read missing slots 4, 14 from left to right: 18, 16."
         },
         "check": {
           "question": "11 12 12 13 _ 13 14 14 14 14 11 11 11 _ 11 — fill the blanks in left-to-right order.",
           "answer": "13, 11",
-          "feedback": "Completed sequence: 11 12 12 13 13 13 14 14 14 14 11 11 11 11 11. Count repetitions per group; inspect values and lengths separately. Missing positions 5, 14 give 13, 11."
+          "feedback": "1. Group the sequence: 11 / 12 12 / 13 13 13 / 14 14 14 14 / 11 11 11 11 11.\n2. Count repetitions per group; inspect values and lengths separately.\n3. Read missing slots 5, 14 from left to right: 13, 11."
         },
         "verification": [
           {
@@ -2257,16 +2242,16 @@
         "seconds": 30,
         "example": "A _ C A A _ C A A B _ A A B C A A B C A — fill the blanks in left-to-right order.",
         "answer": "B, B, C",
-        "solution": "Completed sequence: A B C A A B C A A B C A A B C A A B C A. Determine the easiest blank, eliminate conflicting candidates, then verify the full answer. Missing positions 2, 6, 11 give B, B, C.",
+        "solution": "1. Group the sequence: A B C A / A B C A / A B C A / A B C A / A B C A.\n2. Determine the easiest blank, eliminate conflicting candidates, then verify the full answer.\n3. Read missing slots 2, 6, 11 from left to right: B, B, C.",
         "variant": {
           "question": "P _ R P P _ R P P Q _ P P Q R P P Q R P — fill the blanks in left-to-right order.",
           "answer": "Q, Q, R",
-          "solution": "Completed sequence: P Q R P P Q R P P Q R P P Q R P P Q R P. Determine the easiest blank, eliminate conflicting candidates, then verify the full answer. Missing positions 2, 6, 11 give Q, Q, R."
+          "solution": "1. Group the sequence: P Q R P / P Q R P / P Q R P / P Q R P / P Q R P.\n2. Determine the easiest blank, eliminate conflicting candidates, then verify the full answer.\n3. Read missing slots 2, 6, 11 from left to right: Q, Q, R."
         },
         "check": {
           "question": "K _ M K K _ M K K L _ K K L M K K L M K — fill the blanks in left-to-right order.",
           "answer": "L, L, M",
-          "feedback": "Completed sequence: K L M K K L M K K L M K K L M K K L M K. Determine the easiest blank, eliminate conflicting candidates, then verify the full answer. Missing positions 2, 6, 11 give L, L, M."
+          "feedback": "1. Group the sequence: K L M K / K L M K / K L M K / K L M K / K L M K.\n2. Determine the easiest blank, eliminate conflicting candidates, then verify the full answer.\n3. Read missing slots 2, 6, 11 from left to right: L, L, M."
         },
         "verification": [
           {
@@ -2369,16 +2354,16 @@
         "seconds": 30,
         "example": "A B C _ _ _ C D A B C D A B C D — fill the blanks in left-to-right order.",
         "answer": "D, A, B",
-        "solution": "Completed sequence: A B C D A B C D A B C D A B C D. Mark block boundaries independently of the blanks; fill each slot by its index. Missing positions 4, 5, 6 give D, A, B.",
+        "solution": "1. Group the sequence: A B C D / A B C D / A B C D / A B C D.\n2. Mark block boundaries independently of the blanks; fill each slot by its index.\n3. Read missing slots 4, 5, 6 from left to right: D, A, B.",
         "variant": {
           "question": "P Q R _ _ _ R S P Q R S P Q R S — fill the blanks in left-to-right order.",
           "answer": "S, P, Q",
-          "solution": "Completed sequence: P Q R S P Q R S P Q R S P Q R S. Mark block boundaries independently of the blanks; fill each slot by its index. Missing positions 4, 5, 6 give S, P, Q."
+          "solution": "1. Group the sequence: P Q R S / P Q R S / P Q R S / P Q R S.\n2. Mark block boundaries independently of the blanks; fill each slot by its index.\n3. Read missing slots 4, 5, 6 from left to right: S, P, Q."
         },
         "check": {
           "question": "K L M _ _ _ M N K L M N K L M N — fill the blanks in left-to-right order.",
           "answer": "N, K, L",
-          "feedback": "Completed sequence: K L M N K L M N K L M N K L M N. Mark block boundaries independently of the blanks; fill each slot by its index. Missing positions 4, 5, 6 give N, K, L."
+          "feedback": "1. Group the sequence: K L M N / K L M N / K L M N / K L M N.\n2. Mark block boundaries independently of the blanks; fill each slot by its index.\n3. Read missing slots 4, 5, 6 from left to right: N, K, L."
         },
         "verification": [
           {
@@ -2469,16 +2454,16 @@
         "seconds": 30,
         "example": "A B _ B C A A C A B A _ C A A C A B A _ C A A C — fill the blanks in left-to-right order.",
         "answer": "A, B, B",
-        "solution": "Completed sequence: A B A B C A A C A B A B C A A C A B A B C A A C. Locate the separator, compare full composite units and reconstruct gaps. Missing positions 3, 12, 20 give A, B, B.",
+        "solution": "1. Group the sequence: A B A B C A A C / A B A B C A A C / A B A B C A A C.\n2. Locate the separator, compare full composite units and reconstruct gaps.\n3. Read missing slots 3, 12, 20 from left to right: A, B, B.",
         "variant": {
           "question": "P Q _ Q R P P R P Q P _ R P P R P Q P _ R P P R — fill the blanks in left-to-right order.",
           "answer": "P, Q, Q",
-          "solution": "Completed sequence: P Q P Q R P P R P Q P Q R P P R P Q P Q R P P R. Locate the separator, compare full composite units and reconstruct gaps. Missing positions 3, 12, 20 give P, Q, Q."
+          "solution": "1. Group the sequence: P Q P Q R P P R / P Q P Q R P P R / P Q P Q R P P R.\n2. Locate the separator, compare full composite units and reconstruct gaps.\n3. Read missing slots 3, 12, 20 from left to right: P, Q, Q."
         },
         "check": {
           "question": "K L _ L M K K M K L K _ M K K M K L K _ M K K M — fill the blanks in left-to-right order.",
           "answer": "K, L, L",
-          "feedback": "Completed sequence: K L K L M K K M K L K L M K K M K L K L M K K M. Locate the separator, compare full composite units and reconstruct gaps. Missing positions 3, 12, 20 give K, L, L."
+          "feedback": "1. Group the sequence: K L K L M K K M / K L K L M K K M / K L K L M K K M.\n2. Locate the separator, compare full composite units and reconstruct gaps.\n3. Read missing slots 3, 12, 20 from left to right: K, L, L."
         },
         "verification": [
           {
@@ -2593,16 +2578,16 @@
         "seconds": 30,
         "example": "A B C B _ B C B A _ C B A B C B — fill the blanks in left-to-right order.",
         "answer": "A, B",
-        "solution": "Completed sequence: A B C B A B C B A B C B A B C B. Compare candidate periods, reject contradictions, and state the assumed rule if needed. Missing positions 5, 10 give A, B.",
+        "solution": "1. Group the sequence: A B C B / A B C B / A B C B / A B C B.\n2. Compare candidate periods, reject contradictions, and state the assumed rule if needed.\n3. Read missing slots 5, 10 from left to right: A, B.",
         "variant": {
           "question": "P Q R Q _ Q R Q P _ R Q P Q R Q — fill the blanks in left-to-right order.",
           "answer": "P, Q",
-          "solution": "Completed sequence: P Q R Q P Q R Q P Q R Q P Q R Q. Compare candidate periods, reject contradictions, and state the assumed rule if needed. Missing positions 5, 10 give P, Q."
+          "solution": "1. Group the sequence: P Q R Q / P Q R Q / P Q R Q / P Q R Q.\n2. Compare candidate periods, reject contradictions, and state the assumed rule if needed.\n3. Read missing slots 5, 10 from left to right: P, Q."
         },
         "check": {
           "question": "K L M L _ L M L K _ M L K L M L — fill the blanks in left-to-right order.",
           "answer": "K, L",
-          "feedback": "Completed sequence: K L M L K L M L K L M L K L M L. Compare candidate periods, reject contradictions, and state the assumed rule if needed. Missing positions 5, 10 give K, L."
+          "feedback": "1. Group the sequence: K L M L / K L M L / K L M L / K L M L.\n2. Compare candidate periods, reject contradictions, and state the assumed rule if needed.\n3. Read missing slots 5, 10 from left to right: K, L."
         },
         "verification": [
           {

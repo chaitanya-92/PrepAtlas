@@ -21,3 +21,6 @@ See docs/content-standard.md. Independent editorial review and native/browser bu
 
 ## Expanded learning content
 124 expanded concepts across Number Series, Alphabet Series and Alphanumeric Series. All three are selectable in the Series part navigator. Recall answers are stored locally separately from timed practice. Continuous Pattern Series remains pending. Full editorial verification and native smoke testing remain required.
+
+## Logical Reasoning chapters 01–03
+Series now contains all 151 planned concepts; Alphabet Test and Number Test each contain 16 proposed concepts. Shared navigation supports chapters, numbered parts, modules and concepts, with stable original IDs for saved progress. All 183 lessons include two worked examples and one recall check. This is an authored training curriculum pending independent educational review, not an official exhaustive exam syllabus. Full practice banks are still pending.
