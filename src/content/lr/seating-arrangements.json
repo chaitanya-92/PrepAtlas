@@ -1,0 +1,266 @@
+[
+  {
+    "id": "LR11-1",
+    "title": "Linear arrangements",
+    "concepts": [
+      {
+        "id": "LR11-1-1",
+        "title": "Single row facing north",
+        "clue": "Single row facing north",
+        "explanation": "Each seat is a distinct position. For people facing north, their left matches the page's left when the row is drawn conventionally.",
+        "method": "Number seats from left to right. Place absolute clues first, then relative clues.",
+        "shortcut": "Use adjacent blocks for immediate-neighbour clues.",
+        "trap": "Left of does not mean immediately left of.",
+        "seconds": 35,
+        "example": "Five face north. A at left end, B immediately right of A, C immediately right of B, D immediately right of C. Who is middle?",
+        "answer": "C",
+        "solution": "Seats A B C D E; third C.",
+        "variant": {
+          "question": "Four face north. P at right end; Q immediately left of P; R at left end. Who is second from left?",
+          "answer": "S",
+          "solution": "R S Q P."
+        },
+        "advanced": {
+          "question": "Six face north. A at seat 2; B third right of A; C immediately left of B. Seat of C?",
+          "answer": "4",
+          "solution": "B=5; C=4."
+        },
+        "check": {
+          "question": "Five face north. P at middle; Q immediately left of P. Seat of Q from left?",
+          "answer": "2",
+          "feedback": "Middle=3; Q=2."
+        }
+      },
+      {
+        "id": "LR11-1-2",
+        "title": "Single row facing south",
+        "clue": "Single row facing south",
+        "explanation": "South-facing people see the page's left and right reversed. Keep your page indices fixed and translate personal directions.",
+        "method": "For south-facing person, right is decreasing seat index; left is increasing index.",
+        "shortcut": "Mark S above each person before placing neighbours.",
+        "trap": "Do not flip the numbering system midway.",
+        "seconds": 35,
+        "example": "Five face south. A is middle; B immediately right of A. B's seat from page left?",
+        "answer": "2",
+        "solution": "South-facing right moves left on page.",
+        "variant": {
+          "question": "Six face south. P at page seat 4; Q second left of P. Q seat?",
+          "answer": "6",
+          "solution": "South-facing left increases index."
+        },
+        "advanced": {
+          "question": "Four face south. R at seat 2; S immediately right of R. S seat?",
+          "answer": "1",
+          "solution": "Right moves to lower index."
+        },
+        "check": {
+          "question": "Five face south. X at seat 2; Y immediately left of X. Y seat?",
+          "answer": "3",
+          "feedback": "South-facing left increases index."
+        }
+      },
+      {
+        "id": "LR11-1-3",
+        "title": "Mixed facing linear row",
+        "clue": "Mixed facing linear row",
+        "explanation": "For each relational clue, use the facing of the reference person. Different people in the same row can have different personal left and right.",
+        "method": "Write N or S above each reference; convert its direction to page coordinates.",
+        "shortcut": "Translate every clue into a signed seat offset.",
+        "trap": "Do not use target person's facing for a clue about the reference.",
+        "seconds": 35,
+        "example": "A faces north at seat 3; B faces south at seat 5. C is immediately right of A. C seat?",
+        "answer": "4",
+        "solution": "A faces north, right increases index.",
+        "variant": {
+          "question": "A faces south at seat 4; B faces north at seat 2. C is immediately right of A. C seat?",
+          "answer": "3",
+          "solution": "A's right decreases index."
+        },
+        "advanced": {
+          "question": "P faces north at seat 2; Q faces south at seat 5. R is immediately left of Q. R seat?",
+          "answer": "6",
+          "solution": "Q's left increases index."
+        },
+        "check": {
+          "question": "X faces south at seat 3. Y is second right of X. Y seat?",
+          "answer": "1",
+          "feedback": "3−2=1."
+        }
+      },
+      {
+        "id": "LR11-1-4",
+        "title": "Double-row arrangements",
+        "clue": "Double-row arrangements",
+        "explanation": "In two rows facing each other, paired seats share a column but people's left and right depend on facing. Draw two aligned rows.",
+        "method": "Index columns left to right; mark upper row facing south and lower facing north.",
+        "shortcut": "Opposite means same column, not adjacent column.",
+        "trap": "Do not equate personal left across both rows.",
+        "seconds": 35,
+        "example": "Upper row A B C faces south; lower row P Q R faces north, both listed page-left to right. Who faces B?",
+        "answer": "Q",
+        "solution": "Both column 2.",
+        "variant": {
+          "question": "Upper A B C D faces south. Who is immediately left of B?",
+          "answer": "C",
+          "solution": "South-facing left increases column."
+        },
+        "advanced": {
+          "question": "Lower P Q R S faces north; upper A B C D faces south. Who faces the person immediately right of Q?",
+          "answer": "C",
+          "solution": "R is column 3; C faces R."
+        },
+        "check": {
+          "question": "Upper A B C faces south; lower X Y Z north. Who faces the person immediately right of B?",
+          "answer": "X",
+          "feedback": "B's right is A at column 1."
+        }
+      }
+    ]
+  },
+  {
+    "id": "LR11-2",
+    "title": "Circular and polygon arrangements",
+    "concepts": [
+      {
+        "id": "LR11-2-1",
+        "title": "Circular seating facing centre",
+        "clue": "Circular seating facing centre",
+        "explanation": "When facing centre, a person's left is clockwise and right anticlockwise. Rotationally equivalent arrangements can be fixed by placing one person arbitrarily.",
+        "method": "Draw numbered clockwise seats. Fix one anchor, then translate offsets modulo N.",
+        "shortcut": "Opposite requires an even number of equally spaced seats.",
+        "trap": "Do not interpret clockwise as right for inward-facing people.",
+        "seconds": 35,
+        "example": "Eight face centre; B is second left of A. Clockwise separation?",
+        "answer": "2",
+        "solution": "Left is clockwise for inward-facing seats.",
+        "variant": {
+          "question": "Six face centre; P at clockwise index 1, Q second right. Q index (1–6)?",
+          "answer": "5",
+          "solution": "1−2 wraps to 5."
+        },
+        "advanced": {
+          "question": "Eight face centre; A index 2, B opposite. B index?",
+          "answer": "6",
+          "solution": "Add 4 modulo 8."
+        },
+        "check": {
+          "question": "Four face centre; P at index 1, Q immediately left. Q index?",
+          "answer": "2",
+          "feedback": "Left moves clockwise."
+        }
+      },
+      {
+        "id": "LR11-2-2",
+        "title": "Circular seating facing outside",
+        "clue": "Circular seating facing outside",
+        "explanation": "For outward-facing people, left is anticlockwise and right clockwise, the reverse of centre-facing convention.",
+        "method": "Use clockwise indices and reverse the inward-facing offsets.",
+        "shortcut": "Mark facing on each node.",
+        "trap": "Never apply centre-facing left to an outward-facing reference.",
+        "seconds": 35,
+        "example": "Eight face outside; A index 3, B second right. B index?",
+        "answer": "5",
+        "solution": "Right is clockwise.",
+        "variant": {
+          "question": "Six face outside; P index 1, Q immediately left. Q index?",
+          "answer": "6",
+          "solution": "Anticlockwise wraps."
+        },
+        "advanced": {
+          "question": "Eight face outside; X index 7, Y third right. Y index?",
+          "answer": "2",
+          "solution": "7+3=10 wraps to 2."
+        },
+        "check": {
+          "question": "Four face outside; A index 2, B immediately left. B index?",
+          "answer": "1",
+          "feedback": "Left is anticlockwise."
+        }
+      },
+      {
+        "id": "LR11-2-3",
+        "title": "Mixed circular facing and adjacency",
+        "clue": "Mixed circular facing and adjacency",
+        "explanation": "Neighbour relationships depend on the reference person's facing. Opposite seat and clockwise order are geometric, independent of facing.",
+        "method": "Translate every clue into clockwise offset using the reference person's orientation.",
+        "shortcut": "Keep facing separate from seat position.",
+        "trap": "Do not use one direction convention for all participants.",
+        "seconds": 35,
+        "example": "Six seats clockwise; A at 1 faces centre; B at 4 faces outside. C is immediately right of A. C seat?",
+        "answer": "6",
+        "solution": "Inward right is anticlockwise.",
+        "variant": {
+          "question": "Eight seats; A at 2 faces outside; B immediately right of A. B index?",
+          "answer": "3",
+          "solution": "Outward right is clockwise."
+        },
+        "advanced": {
+          "question": "Eight seats; X at 5 faces centre; Y opposite. Y index?",
+          "answer": "1",
+          "solution": "Add four modulo eight."
+        },
+        "check": {
+          "question": "Six seats; P at 3 faces outside; Q immediately left of P. Q index?",
+          "answer": "2",
+          "feedback": "Outward left is anticlockwise."
+        }
+      },
+      {
+        "id": "LR11-2-4",
+        "title": "Square and rectangular seating",
+        "clue": "Square and rectangular seating",
+        "explanation": "For equally spaced seats at four corners and four side middles, represent them by an eight-position ring. Corner and side positions alternate.",
+        "method": "Label indices 1,3,5,7 corners and 2,4,6,8 side middles clockwise.",
+        "shortcut": "Opposite adds four indices in the eight-seat model.",
+        "trap": "Do not assume physical distance equals number of seats.",
+        "seconds": 35,
+        "example": "Eight seats clockwise; odd indices corners. A at 1, B opposite. Is B corner or side?",
+        "answer": "Corner",
+        "solution": "Opposite index 5 is odd.",
+        "variant": {
+          "question": "A at side index 2, faces centre. B immediately left. B index?",
+          "answer": "3",
+          "solution": "Clockwise +1."
+        },
+        "advanced": {
+          "question": "P at corner index 7. Q second clockwise. Q index?",
+          "answer": "1",
+          "solution": "7+2 wraps to 1."
+        },
+        "check": {
+          "question": "A at index 4, B opposite. B index?",
+          "answer": "8",
+          "feedback": "4+4=8."
+        }
+      },
+      {
+        "id": "LR11-2-5",
+        "title": "Arrangement constraints and uniqueness",
+        "clue": "Arrangement constraints and uniqueness",
+        "explanation": "A valid seating solution satisfies every clue and uses each person once. Multiple arrangements can satisfy incomplete clues.",
+        "method": "Place fixed positions, form adjacent blocks, branch on ambiguous clues, verify all possibilities.",
+        "shortcut": "Fix rotational symmetry in circles, not in linear rows.",
+        "trap": "Do not report an arbitrary solution as unique.",
+        "seconds": 35,
+        "example": "Four seats, A at left end; B immediately right of A. Can C and D be uniquely ordered?",
+        "answer": "No",
+        "solution": "C,D can occupy seats 3,4 in either order.",
+        "variant": {
+          "question": "Five seats: A at 1, B at 5, C at 3. How many arrangements of D,E remain?",
+          "answer": "2",
+          "solution": "Two empty seats, 2! assignments."
+        },
+        "advanced": {
+          "question": "Four in circle with clockwise order A,B,C,D. Who is opposite B?",
+          "answer": "D",
+          "solution": "Two seats away."
+        },
+        "check": {
+          "question": "Three seats: A left of B; B left of C. How many valid orders?",
+          "answer": "1",
+          "feedback": "Only A B C."
+        }
+      }
+    ]
+  }
+]
