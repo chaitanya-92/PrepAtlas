@@ -1,0 +1,720 @@
+[
+  {
+    "id": "1A",
+    "title": "Basic patterns",
+    "concepts": [
+      {
+        "id": "1A-1",
+        "title": "Constant addition",
+        "example": "7, 14, 21, 28, ?",
+        "answer": "35",
+        "solution": "Add 7 each time.",
+        "method": "Subtract adjacent terms; check the gaps match.",
+        "clue": "Slow growth",
+        "trap": "Do not multiply just because every number is divisible by 7.",
+        "seconds": 10
+      },
+      {
+        "id": "1A-2",
+        "title": "Constant subtraction",
+        "example": "95, 83, 71, 59, ?",
+        "answer": "47",
+        "solution": "Subtract 12 each time.",
+        "method": "Calculate signed differences.",
+        "clue": "Steady decline",
+        "trap": "Keep the subtraction sign.",
+        "seconds": 10
+      },
+      {
+        "id": "1A-3",
+        "title": "Constant multiplication",
+        "example": "3, 12, 48, 192, ?",
+        "answer": "768",
+        "solution": "Multiply by 4 each time.",
+        "method": "Divide each nonzero term by the previous term.",
+        "clue": "Rapid growth",
+        "trap": "Verify more than one ratio.",
+        "seconds": 10
+      },
+      {
+        "id": "1A-4",
+        "title": "Constant division",
+        "example": "1296, 432, 144, 48, ?",
+        "answer": "16",
+        "solution": "Divide by 3 each time.",
+        "method": "Compare consecutive ratios.",
+        "clue": "Rapid decline",
+        "trap": "The next term may be fractional.",
+        "seconds": 10
+      },
+      {
+        "id": "1A-5",
+        "title": "Arithmetic progression",
+        "example": "Find term 25 of 7, 13, 19, 25, ...",
+        "answer": "151",
+        "solution": "a_n = a + (n − 1)d = 7 + 24 × 6.",
+        "method": "Find d, count n−1 jumps, substitute.",
+        "clue": "Constant difference",
+        "trap": "Do not count 25 jumps.",
+        "seconds": 10
+      },
+      {
+        "id": "1A-6",
+        "title": "Geometric progression",
+        "example": "Find term 8 of 3, 6, 12, 24, ...",
+        "answer": "384",
+        "solution": "a_n = a × r^(n−1) = 3 × 2^7.",
+        "method": "Find r, raise to n−1, multiply.",
+        "clue": "Constant ratio",
+        "trap": "A negative ratio alternates signs.",
+        "seconds": 10
+      },
+      {
+        "id": "1A-7",
+        "title": "Harmonic progression",
+        "example": "1/3, 1/7, 1/11, 1/15, ?",
+        "answer": "1/19",
+        "solution": "Reciprocals 3, 7, 11, 15 have gap 4.",
+        "method": "Invert, extend the AP, invert again.",
+        "clue": "Reciprocal fractions",
+        "trap": "Zero has no reciprocal.",
+        "seconds": 10
+      },
+      {
+        "id": "1A-8",
+        "title": "Negative and zero-based series",
+        "example": "−18, −12, −6, 0, 6, ?",
+        "answer": "12",
+        "solution": "Add 6 each time.",
+        "method": "Use signed subtraction, including across zero.",
+        "clue": "Sign changes",
+        "trap": "Never divide by zero.",
+        "seconds": 10
+      },
+      {
+        "id": "1A-9",
+        "title": "Fractions and decimals",
+        "example": "6, 9, 13.5, 20.25, ?",
+        "answer": "30.375",
+        "solution": "Multiply by 1.5: add half of 20.25.",
+        "method": "Check ratios or scale decimals consistently.",
+        "clue": "Fractional factor",
+        "trap": "Restore scale after converting decimals.",
+        "seconds": 10
+      }
+    ]
+  },
+  {
+    "id": "1B",
+    "title": "Difference-based patterns",
+    "concepts": [
+      {
+        "id": "1B-1",
+        "title": "Increasing differences",
+        "example": "3, 8, 15, 24, 35, ?",
+        "answer": "48",
+        "solution": "Gaps 5, 7, 9, 11; next 13.",
+        "method": "Write consecutive gaps, extend them, add.",
+        "clue": "Gaps increasing",
+        "trap": "Do not return the gap as the term.",
+        "seconds": 20
+      },
+      {
+        "id": "1B-2",
+        "title": "Decreasing differences",
+        "example": "10, 30, 46, 58, 66, ?",
+        "answer": "70",
+        "solution": "Gaps 20, 16, 12, 8; next 4.",
+        "method": "Track the change in gaps (−4).",
+        "clue": "Growth slowing",
+        "trap": "Original terms may still increase.",
+        "seconds": 20
+      },
+      {
+        "id": "1B-3",
+        "title": "Second differences",
+        "example": "5, 11, 21, 35, 53, ?",
+        "answer": "75",
+        "solution": "First gaps 6, 10, 14, 18; second gaps 4, 4, 4. Next gap 22.",
+        "method": "Subtract twice, extend bottom row, add upward.",
+        "clue": "Nonconstant first gaps",
+        "trap": "Use the second difference to extend the first gap, not directly the term.",
+        "seconds": 20
+      },
+      {
+        "id": "1B-4",
+        "title": "Third differences",
+        "example": "2, 5, 12, 26, 50, ?",
+        "answer": "87",
+        "solution": "First gaps 3, 7, 14, 24; second 4, 7, 10; third 3, 3. Next second 13, first 37.",
+        "method": "Build three difference rows, then add upward.",
+        "clue": "Changing second gaps",
+        "trap": "Check enough terms before assuming a constant third difference.",
+        "seconds": 20
+      },
+      {
+        "id": "1B-5",
+        "title": "Square differences",
+        "example": "2, 6, 15, 31, 56, ?",
+        "answer": "92",
+        "solution": "Gaps 4, 9, 16, 25; next 36.",
+        "method": "Recognize squares among gaps.",
+        "clue": "Gaps near squares",
+        "trap": "Terms themselves need not be squares.",
+        "seconds": 20
+      },
+      {
+        "id": "1B-6",
+        "title": "Cube differences",
+        "example": "1, 9, 36, 100, 225, ?",
+        "answer": "441",
+        "solution": "Gaps 8, 27, 64, 125; next 216.",
+        "method": "Recognize consecutive cubes.",
+        "clue": "Gaps grow quickly",
+        "trap": "Add the cube to the last term.",
+        "seconds": 20
+      },
+      {
+        "id": "1B-7",
+        "title": "Prime differences",
+        "example": "5, 7, 10, 15, 22, 33, ?",
+        "answer": "46",
+        "solution": "Gaps 2, 3, 5, 7, 11; next 13.",
+        "method": "Compare gaps with the prime list.",
+        "clue": "Irregular small prime gaps",
+        "trap": "1 is not prime.",
+        "seconds": 20
+      },
+      {
+        "id": "1B-8",
+        "title": "Geometric differences",
+        "example": "3, 5, 9, 17, 33, ?",
+        "answer": "65",
+        "solution": "Gaps 2, 4, 8, 16; next 32.",
+        "method": "Check ratio of gaps.",
+        "clue": "Gaps double",
+        "trap": "The original terms do not double exactly.",
+        "seconds": 20
+      },
+      {
+        "id": "1B-9",
+        "title": "Alternating differences",
+        "example": "10, 13, 11, 14, 12, 15, ?",
+        "answer": "13",
+        "solution": "Operations +3, −2 repeat.",
+        "method": "Identify the operation at the missing position.",
+        "clue": "Up-down movement",
+        "trap": "Do not repeat the last operation.",
+        "seconds": 20
+      }
+    ]
+  },
+  {
+    "id": "1C",
+    "title": "Special mathematical patterns",
+    "concepts": [
+      {
+        "id": "1C-1",
+        "title": "Perfect squares",
+        "example": "25, 36, 49, 64, 81, ?",
+        "answer": "100",
+        "solution": "5² through 9²; next 10².",
+        "method": "Identify square roots, extend.",
+        "clue": "Familiar squares",
+        "trap": "Check whether roots are consecutive.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-2",
+        "title": "Perfect cubes",
+        "example": "27, 64, 125, 216, 343, ?",
+        "answer": "512",
+        "solution": "3³ through 7³; next 8³.",
+        "method": "Identify cube roots.",
+        "clue": "Familiar cubes",
+        "trap": "Do not confuse 8³ and 8².",
+        "seconds": 20
+      },
+      {
+        "id": "1C-3",
+        "title": "Prime numbers",
+        "example": "17, 19, 23, 29, 31, ?",
+        "answer": "37",
+        "solution": "Next consecutive prime after 31 is 37.",
+        "method": "Check divisibility by small primes.",
+        "clue": "Irregular odd values",
+        "trap": "33 and 35 are composite.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-4",
+        "title": "Factorials",
+        "example": "2, 6, 24, 120, 720, ?",
+        "answer": "5040",
+        "solution": "2!, 3!, 4!, 5!, 6!; next 7! = 720 × 7.",
+        "method": "Identify increasing multipliers.",
+        "clue": "Rapid factorial growth",
+        "trap": "0! = 1.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-5",
+        "title": "Fibonacci-style series",
+        "example": "2, 3, 5, 8, 13, ?",
+        "answer": "21",
+        "solution": "8 + 13 = 21.",
+        "method": "Test whether two previous terms sum to the next.",
+        "clue": "Adjacent terms combine",
+        "trap": "Starting values need not be 0 and 1.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-6",
+        "title": "Triangular numbers",
+        "example": "1, 3, 6, 10, 15, 21, ?",
+        "answer": "28",
+        "solution": "Add 7; T_n = n(n+1)/2.",
+        "method": "Recognize cumulative natural numbers.",
+        "clue": "Gaps +2, +3, +4",
+        "trap": "Start index matters.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-7",
+        "title": "Consecutive products",
+        "example": "2, 6, 12, 20, 30, 42, ?",
+        "answer": "56",
+        "solution": "n(n+1); next 7 × 8.",
+        "method": "Factor terms into adjacent integers.",
+        "clue": "Twice triangular numbers",
+        "trap": "Do not square the next index.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-8",
+        "title": "Higher powers",
+        "example": "1, 16, 81, 256, 625, ?",
+        "answer": "1296",
+        "solution": "Fourth powers; next 6⁴.",
+        "method": "Recognize repeated squares.",
+        "clue": "Numbers rise steeply",
+        "trap": "Do not assume powers of a fixed base.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-9",
+        "title": "Adjusted squares and cubes",
+        "example": "7, 26, 63, 124, 215, ?",
+        "answer": "342",
+        "solution": "2³−1 through 6³−1; next 7³−1.",
+        "method": "Compare to nearest familiar power.",
+        "clue": "Close to a power",
+        "trap": "Keep the adjustment.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-10",
+        "title": "Non-consecutive powers and primes",
+        "example": "4, 16, 36, 64, 100, ?",
+        "answer": "144",
+        "solution": "Squares of even numbers 2, 4, 6, 8, 10, 12.",
+        "method": "Inspect the sequence of roots.",
+        "clue": "Skipped roots",
+        "trap": "Do not assume next root is 11.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-11",
+        "title": "Composite numbers",
+        "example": "4, 6, 8, 9, 10, 12, ?",
+        "answer": "14",
+        "solution": "Consecutive composite numbers; skip prime 13.",
+        "method": "Check factor counts.",
+        "clue": "Primes omitted",
+        "trap": "Odd composites exist.",
+        "seconds": 20
+      },
+      {
+        "id": "1C-12",
+        "title": "Cumulative sums",
+        "example": "2, 7, 15, 26, 40, ?",
+        "answer": "57",
+        "solution": "Add 2, 5, 8, 11, 14, 17 successively.",
+        "method": "Recover the underlying sequence from gaps.",
+        "clue": "Cumulative growth",
+        "trap": "Return the cumulative total.",
+        "seconds": 20
+      }
+    ]
+  },
+  {
+    "id": "1D",
+    "title": "Mixed and advanced operations",
+    "concepts": [
+      {
+        "id": "1D-1",
+        "title": "Multiplication with addition",
+        "example": "4, 11, 25, 53, 109, ?",
+        "answer": "221",
+        "solution": "×2 + 3 each time.",
+        "method": "Estimate ratio, subtract expected product.",
+        "clue": "Almost doubling",
+        "trap": "Verify the residual.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-2",
+        "title": "Multiplication with subtraction",
+        "example": "5, 13, 37, 109, 325, ?",
+        "answer": "973",
+        "solution": "×3 − 2 each time.",
+        "method": "Compute next minus 3 times current.",
+        "clue": "Almost tripling",
+        "trap": "Keep the negative adjustment.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-3",
+        "title": "Division with adjustment",
+        "example": "94, 49, 26.5, 15.25, ?",
+        "answer": "9.625",
+        "solution": "÷2 + 2 each time.",
+        "method": "Estimate fractional ratio and residual.",
+        "clue": "Almost halving",
+        "trap": "Operation order matters.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-4",
+        "title": "Increasing multipliers",
+        "example": "3, 6, 18, 72, 360, ?",
+        "answer": "2160",
+        "solution": "×2, ×3, ×4, ×5, ×6.",
+        "method": "Calculate consecutive ratios.",
+        "clue": "Accelerating ratios",
+        "trap": "Use the next multiplier.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-5",
+        "title": "Decreasing multipliers",
+        "example": "2, 12, 60, 240, 720, ?",
+        "answer": "1440",
+        "solution": "×6, ×5, ×4, ×3, ×2.",
+        "method": "Check ratios in order.",
+        "clue": "Multipliers falling",
+        "trap": "Numbers can still grow.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-6",
+        "title": "Changing multiplier and adjustment",
+        "example": "2, 5, 17, 71, 359, ?",
+        "answer": "2159",
+        "solution": "×2+1, ×3+2, ×4+3, ×5+4, then ×6+5.",
+        "method": "Separate multiplier and residual sequences.",
+        "clue": "Near rising integer ratios",
+        "trap": "Both parts may change.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-7",
+        "title": "Alternating operations",
+        "example": "5, 15, 19, 57, 61, 183, ?",
+        "answer": "187",
+        "solution": "×3, +4 repeat.",
+        "method": "Check operation cycle.",
+        "clue": "Alternating leaps",
+        "trap": "Do not split terms prematurely.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-8",
+        "title": "Two independent series",
+        "example": "3, 50, 6, 45, 12, 40, 24, ?",
+        "answer": "35",
+        "solution": "Odd terms double; even terms decrease by 5.",
+        "method": "Split odd/even positions.",
+        "clue": "High-low jumps",
+        "trap": "Find which lane contains the blank.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-9",
+        "title": "Three independent series",
+        "example": "2, 10, 100, 4, 20, 90, 8, 30, 80, ?",
+        "answer": "16",
+        "solution": "Every third term forms a lane: ×2, +10, −10.",
+        "method": "Split positions modulo 3.",
+        "clue": "Three repeating lanes",
+        "trap": "Count the target position.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-10",
+        "title": "Previous-term multiplication",
+        "example": "2, 3, 6, 18, 108, ?",
+        "answer": "1944",
+        "solution": "18 × 108 = 1944.",
+        "method": "Multiply previous two terms.",
+        "clue": "Terms combine multiplicatively",
+        "trap": "Not a constant ratio.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-11",
+        "title": "Previous-term subtraction",
+        "example": "12, 7, 5, 2, 3, −1, ?",
+        "answer": "4",
+        "solution": "Earlier minus later: 3 − (−1) = 4.",
+        "method": "Subtract the last two in stated order.",
+        "clue": "Small alternating values",
+        "trap": "Order of subtraction matters.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-12",
+        "title": "Squaring previous terms",
+        "example": "2, 4, 16, 256, ?",
+        "answer": "65536",
+        "solution": "Square previous term: 256².",
+        "method": "Test square of current term.",
+        "clue": "Explosive growth",
+        "trap": "Distinguish from consecutive squares.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-13",
+        "title": "Percentage growth",
+        "example": "80, 100, 125, 156.25, ?",
+        "answer": "195.3125",
+        "solution": "Multiply by 1.25; add one-quarter.",
+        "method": "Convert percentage to multiplier.",
+        "clue": "Proportional change",
+        "trap": "A fixed percentage is not a fixed difference.",
+        "seconds": 30
+      },
+      {
+        "id": "1D-14",
+        "title": "Repeating numerical cycles",
+        "example": "3, 7, 11, 3, 7, 11, 3, ?",
+        "answer": "7",
+        "solution": "Block length 3, repeating 3, 7, 11.",
+        "method": "Find period; use remainder for distant terms.",
+        "clue": "Exact repetitions",
+        "trap": "Remainder zero means last element.",
+        "seconds": 30
+      }
+    ]
+  },
+  {
+    "id": "1E",
+    "title": "Digit manipulation",
+    "concepts": [
+      {
+        "id": "1E-1",
+        "title": "Sum of digits",
+        "example": "23, 28, 38, 49, 62, ?",
+        "answer": "70",
+        "solution": "62 + 6 + 2 = 70.",
+        "method": "Check gaps against digit sums.",
+        "clue": "Gaps match digit sums",
+        "trap": "Include every digit.",
+        "seconds": 30
+      },
+      {
+        "id": "1E-2",
+        "title": "Product of digits",
+        "example": "12, 14, 18, 26, 38, ?",
+        "answer": "62",
+        "solution": "38 + 3×8 = 62.",
+        "method": "Compare gap with product of digits.",
+        "clue": "Digit-dependent gaps",
+        "trap": "Zero makes product zero.",
+        "seconds": 30
+      },
+      {
+        "id": "1E-3",
+        "title": "Difference between digits",
+        "example": "25, 28, 34, 35, 37, ?",
+        "answer": "41",
+        "solution": "37 + |3−7| = 41.",
+        "method": "Check absolute digit difference.",
+        "clue": "Small irregular gaps",
+        "trap": "Use absolute difference only if verified.",
+        "seconds": 30
+      },
+      {
+        "id": "1E-4",
+        "title": "Digit reversal",
+        "example": "13, 32, 24, 43, ?",
+        "answer": "35",
+        "solution": "Reverse 43 to 34, add 1.",
+        "method": "Reverse, then inspect any adjustment.",
+        "clue": "Reversed-looking digits",
+        "trap": "Preserve operation order.",
+        "seconds": 30
+      },
+      {
+        "id": "1E-5",
+        "title": "Digit concatenation",
+        "example": "1, 12, 123, 1234, ?",
+        "answer": "12345",
+        "solution": "Append the next digit 5.",
+        "method": "Treat digits as strings.",
+        "clue": "Length grows",
+        "trap": "Concatenation is not addition.",
+        "seconds": 30
+      },
+      {
+        "id": "1E-6",
+        "title": "Independent tens and units",
+        "example": "19, 28, 37, 46, 55, ?",
+        "answer": "64",
+        "solution": "Tens +1, units −1; equivalently +9.",
+        "method": "Track digit positions separately.",
+        "clue": "Opposite digit movement",
+        "trap": "Watch carrying when a digit reaches 9.",
+        "seconds": 30
+      },
+      {
+        "id": "1E-7",
+        "title": "Digit rearrangement",
+        "example": "1234, 2341, 3412, 4123, ?",
+        "answer": "1234",
+        "solution": "Rotate left one digit each time.",
+        "method": "Compare positional shifts.",
+        "clue": "Same digit set",
+        "trap": "Rotation is not reversal.",
+        "seconds": 30
+      },
+      {
+        "id": "1E-8",
+        "title": "Digit-based recursion",
+        "example": "19, 82, 68, 100, ?",
+        "answer": "1",
+        "solution": "1² + 0² + 0² = 1.",
+        "method": "Test sum of squared digits.",
+        "clue": "Numbers depend on internal digits",
+        "trap": "Distinguish sum of squares from square of sum.",
+        "seconds": 30
+      }
+    ]
+  },
+  {
+    "id": "1F",
+    "title": "Examination question formats",
+    "concepts": [
+      {
+        "id": "1F-1",
+        "title": "Next number",
+        "example": "7, 16, 29, 46, 67, ?",
+        "answer": "92",
+        "solution": "Gaps 9, 13, 17, 21; next 25.",
+        "method": "Identify rule and extend.",
+        "clue": "Blank at end",
+        "trap": "Check all given transitions.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-2",
+        "title": "Missing middle term",
+        "example": "5, 11, ?, 29, 41, 55",
+        "answer": "19",
+        "solution": "Gaps 6, 8, 10, 12, 14; 11+8=19.",
+        "method": "Infer using intact transitions, verify both sides.",
+        "clue": "Internal blank",
+        "trap": "Do not treat distant terms as adjacent.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-3",
+        "title": "Missing first term",
+        "example": "?, 17, 35, 71, 143",
+        "answer": "8",
+        "solution": "Rule ×2+1, invert: (17−1)/2=8.",
+        "method": "Infer later rule and reverse it.",
+        "clue": "First term missing",
+        "trap": "Invert operations in reverse order.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-4",
+        "title": "Multiple missing numbers",
+        "example": "3, ?, 15, 24, ?, 48",
+        "answer": "8 and 35",
+        "solution": "Gaps 5, 7, 9, 11, 13.",
+        "method": "Fit rule to all known positions.",
+        "clue": "Multiple blanks",
+        "trap": "Verify both answers together.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-5",
+        "title": "Wrong number",
+        "example": "4, 9, 19, 38, 79, 159",
+        "answer": "38",
+        "solution": "Expected 39 under ×2+1.",
+        "method": "Reconstruct sequence and compare.",
+        "clue": "Single inconsistent term",
+        "trap": "Return the incorrect term, not its replacement.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-6",
+        "title": "Replacement for wrong number",
+        "example": "2, 6, 12, 21, 30, 42",
+        "answer": "20",
+        "solution": "Expected n(n+1); 4×5=20.",
+        "method": "Find deviation and compute expected value.",
+        "clue": "Replacement requested",
+        "trap": "Do not return 21.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-7",
+        "title": "Nth term",
+        "example": "Find the 20th term of 2, 6, 12, 20, ...",
+        "answer": "420",
+        "solution": "n(n+1); 20×21=420.",
+        "method": "Derive positional formula.",
+        "clue": "Distant term requested",
+        "trap": "Check indexing.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-8",
+        "title": "Parallel series",
+        "example": "2, 5, 12, 27, 58; apply same operations to 3, 7, 16, 35, ?",
+        "answer": "74",
+        "solution": "×2+1, ×2+2, ×2+3, ×2+4; 35×2+4.",
+        "method": "Transfer operations, not actual terms.",
+        "clue": "Two related series",
+        "trap": "Do not copy differences when the rule is multiplicative.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-9",
+        "title": "Identify correct series",
+        "example": "Give first five terms of n²+2 starting n=1.",
+        "answer": "3, 6, 11, 18, 27",
+        "solution": "Evaluate n=1 through 5.",
+        "method": "Check early terms first.",
+        "clue": "Rule supplied",
+        "trap": "Start at specified index.",
+        "seconds": 30
+      },
+      {
+        "id": "1F-10",
+        "title": "Ambiguous patterns",
+        "example": "1, 2, 4, ? — is the answer unique?",
+        "answer": "No",
+        "solution": "×2 yields 8; gaps +1,+2,+3 yield 7.",
+        "method": "Check whether multiple simple rules fit.",
+        "clue": "Too few terms",
+        "trap": "A finite sequence does not guarantee a unique continuation.",
+        "seconds": 30
+      }
+    ]
+  }
+]

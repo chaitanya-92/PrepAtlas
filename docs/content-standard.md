@@ -1,0 +1,7 @@
+# Content standard
+
+MAH MBA CET first; JBIMS / 99.99 percentile is an aspirational target, not an admission prediction. XAT, CAT, IBPS PO, MCA CET and NIMCET are secondary mappings. Exact patterns must be sourced and versioned before publication.
+
+Before each chapter, audit the full syllabus and approve the topic checklist. For each module provide exam relevance, core concept, real-life analogy, solving approach and triage, all variants with worked examples, shortcuts with failure conditions, common traps, speed targets, memorisation, five-question check, and compact notes. Distinguish theory completion from mastery. No invented previous-year questions, no textbook reproduction, no unchecked answer keys. Use deterministic validation and independent review; keep content marked as draft until reviewed. Revision intervals: 1, 7, 30 days.
+
+Initial Number Series draft contains 62 topic entries across six modules. It is a concise reference seed, not yet a complete published masterclass. Other subjects are curriculum outlines, not completed lessons.
