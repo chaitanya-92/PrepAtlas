@@ -1,0 +1,204 @@
+[
+  {
+    "id": "LR25-1",
+    "title": "Reinterpreting operators",
+    "concepts": [
+      {
+        "id": "LR25-1-1",
+        "title": "Symbol substitution and precedence",
+        "clue": "Symbol substitution and precedence",
+        "explanation": "A question may redefine arithmetic symbols. Replace each symbol using the legend, then evaluate using normal precedence unless a different order is specified.",
+        "method": "Rewrite the entire expression before calculating.",
+        "shortcut": "Multiplication and division precede addition and subtraction.",
+        "trap": "Do not apply substitutions repeatedly to inserted symbols.",
+        "seconds": 35,
+        "example": "If + means × and − means +, evaluate 3+4−2.",
+        "answer": "14",
+        "solution": "3×4+2=14.",
+        "variant": {
+          "question": "If × means + and + means −, evaluate 9×5+3.",
+          "answer": "11",
+          "solution": "9+5−3=11."
+        },
+        "advanced": {
+          "question": "If ÷ means × and × means −, evaluate 8÷3×4.",
+          "answer": "20",
+          "solution": "8×3−4=20."
+        },
+        "check": {
+          "question": "If + means × and × means +, evaluate 2+5×3.",
+          "answer": "13",
+          "feedback": "2×5+3=13."
+        }
+      },
+      {
+        "id": "LR25-1-2",
+        "title": "Interchanging operators",
+        "clue": "Interchanging operators",
+        "explanation": "Interchange means exchange specified symbols simultaneously while retaining values and positions.",
+        "method": "Mark original operators; swap once; evaluate.",
+        "shortcut": "A swap of + and × transforms both symbols.",
+        "trap": "Do not swap numbers unless asked.",
+        "seconds": 35,
+        "example": "Swap + and × in 4+3×2. Result?",
+        "answer": "14",
+        "solution": "4×3+2.",
+        "variant": {
+          "question": "Swap − and + in 12−5+2. Result?",
+          "answer": "15",
+          "solution": "12+5−2."
+        },
+        "advanced": {
+          "question": "Swap × and ÷ in 24÷3×2. Result?",
+          "answer": "36",
+          "solution": "24×3÷2."
+        },
+        "check": {
+          "question": "Swap + and − in 9+4−3. Result?",
+          "answer": "8",
+          "feedback": "9−4+3."
+        }
+      },
+      {
+        "id": "LR25-1-3",
+        "title": "Custom binary operations",
+        "clue": "Custom binary operations",
+        "explanation": "A custom operator a★b is defined as a function of inputs. It need not be commutative or associative.",
+        "method": "Substitute both inputs in the specified order.",
+        "shortcut": "Use brackets around composite inputs.",
+        "trap": "Do not assume a★b=b★a.",
+        "seconds": 35,
+        "example": "Define a★b=2a+b. Find 4★3.",
+        "answer": "11",
+        "solution": "8+3.",
+        "variant": {
+          "question": "Define a★b=a²−b. Find 5★6.",
+          "answer": "19",
+          "solution": "25−6."
+        },
+        "advanced": {
+          "question": "Define a★b=a+b+ab. Find 3★4.",
+          "answer": "19",
+          "solution": "3+4+12."
+        },
+        "check": {
+          "question": "Define a★b=3a−2b. Find 6★4.",
+          "answer": "10",
+          "feedback": "18−8."
+        }
+      },
+      {
+        "id": "LR25-1-4",
+        "title": "Nested custom operations",
+        "clue": "Nested custom operations",
+        "explanation": "Evaluate inner parentheses before applying the outer custom operation.",
+        "method": "Write intermediate values and preserve grouping.",
+        "shortcut": "Nonassociative operations depend on parentheses.",
+        "trap": "Do not flatten nested expressions.",
+        "seconds": 35,
+        "example": "a★b=a+2b. Find (2★3)★4.",
+        "answer": "16",
+        "solution": "2★3=8;8★4=16.",
+        "variant": {
+          "question": "a★b=a−b. Find 10★(6★2).",
+          "answer": "6",
+          "solution": "6★2=4;10−4=6."
+        },
+        "advanced": {
+          "question": "a★b=ab+1. Find (2★3)★4.",
+          "answer": "29",
+          "solution": "7★4=29."
+        },
+        "check": {
+          "question": "a★b=2a+b. Find 3★(4★2).",
+          "answer": "16",
+          "feedback": "4★2=10;3★10=16."
+        }
+      },
+      {
+        "id": "LR25-1-5",
+        "title": "Missing operator and equation balancing",
+        "clue": "Missing operator and equation balancing",
+        "explanation": "A missing operator must make the equation true under the stated precedence.",
+        "method": "Test candidate operators systematically.",
+        "shortcut": "Use result magnitude to eliminate impossible operations.",
+        "trap": "Do not assume uniqueness without testing choices.",
+        "seconds": 35,
+        "example": "Choose +,−,×,÷: 7 ? 4=28.",
+        "answer": "×",
+        "solution": "7×4=28.",
+        "variant": {
+          "question": "Choose +,−,×,÷: 24 ? 6=4.",
+          "answer": "÷",
+          "solution": "24÷6=4."
+        },
+        "advanced": {
+          "question": "Choose +,−,×,÷: 11 ? 3=8.",
+          "answer": "−",
+          "solution": "11−3=8."
+        },
+        "check": {
+          "question": "Choose +,−,×,÷: 8 ? 5=13.",
+          "answer": "+",
+          "feedback": "8+5=13."
+        }
+      },
+      {
+        "id": "LR25-1-6",
+        "title": "Missing number in a coded operation",
+        "clue": "Missing number in a coded operation",
+        "explanation": "Given a custom operation and its output, solve the corresponding ordinary equation for the missing input.",
+        "method": "Substitute x, solve and verify.",
+        "shortcut": "Keep the unknown in its original input slot.",
+        "trap": "Do not invert the wrong input.",
+        "seconds": 35,
+        "example": "a★b=2a+b; 5★x=17. x?",
+        "answer": "7",
+        "solution": "10+x=17.",
+        "variant": {
+          "question": "a★b=a−2b; x★3=9. x?",
+          "answer": "15",
+          "solution": "x−6=9."
+        },
+        "advanced": {
+          "question": "a★b=ab+2; 4★x=26. x?",
+          "answer": "6",
+          "solution": "4x=24."
+        },
+        "check": {
+          "question": "a★b=3a+b; x★2=20. x?",
+          "answer": "6",
+          "feedback": "3x+2=20."
+        }
+      },
+      {
+        "id": "LR25-1-7",
+        "title": "Operator ordering",
+        "clue": "Operator ordering",
+        "explanation": "Standard precedence evaluates parentheses, powers, multiplication/division left to right, then addition/subtraction left to right. Explicit exam rules may override it.",
+        "method": "Check stated evaluation order before computing.",
+        "shortcut": "Equal-precedence operations use left-to-right order here.",
+        "trap": "Multiplication is not always before division.",
+        "seconds": 35,
+        "example": "Evaluate 18÷3×2 under standard precedence.",
+        "answer": "12",
+        "solution": "6×2=12.",
+        "variant": {
+          "question": "Evaluate 10−4+3 under standard precedence.",
+          "answer": "9",
+          "solution": "6+3=9."
+        },
+        "advanced": {
+          "question": "Evaluate 2+3×4 under explicit left-to-right order.",
+          "answer": "20",
+          "solution": "(2+3)×4."
+        },
+        "check": {
+          "question": "Evaluate 2+3×4 under normal precedence.",
+          "answer": "14",
+          "feedback": "2+12."
+        }
+      }
+    ]
+  }
+]
