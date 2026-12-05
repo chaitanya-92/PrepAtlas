@@ -35,3 +35,6 @@ Chapter 07 — Coding-Decoding: 53 original concepts, 159 worked examples, 53 re
 
 ## Logical Reasoning curriculum coverage
 All 30 planned LR chapters are registered in the learning navigator. Chapters 08–30 contain 171 original core concept lessons, 513 worked examples and 171 recall assessments. Including the earlier 415 entries, LR contains 586 concept entries. This is initial theory coverage across every planned chapter, not an independently reviewed exhaustive mastery course. Advanced multi-clue banks, fuller diagram coverage, exam-format tests and editorial verification are still needed. VARC is the next subject in the roadmap.
+
+## Quantitative Aptitude — Arithmetic foundations
+15 original lessons in Speed Maths and Percentages, 45 worked examples, 15 recall checks and 30 timed five-option MCQs. Subject-aware navigation, dashboard and command palette support Quant alongside LR. Remaining arithmetic parts and later chapters are outlines. Independent editorial review and native verification remain pending.
