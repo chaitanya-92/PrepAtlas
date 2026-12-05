@@ -1,0 +1,204 @@
+[
+  {
+    "id": "LR22-1",
+    "title": "Set relationships and counting",
+    "concepts": [
+      {
+        "id": "LR22-1-1",
+        "title": "Set membership and inclusion",
+        "clue": "Set membership and inclusion",
+        "explanation": "A set contains elements satisfying a condition. Subset A⊆B means every member of A is in B. Draw circles to represent possible set relationships.",
+        "method": "Read every inclusion and exclusion; draw only guaranteed relationships.",
+        "shortcut": "A subset can equal its containing set.",
+        "trap": "Do not infer existence from an empty-compatible diagram.",
+        "seconds": 35,
+        "example": "All roses are flowers. Which set contains the other?",
+        "answer": "Flowers",
+        "solution": "Rose set is subset of flower set.",
+        "variant": {
+          "question": "No A are B. Can their intersection contain an element?",
+          "answer": "No",
+          "solution": "They are disjoint."
+        },
+        "advanced": {
+          "question": "Some A are B. Is A necessarily a subset of B?",
+          "answer": "No",
+          "solution": "Overlap alone insufficient."
+        },
+        "check": {
+          "question": "All X are Y. Is X a subset of Y?",
+          "answer": "Yes",
+          "feedback": "Definition."
+        }
+      },
+      {
+        "id": "LR22-1-2",
+        "title": "Two-set union and intersection",
+        "clue": "Two-set union and intersection",
+        "explanation": "For finite sets, size(A∪B)=size(A)+size(B)−size(A∩B). The overlap is subtracted once because adding set totals counts it twice.",
+        "method": "Fill intersection first, then only-A, only-B and neither.",
+        "shortcut": "Union includes members of either set or both.",
+        "trap": "Do not add raw set totals without subtracting overlap.",
+        "seconds": 35,
+        "example": "A=30, B=25, both=10. At least one?",
+        "answer": "45",
+        "solution": "30+25−10.",
+        "variant": {
+          "question": "A=40, B=28, union=50. Both?",
+          "answer": "18",
+          "solution": "40+28−50."
+        },
+        "advanced": {
+          "question": "60 surveyed; A=25,B=30,both=12. Neither?",
+          "answer": "17",
+          "solution": "Union=43; 60−43=17."
+        },
+        "check": {
+          "question": "A=18,B=22,both=6. Union?",
+          "answer": "34",
+          "feedback": "18+22−6."
+        }
+      },
+      {
+        "id": "LR22-1-3",
+        "title": "Exactly one and neither",
+        "clue": "Exactly one and neither",
+        "explanation": "Exactly one means only A plus only B; neither is total minus union. Both is excluded from exactly one.",
+        "method": "Subtract overlap from each set separately; add exclusive regions.",
+        "shortcut": "Exactly one = A+B−2×both.",
+        "trap": "At least one includes both; exactly one excludes it.",
+        "seconds": 35,
+        "example": "A=30,B=20,both=8. Exactly one?",
+        "answer": "34",
+        "solution": "30+20−16.",
+        "variant": {
+          "question": "Total 70; union 55. Neither?",
+          "answer": "15",
+          "solution": "70−55."
+        },
+        "advanced": {
+          "question": "A=25,both=9. Only A?",
+          "answer": "16",
+          "solution": "25−9."
+        },
+        "check": {
+          "question": "A=18,B=15,both=5. Exactly one?",
+          "answer": "23",
+          "feedback": "33−10."
+        }
+      },
+      {
+        "id": "LR22-1-4",
+        "title": "Three-set inclusion-exclusion",
+        "clue": "Three-set inclusion-exclusion",
+        "explanation": "For A,B,C, union = A+B+C−AB−AC−BC+ABC, with pairwise intersections inclusive of triple intersection.",
+        "method": "Fill triple first; subtract it from each pairwise overlap; compute single-only regions.",
+        "shortcut": "Triple is added back once after subtracting pairwise totals.",
+        "trap": "Check whether pairwise figures include or exclude triple.",
+        "seconds": 35,
+        "example": "A=30,B=25,C=20; AB=10,AC=8,BC=7,ABC=3. Union?",
+        "answer": "53",
+        "solution": "75−25+3=53.",
+        "variant": {
+          "question": "A=40,B=35,C=30; AB=15,AC=12,BC=10,ABC=5. Union?",
+          "answer": "73",
+          "solution": "105−37+5=73."
+        },
+        "advanced": {
+          "question": "A=20,B=18,C=15; AB=8,AC=6,BC=5,ABC=2. Union?",
+          "answer": "36",
+          "solution": "53−19+2."
+        },
+        "check": {
+          "question": "A=12,B=10,C=8; AB=4,AC=3,BC=2,ABC=1. Union?",
+          "answer": "22",
+          "feedback": "30−9+1."
+        }
+      },
+      {
+        "id": "LR22-1-5",
+        "title": "Three-set exclusive regions",
+        "clue": "Three-set exclusive regions",
+        "explanation": "Only A equals A−AB−AC+ABC when pairwise intersections include triple. Exactly two equals AB+AC+BC−3ABC.",
+        "method": "Place triple count first and derive exclusive pair regions.",
+        "shortcut": "Subtract triple once from each pair to get exactly that pair.",
+        "trap": "Do not subtract triple twice from a single pair.",
+        "seconds": 35,
+        "example": "A=30,AB=10,AC=8,ABC=3. Only A?",
+        "answer": "15",
+        "solution": "30−10−8+3.",
+        "variant": {
+          "question": "AB=12,AC=9,BC=7,ABC=4. Exactly two?",
+          "answer": "16",
+          "solution": "28−12=16."
+        },
+        "advanced": {
+          "question": "AB=11,ABC=4. A and B but not C?",
+          "answer": "7",
+          "solution": "11−4."
+        },
+        "check": {
+          "question": "A=25,AB=9,AC=6,ABC=2. Only A?",
+          "answer": "12",
+          "feedback": "25−9−6+2."
+        }
+      },
+      {
+        "id": "LR22-1-6",
+        "title": "Maximum and minimum overlap",
+        "clue": "Maximum and minimum overlap",
+        "explanation": "Given total N and set sizes a,b, the overlap ranges from max(0,a+b−N) to min(a,b). Extremes correspond to maximal separation or one set inside the other.",
+        "method": "Calculate the lower bound from capacity; upper bound from smaller set.",
+        "shortcut": "If a+b>N, overlap is unavoidable.",
+        "trap": "Do not assume independence or exact overlap from totals alone.",
+        "seconds": 35,
+        "example": "N=50,A=35,B=30. Minimum overlap?",
+        "answer": "15",
+        "solution": "35+30−50.",
+        "variant": {
+          "question": "N=80,A=25,B=40. Maximum overlap?",
+          "answer": "25",
+          "solution": "Smaller size bounds overlap."
+        },
+        "advanced": {
+          "question": "N=100,A=35,B=45. Minimum overlap?",
+          "answer": "0",
+          "solution": "Their total fits without overlap."
+        },
+        "check": {
+          "question": "N=60,A=38,B=27. Minimum overlap?",
+          "answer": "5",
+          "feedback": "65−60."
+        }
+      },
+      {
+        "id": "LR22-1-7",
+        "title": "Diagram feasibility and consistency",
+        "clue": "Diagram feasibility and consistency",
+        "explanation": "Every exclusive Venn region must be a nonnegative integer for counting problems. Intersection sizes cannot exceed any participating set.",
+        "method": "Derive exclusive counts and check bounds before reporting a result.",
+        "shortcut": "A negative exclusive region exposes inconsistent data.",
+        "trap": "Do not force an arithmetic answer from impossible data.",
+        "seconds": 35,
+        "example": "A=10,B=15,both=12. Feasible?",
+        "answer": "No",
+        "solution": "Overlap exceeds A size.",
+        "variant": {
+          "question": "N=20,A=15,B=12,both=4. Feasible?",
+          "answer": "No",
+          "solution": "Union=23 exceeds N."
+        },
+        "advanced": {
+          "question": "A=20,AB=12,AC=12,ABC=2. Feasible?",
+          "answer": "No",
+          "solution": "Only A=−2."
+        },
+        "check": {
+          "question": "A=12,B=10,both=4,N=20. Feasible?",
+          "answer": "Yes",
+          "feedback": "Union=18 and all regions nonnegative."
+        }
+      }
+    ]
+  }
+]
