@@ -23,3 +23,6 @@ Coding-Decoding follows the eight question categories published for R.S. Aggarwa
 
 ### LR core coverage milestone
 All 30 planned Logical Reasoning chapters have lessons. Chapters 08–30 use three worked examples and one recall per entry. Multi-clue linear and floor examples have been enumerated for uniqueness. A permanent structural test checks all new entries and the registered curriculum order. This does not certify every possible inference or all exam-level difficulty ranges. Content is original, not copied from R.S. Aggarwal; exact book-edition coverage is unverified. Full timed banks, comprehensive visual explanations and independent editorial review remain future work.
+
+### VARC 01 — Reading Comprehension
+13 authored concepts across reading foundations, direct evidence, inference and global synthesis. Three worked examples and a five-option recall per concept (39 worked + 13 recall), plus three original passages with 12 timed MCQs and option-level explanations. Passage lengths and timing are training settings, not official CET predictions. Subject-aware navigation and mixed numeric/textual practice banks preserve prior LR progress. All content is authored practice, not verified PYQs; structural tests do not establish editorial accuracy. Longer passages, harder sets, independent review and verified PYQ sourcing remain pending.

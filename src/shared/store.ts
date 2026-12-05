@@ -1,5 +1,5 @@
 import {useEffect,useState} from 'react';
-export type Attempt={id:string; questionId:string; answer:number|null; correct:boolean; seconds:number; at:string; revision?:boolean};
+export type Attempt={id:string; questionId:string; answer:number|string|null; correct:boolean; seconds:number; at:string; revision?:boolean};
 export type Task={id:string; text:string; done:boolean; day:string};
 export type Revision={questionId:string; stage:number; due:string};
 export type Recall={attempts:number;correct:number;lastCorrect:boolean;at:string};
