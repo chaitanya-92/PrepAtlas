@@ -1,6 +1,7 @@
 import {ArrowDown,ArrowRight} from 'lucide-react';
 import type {Concept} from '../content';
 import {ReasoningVisual} from './ReasoningVisual';
+import './diagram-layout.css';
 type Row={label:string;cells:string[]};
 const rows:Record<string,Row[]>={
  'LR08-1-2':[{label:'Siblings',cells:['R (brother)','↔','S (gender unknown)']}],
@@ -67,5 +68,5 @@ export function WorkedDiagram({concept:c}:{concept:Concept}){
  if(c.id==='LR11-2-2')return <ReasoningVisual spec={{kind:'ring',size:8,anchor:3,inward:false,labels:['1','2','A','4','B','6','7','8']}} solution/>;
  if(c.id==='LR11-2-3')return <ReasoningVisual spec={{kind:'ring',size:6,anchor:1,inward:true,labels:['A','2','3','B','5','C']}} solution/>;
  if(!row)return null;
- return <div className="cet-worked-diagram"><div className="cet-visual-heading">Worked example · visual trace</div>{row.map((r,i)=><div key={r.label}>{i>0&&<ArrowDown size={15} className="cet-worked-arrow"/>}<small>{r.label}</small><div className="cet-worked-row">{r.cells.map((s,j)=><span key={j}>{s}</span>)}</div></div>)}</div>
+ return <div className="pa-diagram"><div className="pa-diagram-heading">Worked example · visual trace</div>{row.map((r,i)=><div key={r.label}>{i>0&&<ArrowDown size={15} className="pa-worked-arrow"/>}<small>{r.label}</small><div className="pa-worked-row">{r.cells.map((s,j)=><span key={j}>{s}</span>)}</div></div>)}</div>
 }

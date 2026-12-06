@@ -1,0 +1,374 @@
+{
+  "1A-1": [
+    "Subtract neighbours",
+    "Compare signed gaps",
+    "Add the common gap to the last term",
+    "A shared divisor does not imply multiplication."
+  ],
+  "1A-2": [
+    "Subtract next minus previous",
+    "Confirm the same negative gap",
+    "Add the signed gap to the last term",
+    "Keep the minus sign; do not add its magnitude."
+  ],
+  "1A-3": [
+    "Divide next by previous",
+    "Confirm equal nonzero-denominator ratios",
+    "Multiply the final term by the ratio",
+    "Check every available ratio, not just the first."
+  ],
+  "1A-4": [
+    "Find the divisor or fractional ratio",
+    "Verify each transition",
+    "Divide the last term by that divisor",
+    "Do not round away a fractional answer."
+  ],
+  "1A-5": [
+    "Find first term a and gap d",
+    "Count n−1 jumps",
+    "Compute a+(n−1)d",
+    "The first term is jump zero."
+  ],
+  "1A-6": [
+    "Find first term a and ratio r",
+    "Use exponent n−1",
+    "Compute a×r^(n−1)",
+    "Do not confuse term count with exponent."
+  ],
+  "1A-7": [
+    "Take reciprocals",
+    "Extend their arithmetic progression",
+    "Invert the result",
+    "Zero has no reciprocal; check all denominators."
+  ],
+  "1A-8": [
+    "Keep each negative sign",
+    "Subtract signed adjacent terms",
+    "Extend the verified gap or signed ratio",
+    "Never divide by zero; crossing zero does not change a constant gap."
+  ],
+  "1A-9": [
+    "Keep decimal or fractional precision",
+    "Test exact differences and ratios",
+    "Extend the verified operation",
+    "If you rescale terms, restore the original scale."
+  ],
+  "1B-1": [
+    "Write first differences",
+    "Find how gaps increase",
+    "Extend the gap; add to last term",
+    "Return the next term, not the next gap."
+  ],
+  "1B-2": [
+    "Write first differences",
+    "Find how gaps decrease",
+    "Extend the gap; add to last term",
+    "Decreasing gaps do not require decreasing terms."
+  ],
+  "1B-3": [
+    "Write the first difference row",
+    "Subtract again and extend the constant second gap",
+    "Add upward through both rows",
+    "Never add the second gap directly to the original term."
+  ],
+  "1B-4": [
+    "Build first, second and third differences",
+    "Check the third row is constant",
+    "Extend the third row and add upward three times",
+    "Verify enough terms; a short difference table can mislead."
+  ],
+  "1B-5": [
+    "Compute adjacent gaps",
+    "Match gaps to consecutive squares",
+    "Add the next square gap to the final term",
+    "Recognize squares in the gaps, not necessarily in the terms."
+  ],
+  "1B-6": [
+    "Compute adjacent gaps",
+    "Match gaps to consecutive cubes",
+    "Add the next cube gap to the final term",
+    "The next cube is a gap, not the answer."
+  ],
+  "1B-7": [
+    "Compute adjacent gaps",
+    "Match consecutive prime numbers",
+    "Add the next prime to the last term",
+    "One is not prime."
+  ],
+  "1B-8": [
+    "Compute adjacent gaps",
+    "Find the common ratio of gaps",
+    "Multiply the last gap, then add it",
+    "Do not apply the gap ratio to the original term."
+  ],
+  "1B-9": [
+    "List signed adjacent gaps",
+    "Find the alternating operation cycle",
+    "Apply the operation for the blank position",
+    "Do not automatically repeat the last gap."
+  ],
+  "1C-1": [
+    "Find the integer square roots",
+    "Check the root progression",
+    "Square the next root",
+    "Do not assume consecutive roots without checking."
+  ],
+  "1C-2": [
+    "Find the integer cube roots",
+    "Check the root progression",
+    "Cube the next root",
+    "Use n³, not n²."
+  ],
+  "1C-3": [
+    "Test primality of terms",
+    "Check consecutive primes",
+    "Find the next prime",
+    "Skip odd composite numbers."
+  ],
+  "1C-4": [
+    "Divide neighbouring terms",
+    "Recognize successive multipliers",
+    "Multiply by the next integer",
+    "0! is 1; identify the starting factorial."
+  ],
+  "1C-5": [
+    "Add the previous two terms",
+    "Verify this recurrence",
+    "Add the last two given terms",
+    "Starting values can differ from 0 and 1."
+  ],
+  "1C-6": [
+    "List successive differences",
+    "Match cumulative natural numbers",
+    "Add the next natural number",
+    "Use the actual starting index."
+  ],
+  "1C-7": [
+    "Factor terms into adjacent integers",
+    "Find the progression of factors",
+    "Multiply the next adjacent pair",
+    "Use n(n+1), not n²."
+  ],
+  "1C-8": [
+    "Test roots for higher powers",
+    "Identify the exponent and base progression",
+    "Raise the next base to that exponent",
+    "A fixed exponent is not a fixed base."
+  ],
+  "1C-9": [
+    "Compare terms to nearby squares/cubes",
+    "Find a consistent adjustment",
+    "Apply the same adjustment to the next power",
+    "Do not discard the offset."
+  ],
+  "1C-10": [
+    "Extract roots or check prime ranks",
+    "Find the spacing of selected bases",
+    "Apply the same selection rule",
+    "Do not assume all intermediate bases are used."
+  ],
+  "1C-11": [
+    "Check factors of each term",
+    "Identify the composite sequence",
+    "Select the next composite",
+    "Odd numbers can be composite; 1 is neither prime nor composite."
+  ],
+  "1C-12": [
+    "Subtract consecutive cumulative totals",
+    "Recover the underlying addends",
+    "Add the next addend to the total",
+    "Return the cumulative total, not the addend."
+  ],
+  "1D-1": [
+    "Estimate the multiplier",
+    "Calculate next − current×multiplier",
+    "Repeat the verified multiply-then-add rule",
+    "Verify the residual across all transitions."
+  ],
+  "1D-2": [
+    "Estimate the multiplier",
+    "Find the negative adjustment",
+    "Multiply first, then subtract",
+    "Do not lose the subtraction sign."
+  ],
+  "1D-3": [
+    "Estimate the fractional multiplier",
+    "Check the residual",
+    "Divide first, then apply the adjustment",
+    "Keep the order of operations and decimal precision."
+  ],
+  "1D-4": [
+    "Compute consecutive ratios",
+    "Find the increasing multiplier sequence",
+    "Multiply by the next factor",
+    "Use the new multiplier, not the last one."
+  ],
+  "1D-5": [
+    "Compute consecutive ratios",
+    "Find the decreasing multiplier sequence",
+    "Multiply by the next factor",
+    "Decreasing multipliers can still increase the terms."
+  ],
+  "1D-6": [
+    "Separate multipliers and residuals",
+    "Check both progressions",
+    "Apply both next values in order",
+    "Do not advance only one part of the rule."
+  ],
+  "1D-7": [
+    "Write operations between terms",
+    "Identify the repeating operation cycle",
+    "Apply the operation due at the blank",
+    "Alternating operations are not always independent lanes."
+  ],
+  "1D-8": [
+    "Number all positions",
+    "Split odd and even lanes",
+    "Extend only the lane containing the blank",
+    "Do not apply the other lane's rule."
+  ],
+  "1D-9": [
+    "Number all positions",
+    "Split positions into three lanes",
+    "Extend the blank's modulo-3 lane",
+    "Find the lane from position, not from the value."
+  ],
+  "1D-10": [
+    "Multiply each preceding pair",
+    "Check the product recurrence",
+    "Multiply the final two terms",
+    "This is not necessarily a constant ratio."
+  ],
+  "1D-11": [
+    "Subtract the preceding pair in order",
+    "Verify the recurrence",
+    "Subtract the latest term from the one before it",
+    "Reversing subtraction reverses the sign."
+  ],
+  "1D-12": [
+    "Square a given term",
+    "Check that it produces the following term",
+    "Square the last term",
+    "Do not replace it with the next integer's square."
+  ],
+  "1D-13": [
+    "Find the growth multiplier",
+    "Convert it to a percentage if needed",
+    "Multiply by the verified growth factor",
+    "A constant percentage is not a constant numerical gap."
+  ],
+  "1D-14": [
+    "Find the shortest repeated block",
+    "Calculate position within the period",
+    "Read the corresponding block member",
+    "A zero remainder points to the last member."
+  ],
+  "1E-1": [
+    "Add digits of the current term",
+    "Compare with the next-term gap",
+    "Add the final term's digit sum",
+    "Include every digit."
+  ],
+  "1E-2": [
+    "Multiply digits of the current term",
+    "Compare with the next-term gap",
+    "Add the final term's digit product",
+    "A zero digit makes the product zero."
+  ],
+  "1E-3": [
+    "Find the absolute digit difference",
+    "Check against known gaps",
+    "Add the last term's verified digit difference",
+    "Check whether absolute or signed difference is intended."
+  ],
+  "1E-4": [
+    "Compare a term with its digit reversal",
+    "Identify any additional adjustment",
+    "Apply reversal and adjustment in order",
+    "Reversal is not numerical subtraction."
+  ],
+  "1E-5": [
+    "Treat numbers as strings",
+    "Find the appended digit or block",
+    "Concatenate the next block",
+    "Joining digits is not adding numbers."
+  ],
+  "1E-6": [
+    "Separate tens and units",
+    "Check each digit's progression",
+    "Combine the next digits",
+    "Check carrying and valid digit range."
+  ],
+  "1E-7": [
+    "Track original digit positions",
+    "Identify rotation or permutation",
+    "Apply the next rearrangement",
+    "A rotation and reversal are different."
+  ],
+  "1E-8": [
+    "Square each digit separately",
+    "Add those squares",
+    "Repeat the verified digit recursion",
+    "Sum of squares differs from square of the sum."
+  ],
+  "1F-1": [
+    "Compare gaps and ratios",
+    "Find the simplest consistent rule",
+    "Extend to the blank",
+    "Check all supplied transitions."
+  ],
+  "1F-2": [
+    "Use intact adjacent transitions",
+    "Infer the missing value from one side",
+    "Verify the next known term too",
+    "Do not treat terms on opposite sides of the blank as adjacent."
+  ],
+  "1F-3": [
+    "Infer the rule from later terms",
+    "Reverse the operation in inverse order",
+    "Check the reconstructed first transition",
+    "Invert additions and multiplications in reverse order."
+  ],
+  "1F-4": [
+    "Map all positions including blanks",
+    "Fit one rule to the known values",
+    "Solve both blanks and verify together",
+    "One correct blank is not enough."
+  ],
+  "1F-5": [
+    "Reconstruct the intended sequence",
+    "Compare each position",
+    "Report the inconsistent supplied term",
+    "The question asks for the wrong term, not its replacement."
+  ],
+  "1F-6": [
+    "Reconstruct the intended sequence",
+    "Locate the deviation",
+    "Report the corrected value",
+    "Do not report the wrong term itself."
+  ],
+  "1F-7": [
+    "Identify the positional formula",
+    "Substitute the requested index",
+    "Check the formula on early terms",
+    "Use the correct starting index."
+  ],
+  "1F-8": [
+    "Recover the first series' operations",
+    "Transfer operations to the new series",
+    "Extend using the new starting values",
+    "Do not copy numerical differences if the rule is multiplicative."
+  ],
+  "1F-9": [
+    "Read the specified formula and index",
+    "Substitute consecutive indices",
+    "Compare the complete option",
+    "Begin at the stated index."
+  ],
+  "1F-10": [
+    "Test more than one simple rule",
+    "Compare possible next values",
+    "Use the stated rule family or options if available",
+    "Finite data alone does not prove a unique continuation."
+  ]
+}
