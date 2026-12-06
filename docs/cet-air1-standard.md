@@ -77,3 +77,6 @@ Eight concepts, 20 complete datasets with four timed original MCQs per set and 3
 
 ### Data Interpretation — line graphs
 Eight concepts, 20 complete shared datasets, 80 timed original MCQs and 32 lesson exercises. Includes single and multiple lines, extrema, fluctuations, crossovers at observed points, relative growth, cumulative increments and interval averages, CAGR and base-year indexes. The responsive SVG chart includes marked observations, accessible data tables, optional value labels and dashed secondary series. Numerical reference checks are included; full build, browser testing and difficulty calibration remain pending.
+
+### Data Interpretation — pie charts
+Eight concepts, 20 complete shared datasets, 80 timed original MCQs and 32 lesson exercises. Covers percentages and angles, sector counts, inverse totals, unequal totals, combined shares, growth, income and expense, and margins. Reusable SVG pie chart includes degree and percentage labels, side-by-side pies, accessible tables and category legends. Reference calculations verified 112 answers; generated variants, full build/browser testing and external difficulty calibration remain pending.
