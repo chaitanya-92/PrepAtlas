@@ -18,10 +18,11 @@ import inequalityVisuals from '../content/quant/algebra-inequalities-visuals.jso
 import logarithmVisuals from '../content/quant/algebra-logarithms-visuals.json';
 import sequenceVisuals from '../content/quant/algebra-sequences-visuals.json';
 import functionVisuals from '../content/quant/algebra-functions-visuals.json';
+import extremaVisuals from '../content/quant/algebra-extrema-visuals.json';
 import arithmeticVisuals from '../content/quant/arithmetic-visuals.json';
 import './diagram-layout.css';
 type Visual={steps:string[];prevention:string;trace:string[];table?:string[][]};
-const numberMaps={...numberVisuals,...advancedFactorVisuals,...remainderVisuals,...cyclicityVisuals,...factorialVisuals,...indicesVisuals,...fractionsVisuals,...baseVisuals,...mixedVisuals,...algebraVisuals,...linearVisuals,...simultaneousVisuals,...quadraticVisuals,...polynomialVisuals,...inequalityVisuals,...logarithmVisuals,...sequenceVisuals,...functionVisuals} as Record<string,Visual>;
+const numberMaps={...numberVisuals,...advancedFactorVisuals,...remainderVisuals,...cyclicityVisuals,...factorialVisuals,...indicesVisuals,...fractionsVisuals,...baseVisuals,...mixedVisuals,...algebraVisuals,...linearVisuals,...simultaneousVisuals,...quadraticVisuals,...polynomialVisuals,...inequalityVisuals,...logarithmVisuals,...sequenceVisuals,...functionVisuals,...extremaVisuals} as Record<string,Visual>;
 const arithmeticTraces=arithmeticVisuals.traces as Record<string,string[]>;
 export function quantStrategy(c:Concept){const exact=numberMaps[c.id];if(exact)return {steps:exact.steps,prevention:exact.prevention,specific:true};const map=(arithmeticVisuals.maps as Record<string,string[]>)[c.part];return map?{steps:map.slice(0,3),prevention:map[3],specific:false}:undefined}
 function FactorTree(){return <svg className="pa-quant-svg" viewBox="0 0 360 210" role="img" aria-label="72 splits into 8 and 9; 8 splits into 2 and 4, 4 into 2 and 2, and 9 into 3 and 3"><g fill="none" stroke="currentColor" strokeWidth="1.5" opacity=".65"><path d="M180 27 L105 66 M180 27 L265 66 M105 84 L48 123 M105 84 L157 123 M265 84 L235 123 M265 84 L310 123 M157 141 L130 180 M157 141 L185 180"/></g>{[[180,18,72],[105,75,8],[265,75,9],[48,132,2],[157,132,4],[235,132,3],[310,132,3],[130,189,2],[185,189,2]].map(([x,y,v],i)=><g key={i}><circle cx={x} cy={y} r="14" fill="var(--surface)" stroke="currentColor"/><text x={x} y={y+4} textAnchor="middle" fontSize="12">{v}</text></g>)}</svg>}
