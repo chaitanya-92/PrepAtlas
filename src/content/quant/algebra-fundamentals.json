@@ -99,7 +99,7 @@
         "clue": "Difference of squares and fast products",
         "explanation": "(a+b)(a−b)=a²−b². For two values equidistant from a center, multiply through the difference of squares.",
         "method": "Find midpoint and half-difference; square and subtract.",
-        "shortcut": "Choose the nearest convenient center for mental multiplication.",
+        "shortcut": "Use the exact midpoint M=(u+v)/2 and half-gap d=(u−v)/2, including fractional values when necessary; uv=M²−d².",
         "trap": "The midpoint and half-difference must match both factors.",
         "seconds": 30,
         "example": "Evaluate 32 × 28 using a difference of squares.",
@@ -190,7 +190,7 @@
         "explanation": "For x²+sx+p=(x+r)(x+t), r+t=s and rt=p. The constants must have correct signs.",
         "method": "List signed factor pairs of p and match their sum to s.",
         "shortcut": "If p is negative, the constants have opposite signs.",
-        "trap": "Roots are the negatives of factor constants.",
+        "trap": "The factor constants have sum s and product p; roots are their negatives. Integer factor pairs need not exist. Use the discriminant when no integer pair works.",
         "seconds": 40,
         "example": "The polynomial x² + 5x − 6 factors as (x+r)(x+s), r≥s. Find r.",
         "answer": "6",
@@ -252,25 +252,25 @@
         "explanation": "For nonzero x, if x+1/x=s then x²+1/x²=s²−2 and x³+1/x³=s³−3s.",
         "method": "Use symmetric identities; do not solve x when only symmetric powers are needed.",
         "shortcut": "For higher powers use Tₙ=sTₙ₋₁−Tₙ₋₂, T₀=2,T₁=s.",
-        "trap": "Real x requires |s|≥2.",
+        "trap": "Require x≠0. For real x, |s|≥2; for positive x, s≥2. The recurrence remains valid at s=±2.",
         "seconds": 45,
         "example": "If x+1/x=3, find x^2+1/x^2.",
         "answer": "7",
-        "solution": "T₀=2,T₁=3, Tₙ=3Tₙ₋₁−Tₙ₋₂. Sequence 2, 3, 7; answer=7.",
+        "solution": "Let Tₖ=xᵏ+1/xᵏ. T₀=2, T₁=3; Tₖ=3Tₖ₋₁−Tₖ₋₂. T2=3×3−2=7. Answer=7.",
         "variant": {
           "question": "If x+1/x=4, find x^3+1/x^3.",
           "answer": "52",
-          "solution": "T₀=2,T₁=4, Tₙ=4Tₙ₋₁−Tₙ₋₂. Sequence 2, 4, 14, 52; answer=52."
+          "solution": "Let Tₖ=xᵏ+1/xᵏ. T₀=2, T₁=4; Tₖ=4Tₖ₋₁−Tₖ₋₂. T2=4×4−2=14; T3=4×14−4=52. Answer=52."
         },
         "advanced": {
           "question": "If x+1/x=5, find x^4+1/x^4.",
           "answer": "527",
-          "solution": "T₀=2,T₁=5, Tₙ=5Tₙ₋₁−Tₙ₋₂. Sequence 2, 5, 23, 110, 527; answer=527."
+          "solution": "Let Tₖ=xᵏ+1/xᵏ. T₀=2, T₁=5; Tₖ=5Tₖ₋₁−Tₖ₋₂. T2=5×5−2=23; T3=5×23−5=110; T4=5×110−23=527. Answer=527."
         },
         "check": {
           "question": "If x+1/x=6, find x^5+1/x^5.",
           "answer": "6726",
-          "feedback": "T₀=2,T₁=6, Tₙ=6Tₙ₋₁−Tₙ₋₂. Sequence 2, 6, 34, 198, 1154, 6726; answer=6726."
+          "feedback": "Let Tₖ=xᵏ+1/xᵏ. T₀=2, T₁=6; Tₖ=6Tₖ₋₁−Tₖ₋₂. T2=6×6−2=34; T3=6×34−6=198; T4=6×198−34=1154; T5=6×1154−198=6726. Answer=6726."
         }
       },
       {
@@ -305,7 +305,7 @@
         "id": "QA03-4-3",
         "title": "Telescoping algebraic sums",
         "clue": "Telescoping algebraic sums",
-        "explanation": "For nonzero denominators, 1/[k(k+1)]=1/k−1/(k+1). Consecutive terms cancel in a sum.",
+        "explanation": "For integer indices 1≤m≤n, 1/[k(k+1)]=1/k−1/(k+1), so the sum from m to n is 1/m−1/(n+1). For other intervals ensure no denominator vanishes.",
         "method": "Decompose each fraction and cancel adjacent terms; retain the two boundary terms.",
         "shortcut": "Sum from k=m to n equals 1/m−1/(n+1).",
         "trap": "Do not drop the last denominator n+1.",
