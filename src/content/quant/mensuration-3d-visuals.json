@@ -1,0 +1,254 @@
+{
+  "QA05-06-1": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Cube the length conversion factor, not the area factor.",
+    "trace": [
+      "Volume=18 m³; multiply by 1000."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Cubic units and capacity",
+        "18000"
+      ]
+    ]
+  },
+  "QA05-06-2": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Do not confuse face diagonal and body diagonal.",
+    "trace": [
+      "V=6³=216."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Cubes",
+        "216"
+      ]
+    ]
+  },
+  "QA05-07-1": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Count only the faces present.",
+    "trace": [
+      "V=15×9×6=810."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Cuboids and open boxes",
+        "810"
+      ]
+    ]
+  },
+  "QA05-07-2": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Convert diameter to radius before squaring.",
+    "trace": [
+      "Radius=21; V=πr²h=16632."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Cylinders",
+        "16632"
+      ]
+    ]
+  },
+  "QA05-08-1": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "A cone has one-third the volume of its matching cylinder.",
+    "trace": [
+      "V=πr²h/3=349272."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Cones",
+        "349272"
+      ]
+    ]
+  },
+  "QA05-08-2": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Half a sphere's surface area gives curved area only.",
+    "trace": [
+      "V=4πr³/3=1047816."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Spheres and hemispheres",
+        "1047816"
+      ]
+    ]
+  },
+  "QA05-09-1": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Face slant height is not vertical height.",
+    "trace": [
+      "Base area=324; V=3888."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Prisms and pyramids",
+        "3888"
+      ]
+    ]
+  },
+  "QA05-09-2": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Do not omit the mixed product Rr.",
+    "trace": [
+      "V=πh(R²+Rr+r²)/3=2444904."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Conical frustums",
+        "2444904"
+      ]
+    ]
+  },
+  "QA05-10-1": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Use inner radius for capacity, not outer radius.",
+    "trace": [
+      "V=πh(R²−r²)=37422."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Hollow solids",
+        "37422"
+      ]
+    ]
+  },
+  "QA05-10-2": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Volume does not scale linearly.",
+    "trace": [
+      "Increase=100[(1+15/100)³−1]=52.09%."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Scaling and dimensional change",
+        "52.09"
+      ]
+    ]
+  },
+  "QA05-11-1": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Do not conserve surface area.",
+    "trace": [
+      "Count=(10/5)³=8."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Melting and recasting",
+        "8"
+      ]
+    ]
+  },
+  "QA05-11-2": {
+    "steps": [
+      "Identify supplied dimensions and requested quantity",
+      "Choose the correct volume, area or conversion relationship",
+      "Substitute and check units"
+    ],
+    "prevention": "Only submerged volume displaces water.",
+    "trace": [
+      "Rise=displaced volume/base area=125/100=1.25."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Displacement and filling",
+        "1.25"
+      ]
+    ]
+  }
+}
