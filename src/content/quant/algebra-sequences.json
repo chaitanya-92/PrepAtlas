@@ -94,7 +94,7 @@
         "explanation": "For known a,d,Sₙ, solve n[2a+(n−1)d]/2=Sₙ; n must be a positive integer.",
         "method": "Form the quadratic in n, reject inadmissible roots.",
         "shortcut": "For positive terms, cumulative sums strictly increase.",
-        "trap": "A quadratic candidate may be negative or nonintegral.",
+        "trap": "n must be a positive integer; check every candidate. For d=0 the sum equation is linear. With nonpositive terms the cumulative sums need not increase.",
         "seconds": 50,
         "example": "An AP has first term 3, common difference 2, and sum of its first n terms 48. Find positive integer n.",
         "answer": "6",
@@ -128,7 +128,7 @@
         "explanation": "A geometric progression has Tₙ=ar^(n−1); r may be negative, giving alternating signs.",
         "method": "Use the exponent n−1 and account for parity of negative r.",
         "shortcut": "Even exponents of a negative ratio are positive.",
-        "trap": "Do not assume every GP is increasing.",
+        "trap": "T₁=a regardless of r; if r=0 all later terms vanish. A negative ratio alternates sign; do not assume monotonicity.",
         "seconds": 30,
         "example": "A GP starts at 2 with common ratio 2. Find its 4th term.",
         "answer": "16",
@@ -184,7 +184,7 @@
         "explanation": "For |r|<1, the infinite GP has sum a/(1−r). If |r|≥1 and a≠0, it does not converge.",
         "method": "Check convergence before evaluating the fraction.",
         "shortcut": "Negative ratios can converge too.",
-        "trap": "The condition is |r|<1, not simply r<1.",
+        "trap": "For a≠0 require |r|<1, not simply r<1. If a=0 all terms vanish and the sum is 0.",
         "seconds": 40,
         "example": "Find the sum to infinity of a GP with first term 5 and common ratio 1/2. Give a reduced fraction or integer.",
         "answer": "10",
@@ -212,7 +212,7 @@
         "explanation": "For three consecutive positive GP terms a,b,c, b²=ac; the middle term is √(ac). For k inserted means, the ratio satisfies r^(k+1)=last/first.",
         "method": "Use exact roots to find the missing positive term or ratio.",
         "shortcut": "For positive terms, the unique geometric mean is the positive square root.",
-        "trap": "The number of ratio steps is one more than the inserted means.",
+        "trap": "For positive endpoints and positive inserted means, take the positive (k+1)st root of the endpoint ratio. Negative ratios are not allowed in this positive-mean setup.",
         "seconds": 40,
         "example": "Insert 2 positive geometric means between 2 and 16. Find the first inserted mean.",
         "answer": "4",
@@ -246,7 +246,7 @@
         "explanation": "In a harmonic progression all terms are nonzero and their reciprocals form an AP. The harmonic mean of positive a,b is 2ab/(a+b).",
         "method": "Work with reciprocals first and invert only after solving.",
         "shortcut": "If reciprocal terms are integers, HP terms are their reciprocals.",
-        "trap": "The harmonic mean is not the arithmetic mean.",
+        "trap": "All HP terms must be finite and nonzero. A zero reciprocal has no finite corresponding HP term.",
         "seconds": 40,
         "example": "An HP has first term 1/2 and second term 1/4. Find its 4th term as a reduced fraction or integer.",
         "answer": "1/8",
@@ -361,28 +361,28 @@
         "id": "QA03-38-3",
         "title": "Telescoping series with a gap",
         "clue": "Telescoping series with a gap",
-        "explanation": "1/[k(k+h)]=(1/h)(1/k−1/(k+h)) for positive h. Terms h positions apart cancel.",
+        "explanation": "For positive integer k,h, 1/[k(k+h)]=(1/h)(1/k−1/(k+h)). Sum the boundary groups after cancellation; overlapping boundary terms must be counted correctly.",
         "method": "Write the first and last surviving h terms (when n≥h), then divide by h.",
         "shortcut": "Keep both groups of boundary fractions.",
         "trap": "Do not use the adjacent-term shortcut unchanged for h>1.",
         "seconds": 55,
         "example": "Find the reduced fraction Σ 1/[k(k+2)] for k=2 through 6.",
         "answer": "95/336",
-        "solution": "Decompose each term into (1/k−1/(k+2))/2. First 2 denominators 2…3 remain positive; last 2 denominators 7…8 remain negative. Divide their difference 95/168 by 2: 95/336.",
+        "solution": "Each term is (1/2)(1/k−1/(k+2)). Sum k=2 through 6, cancel common boundary terms, and reduce. Exact running-sum check: through k=2: 1/8; through k=3: 23/120; through k=4: 7/30; through k=5: 11/42; through k=6: 95/336. Answer=95/336.",
         "variant": {
           "question": "Find the reduced fraction Σ 1/[k(k+3)] for k=3 through 8.",
           "answer": "953/5940",
-          "solution": "Decompose each term into (1/k−1/(k+3))/3. First 3 denominators 3…5 remain positive; last 3 denominators 9…11 remain negative. Divide their difference 953/1980 by 3: 953/5940."
+          "solution": "Each term is (1/3)(1/k−1/(k+3)). Sum k=3 through 8, cancel common boundary terms, and reduce. Exact running-sum check: through k=3: 1/18; through k=4: 23/252; through k=5: 293/2520; through k=6: 1019/7560; through k=7: 161/1080; through k=8: 953/5940. Answer=953/5940."
         },
         "advanced": {
           "question": "Find the reduced fraction Σ 1/[k(k+4)] for k=4 through 10.",
           "answer": "13121/120120",
-          "solution": "Decompose each term into (1/k−1/(k+4))/4. First 4 denominators 4…7 remain positive; last 4 denominators 11…14 remain negative. Divide their difference 13121/30030 by 4: 13121/120120."
+          "solution": "Each term is (1/4)(1/k−1/(k+4)). Sum k=4 through 10, cancel common boundary terms, and reduce. Exact running-sum check: through k=4: 1/32; through k=5: 77/1440; through k=6: 101/1440; through k=7: 9217/110880; through k=8: 2593/27720; through k=9: 12263/120120; through k=10: 13121/120120. Answer=13121/120120."
         },
         "check": {
           "question": "Find the reduced fraction Σ 1/[k(k+2)] for k=5 through 12.",
           "answer": "149/1365",
-          "feedback": "Decompose each term into (1/k−1/(k+2))/2. First 2 denominators 5…6 remain positive; last 2 denominators 13…14 remain negative. Divide their difference 298/1365 by 2: 149/1365."
+          "feedback": "Each term is (1/2)(1/k−1/(k+2)). Sum k=5 through 12, cancel common boundary terms, and reduce. Exact running-sum check: through k=5: 1/35; through k=6: 83/1680; through k=7: 47/720; through k=8: 7/90; through k=9: 29/330; through k=10: 127/1320; through k=11: 161/1560; through k=12: 149/1365. Answer=149/1365."
         }
       },
       {
