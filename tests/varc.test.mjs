@@ -152,7 +152,7 @@ test('Shared LR and VARC typography uses bundled font tokens and common learning
  assert.ok(css.includes('--font-body:Inter,system-ui,sans-serif'));assert.ok(css.includes('--font-heading:var(--font-body)'));assert.ok(css.includes('--font-example:var(--font-body)'));assert.doesNotMatch(css,/IBM Plex Mono|Manrope|font-family:\s*monospace/);
  assert.ok(css.includes('.lesson-course .example,.concept-number,.lesson-nav-position{font-family:var(--font-example)}'));
  for(const weight of [400,500,600,700])assert.ok(main.includes('@fontsource/inter/'+weight+'.css'));assert.doesNotMatch(main,/@fontsource\/(manrope|ibm-plex-mono)/);
- assert.ok(learning.includes('<ConceptLesson key={c.id} concept={c}'));assert.ok(practice.includes('className="practice-passage"'));
+ assert.ok(learning.includes('<ConceptLesson key={c.id} concept={c}'));assert.ok(practice.includes('<AssessmentLayout passage={q.passage}'));assert.ok(practice.includes('<PassageReader text={x.passage}'));const shared=readFileSync(new URL('../src/shared/study-content.css',import.meta.url),'utf8');assert.ok(shared.includes('font-family:var(--font-body,Inter,system-ui,sans-serif)'));
 });
 
 test('Para Summary: 14 lessons, 84 distinct passages and valid five-option answer keys',()=>{
