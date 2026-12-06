@@ -11,4 +11,4 @@ export function selectExact(groups,count,seen=new Set(),random=Math.random){
  for(const g of rank){for(let n=count;n>=g.length;n--)if(dp[n]===null&&dp[n-g.length]!==null)dp[n]=[...dp[n-g.length],g];}
  return dp[count]===null?null:dp[count].flat();
 }
-export function sectionScore(questions,answers){const correct=questions.filter(q=>answers[q.id]===q.answer).length;const attempted=questions.filter(q=>answers[q.id]!==undefined).length;return {correct,attempted,wrong:attempted-correct,skipped:questions.length-attempted,total:questions.length};}
+export function sectionScore(questions,answers){const correct=questions.filter(q=>answers[q.id]===q.answer).length;const attempted=questions.filter(q=>answers[q.id]!==undefined&&answers[q.id]!==null).length;return {correct,attempted,wrong:attempted-correct,skipped:questions.length-attempted,total:questions.length};}

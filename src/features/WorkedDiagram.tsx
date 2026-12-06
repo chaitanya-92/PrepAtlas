@@ -1,4 +1,4 @@
-import {ArrowDown,ArrowRight} from 'lucide-react';
+import {VisualTrace} from '../shared/VisualTrace';
 import type {Concept} from '../content';
 import {QuantWorkedDiagram} from './QuantWorkedDiagram';
 import {ReasoningVisual} from './ReasoningVisual';
@@ -70,5 +70,5 @@ export function WorkedDiagram({concept:c}:{concept:Concept}){
  if(c.id==='LR11-2-2')return <ReasoningVisual spec={{kind:'ring',size:8,anchor:3,inward:false,labels:['1','2','A','4','B','6','7','8']}} solution/>;
  if(c.id==='LR11-2-3')return <ReasoningVisual spec={{kind:'ring',size:6,anchor:1,inward:true,labels:['A','2','3','B','5','C']}} solution/>;
  if(!row)return null;
- return <div className="pa-diagram"><div className="pa-diagram-heading">Worked example · visual trace</div>{row.map((r,i)=><div key={r.label}>{i>0&&<ArrowDown size={15} className="pa-worked-arrow"/>}<small>{r.label}</small><div className="pa-worked-row">{r.cells.map((s,j)=><span key={j}>{s}</span>)}</div></div>)}</div>
+ return <div className="pa-diagram"><div className="pa-diagram-heading">Worked example · visual trace</div><VisualTrace key={c.id} count={row.length}>{i=><><small>{row[i].label}</small><div className="pa-worked-row">{row[i].cells.map((s,j)=><span key={j}>{s}</span>)}</div></>}</VisualTrace></div>
 }
