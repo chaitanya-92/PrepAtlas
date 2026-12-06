@@ -1,0 +1,170 @@
+{
+  "QA04-01-1": {
+    "steps": [
+      "Identify the right angle",
+      "Subtract known angle from 90°",
+      "Check angle range"
+    ],
+    "prevention": "Do not assume every pair of adjacent angles is complementary.",
+    "trace": [
+      "∠AOC+∠COB=90°. Thus 90−12=78°."
+    ],
+    "table": [
+      [
+        "Geometry relation",
+        "Result"
+      ],
+      [
+        "Angle types and complementary angles",
+        "78°"
+      ]
+    ]
+  },
+  "QA04-01-2": {
+    "steps": [
+      "Identify straight line",
+      "Use sum 180°",
+      "Check both angles"
+    ],
+    "prevention": "Adjacency alone does not imply a linear pair.",
+    "trace": [
+      "Linear pair: 38+∠COB=180. Therefore 142°."
+    ],
+    "table": [
+      [
+        "Geometry relation",
+        "Result"
+      ],
+      [
+        "Linear pairs and supplementary angles",
+        "142°"
+      ]
+    ]
+  },
+  "QA04-02-1": {
+    "steps": [
+      "Identify full turn",
+      "Sum known sectors",
+      "Subtract from 360°"
+    ],
+    "prevention": "Do not use 180° for angles covering a full turn.",
+    "trace": [
+      "Full turn: 360−(40+80+60)=180°."
+    ],
+    "table": [
+      [
+        "Geometry relation",
+        "Result"
+      ],
+      [
+        "Angles around a point and reflex angles",
+        "180°"
+      ]
+    ]
+  },
+  "QA04-02-2": {
+    "steps": [
+      "Locate opposite sectors",
+      "Use equality or linear pair",
+      "Solve unknown"
+    ],
+    "prevention": "Adjacent angles are not vertically opposite.",
+    "trace": [
+      "∠AOC and ∠BOD are vertically opposite, hence 32°."
+    ],
+    "table": [
+      [
+        "Geometry relation",
+        "Result"
+      ],
+      [
+        "Vertically opposite angles",
+        "32°"
+      ]
+    ]
+  },
+  "QA04-03-1": {
+    "steps": [
+      "Confirm parallel lines",
+      "Match angle positions",
+      "Transfer equality"
+    ],
+    "prevention": "The equality requires parallel lines; do not infer parallelism from appearance.",
+    "trace": [
+      "The lines are parallel, so the corresponding angles are equal: 35°."
+    ],
+    "table": [
+      [
+        "Geometry relation",
+        "Result"
+      ],
+      [
+        "Parallel lines: corresponding and alternate angles",
+        "35°"
+      ]
+    ]
+  },
+  "QA04-03-2": {
+    "steps": [
+      "Confirm same-side interior pair",
+      "Set sum to 180°",
+      "Solve"
+    ],
+    "prevention": "Alternate interior angles are equal, not supplementary in general.",
+    "trace": [
+      "Co-interior angles sum to 180°. Thus 180−45=135°."
+    ],
+    "table": [
+      [
+        "Geometry relation",
+        "Result"
+      ],
+      [
+        "Parallel lines: co-interior angles",
+        "135°"
+      ]
+    ]
+  },
+  "QA04-04-1": {
+    "steps": [
+      "Identify parent angle",
+      "Halve or double as required",
+      "Check original angle"
+    ],
+    "prevention": "A bisector halves the angle, not necessarily a line segment.",
+    "trace": [
+      "∠AOD=2×24=48°. ∠DOB=180−48=132°. Half is 66°."
+    ],
+    "table": [
+      [
+        "Geometry relation",
+        "Result"
+      ],
+      [
+        "Angle bisectors and ratios",
+        "66°"
+      ]
+    ]
+  },
+  "QA04-04-2": {
+    "steps": [
+      "Identify geometric rule",
+      "Solve the linear equation",
+      "Substitute and verify"
+    ],
+    "prevention": "The variable x need not equal the requested angle measure.",
+    "trace": [
+      "(2x+10)+(2x+138)=180. (4)x=32; x=8. First angle=2×8+10=26°."
+    ],
+    "table": [
+      [
+        "Geometry relation",
+        "Result"
+      ],
+      [
+        "Algebraic angle chasing",
+        "26°"
+      ]
+    ]
+  }
+}
