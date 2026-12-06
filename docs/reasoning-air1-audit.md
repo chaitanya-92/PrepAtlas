@@ -13,3 +13,7 @@ AR: expand to unlabeled and multi-rule series, missing/wrong figure, figure anal
 
 ## Release gates
 Test every generated key with an independent solver or reviewer, review ambiguity and figure legibility, enforce five distinct options and stable IDs, test chapter filters and exam selection, use fresh first-attempt accuracy and time, and review wrong/slow/skipped items. Aim for repeated perfect unseen sectionals, not a rank guarantee. No educator review or app build was performed by the authoring connector.
+
+## Advanced AR batch
+- Eight new concepts (four figure series and four matrix), each with 12 timed items and four separate lesson exercises: 96 new MCQs, 32 lesson exercises. Total AR timed bank: 303. Vector-rendered 4×4 panel grids with missing-cell placeholders, accessible labels and five choices. Rule families are stated to avoid mathematically underdetermined puzzles; further exam-like unlabeled patterns and educator review remain necessary.
+- Independent coordinate-transform and Boolean-overlay tests verify the keys and unique possible answers for the new timed items. A 30-sectional non-overlap check verifies the available inventory, not official exam equivalence.

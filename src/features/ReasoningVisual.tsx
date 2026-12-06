@@ -1,3 +1,4 @@
+import {AbstractPanels} from './AbstractPanels';
 import {useState} from 'react';
 import {motion} from 'motion/react';
 import type {DiagramSpec} from '../content';
@@ -7,6 +8,7 @@ export function ReasoningVisual({spec,solution=false}:{spec:DiagramSpec;solution
  const {kind}=spec,labels=spec.labels||[];const label=(x:number,y:number,s:string)=><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fill={ink} fontSize="12">{s}</text>;
  const node=(x:number,y:number,s:string,i:number,r=18)=><g key={i}><circle cx={x} cy={y} r={r} fill={selected===i?accent:surface} stroke={selected===i?accent:border} strokeWidth="1.5"/><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize="12" fill={selected===i?'white':ink}>{s}</text></g>;
  let graphic;let total=0;let explanation='';
+ if(kind==='abstract-panels')return <AbstractPanels cells={spec.cells||[]}/>;
  if(kind==='route'){
  const pts=spec.points||[[0,0]];total=pts.length-1;const scale=82/Math.max(1,...pts.flat().map(Math.abs));const point=(v:number[])=>[160+v[0]*scale,110-v[1]*scale];
  graphic=<><path d="M160 8V212 M12 110H308" stroke={border} strokeDasharray="4 4"/>{label(160,9,'N')}{label(305,100,'E')}{label(160,211,'S')}{label(15,100,'W')}{pts.slice(1,step+1).map((v,i)=>{const a=point(pts[i]),b=point(v);return <motion.line key={i} x1={a[0]} y1={a[1]} x2={b[0]} y2={b[1]} stroke={accent} strokeWidth="3" initial={{pathLength:0}} animate={{pathLength:1}}/>})}{pts.slice(0,step+1).map((v,i)=>{const [x,y]=point(v);return node(x,y,i?'P'+i:'Start',i,i?13:19)})}{solution&&step===total&&<line x1={160} y1={110} x2={point(pts[total])[0]} y2={point(pts[total])[1]} stroke={muted} strokeDasharray="6 4"/>}</>;explanation='Trace each movement on the compass.';
