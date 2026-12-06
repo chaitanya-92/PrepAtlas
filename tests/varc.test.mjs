@@ -742,3 +742,18 @@ test('Fill in the Blanks AIR 1 batch 1: 45 original questions across 15 concepts
  }
  assert.equal(ids.size,75);assert.equal(stems.size,135);assert.deepEqual(slots,[9,9,9,9,9]);assert.deepEqual(formats,{'single-blank':29,'double-blank':16});assert.ok(lessons.every(c=>counts[c.id]===3&&[...prior,...bank].filter(q=>q.concept===c.id).length===5));
 });
+
+
+test('Fill in the Blanks AIR 1 batches 2 and 3: 90 new items and 165 cumulative timed exercises',()=>{
+ const lessons=read('varc/fill-in-the-blanks.json').flatMap(m=>m.concepts),prior=['fill-in-the-blanks-practice','fill-in-the-blanks-air1-batch1'].flatMap(f=>read('varc/'+f+'.json')),batches=[2,3].map(i=>read('varc/fill-in-the-blanks-air1-batch'+i+'.json')),bank=[...prior,...batches.flat()],ids=new Set(),stems=new Set(lessons.flatMap(c=>[c.example,c.variant.question,c.advanced.question,c.check.question].map(s=>s.split('\n')[1]))),counts={},difficulty={},formats={},positions=[0,0,0,0,0];
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes('questions:[...fillBlanksPractice,...fillBlanksAir1Batch1,...fillBlanksAir1Batch2,...fillBlanksAir1Batch3'));
+ assert.equal(bank.length,165);assert.equal(lessons.length,15);
+ for(const q of bank){const s=q.prompt.split('\n')[1],n=s.split('___').length-1,parts=q.answer.split(' / ');assert.ok(!ids.has(q.id)&&!stems.has(s));ids.add(q.id);stems.add(s);
+  assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));assert.ok(n===1||n===2);assert.equal(parts.length,n);assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.options.every(o=>o.split(' / ').length===n));
+  let k=0;assert.ok(q.solution.includes('Completed text: '+s.replace(/___/g,()=>parts[k++])));assert.ok(Number.isFinite(q.expected)&&q.expected>0);
+  if(q.source==='original-practice'){assert.ok(q.solution.split('\n\n')[0].length>=90);assert.equal(q.reviewStatus,'author-reviewed');assert.equal(q.format,n===1?'single-blank':'double-blank');}
+  counts[q.concept]=(counts[q.concept]||0)+1;difficulty[q.difficulty]=(difficulty[q.difficulty]||0)+1;formats[n===1?'single-blank':'double-blank']=(formats[n===1?'single-blank':'double-blank']||0)+1;positions[q.options.indexOf(q.answer)]++;
+ }
+ assert.equal(ids.size,165);assert.equal(stems.size,225);assert.ok(lessons.every(c=>counts[c.id]===11));assert.deepEqual(difficulty,{"Medium":60,"Hard":105});assert.deepEqual(formats,{"single-blank":105,"double-blank":60});assert.deepEqual(positions,[33,33,33,33,33]);
+ for(const added of batches){const slots=[0,0,0,0,0],perConcept={},kind={},level={};assert.equal(added.length,45);for(const q of added){assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(q.expected>=30&&q.expected<=55);slots[q.options.indexOf(q.answer)]++;perConcept[q.concept]=(perConcept[q.concept]||0)+1;kind[q.format]=(kind[q.format]||0)+1;level[q.difficulty]=(level[q.difficulty]||0)+1;}assert.deepEqual(slots,[9,9,9,9,9]);assert.deepEqual(kind,{'single-blank':29,'double-blank':16});assert.deepEqual(level,{Medium:15,Hard:30});assert.ok(lessons.every(c=>perConcept[c.id]===3));}
+});
