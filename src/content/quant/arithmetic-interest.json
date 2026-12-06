@@ -510,25 +510,25 @@
         "explanation": "For two equal end-of-year payments E repaying principal P at annual rate r, compare values at year 2: E(1+x)+E=P(1+x)^2, x=r/100.",
         "method": "Choose a common valuation date and accumulate every cash flow to it.",
         "shortcut": "For two payments E=P(1+x)^2/(2+x).",
-        "trap": "Payments are assumed at year ends, with no other charges.",
+        "trap": "Assumes exactly two equal payments at year ends, constant rate, no other cash flows or fees. A different payment timing requires a new valuation equation.",
         "seconds": 45,
         "example": "A loan of ₹2100 is repaid by two equal end-of-year instalments at 10% annually compounded. Find each instalment (nearest paise).",
         "answer": "1210",
-        "solution": "E×(2+0.1)=2100×(1+0.1)²; E≈₹1210.",
+        "solution": "At end of year 2, loan balance before payments would be 2100×1.1²=2541. First instalment E accumulates to 1.1E; second contributes E. (1.1+1)E=2541; E=1210 rupees (nearest paise).",
         "variant": {
           "question": "A loan of ₹20500 is repaid by two equal end-of-year instalments at 5% annually compounded. Find each instalment (nearest paise).",
           "answer": "11025",
-          "solution": "E×(2+0.05)=20500×(1+0.05)²; E≈₹11025."
+          "solution": "At end of year 2, loan balance before payments would be 20500×1.05²=22601.25. First instalment E accumulates to 1.05E; second contributes E. (1.05+1)E=22601.25; E=11025 rupees (nearest paise)."
         },
         "advanced": {
           "question": "A loan of ₹13600 is repaid by two equal end-of-year instalments at 12.5% annually compounded. Find each instalment (nearest paise).",
           "answer": "8100",
-          "solution": "E×(2+0.125)=13600×(1+0.125)²; E≈₹8100."
+          "solution": "At end of year 2, loan balance before payments would be 13600×1.125²=17212.5. First instalment E accumulates to 1.125E; second contributes E. (1.125+1)E=17212.5; E=8100 rupees (nearest paise)."
         },
         "check": {
           "question": "A loan of ₹11000 is repaid by two equal end-of-year instalments at 20% annually compounded. Find each instalment (nearest paise).",
           "answer": "7200",
-          "feedback": "E×(2+0.2)=11000×(1+0.2)²; E≈₹7200."
+          "feedback": "At end of year 2, loan balance before payments would be 11000×1.2²=15840. First instalment E accumulates to 1.2E; second contributes E. (1.2+1)E=15840; E=7200 rupees (nearest paise)."
         }
       },
       {
