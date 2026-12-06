@@ -86,3 +86,35 @@ test('Sentence Correction: 15 concepts with 90 separate five-option exercises',(
   for(const q of qs){assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer)&&q.solution.length>30&&q.expected>0)}
  }
 });
+
+test('Para Jumbles: 15 lessons, 90 original arrangements and permutation reconstruction',()=>{
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes('makePart("Para Jumbles","Para Jumbles",1,paraJumbles,"VARC")'));
+ assert.equal(read('curriculum.json')[1].chapters[4],'Para Jumbles');
+ const modules=read('varc/para-jumbles.json'),entries=modules.flatMap(m=>m.concepts),bank=read('varc/para-jumbles-practice.json');
+ assert.deepEqual(modules.map(m=>m.concepts.length),[3,3,3,3,3]);assert.equal(entries.length,15);assert.equal(bank.length,30);
+ assert.equal(new Set(bank.map(q=>q.id)).size,30);
+ const previous=['reading-comprehension','vocabulary','grammar','sentence-correction'].flatMap(f=>read('varc/'+f+'.json').flatMap(m=>m.concepts));
+ assert.equal(new Set([...previous,...entries].map(c=>c.id)).size,85);
+ const unique=new Set();
+ function verify(v,prompt,answer,options,solution){
+  const n=v.ordered.length,letters='ABCDE'.slice(0,n);
+  assert.ok(n===4||n===5);assert.deepEqual(v.display.slice().sort((a,b)=>a-b),Array.from({length:n},(_,i)=>i));
+  assert.equal(Array.from({length:n},(_,i)=>letters[v.display.indexOf(i)]).join(''),answer);
+  assert.ok(v.display.some((x,i)=>x!==i));assert.equal(new Set(v.ordered).size,n);
+  for(let i=0;i<n;i++)assert.ok(prompt.includes(letters[i]+'. '+v.ordered[v.display[i]]));
+  assert.ok(solution.includes(v.ordered.join(' '))&&solution.includes(v.why));
+  assert.ok(!unique.has(v.ordered.join(' ')));unique.add(v.ordered.join(' '));
+  if(options){assert.equal(options.length,5);assert.equal(new Set(options).size,5);assert.ok(options.includes(answer));for(const o of options)assert.equal(o.split('').sort().join(''),letters)}
+ }
+ for(const c of entries){
+  assert.ok(c.explanation.length>100&&c.method&&c.trap&&c.shortcut&&c.seconds>0);
+  const items=[{question:c.example,answer:c.answer,solution:c.solution},c.variant,c.advanced,{question:c.check.question,answer:c.check.answer,solution:c.check.feedback}];
+  assert.equal(c.verification.length,4);
+  items.forEach((x,i)=>verify(c.verification[i],x.question,x.answer,c.verification[i].options,x.solution));
+  if(c.check.options)assert.deepEqual(c.check.options,c.verification[3].options);else assert.equal(c.title,'Independent ordering without options');
+  const qs=bank.filter(q=>q.concept===c.id);assert.equal(qs.length,2);
+  qs.forEach(q=>verify(q.verification,q.prompt,q.answer,q.options,q.solution));
+ }
+ assert.equal(unique.size,90);
+});
