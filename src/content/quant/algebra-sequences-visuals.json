@@ -1,0 +1,440 @@
+{
+  "QA03-35-1": {
+    "steps": [
+      "Identify a and signed d",
+      "Count n−1 steps",
+      "Evaluate requested term"
+    ],
+    "prevention": "Use n−1, not n.",
+    "trace": [
+      "T5=8+(5−1)×(2)=16."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Steps",
+        "4"
+      ],
+      [
+        "Total change",
+        "8"
+      ],
+      [
+        "Answer",
+        "16"
+      ]
+    ]
+  },
+  "QA03-35-2": {
+    "steps": [
+      "Subtract known terms",
+      "Divide by position gap",
+      "Recover first term or target"
+    ],
+    "prevention": "A difference between term values is not necessarily the common difference.",
+    "trace": [
+      "d=(17−7)/(7−2)=2; a=7−(2−1)×2=5. First term=5."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Position gap",
+        "5"
+      ],
+      [
+        "Common difference",
+        "2"
+      ],
+      [
+        "First term",
+        "5"
+      ],
+      [
+        "Answer",
+        "5"
+      ]
+    ]
+  },
+  "QA03-35-3": {
+    "steps": [
+      "Find first and last term",
+      "Calculate their mean",
+      "Multiply by term count"
+    ],
+    "prevention": "Do not confuse Tₙ with Sₙ.",
+    "trace": [
+      "Last term=18. Pair sum=22. S8=8×(22)/2=88."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "First term",
+        "4"
+      ],
+      [
+        "Last term",
+        "18"
+      ],
+      [
+        "Mean",
+        "11"
+      ],
+      [
+        "Answer",
+        "88"
+      ]
+    ]
+  },
+  "QA03-35-4": {
+    "steps": [
+      "Form the sum equation",
+      "Solve for n",
+      "Verify positive integer count"
+    ],
+    "prevention": "A quadratic candidate may be negative or nonintegral.",
+    "trace": [
+      "n[6+(n−1)×2]/2=48. The positive integer root is 6; verify by substitution."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Given sum",
+        "48"
+      ],
+      [
+        "Positive term growth",
+        "2"
+      ],
+      [
+        "Valid count",
+        "6"
+      ],
+      [
+        "Answer",
+        "6"
+      ]
+    ]
+  },
+  "QA03-36-1": {
+    "steps": [
+      "Identify a and r",
+      "Apply exponent n−1",
+      "Check sign"
+    ],
+    "prevention": "Do not assume every GP is increasing.",
+    "trace": [
+      "T4=2×(2)^3=16."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Exponent",
+        "3"
+      ],
+      [
+        "Power",
+        "8"
+      ],
+      [
+        "Answer",
+        "16"
+      ]
+    ]
+  },
+  "QA03-36-2": {
+    "steps": [
+      "Check ratio",
+      "Select valid sum formula",
+      "Evaluate signed sum"
+    ],
+    "prevention": "When r=1 the quotient formula is undefined.",
+    "trace": [
+      "All 4 terms equal 3; sum=12."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Ratio",
+        "1"
+      ],
+      [
+        "Term count",
+        "4"
+      ],
+      [
+        "Answer",
+        "12"
+      ]
+    ]
+  },
+  "QA03-36-3": {
+    "steps": [
+      "Check absolute ratio",
+      "Apply infinite sum formula",
+      "Reduce exact fraction"
+    ],
+    "prevention": "The condition is |r|<1, not simply r<1.",
+    "trace": [
+      "|r|=1/2<1. S∞=5/(1−(1/2))=10."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Ratio",
+        "1/2"
+      ],
+      [
+        "1−r",
+        "1/2"
+      ],
+      [
+        "Answer",
+        "10"
+      ]
+    ]
+  },
+  "QA03-36-4": {
+    "steps": [
+      "Count ratio steps",
+      "Find positive ratio",
+      "Evaluate requested intermediate term"
+    ],
+    "prevention": "The number of ratio steps is one more than the inserted means.",
+    "trace": [
+      "There are 3 ratio steps, so r^3=16/2=8, giving r=2. Mean 1=2×2^1=4."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Steps",
+        "3"
+      ],
+      [
+        "Ratio",
+        "2"
+      ],
+      [
+        "Requested step",
+        "1"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-37-1": {
+    "steps": [
+      "Convert to reciprocal sequence",
+      "Use AP relation",
+      "Invert and reduce"
+    ],
+    "prevention": "The harmonic mean is not the arithmetic mean.",
+    "trace": [
+      "Reciprocal AP has a=2, d=2. Its term is 8; invert to get 1/8."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Reciprocal first term",
+        "2"
+      ],
+      [
+        "Reciprocal difference",
+        "2"
+      ],
+      [
+        "Reciprocal target",
+        "8"
+      ],
+      [
+        "Answer",
+        "1/8"
+      ]
+    ]
+  },
+  "QA03-37-2": {
+    "steps": [
+      "Write S and rS",
+      "Subtract and sum remaining GP",
+      "Divide by 1−r"
+    ],
+    "prevention": "Keep the final boundary term and handle r=1 as AP.",
+    "trace": [
+      "S−rS=a+d(r+…+r^(n−1))−Tₙ(AP)r^n. Here GP subtotal=14, last AP coefficient=5. S=[2+1×(14)−5×(2)^4]/(1−(2))=64."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "GP subtotal",
+        "14"
+      ],
+      [
+        "Last AP coefficient",
+        "5"
+      ],
+      [
+        "1−r",
+        "-1"
+      ],
+      [
+        "Answer",
+        "64"
+      ]
+    ]
+  },
+  "QA03-38-1": {
+    "steps": [
+      "Identify prefix endpoints",
+      "Apply appropriate formula",
+      "Subtract prefixes"
+    ],
+    "prevention": "Include both specified endpoints.",
+    "trace": [
+      "Subtract prefix sums: F(10)−F(1)=55−1=54."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Upper prefix",
+        "55"
+      ],
+      [
+        "Excluded prefix",
+        "1"
+      ],
+      [
+        "Answer",
+        "54"
+      ]
+    ]
+  },
+  "QA03-38-2": {
+    "steps": [
+      "Separate powers",
+      "Apply prefix formulas",
+      "Combine exact results"
+    ],
+    "prevention": "The sum of cubes is not the cube of the sum.",
+    "trace": [
+      "Sum cubes=225; sum squares=55. Total=225+1×55=280."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Cube sum",
+        "225"
+      ],
+      [
+        "Square sum",
+        "55"
+      ],
+      [
+        "Answer",
+        "280"
+      ]
+    ]
+  },
+  "QA03-38-3": {
+    "steps": [
+      "Decompose partial fractions",
+      "Cancel terms h positions apart",
+      "Sum surviving boundaries"
+    ],
+    "prevention": "Do not use the adjacent-term shortcut unchanged for h>1.",
+    "trace": [
+      "Decompose each term into (1/k−1/(k+2))/2. First 2 denominators 2…3 remain positive; last 2 denominators 7…8 remain negative. Divide their difference 95/168 by 2: 95/336."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Positive boundary",
+        "2…3"
+      ],
+      [
+        "Negative boundary",
+        "7…8"
+      ],
+      [
+        "Boundary difference",
+        "95/168"
+      ],
+      [
+        "Answer",
+        "95/336"
+      ]
+    ]
+  },
+  "QA03-38-4": {
+    "steps": [
+      "Find first difference",
+      "Find second difference",
+      "Compute requested term"
+    ],
+    "prevention": "A constant second difference does not mean the original sequence is an AP.",
+    "trace": [
+      "First difference=3; constant second difference=2. T7=4+6×3+2×(6)×(5)/2=52."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Initial difference",
+        "3"
+      ],
+      [
+        "Second difference",
+        "2"
+      ],
+      [
+        "Position",
+        "7"
+      ],
+      [
+        "Answer",
+        "52"
+      ]
+    ]
+  }
+}
