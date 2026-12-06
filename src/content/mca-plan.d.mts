@@ -14,3 +14,4 @@ export function phaseLabel(d:string):string;
 export function chapterPriority(subject:string,chapter:string,date:string):number;
 export function dailyChapters(d:string):string[];
 export function mcaPrep(d:string):string;
+export function redistributeBacklog(s:State,from:string,through?:string):{tasks:State['tasks'];moves:{id:string;text:string;from:string;to:string;minutes:number}[];unplaced:string[]};

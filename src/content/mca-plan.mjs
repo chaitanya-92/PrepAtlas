@@ -1,3 +1,4 @@
+import {taskRemaining} from './adaptive-plan.mjs';
 import {horizon,preparationBudget,indiaDay} from './readiness.mjs';
 export const startDate='2026-12-07';
 export const electives=['Fundamentals of Cloud Computing','Fundamentals of Data Science','Introduction to Cyber Security','Web Development'];
@@ -78,3 +79,33 @@ export function chapterPriority(subject,chapter,date){
 }
 export function dailyChapters(date){return groups.filter(g=>g[0]===date).map(g=>g[1]+': '+g[2].join(', '));}
 export function mcaPrep(d){if(d<'2026-12-18'||d>'2027-01-04')return 'No MCA block assumed; adjust for actual college commitments.';return commitments(d).items.length?'Reserve exam, travel, meals, recovery and next-paper study first.':'Reserve 4–6 hours for the next MCA paper; adjust for actual needs.';}
+
+/** Move whole unfinished overdue tasks to capacity-checked days. Never mutate the input or split records. */
+export function redistributeBacklog(s,from,through=from){
+ const end=s.examDate, candidates=s.tasks.filter(t=>!t.done&&t.day<=through&&taskRemaining(t)>0).sort((a,b)=>a.day.localeCompare(b.day));
+ if(!end||from>=end||!Number.isFinite(Date.parse(end)))return {tasks:s.tasks,moves:[],unplaced:candidates.map(t=>t.id)};
+ const candidateIds=new Set(candidates.map(t=>t.id)),busy=new Map(),recall=new Set(),mock=new Set();
+ for(const t of s.tasks){if(t.day<from||candidateIds.has(t.id))continue;
+  busy.set(t.day,(busy.get(t.day)||0)+taskRemaining(t));
+  if(t.planKey==='daily-recall')recall.add(t.day);
+  if(t.planKey==='planned-mock')mock.add(t.day);
+ }
+ const free=new Map();
+ for(let d=from;d<end;d=shift(d,1)){
+  const goal=dayGoal(d,s.goalMinutes,s.studyOverrides);
+  const spent=Math.ceil((s.study[d]||0)/60),reserve=(!recall.has(d)?Math.min(60,goal):0)+(!mock.has(d)?mockMinutes(d,s.goalMinutes,s.studyOverrides):0);
+  free.set(d,Math.max(0,goal-spent-(busy.get(d)||0)-reserve));
+ }
+ const replacements=new Map(),moves=[],unplaced=[];
+ for(const t of candidates){
+  const minutes=taskRemaining(t);
+  // A dated full mock is kept as backlog instead of duplicating a future scheduled mock.
+  if(t.planKey==='planned-mock'){unplaced.push(t.id);continue}
+  let target;for(const [d,left] of free)if(d>t.day&&left>=minutes){target=d;break}
+  if(!target){unplaced.push(t.id);continue}
+  free.set(target,free.get(target)-minutes);
+  replacements.set(t.id,{...t,day:target,minutes,spentSeconds:0,carried:true,carriedFrom:t.day,carryHistory:[...(t.carryHistory||[]),{day:t.day,spentSeconds:t.spentSeconds||0,minutes:t.minutes??30}]});
+  moves.push({id:t.id,text:t.text,from:t.day,to:target,minutes});
+ }
+ return {tasks:s.tasks.map(t=>replacements.get(t.id)||t),moves,unplaced};
+}

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {dayGoal,totalMinutes,commitments,mockMinutes,startDate,shift,chapterPriority,calendarBudget,calendarHorizon} from '../src/content/mca-plan.mjs';
+import {dayGoal,totalMinutes,commitments,mockMinutes,startDate,shift,chapterPriority,calendarBudget,calendarHorizon,redistributeBacklog} from '../src/content/mca-plan.mjs';
 import {buildPlan,taskRemaining} from '../src/content/adaptive-plan.mjs';
 import fs from 'node:fs';
 test('MCA dates, collisions and protected preparation limits',()=>{
@@ -23,4 +23,13 @@ test('horizon and daily cap agree; zero-hour dates are protected',()=>{
  assert.equal(calendarHorizon(s,now).minutes,totalMinutes(startDate,s.examDate,600));
  assert.equal(calendarBudget(s,'2026-12-28',now),120);
  assert.equal(calendarBudget(s,'2027-01-28',now),0);
+});
+
+test('Whole-task backlog redistribution respects exam-day and mock reserves, preserves history and reports unplaced',()=>{
+ const tasks=[{id:'done',day:'2026-12-27',done:true,minutes:60},{id:'a',day:'2026-12-27',done:false,text:'A',minutes:80,spentSeconds:1200},{id:'b',day:'2026-12-27',done:false,text:'B',minutes:900},{id:'future',day:'2026-12-28',done:false,minutes:30}];
+ const s={tasks,examDate:'2027-01-05',goalMinutes:600,study:{},studyOverrides:{'2026-12-29':0}};
+ const result=redistributeBacklog(s,'2026-12-28','2026-12-27');
+ assert.equal(result.moves.length,1);assert.equal(result.moves[0].to,'2026-12-30');assert.equal(result.moves[0].minutes,60);
+ assert.deepEqual(result.unplaced,['b']);assert.deepEqual(result.tasks[0],tasks[0]);assert.equal(result.tasks[1].carryHistory[0].spentSeconds,1200);
+ assert.deepEqual(result.tasks[2],tasks[2]);assert.equal(tasks[1].day,'2026-12-27');assert.equal(result.tasks.length,tasks.length);
 });
