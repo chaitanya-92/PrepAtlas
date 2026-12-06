@@ -1,3 +1,4 @@
+import {DIBarChart} from './DIBarChart';
 import type {LessonDiagram as Diagram} from '../content';
 type Point=[number,number];
 const points:Record<string,Point[]>={
@@ -8,6 +9,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout.startsWith('di-bar-'))return <DIBarChart key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
  if(d.layout==='table')return <div className="reasoning-grid-wrap" style={{overflowX:'auto'}}><table className="reasoning-grid" aria-label="Lesson data table"><thead><tr>{(d.cells[0]||[]).map((v,j)=><th scope="col" key={j}>{v}</th>)}</tr></thead><tbody>{d.cells.slice(1).map((row,i)=><tr key={i}>{row.map((v,j)=>j===0?<th scope="row" key={j}>{v}</th>:<td key={j}>{v}</td>)}</tr>)}</tbody></table></div>;
  if(d.layout==='row'||d.layout==='column')return <div className="reasoning-grid-wrap"><table className="reasoning-grid" aria-label={'Missing character '+d.layout+' grid'}><tbody>{d.cells.map((row,i)=><tr key={i}>{row.map((value,j)=><td key={j} className={value==='?'?'missing-cell':''}>{value}</td>)}</tr>)}</tbody></table><small>{d.layout==='row'?'Compare rows from left to right.':'Compare columns from top to bottom.'}</small></div>;
  const p=points[d.layout];if(!p)return null;
