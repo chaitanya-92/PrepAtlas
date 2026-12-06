@@ -1,0 +1,336 @@
+{
+  "QA02-9-1": {
+    "steps": [
+      "Identify positive divisor",
+      "Locate lower multiple",
+      "Subtract and verify 0≤r<m"
+    ],
+    "prevention": "For negative N use floor, not truncation toward zero.",
+    "trace": [
+      "Lower multiple=7×(6)=42; r=47−(42)=5. remainder=5."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Dividend",
+        "47"
+      ],
+      [
+        "Lower multiple",
+        "42"
+      ],
+      [
+        "Quotient",
+        "6"
+      ],
+      [
+        "Remainder",
+        "5"
+      ]
+    ]
+  },
+  "QA02-9-2": {
+    "steps": [
+      "Reduce each operand",
+      "Apply operations in correct order",
+      "Normalize final residue"
+    ],
+    "prevention": "Keep negative intermediate residues separate from the final answer.",
+    "trace": [
+      "Reduced operands: 2, 1, 3; apply original operations to get 0, then reduce modulo 5: 0."
+    ],
+    "table": [
+      [
+        "Operand",
+        "Residue"
+      ],
+      [
+        "47",
+        "2"
+      ],
+      [
+        "111",
+        "1"
+      ],
+      [
+        "13",
+        "3"
+      ],
+      [
+        "Result",
+        "0"
+      ]
+    ]
+  },
+  "QA02-10-1": {
+    "steps": [
+      "Reduce base modulo m",
+      "Square and reduce powers 1,2,4,…",
+      "Multiply selected powers and reduce"
+    ],
+    "prevention": "Reduce the base, not the exponent by the modulus.",
+    "trace": [
+      "Repeated squaring gives 3^17 ≡ 5 (mod 7)."
+    ],
+    "table": [
+      [
+        "Power exponent",
+        "Residue",
+        "Selection"
+      ],
+      [
+        "1",
+        "3",
+        "Use"
+      ],
+      [
+        "2",
+        "2",
+        "Skip"
+      ],
+      [
+        "4",
+        "4",
+        "Skip"
+      ],
+      [
+        "8",
+        "2",
+        "Skip"
+      ],
+      [
+        "16",
+        "4",
+        "Use"
+      ]
+    ]
+  },
+  "QA02-10-2": {
+    "steps": [
+      "Confirm prime modulus",
+      "Check whether p divides base",
+      "Reduce exponent modulo p−1 only if valid"
+    ],
+    "prevention": "Handle a multiple of p before using Fermat.",
+    "trace": [
+      "7 is prime; exponent 97 ≡ 1 (mod 6). Repeated squaring gives 3^1 ≡ 3 (mod 7)."
+    ],
+    "table": [
+      [
+        "Power exponent",
+        "Residue",
+        "Selection"
+      ],
+      [
+        "1",
+        "3",
+        "Use"
+      ]
+    ]
+  },
+  "QA02-11-1": {
+    "steps": [
+      "Check gcd(a,m)=1",
+      "Find a multiplier giving residue 1",
+      "Multiply RHS by inverse and reduce"
+    ],
+    "prevention": "Check by substituting the answer into the congruence.",
+    "trace": [
+      "gcd(2,7)=1; inverse of 2 is 4, since 2×4 ≡1. x≡4×5≡6."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "gcd",
+        "1"
+      ],
+      [
+        "Inverse",
+        "4"
+      ],
+      [
+        "Multiply RHS",
+        "20"
+      ],
+      [
+        "x",
+        "6"
+      ]
+    ]
+  },
+  "QA02-11-2": {
+    "steps": [
+      "Find g=gcd(a,m)",
+      "Reject if g does not divide b",
+      "Reduce modulus and recover all solutions"
+    ],
+    "prevention": "Count solutions in the stated range, not merely the reduced range.",
+    "trace": [
+      "gcd=2; divide coefficient, RHS and modulus by 2. Root=4 modulo 7; solutions 4, 11. count=2."
+    ],
+    "table": [
+      [
+        "Check",
+        "Value"
+      ],
+      [
+        "gcd",
+        "2"
+      ],
+      [
+        "Compatible",
+        "Yes"
+      ],
+      [
+        "Solutions",
+        "4, 11"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA02-12-1": {
+    "steps": [
+      "Write first arithmetic progression",
+      "Match second residue",
+      "Normalize and apply lower bound"
+    ],
+    "prevention": "Check both remainders and the exact inequality in the question.",
+    "trace": [
+      "Write x=0+7k; solve 7k≡3 (mod 11). Base solution 14, period LCM=77. First value strictly above 0: 14."
+    ],
+    "table": [
+      [
+        "Condition",
+        "Value"
+      ],
+      [
+        "gcd",
+        "1"
+      ],
+      [
+        "Compatible",
+        "Yes"
+      ],
+      [
+        "LCM / period",
+        "77"
+      ],
+      [
+        "Result",
+        "14"
+      ]
+    ]
+  },
+  "QA02-12-2": {
+    "steps": [
+      "Find gcd of moduli",
+      "Check residues agree modulo gcd",
+      "Solve reduced congruence or reject"
+    ],
+    "prevention": "Verify period is LCM and check both original conditions.",
+    "trace": [
+      "Write x=3+6k; solve 6k≡6 (mod 12). Base solution 9, period LCM=12. Least nonnegative value=9."
+    ],
+    "table": [
+      [
+        "Condition",
+        "Value"
+      ],
+      [
+        "gcd",
+        "6"
+      ],
+      [
+        "Compatible",
+        "Yes"
+      ],
+      [
+        "LCM / period",
+        "12"
+      ],
+      [
+        "Result",
+        "9"
+      ]
+    ]
+  },
+  "QA02-13-1": {
+    "steps": [
+      "Identify numerical or polynomial divisor",
+      "Substitute residue or divisor root",
+      "Evaluate and normalize only numerical remainder"
+    ],
+    "prevention": "A polynomial remainder P(c) may be negative; no modular normalization is required.",
+    "trace": [
+      "Reduced input=5. Horner evaluation ((2×5+(-3))×5+5)×5+(-7)=193. Reduce modulo 7: 4."
+    ],
+    "table": [
+      [
+        "Horner stage",
+        "Value"
+      ],
+      [
+        "Input",
+        "5"
+      ],
+      [
+        "A×input+B",
+        "7"
+      ],
+      [
+        "Previous×input+C",
+        "40"
+      ],
+      [
+        "Previous×input+D",
+        "193"
+      ],
+      [
+        "Remainder",
+        "4"
+      ]
+    ]
+  },
+  "QA02-13-2": {
+    "steps": [
+      "Check simple residues 0,1,−1",
+      "Group blocks or double partial sums",
+      "Add leftover terms and reduce"
+    ],
+    "prevention": "Verify how many terms there are; exponent n−1 means n terms.",
+    "trace": [
+      "Use S(2h)=S(h)(1+a^h). For h=10, S(h)≡3, a^h≡4; S(2h)≡3. Add a^20≡4. Final residue=1."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Residue"
+      ],
+      [
+        "S(10)",
+        "3"
+      ],
+      [
+        "2^10",
+        "4"
+      ],
+      [
+        "S(20)",
+        "3"
+      ],
+      [
+        "Final sum",
+        "1"
+      ]
+    ]
+  }
+}
