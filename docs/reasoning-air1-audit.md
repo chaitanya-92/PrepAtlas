@@ -4,8 +4,8 @@ Official 2027: LR 60; AR 10; total 150; 120 minutes; five options; no negative m
 
 ## Delivered in this commit
 - All nine existing AR chapters registered, with 27 introductory concept entries, worked examples, variants and recall. Figure Classification distinguishes AR from verbal Classification.
-- 207 original timed AR questions; 24 additional conditional selection LR items. Offline deterministic source, stable IDs and normal practice / CET test integration. Grid and symbol figures use existing visual UI. Difficulty labels are provisional, and variants sharing a rule are not independent difficulty calibration.
-- Structural validation and independent selection-enumeration test supplied. No official PYQ import, external educator review or population calibration claimed.
+- 207 original timed AR questions; 48 additional LR items (24 conditional selection and 24 multiple-solution scheduling). Offline deterministic source, stable IDs and normal practice / CET test integration. Grid and symbol figures use existing visual UI, including stacked grid-shaped answer options. Difficulty labels are provisional, and variants sharing a rule are not independent difficulty calibration.
+- Structural validation and independent subset and schedule enumeration test supplied. No official PYQ import, external educator review or population calibration claimed.
 
 ## Remaining AIR 1 expansion (targets, not official weights)
 LR: verify every concept has at least 10 fresh non-template questions. Prioritize linear, circular, parallel-row, square and mixed-facing seats; multi-variable floors, boxes, scheduling, ranking and matching; branching and non-unique solutions; conditional selection and allocation; machine input-output; advanced syllogism, assumptions, conclusions, arguments, cause-effect, critical reasoning; data sufficiency, routes, tournaments, Venn, formal logic; speed drills for all foundation chapters. Aim for 60/60 in 44 minutes across unseen sectionals.
