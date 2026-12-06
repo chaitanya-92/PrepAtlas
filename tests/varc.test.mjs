@@ -118,3 +118,37 @@ test('Para Jumbles: 15 lessons, 90 original arrangements and permutation reconst
  }
  assert.equal(unique.size,90);
 });
+
+test('Para Completion: 13 lessons, 78 distinct original passages, valid gap reconstruction',()=>{
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes('makePart("Para Completion","Para Completion",1,paraCompletion,"VARC")'));
+ assert.equal(read('curriculum.json')[1].chapters[5],'Para Completion');
+ const modules=read('varc/para-completion.json'),entries=modules.flatMap(m=>m.concepts),bank=read('varc/para-completion-practice.json');
+ assert.deepEqual(modules.map(m=>m.concepts.length),[3,3,3,4]);assert.equal(entries.length,13);assert.equal(bank.length,26);assert.equal(new Set(bank.map(q=>q.id)).size,26);
+ const previous=['reading-comprehension','vocabulary','grammar','sentence-correction','para-jumbles'].flatMap(f=>read('varc/'+f+'.json').flatMap(m=>m.concepts));
+ assert.equal(new Set([...previous,...entries].map(c=>c.id)).size,98);
+ const unique=new Set();
+ function verify(stem,answer,options,solution){
+  const paragraph=stem.split('\n')[1];assert.ok(paragraph);assert.equal(paragraph.split('___').length,2);
+  assert.equal(options.length,5);assert.equal(new Set(options).size,5);assert.ok(options.includes(answer));
+  assert.ok(solution.includes('Completed paragraph: '+paragraph.replace('___',answer)));
+  assert.ok(!unique.has(paragraph));unique.add(paragraph);
+ }
+ for(const c of entries){
+  assert.ok(c.explanation.length>100&&c.method&&c.trap&&c.shortcut&&c.seconds>0);
+  for(const x of [{question:c.example,answer:c.answer,solution:c.solution},c.variant,c.advanced])verify(x.question,x.answer,x.question.split('\n\n')[1].split('\n').map(s=>s.slice(3)),x.solution);
+  verify(c.check.question,c.check.answer,c.check.options,c.check.feedback);
+  const qs=bank.filter(q=>q.concept===c.id);assert.equal(qs.length,2);assert.deepEqual(qs.map(q=>q.difficulty),['Medium','Hard']);for(const q of qs)verify(q.prompt,q.answer,q.options,q.solution);
+ }
+ assert.equal(unique.size,78);
+});
+test('Shared LR and VARC typography uses bundled font tokens and common learning components',()=>{
+ const css=readFileSync(new URL('../src/shared/styles.css',import.meta.url),'utf8');
+ const main=readFileSync(new URL('../src/main.tsx',import.meta.url),'utf8');
+ const learning=readFileSync(new URL('../src/features/Learning.tsx',import.meta.url),'utf8');
+ const practice=readFileSync(new URL('../src/features/Practice.tsx',import.meta.url),'utf8');
+ assert.ok(css.includes('--font-body:Inter,system-ui,sans-serif'));assert.ok(css.includes('--font-heading:Manrope,Inter,sans-serif'));assert.ok(css.includes("--font-example:'IBM Plex Mono',monospace"));
+ assert.ok(css.includes('.lesson-course .example,.concept-number,.lesson-nav-position{font-family:var(--font-example)}'));
+ for(const f of ['inter','manrope','ibm-plex-mono'])assert.ok(main.includes('@fontsource/'+f+'/'));
+ assert.ok(learning.includes('<ConceptLesson key={c.id} concept={c}'));assert.ok(practice.includes('className="practice-passage"'));
+});

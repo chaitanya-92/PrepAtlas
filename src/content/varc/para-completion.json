@@ -1,0 +1,481 @@
+[
+  {
+    "id": "VARC-PC-1",
+    "title": "Paragraph structure and missing sentences",
+    "concepts": [
+      {
+        "id": "VARC-PC-1-1",
+        "title": "Missing opening sentence",
+        "clue": "Find a sentence that introduces the topic and establishes the references in the remaining paragraph.",
+        "explanation": "A missing opening sentence should make the first visible sentence intelligible and set the appropriate scope. Read the entire paragraph first: an opening can introduce a problem, define a concept or state a broad claim that later examples develop. References such as this method, these results or the proposal constrain what must be introduced. Avoid an opening that merely shares the subject but establishes a different argument.",
+        "method": "Identify the referent or claim required by the first visible sentence. Predict a suitable introduction; test each option against the whole paragraph.",
+        "shortcut": "Look for the missing antecedent of this, these, it or the in the first visible sentence.",
+        "trap": "Choosing a broad fact about the topic that fails to establish the specific object or claim.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\n___ This service allowed residents to borrow tools instead of buying them. The library recorded fewer duplicate purchases among participating households.\n\nA. The library expanded its collection of novels.\nB. A neighbourhood library introduced a tool-lending service.\nC. Residents were required to buy new tools.\nD. A local factory stopped manufacturing tools.\nE. The town closed every public library.",
+        "answer": "A neighbourhood library introduced a tool-lending service.",
+        "solution": "This service must refer to a tool-lending service. Borrowing explains fewer purchases; the other openings introduce different activities or conflict.\n\nCompleted paragraph: A neighbourhood library introduced a tool-lending service. This service allowed residents to borrow tools instead of buying them. The library recorded fewer duplicate purchases among participating households.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\n___ The method compares each new reading with an earlier baseline. A substantial deviation triggers further investigation.\n\nA. The research team abandoned measurement entirely.\nB. The baseline was never recorded.\nC. Every reading was treated as identical.\nD. The investigators published unrelated travel notes.\nE. The research team adopted a baseline-comparison method.",
+          "answer": "The research team adopted a baseline-comparison method.",
+          "solution": "The method needs an antecedent involving baseline comparison. The other options lack that method or contradict measurement.\n\nCompleted paragraph: The research team adopted a baseline-comparison method. The method compares each new reading with an earlier baseline. A substantial deviation triggers further investigation."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\n___ These workshops teach residents how to repair ordinary household items. Volunteers supply basic tools and supervise the repairs.\n\nA. A shop started selling new appliances.\nB. A centre ended all volunteer activities.\nC. A community centre started a series of repair workshops.\nD. Residents discarded every broken object.\nE. The centre organised lectures about astronomy.",
+          "answer": "A community centre started a series of repair workshops.",
+          "solution": "These workshops introduces a definite reference that the repair-workshop opening supplies. The remaining options establish unrelated activities.\n\nCompleted paragraph: A community centre started a series of repair workshops. These workshops teach residents how to repair ordinary household items. Volunteers supply basic tools and supervise the repairs."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\n___ The two approaches differ mainly in how they allocate limited funds. One prioritises urgent repairs; the other reserves money for long-term maintenance.",
+          "answer": "The council considered two approaches to maintenance budgeting.",
+          "feedback": "Two approaches and their budget allocations require a specific introductory comparison, not an unrelated pair of people or a single policy.\n\nCompleted paragraph: The council considered two approaches to maintenance budgeting. The two approaches differ mainly in how they allocate limited funds. One prioritises urgent repairs; the other reserves money for long-term maintenance.",
+          "options": [
+            "The council considered two approaches to maintenance budgeting.",
+            "The council approved a single fixed budget with no alternatives.",
+            "Maintenance costs had never been recorded.",
+            "The council abolished maintenance entirely.",
+            "Two residents debated the location of a new park."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-1-2",
+        "title": "Missing middle sentence",
+        "clue": "Bridge the sentence before the gap and the one after it.",
+        "explanation": "An internal gap imposes two-sided constraints. A candidate must follow naturally from the preceding sentence and prepare the next sentence. A locally plausible sentence can fail if the following demonstrative, contrast, result or example has no antecedent. Identify what information is already known and what new element the following sentence needs. The missing sentence often supplies a mechanism, qualification or intermediate result.",
+        "method": "Read both sides of the gap. Summarise what comes in and what must go out; predict the bridge before inspecting options.",
+        "shortcut": "Read the candidate together with the next sentence first if the next sentence contains this result or these findings.",
+        "trap": "Selecting a sentence that fits the left side but leaves the right side unsupported.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe school introduced a feedback form after each lesson. ___ These responses helped teachers identify topics that needed further explanation.\n\nA. The school changed the colour of its entrance.\nB. Teachers stopped reading student work.\nC. The form was destroyed before anyone used it.\nD. The school planned a sports competition.\nE. Students used the form to report which concepts they found difficult.",
+        "answer": "Students used the form to report which concepts they found difficult.",
+        "solution": "Responses needs student submissions, and reporting difficult concepts links feedback to further explanation. The other choices do not supply responses.\n\nCompleted paragraph: The school introduced a feedback form after each lesson. Students used the form to report which concepts they found difficult. These responses helped teachers identify topics that needed further explanation.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe factory installed sensors on its machines. ___ The alerts allowed engineers to intervene before some faults became serious.\n\nA. The machines were painted a new colour.\nB. Engineers stopped monitoring every machine.\nC. The sensors sent alerts when readings exceeded a specified threshold.\nD. The factory did not configure any notification system.\nE. The sensors were removed before testing.",
+          "answer": "The sensors sent alerts when readings exceeded a specified threshold.",
+          "solution": "The bridge connects sensors to alerts, which the next sentence references. The alternatives provide no alerts or explicitly prevent them.\n\nCompleted paragraph: The factory installed sensors on its machines. The sensors sent alerts when readings exceeded a specified threshold. The alerts allowed engineers to intervene before some faults became serious."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe council surveyed cyclists about road safety. ___ It therefore prioritised improvements at poorly lit junctions.\n\nA. Many respondents identified inadequate junction lighting as a major concern.\nB. The survey asked only about bicycle colour.\nC. All respondents said every junction was well lit.\nD. The council had not received any replies.\nE. The survey focused on library opening hours.",
+          "answer": "Many respondents identified inadequate junction lighting as a major concern.",
+          "solution": "The result supplies evidence for the therefore decision; the other options fail to justify junction lighting.\n\nCompleted paragraph: The council surveyed cyclists about road safety. Many respondents identified inadequate junction lighting as a major concern. It therefore prioritised improvements at poorly lit junctions."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe archive digitised a set of historical maps. ___ The searchable descriptions enabled researchers to locate maps by region.",
+          "answer": "Staff added location-based descriptions to each digital file.",
+          "feedback": "Descriptions must be introduced before the searchable descriptions. Location labels explain region-based retrieval.\n\nCompleted paragraph: The archive digitised a set of historical maps. Staff added location-based descriptions to each digital file. The searchable descriptions enabled researchers to locate maps by region.",
+          "options": [
+            "Staff deleted every digital copy.",
+            "The maps were placed in a locked cabinet without indexing.",
+            "Researchers stopped studying geography.",
+            "Staff added location-based descriptions to each digital file.",
+            "The archive converted the maps into unlabelled images only."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-1-3",
+        "title": "Missing concluding sentence",
+        "clue": "Complete the established argument, not a new unrelated topic.",
+        "explanation": "A conclusion should resolve the central question, state a supported implication or synthesise preceding evidence. It need not repeat every detail. It must respect scope, uncertainty and the author's stance. A plausible final sentence that introduces new evidence or makes a much stronger claim than the passage is usually inappropriate. In a process description the closer may report the completed outcome.",
+        "method": "Identify the paragraph's thesis, final development and remaining unresolved issue. Predict the appropriate closing function and select the option that fulfils it without overreach.",
+        "shortcut": "Convert the last visible sentence and the candidate into a consequence test: does the candidate follow from what is actually stated?",
+        "trap": "Choosing an absolute claim such as always or proves when the evidence is conditional or limited.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe company tested shorter meetings for one month. Meeting duration fell, but decision quality was not measured. ___\n\nA. Shorter meetings always produce better decisions.\nB. The trial proved that all meetings should be cancelled.\nC. The trial therefore established a time saving, not whether decisions improved.\nD. Decision quality fell in every department.\nE. Meeting duration did not change.",
+        "answer": "The trial therefore established a time saving, not whether decisions improved.",
+        "solution": "The conclusion preserves the observed time saving and the unmeasured outcome. Other options invent quality results or contradict the observed reduction.\n\nCompleted paragraph: The company tested shorter meetings for one month. Meeting duration fell, but decision quality was not measured. The trial therefore established a time saving, not whether decisions improved.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe museum offered audio descriptions of selected exhibits. Visitors who used them reported that the descriptions clarified visual details. ___\n\nA. The feedback suggests that audio descriptions can improve access to those exhibits.\nB. Every visitor preferred audio descriptions to all other formats.\nC. Visual exhibits should be removed from every museum.\nD. No visitor understood the exhibits.\nE. Audio descriptions are unnecessary in every setting.",
+          "answer": "The feedback suggests that audio descriptions can improve access to those exhibits.",
+          "solution": "The reports support a limited accessibility implication, not universal preference or elimination of exhibits.\n\nCompleted paragraph: The museum offered audio descriptions of selected exhibits. Visitors who used them reported that the descriptions clarified visual details. The feedback suggests that audio descriptions can improve access to those exhibits."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe two delivery routes took similar amounts of time. The first used less fuel, while the second avoided a narrow road. ___\n\nA. The first route is superior in every possible respect.\nB. The second route used no fuel at all.\nC. Neither route reached its destination.\nD. The choice depends on whether fuel saving or road access is the greater priority.\nE. Both routes had identical advantages.",
+          "answer": "The choice depends on whether fuel saving or road access is the greater priority.",
+          "solution": "The evidence presents a trade-off; the conclusion should retain both distinct advantages.\n\nCompleted paragraph: The two delivery routes took similar amounts of time. The first used less fuel, while the second avoided a narrow road. The choice depends on whether fuel saving or road access is the greater priority."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nA school replaced disposable cups with reusable ones. Waste fell, but washing required additional staff time. ___",
+          "answer": "The overall assessment must account for both reduced waste and the extra work.",
+          "feedback": "Both effects matter to assessment. The other conclusions ignore or contradict an explicit finding.\n\nCompleted paragraph: A school replaced disposable cups with reusable ones. Waste fell, but washing required additional staff time. The overall assessment must account for both reduced waste and the extra work.",
+          "options": [
+            "Reusable cups eliminate all environmental impacts.",
+            "The overall assessment must account for both reduced waste and the extra work.",
+            "Disposable cups require more washing than reusable ones.",
+            "Staff time is irrelevant to any school decision.",
+            "The change produced more disposable waste."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-PC-2",
+    "title": "Cohesion and logical continuity",
+    "concepts": [
+      {
+        "id": "VARC-PC-2-1",
+        "title": "Pronoun and lexical reference",
+        "clue": "Supply the antecedent demanded by the surrounding sentences.",
+        "explanation": "Reference questions depend on matching pronouns, definite nouns, demonstratives and paraphrases with a compatible entity or proposition. A sentence can mention the topic and still fail if the next clause refers to a specific object it does not introduce. Consider number, person, semantic role and whether a reference targets an entire preceding claim.",
+        "method": "Mark all referential words around the gap. Identify the missing entity or proposition and test whether each option supplies it in the right grammatical form.",
+        "shortcut": "This finding requires a finding; these measures requires multiple measures; the latter requires two previously identified alternatives.",
+        "trap": "Assuming a shared word is a sufficient link, or choosing an incompatible singular/plural antecedent.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe library changed its lending arrangements. ___ These limits applied only to items in high demand.\n\nA. It introduced shorter loan periods and a cap on simultaneous reservations.\nB. It painted the walls and replaced the carpet.\nC. It removed all limits on every item.\nD. The library hired a new accountant.\nE. The library received a delivery of books.",
+        "answer": "It introduced shorter loan periods and a cap on simultaneous reservations.",
+        "solution": "These limits must refer to actual restrictions, not unrelated changes. Loan periods and reservation caps provide the needed antecedent.\n\nCompleted paragraph: The library changed its lending arrangements. It introduced shorter loan periods and a cap on simultaneous reservations. These limits applied only to items in high demand.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe research team compared two cooling systems. ___ The latter was more expensive to install but required less maintenance.\n\nA. Both systems were identical in design.\nB. The team tested a single system only.\nC. The research group moved to a different office.\nD. One used air circulation, while the other used a closed liquid loop.\nE. The laboratory stopped collecting data.",
+          "answer": "One used air circulation, while the other used a closed liquid loop.",
+          "solution": "The latter refers to the second of two explicitly identified systems. Only the paired comparison introduces the two alternatives clearly.\n\nCompleted paragraph: The research team compared two cooling systems. One used air circulation, while the other used a closed liquid loop. The latter was more expensive to install but required less maintenance."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nA shop received complaints about its delivery service. ___ This delay was traced to an inefficient dispatch process.\n\nA. Customers praised the packaging colour.\nB. Orders frequently arrived several days after their promised date.\nC. Orders arrived earlier than expected every time.\nD. The shop expanded its opening hours.\nE. The shop stopped selling one product line.",
+          "answer": "Orders frequently arrived several days after their promised date.",
+          "solution": "This delay needs a preceding instance of lateness, which late orders supply. Other options provide no delay or contradict it.\n\nCompleted paragraph: A shop received complaints about its delivery service. Orders frequently arrived several days after their promised date. This delay was traced to an inefficient dispatch process."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe council reviewed its public park facilities. ___ Those facilities needed more frequent inspections because of heavy use.",
+          "answer": "The report identified playgrounds and outdoor exercise areas as the most heavily used facilities.",
+          "feedback": "Those facilities refers to the two types identified as heavily used. The following reason reinforces the same reference.\n\nCompleted paragraph: The council reviewed its public park facilities. The report identified playgrounds and outdoor exercise areas as the most heavily used facilities. Those facilities needed more frequent inspections because of heavy use.",
+          "options": [
+            "The council approved an unrelated road project.",
+            "The parks had no facilities of any kind.",
+            "The council found that the playgrounds had never been used.",
+            "The report discussed only the city's financial history.",
+            "The report identified playgrounds and outdoor exercise areas as the most heavily used facilities."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-2-2",
+        "title": "Connectors and rhetorical relationships",
+        "clue": "Identify addition, contrast, cause, result, concession or illustration.",
+        "explanation": "Connectors signal the relation between propositions. A result requires a reason or evidence; an example requires a general proposition or topic to illustrate; however requires a contrasting expectation; moreover adds compatible support. The missing sentence must respect both the connector and the substantive relationship. Do not match a connective word mechanically without checking what it links.",
+        "method": "Underline the connector and label its role. Predict the missing claim in plain language, then test each option for the same relationship.",
+        "shortcut": "Replace however with but and therefore with as a result to expose the required direction.",
+        "trap": "Choosing a sentence that agrees when contrast is required or reversing the direction of cause and consequence.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe new timetable reduced average waiting time. ___ However, some passengers found the revised departure times inconvenient.\n\nA. Every passenger found the timetable inconvenient.\nB. The timetable had no effect on any passenger.\nC. The service was cancelled before the timetable began.\nD. It also made transfers between two major routes more reliable.\nE. Passengers had never used public transport.",
+        "answer": "It also made transfers between two major routes more reliable.",
+        "solution": "Also adds a benefit; however introduces the inconvenience as a contrast to the benefits. The alternatives contradict or undermine the setup.\n\nCompleted paragraph: The new timetable reduced average waiting time. It also made transfers between two major routes more reliable. However, some passengers found the revised departure times inconvenient.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nSeveral books were damaged when a pipe leaked in the archive. ___ Consequently, staff prioritised drying and preservation rather than immediate reshelving.\n\nA. The damaged books were already fully dry and undamaged.\nB. The affected pages were still damp and vulnerable to further deterioration.\nC. The archive moved to a new building years earlier.\nD. The pipe had never leaked.\nE. Every affected book had been safely reshelved before the leak.",
+          "answer": "The affected pages were still damp and vulnerable to further deterioration.",
+          "solution": "The damp pages explain why preservation took priority. The other sentences lack a reason or contradict the condition.\n\nCompleted paragraph: Several books were damaged when a pipe leaked in the archive. The affected pages were still damp and vulnerable to further deterioration. Consequently, staff prioritised drying and preservation rather than immediate reshelving."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nSome design features improve usability without requiring expensive technology. ___ For example, clear labels can help visitors locate a building's facilities.\n\nA. Usability depends entirely on costly hardware.\nB. Signs are irrelevant to navigation.\nC. Every visitor already knows every building.\nD. Building design cannot affect any visitor's experience.\nE. Simple changes to signs and layouts can often reduce confusion.",
+          "answer": "Simple changes to signs and layouts can often reduce confusion.",
+          "solution": "The specific example illustrates the general claim about simple signs and layouts. The other options conflict with that example.\n\nCompleted paragraph: Some design features improve usability without requiring expensive technology. Simple changes to signs and layouts can often reduce confusion. For example, clear labels can help visitors locate a building's facilities."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe survey showed a preference for online registration. ___ Nevertheless, the council retained an in-person option.",
+          "answer": "A smaller group of respondents said they could not reliably access the internet.",
+          "feedback": "The smaller group's access problem explains the retention despite the overall online preference. The alternatives fail to supply that reason.\n\nCompleted paragraph: The survey showed a preference for online registration. A smaller group of respondents said they could not reliably access the internet. Nevertheless, the council retained an in-person option.",
+          "options": [
+            "Every respondent had reliable internet and rejected in-person registration.",
+            "No one expressed any preference for online registration.",
+            "A smaller group of respondents said they could not reliably access the internet.",
+            "The survey asked only about road maintenance.",
+            "The council ended all registration services."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-2-3",
+        "title": "Cause-effect and process bridges",
+        "clue": "Supply the missing mechanism or prerequisite step.",
+        "explanation": "A causal bridge explains how the earlier event can lead to the later result. A process bridge supplies a necessary intermediate action. A sequence of events alone does not establish causation; rely on the paragraph's stated mechanism. Test the temporal and causal order, particularly when the text includes after, consequently or in response.",
+        "method": "Identify the starting condition and endpoint. Ask which intermediate event connects them without reversing the causal direction or inventing a conflicting claim.",
+        "shortcut": "Draw a simple chain: cause → mechanism → result → response.",
+        "trap": "Choosing an unrelated fact that occurs at the same time or a cause that actually follows the result.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe company reduced the size of its image files. ___ As a result, pages loaded more quickly on slow connections.\n\nA. The images became larger than before.\nB. The smaller files required less data to be transferred.\nC. The pages were removed from the website.\nD. Every user's connection became faster independently.\nE. The company stopped measuring loading time.",
+        "answer": "The smaller files required less data to be transferred.",
+        "solution": "Smaller transfers explain faster loading on slow connections. The other choices change the mechanism or contradict the earlier action.\n\nCompleted paragraph: The company reduced the size of its image files. The smaller files required less data to be transferred. As a result, pages loaded more quickly on slow connections.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nHeavy rainfall damaged a section of the railway track. ___ Passengers therefore had to use a replacement bus service.\n\nA. The damaged section was declared safe without inspection.\nB. Railway service continued unchanged throughout the section.\nC. The bus company permanently stopped running buses.\nD. Passengers had already arrived before the rainfall began.\nE. Trains on the affected section were temporarily suspended for repairs.",
+          "answer": "Trains on the affected section were temporarily suspended for repairs.",
+          "solution": "Suspension connects track damage to the need for buses. The other choices do not explain replacement transport.\n\nCompleted paragraph: Heavy rainfall damaged a section of the railway track. Trains on the affected section were temporarily suspended for repairs. Passengers therefore had to use a replacement bus service."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe archive received a box of unlabelled documents. ___ The digital records were then uploaded to its catalogue.\n\nA. Staff uploaded the documents before scanning them.\nB. The box was returned unopened.\nC. Staff identified, labelled and scanned the documents.\nD. The archive stopped creating digital records.\nE. The documents were destroyed without examination.",
+          "answer": "Staff identified, labelled and scanned the documents.",
+          "solution": "Scanning creates digital records and labelling makes them identifiable; uploading follows those prerequisites.\n\nCompleted paragraph: The archive received a box of unlabelled documents. Staff identified, labelled and scanned the documents. The digital records were then uploaded to its catalogue."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe new insulation reduced heat loss from the building. ___ The resulting reduction in fuel consumption lowered operating costs.",
+          "answer": "The heating system needed to run for fewer hours to maintain the same temperature.",
+          "feedback": "Reduced heating hours at the same temperature connect lower heat loss to lower fuel consumption. Fuel prices are not the stated mechanism.\n\nCompleted paragraph: The new insulation reduced heat loss from the building. The heating system needed to run for fewer hours to maintain the same temperature. The resulting reduction in fuel consumption lowered operating costs.",
+          "options": [
+            "The heating system needed to run for fewer hours to maintain the same temperature.",
+            "The heating system consumed more fuel for every hour saved.",
+            "The building stopped using all forms of heating before the installation.",
+            "Fuel prices rose sharply during the year.",
+            "The insulation increased heat loss instead."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-PC-3",
+    "title": "Argument development and contextual fit",
+    "concepts": [
+      {
+        "id": "VARC-PC-3-1",
+        "title": "General claim and supporting example",
+        "clue": "Match an illustration to the precise claim being developed.",
+        "explanation": "A missing example must demonstrate the stated general idea, not merely involve the same topic. Conversely, a missing general claim must be supported by the examples that follow. Identify the feature being illustrated and reject examples that demonstrate a different mechanism, opposite effect or unsupported generalisation. Good examples fit both topic and argumentative function.",
+        "method": "Paraphrase the broad claim, isolate its defining feature, and check which candidate instantiates that feature.",
+        "shortcut": "Ask what this example proves about the paragraph's claim, not just what it is about.",
+        "trap": "Picking a relevant-sounding example that supports a different point.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nSmall changes can make public information easier to understand. ___ This illustrates how visual organisation can improve comprehension without adding more information.\n\nA. A hospital hired additional surgeons.\nB. A hospital published a longer report containing entirely new medical facts.\nC. A hospital removed all instructions.\nD. A hospital increased the price of its services.\nE. A hospital reorganised the same instructions into clearly labelled steps.",
+        "answer": "A hospital reorganised the same instructions into clearly labelled steps.",
+        "solution": "Labelled steps reorganise existing content, illustrating visual organisation rather than extra information. Other choices address different issues.\n\nCompleted paragraph: Small changes can make public information easier to understand. A hospital reorganised the same instructions into clearly labelled steps. This illustrates how visual organisation can improve comprehension without adding more information.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nOne way to reduce waste is to reuse materials already available. ___ In this case, the discarded material became an input for another product.\n\nA. A workshop bought entirely new wood for every shelf.\nB. A workshop burned all usable offcuts.\nC. A workshop used wood offcuts to make small shelves.\nD. A workshop stopped making shelves.\nE. A workshop hired more sales staff.",
+          "answer": "A workshop used wood offcuts to make small shelves.",
+          "solution": "Offcuts reused as shelf material exemplify the principle. The other alternatives do not turn waste into a production input.\n\nCompleted paragraph: One way to reduce waste is to reuse materials already available. A workshop used wood offcuts to make small shelves. In this case, the discarded material became an input for another product."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nMeasures of efficiency can conceal differences in quality. ___ The faster service therefore was not necessarily the better service.\n\nA. Two clinics had different consultation lengths, and patients at the faster clinic reported feeling rushed.\nB. Both clinics offered identical service quality at identical speeds.\nC. The two clinics did not treat any patients.\nD. A clinic improved its garden while keeping its service unchanged.\nE. The faster clinic was conclusively superior on every quality measure.",
+          "answer": "Two clinics had different consultation lengths, and patients at the faster clinic reported feeling rushed.",
+          "solution": "The consultation example demonstrates that speed can come at a quality cost; the last sentence draws that distinction.\n\nCompleted paragraph: Measures of efficiency can conceal differences in quality. Two clinics had different consultation lengths, and patients at the faster clinic reported feeling rushed. The faster service therefore was not necessarily the better service."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nLocal conditions can determine whether a solution is practical. ___ The same technology therefore produced different results in the two locations.",
+          "answer": "Solar-powered pumps worked reliably in a sunny region but operated less consistently in a heavily shaded valley.",
+          "feedback": "Different sunlight conditions explain different results for the same technology, directly illustrating context dependence.\n\nCompleted paragraph: Local conditions can determine whether a solution is practical. Solar-powered pumps worked reliably in a sunny region but operated less consistently in a heavily shaded valley. The same technology therefore produced different results in the two locations.",
+          "options": [
+            "Both locations received identical sunlight and achieved identical results.",
+            "One location had no pump and was never evaluated.",
+            "A company changed the colour of its pump catalogue.",
+            "Solar-powered pumps worked reliably in a sunny region but operated less consistently in a heavily shaded valley.",
+            "A pump was destroyed before any local test."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-3-2",
+        "title": "Contrast, concession and rebuttal",
+        "clue": "Distinguish a limitation from the position the author ultimately supports.",
+        "explanation": "Argumentative paragraphs often present a claim, qualify it, acknowledge an objection and respond. A concession can accept a genuine disadvantage without abandoning the central position. A rebuttal addresses the exact objection; it is not a disconnected new benefit. Identify the author's overall direction and the role of the missing sentence relative to nearby contrast markers.",
+        "method": "Mark claim, objection, concession and reply. Predict which argumentative role is absent and ensure the candidate addresses the actual preceding point.",
+        "shortcut": "Despite that objection usually signals a response rather than a repetition of the objection.",
+        "trap": "Treating a concession as a complete reversal of the author's stance or answering a different objection.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe proposal would lower long-term energy costs. ___ The projected savings nevertheless exceeded this initial expense over the expected lifetime of the equipment.\n\nA. It required no initial expense whatsoever.\nB. It could never reduce energy costs.\nC. Its main disadvantage was a substantial upfront investment.\nD. The equipment was not expected to operate at all.\nE. The proposal involved only changing the company's logo.",
+        "answer": "Its main disadvantage was a substantial upfront investment.",
+        "solution": "The upfront investment supplies the initial expense acknowledged by nevertheless. The final claim responds to that drawback.\n\nCompleted paragraph: The proposal would lower long-term energy costs. Its main disadvantage was a substantial upfront investment. The projected savings nevertheless exceeded this initial expense over the expected lifetime of the equipment.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nCritics argued that online forms could exclude residents with limited digital skills. ___ This arrangement addressed the criticism while retaining the convenience of online registration.\n\nA. The council kept online forms but offered staffed assistance at public centres.\nB. The council removed all alternatives and made online registration compulsory.\nC. The council raised parking fees.\nD. Critics were prohibited from expressing their concerns.\nE. The council abolished all registration processes.",
+          "answer": "The council kept online forms but offered staffed assistance at public centres.",
+          "solution": "Staffed help addresses the access objection while preserving online convenience. Other options fail to address or contradict the compromise.\n\nCompleted paragraph: Critics argued that online forms could exclude residents with limited digital skills. The council kept online forms but offered staffed assistance at public centres. This arrangement addressed the criticism while retaining the convenience of online registration."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe trial showed that the revised packaging was lighter. ___ Despite this limitation, the team believed the design could be useful for products that were less fragile.\n\nA. It provided superior protection in every measured condition.\nB. The trial was never completed.\nC. The packaging became heavier than the original.\nD. It offered less protection against heavy impacts.\nE. The team had no information about its performance.",
+          "answer": "It offered less protection against heavy impacts.",
+          "solution": "Reduced impact protection is the limitation that justifies restricting use to less fragile products.\n\nCompleted paragraph: The trial showed that the revised packaging was lighter. It offered less protection against heavy impacts. Despite this limitation, the team believed the design could be useful for products that were less fragile."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nSome employees opposed the new schedule because they feared losing flexibility. ___ The revised proposal thus preserved flexibility while establishing a common period for coordination.",
+          "answer": "The management proposed a short core-hours window with flexible start and finish times outside it.",
+          "feedback": "The compromise addresses both flexibility and coordination, matching the concluding assessment.\n\nCompleted paragraph: Some employees opposed the new schedule because they feared losing flexibility. The management proposed a short core-hours window with flexible start and finish times outside it. The revised proposal thus preserved flexibility while establishing a common period for coordination.",
+          "options": [
+            "Management imposed a rigid schedule with no flexibility.",
+            "The management proposed a short core-hours window with flexible start and finish times outside it.",
+            "Management withdrew the schedule without proposing anything else.",
+            "Employees were asked to choose a new office colour.",
+            "Management removed all opportunities for coordination."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-3-3",
+        "title": "Tone, stance and register matching",
+        "clue": "Preserve the author's degree of certainty and manner of expression.",
+        "explanation": "A sentence can fit the topic and still disrupt the author's voice. Distinguish cautious analysis, neutral description, criticism and advocacy; preserve modality and scope. Academic passages often qualify conclusions with suggests, may or under these conditions. Tone is not a substitute for logic: first verify evidence and rhetorical role, then check stance and register. Avoid adding emotional or absolute language unsupported by the passage.",
+        "method": "Identify the author's stance and evidence strength. Compare options for certainty, sentiment and style; select the one that matches the argument without exaggeration.",
+        "shortcut": "A small preliminary study supports tentative wording, not proves beyond all doubt.",
+        "trap": "Picking the most enthusiastic or dramatic sentence because it seems persuasive.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe initial sample was small, and the study did not control for all relevant variables. ___ Further research is needed to establish whether the observed relationship persists.\n\nA. The results should therefore be interpreted with caution.\nB. The study proves the claim beyond all possible doubt.\nC. The researchers have solved every problem forever.\nD. Anyone who questions the study is foolish.\nE. The findings are obviously worthless and deserve ridicule.",
+        "answer": "The results should therefore be interpreted with caution.",
+        "solution": "Cautious interpretation follows limited evidence and matches the need for research. The other options overstate certainty or introduce unsupported hostility.\n\nCompleted paragraph: The initial sample was small, and the study did not control for all relevant variables. The results should therefore be interpreted with caution. Further research is needed to establish whether the observed relationship persists.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe new system reduced processing time in the pilot programme. The authors noted that it had not yet been tested at larger scale. ___\n\nA. It will definitely revolutionise every organisation.\nB. All competing systems are completely useless.\nC. The authors were furious about every possible outcome.\nD. Its performance under wider deployment remains uncertain.\nE. It has already worked perfectly at nationwide scale.",
+          "answer": "Its performance under wider deployment remains uncertain.",
+          "solution": "Uncertainty about scaling matches the neutral, qualified evidence. The other options add unsupported certainty or emotion.\n\nCompleted paragraph: The new system reduced processing time in the pilot programme. The authors noted that it had not yet been tested at larger scale. Its performance under wider deployment remains uncertain."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe writer describes the park's renovation as useful but incomplete. ___ Additional seating would further improve access for older visitors.\n\nA. The renovation was an absolute disaster without any benefit.\nB. Although the new paths improved mobility, resting places remained limited.\nC. The park is now perfect in every possible way.\nD. Older visitors should never enter public parks.\nE. The writer refuses to discuss any further improvement.",
+          "answer": "Although the new paths improved mobility, resting places remained limited.",
+          "solution": "The balanced assessment retains both improvement and limitation and introduces the need for seating.\n\nCompleted paragraph: The writer describes the park's renovation as useful but incomplete. Although the new paths improved mobility, resting places remained limited. Additional seating would further improve access for older visitors."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe committee's report records an increase in participation following the change. It does not establish whether the change itself caused the increase. ___",
+          "answer": "The association alone is insufficient to establish causation.",
+          "feedback": "The neutral distinction between association and causation follows the evidence. Other choices claim causation or judgments not supported.\n\nCompleted paragraph: The committee's report records an increase in participation following the change. It does not establish whether the change itself caused the increase. The association alone is insufficient to establish causation.",
+          "options": [
+            "The policy unquestionably caused every additional participant to join.",
+            "The increase proves every earlier policy was a failure.",
+            "There is no possible reason to study participation.",
+            "The committee's opponents are clearly dishonest.",
+            "The association alone is insufficient to establish causation."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-PC-4",
+    "title": "Advanced elimination and exam strategy",
+    "concepts": [
+      {
+        "id": "VARC-PC-4-1",
+        "title": "Predict before comparing options",
+        "clue": "Generate a short semantic prediction before reading the choices.",
+        "explanation": "A prediction is a provisional description of the missing sentence's function and meaning, not necessarily its exact wording. This reduces anchoring on attractive distractors. Read both surrounding sentences and the global topic, decide whether the gap needs an introduction, mechanism, contrast, example or conclusion, and note any essential reference. Compare candidates only after forming this prediction; revise it if the text demands.",
+        "method": "Read the paragraph once without choices. Write a short prediction, then eliminate options that do not perform the predicted role. Reread the complete paragraph.",
+        "shortcut": "Predict the function in three words, such as introduce two measures or explain the reduction.",
+        "trap": "Forcing an initial prediction even when the full paragraph reveals a better-supported interpretation.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe museum noticed that visitors struggled to find smaller exhibits. ___ The new signs reduced the number of requests for directions.\n\nA. It increased ticket prices for all exhibits.\nB. It removed signs from every corridor.\nC. Visitors were unable to enter the museum.\nD. It installed directional signs at the main intersections inside the building.\nE. The museum changed the artwork in its entrance hall.",
+        "answer": "It installed directional signs at the main intersections inside the building.",
+        "solution": "Prediction: introduce directional signs. The candidate supplies both the response to navigation difficulties and the referent of the new signs.\n\nCompleted paragraph: The museum noticed that visitors struggled to find smaller exhibits. It installed directional signs at the main intersections inside the building. The new signs reduced the number of requests for directions.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe two trials produced similar average scores. ___ This difference in consistency was important to the final evaluation.\n\nA. The scores in both trials had identical distributions.\nB. However, scores in the second trial varied much more widely.\nC. Only one trial had taken place.\nD. The average scores were dramatically different.\nE. The scores were never recorded.",
+          "answer": "However, scores in the second trial varied much more widely.",
+          "solution": "Prediction: introduce a difference in variability. The candidate explains consistency despite similar averages; the others contradict or fail to explain it.\n\nCompleted paragraph: The two trials produced similar average scores. However, scores in the second trial varied much more widely. This difference in consistency was important to the final evaluation."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe company found that its packaging generated excessive waste. ___ The reusable design was then tested with a small group of customers.\n\nA. The company developed a more wasteful disposable wrapper.\nB. The company stopped designing containers entirely.\nC. The customers had never purchased any packaged products.\nD. The company removed all packaging without creating a replacement.\nE. Its designers developed a container that customers could return and reuse.",
+          "answer": "Its designers developed a container that customers could return and reuse.",
+          "solution": "Prediction: introduce a reusable design. A returnable container fulfils this role and motivates the trial.\n\nCompleted paragraph: The company found that its packaging generated excessive waste. Its designers developed a container that customers could return and reuse. The reusable design was then tested with a small group of customers."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe researchers wanted to understand why the first survey had attracted few responses. ___ The shorter version received more completed questionnaires in the next round.",
+          "answer": "They identified excessive length as a likely obstacle and reduced the number of questions.",
+          "feedback": "Prediction: diagnose and shorten the questionnaire. The sentence explains both the shorter version and the subsequent comparison.\n\nCompleted paragraph: The researchers wanted to understand why the first survey had attracted few responses. They identified excessive length as a likely obstacle and reduced the number of questions. The shorter version received more completed questionnaires in the next round.",
+          "options": [
+            "They doubled the number of questions without changing anything else.",
+            "They concluded that length could never influence responses.",
+            "They identified excessive length as a likely obstacle and reduced the number of questions.",
+            "They cancelled the next round of the survey.",
+            "They changed the colour of their office walls."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-4-2",
+        "title": "Scope, extreme and irrelevant distractors",
+        "clue": "Reject choices that distort the passage's evidence or introduce a different issue.",
+        "explanation": "A distractor may repeat important words while altering scope, certainty, time or polarity. Others add new claims, reverse a causal relationship, or answer a related but different question. Distinguish what the text establishes from what is merely possible. A strong answer fits the exact gap and preserves qualifications, rather than offering an attractive general statement about the subject.",
+        "method": "Mark the boundaries of the passage: who, what, when, how much and under what conditions. Compare each candidate for scope shifts, contradictions and irrelevant additions.",
+        "shortcut": "Challenge universal words such as all, never and guaranteed when the passage concerns a limited case; reject them only when unsupported.",
+        "trap": "Selecting a broad true-sounding statement that does not complete the argument.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nA pilot project reduced electricity use in three buildings. ___ The findings could not yet establish the effect in other building types.\n\nA. All buildings everywhere will achieve the same savings.\nB. The measured savings were limited to the buildings included in the trial.\nC. The pilot project measured every building in the country.\nD. The trial showed that electricity use increased in all three buildings.\nE. Building architecture has existed for centuries.",
+        "answer": "The measured savings were limited to the buildings included in the trial.",
+        "solution": "The correct sentence restricts the result to the sampled buildings, preparing the stated generalisation limit. The distractors exaggerate, contradict or digress.\n\nCompleted paragraph: A pilot project reduced electricity use in three buildings. The measured savings were limited to the buildings included in the trial. The findings could not yet establish the effect in other building types.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nSome customers preferred the online ordering system because it saved time. ___ The company therefore maintained both online and telephone ordering.\n\nA. Every customer preferred the online system without exception.\nB. The company stopped accepting telephone orders permanently.\nC. Online ordering is a form of digital technology.\nD. The company concluded that no customer needed to place orders.\nE. Other customers still relied on telephone orders because they lacked reliable internet access.",
+          "answer": "Other customers still relied on telephone orders because they lacked reliable internet access.",
+          "solution": "The second group's reliance explains retaining both channels. Other choices overgeneralise, contradict or provide irrelevant definitions.\n\nCompleted paragraph: Some customers preferred the online ordering system because it saved time. Other customers still relied on telephone orders because they lacked reliable internet access. The company therefore maintained both online and telephone ordering."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe trial found that an extra practice session improved performance on one type of test. ___ The researchers recommended further study before applying the method to other tasks.\n\nA. The method certainly improves every skill in every learner.\nB. No participant improved on the tested task.\nC. The study did not examine whether the improvement transferred to different tasks.\nD. The study examined every possible learning activity.\nE. Practice sessions often require a classroom.",
+          "answer": "The study did not examine whether the improvement transferred to different tasks.",
+          "solution": "The untested transfer explains further study. The alternatives generalise, contradict or mention an unrelated fact.\n\nCompleted paragraph: The trial found that an extra practice session improved performance on one type of test. The study did not examine whether the improvement transferred to different tasks. The researchers recommended further study before applying the method to other tasks."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe factory reduced material waste after introducing new cutting patterns. ___ The financial impact of the change was therefore still uncertain.",
+          "answer": "The cost of redesigning the patterns had not yet been calculated.",
+          "feedback": "Missing cost information explains financial uncertainty. The other options distort evidence or fail to connect waste with cost.\n\nCompleted paragraph: The factory reduced material waste after introducing new cutting patterns. The cost of redesigning the patterns had not yet been calculated. The financial impact of the change was therefore still uncertain.",
+          "options": [
+            "The cost of redesigning the patterns had not yet been calculated.",
+            "The redesign was guaranteed to save money regardless of cost.",
+            "The factory had already calculated every financial effect precisely.",
+            "Material waste increased after the change.",
+            "Cutting patterns can have different shapes."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-4-3",
+        "title": "Competing plausible options and full-paragraph audit",
+        "clue": "Prefer the sentence that satisfies all constraints, not the first that sounds reasonable.",
+        "explanation": "Harder completion questions include several locally relevant sentences. Compare the two strongest candidates by explicitly checking backward link, forward link, central claim, tone and whether the new information is necessary. An option may be grammatical and topical yet fail because it introduces a competing explanation or leaves a definite reference unresolved. A full paragraph audit is especially valuable when the choices are semantically close.",
+        "method": "Rank the remaining candidates by their two-sided fit. Read each with the adjoining sentences; identify the exact unresolved reference, logical mismatch or scope shift. Choose the one with the strongest complete fit.",
+        "shortcut": "When two candidates seem plausible, test the next sentence's specific noun, not merely the general topic.",
+        "trap": "Accepting the first coherent-looking sentence without comparing a closer competitor.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nThe team reviewed complaints about a mobile application. Several users reported difficulty finding the payment screen. ___ The revised navigation reduced the number of steps needed to reach it.\n\nA. The team changed the colour of the payment screen without moving it.\nB. The team added more payment methods to the existing screen.\nC. The team improved the loading speed of the home page.\nD. The team published a guide describing its existing menu.\nE. The team reorganised the menu to make the payment screen directly accessible.",
+        "answer": "The team reorganised the menu to make the payment screen directly accessible.",
+        "solution": "All options relate to usability or payments, but only reorganising the menu explains the revised navigation and reduced number of steps to reach the screen.\n\nCompleted paragraph: The team reviewed complaints about a mobile application. Several users reported difficulty finding the payment screen. The team reorganised the menu to make the payment screen directly accessible. The revised navigation reduced the number of steps needed to reach it.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe council wanted to improve access to a busy park without reducing green space. ___ The marked route made it easier for wheelchair users to reach the main entrance.\n\nA. It planted additional trees beside the park boundary.\nB. It increased the number of benches near the entrance.\nC. It improved the existing path and marked an accessible route along it.\nD. It distributed a brochure describing the park's history.\nE. It installed new lighting in the park's central garden.",
+          "answer": "It improved the existing path and marked an accessible route along it.",
+          "solution": "All are plausible park improvements, but the following marked route requires an actual accessible path intervention. The other changes do not establish the route.\n\nCompleted paragraph: The council wanted to improve access to a busy park without reducing green space. It improved the existing path and marked an accessible route along it. The marked route made it easier for wheelchair users to reach the main entrance."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nA manufacturer wanted to reduce the risk of defects reaching customers. ___ This earlier inspection enabled workers to correct problems before final assembly.\n\nA. It introduced a component check at the beginning of the assembly line.\nB. It expanded the final inspection after assembly was complete.\nC. It offered additional product warranties to customers.\nD. It improved the packaging process after inspection.\nE. It updated the complaint form for defective products.",
+          "answer": "It introduced a component check at the beginning of the assembly line.",
+          "solution": "The component check is earlier than final assembly and permits correction before it. Final inspection and post-sale measures address defects later.\n\nCompleted paragraph: A manufacturer wanted to reduce the risk of defects reaching customers. It introduced a component check at the beginning of the assembly line. This earlier inspection enabled workers to correct problems before final assembly."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe study compared a new teaching technique with the established method. Both groups improved by a similar average amount. ___ This difference in variability led the researchers to examine individual outcomes more closely.",
+          "answer": "However, improvements in the new-method group were spread over a much wider range.",
+          "feedback": "Only a wider range establishes a variability difference despite comparable averages. The other topical details do not supply the specific difference.\n\nCompleted paragraph: The study compared a new teaching technique with the established method. Both groups improved by a similar average amount. However, improvements in the new-method group were spread over a much wider range. This difference in variability led the researchers to examine individual outcomes more closely.",
+          "options": [
+            "The groups received the same number of lessons.",
+            "The researchers recorded the average improvement in each group.",
+            "The new technique was taught using updated classroom materials.",
+            "However, improvements in the new-method group were spread over a much wider range.",
+            "The researchers recruited students from the same school."
+          ]
+        }
+      },
+      {
+        "id": "VARC-PC-4-4",
+        "title": "Timed gap diagnosis and error review",
+        "clue": "Diagnose gap position and record the reason an attractive distractor failed.",
+        "explanation": "Timed para completion requires a short, repeatable process: locate the gap, identify its role, predict the required content, eliminate mismatched options, and reread the completed paragraph. Review errors by classifying them as missing antecedent, wrong connector, scope distortion, tone mismatch, left-only fit or global-purpose mismatch. The training target is a guide, not an official exam time limit.",
+        "method": "In the first pass, mark the gap role and adjacent references. In the second, compare the final two options and reread. After submission, explain the decisive distinction.",
+        "shortcut": "Spend time on the weakest link rather than rereading every sentence equally.",
+        "trap": "Memorising answer letters or counting a guessed correct answer as evidence of mastery.",
+        "seconds": 50,
+        "example": "Choose the sentence that best completes the paragraph.\nA research centre introduced a new online archive. ___ These tags made it possible to locate documents by subject and date.\n\nA. The centre replaced its office furniture.\nB. The archive was accessible only to staff.\nC. Each uploaded document was assigned subject and date tags.\nD. The documents were printed in a larger font.\nE. The centre reduced its research budget.",
+        "answer": "Each uploaded document was assigned subject and date tags.",
+        "solution": "Decisive clue: missing antecedent of these tags. Assigning tags is necessary; other archive-related facts cannot establish the reference.\n\nCompleted paragraph: A research centre introduced a new online archive. Each uploaded document was assigned subject and date tags. These tags made it possible to locate documents by subject and date.",
+        "variant": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe town increased the frequency of its bus service. ___ Nevertheless, some commuters continued to drive because the new buses did not serve their neighbourhoods.\n\nA. Waiting times fell on the routes that received additional buses.\nB. All bus routes were cancelled immediately.\nC. Every neighbourhood received perfectly convenient bus service.\nD. No commuter ever used the bus service.\nE. The town changed the colour of road signs.",
+          "answer": "Waiting times fell on the routes that received additional buses.",
+          "solution": "Decisive clue: nevertheless contrasts a benefit with a remaining limitation. Lower waiting times establish the benefit without overstating coverage.\n\nCompleted paragraph: The town increased the frequency of its bus service. Waiting times fell on the routes that received additional buses. Nevertheless, some commuters continued to drive because the new buses did not serve their neighbourhoods."
+        },
+        "advanced": {
+          "question": "Choose the sentence that best completes the paragraph.\nThe company recorded fewer errors after changing its data-entry process. ___ It therefore planned a controlled comparison before making a strong causal claim.\n\nA. The process change conclusively caused every reduction in errors.\nB. The company had already conducted a perfect controlled experiment.\nC. Error counts had not decreased at all.\nD. Other changes had occurred at the same time and might also have influenced the results.\nE. The data-entry team used a new office printer.",
+          "answer": "Other changes had occurred at the same time and might also have influenced the results.",
+          "solution": "Decisive clue: simultaneous changes create competing explanations, motivating a controlled comparison. The other choices remove or fail to explain the uncertainty.\n\nCompleted paragraph: The company recorded fewer errors after changing its data-entry process. Other changes had occurred at the same time and might also have influenced the results. It therefore planned a controlled comparison before making a strong causal claim."
+        },
+        "check": {
+          "question": "Choose the sentence that best completes the paragraph.\nA teacher asked students to explain why an answer was wrong, not just provide the correct choice. ___ These explanations helped the teacher identify recurring misunderstandings.",
+          "answer": "Students wrote a short justification for rejecting each incorrect choice.",
+          "feedback": "Decisive clue: these explanations requires actual reasoning from students. Justifications supply it and support diagnosis.\n\nCompleted paragraph: A teacher asked students to explain why an answer was wrong, not just provide the correct choice. Students wrote a short justification for rejecting each incorrect choice. These explanations helped the teacher identify recurring misunderstandings.",
+          "options": [
+            "Students memorised answer letters without explanation.",
+            "Students wrote a short justification for rejecting each incorrect choice.",
+            "The teacher stopped collecting student responses.",
+            "Students submitted unrelated drawings.",
+            "The teacher provided only a final numerical score."
+          ]
+        }
+      }
+    ]
+  }
+]

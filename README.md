@@ -39,8 +39,5 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 ## Expanded LR practice
 790 new five-option training questions across all 30 LR chapters, plus the original 30 Number Series MCQs. 46 four-question shared-stimulus sets (184 questions included in the 790), covering linear/circular seating, floor and attribute puzzles, Venn surveys, message coding and league tables. Chapter/type/level filters, complete-set selection, scratchpad, timer, review, revision and diagrams. Generated variants are not official PYQs; difficulty labels are internal training labels. Six verbal-logic chapters start with five new authored MCQs each, and many concepts still need dedicated fresh drills. Automated verification is not independent human review.
 
-## Quantitative Aptitude — Arithmetic parts 1–6
-82 original concepts, 246 worked examples, 82 recall checks and 164 timed five-option MCQs. Part 06 adds 19 simple/compound interest concepts, including compounding frequency, reverse calculations, SI–CI differences, growth, depreciation and instalments. Remaining arithmetic parts and other Quant chapters are outlines. Editorial and native verification pending.
-
-### Arithmetic Part 07 — Mixture and Alligation
-18 new original concepts, 54 worked examples, 18 recall checks and 36 timed five-option MCQs, covering weighted mixtures, reverse alligation, dilution, evaporation, replacement and profit applications. Cumulative: 100 concepts, 300 worked examples, 100 recalls, 200 timed MCQs. Remaining parts and editorial verification pending.
+## Quantitative Aptitude — Arithmetic parts 1–7
+100 original concepts, 300 worked examples, 100 recall checks and 200 timed five-option MCQs. Covers Speed Maths, Percentages, Ratios, Averages, Profit/Loss, Interest and Mixture/Alligation. Part 07 adds 18 concepts including dilution, evaporation, replacement and multi-ingredient problems. Remaining arithmetic parts and other Quant chapters are outlines. Editorial and native verification pending.
