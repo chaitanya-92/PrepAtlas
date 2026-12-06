@@ -1,0 +1,340 @@
+[
+  {
+    "id": "QA02-24",
+    "title": "Index laws and fractional powers",
+    "concepts": [
+      {
+        "id": "QA02-24-1",
+        "title": "Laws of indices",
+        "clue": "Laws of indices",
+        "explanation": "For positive a, aᵘaᵛ=aᵘ⁺ᵛ; aᵘ/aᵛ=aᵘ⁻ᵛ; (aᵘ)ᵛ=aᵘᵛ.",
+        "method": "Rewrite with common base, multiply nested exponents, add or subtract.",
+        "shortcut": "Leave large powers unexpanded.",
+        "trap": "Do not add exponents across addition.",
+        "seconds": 25,
+        "example": "If (2^2)^2 × 2^1 / 2^1 = 2^k, find k.",
+        "answer": "4",
+        "solution": "k=2×2+1−1=4.",
+        "variant": {
+          "question": "If (3^3)^3 × 3^2 / 3^2 = 3^k, find k.",
+          "answer": "9",
+          "solution": "k=3×3+2−2=9."
+        },
+        "advanced": {
+          "question": "If (4^4)^4 × 4^3 / 4^3 = 4^k, find k.",
+          "answer": "16",
+          "solution": "k=4×4+3−3=16."
+        },
+        "check": {
+          "question": "If (5^5)^2 × 5^4 / 5^1 = 5^k, find k.",
+          "answer": "13",
+          "feedback": "k=5×2+4−1=13."
+        }
+      },
+      {
+        "id": "QA02-24-2",
+        "title": "Zero and negative indices",
+        "clue": "Zero and negative indices",
+        "explanation": "For a≠0, a⁰=1 and a⁻ⁿ=1/aⁿ. Negative index means reciprocal.",
+        "method": "Invert a fraction for a negative exponent; simplify.",
+        "shortcut": "Reduce the fraction before powering.",
+        "trap": "0 to a negative power is undefined; 0⁰ is excluded.",
+        "seconds": 30,
+        "example": "Evaluate (2/3)^(−2) as a reduced fraction or integer.",
+        "answer": "9/4",
+        "solution": "Invert: (3/2)^2=9/4=9/4.",
+        "variant": {
+          "question": "Evaluate (3/4)^(−3) as a reduced fraction or integer.",
+          "answer": "64/27",
+          "solution": "Invert: (4/3)^3=64/27=64/27."
+        },
+        "advanced": {
+          "question": "Evaluate (4/5)^(−4) as a reduced fraction or integer.",
+          "answer": "625/256",
+          "solution": "Invert: (5/4)^4=625/256=625/256."
+        },
+        "check": {
+          "question": "Evaluate (5/6)^(−2) as a reduced fraction or integer.",
+          "answer": "36/25",
+          "feedback": "Invert: (6/5)^2=36/25=36/25."
+        }
+      },
+      {
+        "id": "QA02-24-3",
+        "title": "Fractional indices and principal roots",
+        "clue": "Fractional indices and principal roots",
+        "explanation": "For a>0, a^(m/n)=(ⁿ√a)ᵐ. Negative fractional exponents give reciprocals. Even principal roots are nonnegative.",
+        "method": "Extract the exact root, then raise to numerator power.",
+        "shortcut": "Take roots before raising powers to reduce arithmetic.",
+        "trap": "√(x²)=|x|, not always x.",
+        "seconds": 35,
+        "example": "Evaluate 4^(1/2) as a reduced fraction or integer.",
+        "answer": "2",
+        "solution": "2th root=2, then power 1 gives 2. Result=2.",
+        "variant": {
+          "question": "Evaluate 27^(−2/3) as a reduced fraction or integer.",
+          "answer": "1/9",
+          "solution": "3th root=3, then power 2 gives 9. Take reciprocal. Result=1/9."
+        },
+        "advanced": {
+          "question": "Evaluate 256^(3/4) as a reduced fraction or integer.",
+          "answer": "64",
+          "solution": "4th root=4, then power 3 gives 64. Result=64."
+        },
+        "check": {
+          "question": "Evaluate 25^(4/2) as a reduced fraction or integer.",
+          "answer": "625",
+          "feedback": "2th root=5, then power 4 gives 625. Result=625."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-25",
+    "title": "Equations and comparison",
+    "concepts": [
+      {
+        "id": "QA02-25-1",
+        "title": "Exponential equations",
+        "clue": "Exponential equations",
+        "explanation": "For a>0, a≠1, aᵘ=aᵛ implies u=v.",
+        "method": "Express both sides in a common base; solve the linear equation.",
+        "shortcut": "Recognise powers of 2, 3 and 5.",
+        "trap": "Cannot equate exponents of unlike bases.",
+        "seconds": 40,
+        "example": "Solve for real x: 4^x × 4^1 = 2^6.",
+        "answer": "2",
+        "solution": "2x+2=6; x=2.",
+        "variant": {
+          "question": "Solve for real x: 27^x × 27^2 = 3^15.",
+          "answer": "3",
+          "solution": "3x+6=15; x=3."
+        },
+        "advanced": {
+          "question": "Solve for real x: 256^x × 256^3 = 4^28.",
+          "answer": "4",
+          "solution": "4x+12=28; x=4."
+        },
+        "check": {
+          "question": "Solve for real x: 4^x × 32^4 = 2^30.",
+          "answer": "5",
+          "feedback": "2x+20=30; x=5."
+        }
+      },
+      {
+        "id": "QA02-25-2",
+        "title": "Comparing powers with a common base",
+        "clue": "Comparing powers with a common base",
+        "explanation": "For a>1, the larger exponent gives the larger power. For 0<a<1, the order reverses.",
+        "method": "Find the common base and compare exponents or compute their difference.",
+        "shortcut": "Use a common exponent for positive bases if that is easier.",
+        "trap": "Larger exponent alone does not imply larger value for different bases.",
+        "seconds": 35,
+        "example": "Write the ratio 4^2/8^4 as 2^k. Find k, the signed exponent difference used to compare the two powers.",
+        "answer": "-8",
+        "solution": "First exponent=4; second=12; difference=-8.",
+        "variant": {
+          "question": "Write the ratio 27^3/81^5 as 3^k. Find k, the signed exponent difference used to compare the two powers.",
+          "answer": "-11",
+          "solution": "First exponent=9; second=20; difference=-11."
+        },
+        "advanced": {
+          "question": "Write the ratio 256^4/16^6 as 4^k. Find k, the signed exponent difference used to compare the two powers.",
+          "answer": "4",
+          "solution": "First exponent=16; second=12; difference=4."
+        },
+        "check": {
+          "question": "Write the ratio 4^5/8^2 as 2^k. Find k, the signed exponent difference used to compare the two powers.",
+          "answer": "4",
+          "feedback": "First exponent=10; second=6; difference=4."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-26",
+    "title": "Surd simplification and products",
+    "concepts": [
+      {
+        "id": "QA02-26-1",
+        "title": "Simplifying square-root surds",
+        "clue": "Simplifying square-root surds",
+        "explanation": "For s>0 and squarefree d, √(s²d)=s√d. Extract paired prime factors.",
+        "method": "Identify the largest square factor and leave squarefree remainder.",
+        "shortcut": "Recognise squares 4,9,16,25,36,49,64,…",
+        "trap": "√(a+b)≠√a+√b in general.",
+        "seconds": 30,
+        "example": "If √8=k√2, find positive integer k.",
+        "answer": "2",
+        "solution": "8=2²×2; k=2.",
+        "variant": {
+          "question": "If √27=k√3, find positive integer k.",
+          "answer": "3",
+          "solution": "27=3²×3; k=3."
+        },
+        "advanced": {
+          "question": "If √80=k√5, find positive integer k.",
+          "answer": "4",
+          "solution": "80=4²×5; k=4."
+        },
+        "check": {
+          "question": "If √150=k√6, find positive integer k.",
+          "answer": "5",
+          "feedback": "150=5²×6; k=5."
+        }
+      },
+      {
+        "id": "QA02-26-2",
+        "title": "Addition and subtraction of like surds",
+        "clue": "Addition and subtraction of like surds",
+        "explanation": "Simplify all radicals first; combine coefficients only when squarefree parts agree.",
+        "method": "Extract square factors, combine signed coefficients.",
+        "shortcut": "Treat √d as a common algebraic factor.",
+        "trap": "Never add radicands directly.",
+        "seconds": 35,
+        "example": "If √18+√8−√2=k√2, find k.",
+        "answer": "4",
+        "solution": "3√2+2√2−1√2=4√2.",
+        "variant": {
+          "question": "If √48+√27−√12=k√3, find k.",
+          "answer": "5",
+          "solution": "4√3+3√3−2√3=5√3."
+        },
+        "advanced": {
+          "question": "If √125+√80−√45=k√5, find k.",
+          "answer": "6",
+          "solution": "5√5+4√5−3√5=6√5."
+        },
+        "check": {
+          "question": "If √216+√150−√6=k√6, find k.",
+          "answer": "10",
+          "feedback": "6√6+5√6−1√6=10√6."
+        }
+      },
+      {
+        "id": "QA02-26-3",
+        "title": "Products and conjugates of surds",
+        "clue": "Products and conjugates of surds",
+        "explanation": "(a+b√d)(a−b√d)=a²−b²d. Mixed terms cancel.",
+        "method": "Recognise conjugates and apply difference of squares.",
+        "shortcut": "(√m+√n)(√m−√n)=m−n.",
+        "trap": "Do not replace the conjugate product with a square of a sum.",
+        "seconds": 40,
+        "example": "Evaluate (3+1√2)(3−1√2).",
+        "answer": "7",
+        "solution": "3²−1²×2=7.",
+        "variant": {
+          "question": "Evaluate (4+2√3)(4−2√3).",
+          "answer": "4",
+          "solution": "4²−2²×3=4."
+        },
+        "advanced": {
+          "question": "Evaluate (5+3√5)(5−3√5).",
+          "answer": "-20",
+          "solution": "5²−3²×5=-20."
+        },
+        "check": {
+          "question": "Evaluate (6+1√6)(6−1√6).",
+          "answer": "30",
+          "feedback": "6²−1²×6=30."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-27",
+    "title": "Rationalisation and nested radicals",
+    "concepts": [
+      {
+        "id": "QA02-27-1",
+        "title": "Rationalising binomial denominators",
+        "clue": "Rationalising binomial denominators",
+        "explanation": "Multiply numerator and denominator by the conjugate a−b√d. Denominator becomes a²−b²d.",
+        "method": "Expand, normalize denominator sign and reduce common factors.",
+        "shortcut": "Conjugate over itself is one if nonzero.",
+        "trap": "Do not change only the denominator.",
+        "seconds": 45,
+        "example": "Write 1/(2+1√2) as (A+B√2)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+        "answer": "1",
+        "solution": "Conjugate 2−1√2; reduce to (2 − 1√2)/2. A+B=1.",
+        "variant": {
+          "question": "Write 2/(3+2√3) as (A+B√3)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+          "answer": "-2",
+          "solution": "Conjugate 3−2√3; reduce to (-6 + 4√3)/3. A+B=-2."
+        },
+        "advanced": {
+          "question": "Write 3/(4+3√5) as (A+B√5)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+          "answer": "-3",
+          "solution": "Conjugate 4−3√5; reduce to (-12 + 9√5)/29. A+B=-3."
+        },
+        "check": {
+          "question": "Write 4/(5+1√6) as (A+B√6)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+          "answer": "16",
+          "feedback": "Conjugate 5−1√6; reduce to (20 − 4√6)/19. A+B=16."
+        }
+      },
+      {
+        "id": "QA02-27-2",
+        "title": "Nested radicals",
+        "clue": "Nested radicals",
+        "explanation": "For positive m,n, (√m+√n)²=m+n+2√mn. Denest by matching the sum and product. Minus forms require absolute value.",
+        "method": "Find integer pair with specified sum and product, verify by squaring.",
+        "shortcut": "Use factor pairs of the product to find a matching sum.",
+        "trap": "Principal square roots are nonnegative.",
+        "seconds": 50,
+        "example": "To denest √(11+2√18), find the larger of the positive integers m,n satisfying m+n=11, mn=18.",
+        "answer": "9",
+        "solution": "Factor pair 2,9 has sum 11; √2+√9 squares to the radicand. Larger=9.",
+        "variant": {
+          "question": "To denest √(13+2√30), find the larger of the positive integers m,n satisfying m+n=13, mn=30.",
+          "answer": "10",
+          "solution": "Factor pair 3,10 has sum 13; √3+√10 squares to the radicand. Larger=10."
+        },
+        "advanced": {
+          "question": "To denest √(15+2√44), find the larger of the positive integers m,n satisfying m+n=15, mn=44.",
+          "answer": "11",
+          "solution": "Factor pair 4,11 has sum 15; √4+√11 squares to the radicand. Larger=11."
+        },
+        "check": {
+          "question": "To denest √(17+2√60), find the larger of the positive integers m,n satisfying m+n=17, mn=60.",
+          "answer": "12",
+          "feedback": "Factor pair 5,12 has sum 17; √5+√12 squares to the radicand. Larger=12."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-28",
+    "title": "Radical equations",
+    "concepts": [
+      {
+        "id": "QA02-28-1",
+        "title": "Radical equations and extraneous roots",
+        "clue": "Radical equations and extraneous roots",
+        "explanation": "Squaring √(Ax+B)=x−c requires x≥c. Solve the squared quadratic and substitute back into the original equation.",
+        "method": "Impose domain, square, factor and check candidate roots.",
+        "shortcut": "Negative right-hand side immediately rules out a root.",
+        "trap": "Do not accept every root of the squared equation.",
+        "seconds": 50,
+        "example": "Solve √(1x + 0) = x−2 over the reals.",
+        "answer": "4",
+        "solution": "Let y=x−2≥0. Squaring gives y²=1y+2; (y−2)(y+1)=0. Reject y=−1; x=4.",
+        "variant": {
+          "question": "Solve √(1x + 3) = x−3 over the reals.",
+          "answer": "6",
+          "solution": "Let y=x−3≥0. Squaring gives y²=1y+6; (y−3)(y+2)=0. Reject y=−2; x=6."
+        },
+        "advanced": {
+          "question": "Solve √(1x + 8) = x−4 over the reals.",
+          "answer": "8",
+          "solution": "Let y=x−4≥0. Squaring gives y²=1y+12; (y−4)(y+3)=0. Reject y=−3; x=8."
+        },
+        "check": {
+          "question": "Solve √(4x − 15) = x−5 over the reals.",
+          "answer": "10",
+          "feedback": "Let y=x−5≥0. Squaring gives y²=4y+5; (y−5)(y+1)=0. Reject y=−1; x=10."
+        }
+      }
+    ]
+  }
+]
