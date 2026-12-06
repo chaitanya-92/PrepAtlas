@@ -5,7 +5,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "Use ±4w² corner correction instead of multiplying perimeter by width blindly.",
+    "prevention": "Do not add width only once to a dimension.",
     "trace": [
       "Outer dimensions 42×30; subtract 864. Path=396."
     ],
@@ -26,7 +26,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "For equal widths w, union=w(L+B−w).",
+    "prevention": "Adding both strip areas double-counts the intersection.",
     "trace": [
       "Union=135+180−18=297."
     ],
@@ -47,7 +47,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "Ring area=πw(2r+w) for an external path around radius r.",
+    "prevention": "Do not calculate πw² unless the entire region is a disk of radius w.",
     "trace": [
       "Outer radius=28; area=π(28²−21²)=1078."
     ],
@@ -68,7 +68,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "For a circle inscribed in a square of side 2r, remaining area=(4−π)r².",
+    "prevention": "Do not subtract overlapping holes twice.",
     "trace": [
       "Square−circle=1764−1386=378."
     ],
@@ -89,7 +89,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "With exact divisibility, multiply row and column counts.",
+    "prevention": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
     "trace": [
       "Rows=24, columns=36; total=864."
     ],
@@ -110,7 +110,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "Calculate net length before multiplying by cost.",
+    "prevention": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
     "trace": [
       "Net=2(60+36)−6=186."
     ],
@@ -131,7 +131,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "For multiple coats, multiply the net paintable area by the coat count.",
+    "prevention": "Do not paint excluded openings or contact surfaces.",
     "trace": [
       "Walls=126; subtract 6=120."
     ],
@@ -152,7 +152,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "For cone and cylinder with matching bases, outer area includes the curved surfaces plus the cylinder's bottom only.",
+    "prevention": "Do not include the common interface as an exposed surface.",
     "trace": [
       "Add cylinder and hemisphere volumes: 1571724."
     ],
@@ -173,7 +173,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "For cylindrical through-holes, area change=2πr(h−r).",
+    "prevention": "A blind hole and a through-hole have different exposed surfaces.",
     "trace": [
       "Subtract hole volume: 444528−87318=357210."
     ],
@@ -194,7 +194,7 @@
       "Calculate included and excluded quantities separately",
       "Combine quantities and apply any stated rate"
     ],
-    "prevention": "For an area rate with a fixed fee, subtract the fixed fee before dividing.",
+    "prevention": "Keep monetary units separate from square and cubic units.",
     "trace": [
       "Path area=324; total=324×18+300=6132."
     ],
