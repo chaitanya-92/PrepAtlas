@@ -1,0 +1,546 @@
+[
+  {
+    "id": "QA01-37-1-P1",
+    "concept": "QA01-37-1",
+    "type": "Filling rate and tank capacity",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A tank holds 1500 L and an inlet supplies 125 L/hour. Find filling time in hours.",
+    "options": [
+      10.75,
+      12,
+      13.25,
+      14.5,
+      15.75
+    ],
+    "answer": 12,
+    "solution": "1500/125=12 hours."
+  },
+  {
+    "id": "QA01-37-1-P2",
+    "concept": "QA01-37-1",
+    "type": "Filling rate and tank capacity",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A tank holds 1800 L and an inlet supplies 200 L/hour. Find filling time in hours.",
+    "options": [
+      9,
+      10,
+      11,
+      12,
+      8
+    ],
+    "answer": 9,
+    "solution": "1800/200=9 hours."
+  },
+  {
+    "id": "QA01-37-2-P1",
+    "concept": "QA01-37-2",
+    "type": "Outlet and remaining water",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A tank contains 1500 L. An outlet drains 125 L/hour for 8 hours. How many litres remain?",
+    "options": [
+      550,
+      600,
+      650,
+      450,
+      500
+    ],
+    "answer": 500,
+    "solution": "1500−125×8=500 L."
+  },
+  {
+    "id": "QA01-37-2-P2",
+    "concept": "QA01-37-2",
+    "type": "Outlet and remaining water",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A tank contains 1800 L. An outlet drains 200 L/hour for 6 hours. How many litres remain?",
+    "options": [
+      720,
+      780,
+      540,
+      600,
+      660
+    ],
+    "answer": 600,
+    "solution": "1800−200×6=600 L."
+  },
+  {
+    "id": "QA01-37-3-P1",
+    "concept": "QA01-37-3",
+    "type": "Two inlet pipes and LCM",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Pipes A and B fill a tank alone in 24 and 40 hours. Find time together in hours.",
+    "options": [
+      19.5,
+      13.5,
+      15,
+      16.5,
+      18
+    ],
+    "answer": 15,
+    "solution": "24×40/(24+40)=15 hours."
+  },
+  {
+    "id": "QA01-37-3-P2",
+    "concept": "QA01-37-3",
+    "type": "Two inlet pipes and LCM",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Pipes A and B fill a tank alone in 30 and 45 hours. Find time together in hours.",
+    "options": [
+      16.25,
+      18,
+      19.75,
+      21.5,
+      23.25
+    ],
+    "answer": 18,
+    "solution": "30×45/(30+45)=18 hours."
+  },
+  {
+    "id": "QA01-37-4-P1",
+    "concept": "QA01-37-4",
+    "type": "One inlet and one outlet",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "An inlet fills a tank in 15 hours; an outlet empties it in 30 hours. Both open in an empty tank. Find filling time.",
+    "options": [
+      30,
+      33,
+      36,
+      39,
+      27
+    ],
+    "answer": 30,
+    "solution": "15×30/(30−15)=30 hours."
+  },
+  {
+    "id": "QA01-37-4-P2",
+    "concept": "QA01-37-4",
+    "type": "One inlet and one outlet",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "An inlet fills a tank in 18 hours; an outlet empties it in 54 hours. Both open in an empty tank. Find filling time.",
+    "options": [
+      29.75,
+      32.5,
+      35.25,
+      24.25,
+      27
+    ],
+    "answer": 27,
+    "solution": "18×54/(54−18)=27 hours."
+  },
+  {
+    "id": "QA01-38-1-P1",
+    "concept": "QA01-38-1",
+    "type": "Two inlets and an outlet",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Two inlets alone fill in 10 and 20 hours, an outlet empties in 20 hours. Find filling time with all open.",
+    "options": [
+      12,
+      13,
+      9,
+      10,
+      11
+    ],
+    "answer": 10,
+    "solution": "Net rate=400/4000 tanks/hour; time=4000/400=10 hours."
+  },
+  {
+    "id": "QA01-38-1-P2",
+    "concept": "QA01-38-1",
+    "type": "Two inlets and an outlet",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Two inlets alone fill in 18 and 36 hours, an outlet empties in 36 hours. Find filling time with all open.",
+    "options": [
+      23.25,
+      16.25,
+      18,
+      19.75,
+      21.5
+    ],
+    "answer": 18,
+    "solution": "Net rate=1296/23328 tanks/hour; time=23328/1296=18 hours."
+  },
+  {
+    "id": "QA01-38-2-P1",
+    "concept": "QA01-38-2",
+    "type": "Unknown inlet capacity or rate",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A fills in 40 hours; A and B together fill in 24 hours. Find B's solo filling time.",
+    "options": [
+      54,
+      60,
+      66,
+      72,
+      78
+    ],
+    "answer": 60,
+    "solution": "40×24/(40−24)=60 hours."
+  },
+  {
+    "id": "QA01-38-2-P2",
+    "concept": "QA01-38-2",
+    "type": "Unknown inlet capacity or rate",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A fills in 45 hours; A and B together fill in 30 hours. Find B's solo filling time.",
+    "options": [
+      90,
+      99,
+      108,
+      117,
+      81
+    ],
+    "answer": 90,
+    "solution": "45×30/(45−30)=90 hours."
+  },
+  {
+    "id": "QA01-38-3-P1",
+    "concept": "QA01-38-3",
+    "type": "Leak slows an inlet",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A pipe fills a tank in 15 hours without leakage and 20 hours with a leak. Find the leak's solo emptying time.",
+    "options": [
+      66,
+      72,
+      78,
+      54,
+      60
+    ],
+    "answer": 60,
+    "solution": "15×20/(20−15)=60 hours."
+  },
+  {
+    "id": "QA01-38-3-P2",
+    "concept": "QA01-38-3",
+    "type": "Leak slows an inlet",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A pipe fills a tank in 18 hours without leakage and 24 hours with a leak. Find the leak's solo emptying time.",
+    "options": [
+      86.5,
+      93.75,
+      64.75,
+      72,
+      79.25
+    ],
+    "answer": 72,
+    "solution": "18×24/(24−18)=72 hours."
+  },
+  {
+    "id": "QA01-38-4-P1",
+    "concept": "QA01-38-4",
+    "type": "Zero and negative net flow",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A partially filled tank contains 720 L. Inlet 80 L/hour and outlet 200 L/hour operate together. Find hours until empty.",
+    "options": [
+      7.5,
+      5.5,
+      6,
+      6.5,
+      7
+    ],
+    "answer": 6,
+    "solution": "720/(200−80)=6 hours."
+  },
+  {
+    "id": "QA01-38-4-P2",
+    "concept": "QA01-38-4",
+    "type": "Zero and negative net flow",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A partially filled tank contains 900 L. Inlet 100 L/hour and outlet 250 L/hour operate together. Find hours until empty.",
+    "options": [
+      5.5,
+      6,
+      6.5,
+      7,
+      7.5
+    ],
+    "answer": 6,
+    "solution": "900/(250−100)=6 hours."
+  },
+  {
+    "id": "QA01-39-1-P1",
+    "concept": "QA01-39-1",
+    "type": "Outlet opens after initial filling",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A 1200 L empty tank fills at 200 L/hour for 4 hours. Then an outlet of 100 L/hour opens while inlet stays on. Find additional filling hours.",
+    "options": [
+      4,
+      4.5,
+      5,
+      5.5,
+      3.5
+    ],
+    "answer": 4,
+    "solution": "Remaining=1200−200×4=400; net=100; additional time=4."
+  },
+  {
+    "id": "QA01-39-1-P2",
+    "concept": "QA01-39-1",
+    "type": "Outlet opens after initial filling",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A 1500 L empty tank fills at 250 L/hour for 2 hours. Then an outlet of 125 L/hour opens while inlet stays on. Find additional filling hours.",
+    "options": [
+      8.75,
+      9.5,
+      10.25,
+      7.25,
+      8
+    ],
+    "answer": 8,
+    "solution": "Remaining=1500−250×2=1000; net=125; additional time=8."
+  },
+  {
+    "id": "QA01-39-2-P1",
+    "concept": "QA01-39-2",
+    "type": "Inlet closes partway through",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Two inlets deliver 70 and 70 L/hour into a 840 L empty tank for 3 hours, then B closes. Find additional hours for A alone.",
+    "options": [
+      7,
+      7.5,
+      5.5,
+      6,
+      6.5
+    ],
+    "answer": 6,
+    "solution": "Remaining=840−(70+70)×3=420; time=6."
+  },
+  {
+    "id": "QA01-39-2-P2",
+    "concept": "QA01-39-2",
+    "type": "Inlet closes partway through",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Two inlets deliver 150 and 100 L/hour into a 1500 L empty tank for 3 hours, then B closes. Find additional hours for A alone.",
+    "options": [
+      6.5,
+      4.5,
+      5,
+      5.5,
+      6
+    ],
+    "answer": 5,
+    "solution": "Remaining=1500−(150+100)×3=750; time=5."
+  },
+  {
+    "id": "QA01-39-3-P1",
+    "concept": "QA01-39-3",
+    "type": "Partially filled tank",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A 1600 L tank is 75% full. An inlet supplies 80 L/hour. How many hours to fill it?",
+    "options": [
+      4.5,
+      5,
+      5.5,
+      6,
+      6.5
+    ],
+    "answer": 5,
+    "solution": "Remaining=1600×25/100=400 L; time=5."
+  },
+  {
+    "id": "QA01-39-3-P2",
+    "concept": "QA01-39-3",
+    "type": "Partially filled tank",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A 2400 L tank is 62.5% full. An inlet supplies 150 L/hour. How many hours to fill it?",
+    "options": [
+      6,
+      6.5,
+      7,
+      7.5,
+      5.5
+    ],
+    "answer": 6,
+    "solution": "Remaining=2400×37.5/100=900 L; time=6."
+  },
+  {
+    "id": "QA01-39-4-P1",
+    "concept": "QA01-39-4",
+    "type": "Alternating inlet pipes",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A supplies 100 L/hour and B 50 L/hour, alternating one-hour shifts starting with A. Fill an empty 500 L tank. Find hours, including a fractional final shift.",
+    "options": [
+      7.25,
+      8,
+      8.75,
+      5.75,
+      6.5
+    ],
+    "answer": 6.5,
+    "solution": "Cycle=150 L per 2 hours. Track A then B until capacity is reached: 6.5 hours."
+  },
+  {
+    "id": "QA01-39-4-P2",
+    "concept": "QA01-39-4",
+    "type": "Alternating inlet pipes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A supplies 80 L/hour and B 120 L/hour, alternating one-hour shifts starting with A. Fill an empty 540 L tank. Find hours, including a fractional final shift.",
+    "options": [
+      6.5,
+      7,
+      5,
+      5.5,
+      6
+    ],
+    "answer": 5.5,
+    "solution": "Cycle=200 L per 2 hours. Track A then B until capacity is reached: 5.5 hours."
+  },
+  {
+    "id": "QA01-40-1-P1",
+    "concept": "QA01-40-1",
+    "type": "Alternating inlet and outlet",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "An inlet supplies 100 L/hour for one hour, then an outlet drains 50 L/hour for one hour; repeat. Starting empty, find hours until a 275 L tank first becomes full.",
+    "options": [
+      11.75,
+      7.75,
+      8.75,
+      9.75,
+      10.75
+    ],
+    "answer": 8.75,
+    "solution": "Volume after complete cycles: 50; 100; 150; 200; final fill 75 L at 100 L/hour. Total=8.75 hours."
+  },
+  {
+    "id": "QA01-40-1-P2",
+    "concept": "QA01-40-1",
+    "type": "Alternating inlet and outlet",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "An inlet supplies 160 L/hour for one hour, then an outlet drains 80 L/hour for one hour; repeat. Starting empty, find hours until a 360 L tank first becomes full.",
+    "options": [
+      6,
+      6.75,
+      7.5,
+      8.25,
+      9
+    ],
+    "answer": 6.75,
+    "solution": "Volume after complete cycles: 80; 160; 240; final fill 120 L at 160 L/hour. Total=6.75 hours."
+  },
+  {
+    "id": "QA01-40-2-P1",
+    "concept": "QA01-40-2",
+    "type": "Flow rates in different time units",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "An inlet supplies 20 L/min and another 300 L/hour. Find minutes to fill 1500 L.",
+    "options": [
+      60,
+      66,
+      72,
+      78,
+      54
+    ],
+    "answer": 60,
+    "solution": "Combined=20+300/60=25 L/min; time=60 min."
+  },
+  {
+    "id": "QA01-40-2-P2",
+    "concept": "QA01-40-2",
+    "type": "Flow rates in different time units",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "An inlet supplies 20 L/min and another 600 L/hour. Find minutes to fill 1800 L.",
+    "options": [
+      66,
+      72,
+      78,
+      54,
+      60
+    ],
+    "answer": 60,
+    "solution": "Combined=20+600/60=30 L/min; time=60 min."
+  },
+  {
+    "id": "QA01-40-3-P1",
+    "concept": "QA01-40-3",
+    "type": "Capacity from a change in flow",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "An empty tank fills in 9 hours with an inlet of 300 L/hour and outlet of 100 L/hour. Find capacity in litres.",
+    "options": [
+      2160,
+      2340,
+      1620,
+      1800,
+      1980
+    ],
+    "answer": 1800,
+    "solution": "(300−100)×9=1800 L."
+  },
+  {
+    "id": "QA01-40-3-P2",
+    "concept": "QA01-40-3",
+    "type": "Capacity from a change in flow",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "An empty tank fills in 12 hours with an inlet of 250 L/hour and outlet of 75 L/hour. Find capacity in litres.",
+    "options": [
+      2730,
+      1890,
+      2100,
+      2310,
+      2520
+    ],
+    "answer": 2100,
+    "solution": "(250−75)×12=2100 L."
+  },
+  {
+    "id": "QA01-40-4-P1",
+    "concept": "QA01-40-4",
+    "type": "Variable flow by time segment",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A pump fills a 1500 L tank at 250 L/hour for 2 hours, then at 200 L/hour. Find total hours.",
+    "options": [
+      6.25,
+      7,
+      7.75,
+      8.5,
+      9.25
+    ],
+    "answer": 7,
+    "solution": "First volume=500; remaining=1000; total=2+1000/200=7 hours."
+  },
+  {
+    "id": "QA01-40-4-P2",
+    "concept": "QA01-40-4",
+    "type": "Variable flow by time segment",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A pump fills a 1800 L tank at 300 L/hour for 3 hours, then at 150 L/hour. Find total hours.",
+    "options": [
+      9,
+      10,
+      11,
+      12,
+      8
+    ],
+    "answer": 9,
+    "solution": "First volume=900; remaining=900; total=3+900/150=9 hours."
+  }
+]
