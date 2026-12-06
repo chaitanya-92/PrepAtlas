@@ -53,3 +53,6 @@ Fourteen concepts with ten timed questions each: sign reversal, compound and fra
 
 ### Logarithms and exponential equations
 Fourteen concepts with ten distinct timed questions each: inverse powers, product and quotient laws, fractional logs, change of base, unknown bases, argument and base restrictions, logarithmic products and quotients, common-base equations, exponential and logarithmic quadratic substitutions, increasing and decreasing inequalities and variable-base squares. Include explicit original-domain checks and three visual explanations. Algebra expansion target 1500 is an internal planning figure, not official exam weight or rank readiness. Some stems are parameter variants; difficulty remains provisional.
+
+### Sequences and progressions
+Fourteen concepts with ten timed questions each: AP terms, recovery, sums and inverse sums; signed GP terms, finite sums including ratio one, convergent infinite sums and geometric means; harmonic progressions, arithmetic–geometric sums, prefix sums of natural numbers and squares, cubes, gapped telescoping and constant second differences. Use exact fractions, validate convergence and integer constraints, include method-specific tables and visual explanations. Difficulty labels are provisional and several stems use parameter variations; curriculum coverage does not imply rank readiness.

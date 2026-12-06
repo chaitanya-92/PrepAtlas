@@ -86,3 +86,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Algebra Part 07 — Logarithms and Exponential Equations
 14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 approach maps and calculation tables, and three responsive inverse-power, domain-check and monotonicity diagrams. 196 answers checked with regression tests; five-option answer positions balanced. Algebra total: 94 concepts, 940 timed MCQs. Quant total: 394 concepts, 1182 examples, 394 recalls, 2236 timed MCQs. Algebra internal expansion target updated from 500 to 1500 to fit the expanded roadmap. Original practice; provisional difficulty, additional diversity and educational review pending.
+
+### Algebra Part 08 — Sequences and Progressions
+14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 approach maps and calculation tables, and three responsive AP-pairing, infinite-GP and second-difference diagrams. 196 answers checked using independent calculations and automated regression tests. Algebra total: 108 concepts, 1080 timed MCQs. Quant total: 408 concepts, 1224 examples, 408 recalls, 2376 timed MCQs. Original practice with provisional difficulty; parameter variants, educator review and further question diversity remain considerations.
