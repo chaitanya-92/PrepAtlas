@@ -1,0 +1,250 @@
+[
+  {
+    "id": "QA07-20",
+    "title": "Narrative extraction and ratio allocation",
+    "concepts": [
+      {
+        "id": "QA07-20-1",
+        "title": "Extracting quantities and ratios",
+        "clue": "A paragraph states an overall quantity, ratio and relationships.",
+        "explanation": "Turn each statement into a labelled value or equation. If three categories are in ratio a:b:c, one ratio unit is total/(a+b+c).",
+        "method": "List categories, total and weights; solve for the common ratio unit.",
+        "shortcut": "Cancel factors before calculating separate quantities.",
+        "trap": "Do not assign the total to only two categories.",
+        "seconds": 45,
+        "example": "A training centre initially distributes 400 participants among groups A, B and C in the ratio 2:3:5. During a reallocation, 8 participants move from C to A. B remains unchanged, and nothing enters or leaves the system. All counts are whole numbers. How many were initially in group B?",
+        "answer": "120",
+        "solution": "One ratio unit = 400/10=40; B=3×40=120.",
+        "variant": {
+          "question": "A distribution hub initially distributes 650 packages among groups A, B and C in the ratio 3:4:6. During a reallocation, 10 packages move from C to A. B remains unchanged, and nothing enters or leaves the system. All counts are whole numbers. What was the initial combined count of A and C?",
+          "answer": "450",
+          "solution": "A+C=(3+6)×50=450."
+        },
+        "advanced": {
+          "question": "A library initially distributes 840 books among groups A, B and C in the ratio 4:3:7. During a reallocation, 12 books move from C to A. B remains unchanged, and nothing enters or leaves the system. All counts are whole numbers. How many were initially in group B?",
+          "answer": "180",
+          "solution": "One ratio unit = 840/14=60; B=3×60=180."
+        },
+        "check": {
+          "question": "A store initially distributes 980 items among groups A, B and C in the ratio 2:4:8. During a reallocation, 14 items move from C to A. B remains unchanged, and nothing enters or leaves the system. All counts are whole numbers. What was the initial combined count of A and C?",
+          "answer": "700",
+          "feedback": "A+C=(2+8)×70=700."
+        }
+      },
+      {
+        "id": "QA07-20-2",
+        "title": "Conditional changes and reconciliation",
+        "clue": "A paragraph describes transfers between groups or a subsequent change.",
+        "explanation": "A transfer reduces its source and increases its destination by the same amount; the combined total remains unchanged.",
+        "method": "Reconstruct initial counts, apply transfer once, then verify the total.",
+        "shortcut": "Use net changes instead of rewriting the entire dataset.",
+        "trap": "Use the correct starting quantity when a fraction is transferred.",
+        "seconds": 55,
+        "example": "A training centre initially distributes 400 participants among groups A, B and C in the ratio 2:3:5. During a reallocation, 8 participants move from C to A. B remains unchanged, and nothing enters or leaves the system. All counts are whole numbers. What is the final count of A?",
+        "answer": "88",
+        "solution": "Initial A=80; add transfer 8 to get 88.",
+        "variant": {
+          "question": "A distribution hub initially distributes 650 packages among groups A, B and C in the ratio 3:4:6. During a reallocation, 10 packages move from C to A. B remains unchanged, and nothing enters or leaves the system. All counts are whole numbers. What is C's final percentage share of the overall total? Round to two decimals.",
+          "answer": "44.62",
+          "solution": "Final C=300−10=290. Total stays 650. Share = 44.62%."
+        },
+        "advanced": {
+          "question": "A library initially distributes 840 books among groups A, B and C in the ratio 4:3:7. During a reallocation, 12 books move from C to A. B remains unchanged, and nothing enters or leaves the system. All counts are whole numbers. What is the final count of A?",
+          "answer": "252",
+          "solution": "Initial A=240; add transfer 12 to get 252."
+        },
+        "check": {
+          "question": "A store initially distributes 980 items among groups A, B and C in the ratio 2:4:8. During a reallocation, 14 items move from C to A. B remains unchanged, and nothing enters or leaves the system. All counts are whole numbers. What is C's final percentage share of the overall total? Round to two decimals.",
+          "answer": "55.71",
+          "feedback": "Final C=560−14=546. Total stays 980. Share = 55.71%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-21",
+    "title": "Conditional classification and two-way tables",
+    "concepts": [
+      {
+        "id": "QA07-21-1",
+        "title": "Two-way classification tables",
+        "clue": "Two attributes partition a population into mutually exclusive subgroups.",
+        "explanation": "Use a 2×2 table: rows for first attribute and columns for second attribute. Row totals equal the sum of their cells.",
+        "method": "Calculate the subgroup count from its conditional percentage, then fill complements.",
+        "shortcut": "Compute one subgroup and subtract from its known row total.",
+        "trap": "A conditional percentage uses its subgroup, not the entire population.",
+        "seconds": 55,
+        "example": "A company surveys 400 employees in Division A and 600 in Division B. Every employee either uses the new software or does not. Exactly 20% of Division A and 60% of Division B use it. There are no employees outside these two divisions in the survey. How many employees in Division A use the software?",
+        "answer": "80",
+        "solution": "400×20/100=80.",
+        "variant": {
+          "question": "A company surveys 500 employees in Division A and 800 in Division B. Every employee either uses the new software or does not. Exactly 25% of Division A and 55% of Division B use it. There are no employees outside these two divisions in the survey. How many employees in Division B do not use the software?",
+          "answer": "360",
+          "solution": "800−440=360."
+        },
+        "advanced": {
+          "question": "A company surveys 600 employees in Division A and 1000 in Division B. Every employee either uses the new software or does not. Exactly 30% of Division A and 50% of Division B use it. There are no employees outside these two divisions in the survey. How many employees in Division A use the software?",
+          "answer": "180",
+          "solution": "600×30/100=180."
+        },
+        "check": {
+          "question": "A company surveys 700 employees in Division A and 900 in Division B. Every employee either uses the new software or does not. Exactly 35% of Division A and 45% of Division B use it. There are no employees outside these two divisions in the survey. How many employees in Division B do not use the software?",
+          "answer": "495",
+          "feedback": "900−405=495."
+        }
+      },
+      {
+        "id": "QA07-21-2",
+        "title": "Conditional shares and reverse comparisons",
+        "clue": "The required share reverses a given conditioning relationship.",
+        "explanation": "For P(A given B), divide the count in A and B by the count in B, not by the count in A.",
+        "method": "Fill the table before calculating the requested denominator.",
+        "shortcut": "Use counts rather than multiplying conditional percentages blindly.",
+        "trap": "P(A given B) and P(B given A) need not agree.",
+        "seconds": 65,
+        "example": "A company surveys 400 employees in Division A and 600 in Division B. Every employee either uses the new software or does not. Exactly 20% of Division A and 60% of Division B use it. There are no employees outside these two divisions in the survey. What percentage of all software users belong to Division A? Round to two decimals.",
+        "answer": "18.18",
+        "solution": "Joint count=80; all users=80+360=440. Share=18.18%.",
+        "variant": {
+          "question": "A company surveys 500 employees in Division A and 800 in Division B. Every employee either uses the new software or does not. Exactly 25% of Division A and 55% of Division B use it. There are no employees outside these two divisions in the survey. What percentage of all surveyed employees do not use the software? Round to two decimals.",
+          "answer": "56.54",
+          "solution": "Nonusers=375+360=735; divide by 1300 and multiply by 100=56.54%."
+        },
+        "advanced": {
+          "question": "A company surveys 600 employees in Division A and 1000 in Division B. Every employee either uses the new software or does not. Exactly 30% of Division A and 50% of Division B use it. There are no employees outside these two divisions in the survey. What percentage of all software users belong to Division A? Round to two decimals.",
+          "answer": "26.47",
+          "solution": "Joint count=180; all users=180+500=680. Share=26.47%."
+        },
+        "check": {
+          "question": "A company surveys 700 employees in Division A and 900 in Division B. Every employee either uses the new software or does not. Exactly 35% of Division A and 45% of Division B use it. There are no employees outside these two divisions in the survey. What percentage of all surveyed employees do not use the software? Round to two decimals.",
+          "answer": "59.38",
+          "feedback": "Nonusers=455+495=950; divide by 1600 and multiply by 100=59.38%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-22",
+    "title": "Weighted totals and missing groups",
+    "concepts": [
+      {
+        "id": "QA07-22-1",
+        "title": "Weighted averages from narrative data",
+        "clue": "Groups have different sizes and different average values.",
+        "explanation": "Combined total = sum of each group size × its mean. Combined mean = combined total / combined size.",
+        "method": "Convert averages into totals before combining groups.",
+        "shortcut": "Factor common group sizes to reduce arithmetic.",
+        "trap": "Do not average means equally unless group sizes are equal.",
+        "seconds": 55,
+        "example": "Three batches of trainees take the same assessment. Batch A has 40 trainees with mean score 40, and batch B has 80 trainees with mean score 55. Batch C has 40 trainees; after including C, the combined mean becomes 53.75. All scores are out of 100, and no trainee is counted twice. Find the total score of batch B.",
+        "answer": "4400",
+        "solution": "B total=80×55=4400.",
+        "variant": {
+          "question": "Three batches of trainees take the same assessment. Batch A has 50 trainees with mean score 42, and batch B has 100 trainees with mean score 58. Batch C has 50 trainees; after including C, the combined mean becomes 56.75. All scores are out of 100, and no trainee is counted twice. Find the combined mean score of A and B, rounded to two decimals.",
+          "answer": "52.67",
+          "solution": "A+B total=7900, count=150; mean=52.67."
+        },
+        "advanced": {
+          "question": "Three batches of trainees take the same assessment. Batch A has 60 trainees with mean score 44, and batch B has 120 trainees with mean score 61. Batch C has 60 trainees; after including C, the combined mean becomes 59.75. All scores are out of 100, and no trainee is counted twice. Find the total score of batch B.",
+          "answer": "7320",
+          "solution": "B total=120×61=7320."
+        },
+        "check": {
+          "question": "Three batches of trainees take the same assessment. Batch A has 70 trainees with mean score 46, and batch B has 140 trainees with mean score 64. Batch C has 70 trainees; after including C, the combined mean becomes 62.75. All scores are out of 100, and no trainee is counted twice. Find the combined mean score of A and B, rounded to two decimals.",
+          "answer": "58",
+          "feedback": "A+B total=12180, count=210; mean=58."
+        }
+      },
+      {
+        "id": "QA07-22-2",
+        "title": "Missing group and replacement effects",
+        "clue": "An overall average changes when a group is added or removed.",
+        "explanation": "Added total = new total − old total; added mean = added total / added count.",
+        "method": "Use a before/after table of count, total and mean.",
+        "shortcut": "Work with totals, not differences of means alone.",
+        "trap": "Use the new population size for the new total.",
+        "seconds": 65,
+        "example": "Three batches of trainees take the same assessment. Batch A has 40 trainees with mean score 40, and batch B has 80 trainees with mean score 55. Batch C has 40 trainees; after including C, the combined mean becomes 53.75. All scores are out of 100, and no trainee is counted twice. Find the total score of batch C.",
+        "answer": "2600",
+        "solution": "All-batch total=160×53.75=8600. Subtract A+B total 6000, giving 2600.",
+        "variant": {
+          "question": "Three batches of trainees take the same assessment. Batch A has 50 trainees with mean score 42, and batch B has 100 trainees with mean score 58. Batch C has 50 trainees; after including C, the combined mean becomes 56.75. All scores are out of 100, and no trainee is counted twice. Find the mean score of batch C.",
+          "answer": "69",
+          "solution": "C total=3450; divide by 50 to get 69."
+        },
+        "advanced": {
+          "question": "Three batches of trainees take the same assessment. Batch A has 60 trainees with mean score 44, and batch B has 120 trainees with mean score 61. Batch C has 60 trainees; after including C, the combined mean becomes 59.75. All scores are out of 100, and no trainee is counted twice. Find the total score of batch C.",
+          "answer": "4380",
+          "solution": "All-batch total=240×59.75=14340. Subtract A+B total 9960, giving 4380."
+        },
+        "check": {
+          "question": "Three batches of trainees take the same assessment. Batch A has 70 trainees with mean score 46, and batch B has 140 trainees with mean score 64. Batch C has 70 trainees; after including C, the combined mean becomes 62.75. All scores are out of 100, and no trainee is counted twice. Find the mean score of batch C.",
+          "answer": "77",
+          "feedback": "C total=5390; divide by 70 to get 77."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-23",
+    "title": "Cost constraints and scenario analysis",
+    "concepts": [
+      {
+        "id": "QA07-23-1",
+        "title": "Budget constraints and simultaneous allocation",
+        "clue": "A total quantity and total cost restrict two categories.",
+        "explanation": "If x+y=N and ax+by=C, then y=(C−aN)/(b−a) for distinct rates.",
+        "method": "Start from the cost if every unit used the cheaper rate, then allocate the excess.",
+        "shortcut": "The cost excess divided by the rate difference gives the dearer count.",
+        "trap": "Ensure nonnegative integer counts and correct currency units.",
+        "seconds": 60,
+        "example": "A shop purchases 80 units in total of products A and B. A costs ₹20 per unit and B costs ₹30 per unit. The total purchase cost is ₹1800. All units are sold at ₹30 per A and ₹45 per B. In a proposed scenario, B's selling price rises by ₹5 per unit while costs, quantities and A's price stay unchanged. How many units of product B were purchased?",
+        "answer": "20",
+        "solution": "All-A baseline=80×20=1600. Excess=200; each B costs ₹10 extra. B count=20.",
+        "variant": {
+          "question": "A shop purchases 100 units in total of products A and B. A costs ₹25 per unit and B costs ₹40 per unit. The total purchase cost is ₹2950. All units are sold at ₹35 per A and ₹55 per B. In a proposed scenario, B's selling price rises by ₹10 per unit while costs, quantities and A's price stay unchanged. How many units of product A were purchased?",
+          "answer": "70",
+          "solution": "A=100−30=70."
+        },
+        "advanced": {
+          "question": "A shop purchases 120 units in total of products A and B. A costs ₹30 per unit and B costs ₹50 per unit. The total purchase cost is ₹4440. All units are sold at ₹40 per A and ₹65 per B. In a proposed scenario, B's selling price rises by ₹5 per unit while costs, quantities and A's price stay unchanged. How many units of product B were purchased?",
+          "answer": "42",
+          "solution": "All-A baseline=120×30=3600. Excess=840; each B costs ₹20 extra. B count=42."
+        },
+        "check": {
+          "question": "A shop purchases 140 units in total of products A and B. A costs ₹35 per unit and B costs ₹45 per unit. The total purchase cost is ₹5460. All units are sold at ₹45 per A and ₹60 per B. In a proposed scenario, B's selling price rises by ₹10 per unit while costs, quantities and A's price stay unchanged. How many units of product A were purchased?",
+          "answer": "84",
+          "feedback": "A=140−56=84."
+        }
+      },
+      {
+        "id": "QA07-23-2",
+        "title": "Revenue, margins and scenario effects",
+        "clue": "A caselet gives selling prices, costs and a proposed price change.",
+        "explanation": "Profit = revenue−cost. Margin = profit/revenue. A price change with fixed units changes revenue by units×price difference.",
+        "method": "Compute category amounts, then aggregate only what the question asks.",
+        "shortcut": "Use per-unit contribution and incremental change.",
+        "trap": "Do not assume quantity changes when the caselet explicitly fixes it.",
+        "seconds": 70,
+        "example": "A shop purchases 80 units in total of products A and B. A costs ₹20 per unit and B costs ₹30 per unit. The total purchase cost is ₹1800. All units are sold at ₹30 per A and ₹45 per B. In a proposed scenario, B's selling price rises by ₹5 per unit while costs, quantities and A's price stay unchanged. What is the original total profit in rupees?",
+        "answer": "900",
+        "solution": "Revenue=60×30+20×45=2700; profit=2700−1800=900.",
+        "variant": {
+          "question": "A shop purchases 100 units in total of products A and B. A costs ₹25 per unit and B costs ₹40 per unit. The total purchase cost is ₹2950. All units are sold at ₹35 per A and ₹55 per B. In a proposed scenario, B's selling price rises by ₹10 per unit while costs, quantities and A's price stay unchanged. What would be the total profit after the proposed price increase, in rupees?",
+          "answer": "1450",
+          "solution": "Extra revenue=30×10=300; new profit=1150+300=1450."
+        },
+        "advanced": {
+          "question": "A shop purchases 120 units in total of products A and B. A costs ₹30 per unit and B costs ₹50 per unit. The total purchase cost is ₹4440. All units are sold at ₹40 per A and ₹65 per B. In a proposed scenario, B's selling price rises by ₹5 per unit while costs, quantities and A's price stay unchanged. What is the original total profit in rupees?",
+          "answer": "1410",
+          "solution": "Revenue=78×40+42×65=5850; profit=5850−4440=1410."
+        },
+        "check": {
+          "question": "A shop purchases 140 units in total of products A and B. A costs ₹35 per unit and B costs ₹45 per unit. The total purchase cost is ₹5460. All units are sold at ₹45 per A and ₹60 per B. In a proposed scenario, B's selling price rises by ₹10 per unit while costs, quantities and A's price stay unchanged. What would be the total profit after the proposed price increase, in rupees?",
+          "answer": "2240",
+          "feedback": "Extra revenue=56×10=560; new profit=1680+560=2240."
+        }
+      }
+    ]
+  }
+]
