@@ -6288,21 +6288,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "8 seats numbered clockwise. A at seat 5 faces centre. B is 1 position(s) to A's left. Which seat?",
-    "answer": "6",
+    "prompt": "14 seats numbered clockwise. A at seat 13 faces centre. B is 1 position(s) to A's left. Which seat?",
+    "answer": "14",
     "options": [
-      "6",
+      "14",
       "1",
       "2",
       "3",
       "4"
     ],
-    "solution": "Left is clockwise; apply offset 1 modulo 8.",
+    "solution": "Left is clockwise; apply offset 1 modulo 14.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 8,
-      "anchor": 5,
+      "size": 14,
+      "anchor": 13,
       "inward": true
     }
   },
@@ -6793,21 +6793,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "10 seats numbered clockwise. A at seat 4 faces outside. B is 2 position(s) to A's left. Which seat?",
-    "answer": "2",
+    "prompt": "16 seats numbered clockwise. A at seat 14 faces outside. B is 2 position(s) to A's left. Which seat?",
+    "answer": "12",
     "options": [
+      "2",
       "3",
       "4",
-      "5",
-      "2",
+      "12",
       "1"
     ],
-    "solution": "Left is anticlockwise; apply offset -2 modulo 10.",
+    "solution": "Left is anticlockwise; apply offset -2 modulo 16.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 10,
-      "anchor": 4,
+      "size": 16,
+      "anchor": 14,
       "inward": false
     }
   },
@@ -7298,21 +7298,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "12 seats numbered clockwise. A at seat 3 faces centre. B is 3 position(s) to A's left. Which seat?",
-    "answer": "6",
+    "prompt": "18 seats numbered clockwise. A at seat 15 faces centre. B is 3 position(s) to A's left. Which seat?",
+    "answer": "18",
     "options": [
       "4",
-      "6",
+      "18",
       "1",
       "2",
       "3"
     ],
-    "solution": "Left is clockwise; apply offset 3 modulo 12.",
+    "solution": "Left is clockwise; apply offset 3 modulo 18.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 12,
-      "anchor": 3,
+      "size": 18,
+      "anchor": 15,
       "inward": true
     }
   },
@@ -7803,21 +7803,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "8 seats numbered clockwise. A at seat 8 faces outside. B is 1 position(s) to A's left. Which seat?",
-    "answer": "7",
+    "prompt": "14 seats numbered clockwise. A at seat 2 faces outside. B is 1 position(s) to A's left. Which seat?",
+    "answer": "1",
     "options": [
-      "1",
       "2",
       "3",
       "4",
-      "7"
+      "5",
+      "1"
     ],
-    "solution": "Left is anticlockwise; apply offset -1 modulo 8.",
+    "solution": "Left is anticlockwise; apply offset -1 modulo 14.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 8,
-      "anchor": 8,
+      "size": 14,
+      "anchor": 2,
       "inward": false
     }
   },
@@ -8308,21 +8308,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "10 seats numbered clockwise. A at seat 7 faces centre. B is 2 position(s) to A's left. Which seat?",
-    "answer": "9",
+    "prompt": "16 seats numbered clockwise. A at seat 1 faces centre. B is 2 position(s) to A's left. Which seat?",
+    "answer": "3",
     "options": [
-      "3",
       "4",
-      "9",
+      "5",
+      "3",
       "1",
       "2"
     ],
-    "solution": "Left is clockwise; apply offset 2 modulo 10.",
+    "solution": "Left is clockwise; apply offset 2 modulo 16.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 10,
-      "anchor": 7,
+      "size": 16,
+      "anchor": 1,
       "inward": true
     }
   },
@@ -8813,21 +8813,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "12 seats numbered clockwise. A at seat 6 faces outside. B is 3 position(s) to A's left. Which seat?",
-    "answer": "3",
+    "prompt": "18 seats numbered clockwise. A at seat 18 faces outside. B is 3 position(s) to A's left. Which seat?",
+    "answer": "15",
     "options": [
-      "3",
+      "15",
       "1",
       "2",
-      "4",
-      "5"
+      "3",
+      "4"
     ],
-    "solution": "Left is anticlockwise; apply offset -3 modulo 12.",
+    "solution": "Left is anticlockwise; apply offset -3 modulo 18.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 12,
-      "anchor": 6,
+      "size": 18,
+      "anchor": 18,
       "inward": false
     }
   },
@@ -9318,21 +9318,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "8 seats numbered clockwise. A at seat 3 faces centre. B is 1 position(s) to A's left. Which seat?",
-    "answer": "4",
+    "prompt": "14 seats numbered clockwise. A at seat 5 faces centre. B is 1 position(s) to A's left. Which seat?",
+    "answer": "6",
     "options": [
       "2",
       "3",
-      "5",
       "4",
+      "6",
       "1"
     ],
-    "solution": "Left is clockwise; apply offset 1 modulo 8.",
+    "solution": "Left is clockwise; apply offset 1 modulo 14.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 8,
-      "anchor": 3,
+      "size": 14,
+      "anchor": 5,
       "inward": true
     }
   },
@@ -9823,21 +9823,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "10 seats numbered clockwise. A at seat 10 faces outside. B is 2 position(s) to A's left. Which seat?",
-    "answer": "8",
+    "prompt": "16 seats numbered clockwise. A at seat 4 faces outside. B is 2 position(s) to A's left. Which seat?",
+    "answer": "2",
     "options": [
-      "4",
-      "8",
-      "1",
+      "5",
       "2",
-      "3"
+      "1",
+      "3",
+      "4"
     ],
-    "solution": "Left is anticlockwise; apply offset -2 modulo 10.",
+    "solution": "Left is anticlockwise; apply offset -2 modulo 16.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 10,
-      "anchor": 10,
+      "size": 16,
+      "anchor": 4,
       "inward": false
     }
   },
@@ -10328,21 +10328,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "12 seats numbered clockwise. A at seat 9 faces centre. B is 3 position(s) to A's left. Which seat?",
-    "answer": "12",
+    "prompt": "18 seats numbered clockwise. A at seat 3 faces centre. B is 3 position(s) to A's left. Which seat?",
+    "answer": "6",
     "options": [
       "1",
       "2",
       "3",
       "4",
-      "12"
+      "6"
     ],
-    "solution": "Left is clockwise; apply offset 3 modulo 12.",
+    "solution": "Left is clockwise; apply offset 3 modulo 18.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 12,
-      "anchor": 9,
+      "size": 18,
+      "anchor": 3,
       "inward": true
     }
   },
@@ -10833,21 +10833,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "8 seats numbered clockwise. A at seat 6 faces outside. B is 1 position(s) to A's left. Which seat?",
-    "answer": "5",
+    "prompt": "14 seats numbered clockwise. A at seat 8 faces outside. B is 1 position(s) to A's left. Which seat?",
+    "answer": "7",
     "options": [
       "3",
       "4",
-      "5",
+      "7",
       "1",
       "2"
     ],
-    "solution": "Left is anticlockwise; apply offset -1 modulo 8.",
+    "solution": "Left is anticlockwise; apply offset -1 modulo 14.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 8,
-      "anchor": 6,
+      "size": 14,
+      "anchor": 8,
       "inward": false
     }
   },
@@ -11338,21 +11338,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "10 seats numbered clockwise. A at seat 3 faces centre. B is 2 position(s) to A's left. Which seat?",
-    "answer": "5",
+    "prompt": "16 seats numbered clockwise. A at seat 7 faces centre. B is 2 position(s) to A's left. Which seat?",
+    "answer": "9",
     "options": [
-      "5",
+      "9",
       "1",
       "2",
       "3",
       "4"
     ],
-    "solution": "Left is clockwise; apply offset 2 modulo 10.",
+    "solution": "Left is clockwise; apply offset 2 modulo 16.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 10,
-      "anchor": 3,
+      "size": 16,
+      "anchor": 7,
       "inward": true
     }
   },
@@ -11843,21 +11843,21 @@
     "chapter": "Seating Arrangements",
     "type": "Circular positions",
     "difficulty": "Medium",
-    "prompt": "12 seats numbered clockwise. A at seat 12 faces outside. B is 3 position(s) to A's left. Which seat?",
-    "answer": "9",
+    "prompt": "18 seats numbered clockwise. A at seat 6 faces outside. B is 3 position(s) to A's left. Which seat?",
+    "answer": "3",
     "options": [
       "2",
-      "3",
       "4",
-      "9",
+      "5",
+      "3",
       "1"
     ],
-    "solution": "Left is anticlockwise; apply offset -3 modulo 12.",
+    "solution": "Left is anticlockwise; apply offset -3 modulo 18.",
     "expected": 25,
     "diagram": {
       "kind": "ring",
-      "size": 12,
-      "anchor": 12,
+      "size": 18,
+      "anchor": 6,
       "inward": false
     }
   },

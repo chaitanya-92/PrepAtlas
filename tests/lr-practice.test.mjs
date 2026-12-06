@@ -26,7 +26,7 @@ test('Independent enumeration verifies every shared stimulus and question answer
     const m=item.prompt.match(/^Who sits (opposite|second left of|second right of|immediately right of|immediately left of) ([A-H])\?$/);assert.ok(m,item.prompt);const [,direction,ref]=m;let delta=4;if(direction!=='opposite'){const magnitude=direction.startsWith('second')?2:1;const left=direction.includes('left');delta=(left===inward.has(ref)?1:-1)*magnitude;}assert.equal(item.answer,r[(r.indexOf(ref)+delta+8)%8],item.id);
    }continue;
   }
-  expected=q.map(item=>{const seat=item.prompt.match(/(?:seat|floor) (\d+)\?/);if(seat)return r[+seat[1]-1];const between=item.prompt.match(/between ([A-Z]) and ([A-Z])/);assert.ok(between,item.prompt);return Math.abs(r.indexOf(between[1])-r.indexOf(between[2]))-1});
+  expected=q.map(item=>{const seat=item.prompt.match(/(?:seat|floor) (\d+)(?: from left)?\?/);if(seat)return r[+seat[1]-1];const between=item.prompt.match(/between ([A-Z]) and ([A-Z])/);assert.ok(between,item.prompt);return Math.abs(r.indexOf(between[1])-r.indexOf(between[2]))-1});
  }else if(v.kind==='venn3'){
   const [ao,bo,co,ab,ac,bc,t,none]=v.regions;assert.ok(v.regions.every(x=>Number.isInteger(x)&&x>=0));assert.equal(ao+ab+ac+t,v.A);assert.equal(bo+ab+bc+t,v.B);assert.equal(co+ac+bc+t,v.C);assert.equal(ab+t,v.ab);assert.equal(ac+t,v.ac);assert.equal(bc+t,v.bc);assert.equal(t,v.t);assert.equal(v.regions.reduce((a,b)=>a+b,0),v.total);expected=[v.total-none,ab+ac+bc,ao,none];
  }else if(v.kind==='matching'){
