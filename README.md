@@ -80,3 +80,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Algebra Part 05 — Polynomials and Higher-Degree Equations
 14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 specific approach maps and tables, and two responsive synthetic-division and multiplicity diagrams. All 196 answers checked by alternative calculations; regression tests included. Algebra total: 66 concepts, 660 timed MCQs. Quant total: 366 concepts, 1098 examples, 366 recalls, 1956 timed MCQs. Original practice; further question diversity, educator review and calibration pending.
+
+### Algebra Part 06 — Inequalities and Modulus
+14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 approach maps and calculation tables, and three responsive sign, distance and AM–GM diagrams. 196 answers checked; regression included. Algebra total: 80 concepts, 800 timed MCQs. Quant total: 380 concepts, 1140 examples, 380 recalls, 2096 timed MCQs. Difficulty provisional, some items are parameter variants; further review and diverse questions pending.

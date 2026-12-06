@@ -47,3 +47,6 @@ Fourteen concepts with ten distinct timed practice items per concept. Include mo
 
 ### Polynomials and higher-degree equations
 Fourteen concepts with ten distinct timed questions each: degree and cancellation, Horner evaluation, factor/remainder theorem, synthetic division, quadratic divisor remainders, cubic factorisation, rational root candidates, multiplicity, cubic Vieta identities, shifts, biquadratics, coefficient matching and polynomial sign intervals. Include specific approach maps, solved tables and two diagrams. Some questions are parameter variants; difficulty and rank readiness remain uncalibrated.
+
+### Inequalities and modulus
+Fourteen concepts with ten timed questions each: sign reversal, compound and fractional inequalities, downward quadratics, rational poles, repeated factors, distance interpretation, absolute equations and outside intervals, sums and differences of distances, AM–GM, global parameter inequalities and mixed interval intersections. Check domains and endpoint inclusion. Include worked diagrams and regression checks. Original practice; difficulty and rank readiness remain uncalibrated.

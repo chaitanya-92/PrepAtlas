@@ -443,3 +443,12 @@ test('Grammar AIR 1 batch 1: foundational grammar and subject verb agreement',()
  assert.deepEqual(slots,[8,8,8,8,8]);assert.deepEqual(counts,{'VARC-GR-1-1':5,'VARC-GR-1-2':5,'VARC-GR-1-3':5,'VARC-GR-1-4':5,'VARC-GR-3-1':5,'VARC-GR-3-2':5,'VARC-GR-2-4':10});
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'grammar',title:'Grammar',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('grammarAir1Batch1'));
 });
+
+test('Grammar AIR 1 batch 2: tenses, modals and verb patterns',()=>{
+ const bank=read('varc/grammar-air1-batch2.json'),prior=['grammar-practice','grammar-air1-batch1'].flatMap(f=>read('varc/'+f+'.json')),ids=new Set(read('varc/grammar.json').flatMap(m=>m.concepts).map(c=>c.id)),slots=[0,0,0,0,0],counts={};
+ assert.equal(bank.length,40);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,130);assert.equal(new Set([...prior,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,130);
+ for(const q of [...prior,...bank]){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution&&Number.isFinite(q.expected)&&q.expected>0);}
+ for(const q of bank){slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=65);assert.equal(q.source,'original-practice');counts[q.concept]=(counts[q.concept]||0)+1;}
+ assert.deepEqual(slots,[8,8,8,8,8]);assert.deepEqual(counts,{'VARC-GR-2-1':8,'VARC-GR-2-2':8,'VARC-GR-2-3':8,'VARC-GR-2-5':8,'VARC-GR-2-6':8});
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'grammar',title:'Grammar',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);for(const name of ['grammarAir1Batch1','grammarAir1Batch2'])assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes(name));
+});
