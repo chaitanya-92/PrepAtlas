@@ -2,7 +2,7 @@ export function generateAnalogy(){
 const out=[],alpha="ABCDEFGHIJKLMNOPQRSTUVWXYZ",L=n=>alpha[((n-1)%26+26)%26],P=x=>alpha.indexOf(x)+1,range=(n,f)=>Array.from({length:n},(_,i)=>f(i)),shift=(s,k)=>[...s].map((c,i)=>L(P(c)+(typeof k==="function"?k(i):k))).join(""),rev=s=>[...s].reverse().join(""),rot=s=>s.slice(1)+s[0],sum=a=>a.reduce((x,y)=>x+y,0),prod=a=>a.reduce((x,y)=>x*y,1);
 const add=(id,prompt,answer,wrong,solution)=>{let opts=[...new Set([answer,...wrong].map(String))];if(opts.length<5)throw Error(id+" "+opts);opts=opts.slice(0,5);let k=(out.length*3+1)%5;out.push({id:"fresh-"+id+"-1",chapter:"Analogy",concept:id,type:id,difficulty:"Medium",prompt,answer:String(answer),options:opts.slice(k).concat(opts.slice(0,k)),solution,expected:30,source:"fresh-concept",reviewStatus:"pending-human-review"})};
 const n=(id,q,a,s,wrong=[])=>add(id,q,a,[...wrong,a+1,a-1,a+2,a-2,a+3,a-3],s);
-const word=`A-1|Lens : camera :: key : ?|Lock|Door;Desk;Window;Paper|An essential operating component is associated with the device.
+const word=`A-1|Lens : camera :: spoke : ?|Wheel|Road;Engine;Seat;Handle|Both are components of the containing object.
 A-2|Compass : direction :: thermometer : ?|Temperature|Distance;Speed;Mass;Pressure|Instrument to measured quantity.
 A-3|Chapter : book :: stanza : ?|Poem|Poet;Letter;Alphabet;Library|Part to whole, not the reverse.
 A-4|Seed : plant :: egg : ? (developmental origin)|Bird|Nest;Feather;Wing;Food|An earlier biological stage develops into the organism.
@@ -30,7 +30,7 @@ B-19|Snake : slither :: kangaroo : ?|Hop|Swim;Fly;Glide;Crawl|Characteristic mov
 B-20|Friction : heat :: heavy rain : ? (common immediate consequence)|Waterlogging|Drought;Frost;Sunrise;Eclipse|A cause can produce the paired effect.
 B-21|Compress : reduced volume :: evaporate : ?|Vapour formation|Freezing;Solidification;Condensation;Melting|Action and typical physical result.
 B-22|Blunt blade : sharpening :: loose screw : ?|Tightening|Painting;Cooling;Weighing;Polishing|Problem and targeted remedy.
-B-23|Seedling : mature plant :: larva : ? (complete metamorphosis, next stage)|Pupa|Egg;Adult before larva;Nest;Leaf|Developmental progression from larva to pupa; seedling to plant is later-stage progression.
+B-23|Egg : larva :: larva : ? (complete metamorphosis, next stage)|Pupa|Egg;Adult;Nest;Leaf|In complete metamorphosis, egg→larva→pupa→adult.
 B-24|Japan : Tokyo :: Portugal : ?|Lisbon|Madrid;Rome;Vienna;Athens|Country and capital city.
 B-25|Japan : yen :: Switzerland : ?|Swiss franc|Euro;Dollar;Rupee;Peso|Country and national currency.
 B-26|Entomology : insects :: ornithology : ?|Birds|Fungi;Rocks;Stars;Fish|Field and its object of study.

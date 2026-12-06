@@ -485,16 +485,16 @@
     "concept": "LR26-1-3",
     "type": "LR26-1-3",
     "difficulty": "Medium",
-    "prompt": "Order by typical containment: paragraph, page, word, book.",
-    "answer": "Word, paragraph, page, book",
+    "prompt": "Order by standard textual hierarchy: sentence, chapter, word, paragraph.",
+    "answer": "Word, sentence, paragraph, chapter",
     "options": [
-      "Page, word, paragraph, book",
-      "Word, paragraph, page, book",
-      "Paragraph, word, page, book",
-      "Book, page, paragraph, word",
-      "Word, page, paragraph, book"
+      "Paragraph, word, sentence, chapter",
+      "Word, sentence, paragraph, chapter",
+      "Chapter, sentence, paragraph, word",
+      "Word, paragraph, sentence, chapter",
+      "Sentence, word, paragraph, chapter"
     ],
-    "solution": "Smaller units combine into larger units in the stated hierarchy.",
+    "solution": "Words form sentences, sentences form paragraphs, paragraphs form chapters.",
     "expected": 35,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"
@@ -965,7 +965,7 @@
     "concept": "LR29-2-3",
     "type": "LR29-2-3",
     "difficulty": "Medium",
-    "prompt": "Undirected edges A-B,B-C,C-A,C-D,D-E,E-D (same edge counted once). Which edge is a bridge?",
+    "prompt": "Undirected edges A-B, B-C, C-A, C-D, D-E. Which of the listed edges is a bridge?",
     "answer": "C-D",
     "options": [
       "A-B",

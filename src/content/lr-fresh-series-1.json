@@ -565,16 +565,16 @@
     "concept": "1C-12",
     "type": "1C-12",
     "difficulty": "Medium",
-    "prompt": "9, 16, 25, 36, 49, ?",
-    "answer": "64",
+    "prompt": "21, 36, 55, 78, 105, ?",
+    "answer": "136",
     "options": [
-      "65",
-      "63",
-      "66",
-      "62",
-      "64"
+      "137",
+      "135",
+      "138",
+      "134",
+      "136"
     ],
-    "solution": "Pattern: cumulative sums of odd numbers. Next = 64.",
+    "solution": "Pattern: cumulative sums of the progression 3,7,11,…. Next = 136.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -854,7 +854,7 @@
       "249.832",
       "247.832"
     ],
-    "solution": "Increase each term by 20%. Next: 248.83199999999997.",
+    "solution": "Increase each term by 20%. Next: 248.832.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -885,16 +885,16 @@
     "concept": "1E-1",
     "type": "1E-1",
     "difficulty": "Medium",
-    "prompt": "Sum of digits transformation: 324 → ?",
-    "answer": "9",
+    "prompt": "324, 333, 342, 351, 360, ?",
+    "answer": "369",
     "options": [
-      "7",
-      "9",
-      "10",
-      "8",
-      "11"
+      "367",
+      "369",
+      "370",
+      "368",
+      "371"
     ],
-    "solution": "Add 3+2+4.",
+    "solution": "Add the sum of digits of the preceding term. Next: 369.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -905,16 +905,16 @@
     "concept": "1E-2",
     "type": "1E-2",
     "difficulty": "Medium",
-    "prompt": "Digit-product transformation: 324 → ?",
-    "answer": "24",
+    "prompt": "23, 29, 47, 75, 110, ?",
+    "answer": "110",
     "options": [
-      "23",
-      "26",
-      "22",
-      "24",
-      "25"
+      "109",
+      "112",
+      "108",
+      "110",
+      "111"
     ],
-    "solution": "Multiply 3×2×4.",
+    "solution": "Add the product of the preceding term's digits. Next: 110.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -925,16 +925,16 @@
     "concept": "1E-3",
     "type": "1E-3",
     "difficulty": "Medium",
-    "prompt": "Find the absolute difference of the digits of 72.",
-    "answer": "5",
+    "prompt": "32, 33, 33, 33, ?",
+    "answer": "33",
     "options": [
-      "5",
-      "6",
-      "4",
-      "7",
-      "3"
+      "33",
+      "34",
+      "32",
+      "35",
+      "31"
     ],
-    "solution": "Subtract the smaller digit from the larger.",
+    "solution": "Add the absolute difference of the two digits. Next: 33.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -965,16 +965,16 @@
     "concept": "1E-5",
     "type": "1E-5",
     "difficulty": "Medium",
-    "prompt": "Concatenate 7 and 4 in that order.",
-    "answer": "74",
+    "prompt": "2, 23, 234, 2345, ?",
+    "answer": "23456",
     "options": [
-      "75",
-      "73",
-      "76",
-      "72",
-      "74"
+      "23457",
+      "23455",
+      "23458",
+      "23454",
+      "23456"
     ],
-    "solution": "Join the written digits, without adding.",
+    "solution": "Append the next consecutive digit on the right.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -1025,16 +1025,16 @@
     "concept": "1E-8",
     "type": "1E-8",
     "difficulty": "Medium",
-    "prompt": "30, 33, 39, 51, 57, ?",
-    "answer": "69",
+    "prompt": "34, 25, 29, 85, 89, ?",
+    "answer": "145",
     "options": [
-      "69",
-      "70",
-      "68",
-      "71",
-      "67"
+      "145",
+      "146",
+      "144",
+      "147",
+      "143"
     ],
-    "solution": "Add the sum of digits of the preceding term. Next: 69.",
+    "solution": "Replace each term by the sum of its squared digits. Next: 145.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -1345,16 +1345,16 @@
     "concept": "2B-2",
     "type": "2B-2",
     "difficulty": "Medium",
-    "prompt": "Z, V, R, N, ?",
-    "answer": "J",
+    "prompt": "Z, W, T, Q, ?",
+    "answer": "N",
     "options": [
-      "M",
+      "Q",
+      "R",
       "N",
-      "J",
-      "K",
-      "L"
+      "O",
+      "P"
     ],
-    "solution": "Move back 4 positions.",
+    "solution": "Move back 3 positions.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -1725,16 +1725,16 @@
     "concept": "2D-5",
     "type": "2D-5",
     "difficulty": "Medium",
-    "prompt": "A, H, ?",
-    "answer": "A",
+    "prompt": "Which letter has an alphabet position equal to the cube of 2?",
+    "answer": "H",
     "options": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
     ],
-    "solution": "Use consecutive cube positions with cyclic wrap after Z.",
+    "solution": "2³=8, so the letter is H.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -2405,16 +2405,16 @@
     "concept": "1C-12",
     "type": "1C-12",
     "difficulty": "Medium",
-    "prompt": "16, 25, 36, 49, 64, ?",
-    "answer": "81",
+    "prompt": "36, 55, 78, 105, 136, ?",
+    "answer": "171",
     "options": [
-      "80",
-      "83",
-      "79",
-      "81",
-      "82"
+      "170",
+      "173",
+      "169",
+      "171",
+      "172"
     ],
-    "solution": "Pattern: cumulative sums of odd numbers. Next = 81.",
+    "solution": "Pattern: cumulative sums of the progression 3,7,11,…. Next = 171.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -2694,7 +2694,7 @@
       "496.664",
       "499.664"
     ],
-    "solution": "Increase each term by 20%. Next: 497.66399999999993.",
+    "solution": "Increase each term by 20%. Next: 497.664.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -2725,16 +2725,16 @@
     "concept": "1E-1",
     "type": "1E-1",
     "difficulty": "Medium",
-    "prompt": "Sum of digits transformation: 447 → ?",
-    "answer": "15",
+    "prompt": "447, 462, 474, 489, 510, ?",
+    "answer": "516",
     "options": [
-      "15",
-      "16",
-      "14",
-      "17",
-      "13"
+      "516",
+      "517",
+      "515",
+      "518",
+      "514"
     ],
-    "solution": "Add 4+4+7.",
+    "solution": "Add the sum of digits of the preceding term. Next: 516.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -2745,16 +2745,16 @@
     "concept": "1E-2",
     "type": "1E-2",
     "difficulty": "Medium",
-    "prompt": "Digit-product transformation: 447 → ?",
-    "answer": "112",
+    "prompt": "36, 54, 74, 102, 102, ?",
+    "answer": "102",
     "options": [
-      "114",
-      "110",
-      "112",
-      "113",
-      "111"
+      "104",
+      "100",
+      "102",
+      "103",
+      "101"
     ],
-    "solution": "Multiply 4×4×7.",
+    "solution": "Add the product of the preceding term's digits. Next: 102.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -2765,16 +2765,16 @@
     "concept": "1E-3",
     "type": "1E-3",
     "difficulty": "Medium",
-    "prompt": "Find the absolute difference of the digits of 83.",
-    "answer": "5",
+    "prompt": "43, 44, 44, 44, ?",
+    "answer": "44",
     "options": [
-      "6",
-      "4",
-      "7",
-      "3",
-      "5"
+      "45",
+      "43",
+      "46",
+      "42",
+      "44"
     ],
-    "solution": "Subtract the smaller digit from the larger.",
+    "solution": "Add the absolute difference of the two digits. Next: 44.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -2805,16 +2805,16 @@
     "concept": "1E-5",
     "type": "1E-5",
     "difficulty": "Medium",
-    "prompt": "Concatenate 11 and 7 in that order.",
-    "answer": "117",
+    "prompt": "3, 34, 345, 3456, ?",
+    "answer": "34567",
     "options": [
-      "116",
-      "119",
-      "115",
-      "117",
-      "118"
+      "34566",
+      "34569",
+      "34565",
+      "34567",
+      "34568"
     ],
-    "solution": "Join the written digits, without adding.",
+    "solution": "Append the next consecutive digit on the right.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -2865,16 +2865,16 @@
     "concept": "1E-8",
     "type": "1E-8",
     "difficulty": "Medium",
-    "prompt": "34, 41, 46, 56, 67, ?",
-    "answer": "80",
+    "prompt": "46, 52, 29, 85, 89, ?",
+    "answer": "145",
     "options": [
-      "81",
-      "79",
-      "82",
-      "78",
-      "80"
+      "146",
+      "144",
+      "147",
+      "143",
+      "145"
     ],
-    "solution": "Add the sum of digits of the preceding term. Next: 80.",
+    "solution": "Replace each term by the sum of its squared digits. Next: 145.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"
@@ -3185,16 +3185,16 @@
     "concept": "2B-2",
     "type": "2B-2",
     "difficulty": "Medium",
-    "prompt": "Y, R, K, D, ?",
-    "answer": "W",
+    "prompt": "Y, U, Q, M, ?",
+    "answer": "I",
     "options": [
-      "A",
-      "W",
-      "X",
-      "Y",
-      "Z"
+      "M",
+      "I",
+      "J",
+      "K",
+      "L"
     ],
-    "solution": "Move back 7 positions.",
+    "solution": "Move back 4 positions.",
     "expected": 35,
     "reviewStatus": "pending-human-review",
     "source": "fresh-concept"

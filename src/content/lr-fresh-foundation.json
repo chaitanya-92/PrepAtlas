@@ -565,16 +565,16 @@
     "concept": "3C-6",
     "type": "3C-6",
     "difficulty": "Medium",
-    "prompt": "P 6 @ U 3 H $ 8 I 5 D\nHow many disjoint two-element groups can be formed from the left, leaving a final unpaired element if needed?",
-    "answer": "5",
+    "prompt": "In CEFG, how many unordered letter pairs have alphabet-rank distance equal to their position distance?",
+    "answer": "3",
     "options": [
-      "6",
       "4",
-      "7",
-      "3",
-      "5"
+      "2",
+      "5",
+      "1",
+      "3"
     ],
-    "solution": "Divide length by two and round down.",
+    "solution": "Compare each pair of positions with the corresponding alphabet-rank gap.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"
@@ -1145,16 +1145,16 @@
     "concept": "4E-3",
     "type": "4E-3",
     "difficulty": "Medium",
-    "prompt": "D D _ Q P D D _ Q P D D P _ P D D P Q _\nFill the blanks using a nested five-character repeat.",
-    "answer": "PPQP",
+    "prompt": "A B _ B X D D _ A B A B X _ D X A B A _ X D D X\nFill the blanks using a repeated composite block containing a shorter motif and a separator.",
+    "answer": "AXDB",
     "options": [
-      "PPQS",
-      "PPQT",
-      "PPQP",
-      "PPQQ",
-      "PPQR"
+      "AXDE",
+      "AXDF",
+      "AXDB",
+      "AXDC",
+      "AXDD"
     ],
-    "solution": "Repeat DDPQP and read blank positions from left to right.",
+    "solution": "Repeat ABABXDDX and read blank positions from left to right.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"
@@ -1473,10 +1473,10 @@
     "prompt": "Which word can be formed using all letters of OPST exactly once?",
     "answer": "STOP",
     "options": [
-      "POSTS",
-      "POTSX",
+      "PORT",
+      "PLOT",
       "SOOT",
-      "SPOTX",
+      "SLOT",
       "STOP"
     ],
     "solution": "Check available letters and multiplicities.",
@@ -2662,7 +2662,7 @@
     "concept": "MC-D-4",
     "type": "MC-D-4",
     "difficulty": "Medium",
-    "prompt": "Use the same rule for every circle.\nCircle 1: 3, 4, 6 → 6\nCircle 2: 4, 5, 7 → 13\nCircle 3: 5, 6, 8 → 22\nCircle 4: 6, 7, 9 → ?",
+    "prompt": "Use the same rule for every circle. Outer values are ordered; output is centre.\nCircle 1: 3, 4, 6 → 6\nCircle 2: 4, 5, 7 → 13\nCircle 3: 5, 6, 8 → 22\nCircle 4: 6, 7, 9 → ?",
     "answer": "33",
     "options": [
       "35",
@@ -2682,16 +2682,16 @@
     "concept": "MC-D-5",
     "type": "MC-D-5",
     "difficulty": "Medium",
-    "prompt": "Use the same rule for every square.\nSquare 1: 3, 4, 7, 8 → 22\nSquare 2: 5, 5, 8, 10 → 28\nSquare 3: 7, 6, 9, 12 → 34\nSquare 4: 9, 7, 10, 14 → ?",
-    "answer": "40",
+    "prompt": "Use the same rule for every square. Inputs are top-left, top-right, bottom-right; output is bottom-left.\nSquare 1: 13, 4, 7 → 16\nSquare 2: 16, 5, 8 → 19\nSquare 3: 19, 6, 9 → 22\nSquare 4: 22, 7, 10 → ?",
+    "answer": "25",
     "options": [
-      "41",
-      "39",
-      "42",
-      "38",
-      "40"
+      "26",
+      "24",
+      "27",
+      "23",
+      "25"
     ],
-    "solution": "For clockwise corners, add opposite-pair totals.",
+    "solution": "The listed corners are top-left, top-right, bottom-right; find bottom-left so opposite diagonal totals are equal.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"
@@ -2702,16 +2702,16 @@
     "concept": "MC-D-6",
     "type": "MC-D-6",
     "difficulty": "Medium",
-    "prompt": "Use the same rule for every cross.\nCross 1: 3, 4, 7, 8 → 53\nCross 2: 5, 5, 8, 10 → 90\nCross 3: 7, 6, 9, 12 → 135\nCross 4: 9, 7, 10, 14 → ?",
-    "answer": "188",
+    "prompt": "Use the same rule for every cross. Inputs are top, right, bottom, left; output is centre.\nCross 1: 15, 4, 16, 5 → 22\nCross 2: 17, 5, 17, 6 → 23\nCross 3: 19, 6, 18, 7 → 24\nCross 4: 21, 7, 19, 8 → ?",
+    "answer": "25",
     "options": [
-      "186",
-      "188",
-      "189",
-      "187",
-      "190"
+      "23",
+      "25",
+      "26",
+      "24",
+      "27"
     ],
-    "solution": "For arms in top,right,bottom,left order, sum opposite products.",
+    "solution": "Arms listed top,right,bottom,left. Centre equals vertical sum minus horizontal sum.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"
@@ -3282,16 +3282,16 @@
     "concept": "3C-6",
     "type": "3C-6",
     "difficulty": "Medium",
-    "prompt": "R 7 % A 4 M # 9 E 2 K\nHow many disjoint two-element groups can be formed from the left, leaving a final unpaired element if needed?",
-    "answer": "5",
+    "prompt": "In BDFG, how many unordered letter pairs have alphabet-rank distance equal to their position distance?",
+    "answer": "1",
     "options": [
-      "6",
-      "4",
-      "7",
+      "2",
+      "0",
       "3",
-      "5"
+      "-1",
+      "1"
     ],
-    "solution": "Divide length by two and round down.",
+    "solution": "Compare each pair of positions with the corresponding alphabet-rank gap.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"
@@ -3862,16 +3862,16 @@
     "concept": "4E-3",
     "type": "4E-3",
     "difficulty": "Medium",
-    "prompt": "G G _ H T G G _ H T G G T _ T G G T H _\nFill the blanks using a nested five-character repeat.",
-    "answer": "TTHT",
+    "prompt": "G H _ H X T T _ G H G H X _ T X G H G _ X T T X\nFill the blanks using a repeated composite block containing a shorter motif and a separator.",
+    "answer": "GXTH",
     "options": [
-      "TTHW",
-      "TTHX",
-      "TTHT",
-      "TTHU",
-      "TTHV"
+      "GXTK",
+      "GXTL",
+      "GXTH",
+      "GXTI",
+      "GXTJ"
     ],
-    "solution": "Repeat GGTHT and read blank positions from left to right.",
+    "solution": "Repeat GHGHXTTX and read blank positions from left to right.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"
@@ -4192,7 +4192,7 @@
     "options": [
       "TREE",
       "TART",
-      "RATEE",
+      "RACE",
       "TAPE",
       "TEAR"
     ],
@@ -5278,16 +5278,16 @@
     "concept": "MC-C-6",
     "type": "MC-C-6",
     "difficulty": "Medium",
-    "prompt": "Complete the common letter relationship:\nU   Z\nV   A\nW   B\nX   ?",
-    "answer": "C",
+    "prompt": "Complete the common letter relationship:\nV   B\nW   C\nX   D\nY   ?",
+    "answer": "E",
     "options": [
-      "D",
-      "E",
       "F",
       "G",
-      "C"
+      "H",
+      "I",
+      "E"
     ],
-    "solution": "Advance 5 with cyclic wrap.",
+    "solution": "Advance 6 with cyclic wrap.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review",
@@ -5295,19 +5295,19 @@
       "kind": "grid",
       "cells": [
         [
-          "U",
-          "Z"
-        ],
-        [
           "V",
-          "A"
-        ],
-        [
-          "W",
           "B"
         ],
         [
+          "W",
+          "C"
+        ],
+        [
           "X",
+          "D"
+        ],
+        [
+          "Y",
           "?"
         ]
       ]
@@ -5379,7 +5379,7 @@
     "concept": "MC-D-4",
     "type": "MC-D-4",
     "difficulty": "Medium",
-    "prompt": "Use the same rule for every circle.\nCircle 1: 4, 5, 6 → 14\nCircle 2: 5, 6, 7 → 23\nCircle 3: 6, 7, 8 → 34\nCircle 4: 7, 8, 9 → ?",
+    "prompt": "Use the same rule for every circle. Outer values are ordered; output is centre.\nCircle 1: 4, 5, 6 → 14\nCircle 2: 5, 6, 7 → 23\nCircle 3: 6, 7, 8 → 34\nCircle 4: 7, 8, 9 → ?",
     "answer": "47",
     "options": [
       "49",
@@ -5399,16 +5399,16 @@
     "concept": "MC-D-5",
     "type": "MC-D-5",
     "difficulty": "Medium",
-    "prompt": "Use the same rule for every square.\nSquare 1: 4, 5, 7, 8 → 24\nSquare 2: 6, 6, 8, 10 → 30\nSquare 3: 8, 7, 9, 12 → 36\nSquare 4: 10, 8, 10, 14 → ?",
-    "answer": "42",
+    "prompt": "Use the same rule for every square. Inputs are top-left, top-right, bottom-right; output is bottom-left.\nSquare 1: 14, 5, 7 → 16\nSquare 2: 17, 6, 8 → 19\nSquare 3: 20, 7, 9 → 22\nSquare 4: 23, 8, 10 → ?",
+    "answer": "25",
     "options": [
-      "43",
-      "41",
-      "44",
-      "40",
-      "42"
+      "26",
+      "24",
+      "27",
+      "23",
+      "25"
     ],
-    "solution": "For clockwise corners, add opposite-pair totals.",
+    "solution": "The listed corners are top-left, top-right, bottom-right; find bottom-left so opposite diagonal totals are equal.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"
@@ -5419,16 +5419,16 @@
     "concept": "MC-D-6",
     "type": "MC-D-6",
     "difficulty": "Medium",
-    "prompt": "Use the same rule for every cross.\nCross 1: 4, 5, 7, 8 → 68\nCross 2: 6, 6, 8, 10 → 108\nCross 3: 8, 7, 9, 12 → 156\nCross 4: 10, 8, 10, 14 → ?",
-    "answer": "212",
+    "prompt": "Use the same rule for every cross. Inputs are top, right, bottom, left; output is centre.\nCross 1: 16, 5, 16, 5 → 22\nCross 2: 18, 6, 17, 6 → 23\nCross 3: 20, 7, 18, 7 → 24\nCross 4: 22, 8, 19, 8 → ?",
+    "answer": "25",
     "options": [
-      "210",
-      "212",
-      "213",
-      "211",
-      "214"
+      "23",
+      "25",
+      "26",
+      "24",
+      "27"
     ],
-    "solution": "For arms in top,right,bottom,left order, sum opposite products.",
+    "solution": "Arms listed top,right,bottom,left. Centre equals vertical sum minus horizontal sum.",
     "expected": 30,
     "source": "fresh-concept",
     "reviewStatus": "pending-human-review"

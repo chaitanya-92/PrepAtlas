@@ -15,7 +15,7 @@ code("A-8",rotate,"move the first letter to the end");
 code("A-9",swap,"swap adjacent pairs, leaving a final unpaired letter");
 code("A-10",s=>shift(rev(s),2),"reverse then shift +2");
 code("A-11",s=>shift(s,(_,c)=>"AEIOU".includes(c)?1:-1),"vowels +1 and consonants −1, cyclic");
-code("A-12",s=>[...s].map((c,i)=>i%2?c:L(27-P(c))).join(""),"reflect odd positions and retain even positions");
+code("A-12",s=>[...s].map((c,i)=>L(27-P(c)+(i%2?0:1))).join(""),"reflect every letter, then advance odd positions by one");
 const direct=`B-1|Mapping P→7, L→2, A→9, N→4, T→6. Encode PLANT.|72946|72964;72496;97246;24679|Read the code for each original letter in order.
 B-2|Mapping D→K, O→R, G→M, S→T. Decode RMK.|OGD|DOG;GOD;ODS;SGD|Invert each substitution: R→O,M→G,K→D.
 B-3|MAP→KRT, PEN→TUV using direct one-to-one mapping. Encode PAN.|TRV|KRV;TUV;TRU;KTV|P=T,A=R,N=V.

@@ -40,7 +40,7 @@ const replaced=arr.map(x=>/^[A-Z]$/.test(x)?L(P(x)+1):x);letter("3C-2",`${s}\nRe
 element("3C-3","Interchange first and last elements. What is now first?",arr.at(-1),"Swap only the stated positions.");
 element("3C-4","Reverse the entire sequence. Which element is third from the left?",arr.at(-3),"Third from right becomes third from left.");
 let sorted=arr.filter(x=>/^\d$/.test(x)).map(Number).sort((x,y)=>x-y);num("3C-5",`${s}\nExtract digits and sort ascending. Which is second?`,sorted[1],"Sort only the numerical elements.");
-num("3C-6",`${s}\nHow many disjoint two-element groups can be formed from the left, leaving a final unpaired element if needed?`,Math.floor(arr.length/2),"Divide length by two and round down.");
+const pairWord=v?"BDFG":"CEFG";let pairCount=0;for(let x=0;x<pairWord.length;x++)for(let y=x+1;y<pairWord.length;y++)if(Math.abs(P(pairWord[x])-P(pairWord[y]))===y-x)pairCount++;num("3C-6",`In ${pairWord}, how many unordered letter pairs have alphabet-rank distance equal to their position distance?`,pairCount,"Compare each pair of positions with the corresponding alphabet-rank gap.");
 let x3=583+v*123,changed=Number(ds(x3).reverse().join(""));num("3C-7",`Reverse the digits of ${x3} and add ${b}. What is the result?`,changed+b,`Reversed value ${changed}; add ${b}.`);
 element("3C-8","Remove all symbols, then reverse the remaining sequence. Which element comes first?",arr.at(-1),"Filter symbols and reverse.");
 let mixed=arr.filter(x=>/^[A-Z0-9]$/.test(x));element("3C-9","Remove symbols, then swap the first two remaining elements. Which element is now second?",mixed[0],"Apply removal first, then interchange.");
@@ -73,7 +73,7 @@ pattern("4D-3",v?"R7#":"K4@",12,[1,5,9],"a repeating mixed block");
 runs("4D-4",range(5,j=>String(b+j).repeat(j+1)),"Digit increases by one and run length grows by one.",range(4,j=>String(b+4).repeat(j+6)));
 pattern("4E-1",v?"RKT":"DMQ",12,[1,5,7],"the shortest repeated three-letter block");
 pattern("4E-2",v?"GJH":"NPS",12,[2,3,8,9],"a repeated three-letter block across boundaries");
-pattern("4E-3",v?"GGTHT":"DDPQP",20,[2,7,13,19],"a nested five-character repeat");
+pattern("4E-3",v?"GHGHXTTX":"ABABXDDX",24,[2,7,13,19],"a repeated composite block containing a shorter motif and a separator");
 choice("4E-4",`Only the fragment ${v?"ABAB":"XYXY"} is given, with no rule specified. Which claim is justified?`,"Several continuations can fit",["Only a two-letter cycle is possible","The next character must be Z","The next character must repeat the final letter","The pattern is impossible"],"A finite fragment cannot uniquely specify an unrestricted rule.");
 // Alphabet test
 chapter="Alphabet Test";
@@ -92,7 +92,7 @@ let words=v?["CART","CAR","CARE","CAMP","CANE"]:["BAND","BANK","BAN","BARK","BAG
 let testWord=v?"BDGJ":"CFHL",count=0;for(let i=0;i<testWord.length;i++)for(let j=i+1;j<testWord.length;j++)if(Math.abs(P(testWord[j])-P(testWord[i]))===j-i)count++;
 num("AT-C-1",`In ${testWord}, how many letter pairs have alphabet-rank distance equal to their positional distance?`,count,"Test every unordered pair.");
 let freq=v?"ASSESS":"SUCCESS";num("AT-C-2",`How many distinct letters in ${freq}?`,new Set(freq).size,"Count unique characters.");
-let pool=v?"RTAE":"OPST";choice("AT-C-3",`Which word can be formed using all letters of ${pool} exactly once?`,v?"TEAR":"STOP","Check available letters and multiplicities.",v?["TREE","TART","RATEE","TAPE"]:["POSTS","POTSX","SOOT","SPOTX"]);
+let pool=v?"RTAE":"OPST";choice("AT-C-3",`Which word can be formed using all letters of ${pool} exactly once?`,v?"TEAR":"STOP","Check available letters and multiplicities.",v?["TREE","TART","RACE","TAPE"]:["PORT","PLOT","SOOT","SLOT"]);
 num("AT-C-4",`How many vowels in ${word}?`,[...word].filter(c=>"AEIOU".includes(c)).length,"Count A,E,I,O,U.");
 // Number test
 chapter="Number Test";let z=5384+v*1203,zs=ds(z);
@@ -133,15 +133,15 @@ lm("MC-C-2",range(4,j=>[L(a+j),L(b+j)]),([x,y])=>L(P(x)+P(y)),"Add alphabet rank
 lm("MC-C-3",range(4,j=>[L(a+9+j*2),L(b+j)]),([x,y])=>L(P(x)-P(y)),"Subtract second rank from first.");
 lm("MC-C-4",range(4,j=>[L(a+j*3)]),([x])=>L(27-P(x)),"Opposite alphabet ranks sum to 27.");
 let assoc=range(4,j=>[L(a+j*2)]),ans=P(assoc.at(-1)[0])*2;num("MC-C-5","Use common letter-number rule: "+assoc.map((r,i)=>r[0]+" → "+(i===3?"?":P(r[0])*2)).join("; "),ans,"Double the alphabet rank.");
-lm("MC-C-6",range(4,j=>[L(21+j)]),([x])=>L(P(x)+5),"Advance 5 with cyclic wrap.");
-const shape=(id,label,rows,f,sol)=>{let a=f(rows.at(-1)),q=rows.map((r,j)=>`${label} ${j+1}: ${r.join(", ")} → ${j===rows.length-1?"?":f(r)}`).join("\n");num(id,`Use the same rule for every ${label.toLowerCase()}.\n${q}`,a,sol)};
+lm("MC-C-6",range(4,j=>[L(21+v+j)]),([x])=>L(P(x)+5+v),`Advance ${5+v} with cyclic wrap.`);
+const shape=(id,label,rows,f,sol)=>{let a=f(rows.at(-1)),q=rows.map((r,j)=>`${label} ${j+1}: ${r.join(", ")} → ${j===rows.length-1?"?":f(r)}`).join("\n");num(id,`Use the same rule for every ${label.toLowerCase()}.${id==="MC-D-5"?" Inputs are top-left, top-right, bottom-right; output is bottom-left.":id==="MC-D-6"?" Inputs are top, right, bottom, left; output is centre.":id==="MC-D-4"?" Outer values are ordered; output is centre.":""}\n${q}`,a,sol)};
 let two=range(4,j=>[a+j*2,b+j]),three=range(4,j=>[a+j,b+j,6+j]),four=range(4,j=>[a+j*2,b+j,7+j,8+j*2]);
 shape("MC-D-1","Triangle",two,([x,y])=>x+y,"Top equals sum of base values.");
 shape("MC-D-2","Triangle",two,([x,y])=>x*y,"Top equals product of base values.");
 shape("MC-D-3","Circle",three,r=>sum(r),"Centre equals sum of outer values.");
 shape("MC-D-4","Circle",three,([x,y,z])=>x*y-z,"Multiply first two outer values and subtract third.");
-shape("MC-D-5","Square",four,([a,b,c,d])=>(a+c)+(b+d),"For clockwise corners, add opposite-pair totals.");
-shape("MC-D-6","Cross",four,([a,b,c,d])=>a*c+b*d,"For arms in top,right,bottom,left order, sum opposite products.");
+shape("MC-D-5","Square",range(4,j=>[a+10+j*3,b+j,7+j]),([tl,tr,br])=>tl+br-tr,"The listed corners are top-left, top-right, bottom-right; find bottom-left so opposite diagonal totals are equal.");
+shape("MC-D-6","Cross",range(4,j=>[a+12+j*2,b+j,16+j,5+j]),([top,right,bottom,left])=>top+bottom-right-left,"Arms listed top,right,bottom,left. Centre equals vertical sum minus horizontal sum.");
 }
 return out;
 }
