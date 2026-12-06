@@ -1,0 +1,28 @@
+# LR + AR AIR 1 coverage audit
+
+Official 2027: LR 60; AR 10; total 150; 120 minutes; five options; no negative marking. Official source: https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf (page 2). These are broad official domains, not an exhaustive official chapter list.
+
+## Delivered in this commit
+- All nine existing AR chapters registered, with 27 introductory concept entries, worked examples, variants and recall. Figure Classification distinguishes AR from verbal Classification.
+- 207 original timed AR questions; 48 additional LR items (24 conditional selection and 24 multiple-solution scheduling). Offline deterministic source, stable IDs and normal practice / CET test integration. Grid and symbol figures use existing visual UI, including stacked grid-shaped answer options. Difficulty labels are provisional, and variants sharing a rule are not independent difficulty calibration.
+- Structural validation and independent subset and schedule enumeration test supplied. No official PYQ import, external educator review or population calibration claimed.
+
+## Remaining AIR 1 expansion (targets, not official weights)
+LR: verify every concept has at least 10 fresh non-template questions. Prioritize linear, circular, parallel-row, square and mixed-facing seats; multi-variable floors, boxes, scheduling, ranking and matching; branching and non-unique solutions; conditional selection and allocation; machine input-output; advanced syllogism, assumptions, conclusions, arguments, cause-effect, critical reasoning; data sufficiency, routes, tournaments, Venn, formal logic; speed drills for all foundation chapters. Aim for 60/60 in 44 minutes across unseen sectionals.
+AR: expand to unlabeled and multi-rule series, missing/wrong figure, figure analogy, odd figure, horizontal/vertical/diagonal reflection, paper folding/cutting, hidden figures and rotated motifs, cube nets and arbitrary dice views, complex overlapping figure counting, 2×2 and 3×3 matrices, figure completion, pattern assembly, rotations/translations, fill/count changes, overlays and multiple simultaneous rules. Add vector-drawn options, complex freeform figures, visual accessibility, distractor audits and unseen 10-question sectionals (7-minute training budget). Aim for 10/10. Use original or licensed questions; record PYQ source/slot and independently verify keys before calling them PYQs.
+
+## Release gates
+Test every generated key with an independent solver or reviewer, review ambiguity and figure legibility, enforce five distinct options and stable IDs, test chapter filters and exam selection, use fresh first-attempt accuracy and time, and review wrong/slow/skipped items. Aim for repeated perfect unseen sectionals, not a rank guarantee. No educator review or app build was performed by the authoring connector.
+
+## Advanced AR batch
+- Eight new concepts (four figure series and four matrix), each with 12 timed items and four separate lesson exercises: 96 new MCQs, 32 lesson exercises. Total AR timed bank: 303. Vector-rendered 4×4 panel grids with missing-cell placeholders, accessible labels and five choices. Rule families are stated to avoid mathematically underdetermined puzzles; further exam-like unlabeled patterns and educator review remain necessary.
+- Independent coordinate-transform and Boolean-overlay tests verify the keys and unique possible answers for the new timed items. A 30-sectional non-overlap check verifies the available inventory, not official exam equivalence.
+
+## Advanced spatial batch
+12 concepts, 144 timed MCQs, 48 lesson exercises. Added Figure Completion and Pattern Assembly as internal chapters. Total 447 timed AR items across 11 chapters. Independent inverse-fold and motif/reconstruction solvers check keys; 44 disjoint 10-question sectionals supported. Responsive panels support varying grid sizes. Freeform geometric figures, actual PYQs and independent educator review remain outstanding.
+
+## Advanced cubes, dice and counting figures
+13 new concepts, 156 timed items (84 cube/dice, 72 counting) and 52 lesson exercises. Total 603 timed AR questions. Vector dice, cube nets, cuboid schematics and sparse/crossed lattices. Integer lattice corner restriction excludes half-cell crossings; broader freeform figures remain outstanding. Independent boundary polynomial, orientation, net and perimeter verification passed for timed keys. Provisional difficulty and independent educator review remain.
+
+## Advanced figure transformations
+15 concepts, 180 timed items (60 each in figure analogy, figure classification, mirror/water images), 60 lesson exercises. Total 783 timed AR items. Shared vector renderer draws symbols, arrows and fixed block glyphs in questions, options and answer comparisons; no font-dependent reflection. Independent coordinate and classification checks validate the timed keys. The compound-rule families are specified, so unrestricted pattern inference, freeform figures and independent educator/PYQ review remain outstanding. 78 disjoint sectional capacity.
