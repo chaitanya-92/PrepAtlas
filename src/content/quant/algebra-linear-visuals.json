@@ -1,0 +1,386 @@
+{
+  "QA03-6-1": {
+    "steps": [
+      "Collect variable terms",
+      "Isolate constant",
+      "Divide by nonzero coefficient"
+    ],
+    "prevention": "Do not change a sign without applying an equivalent operation.",
+    "trace": [
+      "Add 2 to both sides: 3x=15. Divide by 3: x=5."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Original constant",
+        "13"
+      ],
+      [
+        "Add",
+        "2"
+      ],
+      [
+        "Coefficient",
+        "3"
+      ],
+      [
+        "Answer",
+        "5"
+      ]
+    ]
+  },
+  "QA03-6-2": {
+    "steps": [
+      "Expand brackets",
+      "Collect like terms",
+      "Isolate and check x"
+    ],
+    "prevention": "A negative multiplier applies to every term inside brackets.",
+    "trace": [
+      "(4−1)x=6; x=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Net coefficient",
+        "3"
+      ],
+      [
+        "Constant",
+        "6"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-6-3": {
+    "steps": [
+      "Find denominator LCM",
+      "Multiply every term",
+      "Solve and substitute"
+    ],
+    "prevention": "Multiplying only one term by the LCM changes the equation.",
+    "trace": [
+      "Multiply by 12: 4(x+2)+3(x−1)=26. Thus (7)x=21; x=3."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Common multiple",
+        "12"
+      ],
+      [
+        "Net coefficient",
+        "7"
+      ],
+      [
+        "Constant",
+        "21"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-7-1": {
+    "steps": [
+      "Record forbidden denominator zeros",
+      "Clear denominators",
+      "Reject excluded candidates"
+    ],
+    "prevention": "A candidate equal to an excluded value is not a solution.",
+    "trace": [
+      "x≠2. Cancel the common factor to obtain x+2=4; candidate x=2. It is excluded, so no solution."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Excluded value",
+        "2"
+      ],
+      [
+        "Candidate",
+        "2"
+      ],
+      [
+        "Result",
+        "No solution"
+      ],
+      [
+        "Answer",
+        "No solution"
+      ]
+    ]
+  },
+  "QA03-7-2": {
+    "steps": [
+      "Reduce to Ax=B",
+      "Check zero coefficient",
+      "Classify solution set"
+    ],
+    "prevention": "Do not divide by a symbolic coefficient before checking its zero case.",
+    "trace": [
+      "(k−2)x=0. The coefficient must vanish; k=2. The right side is 0, giving infinitely many solutions."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Net coefficient",
+        "k−2"
+      ],
+      [
+        "Right side",
+        "0"
+      ],
+      [
+        "Required k",
+        "2"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-7-3": {
+    "steps": [
+      "Group target variable terms",
+      "Factor the target",
+      "Divide and verify"
+    ],
+    "prevention": "Do not divide by a potentially zero coefficient without a condition.",
+    "trace": [
+      "Isolate p=(11−1q)/2; substitute q=3: p=4."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Known contribution",
+        "3"
+      ],
+      [
+        "Remaining",
+        "8"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-8-1": {
+    "steps": [
+      "Choose one integer variable",
+      "Express all terms",
+      "Solve and verify parity"
+    ],
+    "prevention": "Check integer and parity constraints after solving.",
+    "trace": [
+      "Let smallest be x; sum=3x+3=9. x=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Number of terms",
+        "3"
+      ],
+      [
+        "Step",
+        "1"
+      ],
+      [
+        "Offset sum",
+        "3"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-8-2": {
+    "steps": [
+      "Draw the age timeline",
+      "Translate the stated ratio",
+      "Solve current age and check"
+    ],
+    "prevention": "A ratio of ages changes over time; never carry it unchanged.",
+    "trace": [
+      "Let present age x. x+26+3=3(x+3); hence 2(x+3)=26, x=10."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Age gap",
+        "26"
+      ],
+      [
+        "Future younger age",
+        "13"
+      ],
+      [
+        "Present age",
+        "10"
+      ],
+      [
+        "Answer",
+        "10"
+      ]
+    ]
+  },
+  "QA03-8-3": {
+    "steps": [
+      "Write both cost formulas",
+      "Equate at break-even",
+      "Check units and costs"
+    ],
+    "prevention": "Do not confuse the equality point with a strict cheaper-than condition.",
+    "trace": [
+      "30+6x=40+4x; 2x=10; x=5."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Fixed-fee difference",
+        "10"
+      ],
+      [
+        "Rate difference",
+        "2"
+      ],
+      [
+        "Equal cost",
+        "60"
+      ],
+      [
+        "Answer",
+        "5"
+      ]
+    ]
+  },
+  "QA03-9-1": {
+    "steps": [
+      "Find conserved solute",
+      "Write final concentration equation",
+      "Solve added water amount"
+    ],
+    "prevention": "Do not add percentages directly.",
+    "trace": [
+      "Conserve solute: 24×20/100=(24+x)×10/100. x=24 litres."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Initial volume",
+        "24"
+      ],
+      [
+        "Target volume",
+        "48"
+      ],
+      [
+        "Water added",
+        "24"
+      ],
+      [
+        "Answer",
+        "24"
+      ]
+    ]
+  },
+  "QA03-9-2": {
+    "steps": [
+      "Read operations in order",
+      "Reverse the final operation first",
+      "Check by forward evaluation"
+    ],
+    "prevention": "Reversing operation order incorrectly gives a different result.",
+    "trace": [
+      "Undo operations: (9+2−5)/2=3."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "After undoing subtraction",
+        "11"
+      ],
+      [
+        "After undoing addition",
+        "6"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-9-3": {
+    "steps": [
+      "Split into signed linear equations",
+      "Apply interval restrictions",
+      "Verify and aggregate roots"
+    ],
+    "prevention": "Do not accept roots outside the stated interval.",
+    "trace": [
+      "Two candidates: x=-7, 1. Retain those at least -3: 1. Count=1."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Negative branch",
+        "-7"
+      ],
+      [
+        "Positive branch",
+        "1"
+      ],
+      [
+        "Lower bound",
+        "-3"
+      ],
+      [
+        "Answer",
+        "1"
+      ]
+    ]
+  }
+}
