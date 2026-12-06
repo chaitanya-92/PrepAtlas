@@ -1,0 +1,14 @@
+import {useState} from 'react';
+const colors=['#6366f1','#0d9488','#d97706','#be185d','#64748b'];
+const fmt=(v:number)=>String(Number(v.toFixed(2)));
+export function DIPieChart({kind,cells}:{kind:string;cells:string[][]}){
+ const [showValues,setShowValues]=useState(true);
+ const labels=cells.slice(1).map(row=>row[0]),series=cells[0]?.slice(1)||[],rows=cells.slice(1).map(row=>row.slice(1).map(Number)),degree=kind==='di-pie-degrees',whole=degree?360:100,unit=degree?'°':'%';
+ if(!labels.length||!series.length||rows.some(r=>r.length!==series.length||r.some(v=>!Number.isFinite(v)||v<0))||series.some((_,j)=>Math.abs(rows.reduce((s,r)=>s+r[j],0)-whole)>1e-6))return null;
+ const point=(a:number,r:number)=>[110+r*Math.cos(a),110+r*Math.sin(a)];
+ return <section className="pa-diagram" aria-label="Data interpretation pie charts">
+ <div className="row" style={{flexWrap:'wrap'}}>{labels.map((l,i)=><span key={i} style={{display:'inline-flex',alignItems:'center',gap:6,fontSize:12}}><span aria-hidden="true" style={{width:12,height:12,borderRadius:2,background:colors[i%colors.length]}}/>{l}</span>)}<button type="button" className="secondary" aria-pressed={showValues} onClick={()=>setShowValues(v=>!v)}>{showValues?'Hide values':'Show values'}</button></div>
+ <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(180px,1fr))',gap:12}}>{series.map((s,j)=>{let angle=-Math.PI/2;return <figure key={j} style={{margin:0,textAlign:'center'}}><figcaption><strong>{s}</strong></figcaption><svg viewBox="0 0 220 220" style={{width:'100%',maxWidth:290,display:'block',margin:'auto'}} role="img" aria-label={s+': '+labels.map((l,i)=>l+' '+fmt(rows[i][j])+unit).join(', ')}>{rows.map((row,i)=>{const v=row[j],start=angle,end=start+v/whole*Math.PI*2,mid=(start+end)/2;angle=end;const a=point(start,93),b=point(end,93),p=point(mid,60);if(v===0)return null;return <g key={i}>{v===whole?<circle cx="110" cy="110" r="93" fill={colors[i%colors.length]}><title>{labels[i]}: {fmt(v)}{unit}</title></circle>:<path d={`M110 110 L${a[0]} ${a[1]} A93 93 0 ${v>whole/2?1:0} 1 ${b[0]} ${b[1]} Z`} fill={colors[i%colors.length]} stroke="var(--surface)" strokeWidth="1.5"><title>{labels[i]}: {fmt(v)}{unit}</title></path>}{showValues&&v/whole>=.045&&<text x={p[0]} y={p[1]+4} textAnchor="middle" fontSize="10" fontWeight="600" fill="white">{labels[i]} {fmt(v)}{unit}</text>}</g>})}</svg></figure>})}</div>
+ <details><summary>Accessible data table</summary><div className="reasoning-grid-wrap" style={{overflowX:'auto'}}><table className="reasoning-grid"><thead><tr><th scope="col">Category</th>{series.map((s,i)=><th scope="col" key={i}>{s}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}><th scope="row">{labels[i]}</th>{r.map((v,j)=><td key={j}>{fmt(v)}{unit}</td>)}</tr>)}</tbody></table></div></details>
+ </section>;
+}

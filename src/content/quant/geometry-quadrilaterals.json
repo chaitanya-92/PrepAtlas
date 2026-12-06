@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "QA04-15",
+    "title": "Quadrilateral angle and parallel properties",
+    "concepts": [
+      {
+        "id": "QA04-15-1",
+        "title": "General quadrilaterals and interior angles",
+        "clue": "A simple convex quadrilateral has four sides.",
+        "explanation": "Interior angles sum to 360°. One exterior angle at each vertex, taken in the same direction, sums to 360°. A diagonal divides a convex quadrilateral into two triangles.",
+        "method": "Identify the known interior angles, subtract their sum from 360°, or allocate 360° in the given ratio.",
+        "shortcut": "Use the full-turn sum instead of solving two separate triangles.",
+        "trap": "Do not apply the triangle angle sum of 180°.",
+        "seconds": 30,
+        "example": "Convex quadrilateral ABCD has angles A=65°, B=80° and C=105°. Find D in degrees.",
+        "answer": "110",
+        "solution": "D=360−(65+80+105)=110°.",
+        "variant": {
+          "question": "Convex quadrilateral ABCD has angles A=67°, B=81° and C=104°. Find the exterior angle supplementary to D in degrees.",
+          "answer": "72",
+          "solution": "D=360−67−81−104=108°. Exterior=180−108=72°."
+        },
+        "advanced": {
+          "question": "The interior angles of a convex quadrilateral are in ratio 2:3:4:5. Find the fourth angle, rounded to two decimals.",
+          "answer": "128.57",
+          "solution": "One ratio unit=360/14. Fourth angle=360×5/14≈128.57°."
+        },
+        "check": {
+          "question": "Convex quadrilateral ABCD has angles A=71°, B=83° and C=102°. Find D in degrees.",
+          "answer": "104",
+          "feedback": "D=360−(71+83+102)=104°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "general"
+              ],
+              [
+                "A",
+                "65°"
+              ],
+              [
+                "B",
+                "80°"
+              ],
+              [
+                "C",
+                "105°"
+              ],
+              [
+                "D",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "general"
+              ],
+              [
+                "A",
+                "67°"
+              ],
+              [
+                "B",
+                "81°"
+              ],
+              [
+                "C",
+                "104°"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "general"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "general"
+              ],
+              [
+                "A",
+                "71°"
+              ],
+              [
+                "B",
+                "83°"
+              ],
+              [
+                "C",
+                "102°"
+              ],
+              [
+                "D",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-15-2",
+        "title": "Parallelogram angles and bisecting diagonals",
+        "clue": "Both pairs of opposite sides are parallel.",
+        "explanation": "Opposite sides and angles are equal; consecutive angles sum to 180°. Diagonals bisect each other but are not generally equal or perpendicular. Area=base×perpendicular height.",
+        "method": "Identify whether the problem uses angles, sides or diagonal halves.",
+        "shortcut": "Each diagonal is twice its own half; adjacent angles are supplementary.",
+        "trap": "Do not assume a parallelogram has equal diagonals.",
+        "seconds": 35,
+        "example": "In parallelogram ABCD, ∠A=38°. Find ∠B in degrees.",
+        "answer": "142",
+        "solution": "Adjacent angles sum to 180°; B=142°.",
+        "variant": {
+          "question": "Diagonals AC and BD of parallelogram ABCD intersect at O. AO=16. Find AC.",
+          "answer": "32",
+          "solution": "AO=OC; AC=2×16=32."
+        },
+        "advanced": {
+          "question": "Parallelogram ABCD has AB=20 and BC=35. Find its perimeter.",
+          "answer": "110",
+          "solution": "Opposite sides equal. Perimeter=2(20+35)=110."
+        },
+        "check": {
+          "question": "In parallelogram ABCD, ∠A=47°. Find ∠B in degrees.",
+          "answer": "133",
+          "feedback": "Adjacent angles sum to 180°; B=133°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "parallelogram"
+              ],
+              [
+                "A",
+                "38°"
+              ],
+              [
+                "B",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "parallelogram"
+              ],
+              [
+                "AO",
+                "16"
+              ],
+              [
+                "AC",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "parallelogram"
+              ],
+              [
+                "AB",
+                "20"
+              ],
+              [
+                "BC",
+                "35"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "parallelogram"
+              ],
+              [
+                "A",
+                "47°"
+              ],
+              [
+                "B",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-16",
+    "title": "Rectangles and squares",
+    "concepts": [
+      {
+        "id": "QA04-16-1",
+        "title": "Rectangles: diagonal and perimeter",
+        "clue": "A rectangle has four right angles.",
+        "explanation": "Opposite sides are equal and diagonals are equal and bisect each other. Diagonal²=length²+breadth²; perimeter=2(length+breadth); area=length×breadth.",
+        "method": "Use Pythagoras with the diagonal, then find the required dimension.",
+        "shortcut": "Recognise 3-4-5 and 5-12-13 triples.",
+        "trap": "The diagonal is not the sum of the sides.",
+        "seconds": 40,
+        "example": "Rectangle ABCD has AB=12 and BC=9. Find diagonal AC.",
+        "answer": "15",
+        "solution": "AC=√(12²+9²)=15.",
+        "variant": {
+          "question": "Rectangle ABCD has AB=16 and diagonal AC=20. Find BC.",
+          "answer": "12",
+          "solution": "BC=√(20²−16²)=12."
+        },
+        "advanced": {
+          "question": "Rectangle ABCD has diagonal AC=25 and perimeter 70. Find its area in square units.",
+          "answer": "300",
+          "solution": "l+b=35; l²+b²=625. Area=[(35)²−25²]/2=300."
+        },
+        "check": {
+          "question": "Rectangle ABCD has AB=24 and BC=18. Find diagonal AC.",
+          "answer": "30",
+          "feedback": "AC=√(24²+18²)=30."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "rectangle"
+              ],
+              [
+                "AB",
+                "12"
+              ],
+              [
+                "BC",
+                "9"
+              ],
+              [
+                "AC",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "rectangle"
+              ],
+              [
+                "AB",
+                "16"
+              ],
+              [
+                "AC",
+                "20"
+              ],
+              [
+                "BC",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "rectangle"
+              ],
+              [
+                "AC",
+                "25"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "rectangle"
+              ],
+              [
+                "AB",
+                "24"
+              ],
+              [
+                "BC",
+                "18"
+              ],
+              [
+                "AC",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-16-2",
+        "title": "Squares: side, diagonal and area",
+        "clue": "A square has four equal sides and four right angles.",
+        "explanation": "For side a, perimeter=4a, area=a², diagonal=a√2. Area=d²/2. Diagonals are equal, perpendicular and bisect each other.",
+        "method": "Translate between side, diagonal and area without rounding intermediate radicals.",
+        "shortcut": "If diagonal is given, calculate area directly using d²/2.",
+        "trap": "Do not confuse diagonal length with side length.",
+        "seconds": 35,
+        "example": "Square ABCD has side 6. Find its area in square units.",
+        "answer": "36",
+        "solution": "Area=6²=36.",
+        "variant": {
+          "question": "Square ABCD has diagonal AC=8. Find its area in square units.",
+          "answer": "32",
+          "solution": "Area=AC²/2=64/2=32."
+        },
+        "advanced": {
+          "question": "Square ABCD has area 100 square units. Find its perimeter.",
+          "answer": "40",
+          "solution": "Side=√100=10; perimeter=4×10=40."
+        },
+        "check": {
+          "question": "Square ABCD has side 12. Find its area in square units.",
+          "answer": "144",
+          "feedback": "Area=12²=144."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "square"
+              ],
+              [
+                "AB",
+                "6"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "square"
+              ],
+              [
+                "AC",
+                "8"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "square"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "square"
+              ],
+              [
+                "AB",
+                "12"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-17",
+    "title": "Rhombus and trapezium properties",
+    "concepts": [
+      {
+        "id": "QA04-17-1",
+        "title": "Rhombus: perpendicular diagonals",
+        "clue": "A rhombus has four equal sides.",
+        "explanation": "Diagonals bisect each other at right angles. Area=d₁d₂/2. Side=√[(d₁/2)²+(d₂/2)²]; perimeter=4×side.",
+        "method": "Treat each diagonal half as a leg of a right triangle.",
+        "shortcut": "For full diagonals 6k and 8k, the side is 5k.",
+        "trap": "Do not use full diagonals as the right-triangle legs.",
+        "seconds": 45,
+        "example": "Rhombus ABCD has diagonals AC=18 and BD=24. Find its area in square units.",
+        "answer": "216",
+        "solution": "Area=18×24/2=216.",
+        "variant": {
+          "question": "Rhombus ABCD has diagonals AC=24 and BD=32. Find side AB.",
+          "answer": "20",
+          "solution": "Side=√(12²+16²)=20."
+        },
+        "advanced": {
+          "question": "Rhombus ABCD has diagonals AC=30 and BD=40. Find its perimeter.",
+          "answer": "100",
+          "solution": "Side=√(15²+20²)=25; perimeter=100."
+        },
+        "check": {
+          "question": "Rhombus ABCD has diagonals AC=36 and BD=48. Find its area in square units.",
+          "answer": "864",
+          "feedback": "Area=36×48/2=864."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "rhombus"
+              ],
+              [
+                "AC",
+                "18"
+              ],
+              [
+                "BD",
+                "24"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "rhombus"
+              ],
+              [
+                "AC",
+                "24"
+              ],
+              [
+                "BD",
+                "32"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "rhombus"
+              ],
+              [
+                "AC",
+                "30"
+              ],
+              [
+                "BD",
+                "40"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "rhombus"
+              ],
+              [
+                "AC",
+                "36"
+              ],
+              [
+                "BD",
+                "48"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-17-2",
+        "title": "Trapezium: parallel bases and midsegment",
+        "clue": "A trapezium (trapezoid) has at least one pair of parallel sides; these problems use exactly one pair.",
+        "explanation": "Area=(a+b)h/2. Segment joining leg midpoints has length (a+b)/2 and is parallel to both bases.",
+        "method": "Identify parallel bases and perpendicular height; use their arithmetic mean.",
+        "shortcut": "Area=midsegment×height.",
+        "trap": "A slanted leg is not generally the perpendicular height.",
+        "seconds": 40,
+        "example": "Trapezium ABCD has parallel bases AB=12 and CD=24. Find the length of the segment joining midpoints of AD and BC.",
+        "answer": "18",
+        "solution": "Midsegment=(12+24)/2=18.",
+        "variant": {
+          "question": "Trapezium ABCD has parallel bases AB=16, CD=32 and perpendicular height 12. Find its area.",
+          "answer": "288",
+          "solution": "Area=(16+32)×12/2=288."
+        },
+        "advanced": {
+          "question": "Trapezium ABCD has parallel bases AB=20 and CD. Its midsegment is 30. Find CD.",
+          "answer": "40",
+          "solution": "CD=2×30−20=40."
+        },
+        "check": {
+          "question": "Trapezium ABCD has parallel bases AB=24 and CD=48. Find the length of the segment joining midpoints of AD and BC.",
+          "answer": "36",
+          "feedback": "Midsegment=(24+48)/2=36."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "trapezium"
+              ],
+              [
+                "AB",
+                "12"
+              ],
+              [
+                "CD",
+                "24"
+              ],
+              [
+                "mid",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "trapezium"
+              ],
+              [
+                "AB",
+                "16"
+              ],
+              [
+                "CD",
+                "32"
+              ],
+              [
+                "h",
+                "12"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "trapezium"
+              ],
+              [
+                "AB",
+                "20"
+              ],
+              [
+                "CD",
+                "?"
+              ],
+              [
+                "mid",
+                "30"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "trapezium"
+              ],
+              [
+                "AB",
+                "24"
+              ],
+              [
+                "CD",
+                "48"
+              ],
+              [
+                "mid",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-18",
+    "title": "Isosceles trapeziums and kites",
+    "concepts": [
+      {
+        "id": "QA04-18-1",
+        "title": "Isosceles trapezium: heights and equal legs",
+        "clue": "A trapezium with equal nonparallel sides.",
+        "explanation": "Base angles occur in equal pairs, and diagonals are equal. Dropping perpendiculars from the shorter base creates two equal offsets (b−a)/2; leg²=h²+offset².",
+        "method": "Subtract the bases and halve the difference before applying Pythagoras.",
+        "shortcut": "For offset 3k and leg 5k, height=4k.",
+        "trap": "Do not use the whole base difference as one offset.",
+        "seconds": 50,
+        "example": "Isosceles trapezium ABCD has parallel bases AB=12, CD=30 and equal legs AD=BC=15. Find the perpendicular height.",
+        "answer": "12",
+        "solution": "Offset=(30−12)/2=9. Height=√(15²−9²)=12.",
+        "variant": {
+          "question": "Isosceles trapezium ABCD has parallel bases AB=16, CD=40, and equal legs AD=BC=20. Find its area in square units.",
+          "answer": "448",
+          "solution": "Height=√(20²−12²)=16; area=(16+40)×16/2=448."
+        },
+        "advanced": {
+          "question": "Isosceles trapezium ABCD has parallel bases AB=20, CD=50 and perpendicular height 20. Find leg AD.",
+          "answer": "25",
+          "solution": "AD=√(20²+15²)=25."
+        },
+        "check": {
+          "question": "Isosceles trapezium ABCD has parallel bases AB=24, CD=60 and equal legs AD=BC=30. Find the perpendicular height.",
+          "answer": "24",
+          "feedback": "Offset=(60−24)/2=18. Height=√(30²−18²)=24."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "iso-trapezium"
+              ],
+              [
+                "AB",
+                "12"
+              ],
+              [
+                "CD",
+                "30"
+              ],
+              [
+                "AD",
+                "15"
+              ],
+              [
+                "h",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "iso-trapezium"
+              ],
+              [
+                "AB",
+                "16"
+              ],
+              [
+                "CD",
+                "40"
+              ],
+              [
+                "AD",
+                "20"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "iso-trapezium"
+              ],
+              [
+                "AB",
+                "20"
+              ],
+              [
+                "CD",
+                "50"
+              ],
+              [
+                "h",
+                "20"
+              ],
+              [
+                "AD",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "iso-trapezium"
+              ],
+              [
+                "AB",
+                "24"
+              ],
+              [
+                "CD",
+                "60"
+              ],
+              [
+                "AD",
+                "30"
+              ],
+              [
+                "h",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-18-2",
+        "title": "Kites: perpendicular diagonals and symmetry",
+        "clue": "A convex kite has two distinct pairs of adjacent equal sides.",
+        "explanation": "The symmetry diagonal is perpendicular to and bisects the other diagonal, but the other diagonal need not bisect it. Area=d₁d₂/2.",
+        "method": "Identify the symmetry diagonal and the bisected diagonal; calculate individual legs from their correct segments.",
+        "shortcut": "If AO=p, OC=q, BO=DO=t, area=(p+q)t.",
+        "trap": "Do not assume both diagonals bisect each other unless the kite is a rhombus.",
+        "seconds": 45,
+        "example": "Convex kite ABCD has symmetry diagonal AC intersecting BD at O. AO=27, OC=48, BO=36. Find its area in square units.",
+        "answer": "2700",
+        "solution": "DO=BO=36; BD=72, AC=75. Area=75×72/2=2700.",
+        "variant": {
+          "question": "Convex kite ABCD has symmetry diagonal AC intersecting BD at O. AO=36, OC=64, BO=48. Find its perimeter.",
+          "answer": "280",
+          "solution": "AB=AD=√(36²+48²)=60; BC=CD=√(64²+48²)=80; perimeter=280."
+        },
+        "advanced": {
+          "question": "Convex kite ABCD has symmetry diagonal AC intersecting BD at O. AO=45, OC=80, BO=60. Find BD.",
+          "answer": "120",
+          "solution": "AC bisects BD, so BD=2×60=120."
+        },
+        "check": {
+          "question": "Convex kite ABCD has symmetry diagonal AC intersecting BD at O. AO=54, OC=96, BO=72. Find its area in square units.",
+          "answer": "10800",
+          "feedback": "DO=BO=72; BD=144, AC=150. Area=150×144/2=10800."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "kite"
+              ],
+              [
+                "AO",
+                "27"
+              ],
+              [
+                "OC",
+                "48"
+              ],
+              [
+                "BO",
+                "36"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "kite"
+              ],
+              [
+                "AO",
+                "36"
+              ],
+              [
+                "OC",
+                "64"
+              ],
+              [
+                "BO",
+                "48"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "kite"
+              ],
+              [
+                "AO",
+                "45"
+              ],
+              [
+                "OC",
+                "80"
+              ],
+              [
+                "BO",
+                "60"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "kite"
+              ],
+              [
+                "AO",
+                "54"
+              ],
+              [
+                "OC",
+                "96"
+              ],
+              [
+                "BO",
+                "72"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-19",
+    "title": "Cyclic quadrilaterals and mixed areas",
+    "concepts": [
+      {
+        "id": "QA04-19-1",
+        "title": "Cyclic quadrilaterals and opposite angles",
+        "clue": "All four vertices lie on one circle.",
+        "explanation": "Opposite interior angles sum to 180°. An exterior angle equals the opposite interior angle. Conversely, supplementary opposite angles in a convex quadrilateral imply cyclicity.",
+        "method": "Pair opposite vertices rather than consecutive vertices.",
+        "shortcut": "Once one interior angle is given, its opposite is 180° minus that angle.",
+        "trap": "Adjacent angles need not be supplementary in a general cyclic quadrilateral.",
+        "seconds": 40,
+        "example": "ABCD is a convex cyclic quadrilateral. ∠A=65°. Find ∠C in degrees.",
+        "answer": "115",
+        "solution": "Opposite angles sum to 180°; C=115°.",
+        "variant": {
+          "question": "ABCD is a convex cyclic quadrilateral. ∠B=82°. Find the exterior angle supplementary to ∠D in degrees.",
+          "answer": "82",
+          "solution": "D=180−82; its exterior angle=82°."
+        },
+        "advanced": {
+          "question": "In a convex cyclic quadrilateral ABCD, ∠A=71° and ∠B=84°. Find ∠D in degrees.",
+          "answer": "96",
+          "solution": "B and D are opposite; D=180−84=96°."
+        },
+        "check": {
+          "question": "ABCD is a convex cyclic quadrilateral. ∠A=74°. Find ∠C in degrees.",
+          "answer": "106",
+          "feedback": "Opposite angles sum to 180°; C=106°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "cyclic"
+              ],
+              [
+                "A",
+                "65°"
+              ],
+              [
+                "C",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "cyclic"
+              ],
+              [
+                "B",
+                "82°"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "cyclic"
+              ],
+              [
+                "A",
+                "71°"
+              ],
+              [
+                "B",
+                "84°"
+              ],
+              [
+                "D",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "cyclic"
+              ],
+              [
+                "A",
+                "74°"
+              ],
+              [
+                "C",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-19-2",
+        "title": "Diagonal decomposition and mixed areas",
+        "clue": "An arbitrary convex quadrilateral is divided into two triangles by one diagonal.",
+        "explanation": "If diagonal AC has length d, and B and D have perpendicular distances h₁,h₂ from its line, area=d(h₁+h₂)/2. If both triangles share the diagonal, their area ratio equals their height ratio.",
+        "method": "Find the common diagonal and both perpendicular heights; add triangle areas.",
+        "shortcut": "Factor out d/2 instead of calculating two products.",
+        "trap": "The diagonal formula using the product of diagonals applies only when they are perpendicular.",
+        "seconds": 55,
+        "example": "A convex quadrilateral ABCD has diagonal AC=18. The perpendicular distances of B and D from line AC are 9 and 15. Find the area.",
+        "answer": "216",
+        "solution": "Area=(18/2)(9+15)=216.",
+        "variant": {
+          "question": "Convex quadrilateral ABCD has area 384 and diagonal AC=24. B is 12 units perpendicularly from AC. Find the perpendicular distance of D from AC.",
+          "answer": "20",
+          "solution": "hB+hD=2×384/24=32; hD=20."
+        },
+        "advanced": {
+          "question": "Convex quadrilateral ABCD has area 600. B and D are on opposite sides of diagonal AC with perpendicular distances 15 and 25. Find area ABC.",
+          "answer": "225",
+          "solution": "Area ABC:ADC=15:25. ABC=600×15/(15+25)=225."
+        },
+        "check": {
+          "question": "A convex quadrilateral ABCD has diagonal AC=36. The perpendicular distances of B and D from line AC are 18 and 30. Find the area.",
+          "answer": "864",
+          "feedback": "Area=(36/2)(18+30)=864."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "split"
+              ],
+              [
+                "AC",
+                "18"
+              ],
+              [
+                "hB",
+                "9"
+              ],
+              [
+                "hD",
+                "15"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "split"
+              ],
+              [
+                "AC",
+                "24"
+              ],
+              [
+                "hB",
+                "12"
+              ],
+              [
+                "hD",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "split"
+              ],
+              [
+                "hB",
+                "15"
+              ],
+              [
+                "hD",
+                "25"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-quadrilateral",
+            "cells": [
+              [
+                "split"
+              ],
+              [
+                "AC",
+                "36"
+              ],
+              [
+                "hB",
+                "18"
+              ],
+              [
+                "hD",
+                "30"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

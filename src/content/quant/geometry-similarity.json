@@ -1,0 +1,826 @@
+[
+  {
+    "id": "QA04-10",
+    "title": "Similarity and congruence recognition",
+    "concepts": [
+      {
+        "id": "QA04-10-1",
+        "title": "Similarity criteria: AA, SAS and SSS",
+        "clue": "Two triangles have a matching shape; lengths may differ.",
+        "explanation": "AA (equivalently AAA): two corresponding angles equal. SAS: two pairs of sides proportional and their included angles equal. SSS: all three pairs of sides proportional. SSA is not a general similarity criterion.",
+        "method": "Identify the given data, match corresponding vertices, and select the sufficient criterion.",
+        "shortcut": "If two corresponding angles match, the third follows automatically.",
+        "trap": "Do not use a non-included angle as SAS.",
+        "seconds": 35,
+        "example": "Two corresponding angles are equal; no sides are given. Which similarity criterion is sufficient from the stated information? Choose the direct criterion, or Insufficient.",
+        "answer": "AA",
+        "solution": "Two angle equalities are sufficient.",
+        "variant": {
+          "question": "All three corresponding sides are in ratio 2:3. Which similarity criterion is sufficient from the stated information? Choose the direct criterion, or Insufficient.",
+          "answer": "SSS",
+          "solution": "All three side ratios agree."
+        },
+        "advanced": {
+          "question": "Two pairs of corresponding sides are in ratio 3:5, and their included angles are equal. Which similarity criterion is sufficient from the stated information? Choose the direct criterion, or Insufficient.",
+          "answer": "SAS",
+          "solution": "The matching angle is included between proportional sides."
+        },
+        "check": {
+          "question": "Only one pair of corresponding angles is equal. Which similarity criterion is sufficient from the stated information? Choose the direct criterion, or Insufficient.",
+          "answer": "Insufficient",
+          "feedback": "One angle cannot establish similarity."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "criteria-sim",
+                "Two corresponding angles are equal; no sides are given."
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "criteria-sim",
+                "All three corresponding sides are in ratio 2:3."
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "criteria-sim",
+                "Two pairs of corresponding sides are in ratio 3:5, and their included angles are equal."
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "criteria-sim",
+                "Only one pair of corresponding angles is equal."
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-10-2",
+        "title": "Congruence criteria: SSS, SAS, ASA, AAS and RHS",
+        "clue": "Triangles must have equal corresponding dimensions, not just equal shape.",
+        "explanation": "SSS: three sides; SAS: two sides and included angle; ASA: two angles and included side; AAS: two angles and a corresponding non-included side; RHS: right triangles with equal hypotenuse and one leg. AAA and general SSA do not prove congruence.",
+        "method": "Check what is equal and where the known angle or side lies.",
+        "shortcut": "Congruence is similarity with scale factor 1.",
+        "trap": "Equal perimeter or area alone does not imply congruence.",
+        "seconds": 40,
+        "example": "All three pairs of corresponding sides are equal. Which congruence criterion is sufficient from the stated information? Choose the direct criterion, or Insufficient.",
+        "answer": "SSS",
+        "solution": "Three equal side pairs establish congruence.",
+        "variant": {
+          "question": "Two corresponding sides and their included angle are equal. Which congruence criterion is sufficient from the stated information? Choose the direct criterion, or Insufficient.",
+          "answer": "SAS",
+          "solution": "Included angle with two equal sides."
+        },
+        "advanced": {
+          "question": "Two corresponding angles and the side joining them are equal. Which congruence criterion is sufficient from the stated information? Choose the direct criterion, or Insufficient.",
+          "answer": "ASA",
+          "solution": "The known side is included between the angles."
+        },
+        "check": {
+          "question": "Two corresponding angles and a matching side not joining those angles are equal. Which congruence criterion is sufficient from the stated information? Choose the direct criterion, or Insufficient.",
+          "answer": "AAS",
+          "feedback": "The third angles agree; the non-included side fixes scale."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "criteria-cong",
+                "All three pairs of corresponding sides are equal."
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "criteria-cong",
+                "Two corresponding sides and their included angle are equal."
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "criteria-cong",
+                "Two corresponding angles and the side joining them are equal."
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "criteria-cong",
+                "Two corresponding angles and a matching side not joining those angles are equal."
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-11",
+    "title": "Correspondence and proportionality",
+    "concepts": [
+      {
+        "id": "QA04-11-1",
+        "title": "Corresponding sides and perimeter ratios",
+        "clue": "A similarity statement lists vertices in matching order.",
+        "explanation": "For ABC ∼ DEF, AB/DE=BC/EF=AC/DF. Perimeters are in the same ratio as corresponding sides.",
+        "method": "Write ordered vertex pairs, form one proportion and solve.",
+        "shortcut": "Use one scale factor for every linear dimension.",
+        "trap": "Never pair sides merely because their names look alike.",
+        "seconds": 40,
+        "example": "ABC ∼ DEF, AB=6, DE=12, BC=9. Find EF.",
+        "answer": "18",
+        "solution": "Scale DE/AB=2. EF=9×2=18.",
+        "variant": {
+          "question": "ABC ∼ DEF, AB=8, BC=12, AC=16, DE=24. Find perimeter of DEF.",
+          "answer": "108",
+          "solution": "Perimeter ABC=36. Scale=3. Perimeter DEF=36×3=108."
+        },
+        "advanced": {
+          "question": "ABC ∼ DEF, AB=10, DE=20, DF=40. Find AC.",
+          "answer": "20",
+          "solution": "AC=DF/(DE/AB)=40/2=20."
+        },
+        "check": {
+          "question": "ABC ∼ DEF, AB=12, DE=36, BC=18. Find EF.",
+          "answer": "54",
+          "feedback": "Scale DE/AB=3. EF=18×3=54."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "6",
+                "9",
+                "",
+                "12",
+                "?",
+                ""
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "8",
+                "12",
+                "16",
+                "24",
+                "",
+                ""
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "10",
+                "",
+                "?",
+                "20",
+                "",
+                "40"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "12",
+                "18",
+                "",
+                "36",
+                "?",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-11-2",
+        "title": "Basic proportionality theorem (Thales)",
+        "clue": "A segment DE joins sides AB and AC of triangle ABC and is parallel to BC.",
+        "explanation": "AD/DB=AE/EC. Also AD/AB=AE/AC=DE/BC by similarity of ADE and ABC.",
+        "method": "Identify whether the ratio uses a part or the complete side; set up the matching proportion.",
+        "shortcut": "Convert part:remainder to part:whole by adding ratio terms.",
+        "trap": "AD/DB is not generally equal to DE/BC.",
+        "seconds": 45,
+        "example": "In triangle ABC, D lies on AB, E lies on AC and DE∥BC. AD=6, DB=9, AE=12. Find EC.",
+        "answer": "18",
+        "solution": "AD/DB=AE/EC ⇒ EC=12×9/6=18.",
+        "variant": {
+          "question": "D and E lie on AB and AC with DE∥BC. AD=8, DB=12, BC=40. Find DE.",
+          "answer": "16",
+          "solution": "DE/BC=AD/AB=8/20. DE=16."
+        },
+        "advanced": {
+          "question": "D and E lie on AB and AC, DE∥BC. AD=10, AE=20, EC=30. Find AB.",
+          "answer": "25",
+          "solution": "AD/AB=AE/AC. AB=10×50/20=25."
+        },
+        "check": {
+          "question": "In triangle ABC, D lies on AB, E lies on AC and DE∥BC. AD=12, DB=18, AE=24. Find EC.",
+          "answer": "36",
+          "feedback": "AD/DB=AE/EC ⇒ EC=24×18/12=36."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "6",
+                "9",
+                "12",
+                "?",
+                "",
+                ""
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "8",
+                "12",
+                "",
+                "",
+                "?",
+                "40"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "10",
+                "",
+                "20",
+                "30",
+                "",
+                ""
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "12",
+                "18",
+                "24",
+                "?",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-12",
+    "title": "Midpoints and area ratios",
+    "concepts": [
+      {
+        "id": "QA04-12-1",
+        "title": "Converse of BPT and midpoint theorem",
+        "clue": "Two points divide sides in equal ratios, or are midpoints.",
+        "explanation": "If AD/DB=AE/EC, then DE∥BC. Joining side midpoints makes a segment parallel to the third side with half its length.",
+        "method": "Cross-multiply to test the converse. For midpoints use the factor 1/2.",
+        "shortcut": "Midpoint segment length is half of the opposite side.",
+        "trap": "The line must join the two side points; equal segment lengths alone do not establish parallelism.",
+        "seconds": 40,
+        "example": "D and E are midpoints of AB and AC in triangle ABC. BC=14. Find DE.",
+        "answer": "7",
+        "solution": "Midpoint theorem: DE=BC/2=7.",
+        "variant": {
+          "question": "D and E are midpoints of AB and AC in triangle ABC. DE=8. Find BC.",
+          "answer": "16",
+          "solution": "BC=2DE=16."
+        },
+        "advanced": {
+          "question": "D lies on AB and E on AC. AD=10, DB=15, AE=20, EC=30. Must DE be parallel to BC?",
+          "answer": "Yes",
+          "solution": "AD×EC=300; DB×AE=300. Equal products prove parallelism."
+        },
+        "check": {
+          "question": "D and E are midpoints of AB and AC in triangle ABC. BC=20. Find DE.",
+          "answer": "10",
+          "feedback": "Midpoint theorem: DE=BC/2=10."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "mid",
+                "mid",
+                "mid",
+                "mid",
+                "?",
+                "14"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "mid",
+                "mid",
+                "mid",
+                "mid",
+                "8",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested-test",
+                "10",
+                "15",
+                "20",
+                "30",
+                "",
+                ""
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "mid",
+                "mid",
+                "mid",
+                "mid",
+                "?",
+                "20"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-12-2",
+        "title": "Area and scale-factor relationships",
+        "clue": "Similar triangles have corresponding side ratio k.",
+        "explanation": "Area ratio equals k². If area ratio is known, linear ratio is its positive square root.",
+        "method": "Use the square factor for areas and the linear factor for perimeter.",
+        "shortcut": "Side ratio 2:3 means area ratio 4:9.",
+        "trap": "Do not use the linear ratio for areas.",
+        "seconds": 45,
+        "example": "ABC ∼ DEF. DE:AB=2:1 and area ABC=15. Find area DEF.",
+        "answer": "60",
+        "solution": "Area scale=2². 15×4=60.",
+        "variant": {
+          "question": "ABC ∼ DEF. Area DEF:ABC=9:1 and AB=8. Find DE.",
+          "answer": "24",
+          "solution": "Linear scale=√9=3. DE=8×3=24."
+        },
+        "advanced": {
+          "question": "ABC ∼ DEF with DE:AB=4:1. Area DEF=400. Find area ABC.",
+          "answer": "25",
+          "solution": "Area ABC=400/16=25."
+        },
+        "check": {
+          "question": "ABC ∼ DEF. DE:AB=2:1 and area ABC=30. Find area DEF.",
+          "answer": "120",
+          "feedback": "Area scale=2². 30×4=120."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "1",
+                "",
+                "",
+                "2",
+                "",
+                ""
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "8",
+                "",
+                "",
+                "?",
+                "",
+                ""
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "1",
+                "",
+                "",
+                "4",
+                "",
+                ""
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "1",
+                "",
+                "",
+                "2",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-12-3",
+        "title": "Equal-height and common-base area ratios",
+        "clue": "Two triangles share a base, or have bases along the same line and equal perpendicular heights.",
+        "explanation": "With equal altitude, area ratio equals base ratio. With common base, area ratio equals perpendicular height ratio. Similarity is not required.",
+        "method": "Identify the genuinely shared dimension and cancel it in the area formula.",
+        "shortcut": "For D on BC, areas ABD:ADC=BD:DC.",
+        "trap": "Do not square the ratio for triangles that are not known to be similar.",
+        "seconds": 45,
+        "example": "D lies on BC of triangle ABC. BD=6, DC=9, area ABD=36. Find area ADC.",
+        "answer": "54",
+        "solution": "Same altitude ⇒ area ADC=36×9/6=54.",
+        "variant": {
+          "question": "D lies on BC of triangle ABC. BD=8, DC=12, area ADC=96. Find area ABC.",
+          "answer": "160",
+          "solution": "Area ABC=96×(8+12)/12=160."
+        },
+        "advanced": {
+          "question": "D lies on BC of triangle ABC. BC=25, area ABD=100, area ADC=150. Find BD.",
+          "answer": "10",
+          "solution": "BD=25×100/(100+150)=10."
+        },
+        "check": {
+          "question": "D lies on BC of triangle ABC. BD=12, DC=18, area ABD=144. Find area ADC.",
+          "answer": "216",
+          "feedback": "Same altitude ⇒ area ADC=144×18/12=216."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "shared",
+                "6",
+                "9",
+                "Area ABD=36",
+                ""
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "shared",
+                "8",
+                "12",
+                "",
+                "Area ADC=96"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "shared",
+                "?",
+                "",
+                "Area ABD=100",
+                "Area ADC=150"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "shared",
+                "12",
+                "18",
+                "Area ABD=144",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-13",
+    "title": "Geometric means and indirect measurement",
+    "concepts": [
+      {
+        "id": "QA04-13-1",
+        "title": "Right-triangle altitude and geometric means",
+        "clue": "Altitude BD from right angle B to hypotenuse AC splits AC into AD and DC.",
+        "explanation": "BD²=AD×DC; AB²=AD×AC; BC²=DC×AC. The three triangles are similar.",
+        "method": "Find complete hypotenuse, select the relevant product and take its positive square root.",
+        "shortcut": "Memorise altitude²=product of hypotenuse segments.",
+        "trap": "Use altitude from the right-angle vertex, not an arbitrary median.",
+        "seconds": 55,
+        "example": "ABC is right-angled at B. BD is perpendicular to hypotenuse AC at D. AD=27, DC=48. Find BD.",
+        "answer": "36",
+        "solution": "BD=√(27×48)=36.",
+        "variant": {
+          "question": "ABC is right-angled at B. BD⊥AC at D. AD=36, DC=64. Find AB.",
+          "answer": "60",
+          "solution": "AB=√(AD×AC)=√(36×100)=60."
+        },
+        "advanced": {
+          "question": "ABC is right-angled at B. BD⊥AC at D. AD=45, DC=80. Find BC.",
+          "answer": "100",
+          "solution": "BC=√(DC×AC)=√(80×125)=100."
+        },
+        "check": {
+          "question": "ABC is right-angled at B. BD is perpendicular to hypotenuse AC at D. AD=54, DC=96. Find BD.",
+          "answer": "72",
+          "feedback": "BD=√(54×96)=72."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "right-altitude",
+                "27",
+                "48",
+                "BD=?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "right-altitude",
+                "36",
+                "64",
+                "AB=?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "right-altitude",
+                "45",
+                "80",
+                "BC=?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "right-altitude",
+                "54",
+                "96",
+                "BD=?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-13-2",
+        "title": "Similar triangles in shadows and indirect measurement",
+        "clue": "Objects are vertical on level ground under the same sun angle, or a scale model is given.",
+        "explanation": "At the same sun elevation, height/shadow is constant. A model-to-actual scale applies to all corresponding lengths.",
+        "method": "Pair height with its own shadow and compare ratios.",
+        "shortcut": "Use factor cancellation before multiplication.",
+        "trap": "Do not use the same shadow ratio at different sun angles or on uneven ground.",
+        "seconds": 45,
+        "example": "At the same instant on level ground a vertical pole 6 m high casts a 9 m shadow. A vertical tree casts a 27 m shadow. Find tree height in metres.",
+        "answer": "18",
+        "solution": "Equal sun angle ⇒ height/shadow=6/9. Tree height=18.",
+        "variant": {
+          "question": "At the same instant on level ground a 8 m vertical pole casts a 12 m shadow. A vertical tree is 24 m high. Find its shadow in metres.",
+          "answer": "36",
+          "solution": "Scale factor 3 ⇒ shadow=12×3=36."
+        },
+        "advanced": {
+          "question": "A scale drawing uses 1 cm for 5 m. A building's height on the drawing is 10 cm. Find its actual height in metres.",
+          "answer": "50",
+          "solution": "10×5=50 m."
+        },
+        "check": {
+          "question": "At the same instant on level ground a vertical pole 12 m high casts a 18 m shadow. A vertical tree casts a 54 m shadow. Find tree height in metres.",
+          "answer": "36",
+          "feedback": "Equal sun angle ⇒ height/shadow=12/18. Tree height=36."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "shadow",
+                "6",
+                "9",
+                "?",
+                "27"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "shadow",
+                "8",
+                "12",
+                "24",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "pair",
+                "10 cm",
+                "",
+                "",
+                "? m",
+                "",
+                ""
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "shadow",
+                "12",
+                "18",
+                "?",
+                "54"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-14",
+    "title": "Nested triangle area applications",
+    "concepts": [
+      {
+        "id": "QA04-14-1",
+        "title": "Nested triangles and trapezoid area",
+        "clue": "DE∥BC inside triangle ABC creates a smaller similar triangle and a trapezoid.",
+        "explanation": "If AD/AB=k, then area ADE=k² area ABC and area DBCE=(1−k²) area ABC.",
+        "method": "Convert the given part ratio into a whole-side ratio before squaring.",
+        "shortcut": "If AD:DB=a:b, trapezoid:small triangle=((a+b)²−a²):a².",
+        "trap": "Do not subtract linear scale factors to find remaining area.",
+        "seconds": 60,
+        "example": "D and E lie on AB and AC, DE∥BC. AD=6, DB=9, area ABC=300. Find area DBCE.",
+        "answer": "252",
+        "solution": "AD/AB=2/5. Area fraction remaining=1−4/25=21/25. 300×21/25=252.",
+        "variant": {
+          "question": "D and E lie on AB and AC, DE∥BC. AD=8, DB=12, area ADE=64. Find area ABC.",
+          "answer": "400",
+          "solution": "Area ADE/ABC=4/25. ABC=64×25/4=400."
+        },
+        "advanced": {
+          "question": "D and E lie on AB and AC, DE∥BC. AD=10, DB=15, area DBCE=420. Find area ADE.",
+          "answer": "80",
+          "solution": "Area ADE:DBCE=4:21. ADE=420×4/21=80."
+        },
+        "check": {
+          "question": "D and E lie on AB and AC, DE∥BC. AD=12, DB=18, area ABC=600. Find area DBCE.",
+          "answer": "504",
+          "feedback": "AD/AB=2/5. Area fraction remaining=1−4/25=21/25. 600×21/25=504."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "6",
+                "9",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "8",
+                "12",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "10",
+                "15",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-similarity",
+            "cells": [
+              [
+                "nested",
+                "12",
+                "18",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

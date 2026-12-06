@@ -1,0 +1,212 @@
+{
+  "QA04-15-1": {
+    "steps": [
+      "Identify the four angles",
+      "Use total 360°",
+      "Find the requested angle"
+    ],
+    "prevention": "Do not apply the triangle angle sum of 180°.",
+    "trace": [
+      "D=360−(65+80+105)=110°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "General quadrilaterals and interior angles",
+        "110"
+      ]
+    ]
+  },
+  "QA04-15-2": {
+    "steps": [
+      "Confirm both parallel pairs",
+      "Choose angle or diagonal property",
+      "Calculate"
+    ],
+    "prevention": "Do not assume a parallelogram has equal diagonals.",
+    "trace": [
+      "Adjacent angles sum to 180°; B=142°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Parallelogram angles and bisecting diagonals",
+        "142"
+      ]
+    ]
+  },
+  "QA04-16-1": {
+    "steps": [
+      "Identify perpendicular sides",
+      "Apply Pythagoras or perimeter",
+      "Compute requested quantity"
+    ],
+    "prevention": "The diagonal is not the sum of the sides.",
+    "trace": [
+      "AC=√(12²+9²)=15."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Rectangles: diagonal and perimeter",
+        "15"
+      ]
+    ]
+  },
+  "QA04-16-2": {
+    "steps": [
+      "Identify side or diagonal",
+      "Use appropriate formula",
+      "Check units"
+    ],
+    "prevention": "Do not confuse diagonal length with side length.",
+    "trace": [
+      "Area=6²=36."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Squares: side, diagonal and area",
+        "36"
+      ]
+    ]
+  },
+  "QA04-17-1": {
+    "steps": [
+      "Halve diagonals",
+      "Use area or right triangle",
+      "Find requested value"
+    ],
+    "prevention": "Do not use full diagonals as the right-triangle legs.",
+    "trace": [
+      "Area=18×24/2=216."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Rhombus: perpendicular diagonals",
+        "216"
+      ]
+    ]
+  },
+  "QA04-17-2": {
+    "steps": [
+      "Identify parallel bases",
+      "Find average base",
+      "Multiply by perpendicular height"
+    ],
+    "prevention": "A slanted leg is not generally the perpendicular height.",
+    "trace": [
+      "Midsegment=(12+24)/2=18."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Trapezium: parallel bases and midsegment",
+        "18"
+      ]
+    ]
+  },
+  "QA04-18-1": {
+    "steps": [
+      "Find base difference",
+      "Halve it to find offset",
+      "Use Pythagoras"
+    ],
+    "prevention": "Do not use the whole base difference as one offset.",
+    "trace": [
+      "Offset=(30−12)/2=9. Height=√(15²−9²)=12."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Isosceles trapezium: heights and equal legs",
+        "12"
+      ]
+    ]
+  },
+  "QA04-18-2": {
+    "steps": [
+      "Identify symmetry diagonal",
+      "Use perpendicular triangles",
+      "Calculate area or perimeter"
+    ],
+    "prevention": "Do not assume both diagonals bisect each other unless the kite is a rhombus.",
+    "trace": [
+      "DO=BO=36; BD=72, AC=75. Area=75×72/2=2700."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Kites: perpendicular diagonals and symmetry",
+        "2700"
+      ]
+    ]
+  },
+  "QA04-19-1": {
+    "steps": [
+      "Confirm cyclic condition",
+      "Pair opposite vertices",
+      "Apply supplementary relation"
+    ],
+    "prevention": "Adjacent angles need not be supplementary in a general cyclic quadrilateral.",
+    "trace": [
+      "Opposite angles sum to 180°; C=115°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Cyclic quadrilaterals and opposite angles",
+        "115"
+      ]
+    ]
+  },
+  "QA04-19-2": {
+    "steps": [
+      "Split along diagonal",
+      "Identify both perpendicular heights",
+      "Add or compare areas"
+    ],
+    "prevention": "The diagonal formula using the product of diagonals applies only when they are perpendicular.",
+    "trace": [
+      "Area=(18/2)(9+15)=216."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Diagonal decomposition and mixed areas",
+        "216"
+      ]
+    ]
+  }
+}

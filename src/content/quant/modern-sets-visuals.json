@@ -1,0 +1,212 @@
+{
+  "QA06-18-1": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "Either may be inclusive; exactly one excludes the overlap.",
+    "trace": [
+      "A contains 5, B contains 4, overlap contains 3. Union = a+b−i = 6."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Set operations and cardinality",
+        "6"
+      ]
+    ]
+  },
+  "QA06-18-2": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "A total set count includes its intersection.",
+    "trace": [
+      "Overlap=7; A only=15, B only=10; union=32, neither=4."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Two-set survey counts",
+        "15"
+      ]
+    ]
+  },
+  "QA06-19-1": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "Do not interpret a count of exactly one as union.",
+    "trace": [
+      "Union=32; intersection=22+17−32=7."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Reverse two-set problems",
+        "7"
+      ]
+    ]
+  },
+  "QA06-19-2": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "Bounds must respect the universe size and nonnegative counts.",
+    "trace": [
+      "Minimum overlap=max(0,a+b−N)=3."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Intersection bounds and feasibility",
+        "3"
+      ]
+    ]
+  },
+  "QA06-20-1": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "Do not substitute exactly-two counts for inclusive pair counts.",
+    "trace": [
+      "Union=66−26+2=42. "
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Three-set inclusion-exclusion",
+        "42"
+      ]
+    ]
+  },
+  "QA06-20-2": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "A triple-overlap member occurs in three pairwise intersections.",
+    "trace": [
+      "S₁=66, S₂=26, triple=2. S₁−2S₂+3t=20."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Exactly one, two or three sets",
+        "20"
+      ]
+    ]
+  },
+  "QA06-21-1": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "Check every reconstructed region is a nonnegative integer.",
+    "trace": [
+      "Union=47−5=42. Triple=union−S₁+S₂=2."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Recovering missing Venn regions",
+        "2"
+      ]
+    ]
+  },
+  "QA06-21-2": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "Do not confuse a subset of arbitrary size with a fixed-size combination.",
+    "trace": [
+      "Each element is independently included or excluded: 2^5=32."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Subsets and power sets",
+        "32"
+      ]
+    ]
+  },
+  "QA06-22-1": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "These sharp bounds assume no additional restrictions on overlaps.",
+    "trace": [
+      "Triple lower bound=max(0,a+b+c−2N)=6."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Three-set bounds and aggregate information",
+        "6"
+      ]
+    ]
+  },
+  "QA06-22-2": {
+    "steps": [
+      "Translate the stated set conditions",
+      "Count disjoint regions or apply inclusion-exclusion",
+      "Check feasibility and report the requested count"
+    ],
+    "prevention": "Membership totals count people multiple times; population totals count each person once.",
+    "trace": [
+      "Single regions=20, double regions=20, triple=2. Memberships=20+2×20+3×2=66."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Advanced survey caselets",
+        "66"
+      ]
+    ]
+  }
+}

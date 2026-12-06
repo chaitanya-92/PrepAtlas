@@ -1,0 +1,424 @@
+[
+  {
+    "id": "QA03-20",
+    "title": "Polynomial basics",
+    "concepts": [
+      {
+        "id": "QA03-20-1",
+        "title": "Degree after cancellation",
+        "clue": "Degree after cancellation",
+        "explanation": "Degree is the greatest exponent with nonzero coefficient after collecting like terms.",
+        "method": "Expand only the leading terms first.",
+        "shortcut": "If leading terms cancel, inspect the next degree.",
+        "trap": "The zero polynomial has no ordinary nonnegative degree.",
+        "seconds": 25,
+        "example": "Find the degree of (x^3+2x^2)−(x^3−1x^1).",
+        "answer": "2",
+        "solution": "Leading powers cancel. Remaining polynomial 2x^2+1x^1; degree 2.",
+        "variant": {
+          "question": "Find the degree of (x^4+3x^3)−(x^4−2x^2).",
+          "answer": "3",
+          "solution": "Leading powers cancel. Remaining polynomial 3x^3+2x^2; degree 3."
+        },
+        "advanced": {
+          "question": "Find the degree of (x^5+4x^4)−(x^5−3x^3).",
+          "answer": "4",
+          "solution": "Leading powers cancel. Remaining polynomial 4x^4+3x^3; degree 4."
+        },
+        "check": {
+          "question": "Find the degree of (x^6+5x^5)−(x^6−1x^4).",
+          "answer": "5",
+          "feedback": "Leading powers cancel. Remaining polynomial 5x^5+1x^4; degree 5."
+        }
+      },
+      {
+        "id": "QA03-20-2",
+        "title": "Horner evaluation",
+        "clue": "Horner evaluation",
+        "explanation": "Evaluate a polynomial using nested multiply-add steps, including zero coefficients.",
+        "method": "Start at the leading coefficient; multiply by x and add the next coefficient.",
+        "shortcut": "Horner's method avoids evaluating powers separately.",
+        "trap": "Keep the sign of substituted negative values.",
+        "seconds": 35,
+        "example": "Evaluate P(-2) for P(x)=2x^3 −3x^2 +2x +1.",
+        "answer": "-31",
+        "solution": "Horner steps: 2 → -7 → 16 → -31. Value=-31.",
+        "variant": {
+          "question": "Evaluate P(-3) for P(x)=3x^3 −4x^2 +3x +2.",
+          "answer": "-124",
+          "solution": "Horner steps: 3 → -13 → 42 → -124. Value=-124."
+        },
+        "advanced": {
+          "question": "Evaluate P(-4) for P(x)=4x^3 −5x^2 +4x +3.",
+          "answer": "-349",
+          "solution": "Horner steps: 4 → -21 → 88 → -349. Value=-349."
+        },
+        "check": {
+          "question": "Evaluate P(-2) for P(x)=5x^3 −6x^2 +2x +4.",
+          "answer": "-64",
+          "feedback": "Horner steps: 5 → -16 → 34 → -64. Value=-64."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-21",
+    "title": "Division and remainder theorems",
+    "concepts": [
+      {
+        "id": "QA03-21-1",
+        "title": "Remainder theorem",
+        "clue": "Remainder theorem",
+        "explanation": "Division by x−a leaves remainder P(a). For x+a substitute −a.",
+        "method": "Set the divisor equal to zero and evaluate at its root.",
+        "shortcut": "Avoid polynomial long division for a constant remainder.",
+        "trap": "Do not use the wrong sign.",
+        "seconds": 30,
+        "example": "Find the remainder when 2x^3 +2x^2 −3x +3 is divided by x+2.",
+        "answer": "1",
+        "solution": "P(−2)=1 by the remainder theorem.",
+        "variant": {
+          "question": "Find the remainder when 3x^3 +3x^2 −4x +3 is divided by x+3.",
+          "answer": "-39",
+          "solution": "P(−3)=-39 by the remainder theorem."
+        },
+        "advanced": {
+          "question": "Find the remainder when 4x^3 +4x^2 −5x +3 is divided by x+4.",
+          "answer": "-169",
+          "solution": "P(−4)=-169 by the remainder theorem."
+        },
+        "check": {
+          "question": "Find the remainder when 5x^3 +5x^2 −6x +3 is divided by x+2.",
+          "answer": "-5",
+          "feedback": "P(−2)=-5 by the remainder theorem."
+        }
+      },
+      {
+        "id": "QA03-21-2",
+        "title": "Factor theorem and missing coefficients",
+        "clue": "Factor theorem and missing coefficients",
+        "explanation": "The factor x−a divides P exactly if P(a)=0.",
+        "method": "Substitute the known root and solve the coefficient equation.",
+        "shortcut": "Zero remainder gives a direct condition.",
+        "trap": "Check the factor sign.",
+        "seconds": 40,
+        "example": "If x+2 is a factor of 3x³+kx+4, find k.",
+        "answer": "-10",
+        "solution": "P(−2)=−24−2k+4=0. k=-10.",
+        "variant": {
+          "question": "If x+3 is a factor of 4x³+kx+9, find k.",
+          "answer": "-33",
+          "solution": "P(−3)=−108−3k+9=0. k=-33."
+        },
+        "advanced": {
+          "question": "If x+4 is a factor of 5x³+kx+16, find k.",
+          "answer": "-76",
+          "solution": "P(−4)=−320−4k+16=0. k=-76."
+        },
+        "check": {
+          "question": "If x+2 is a factor of 6x³+kx+10, find k.",
+          "answer": "-19",
+          "feedback": "P(−2)=−48−2k+10=0. k=-19."
+        }
+      },
+      {
+        "id": "QA03-21-3",
+        "title": "Synthetic division",
+        "clue": "Synthetic division",
+        "explanation": "For divisor x−a, bring down the leading coefficient, then multiply by a and add the next coefficient. Final entry is the remainder.",
+        "method": "Use ordered coefficients including zeros.",
+        "shortcut": "The quotient has degree one less.",
+        "trap": "Do not include remainder among quotient coefficients.",
+        "seconds": 40,
+        "example": "When 2x^3 −3x^2 +2x +1 is divided by x−2, find the coefficient of x in the quotient.",
+        "answer": "1",
+        "solution": "Synthetic division at x=2: coefficients 2, -3, 2, 1. Bring down 2; multiply by 2 and add the next coefficient to get 1, 4, 9. Quotient coefficients=2, 1, 4; remainder=9. Coefficient of x=1.",
+        "variant": {
+          "question": "When 3x^3 −4x^2 +3x +2 is divided by x−2, find the coefficient of x in the quotient.",
+          "answer": "2",
+          "solution": "Synthetic division at x=2: coefficients 3, -4, 3, 2. Bring down 3; multiply by 2 and add the next coefficient to get 2, 7, 16. Quotient coefficients=3, 2, 7; remainder=16. Coefficient of x=2."
+        },
+        "advanced": {
+          "question": "When 4x^3 −5x^2 +4x +3 is divided by x−2, find the coefficient of x in the quotient.",
+          "answer": "3",
+          "solution": "Synthetic division at x=2: coefficients 4, -5, 4, 3. Bring down 4; multiply by 2 and add the next coefficient to get 3, 10, 23. Quotient coefficients=4, 3, 10; remainder=23. Coefficient of x=3."
+        },
+        "check": {
+          "question": "When 5x^3 −6x^2 +2x +4 is divided by x−2, find the coefficient of x in the quotient.",
+          "answer": "4",
+          "feedback": "Synthetic division at x=2: coefficients 5, -6, 2, 4. Bring down 5; multiply by 2 and add the next coefficient to get 4, 10, 24. Quotient coefficients=5, 4, 10; remainder=24. Coefficient of x=4."
+        }
+      },
+      {
+        "id": "QA03-21-4",
+        "title": "Quadratic divisor remainder",
+        "clue": "Quadratic divisor remainder",
+        "explanation": "A quadratic divisor has remainder of degree at most one. For distinct roots r,s, R(r)=P(r), R(s)=P(s).",
+        "method": "Use two evaluations to solve the linear remainder.",
+        "shortcut": "For constant term alone, compute intercept directly.",
+        "trap": "Two distinct roots give independent remainder equations. A repeated divisor (x−r)² instead requires R(r)=P(r) and R′(r)=P′(r).",
+        "seconds": 50,
+        "example": "Find the constant term of the remainder when 3x^3 +x^2 −2x +3 is divided by (x−1)(x−2).",
+        "answer": "-17",
+        "solution": "R(1)=5, R(2)=27. Slope=22, constant=-17.",
+        "variant": {
+          "question": "Find the constant term of the remainder when 4x^3 +2x^2 −3x +4 is divided by (x−1)(x−3).",
+          "answer": "-50",
+          "solution": "R(1)=7, R(3)=121. Slope=57, constant=-50."
+        },
+        "advanced": {
+          "question": "Find the constant term of the remainder when 5x^3 +3x^2 −4x +5 is divided by (x−1)(x−4).",
+          "answer": "-107",
+          "solution": "R(1)=9, R(4)=357. Slope=116, constant=-107."
+        },
+        "check": {
+          "question": "Find the constant term of the remainder when 6x^3 +4x^2 −2x +6 is divided by (x−1)(x−2).",
+          "answer": "-38",
+          "feedback": "R(1)=14, R(2)=66. Slope=52, constant=-38."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-22",
+    "title": "Higher-degree roots",
+    "concepts": [
+      {
+        "id": "QA03-22-1",
+        "title": "Cubic factorisation",
+        "clue": "Cubic factorisation",
+        "explanation": "A known root permits division by its linear factor, reducing a cubic to a quadratic.",
+        "method": "Divide and solve the remaining quadratic.",
+        "shortcut": "Use factor theorem to verify the supplied root.",
+        "trap": "One cubic root does not finish the equation.",
+        "seconds": 45,
+        "example": "Given that 1 is a root of x^3 −5x^2 −8x +12=0, find the largest real root.",
+        "answer": "6",
+        "solution": "Divide by x−1: x^2 −4x −12=0. Remaining roots 6, -2; largest=6.",
+        "variant": {
+          "question": "Given that 2 is a root of x^3 −6x^2 −13x +42=0, find the largest real root.",
+          "answer": "7",
+          "solution": "Divide by x−2: x^2 −4x −21=0. Remaining roots 7, -3; largest=7."
+        },
+        "advanced": {
+          "question": "Given that 3 is a root of x^3 −7x^2 −20x +96=0, find the largest real root.",
+          "answer": "8",
+          "solution": "Divide by x−3: x^2 −4x −32=0. Remaining roots 8, -4; largest=8."
+        },
+        "check": {
+          "question": "Given that 1 is a root of x^3 −5x^2 −41x +45=0, find the largest real root.",
+          "answer": "9",
+          "feedback": "Divide by x−1: x^2 −4x −45=0. Remaining roots 9, -5; largest=9."
+        }
+      },
+      {
+        "id": "QA03-22-2",
+        "title": "Rational root candidates",
+        "clue": "Rational root candidates",
+        "explanation": "A reduced rational root p/q of an integer polynomial has p dividing the constant and q dividing the leading coefficient (both nonzero).",
+        "method": "List signed reduced ratios of divisors.",
+        "shortcut": "Deduplicate equivalent fractions.",
+        "trap": "Reduce p/q and deduplicate. If constant term is zero, factor out powers of x first; the zero root must be checked separately.",
+        "seconds": 50,
+        "example": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 2x³+2x²+x+3, before testing?",
+        "answer": "8",
+        "solution": "Positive reduced ratios: 1/1, 1/2, 3/1, 3/2. Both signs give 8.",
+        "variant": {
+          "question": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 3x³+2x²+x+4, before testing?",
+          "answer": "12",
+          "solution": "Positive reduced ratios: 1/1, 1/3, 2/1, 2/3, 4/1, 4/3. Both signs give 12."
+        },
+        "advanced": {
+          "question": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 4x³+2x²+x+5, before testing?",
+          "answer": "12",
+          "solution": "Positive reduced ratios: 1/1, 1/2, 1/4, 5/1, 5/2, 5/4. Both signs give 12."
+        },
+        "check": {
+          "question": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 5x³+2x²+x+6, before testing?",
+          "answer": "16",
+          "feedback": "Positive reduced ratios: 1/1, 1/5, 2/1, 2/5, 3/1, 3/5, 6/1, 6/5. Both signs give 16."
+        }
+      },
+      {
+        "id": "QA03-22-3",
+        "title": "Multiplicity and distinct roots",
+        "clue": "Multiplicity and distinct roots",
+        "explanation": "A root has multiplicity m when its linear factor occurs exactly m times. Even multiplicity preserves sign, odd multiplicity changes sign.",
+        "method": "Distinguish degree, distinct roots and repeated factors.",
+        "shortcut": "In a fully factored polynomial degree is the sum of multiplicities.",
+        "trap": "Odd multiplicity changes sign across a real root; even multiplicity preserves it. Multiplicity is not the same as distinct-root count.",
+        "seconds": 30,
+        "example": "Find the degree of (x−3)^1(x+2)^2(x+1)^1.",
+        "answer": "4",
+        "solution": "Degree=1+2+1=4. There are three distinct roots.",
+        "variant": {
+          "question": "Find the degree of (x−4)^2(x+2)^3(x+1)^2.",
+          "answer": "7",
+          "solution": "Degree=2+3+2=7. There are three distinct roots."
+        },
+        "advanced": {
+          "question": "Find the degree of (x−5)^3(x+2)^4(x+1)^1.",
+          "answer": "8",
+          "solution": "Degree=3+4+1=8. There are three distinct roots."
+        },
+        "check": {
+          "question": "Find the degree of (x−6)^4(x+2)^2(x+1)^2.",
+          "answer": "8",
+          "feedback": "Degree=4+2+2=8. There are three distinct roots."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-23",
+    "title": "Root relations and transformations",
+    "concepts": [
+      {
+        "id": "QA03-23-1",
+        "title": "Cubic Vieta identities",
+        "clue": "Cubic Vieta identities",
+        "explanation": "For ax³+bx²+cx+d, root sum is −b/a, pairwise product sum c/a, and triple product −d/a.",
+        "method": "Compute symmetric expressions without finding roots.",
+        "shortcut": "Sum of squares is S²−2T.",
+        "trap": "Normalize by the leading coefficient.",
+        "seconds": 45,
+        "example": "If α,β,γ are roots of x^3 −5x^2 +2x +8=0, find α²+β²+γ².",
+        "answer": "21",
+        "solution": "S=5, T=2. S²−2T=21.",
+        "variant": {
+          "question": "If α,β,γ are roots of 2x^3 −12x^2 −2x +60=0, find α²+β²+γ².",
+          "answer": "38",
+          "solution": "S=6, T=-1. S²−2T=38."
+        },
+        "advanced": {
+          "question": "If α,β,γ are roots of 3x^3 −21x^2 −18x +216=0, find α²+β²+γ².",
+          "answer": "61",
+          "solution": "S=7, T=-6. S²−2T=61."
+        },
+        "check": {
+          "question": "If α,β,γ are roots of x^3 −11x^2 +23x +35=0, find α²+β²+γ².",
+          "answer": "75",
+          "feedback": "S=11, T=23. S²−2T=75."
+        }
+      },
+      {
+        "id": "QA03-23-2",
+        "title": "Root shifts and transformed polynomials",
+        "clue": "Root shifts and transformed polynomials",
+        "explanation": "If P has roots r, P(x−k) has roots r+k. Its constant is P(−k).",
+        "method": "Use direct substitution for the requested constant.",
+        "shortcut": "Shift all roots in the same direction.",
+        "trap": "Do not confuse P(x−k) with P(x+k).",
+        "seconds": 45,
+        "example": "If P(x)=x^3 −4x^2 −7x +10, find the constant term of P(x−1).",
+        "answer": "12",
+        "solution": "Evaluate P(−1)=12. Shifted roots: 6, 2, -1.",
+        "variant": {
+          "question": "If P(x)=x^3 −5x^2 −12x +36, find the constant term of P(x−2).",
+          "answer": "32",
+          "solution": "Evaluate P(−2)=32. Shifted roots: 8, 4, -1."
+        },
+        "advanced": {
+          "question": "If P(x)=x^3 −6x^2 −19x +84, find the constant term of P(x−3).",
+          "answer": "60",
+          "solution": "Evaluate P(−3)=60. Shifted roots: 10, 6, -1."
+        },
+        "check": {
+          "question": "If P(x)=x^3 −4x^2 −37x +40, find the constant term of P(x−4).",
+          "answer": "60",
+          "feedback": "Evaluate P(−4)=60. Shifted roots: 12, 5, -1."
+        }
+      },
+      {
+        "id": "QA03-23-3",
+        "title": "Biquadratic equations",
+        "clue": "Biquadratic equations",
+        "explanation": "Set t=x²≥0 in Ax⁴+Bx²+C=0. Positive t gives two real roots, zero one, negative none.",
+        "method": "Solve the quadratic in t then count valid square roots.",
+        "shortcut": "Check the sign of each t root first.",
+        "trap": "Require A≠0 and retain only real t≥0. Repeated t roots must not be counted twice.",
+        "seconds": 45,
+        "example": "How many distinct real solutions does x^4 +5x^2 −36=0 have?",
+        "answer": "2",
+        "solution": "Set t=x²; roots in t are 4, -9. Each positive t contributes two real x values; count=2.",
+        "variant": {
+          "question": "How many distinct real solutions does x^4 −25x^2 +144=0 have?",
+          "answer": "4",
+          "solution": "Set t=x²; roots in t are 9, 16. Each positive t contributes two real x values; count=4."
+        },
+        "advanced": {
+          "question": "How many distinct real solutions does x^4 −41x^2 +400=0 have?",
+          "answer": "4",
+          "solution": "Set t=x²; roots in t are 16, 25. Each positive t contributes two real x values; count=4."
+        },
+        "check": {
+          "question": "How many distinct real solutions does x^4 +11x^2 −900=0 have?",
+          "answer": "2",
+          "feedback": "Set t=x²; roots in t are 25, -36. Each positive t contributes two real x values; count=2."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-24",
+    "title": "Advanced polynomial problems",
+    "concepts": [
+      {
+        "id": "QA03-24-1",
+        "title": "Coefficient matching in polynomial products",
+        "clue": "Coefficient matching in polynomial products",
+        "explanation": "In a polynomial identity, coefficients of equal powers agree. For a product, sum only terms whose degrees add to the requested power.",
+        "method": "Calculate the relevant coefficient without fully expanding.",
+        "shortcut": "Use convolution of coefficient rows.",
+        "trap": "Do not multiply only matching degrees.",
+        "seconds": 40,
+        "example": "Find the coefficient of x² in (2x^2 +2x +3)(x^2 +2x +3).",
+        "answer": "13",
+        "solution": "Degree pairs (2,0),(1,1),(0,2) give 2×3+2×2+3×1=13.",
+        "variant": {
+          "question": "Find the coefficient of x² in (3x^2 +3x +4)(2x^2 +2x +3).",
+          "answer": "23",
+          "solution": "Degree pairs (2,0),(1,1),(0,2) give 3×3+3×2+4×2=23."
+        },
+        "advanced": {
+          "question": "Find the coefficient of x² in (4x^2 +4x +5)(3x^2 +2x +3).",
+          "answer": "35",
+          "solution": "Degree pairs (2,0),(1,1),(0,2) give 4×3+4×2+5×3=35."
+        },
+        "check": {
+          "question": "Find the coefficient of x² in (5x^2 +5x +6)(x^2 +2x +3).",
+          "answer": "31",
+          "feedback": "Degree pairs (2,0),(1,1),(0,2) give 5×3+5×2+6×1=31."
+        }
+      },
+      {
+        "id": "QA03-24-2",
+        "title": "Polynomial inequalities and even roots",
+        "clue": "Polynomial inequalities and even roots",
+        "explanation": "Sign changes at odd-multiplicity roots but not at even-multiplicity roots. A strict inequality excludes every zero.",
+        "method": "Order the roots, inspect factor signs and count integers in valid intervals.",
+        "shortcut": "Even roots can be isolated exclusions inside a sign interval.",
+        "trap": "Do not include zeros in strict inequalities.",
+        "seconds": 55,
+        "example": "How many integers x satisfy (x+2)(x−1)²(x−4)<0?",
+        "answer": "4",
+        "solution": "Simple outer factors give negative product for -2<x<4; exclude the even root 1. Count=4.",
+        "variant": {
+          "question": "How many integers x satisfy (x+3)(x−2)²(x−5)<0?",
+          "answer": "6",
+          "solution": "Simple outer factors give negative product for -3<x<5; exclude the even root 2. Count=6."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy (x+4)(x−3)²(x−6)<0?",
+          "answer": "8",
+          "solution": "Simple outer factors give negative product for -4<x<6; exclude the even root 3. Count=8."
+        },
+        "check": {
+          "question": "How many integers x satisfy (x+5)(x−4)²(x−7)<0?",
+          "answer": "10",
+          "feedback": "Simple outer factors give negative product for -5<x<7; exclude the even root 4. Count=10."
+        }
+      }
+    ]
+  }
+]

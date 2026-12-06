@@ -1,0 +1,990 @@
+[
+  {
+    "id": "QA06-01",
+    "title": "Addition and multiplication",
+    "concepts": [
+      {
+        "id": "QA06-01-1",
+        "title": "Addition principle: mutually exclusive cases",
+        "clue": "A choice is made from exactly one of several disjoint categories.",
+        "explanation": "If disjoint alternatives have counts a,b,c, total=a+b+c. Add alternatives; multiply successive choices.",
+        "method": "Check that no outcome belongs to more than one category before adding.",
+        "shortcut": "Check that no outcome belongs to more than one category before adding.",
+        "trap": "Do not add counts for stages that must both be completed.",
+        "seconds": 30,
+        "example": "A library has 5 distinct maths books, 7 distinct reasoning books and 7 distinct English books, in disjoint categories. Choose exactly one book. How many choices?",
+        "answer": "19",
+        "solution": "Exactly one category: 5+7+7=19.",
+        "variant": {
+          "question": "A commuter can choose one of 6 bus services or 9 train services, all distinct. How many single-service options are there?",
+          "answer": "15",
+          "solution": "Add mutually exclusive choices: 6+9=15."
+        },
+        "advanced": {
+          "question": "There are 27 mutually exclusive choices across three categories. The first has 7 and second 11. How many are in the third?",
+          "answer": "9",
+          "solution": "Subtract known categories: 27−7−11=9."
+        },
+        "check": {
+          "question": "A library has 8 distinct maths books, 13 distinct reasoning books and 10 distinct English books, in disjoint categories. Choose exactly one book. How many choices?",
+          "answer": "31",
+          "feedback": "Exactly one category: 8+13+10=31."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "alternatives"
+              ],
+              [
+                "Category A",
+                "5"
+              ],
+              [
+                "Category B",
+                "7"
+              ],
+              [
+                "Category C",
+                "7"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "alternatives"
+              ],
+              [
+                "Bus services",
+                "6"
+              ],
+              [
+                "Train services",
+                "9"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "alternatives"
+              ],
+              [
+                "Total",
+                "27"
+              ],
+              [
+                "Category A",
+                "7"
+              ],
+              [
+                "Category B",
+                "11"
+              ],
+              [
+                "Category C",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "alternatives"
+              ],
+              [
+                "Category A",
+                "8"
+              ],
+              [
+                "Category B",
+                "13"
+              ],
+              [
+                "Category C",
+                "10"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-01-2",
+        "title": "Multiplication principle: successive choices",
+        "clue": "An outcome is formed by completing a sequence of stages.",
+        "explanation": "If each stage has a fixed number of choices independent of earlier selections, multiply stage counts. If choices vary, split into cases or use a tree.",
+        "method": "Fill the most restricted position first when possible.",
+        "shortcut": "Fill the most restricted position first when possible.",
+        "trap": "Do not multiply a fixed count if earlier choices change the available count.",
+        "seconds": 35,
+        "example": "A meal consists of one starter from 3, one main from 3, and one dessert from 2 choices. Every combination is allowed. How many meals?",
+        "answer": "18",
+        "solution": "3×3×2=18.",
+        "variant": {
+          "question": "There are 4 roads from A to B and 4 roads from B to C. A journey uses one road on each leg. How many journeys from A to C via B?",
+          "answer": "16",
+          "solution": "4×4=16."
+        },
+        "advanced": {
+          "question": "An outfit consists of one shirt, one of 5 trousers and one of 4 pairs of shoes. All combinations are allowed. There are 100 outfits. How many shirts?",
+          "answer": "5",
+          "solution": "Shirts=100/(5×4)=5."
+        },
+        "check": {
+          "question": "A meal consists of one starter from 6, one main from 6, and one dessert from 2 choices. Every combination is allowed. How many meals?",
+          "answer": "72",
+          "feedback": "6×6×2=72."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "stages"
+              ],
+              [
+                "Stage 1",
+                "3"
+              ],
+              [
+                "Stage 2",
+                "3"
+              ],
+              [
+                "Stage 3",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "stages"
+              ],
+              [
+                "A → B",
+                "4"
+              ],
+              [
+                "B → C",
+                "4"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "stages"
+              ],
+              [
+                "Shirts",
+                "?"
+              ],
+              [
+                "Trousers",
+                "5"
+              ],
+              [
+                "Shoes",
+                "4"
+              ],
+              [
+                "Total outfits",
+                "100"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "stages"
+              ],
+              [
+                "Stage 1",
+                "6"
+              ],
+              [
+                "Stage 2",
+                "6"
+              ],
+              [
+                "Stage 3",
+                "2"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-02",
+    "title": "Conditional branches and digit formation",
+    "concepts": [
+      {
+        "id": "QA06-02-1",
+        "title": "Decision trees and conditional routes",
+        "clue": "Later choices depend on an earlier branch.",
+        "explanation": "Multiply counts along each branch, then sum disjoint branches. A tree represents complete outcomes as leaves.",
+        "method": "Group branches with identical continuation counts rather than drawing every leaf.",
+        "shortcut": "Group branches with identical continuation counts rather than drawing every leaf.",
+        "trap": "Do not multiply all branch counts together.",
+        "seconds": 40,
+        "example": "To reach a destination via X there are 3 first-leg and 2 onward choices; via Y there are 4 first-leg and 3 onward choices. The routes are disjoint and all within-route combinations are possible. How many journeys?",
+        "answer": "18",
+        "solution": "Via X=6; via Y=12; total=18.",
+        "variant": {
+          "question": "A meal is either vegetarian (4 starters, 3 mains) or non-vegetarian (5 starters, 4 mains). Each meal uses one starter and one main within its category. Count meals.",
+          "answer": "32",
+          "solution": "Add category products: 4×3+5×4=32."
+        },
+        "advanced": {
+          "question": "There are 50 journeys via two distinct intermediate towns. Via X, 5 first-leg and 4 second-leg choices; via Y, 6 first-leg choices. How many second-leg choices via Y? All within-route combinations are allowed.",
+          "answer": "5",
+          "solution": "Subtract X's 20 journeys, then divide by 6: 5."
+        },
+        "check": {
+          "question": "To reach a destination via X there are 6 first-leg and 5 onward choices; via Y there are 7 first-leg and 3 onward choices. The routes are disjoint and all within-route combinations are possible. How many journeys?",
+          "answer": "51",
+          "feedback": "Via X=30; via Y=21; total=51."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "branches"
+              ],
+              [
+                "Route A first leg",
+                "3"
+              ],
+              [
+                "Route A second leg",
+                "2"
+              ],
+              [
+                "Route B first leg",
+                "4"
+              ],
+              [
+                "Route B second leg",
+                "3"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "branches"
+              ],
+              [
+                "Veg starters",
+                "4"
+              ],
+              [
+                "Veg mains",
+                "3"
+              ],
+              [
+                "Non-veg starters",
+                "5"
+              ],
+              [
+                "Non-veg mains",
+                "4"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "branches"
+              ],
+              [
+                "Via X: first leg",
+                "5"
+              ],
+              [
+                "Via X: second leg",
+                "4"
+              ],
+              [
+                "Via Y: first leg",
+                "6"
+              ],
+              [
+                "Via Y: second leg",
+                "?"
+              ],
+              [
+                "Total",
+                "50"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "branches"
+              ],
+              [
+                "Route A first leg",
+                "6"
+              ],
+              [
+                "Route A second leg",
+                "5"
+              ],
+              [
+                "Route B first leg",
+                "7"
+              ],
+              [
+                "Route B second leg",
+                "3"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-02-2",
+        "title": "Digit formation with repetition and leading zero",
+        "clue": "Construct numbers or codes from an explicitly supplied digit set.",
+        "explanation": "A k-digit positive integer cannot start with 0. A code may start with 0 if allowed. With repetition, each unrestricted digit position has the full digit-set size.",
+        "method": "Separate first-position count from other positions.",
+        "shortcut": "Separate first-position count from other positions.",
+        "trap": "Do not apply the leading-zero restriction to codes when zero is permitted.",
+        "seconds": 40,
+        "example": "How many positive 2-digit integers can be formed from digits 0, 1, 2, 3, 4, allowing repetition?",
+        "answer": "20",
+        "solution": "First position has 4 nonzero choices; each remaining position has 5. Count=4×5^1=20.",
+        "variant": {
+          "question": "How many 2-digit codes can be formed from digits 0, 1, 2, 3, 4, 5, allowing repetition and leading zero?",
+          "answer": "36",
+          "solution": "Each of 2 positions has 6 choices: 6^2=36."
+        },
+        "advanced": {
+          "question": "Using only digits 0, 1, 2, 3, 4, 5, 6, count positive integers having exactly 2 digits if repeated digits are permitted.",
+          "answer": "42",
+          "solution": "First position has 6 nonzero choices; each remaining position has 7. Count=6×7^1=42."
+        },
+        "check": {
+          "question": "How many positive 2-digit integers can be formed from digits 0, 1, 2, 3, 4, 5, 6, 7, allowing repetition?",
+          "answer": "56",
+          "feedback": "First position has 7 nonzero choices; each remaining position has 8. Count=7×8^1=56."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4, 5"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Allowed"
+              ],
+              [
+                "Leading zero",
+                "Allowed"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4, 5, 6"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4, 5, 6, 7"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-03",
+    "title": "Distinct digits and parity",
+    "concepts": [
+      {
+        "id": "QA06-03-1",
+        "title": "Digit formation without repetition",
+        "clue": "A number uses distinct digits from a specified set.",
+        "explanation": "For m available digits, including zero, k-digit numbers without repetition: (m−1)(m−1)(m−2)…(m−k+1). With no zero, use m(m−1)…(m−k+1).",
+        "method": "Choose the first digit before counting remaining positions, unless another position is more restricted.",
+        "shortcut": "Choose the first digit before counting remaining positions, unless another position is more restricted.",
+        "trap": "Do not reuse a digit or remove zero from every position.",
+        "seconds": 45,
+        "example": "How many positive 2-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4?",
+        "answer": "16",
+        "solution": "First digit has 4 choices, then 4 for the remaining positions. Total=16.",
+        "variant": {
+          "question": "How many positive 2-digit integers with distinct digits can be formed from 1, 2, 3, 4, 5?",
+          "answer": "20",
+          "solution": "No zero is present. Multiply descending counts 5×4=20."
+        },
+        "advanced": {
+          "question": "How many positive 2-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4, 5, 6?",
+          "answer": "36",
+          "solution": "First digit has 6 choices, then 6 for the remaining positions. Total=36."
+        },
+        "check": {
+          "question": "How many positive 2-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4, 5, 6, 7?",
+          "answer": "49",
+          "feedback": "First digit has 7 choices, then 7 for the remaining positions. Total=49."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Not allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "1, 2, 3, 4, 5"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Not allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4, 5, 6"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Not allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4, 5, 6, 7"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Not allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-03-2",
+        "title": "Parity and divisibility constraints",
+        "clue": "The units digit determines divisibility by 2 or 5.",
+        "explanation": "For even numbers, the final digit is even; for multiples of 5, it is 0 or 5. Without repetition, split cases according to whether the final digit is zero.",
+        "method": "Fix the units digit first, then handle leading-zero restrictions.",
+        "shortcut": "Fix the units digit first, then handle leading-zero restrictions.",
+        "trap": "A final zero leaves all nonzero digits available for the first position; a nonzero final digit does not.",
+        "seconds": 50,
+        "example": "How many positive 2-digit integers that are even can be made from digits 0, 1, 2, 3, 4, with no repetition?",
+        "answer": "10",
+        "solution": "Allowed last digits: 0, 2, 4. Ending in 0 contributes 4; nonzero endings contribute 2×3×1=6. Total=10.",
+        "variant": {
+          "question": "How many positive 2-digit integers that are odd can be made from digits 0, 1, 2, 3, 4, 5, with no repetition?",
+          "answer": "12",
+          "solution": "Allowed last digits: 1, 3, 5. Ending in 0 contributes 0; nonzero endings contribute 3×4×1=12. Total=12."
+        },
+        "advanced": {
+          "question": "How many positive 2-digit integers divisible by 5 can be made from digits 0, 1, 2, 3, 4, 5, 6, with no repetition?",
+          "answer": "11",
+          "solution": "Allowed last digits: 0, 5. Ending in 0 contributes 6; nonzero endings contribute 1×5×1=5. Total=11."
+        },
+        "check": {
+          "question": "How many positive 2-digit integers that are even can be made from digits 0, 1, 2, 3, 4, 5, 6, 7, with no repetition?",
+          "answer": "25",
+          "feedback": "Allowed last digits: 0, 2, 4, 6. Ending in 0 contributes 7; nonzero endings contribute 3×6×1=18. Total=25."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Not allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ],
+              [
+                "Units digit rule",
+                "even"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4, 5"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Not allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ],
+              [
+                "Units digit rule",
+                "odd"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4, 5, 6"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Not allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ],
+              [
+                "Units digit rule",
+                "divisible by 5"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "digits"
+              ],
+              [
+                "Available digits",
+                "0, 1, 2, 3, 4, 5, 6, 7"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Repetition",
+                "Not allowed"
+              ],
+              [
+                "Leading zero",
+                "Not allowed"
+              ],
+              [
+                "Units digit rule",
+                "even"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-04",
+    "title": "Complement and inclusion-exclusion",
+    "concepts": [
+      {
+        "id": "QA06-04-1",
+        "title": "Complementary counting",
+        "clue": "The question asks for at least one occurrence or excludes a simple case.",
+        "explanation": "Valid=total−invalid. For length k strings with repetition from m symbols, at least one specified symbol occurs in m^k−(m−1)^k strings.",
+        "method": "Count the forbidden event when it is simpler than counting every valid case.",
+        "shortcut": "Count the forbidden event when it is simpler than counting every valid case.",
+        "trap": "Complement must be taken relative to the same outcome space.",
+        "seconds": 45,
+        "example": "A 2-character code uses 3 distinct symbols, one of which is X. Repetition is allowed. How many codes contain X at least once?",
+        "answer": "5",
+        "solution": "Total=9, no X=4. Subtract: 5.",
+        "variant": {
+          "question": "A 2-character code uses 4 distinct symbols including X. Repetition is allowed. How many codes contain no X?",
+          "answer": "9",
+          "solution": "Each position has 3 choices, so 3^2=9."
+        },
+        "advanced": {
+          "question": "A 2-question quiz allows 5 answer choices per question, one labelled A. How many complete answer patterns use A at least once?",
+          "answer": "9",
+          "solution": "All patterns=25; patterns never using A=16; valid=9."
+        },
+        "check": {
+          "question": "A 2-character code uses 6 distinct symbols, one of which is X. Repetition is allowed. How many codes contain X at least once?",
+          "answer": "11",
+          "feedback": "Total=36, no X=25. Subtract: 11."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "complement"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Available choices",
+                "3"
+              ],
+              [
+                "Distinguished symbol",
+                "X"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "complement"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Available choices",
+                "4"
+              ],
+              [
+                "Distinguished symbol",
+                "X"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "complement"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Available choices",
+                "5"
+              ],
+              [
+                "Distinguished symbol",
+                "A"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "complement"
+              ],
+              [
+                "Positions",
+                "2"
+              ],
+              [
+                "Available choices",
+                "6"
+              ],
+              [
+                "Distinguished symbol",
+                "X"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-04-2",
+        "title": "Overlapping cases and inclusion-exclusion",
+        "clue": "An outcome can satisfy either or both of two conditions.",
+        "explanation": "|A∪B|=|A|+|B|−|A∩B|. For positive integers 1 through N, multiples of d count floor(N/d); common multiples of a,b are multiples of lcm(a,b).",
+        "method": "Find the intersection explicitly before adding overlapping categories.",
+        "shortcut": "Find the intersection explicitly before adding overlapping categories.",
+        "trap": "Do not subtract the intersection when categories are already disjoint.",
+        "seconds": 45,
+        "example": "Among integers 1 through 30, how many are divisible by 2 or 4 (or both)?",
+        "answer": "15",
+        "solution": "Multiples: 15 and 7. Common multiples of 4: 7. Union=15+7−7=15.",
+        "variant": {
+          "question": "Among integers 1 through 36, how many are divisible by neither 3 nor 5?",
+          "answer": "19",
+          "solution": "Union=12+7−2; complement=36−17=19."
+        },
+        "advanced": {
+          "question": "Among integers 1 through 42, how many are divisible by exactly one of 4 and 6?",
+          "answer": "11",
+          "solution": "Subtract common multiples twice: 10+7−2×3=11."
+        },
+        "check": {
+          "question": "Among integers 1 through 48, how many are divisible by 2 or 3 (or both)?",
+          "answer": "32",
+          "feedback": "Multiples: 24 and 16. Common multiples of 6: 8. Union=24+16−8=32."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "overlap"
+              ],
+              [
+                "Range",
+                "1–30"
+              ],
+              [
+                "Condition A",
+                "Multiple of 2"
+              ],
+              [
+                "Condition B",
+                "Multiple of 4"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "overlap"
+              ],
+              [
+                "Range",
+                "1–36"
+              ],
+              [
+                "Condition A",
+                "Multiple of 3"
+              ],
+              [
+                "Condition B",
+                "Multiple of 5"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "overlap"
+              ],
+              [
+                "Range",
+                "1–42"
+              ],
+              [
+                "Condition A",
+                "Multiple of 4"
+              ],
+              [
+                "Condition B",
+                "Multiple of 6"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-counting",
+            "cells": [
+              [
+                "overlap"
+              ],
+              [
+                "Range",
+                "1–48"
+              ],
+              [
+                "Condition A",
+                "Multiple of 2"
+              ],
+              [
+                "Condition B",
+                "Multiple of 3"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1342 @@
+[
+  {
+    "id": "QA04-25",
+    "title": "Chord geometry and inscribed angles",
+    "concepts": [
+      {
+        "id": "QA04-25-1",
+        "title": "Circle basics and chord distance",
+        "clue": "A chord joins two points on a circle; a radius joins centre to circumference.",
+        "explanation": "A perpendicular from the centre to a chord bisects it. For radius r and perpendicular distance d, chord length=2√(r²−d²). A diameter is the longest chord.",
+        "method": "Halve the chord, identify the right triangle and apply Pythagoras.",
+        "shortcut": "Use 3–4–5 triples for radius, offset and half chord.",
+        "trap": "Use half the chord, not the entire chord, in Pythagoras.",
+        "seconds": 35,
+        "example": "Circle O has radius 10. The perpendicular distance from O to chord AB is 6. Find AB.",
+        "answer": "16",
+        "solution": "Half chord=√(10²−6²)=8. AB=16.",
+        "variant": {
+          "question": "A circle has radius 15 and chord AB of length 24. Find the perpendicular distance OM from centre O to AB.",
+          "answer": "9",
+          "solution": "AM=12; OM=√(15²−12²)=9."
+        },
+        "advanced": {
+          "question": "The perpendicular distance from centre O to chord AB is 12; AB=32. Find radius OA.",
+          "answer": "20",
+          "solution": "OA=√(12²+16²)=20."
+        },
+        "check": {
+          "question": "Circle O has radius 25. The perpendicular distance from O to chord AB is 15. Find AB.",
+          "answer": "40",
+          "feedback": "Half chord=√(25²−15²)=20. AB=40."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "OA",
+                "10"
+              ],
+              [
+                "OM",
+                "6"
+              ],
+              [
+                "AB",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "OA",
+                "15"
+              ],
+              [
+                "AB",
+                "24"
+              ],
+              [
+                "OM",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "OM",
+                "12"
+              ],
+              [
+                "AB",
+                "32"
+              ],
+              [
+                "OA",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "OA",
+                "25"
+              ],
+              [
+                "OM",
+                "15"
+              ],
+              [
+                "AB",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-25-2",
+        "title": "Central and inscribed angles",
+        "clue": "Two angles subtend the same arc.",
+        "explanation": "The central angle subtending an arc equals twice the inscribed angle subtending that arc. An inscribed angle equals half its intercepted arc measure.",
+        "method": "Identify the arc not containing the inscribed vertex.",
+        "shortcut": "Central angle is double the corresponding inscribed angle.",
+        "trap": "For a major intercepted arc, use its reflex central angle.",
+        "seconds": 35,
+        "example": "In circle O, ∠ACB=24° subtends minor arc AB. Find the central angle AOB subtending that arc in degrees.",
+        "answer": "48",
+        "solution": "Central angle=2×24=48°.",
+        "variant": {
+          "question": "Minor arc AB has central angle 52°. C lies on major arc AB. Find ∠ACB in degrees.",
+          "answer": "26",
+          "solution": "Inscribed angle=52/2=26°."
+        },
+        "advanced": {
+          "question": "Minor arc AB measures 56°. C lies strictly on minor arc AB. Find ∠ACB in degrees.",
+          "answer": "152",
+          "solution": "Intercepted major arc=360−56=304°. Half=152°."
+        },
+        "check": {
+          "question": "In circle O, ∠ACB=30° subtends minor arc AB. Find the central angle AOB subtending that arc in degrees.",
+          "answer": "60",
+          "feedback": "Central angle=2×30=60°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "inscribed"
+              ],
+              [
+                "∠ACB",
+                "24°"
+              ],
+              [
+                "∠AOB",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "inscribed"
+              ],
+              [
+                "∠AOB",
+                "52°"
+              ],
+              [
+                "∠ACB",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "major-arc"
+              ],
+              [
+                "Minor arc AB",
+                "56°"
+              ],
+              [
+                "∠ACB",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "inscribed"
+              ],
+              [
+                "∠ACB",
+                "30°"
+              ],
+              [
+                "∠AOB",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-26",
+    "title": "Diameter and segment theorems",
+    "concepts": [
+      {
+        "id": "QA04-26-1",
+        "title": "Semicircle and diameter theorem",
+        "clue": "The endpoints of a diameter and a third point on the circle form a triangle.",
+        "explanation": "An angle subtended by a diameter at the circumference is 90°. The hypotenuse is the diameter.",
+        "method": "Identify the diameter and use right triangle relationships.",
+        "shortcut": "Diameter is twice radius; then apply Pythagoras.",
+        "trap": "The right angle is at the third point, not at the centre.",
+        "seconds": 40,
+        "example": "AB is a diameter of length 10 in a circle. C is on its circumference and AC=6. Find BC.",
+        "answer": "8",
+        "solution": "∠ACB=90°. BC=√(10²−6²)=8.",
+        "variant": {
+          "question": "AB is a diameter. C lies on the circle, AC=9, BC=12. Find AB.",
+          "answer": "15",
+          "solution": "AB=√(9²+12²)=15."
+        },
+        "advanced": {
+          "question": "In circle O, AB is a diameter and C lies on the circumference. AC=12, BC=16. Find radius O A.",
+          "answer": "10",
+          "solution": "AB=√(12²+16²)=20. Radius=10."
+        },
+        "check": {
+          "question": "AB is a diameter of length 25 in a circle. C is on its circumference and AC=15. Find BC.",
+          "answer": "20",
+          "feedback": "∠ACB=90°. BC=√(25²−15²)=20."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "diameter"
+              ],
+              [
+                "AB",
+                "10"
+              ],
+              [
+                "AC",
+                "6"
+              ],
+              [
+                "BC",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "diameter"
+              ],
+              [
+                "AC",
+                "9"
+              ],
+              [
+                "BC",
+                "12"
+              ],
+              [
+                "AB",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "diameter"
+              ],
+              [
+                "AC",
+                "12"
+              ],
+              [
+                "BC",
+                "16"
+              ],
+              [
+                "OA",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "diameter"
+              ],
+              [
+                "AB",
+                "25"
+              ],
+              [
+                "AC",
+                "15"
+              ],
+              [
+                "BC",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-26-2",
+        "title": "Same-segment angles and cyclic geometry",
+        "clue": "Two inscribed angles subtend the same chord from the same side.",
+        "explanation": "Angles in the same segment are equal. Inscribed angles subtending a chord from opposite sides are supplementary.",
+        "method": "Check whether the vertices are on the same side of the chord.",
+        "shortcut": "Same segment: equal; opposite segments: sum 180°.",
+        "trap": "Do not equate angles on opposite sides of a chord.",
+        "seconds": 40,
+        "example": "A,B,C,D are distinct points of a circle. C and D lie on the same side of chord AB. If ∠ACB=35°, find ∠ADB in degrees.",
+        "answer": "35",
+        "solution": "Same-segment angles are equal: 35°.",
+        "variant": {
+          "question": "Points C and D lie on opposite sides of chord AB of a circle. If ∠ACB=38°, find ∠ADB in degrees.",
+          "answer": "142",
+          "solution": "Opposite segment angles are supplementary: 180−38=142°."
+        },
+        "advanced": {
+          "question": "C and D lie on the same side of chord AB. If ∠ADB=41°, find ∠ACB in degrees.",
+          "answer": "41",
+          "solution": "Both subtend the same arc. ∠ACB=41°."
+        },
+        "check": {
+          "question": "A,B,C,D are distinct points of a circle. C and D lie on the same side of chord AB. If ∠ACB=44°, find ∠ADB in degrees.",
+          "answer": "44",
+          "feedback": "Same-segment angles are equal: 44°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "same-segment"
+              ],
+              [
+                "∠ACB",
+                "35°"
+              ],
+              [
+                "∠ADB",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "opposite-segments"
+              ],
+              [
+                "∠ACB",
+                "38°"
+              ],
+              [
+                "∠ADB",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "same-segment"
+              ],
+              [
+                "∠ADB",
+                "41°"
+              ],
+              [
+                "∠ACB",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "same-segment"
+              ],
+              [
+                "∠ACB",
+                "44°"
+              ],
+              [
+                "∠ADB",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-27",
+    "title": "Tangents and alternate segments",
+    "concepts": [
+      {
+        "id": "QA04-27-1",
+        "title": "Radius and tangent perpendicularity",
+        "clue": "A tangent touches the circle at exactly one point.",
+        "explanation": "The radius to the point of tangency is perpendicular to the tangent. For external point P and tangent PT, OP²=OT²+PT².",
+        "method": "Identify the right angle at the point of contact.",
+        "shortcut": "Tangent length=√(OP²−r²).",
+        "trap": "A secant is not a tangent; the perpendicular property applies at contact.",
+        "seconds": 40,
+        "example": "PT is tangent to circle O at T. OT=6 and OP=10. Find PT.",
+        "answer": "8",
+        "solution": "OT⊥PT. PT=√(10²−6²)=8.",
+        "variant": {
+          "question": "PT touches circle O at T. OT=9 and PT=12. Find OP.",
+          "answer": "15",
+          "solution": "OP=√(9²+12²)=15."
+        },
+        "advanced": {
+          "question": "PT is tangent to circle O at T. OP=20, PT=16. Find the radius.",
+          "answer": "12",
+          "solution": "OT=√(20²−16²)=12."
+        },
+        "check": {
+          "question": "PT is tangent to circle O at T. OT=15 and OP=25. Find PT.",
+          "answer": "20",
+          "feedback": "OT⊥PT. PT=√(25²−15²)=20."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "tangent"
+              ],
+              [
+                "OT",
+                "6"
+              ],
+              [
+                "OP",
+                "10"
+              ],
+              [
+                "PT",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "tangent"
+              ],
+              [
+                "OT",
+                "9"
+              ],
+              [
+                "PT",
+                "12"
+              ],
+              [
+                "OP",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "tangent"
+              ],
+              [
+                "OP",
+                "20"
+              ],
+              [
+                "PT",
+                "16"
+              ],
+              [
+                "OT",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "tangent"
+              ],
+              [
+                "OT",
+                "15"
+              ],
+              [
+                "OP",
+                "25"
+              ],
+              [
+                "PT",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-27-2",
+        "title": "Equal tangents and tangent angle",
+        "clue": "Two tangents from the same external point touch at A and B.",
+        "explanation": "PA=PB. OA⊥PA and OB⊥PB. ∠APB+∠AOB=180° for the minor central angle AOB. OP bisects the angle between the tangents.",
+        "method": "Use equal tangent lengths or supplementary angles, then solve.",
+        "shortcut": "The central angle and external tangent angle add to 180°.",
+        "trap": "Tangents from different external points need not have equal lengths.",
+        "seconds": 40,
+        "example": "PA and PB are tangents from P to circle O. PA=10. Find PB.",
+        "answer": "10",
+        "solution": "Equal tangents from P: PB=10.",
+        "variant": {
+          "question": "PA and PB are tangents to circle O. Minor ∠AOB=44°. Find ∠APB in degrees.",
+          "answer": "136",
+          "solution": "∠APB=180−44=136°."
+        },
+        "advanced": {
+          "question": "PA and PB are tangents to circle O. Minor ∠AOB=48°. Find ∠APO in degrees.",
+          "answer": "66",
+          "solution": "OP bisects ∠APB. ∠APO=(180−48)/2=66°."
+        },
+        "check": {
+          "question": "PA and PB are tangents from P to circle O. PA=25. Find PB.",
+          "answer": "25",
+          "feedback": "Equal tangents from P: PB=25."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "two-tangents"
+              ],
+              [
+                "PA",
+                "10"
+              ],
+              [
+                "PB",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "two-tangents"
+              ],
+              [
+                "∠AOB",
+                "44°"
+              ],
+              [
+                "∠APB",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "two-tangents"
+              ],
+              [
+                "∠AOB",
+                "48°"
+              ],
+              [
+                "∠APO",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "two-tangents"
+              ],
+              [
+                "PA",
+                "25"
+              ],
+              [
+                "PB",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-27-3",
+        "title": "Alternate segment theorem",
+        "clue": "A tangent and chord meet at the point of tangency.",
+        "explanation": "The angle between the tangent ray and chord equals the inscribed angle in the alternate segment intercepted by the chord. The other tangent-chord angle is supplementary.",
+        "method": "Match the tangent ray to the appropriate intercepted arc.",
+        "shortcut": "Use the given tangent-chord angle directly or its supplement.",
+        "trap": "The tangent ray direction matters; specify which segment is meant.",
+        "seconds": 45,
+        "example": "A tangent at A and chord AB make an angle of 30° with the tangent ray on the side opposite the alternate-segment vertex C. Find the corresponding alternate-segment angle ∠ACB in degrees.",
+        "answer": "30",
+        "solution": "By alternate segment theorem, ∠ACB=30°.",
+        "variant": {
+          "question": "The acute tangent-chord angle at A with chord AB is 33°. Find the obtuse angle made by AB and the opposite tangent ray in degrees.",
+          "answer": "147",
+          "solution": "The two tangent rays form a straight line. 180−33=147°."
+        },
+        "advanced": {
+          "question": "A tangent at A and chord AB form an angle whose corresponding alternate-segment angle ∠ACB is 36°. Find that tangent-chord angle in degrees.",
+          "answer": "36",
+          "solution": "The alternate-segment angle equals the corresponding tangent-chord angle: 36°."
+        },
+        "check": {
+          "question": "A tangent at A and chord AB make an angle of 39° with the tangent ray on the side opposite the alternate-segment vertex C. Find the corresponding alternate-segment angle ∠ACB in degrees.",
+          "answer": "39",
+          "feedback": "By alternate segment theorem, ∠ACB=39°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "alternate"
+              ],
+              [
+                "Tangent-chord angle",
+                "30°"
+              ],
+              [
+                "∠ACB",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "alternate"
+              ],
+              [
+                "Acute tangent-chord angle",
+                "33°"
+              ],
+              [
+                "Other angle",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "alternate"
+              ],
+              [
+                "∠ACB",
+                "36°"
+              ],
+              [
+                "Tangent-chord angle",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "alternate"
+              ],
+              [
+                "Tangent-chord angle",
+                "39°"
+              ],
+              [
+                "∠ACB",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-28",
+    "title": "Power of a point",
+    "concepts": [
+      {
+        "id": "QA04-28-1",
+        "title": "Intersecting chords inside a circle",
+        "clue": "Chords AB and CD intersect at P inside the circle.",
+        "explanation": "PA×PB=PC×PD. This is a power-of-a-point identity using positive segment lengths.",
+        "method": "Use the two pieces of each chord; divide the product by the known segment.",
+        "shortcut": "Cross-multiply once.",
+        "trap": "Do not multiply the complete chord by one of its internal segments.",
+        "seconds": 45,
+        "example": "Chords AB and CD meet at P inside a circle. PA=6, PB=16, PC=8. Find PD.",
+        "answer": "12",
+        "solution": "PD=PA×PB/PC=6×16/8=12.",
+        "variant": {
+          "question": "Chords AB and CD intersect inside a circle at P. PB=24, PC=12, PD=18. Find whole chord AB.",
+          "answer": "33",
+          "solution": "PA=12×18/24=9. AB=9+24=33."
+        },
+        "advanced": {
+          "question": "Chords AB and CD intersect at P inside a circle. PA=12, PB=32, PC=16. Find whole chord CD.",
+          "answer": "40",
+          "solution": "PD=12×32/16=24; CD=16+24=40."
+        },
+        "check": {
+          "question": "Chords AB and CD meet at P inside a circle. PA=15, PB=40, PC=20. Find PD.",
+          "answer": "30",
+          "feedback": "PD=PA×PB/PC=15×40/20=30."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "intersecting"
+              ],
+              [
+                "PA",
+                "6"
+              ],
+              [
+                "PB",
+                "16"
+              ],
+              [
+                "PC",
+                "8"
+              ],
+              [
+                "PD",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "intersecting"
+              ],
+              [
+                "PB",
+                "24"
+              ],
+              [
+                "PC",
+                "12"
+              ],
+              [
+                "PD",
+                "18"
+              ],
+              [
+                "AB",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "intersecting"
+              ],
+              [
+                "PA",
+                "12"
+              ],
+              [
+                "PB",
+                "32"
+              ],
+              [
+                "PC",
+                "16"
+              ],
+              [
+                "CD",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "intersecting"
+              ],
+              [
+                "PA",
+                "15"
+              ],
+              [
+                "PB",
+                "40"
+              ],
+              [
+                "PC",
+                "20"
+              ],
+              [
+                "PD",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-28-2",
+        "title": "Two secants from an external point",
+        "clue": "Two secants from P intersect the circle at near and far points A,B and C,D.",
+        "explanation": "PA×PB=PC×PD, where PB and PD are whole distances from P to far points. PB=PA+AB.",
+        "method": "Convert internal chord segments to whole secant lengths.",
+        "shortcut": "External×whole is the key pattern.",
+        "trap": "External×internal is not the correct formula.",
+        "seconds": 50,
+        "example": "From external P, secants PAB and PCD meet the circle at A,B and C,D respectively in that order. PA=6, PB=24, PC=8. Find PD.",
+        "answer": "18",
+        "solution": "PA×PB=PC×PD. PD=6×24/8=18.",
+        "variant": {
+          "question": "Secants PAB and PCD start at external P, with A,C nearer P. PA=9, AB=27, PC=12. Find internal segment CD.",
+          "answer": "15",
+          "solution": "PB=36; PD=9×36/12=27. CD=27−12=15."
+        },
+        "advanced": {
+          "question": "Two secants PAB and PCD start at external P with A,C nearer P. PB=48, PC=16, CD=20. Find PA.",
+          "answer": "12",
+          "solution": "PD=36; PA=16×36/48=12."
+        },
+        "check": {
+          "question": "From external P, secants PAB and PCD meet the circle at A,B and C,D respectively in that order. PA=15, PB=60, PC=20. Find PD.",
+          "answer": "45",
+          "feedback": "PA×PB=PC×PD. PD=15×60/20=45."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "secants"
+              ],
+              [
+                "PA",
+                "6"
+              ],
+              [
+                "PB",
+                "24"
+              ],
+              [
+                "PC",
+                "8"
+              ],
+              [
+                "PD",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "secants"
+              ],
+              [
+                "PA",
+                "9"
+              ],
+              [
+                "AB",
+                "27"
+              ],
+              [
+                "PC",
+                "12"
+              ],
+              [
+                "CD",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "secants"
+              ],
+              [
+                "PB",
+                "48"
+              ],
+              [
+                "PC",
+                "16"
+              ],
+              [
+                "CD",
+                "20"
+              ],
+              [
+                "PA",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "secants"
+              ],
+              [
+                "PA",
+                "15"
+              ],
+              [
+                "PB",
+                "60"
+              ],
+              [
+                "PC",
+                "20"
+              ],
+              [
+                "PD",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-29",
+    "title": "Secant and common tangent applications",
+    "concepts": [
+      {
+        "id": "QA04-29-1",
+        "title": "Tangent-secant theorem",
+        "clue": "An external point P has a tangent PT and secant PAB.",
+        "explanation": "PT²=PA×PB, with A nearer to P than B.",
+        "method": "Compute whole secant, then take the positive square root or solve a missing segment.",
+        "shortcut": "A perfect-square product gives an integer tangent length.",
+        "trap": "Do not use PA×AB instead of PA×PB.",
+        "seconds": 50,
+        "example": "PT is tangent to a circle and PAB is a secant from external P, A nearer P. PA=8, AB=10. Find PT.",
+        "answer": "12",
+        "solution": "PB=18. PT=√(8×18)=12.",
+        "variant": {
+          "question": "PT is tangent and PAB is a secant, A nearer P. PT=18, PA=12. Find AB.",
+          "answer": "15",
+          "solution": "PB=PT²/PA=18²/12=27. AB=15."
+        },
+        "advanced": {
+          "question": "PT is tangent and PAB is a secant, A nearer P. PT=24, PB=36. Find PA.",
+          "answer": "16",
+          "solution": "PA=PT²/PB=24²/36=16."
+        },
+        "check": {
+          "question": "PT is tangent to a circle and PAB is a secant from external P, A nearer P. PA=20, AB=25. Find PT.",
+          "answer": "30",
+          "feedback": "PB=45. PT=√(20×45)=30."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "tangent-secant"
+              ],
+              [
+                "PA",
+                "8"
+              ],
+              [
+                "AB",
+                "10"
+              ],
+              [
+                "PT",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "tangent-secant"
+              ],
+              [
+                "PT",
+                "18"
+              ],
+              [
+                "PA",
+                "12"
+              ],
+              [
+                "AB",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "tangent-secant"
+              ],
+              [
+                "PT",
+                "24"
+              ],
+              [
+                "PB",
+                "36"
+              ],
+              [
+                "PA",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "tangent-secant"
+              ],
+              [
+                "PA",
+                "20"
+              ],
+              [
+                "AB",
+                "25"
+              ],
+              [
+                "PT",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-29-2",
+        "title": "Common tangents of two circles",
+        "clue": "Two disjoint circles have radii R,r and centre distance d>R+r.",
+        "explanation": "Direct common tangent contact length=√[d²−(R−r)²]. Transverse common tangent length=√[d²−(R+r)²]. Disjoint circles have four common tangents.",
+        "method": "Choose direct or transverse, construct the right triangle, then calculate.",
+        "shortcut": "Direct uses radius difference; transverse uses radius sum.",
+        "trap": "A transverse common tangent exists only for sufficiently separated circles.",
+        "seconds": 55,
+        "example": "Two disjoint circles have radii 12 and 2, and centre distance 26. Find the length between contact points on a direct common tangent.",
+        "answer": "24",
+        "solution": "Use difference of radii 10. Length=√(26²−10²)=24.",
+        "variant": {
+          "question": "Two disjoint circles have radii 6 and 3, and centre distance 15. Find the length between contact points on a transverse common tangent.",
+          "answer": "12",
+          "solution": "Use sum of radii 9. Length=√(15²−9²)=12."
+        },
+        "advanced": {
+          "question": "Two disjoint circles have radii 24 and 4. The length between the contact points on a direct common tangent is 48. Find the distance between the centres.",
+          "answer": "52",
+          "solution": "d=√(48²+20²)=52."
+        },
+        "check": {
+          "question": "Two disjoint circles have radii 10 and 5, and centre distance 25. Find the length between contact points on a transverse common tangent.",
+          "answer": "20",
+          "feedback": "Use sum of radii 15. Length=√(25²−15²)=20."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "common-direct"
+              ],
+              [
+                "R",
+                "12"
+              ],
+              [
+                "r",
+                "2"
+              ],
+              [
+                "Centre distance",
+                "26"
+              ],
+              [
+                "Tangent segment",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "common-transverse"
+              ],
+              [
+                "R",
+                "6"
+              ],
+              [
+                "r",
+                "3"
+              ],
+              [
+                "Centre distance",
+                "15"
+              ],
+              [
+                "Tangent segment",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "common-direct"
+              ],
+              [
+                "R",
+                "24"
+              ],
+              [
+                "r",
+                "4"
+              ],
+              [
+                "Tangent segment",
+                "48"
+              ],
+              [
+                "Centre distance",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "common-transverse"
+              ],
+              [
+                "R",
+                "10"
+              ],
+              [
+                "r",
+                "5"
+              ],
+              [
+                "Centre distance",
+                "25"
+              ],
+              [
+                "Tangent segment",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-30",
+    "title": "Concentric circle geometry",
+    "concepts": [
+      {
+        "id": "QA04-30-1",
+        "title": "Concentric circles and mixed chord geometry",
+        "clue": "Two circles share centre O; a chord of the outer circle is tangent to the inner circle.",
+        "explanation": "The inner radius equals the chord's perpendicular distance from O. If outer radius R and inner radius r, chord length=2√(R²−r²).",
+        "method": "Use the contact point as the chord midpoint and form the right triangle.",
+        "shortcut": "Outer radius, inner radius and half chord form a Pythagorean triple when supplied appropriately.",
+        "trap": "Do not confuse the inner radius with half the chord.",
+        "seconds": 45,
+        "example": "Two concentric circles have radii 10 and 6. Chord AB of the larger circle touches the smaller circle at M. Find AB.",
+        "answer": "16",
+        "solution": "OM=6; AM=√(10²−6²)=8. AB=16.",
+        "variant": {
+          "question": "Two concentric circles have outer radius 15. Chord AB of the outer circle is tangent to the inner circle and has length 24. Find the inner radius.",
+          "answer": "9",
+          "solution": "OM=√(15²−12²)=9."
+        },
+        "advanced": {
+          "question": "A chord of the outer circle of two concentric circles has length 32 and touches the inner circle of radius 12. Find the outer radius.",
+          "answer": "20",
+          "solution": "R=√(16²+12²)=20."
+        },
+        "check": {
+          "question": "Two concentric circles have radii 25 and 15. Chord AB of the larger circle touches the smaller circle at M. Find AB.",
+          "answer": "40",
+          "feedback": "OM=15; AM=√(25²−15²)=20. AB=40."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "concentric"
+              ],
+              [
+                "Outer radius",
+                "10"
+              ],
+              [
+                "Inner radius",
+                "6"
+              ],
+              [
+                "AB",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "concentric"
+              ],
+              [
+                "Outer radius",
+                "15"
+              ],
+              [
+                "AB",
+                "24"
+              ],
+              [
+                "Inner radius",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "concentric"
+              ],
+              [
+                "Inner radius",
+                "12"
+              ],
+              [
+                "AB",
+                "32"
+              ],
+              [
+                "Outer radius",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-circle",
+            "cells": [
+              [
+                "concentric"
+              ],
+              [
+                "Outer radius",
+                "25"
+              ],
+              [
+                "Inner radius",
+                "15"
+              ],
+              [
+                "AB",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

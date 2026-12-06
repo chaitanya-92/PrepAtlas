@@ -1,0 +1,794 @@
+[
+  {
+    "id": "QA05-17",
+    "title": "Constrained area and fencing",
+    "concepts": [
+      {
+        "id": "QA05-17-1",
+        "title": "Fixed perimeter and area optimisation",
+        "clue": "Fixed perimeter and area optimisation",
+        "explanation": "For a rectangle with fixed perimeter P, l+b=P/2 and area=lb. The square maximises area by AM–GM. With integer dimensions use the closest permitted pair.",
+        "method": "Translate all constraints before maximising; for fixed sum, bring factors as close together as possible.",
+        "shortcut": "Translate all constraints before maximising; for fixed sum, bring factors as close together as possible.",
+        "trap": "Do not assume a square is feasible under a specified ratio or integer restriction.",
+        "seconds": 50,
+        "example": "A rectangular plot has perimeter 34 m. Its length must be twice its breadth. Find its area in m² to two decimals.",
+        "answer": "64.22",
+        "solution": "Half perimeter=17; breadth=34/6, length=34/3. Area=64.22.",
+        "variant": {
+          "question": "A rectangle has integer side lengths in metres and perimeter 44 m. Find its maximum possible area in m².",
+          "answer": "121",
+          "solution": "The side sum is 22. Closest integers are 11 and 11; multiply."
+        },
+        "advanced": {
+          "question": "A rectangle of sides 16 m and 11 m is reshaped into a square of the same perimeter. Find the increase in area in m².",
+          "answer": "6.25",
+          "solution": "New area=(16+11)²/4. Increase=(difference of sides)²/4=6.25."
+        },
+        "check": {
+          "question": "A rectangular plot has perimeter 64 m. Its length must be twice its breadth. Find its area in m² to two decimals.",
+          "answer": "227.56",
+          "feedback": "Half perimeter=32; breadth=64/6, length=64/3. Area=227.56."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-2d",
+            "cells": [
+              [
+                "rectangle"
+              ],
+              [
+                "Perimeter",
+                "34 m"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-2d",
+            "cells": [
+              [
+                "rectangle"
+              ],
+              [
+                "Perimeter",
+                "44 m"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-2d",
+            "cells": [
+              [
+                "rectangle"
+              ],
+              [
+                "Length",
+                "16"
+              ],
+              [
+                "Breadth",
+                "11"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-2d",
+            "cells": [
+              [
+                "rectangle"
+              ],
+              [
+                "Perimeter",
+                "64 m"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-17-2",
+        "title": "Three-sided fencing and constrained rectangles",
+        "clue": "Three-sided fencing and constrained rectangles",
+        "explanation": "A rectangle against a straight wall needs fencing on only three sides. If two widths x and length y use F metres, y=F−2x; area=x(F−2x). Maximum occurs at x=F/4 and y=F/2.",
+        "method": "Complete the square or maximise x times (F/2−x).",
+        "shortcut": "Complete the square or maximise x times (F/2−x).",
+        "trap": "Do not use the four-side perimeter formula.",
+        "seconds": 60,
+        "example": "A rectangular garden borders a long straight wall. Only its other three sides need fencing. With 36 m of fencing, find maximum area in m².",
+        "answer": "162",
+        "solution": "2x+y=36; maximum when x=9, y=18. Area=162.",
+        "variant": {
+          "question": "A rectangular pen uses a straight wall for one side and 48 m of fencing for the other three sides. At maximum area, find the side parallel to the wall.",
+          "answer": "24",
+          "solution": "Maximum x=F/4, y=F/2=24 m."
+        },
+        "advanced": {
+          "question": "A rectangle against a straight wall is enclosed on three sides using 60 m of fence. Its two perpendicular sides are each 5 m. How much additional area could be obtained by choosing optimal dimensions?",
+          "answer": "200",
+          "solution": "Current area=5×50=250; maximum=450; difference=200."
+        },
+        "check": {
+          "question": "A rectangular garden borders a long straight wall. Only its other three sides need fencing. With 72 m of fencing, find maximum area in m².",
+          "answer": "648",
+          "feedback": "2x+y=72; maximum when x=18, y=36. Area=648."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "wall"
+              ],
+              [
+                "Available fencing",
+                "36 m"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "wall"
+              ],
+              [
+                "Available fencing",
+                "48 m"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "wall"
+              ],
+              [
+                "Available fencing",
+                "60 m"
+              ],
+              [
+                "Current width",
+                "5 m"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "wall"
+              ],
+              [
+                "Available fencing",
+                "72 m"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA05-18",
+    "title": "Material optimisation and sheet folding",
+    "concepts": [
+      {
+        "id": "QA05-18-1",
+        "title": "Minimum material for fixed volume",
+        "clue": "Minimum material for fixed volume",
+        "explanation": "A closed cuboid of fixed volume V has minimum surface area when all three dimensions equal: a=∛V. A closed cylinder of fixed volume has minimum surface area at h=2r; an open-top cylinder at h=r.",
+        "method": "Use AM–GM for closed cuboids; distinguish closed and open cylinders before applying the optimal ratio.",
+        "shortcut": "Use AM–GM for closed cuboids; distinguish closed and open cylinders before applying the optimal ratio.",
+        "trap": "A minimum-material claim assumes unrestricted positive dimensions and uniform material cost.",
+        "seconds": 60,
+        "example": "Among all closed rectangular boxes of volume 9261 cm³, find the least possible total surface area.",
+        "answer": "2646",
+        "solution": "Minimum occurs at cube of edge ∛9261=21. TSA=6×21²=2646.",
+        "variant": {
+          "question": "A closed right circular cylinder of fixed volume 137984 cm³ is designed to minimise total surface area. Use π=22/7. Find its optimal height in cm.",
+          "answer": "56",
+          "solution": "Optimal h=2r. V=2πr³; r=28, h=56."
+        },
+        "advanced": {
+          "question": "An open-top right circular cylinder of fixed capacity 134750 cm³ is designed to minimise single-layer material area. Use π=22/7. Find its optimal radius in cm.",
+          "answer": "35",
+          "solution": "For open top, optimum h=r. V=πr³; r=∛(V/π)=35."
+        },
+        "check": {
+          "question": "Among all closed rectangular boxes of volume 74088 cm³, find the least possible total surface area.",
+          "answer": "10584",
+          "feedback": "Minimum occurs at cube of edge ∛74088=42. TSA=6×42²=10584."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Volume",
+                "9261 cm³"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Volume",
+                "137984"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Capacity",
+                "134750"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Volume",
+                "74088 cm³"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-18-2",
+        "title": "Sheet folding and box constraints",
+        "clue": "Sheet folding and box constraints",
+        "explanation": "Cutting squares of side x from all four corners of an L×B sheet and folding makes an open box of volume x(L−2x)(B−2x), with 0<x<min(L,B)/2. Remaining sheet area=LB−4x².",
+        "method": "Subtract twice the cut size from both base dimensions; compare feasible candidates when cut sizes are discrete.",
+        "shortcut": "Subtract twice the cut size from both base dimensions; compare feasible candidates when cut sizes are discrete.",
+        "trap": "Do not claim the best listed cut is the continuous maximum.",
+        "seconds": 65,
+        "example": "From a 36 cm by 24 cm sheet, squares of side 3 cm are cut from all four corners. Fold the sides up to form an open box. Find its volume.",
+        "answer": "1620",
+        "solution": "Height=3; base=30×18. Volume=1620.",
+        "variant": {
+          "question": "Squares of side 4 cm are removed from all four corners of a 48 cm by 32 cm sheet. Find remaining sheet area.",
+          "answer": "1472",
+          "solution": "Remaining=1536−4×4²=1472."
+        },
+        "advanced": {
+          "question": "An open box is folded from a 60 cm by 40 cm sheet. The only permitted corner cut sizes are 5, 10, 15 cm. Find the largest volume among these choices.",
+          "answer": "8000",
+          "solution": "Compare 5 cm → 7500 cm³; 10 cm → 8000 cm³; 15 cm → 4500 cm³. Largest=8000."
+        },
+        "check": {
+          "question": "From a 72 cm by 48 cm sheet, squares of side 6 cm are cut from all four corners. Fold the sides up to form an open box. Find its volume.",
+          "answer": "12960",
+          "feedback": "Height=6; base=60×36. Volume=12960."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "fold"
+              ],
+              [
+                "Sheet length",
+                "36 cm"
+              ],
+              [
+                "Sheet breadth",
+                "24 cm"
+              ],
+              [
+                "Cut size",
+                "3 cm"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "fold"
+              ],
+              [
+                "Sheet length",
+                "48 cm"
+              ],
+              [
+                "Sheet breadth",
+                "32 cm"
+              ],
+              [
+                "Cut size",
+                "4 cm"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "fold"
+              ],
+              [
+                "Sheet length",
+                "60 cm"
+              ],
+              [
+                "Sheet breadth",
+                "40 cm"
+              ],
+              [
+                "Allowed cuts",
+                "5, 10, 15"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "fold"
+              ],
+              [
+                "Sheet length",
+                "72 cm"
+              ],
+              [
+                "Sheet breadth",
+                "48 cm"
+              ],
+              [
+                "Cut size",
+                "6 cm"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA05-19",
+    "title": "Recasting and combined solids",
+    "concepts": [
+      {
+        "id": "QA05-19-1",
+        "title": "Conservation with material loss",
+        "clue": "Conservation with material loss",
+        "explanation": "If wastage is w%, usable volume=original volume×(1−w/100). Count complete identical objects by dividing by their volumes and taking the floor.",
+        "method": "Cancel common constants and compute usable volume before determining output.",
+        "shortcut": "Cancel common constants and compute usable volume before determining output.",
+        "trap": "Do not round fractional object counts up or apply loss to linear dimensions.",
+        "seconds": 60,
+        "example": "A cube of edge 15 cm is melted, with 20% of material lost, into cubes of edge 3 cm. How many complete cubes can be made?",
+        "answer": "100",
+        "solution": "Usable volume=0.8×15³; divide by 3³ and take floor: 100.",
+        "variant": {
+          "question": "A sphere of radius 20 cm is melted into spheres of radius 4 cm. If 10% of material is lost, find number of complete small spheres.",
+          "answer": "112",
+          "solution": "Volume ratio=125; usable fraction=0.9, giving 112.5 small-sphere volumes. Complete spheres=112."
+        },
+        "advanced": {
+          "question": "A cube of edge 25 cm is cut into identical cubes of edge 5 cm with no waste. Find ratio of total new surface area to original surface area, expressed as a multiplier.",
+          "answer": "5",
+          "solution": "Count=125, individual area factor=1/25. Total multiplier=125/25=5."
+        },
+        "check": {
+          "question": "A cube of edge 30 cm is melted, with 20% of material lost, into cubes of edge 6 cm. How many complete cubes can be made?",
+          "answer": "100",
+          "feedback": "Usable volume=0.8×30³; divide by 6³ and take floor: 100."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Original edge",
+                "15"
+              ],
+              [
+                "New edge",
+                "3"
+              ],
+              [
+                "Loss",
+                "20%"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Original radius",
+                "20"
+              ],
+              [
+                "New radius",
+                "4"
+              ],
+              [
+                "Loss",
+                "10%"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Original edge",
+                "25"
+              ],
+              [
+                "New edge",
+                "5"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Original edge",
+                "30"
+              ],
+              [
+                "New edge",
+                "6"
+              ],
+              [
+                "Loss",
+                "20%"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-19-2",
+        "title": "Combined solids and inverse dimensions",
+        "clue": "Combined solids and inverse dimensions",
+        "explanation": "For joined solids, volumes add and shared faces are not exposed. Recover an unknown height from the total volume or exposed area.",
+        "method": "Subtract the known component first, then solve the remaining linear equation.",
+        "shortcut": "Subtract the known component first, then solve the remaining linear equation.",
+        "trap": "Do not confuse total height with cylinder height or count internal interfaces.",
+        "seconds": 60,
+        "example": "A cylinder topped by a solid hemisphere of the same radius 63 cm has total volume 1047816 cm³. Find cylinder height. Use π=22/7.",
+        "answer": "42",
+        "solution": "Subtract hemisphere volume 523908; divide by πr². Height=42.",
+        "variant": {
+          "question": "A cylinder with closed bottom and hemispherical top of radius 84 cm has exposed surface area 96096 cm². Find cylinder height. Use π=22/7.",
+          "answer": "56",
+          "solution": "A=2πrh+3πr². Subtract 3πr² and divide by 2πr: h=56."
+        },
+        "advanced": {
+          "question": "A cylinder of radius 105 cm and height 70 cm is joined to a cone along their equal bases. Exposed area including cylinder bottom is 138600 cm². Find cone slant height. Use π=22/7.",
+          "answer": "175",
+          "solution": "Divide area by πr, then subtract 2h+r: l=175."
+        },
+        "check": {
+          "question": "A cylinder topped by a solid hemisphere of the same radius 126 cm has total volume 8382528 cm³. Find cylinder height. Use π=22/7.",
+          "answer": "84",
+          "feedback": "Subtract hemisphere volume 4191264; divide by πr². Height=84."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-composite",
+            "cells": [
+              [
+                "cap"
+              ],
+              [
+                "Radius",
+                "63"
+              ],
+              [
+                "Volume",
+                "1047816"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-composite",
+            "cells": [
+              [
+                "cap"
+              ],
+              [
+                "Radius",
+                "84"
+              ],
+              [
+                "Exposed area",
+                "96096"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-composite",
+            "cells": [
+              [
+                "cone-cap"
+              ],
+              [
+                "Radius",
+                "105"
+              ],
+              [
+                "Cylinder height",
+                "70"
+              ],
+              [
+                "Exposed area",
+                "138600"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-composite",
+            "cells": [
+              [
+                "cap"
+              ],
+              [
+                "Radius",
+                "126"
+              ],
+              [
+                "Volume",
+                "8382528"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA05-20",
+    "title": "Liquid transfer and dimensional cost",
+    "concepts": [
+      {
+        "id": "QA05-20-1",
+        "title": "Tank transfer and immersed objects",
+        "clue": "Tank transfer and immersed objects",
+        "explanation": "For tanks with constant horizontal cross-sections A₁,A₂, volume transferred=A₁Δh₁=A₂Δh₂. Fully submerged objects displace their own volume; check overflow.",
+        "method": "Convert units before computing changes; for a common base, height is proportional to volume.",
+        "shortcut": "Convert units before computing changes; for a common base, height is proportional to volume.",
+        "trap": "The level change depends on cross-sectional area, not container perimeter.",
+        "seconds": 60,
+        "example": "Water is transferred from a tank of base area 36 cm², lowering its level by 18 cm. It enters another tank of base area 24 cm² without overflow. Find rise in the second tank.",
+        "answer": "27",
+        "solution": "Transfer=36×18 cm³. Rise=648/24=27 cm.",
+        "variant": {
+          "question": "A cube of side 8 cm is fully immersed in a tank of uniform base area 256 cm² without overflow. After it is removed, by how much does the water level fall in cm?",
+          "answer": "2",
+          "solution": "Displacement=512; divide by 256: 2 cm."
+        },
+        "advanced": {
+          "question": "Two tanks have constant horizontal base areas 60 cm² and 40 cm². The first contains water at depth 30 cm; the second is empty. They are connected at their bases, with bases at equal heights. Find common final depth in cm.",
+          "answer": "18",
+          "solution": "Conserve volume: 60×30=(60+40)H. H=18."
+        },
+        "check": {
+          "question": "Water is transferred from a tank of base area 72 cm², lowering its level by 36 cm. It enters another tank of base area 48 cm² without overflow. Find rise in the second tank.",
+          "answer": "54",
+          "feedback": "Transfer=72×36 cm³. Rise=2592/48=54 cm."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "transfer"
+              ],
+              [
+                "Source area",
+                "36 cm²"
+              ],
+              [
+                "Receiving area",
+                "24 cm²"
+              ],
+              [
+                "Source fall",
+                "18 cm"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "displacement"
+              ],
+              [
+                "Cube edge",
+                "8"
+              ],
+              [
+                "Tank base area",
+                "256"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "transfer"
+              ],
+              [
+                "Base areas",
+                "60, 40 cm²"
+              ],
+              [
+                "Initial depth",
+                "30 cm"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-advanced",
+            "cells": [
+              [
+                "transfer"
+              ],
+              [
+                "Source area",
+                "72 cm²"
+              ],
+              [
+                "Receiving area",
+                "48 cm²"
+              ],
+              [
+                "Source fall",
+                "36 cm"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-20-2",
+        "title": "Area-volume transformation and multi-rate costs",
+        "clue": "Area-volume transformation and multi-rate costs",
+        "explanation": "For similar solids with linear scale k, areas scale by k² and volumes by k³. For surface work and material, compute the respective quantities before multiplying by their rates.",
+        "method": "Separate surface and volume costs; use exact ratios before arithmetic.",
+        "shortcut": "Separate surface and volume costs; use exact ratios before arithmetic.",
+        "trap": "A volume discount or area rate cannot be applied to the wrong dimensional quantity.",
+        "seconds": 65,
+        "example": "A solid cube has edge 6 cm. Surface finishing costs ₹3/cm² and material costs ₹2/cm³. Find total cost.",
+        "answer": "1080",
+        "solution": "Surface=216; volume=216; total=648+432=1080.",
+        "variant": {
+          "question": "A model cube of edge 8 cm is enlarged to twice its linear size. Finishing costs ₹3/cm². Find the extra finishing cost compared with the model.",
+          "answer": "3456",
+          "solution": "Surface area quadruples; extra area=3×384. Cost=3456."
+        },
+        "advanced": {
+          "question": "A solid cube of edge 10 cm is replaced with a geometrically similar cube of twice the edge. Material costs ₹2/cm³. Find additional material cost.",
+          "answer": "14000",
+          "solution": "Volume becomes 8×1000; extra=7×1000. Cost=14000."
+        },
+        "check": {
+          "question": "A solid cube has edge 12 cm. Surface finishing costs ₹3/cm² and material costs ₹2/cm³. Find total cost.",
+          "answer": "6048",
+          "feedback": "Surface=864; volume=1728; total=2592+3456=6048."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cube"
+              ],
+              [
+                "Edge",
+                "6"
+              ],
+              [
+                "Surface rate",
+                "3"
+              ],
+              [
+                "Material rate",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cube"
+              ],
+              [
+                "Model edge",
+                "8"
+              ],
+              [
+                "Scale",
+                "2"
+              ],
+              [
+                "Rate",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cube"
+              ],
+              [
+                "Original edge",
+                "10"
+              ],
+              [
+                "Scale",
+                "2"
+              ],
+              [
+                "Rate",
+                "2"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cube"
+              ],
+              [
+                "Edge",
+                "12"
+              ],
+              [
+                "Surface rate",
+                "3"
+              ],
+              [
+                "Material rate",
+                "2"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

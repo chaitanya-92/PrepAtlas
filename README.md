@@ -1,4 +1,15 @@
-# PrepAtlas
+# PrepAtlas — MAH MBA CET 2027
+
+Offline-first desktop study workspace. Minimal Monochrome interface; 58 planned chapters across all four sections. Local profiles, learning, recall, timed practice, mocks, analytics, CET-only calendar, backup/restore and reserved benchmark imports. AIR 1 is the training ambition, not a predicted result.
+
+## Install and update
+Open [GitHub Actions — Desktop release candidates](https://github.com/chaitanya-92/PrepAtlas/actions/workflows/desktop-release.yml). Select the latest **successful run on main**, then download the appropriate macOS ARM64 DMG or Windows x64 MSI artifact and its SHA-256 evidence. Artifacts are unsigned and expire; install only your trusted build. Before replacing an existing installation, export a versioned backup from Settings. Keep the identifier com.prepatlas.desktop unchanged. A successful hosted startup test does not certify clean-machine installation, offline native operation or signing.
+
+## Development
+Node.js 22 and Rust with Tauri prerequisites. Run npm install, npm test, npm run build, npm run desktop:dev. To build an installer locally: npm run desktop:build -- --config src-tauri/tauri.release.conf.json. Use a sandbox profile for testing. See docs/release-acceptance.md for release gates. No automatic publication or invented examination evidence.
+
+## Historical development notes
+
 
 Desktop-first, local-first MAH MBA CET study workspace for the JBIMS goal. Midnight & Indigo design, original content drafts, no invented admission probabilities.
 

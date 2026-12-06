@@ -1,0 +1,30 @@
+{
+  "status": "awaiting-independent-evidence",
+  "historicalPattern": {
+    "status": "reviewed",
+    "sources": [
+      "ims-2026-1",
+      "ims-2026-2",
+      "apti-2025-qa1"
+    ],
+    "note": "Prior paper analysis provides a rough format and difficulty anchor, not item-level psychometric calibration."
+  },
+  "minimumIndependentLearners": 20,
+  "criteria": {
+    "easy": "first-attempt accuracy ≥90% and median elapsed ≤45s",
+    "medium": "first-attempt accuracy ≥70% and median elapsed ≤75s",
+    "hard": "below medium thresholds; check ambiguity before assigning hard"
+  },
+  "records": [],
+  "requiredRecordFields": [
+    "questionId",
+    "independentSampleSize",
+    "correctFirstAttempts",
+    "medianSeconds",
+    "reviewer",
+    "evidenceReference",
+    "reviewDate",
+    "ambiguityChecked"
+  ],
+  "note": "Do not populate with simulated learner data. Use independently collected first attempts, count skips as wrong, obtain reviewer consent, and keep personally identifying records out of the repository. Thresholds are internal training heuristics."
+}

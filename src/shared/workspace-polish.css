@@ -119,3 +119,21 @@
 .workspace-loading{padding:24px;color:var(--muted);font-size:14px}
 
 .backup-preview{border:1px solid var(--border);padding:14px;border-radius:8px;margin-top:12px}.backup-preview .metrics{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}.backup-preview .metric{font-variant-numeric:tabular-nums}.backup-preview .row{flex-wrap:wrap}
+
+/* Keep dense review tables and long imported filenames inside the workspace. */
+@media screen {
+ .workspace .panel,.workspace .page,.workspace .row>*,.workspace .practice-config>*{min-width:0}
+ .workspace input[type=file]{max-width:100%;overflow:hidden}
+ .workspace .cet-history{align-items:flex-start;flex-wrap:wrap}
+ .workspace .cet-history>div{min-width:0;overflow-wrap:anywhere}
+ .workspace .cet-history>div>small{display:block}
+ .workspace .quality-table{max-width:100%}
+ .workspace .quality-table td small{display:block;overflow-wrap:anywhere}
+ .workspace .backup-preview p,.workspace .storage-warning p{overflow-wrap:anywhere}
+}
+@media screen and (max-width:1080px){
+ .workspace .panel>.row:not(.cet-timer){flex-wrap:wrap}
+ .workspace .practice-config{grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}
+ .workspace .cet-results{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+ .workspace .cet-results td,.workspace .cet-results th{min-width:56px}
+}

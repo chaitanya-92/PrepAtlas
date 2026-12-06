@@ -1,0 +1,296 @@
+{
+  "QA07-08-1": {
+    "steps": [
+      "Read axis and scale",
+      "Identify categories",
+      "Aggregate values"
+    ],
+    "prevention": "Do not infer values from area or a truncated baseline.",
+    "trace": [
+      "60+135=195."
+    ],
+    "table": [
+      [
+        "Category",
+        "Count"
+      ],
+      [
+        "Jan",
+        "60"
+      ],
+      [
+        "Feb",
+        "90"
+      ],
+      [
+        "Mar",
+        "135"
+      ],
+      [
+        "Apr",
+        "75"
+      ]
+    ]
+  },
+  "QA07-08-2": {
+    "steps": [
+      "Read target and reference",
+      "Choose denominator",
+      "Calculate"
+    ],
+    "prevention": "A difference and a percentage difference are not interchangeable.",
+    "trace": [
+      "Compare 60, 90, 135, 75; largest is Mar."
+    ],
+    "table": [
+      [
+        "Category",
+        "Count"
+      ],
+      [
+        "Jan",
+        "60"
+      ],
+      [
+        "Feb",
+        "90"
+      ],
+      [
+        "Mar",
+        "135"
+      ],
+      [
+        "Apr",
+        "75"
+      ]
+    ]
+  },
+  "QA07-09-1": {
+    "steps": [
+      "Read legend",
+      "Pair the correct bars",
+      "Calculate change"
+    ],
+    "prevention": "Do not mistake the later value for the earlier baseline.",
+    "trace": [
+      "144−120=24."
+    ],
+    "table": [
+      [
+        "Category",
+        "2025",
+        "2026"
+      ],
+      [
+        "Jan",
+        "60",
+        "75"
+      ],
+      [
+        "Feb",
+        "120",
+        "144"
+      ],
+      [
+        "Mar",
+        "180",
+        "207"
+      ],
+      [
+        "Apr",
+        "240",
+        "264"
+      ]
+    ]
+  },
+  "QA07-09-2": {
+    "steps": [
+      "Choose comparison measure",
+      "Compute each candidate",
+      "Rank values"
+    ],
+    "prevention": "Do not compare different denominators without normalising.",
+    "trace": [
+      "Growth rates in category order: 25, 20, 15, 10%. Largest belongs to Jan."
+    ],
+    "table": [
+      [
+        "Category",
+        "2025",
+        "2026"
+      ],
+      [
+        "Jan",
+        "60",
+        "75"
+      ],
+      [
+        "Feb",
+        "120",
+        "144"
+      ],
+      [
+        "Mar",
+        "180",
+        "207"
+      ],
+      [
+        "Apr",
+        "240",
+        "264"
+      ]
+    ]
+  },
+  "QA07-10-1": {
+    "steps": [
+      "Identify segments",
+      "Recover component amounts",
+      "Sum or divide"
+    ],
+    "prevention": "The top coordinate is not the value of the upper segment.",
+    "trace": [
+      "60+30=90."
+    ],
+    "table": [
+      [
+        "Category",
+        "Online",
+        "Offline"
+      ],
+      [
+        "Jan",
+        "60",
+        "30"
+      ],
+      [
+        "Feb",
+        "105",
+        "45"
+      ],
+      [
+        "Mar",
+        "75",
+        "90"
+      ],
+      [
+        "Apr",
+        "120",
+        "60"
+      ]
+    ]
+  },
+  "QA07-10-2": {
+    "steps": [
+      "Select matching components",
+      "Calculate appropriate bases",
+      "Compare"
+    ],
+    "prevention": "Never add percentages across unequal bases.",
+    "trace": [
+      "Sum online segments: 60+105+75+120=360."
+    ],
+    "table": [
+      [
+        "Category",
+        "Online",
+        "Offline"
+      ],
+      [
+        "Jan",
+        "60",
+        "30"
+      ],
+      [
+        "Feb",
+        "105",
+        "45"
+      ],
+      [
+        "Mar",
+        "75",
+        "90"
+      ],
+      [
+        "Apr",
+        "120",
+        "60"
+      ]
+    ]
+  },
+  "QA07-11-1": {
+    "steps": [
+      "Read share",
+      "Find group total",
+      "Convert to count"
+    ],
+    "prevention": "Equal percentage heights do not imply equal counts.",
+    "trace": [
+      "20% of 300=60."
+    ],
+    "table": [
+      [
+        "Category",
+        "Successful",
+        "Other"
+      ],
+      [
+        "Jan",
+        "20",
+        "80"
+      ],
+      [
+        "Feb",
+        "50",
+        "50"
+      ],
+      [
+        "Mar",
+        "35",
+        "65"
+      ],
+      [
+        "Apr",
+        "60",
+        "40"
+      ]
+    ]
+  },
+  "QA07-11-2": {
+    "steps": [
+      "Recover counts",
+      "Aggregate weighted counts",
+      "Divide by overall total"
+    ],
+    "prevention": "Do not average percentages unless group totals match.",
+    "trace": [
+      "Successful counts in category order: 60, 300, 315, 720; largest belongs to Apr."
+    ],
+    "table": [
+      [
+        "Category",
+        "Successful",
+        "Other"
+      ],
+      [
+        "Jan",
+        "20",
+        "80"
+      ],
+      [
+        "Feb",
+        "50",
+        "50"
+      ],
+      [
+        "Mar",
+        "35",
+        "65"
+      ],
+      [
+        "Apr",
+        "60",
+        "40"
+      ]
+    ]
+  }
+}

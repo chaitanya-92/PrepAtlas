@@ -1,0 +1,254 @@
+{
+  "QA04-05-1": {
+    "steps": [
+      "Identify interior angles",
+      "Use sum 180°",
+      "Classify by largest angle"
+    ],
+    "prevention": "All interior angles must be positive; a triangle cannot have two right or obtuse angles.",
+    "trace": [
+      "180−30−55=95°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Triangle classification and angle sum",
+        "95"
+      ]
+    ]
+  },
+  "QA04-05-2": {
+    "steps": [
+      "Locate extended side",
+      "Identify remote interior angles",
+      "Use exterior sum"
+    ],
+    "prevention": "Do not add the adjacent interior angle to the remote angle.",
+    "trace": [
+      "Exterior ∠ACD=35+45=80°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Exterior angle theorem",
+        "80"
+      ]
+    ]
+  },
+  "QA04-05-3": {
+    "steps": [
+      "Mark equal sides",
+      "Identify equal base angles",
+      "Use triangle sum"
+    ],
+    "prevention": "The apex is between equal sides, not opposite one of them.",
+    "trace": [
+      "Equal base angles: (180−34)/2=73°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Isosceles and equilateral triangles",
+        "73"
+      ]
+    ]
+  },
+  "QA04-06-1": {
+    "steps": [
+      "Compute absolute difference",
+      "Compute sum",
+      "Apply strict bounds"
+    ],
+    "prevention": "Equality creates a degenerate triangle; exclude endpoints.",
+    "trace": [
+      "7<c<17. Count=16−8+1=9."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Triangle inequality and side feasibility",
+        "9"
+      ]
+    ]
+  },
+  "QA04-06-2": {
+    "steps": [
+      "Locate right angle",
+      "Identify hypotenuse",
+      "Apply square relation"
+    ],
+    "prevention": "Do not add side lengths instead of squares.",
+    "trace": [
+      "AC=√(3²+4²)=√25=5."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Pythagoras theorem and its converse",
+        "5"
+      ]
+    ]
+  },
+  "QA04-07-1": {
+    "steps": [
+      "Recognise special angle",
+      "Match opposite sides",
+      "Scale the ratio"
+    ],
+    "prevention": "In a 30° triangle the short leg is opposite 30°, not 60°.",
+    "trace": [
+      "BC is opposite 30°; BC=4/2=2."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Special right triangles",
+        "2"
+      ]
+    ]
+  },
+  "QA04-07-2": {
+    "steps": [
+      "Identify supplied dimensions",
+      "Choose area formula",
+      "Check squared units"
+    ],
+    "prevention": "Height must be perpendicular to the base; it may lie outside an obtuse triangle.",
+    "trace": [
+      "Area=12×8/2=48."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Area, altitude and Heron's formula",
+        "48"
+      ]
+    ]
+  },
+  "QA04-08-1": {
+    "steps": [
+      "Identify median and midpoint",
+      "Use 2:1 division",
+      "Recover required length"
+    ],
+    "prevention": "The centroid is not necessarily on an altitude or angle bisector.",
+    "trace": [
+      "AG:GM=2:1. AG=6×2/3=4."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Medians and centroid",
+        "4"
+      ]
+    ]
+  },
+  "QA04-08-2": {
+    "steps": [
+      "Identify angle bisectors",
+      "Select inradius or division relation",
+      "Compute and verify"
+    ],
+    "prevention": "Equal distance from sides is not equal distance from vertices.",
+    "trace": [
+      "r=(6+8−10)/2=2."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Incentre and angle-bisector theorem",
+        "2"
+      ]
+    ]
+  },
+  "QA04-08-3": {
+    "steps": [
+      "Identify right or general triangle",
+      "Choose circumradius relation",
+      "Check radius"
+    ],
+    "prevention": "Do not confuse circumradius with inradius.",
+    "trace": [
+      "Circumcentre is hypotenuse midpoint. R=10/2=5."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Circumcentre and circumradius",
+        "5"
+      ]
+    ]
+  },
+  "QA04-09-1": {
+    "steps": [
+      "Identify perpendicular sides",
+      "Locate orthocentre",
+      "Use angle relation"
+    ],
+    "prevention": "The formula for ∠BHC here assumes an acute triangle.",
+    "trace": [
+      "BH⊥AC and CH⊥AB. ∠BHC=180−∠A=140°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Altitudes and orthocentre",
+        "140"
+      ]
+    ]
+  },
+  "QA04-09-2": {
+    "steps": [
+      "Identify midpoint",
+      "Apply squared relation",
+      "Take positive root"
+    ],
+    "prevention": "A median in a general triangle need not be perpendicular.",
+    "trace": [
+      "AM²=(2×10²+2×10²−12²)/4=64. Thus AM=8."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Median length and Apollonius theorem",
+        "8"
+      ]
+    ]
+  }
+}

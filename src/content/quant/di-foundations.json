@@ -1,0 +1,300 @@
+[
+  {
+    "id": "QA07-01",
+    "title": "Data literacy and fast comparisons",
+    "concepts": [
+      {
+        "id": "QA07-01-1",
+        "title": "Reading data, units and scale",
+        "clue": "Look for units in heading or legend before computing.",
+        "explanation": "A value in thousands means multiply by 1,000 to obtain individual units; a lakh means 100,000.",
+        "method": "Identify the displayed unit, perform the requested operation, then convert.",
+        "shortcut": "Keep scale factors outside arithmetic until the end.",
+        "trap": "Do not mix units or multiply a percentage by the display scale.",
+        "seconds": 25,
+        "example": "Sales are reported in hundreds: A = 13, B = 10. Find the difference (first listed value minus the second listed value) in individual units.",
+        "answer": "300",
+        "solution": "Compute 13−10=3 in displayed units, then multiply by 100: 300.",
+        "variant": {
+          "question": "Production are reported in thousands: North = 16, South = 12. Find the combined total in individual units.",
+          "answer": "28000",
+          "solution": "Compute 16+12=28 in displayed units, then multiply by 1000: 28000."
+        },
+        "advanced": {
+          "question": "Attendance are reported in hundreds: Morning = 19, Evening = 14. Find the combined total in individual units.",
+          "answer": "3300",
+          "solution": "Compute 19+14=33 in displayed units, then multiply by 100: 3300."
+        },
+        "check": {
+          "question": "Dispatches are reported in thousands: East = 22, West = 16. Find the difference (first listed value minus the second listed value) in individual units.",
+          "answer": "6000",
+          "feedback": "Compute 22−16=6 in displayed units, then multiply by 1000: 6000."
+        }
+      },
+      {
+        "id": "QA07-01-2",
+        "title": "Fast fractions and percentage shares",
+        "clue": "Part of a total, expressed as a percentage.",
+        "explanation": "Share (%)=100×part/whole. Memorise 1/8=12.5%, 1/5=20%, 1/4=25%, 3/8=37.5%, 1/2=50%.",
+        "method": "Identify the correct whole and cancel common factors.",
+        "shortcut": "Cancel before multiplying by 100.",
+        "trap": "A percentage share uses the total, not a neighboring category.",
+        "seconds": 30,
+        "example": "Of 320 total sales, 40 belong to A. What percentage belongs to A?",
+        "answer": "12.5",
+        "solution": "Share = 40/320 × 100 = 12.5%. Cancel the common factor 40.",
+        "variant": {
+          "question": "Of 500 total production, 100 belong to North. What percentage belongs to North?",
+          "answer": "20",
+          "solution": "Share = 100/500 × 100 = 20%. Cancel the common factor 50."
+        },
+        "advanced": {
+          "question": "Of 480 total attendance, 180 belong to Morning. What percentage belongs to Morning?",
+          "answer": "37.5",
+          "solution": "Share = 180/480 × 100 = 37.5%. Cancel the common factor 60."
+        },
+        "check": {
+          "question": "Of 700 total dispatches, 280 belong to East. What percentage belongs to East?",
+          "answer": "40",
+          "feedback": "Share = 280/700 × 100 = 40%. Cancel the common factor 70."
+        }
+      },
+      {
+        "id": "QA07-01-3",
+        "title": "Percentage change and percentage points",
+        "clue": "Two period values or two rates are compared.",
+        "explanation": "Relative change (%)=100×(new−old)/old; difference between percentage rates is in percentage points.",
+        "method": "Use the original value as the relative-change denominator.",
+        "shortcut": "For an exact fraction of the baseline, apply familiar percentage conversions.",
+        "trap": "Do not confuse relative percentage change with a percentage-point difference.",
+        "seconds": 35,
+        "example": "Sales increase from 80 to 100. Find the percentage increase relative to the earlier period.",
+        "answer": "25",
+        "solution": "Increase 20; divide by original 80 and multiply by 100 = 25%.",
+        "variant": {
+          "question": "A completion rate rises from 13% to 17%. Find the increase in percentage points.",
+          "answer": "4",
+          "solution": "Percentage points = 17−13=4; no division by the earlier rate is needed."
+        },
+        "advanced": {
+          "question": "Attendance increase from 120 to 210. Find the percentage increase relative to the earlier period.",
+          "answer": "75",
+          "solution": "Increase 90; divide by original 120 and multiply by 100 = 75%."
+        },
+        "check": {
+          "question": "A completion rate rises from 15% to 17%. Find the increase in percentage points.",
+          "answer": "2",
+          "feedback": "Percentage points = 17−15=2; no division by the earlier rate is needed."
+        }
+      },
+      {
+        "id": "QA07-01-4",
+        "title": "Ratio and proportional allocation",
+        "clue": "A total or comparison is divided into parts.",
+        "explanation": "A:B=a:b means A/(A+B)=a/(a+b). Simplify ratios by the GCD.",
+        "method": "Reduce comparison or multiply the total by the appropriate share.",
+        "shortcut": "Add ratio weights only when allocating a whole.",
+        "trap": "A ratio of two categories is not their percentage of the whole.",
+        "seconds": 35,
+        "example": "Sales at A and B are in the ratio 2:3. Together they total 200. How many belong to A?",
+        "answer": "80",
+        "solution": "Total ratio units 5; one unit 200/5=40. Multiply by 2: 80.",
+        "variant": {
+          "question": "Production at North and South are in the ratio 3:4. Together they total 350. How many belong to South?",
+          "answer": "200",
+          "solution": "Total ratio units 7; one unit 350/7=50. Multiply by 4: 200."
+        },
+        "advanced": {
+          "question": "Attendance at Morning and Evening are in the ratio 4:5. Together they total 540. How many belong to Morning?",
+          "answer": "240",
+          "solution": "Total ratio units 9; one unit 540/9=60. Multiply by 4: 240."
+        },
+        "check": {
+          "question": "Dispatches at East and West are in the ratio 5:6. Together they total 770. How many belong to West?",
+          "answer": "420",
+          "feedback": "Total ratio units 11; one unit 770/11=70. Multiply by 6: 420."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-02",
+    "title": "Aggregation and changing quantities",
+    "concepts": [
+      {
+        "id": "QA07-02-1",
+        "title": "Totals and arithmetic averages",
+        "clue": "Several equally weighted entries are combined.",
+        "explanation": "Total=average×count; arithmetic mean=total/count.",
+        "method": "Sum exactly the relevant categories or periods and divide by their count.",
+        "shortcut": "Use a convenient assumed mean and add deviations.",
+        "trap": "Never include total rows as additional observations.",
+        "seconds": 35,
+        "example": "Four periods report sales of 78, 80, 84, 86. Find the arithmetic average.",
+        "answer": "82",
+        "solution": "Sum = 78+80+84+86=328. Divide by 4 to get 82.",
+        "variant": {
+          "question": "Four periods report production of 96, 100, 108, 112. Find the combined total.",
+          "answer": "416",
+          "solution": "Sum = 96+100+108+112=416."
+        },
+        "advanced": {
+          "question": "Four periods report attendance of 114, 120, 132, 138. Find the arithmetic average.",
+          "answer": "126",
+          "solution": "Sum = 114+120+132+138=504. Divide by 4 to get 126."
+        },
+        "check": {
+          "question": "Four periods report dispatches of 138, 140, 144, 146. Find the combined total.",
+          "answer": "568",
+          "feedback": "Sum = 138+140+144+146=568."
+        }
+      },
+      {
+        "id": "QA07-02-2",
+        "title": "Weighted averages and combined rates",
+        "clue": "Groups have unequal sizes.",
+        "explanation": "Combined rate=(n₁r₁+n₂r₂)/(n₁+n₂); weights are group sizes.",
+        "method": "Convert rates to counts or use weighted sums.",
+        "shortcut": "When weights are in 1:3 ratio, combined rate=(r₁+3r₂)/4.",
+        "trap": "An unweighted mean of unequal group rates is generally wrong.",
+        "seconds": 45,
+        "example": "At A, 400 people have a success rate of 20%. At B, 1200 people have a success rate of 24%. Find the combined success rate (%).",
+        "answer": "23",
+        "solution": "Weights 1:3. Combined rate = (20+3×24)/4=23%.",
+        "variant": {
+          "question": "At North, 500 people have a success rate of 24%. At South, 1500 people have a success rate of 32%. Find the combined success rate (%).",
+          "answer": "30",
+          "solution": "Weights 1:3. Combined rate = (24+3×32)/4=30%."
+        },
+        "advanced": {
+          "question": "At Morning, 600 people have a success rate of 28%. At Evening, 1800 people have a success rate of 40%. Find the combined success rate (%).",
+          "answer": "37",
+          "solution": "Weights 1:3. Combined rate = (28+3×40)/4=37%."
+        },
+        "check": {
+          "question": "At East, 700 people have a success rate of 32%. At West, 2100 people have a success rate of 36%. Find the combined success rate (%).",
+          "answer": "35",
+          "feedback": "Weights 1:3. Combined rate = (32+3×36)/4=35%."
+        }
+      },
+      {
+        "id": "QA07-02-3",
+        "title": "Successive changes and recovery",
+        "clue": "Two successive increases or decreases affect a total.",
+        "explanation": "Use multiplicative factors: final=initial×(1+p/100)×(1−q/100).",
+        "method": "Apply factors sequentially or calculate combined change p−q−pq/100.",
+        "shortcut": "For equal p% rise and fall, net decrease is p²/100%.",
+        "trap": "Equal percentage increase and decrease do not cancel.",
+        "seconds": 45,
+        "example": "Sales start at 400, rise 10%, then fall 10%. Find the signed percentage decrease (negative if there is a net increase).",
+        "answer": "1",
+        "solution": "Multiply factors: 400×110/100×90/100=396. Signed decrease = 100−110×90/100=1%.",
+        "variant": {
+          "question": "Production start at 500, rise 20%, then fall 20%. Find the final quantity.",
+          "answer": "480",
+          "solution": "Multiply factors: 500×120/100×80/100=480. Final quantity 480."
+        },
+        "advanced": {
+          "question": "Attendance start at 600, rise 30%, then fall 30%. Find the signed percentage decrease (negative if there is a net increase).",
+          "answer": "9",
+          "solution": "Multiply factors: 600×130/100×70/100=546. Signed decrease = 100−130×70/100=9%."
+        },
+        "check": {
+          "question": "Dispatches start at 700, rise 10%, then fall 40%. Find the final quantity.",
+          "answer": "462",
+          "feedback": "Multiply factors: 700×110/100×60/100=462. Final quantity 462."
+        }
+      },
+      {
+        "id": "QA07-02-4",
+        "title": "Missing values and reconciliation",
+        "clue": "A missing observation is constrained by a total or mean.",
+        "explanation": "Missing value=stated total−sum of known observations.",
+        "method": "Convert mean to total first if necessary; subtract the known values.",
+        "shortcut": "Check the recovered value by restoring the total.",
+        "trap": "Check whether total is for all listed categories or a subset.",
+        "seconds": 40,
+        "example": "Four outlet entries have an average of 48. Three entries are 45, 50, 44. What is the missing fourth entry?",
+        "answer": "53",
+        "solution": "Total = 4×48=192. Known sum 139; subtract to obtain 53.",
+        "variant": {
+          "question": "Four plant entries have an average of 60. Three entries are 54, 64, 52. What is the missing fourth entry?",
+          "answer": "70",
+          "solution": "Total = 4×60=240. Known sum 170; subtract to obtain 70."
+        },
+        "advanced": {
+          "question": "Four batch entries have an average of 72. Three entries are 63, 78, 60. What is the missing fourth entry?",
+          "answer": "87",
+          "solution": "Total = 4×72=288. Known sum 201; subtract to obtain 87."
+        },
+        "check": {
+          "question": "Four depot entries have an average of 84. Three entries are 81, 86, 80. What is the missing fourth entry?",
+          "answer": "89",
+          "feedback": "Total = 4×84=336. Known sum 247; subtract to obtain 89."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-03",
+    "title": "Accuracy, estimation and rate analysis",
+    "concepts": [
+      {
+        "id": "QA07-03-1",
+        "title": "Approximation and option elimination",
+        "clue": "An approximate answer is enough to distinguish choices.",
+        "explanation": "Estimate using nearby round numbers and bound the answer to avoid crossing option boundaries.",
+        "method": "Round selectively, compare possible answers and compute exactly if options are close.",
+        "shortcut": "Use compatible numbers; e.g. 198/402 is close to 1/2.",
+        "trap": "Avoid rounding when choices are close or the question requires an exact value.",
+        "seconds": 30,
+        "example": "A dashboard reports 793 successful records out of 4011. Which percentage is nearest, rounded to the nearest 5 percentage points?",
+        "answer": "20",
+        "solution": "Use nearby compatible values 800/4000 ≈ 20%. Actual rate is 19.77%, so nearest 5-point value is 20%.",
+        "variant": {
+          "question": "A dashboard reports 1257 successful records out of 5011. Which percentage is nearest, rounded to the nearest 5 percentage points?",
+          "answer": "25",
+          "solution": "Use nearby compatible values 1250/5000 ≈ 25%. Actual rate is 25.08%, so nearest 5-point value is 25%."
+        },
+        "advanced": {
+          "question": "A dashboard reports 2393 successful records out of 6011. Which percentage is nearest, rounded to the nearest 5 percentage points?",
+          "answer": "40",
+          "solution": "Use nearby compatible values 2400/6000 ≈ 40%. Actual rate is 39.81%, so nearest 5-point value is 40%."
+        },
+        "check": {
+          "question": "A dashboard reports 3507 successful records out of 7011. Which percentage is nearest, rounded to the nearest 5 percentage points?",
+          "answer": "50",
+          "feedback": "Use nearby compatible values 3500/7000 ≈ 50%. Actual rate is 50.02%, so nearest 5-point value is 50%."
+        }
+      },
+      {
+        "id": "QA07-03-2",
+        "title": "Multi-step comparison and rate normalisation",
+        "clue": "Compare categories using per-unit rather than absolute totals.",
+        "explanation": "Per-unit rate=quantity/base. Compare on the same denominator or cross-multiply.",
+        "method": "Convert units, compute comparable rates and take the requested difference.",
+        "shortcut": "Compare a/b and c/d using ad versus bc when only ordering is needed.",
+        "trap": "Higher totals do not necessarily imply higher per-unit performance.",
+        "seconds": 55,
+        "example": "A records 240 sales in 40 hours; B records 640 in 80 hours. By how many sales per hour does B exceed A?",
+        "answer": "2",
+        "solution": "First rate 240/40=6; second rate 640/80=8. Difference 8−6=2 per hour.",
+        "variant": {
+          "question": "North records 400 production in 50 hours; South records 1200 in 100 hours. By how many production per hour does South exceed North?",
+          "answer": "4",
+          "solution": "First rate 400/50=8; second rate 1200/100=12. Difference 12−8=4 per hour."
+        },
+        "advanced": {
+          "question": "Morning records 600 attendance in 60 hours; Evening records 1920 in 120 hours. By how many attendance per hour does Evening exceed Morning?",
+          "answer": "6",
+          "solution": "First rate 600/60=10; second rate 1920/120=16. Difference 16−10=6 per hour."
+        },
+        "check": {
+          "question": "East records 630 dispatches in 70 hours; West records 1540 in 140 hours. By how many dispatches per hour does West exceed East?",
+          "answer": "2",
+          "feedback": "First rate 630/70=9; second rate 1540/140=11. Difference 11−9=2 per hour."
+        }
+      }
+    ]
+  }
+]

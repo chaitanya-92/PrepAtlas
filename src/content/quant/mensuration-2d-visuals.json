@@ -1,0 +1,212 @@
+{
+  "QA05-01-1": {
+    "steps": [
+      "Choose common units",
+      "Convert dimensions",
+      "Calculate area or perimeter"
+    ],
+    "prevention": "Do not multiply square metres by 100 to obtain square centimetres.",
+    "trace": [
+      "Length=600 cm. Area=600×150=90000 cm²."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Units and dimensional conversions",
+        "90000"
+      ]
+    ]
+  },
+  "QA05-01-2": {
+    "steps": [
+      "Select shape formula",
+      "Recover missing dimension",
+      "Calculate requested quantity"
+    ],
+    "prevention": "Perimeter uses linear units, not square units.",
+    "trace": [
+      "Breadth=135/15=9; P=2(15+9)=48."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Rectangles and squares: inverse dimensions",
+        "48"
+      ]
+    ]
+  },
+  "QA05-02-1": {
+    "steps": [
+      "Choose base and height or semiperimeter",
+      "Apply formula",
+      "Check square units"
+    ],
+    "prevention": "A slant side is not necessarily an altitude.",
+    "trace": [
+      "9²+12²=15², so it is right-angled. Area=9×12/2=54."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Triangles and Heron's formula",
+        "54"
+      ]
+    ]
+  },
+  "QA05-02-2": {
+    "steps": [
+      "Recognise shape",
+      "Identify perpendicular dimensions",
+      "Calculate area"
+    ],
+    "prevention": "Do not use the slanted leg as perpendicular height.",
+    "trace": [
+      "A=base×height=12×9=108."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Parallelograms, rhombuses and trapeziums",
+        "108"
+      ]
+    ]
+  },
+  "QA05-03-1": {
+    "steps": [
+      "Find radius",
+      "Select circumference or area",
+      "Substitute π convention"
+    ],
+    "prevention": "A diameter squared is four times radius squared.",
+    "trace": [
+      "C=2×22/7×21=132."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Circle circumference and area",
+        "132"
+      ]
+    ]
+  },
+  "QA05-03-2": {
+    "steps": [
+      "Identify circular fraction",
+      "Compute arc length",
+      "Add straight boundaries"
+    ],
+    "prevention": "Arc length alone is not the total perimeter.",
+    "trace": [
+      "Arc=132; diameter=84. P=216."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Semicircles and quarter circles",
+        "216"
+      ]
+    ]
+  },
+  "QA05-04-1": {
+    "steps": [
+      "Find angular fraction",
+      "Calculate arc or area",
+      "Account for radial edges"
+    ],
+    "prevention": "Sector area includes the region between the two radii and arc.",
+    "trace": [
+      "Arc=(60/360)×2×22/7×42≈44."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Sectors and arc length",
+        "44"
+      ]
+    ]
+  },
+  "QA05-04-2": {
+    "steps": [
+      "Identify minor or major segment",
+      "Subtract triangle from sector",
+      "Complement if major"
+    ],
+    "prevention": "A sector and a segment are different regions.",
+    "trace": [
+      "Sector=1386; triangle=882; difference=504."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Circular segments",
+        "504"
+      ]
+    ]
+  },
+  "QA05-05-1": {
+    "steps": [
+      "Convert changes to factors",
+      "Apply dimension-specific product",
+      "Express relative change"
+    ],
+    "prevention": "A 10% side increase produces a 21% area increase, not 20%.",
+    "trace": [
+      "(1+15/100)²−1, multiplied by 100, gives 32.25%."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Scaling and percentage changes",
+        "32.25"
+      ]
+    ]
+  },
+  "QA05-05-2": {
+    "steps": [
+      "Decompose into standard regions",
+      "Add areas or subtract cutouts",
+      "Trace exposed boundary"
+    ],
+    "prevention": "Do not count internal joins as exterior perimeter.",
+    "trace": [
+      "Rectangle=2520; two semicircles=1386; total=3906."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Composite figures and exposed boundaries",
+        "3906"
+      ]
+    ]
+  }
+}

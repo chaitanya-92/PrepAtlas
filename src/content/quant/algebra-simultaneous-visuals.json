@@ -1,0 +1,460 @@
+{
+  "QA03-10-1": {
+    "steps": [
+      "Isolate the simplest variable",
+      "Substitute in the second equation",
+      "Recover and check both values"
+    ],
+    "prevention": "Substitute the entire expression, including brackets.",
+    "trace": [
+      "Substitute y=5−x: (2−8)x=-12. x=2; y=3."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "First equation",
+        "y=5−x"
+      ],
+      [
+        "Substitution constant",
+        "-12"
+      ],
+      [
+        "x",
+        "2"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-10-2": {
+    "steps": [
+      "Align coefficients",
+      "Add or subtract equations",
+      "Recover the other variable"
+    ],
+    "prevention": "Subtract every term of the second equation, including its constant.",
+    "trace": [
+      "Subtract first equation from second: x=17−14=3; y=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "First RHS",
+        "14"
+      ],
+      [
+        "Second RHS",
+        "17"
+      ],
+      [
+        "Difference",
+        "3"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-10-3": {
+    "steps": [
+      "Calculate determinant",
+      "Eliminate or use signed determinants",
+      "Reduce the requested result"
+    ],
+    "prevention": "A zero determinant requires separate classification.",
+    "trace": [
+      "Determinant D=2×10−3×1=17. y=(2×32−1×13)/17=3."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Determinant",
+        "17"
+      ],
+      [
+        "Numerator",
+        "51"
+      ],
+      [
+        "y",
+        "3"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-11-1": {
+    "steps": [
+      "Clear denominators in both equations",
+      "Eliminate one variable",
+      "Check original fractional equations"
+    ],
+    "prevention": "Multiply the right-hand side as well as every left-hand term.",
+    "trace": [
+      "Add the equations: 2x/2=4. Thus x=4."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Common denominator",
+        "6"
+      ],
+      [
+        "Sum numerator",
+        "24"
+      ],
+      [
+        "x",
+        "4"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-11-2": {
+    "steps": [
+      "Set determinant to zero",
+      "Check proportional constants",
+      "Classify solution count"
+    ],
+    "prevention": "A zero determinant alone does not establish infinitely many solutions.",
+    "trace": [
+      "For proportional coefficients k=2×2=4. RHS 7 differs from 2×3, so parallel distinct lines. k=4."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Scale factor",
+        "2"
+      ],
+      [
+        "Expected RHS",
+        "6"
+      ],
+      [
+        "Actual RHS",
+        "7"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-11-3": {
+    "steps": [
+      "Express both lines as y=mx+c",
+      "Equate the line expressions",
+      "Find intersection coordinates"
+    ],
+    "prevention": "An intercept of one line is not necessarily a simultaneous solution.",
+    "trace": [
+      "Equate: (1+2)x=9; x=3, y=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Slope difference",
+        "3"
+      ],
+      [
+        "Intercept difference",
+        "9"
+      ],
+      [
+        "Intersection",
+        "(3, 2)"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-12-1": {
+    "steps": [
+      "Eliminate one variable twice",
+      "Solve reduced two-variable system",
+      "Recover and verify the third value"
+    ],
+    "prevention": "Do not assume three equations guarantee a unique solution; independence matters.",
+    "trace": [
+      "Subtract first from second: y=3. x+z=6. Third gives 5x+2z=18. Solve x=2, z=4."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "y",
+        "3"
+      ],
+      [
+        "x+z",
+        "6"
+      ],
+      [
+        "x",
+        "2"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-12-2": {
+    "steps": [
+      "Match target coefficient pattern",
+      "Combine known equations",
+      "Read the target value"
+    ],
+    "prevention": "Do not combine left-hand sides without applying identical weights to right-hand sides.",
+    "trace": [
+      "Multiply first equation by 2, second by 3, add: 2×6+3×2=18."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "First weighted RHS",
+        "12"
+      ],
+      [
+        "Second weighted RHS",
+        "6"
+      ],
+      [
+        "Answer",
+        "18"
+      ]
+    ]
+  },
+  "QA03-13-1": {
+    "steps": [
+      "Write count and value equations",
+      "Subtract baseline value",
+      "Verify both counts"
+    ],
+    "prevention": "Require nonnegative integer counts and check the total.",
+    "trace": [
+      "Baseline 13×20=260. Extra ₹240; each expensive ticket adds ₹30. Count=8."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Total tickets",
+        "13"
+      ],
+      [
+        "Baseline",
+        "260"
+      ],
+      [
+        "Extra revenue",
+        "240"
+      ],
+      [
+        "Answer",
+        "8"
+      ]
+    ]
+  },
+  "QA03-13-2": {
+    "steps": [
+      "Write volume and solute constraints",
+      "Eliminate one quantity",
+      "Verify concentration and volumes"
+    ],
+    "prevention": "Do not average concentrations without volume weights.",
+    "trace": [
+      "x+y=20, 10x+50y=600. Substitute y=20−x; (50-10)x=400. x=10 litres."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Total volume",
+        "20"
+      ],
+      [
+        "100 × solute litres",
+        "600"
+      ],
+      [
+        "Low-concentration volume",
+        "10"
+      ],
+      [
+        "Answer",
+        "10"
+      ]
+    ]
+  },
+  "QA03-13-3": {
+    "steps": [
+      "Convert distances and times to speeds",
+      "Add/subtract simultaneous equations",
+      "Verify upstream and downstream speeds"
+    ],
+    "prevention": "Distances and times must use consistent units; upstream speed must be positive.",
+    "trace": [
+      "Downstream=24/2=12; upstream=24/3=8. Current=half difference=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Downstream speed",
+        "12"
+      ],
+      [
+        "Upstream speed",
+        "8"
+      ],
+      [
+        "Current",
+        "2"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-13-4": {
+    "steps": [
+      "Express original and reverse",
+      "Solve digit sum and difference",
+      "Verify legal digits"
+    ],
+    "prevention": "Both digits must satisfy 0–9 and the original leading digit must be nonzero.",
+    "trace": [
+      "a+b=3, a−b=1. Digits 2,1; number=21."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Digit sum",
+        "3"
+      ],
+      [
+        "Digit difference",
+        "1"
+      ],
+      [
+        "Original",
+        "21"
+      ],
+      [
+        "Answer",
+        "21"
+      ]
+    ]
+  },
+  "QA03-14-1": {
+    "steps": [
+      "Introduce reciprocal variables",
+      "Solve the linear system",
+      "Invert and check original domain"
+    ],
+    "prevention": "x and y cannot be zero, and a zero reciprocal has no finite original value.",
+    "trace": [
+      "Add: 2×2/x=2. Therefore x=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Sum of equations",
+        "2×2/x"
+      ],
+      [
+        "Reciprocal",
+        "1/2"
+      ],
+      [
+        "x",
+        "2"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-14-2": {
+    "steps": [
+      "Find nonnegative bound",
+      "Apply divisibility condition",
+      "Count valid integer pairs"
+    ],
+    "prevention": "A real-valued solution is not necessarily an integer solution.",
+    "trace": [
+      "0≤x≤15; require 45−3x divisible by 5. Valid x: 0, 5, 10, 15. Count=4."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Maximum x",
+        "15"
+      ],
+      [
+        "Valid x",
+        "0, 5, 10, 15"
+      ],
+      [
+        "Count",
+        "4"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  }
+}

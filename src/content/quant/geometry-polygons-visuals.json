@@ -1,0 +1,212 @@
+{
+  "QA04-20-1": {
+    "steps": [
+      "Identify number of sides",
+      "Choose fan triangles or diagonals",
+      "Apply n−2 or n−3"
+    ],
+    "prevention": "A regular polygon has equal sides and equal angles; an equilateral polygon alone need not be regular.",
+    "trace": [
+      "n−2=5−2=3."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Polygon classification and triangulation",
+        "3"
+      ]
+    ]
+  },
+  "QA04-20-2": {
+    "steps": [
+      "Identify n or total S",
+      "Apply or invert formula",
+      "Check integer side count"
+    ],
+    "prevention": "The formula applies to concave simple polygons too, including reflex interior angles.",
+    "trace": [
+      "(6−2)×180=720°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Interior angle sum and inverse side count",
+        "720"
+      ]
+    ]
+  },
+  "QA04-21-1": {
+    "steps": [
+      "Find exterior angle",
+      "Subtract from 180° if required",
+      "Check regularity"
+    ],
+    "prevention": "Do not divide 360° by n to obtain an interior angle.",
+    "trace": [
+      "Exterior=360/5=72°. Interior=180−72=108°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Regular polygon interior and exterior angles",
+        "108"
+      ]
+    ]
+  },
+  "QA04-21-2": {
+    "steps": [
+      "Identify consistent turns",
+      "Use total 360°",
+      "Find missing angle"
+    ],
+    "prevention": "For a concave polygon, signed turns are required; these questions specify convex polygons.",
+    "trace": [
+      "360−(40+55+65+70)=130°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Exterior angle sum and missing angles",
+        "130"
+      ]
+    ]
+  },
+  "QA04-22-1": {
+    "steps": [
+      "Count nonadjacent vertices",
+      "Remove double counting",
+      "Solve or invert"
+    ],
+    "prevention": "n(n−1)/2 counts both diagonals and sides.",
+    "trace": [
+      "7(7−3)/2=14."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Total diagonals and inverse counting",
+        "14"
+      ]
+    ]
+  },
+  "QA04-22-2": {
+    "steps": [
+      "Find perimeter",
+      "Identify perpendicular apothem",
+      "Compute half product"
+    ],
+    "prevention": "Apothem is not the circumradius; dimensions must belong to the same polygon.",
+    "trace": [
+      "Perimeter=24. Area=perimeter×apothem/2=24×(3)/2≈36."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Regular polygons: apothem, perimeter and area",
+        "36"
+      ]
+    ]
+  },
+  "QA04-23-1": {
+    "steps": [
+      "Divide into six triangles",
+      "Identify requested radius, diagonal or area",
+      "Substitute"
+    ],
+    "prevention": "Not all hexagon diagonals are equal.",
+    "trace": [
+      "Longest diagonal is the diameter: 2×3=6."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Regular hexagon and equilateral decomposition",
+        "6"
+      ]
+    ]
+  },
+  "QA04-23-2": {
+    "steps": [
+      "Confirm regular polygon",
+      "Identify symmetry type",
+      "Compute order or angle"
+    ],
+    "prevention": "The 0° and 360° rotations describe the same orientation.",
+    "trace": [
+      "A regular n-gon has n axes, so 5."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Reflection and rotational symmetry",
+        "5"
+      ]
+    ]
+  },
+  "QA04-24-1": {
+    "steps": [
+      "Count shorter arc steps",
+      "Find central angle",
+      "Use chord relationship"
+    ],
+    "prevention": "A central angle is not generally the interior angle.",
+    "trace": [
+      "Shorter arc has 1 steps. Angle=60°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Regular polygons: central angle and chord geometry",
+        "60"
+      ]
+    ]
+  },
+  "QA04-24-2": {
+    "steps": [
+      "Translate first condition",
+      "Recover side count",
+      "Apply second property"
+    ],
+    "prevention": "Check n is an integer at least 3; do not assume the requested quantity is n.",
+    "trace": [
+      "Interior+exterior=180°, so exterior=180/3°. n=2(2+1)=6; D=6(6−3)/2=9."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Advanced polygon angle and diagonal constraints",
+        "9"
+      ]
+    ]
+  }
+}

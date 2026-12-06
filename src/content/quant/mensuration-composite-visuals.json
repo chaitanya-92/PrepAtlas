@@ -1,0 +1,212 @@
+{
+  "QA05-12-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Do not add width only once to a dimension.",
+    "trace": [
+      "Outer dimensions 42×30; subtract 864. Path=396."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Uniform rectangular paths",
+        "396"
+      ]
+    ]
+  },
+  "QA05-12-2": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Adding both strip areas double-counts the intersection.",
+    "trace": [
+      "Union=135+180−18=297."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Crossing paths and overlap",
+        "297"
+      ]
+    ]
+  },
+  "QA05-13-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "trace": [
+      "Outer radius=28; area=π(28²−21²)=1078."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Circular rings and paths",
+        "1078"
+      ]
+    ]
+  },
+  "QA05-13-2": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Do not subtract overlapping holes twice.",
+    "trace": [
+      "Square−circle=1764−1386=378."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Shaded regions with cutouts",
+        "378"
+      ]
+    ]
+  },
+  "QA05-13-3": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "trace": [
+      "Rows=24, columns=36; total=864."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Flooring, tiles and wastage",
+        "864"
+      ]
+    ]
+  },
+  "QA05-14-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "trace": [
+      "Net=2(60+36)−6=186."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Fencing, gates and multiple rounds",
+        "186"
+      ]
+    ]
+  },
+  "QA05-14-2": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Do not paint excluded openings or contact surfaces.",
+    "trace": [
+      "Walls=126; subtract 6=120."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Painting and exposed surfaces",
+        "120"
+      ]
+    ]
+  },
+  "QA05-15-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Do not include the common interface as an exposed surface.",
+    "trace": [
+      "Add cylinder and hemisphere volumes: 1571724."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Combined solids and common interfaces",
+        "1571724"
+      ]
+    ]
+  },
+  "QA05-15-2": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "A blind hole and a through-hole have different exposed surfaces.",
+    "trace": [
+      "Subtract hole volume: 444528−87318=357210."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Holes, grooves and remaining material",
+        "357210"
+      ]
+    ]
+  },
+  "QA05-16-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Keep monetary units separate from square and cubic units.",
+    "trace": [
+      "Path area=324; total=324×18+300=6132."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Cost, budget and inverse measurements",
+        "6132"
+      ]
+    ]
+  }
+}
