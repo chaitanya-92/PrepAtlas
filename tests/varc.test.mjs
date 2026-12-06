@@ -270,3 +270,16 @@ test('VARC AIR 1 policy covers every chapter and uses the configured training se
  const practice=readFileSync(new URL('../src/features/Practice.tsx',import.meta.url),'utf8'),learning=readFileSync(new URL('../src/features/Learning.tsx',import.meta.url),'utf8');
  assert.ok(practice.includes("c.subject===(varc?'VARC':'Logical Reasoning')"));assert.ok(practice.includes('varcPolicy.chapterTargets'));assert.ok(learning.includes("c.chapter==='Reading Comprehension'&&c.subject==='VARC'?undefined:c.id"));
 });
+
+test('RC AIR 1 batch contains five intact longer original passages with checked keys and provenance',()=>{
+ const base=read('varc/reading-practice.json'),bank=read('varc/reading-air1-practice.json'),registry=read('varc/pyq-sources.json'),audit=read('varc/rc-source-key-audit.json');
+ const cs=new Set(read('varc/reading-comprehension.json').flatMap(m=>m.concepts).map(c=>c.id));
+ assert.equal(bank.length,25);assert.equal(new Set([...base,...bank].map(q=>q.id)).size,37);
+ const passages=new Set(bank.map(q=>q.passage));assert.equal(passages.size,5);
+ for(const p of passages){assert.ok(p.split(/\s+/).length>=350&&p.split(/\s+/).length<=550);assert.equal(bank.filter(q=>q.passage===p).length,5)}
+ const slots=[0,0,0,0,0];
+ for(const q of bank){assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.ok(cs.has(q.concept)&&q.solution.length>80&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');assert.equal(q.passageWordCount,q.passage.split(/\s+/).length);for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id))}
+ assert.deepEqual(slots,[5,5,5,5,5]);assert.equal(audit.items.length,9);assert.ok(audit.items.every(q=>q.officialKeyStatus==='unverified'&&!q.imported));assert.ok(audit.items.some(q=>q.localJudgment===null));
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8'),ui=readFileSync(new URL('../src/features/Practice.tsx',import.meta.url),'utf8');
+ assert.ok(index.includes('[...readingPractice,...readingAir1Practice]'));assert.ok(ui.includes("rcCount==='all'?rcGroups.length:Number(rcCount)"));assert.ok(ui.includes('RC PYQ and external benchmark resources'));
+});
