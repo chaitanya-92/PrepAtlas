@@ -2,7 +2,7 @@
 export function vennModel(prompt){
  const fields={};for(const m of prompt.matchAll(/\b(ABC|AB|AC|BC|A|B|C|N|both|union|total)\s*=\s*(\d+)\b/gi))fields[m[1].toUpperCase()]=+m[2];
  // Explicit survey wording used by the existing training banks.
- for(const m of prompt.matchAll(/\b(\d+)\s+(?:take|study)\s+([ABC])(?:\s+and\s+([ABC]))?/gi)){const k=(m[2]+(m[3]||'')).toUpperCase().split('').sort().join('');fields[k]=+m[1];}
+ for(const m of prompt.matchAll(/\b(\d+)\s+(?:take|study)\s+([ABC])\b(?:\s+and\s+([ABC])\b)?/gi)){const k=(m[2]+(m[3]||'')).toUpperCase().split('').sort().join('');fields[k]=+m[1];}
  const both=prompt.match(/\b(\d+)\s+(?:study|take)\s+both\b/i);if(both)fields.AB=+both[1];
  const abc=prompt.match(/\b(\d+)\s+(?:study|take)\s+all three\b/i);if(abc)fields.ABC=+abc[1];
  if(fields.N===undefined&&fields.TOTAL!==undefined)fields.N=fields.TOTAL;
