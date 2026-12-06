@@ -1,0 +1,28 @@
+# Quant quality audit — Phase 2, inventory and integrity
+
+Scope: registered ordinary Quant practice banks on `feat/quant-arithmetic-foundations`, baseline `0dc9367b54799644304d42dc646778f8f51bf199`. No main merge.
+
+| Chapter | Actual | Target | Gap | Observed concept IDs below 10 |
+|---|---:|---:|---:|---:|
+| Arithmetic | 408 | 2040 | 1632 | 204 |
+| Number Systems | 888 | 1000 | 112 | 12 |
+| Algebra | 1500 | 1500 | 0 | 0 |
+| Data Interpretation | 680 | 680 | 0 | 0 |
+| Geometry | 800 | 800 | 0 | 0 |
+| Mensuration | 400 | 400 | 0 | 0 |
+| Modern Mathematics | 540 | 540 | 0 | 0 |
+| Total | 5216 | 6960 | 1744 | 216 |
+
+120 additional DI holdout questions are excluded from ordinary practice. 1,704 questions are needed to raise already-observed under-covered concept IDs to ten each (Arithmetic 1,632; Number Systems 72). Number Systems has a further 40-question difference between that minimum and its configured target. The complete lesson-to-bank audit may reveal additional gaps. These are structural inventory counts, not verified mastery or rank readiness.
+
+## Defect repaired
+Composite mensuration had 100 string-valued `expected` timings and ten string-valued lesson `seconds`, caused by shifted shortcut/trap fields. Corrected timing values (40–60 s), shortcuts, traps and ten worked-visual warnings without changing IDs or answer keys. All other ordinary banks passed the inspected five-option, distinct textual-option, keyed-answer, nonempty prompt/solution and positive timing checks; no within-chapter duplicate question IDs found. This does not validate mathematical answers or semantics.
+
+## Reproducible checks
+Run `node scripts/audit-quant-content.mjs` for full lesson-to-bank mapping, registered IDs, timing, options, set references, source-tagging and coverage. `--strict-coverage` also exits nonzero for coverage gaps. Run `npm test` (includes new structural integrity regression), then `npm run build`. The complete audit script and regression suite have not yet been executed on a checked-out repository; connector call limits prevented the full lesson scan. No push workflow run was returned for the baseline commit.
+
+## Next work
+1. Run full structural audit and build; repair any reported defects.
+2. Expand Arithmetic from 408 to 2,040, prioritising distinct problem structures and checked answers. Expand Number Systems to 1,000.
+3. Review answer explanations, diagrams, source rights and distractors; independently calibrate unseen items and sectional performance.
+4. Verify offline browser/desktop workflow and only then consider merge.
