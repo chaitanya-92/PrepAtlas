@@ -1,0 +1,283 @@
+{
+  "subject": "VARC",
+  "chapter": "Grammar",
+  "reviewedOn": "2026-12-06",
+  "reviewedBaseCommit": "545d312be3fc7f7cd741d2a05b21a873a71602c3",
+  "reviewType": "second-pass-model-editorial-review",
+  "scope": {
+    "timedItemsScreened": 252,
+    "correctedItems": 9,
+    "remainingTimedItemsNotFlagged": 243,
+    "lessonExamplesNotSemanticallyReviewed": 100
+  },
+  "status": "editorial-pass-completed-independent-review-pending",
+  "changes": [
+    {
+      "id": "gr-3-3-1",
+      "file": "grammar-practice.json",
+      "category": "multiple-valid-prepositions",
+      "before": {
+        "prompt": "The shop will remain open ___ midnight.",
+        "options": [
+          "Since",
+          "Until",
+          "For a",
+          "Into",
+          "On a"
+        ],
+        "answer": "Until",
+        "solution": "Remain open describes continuation up to midnight, so until fits."
+      },
+      "after": {
+        "prompt": "The shop will remain open ___ midnight, when it will close. Choose the preposition marking the endpoint of this period.",
+        "options": [
+          "Since",
+          "Until",
+          "For a",
+          "During",
+          "On a"
+        ],
+        "answer": "Until",
+        "solution": "Until marks continuation up to a specified endpoint. Into midnight would suggest continuation into that time rather than specifying the closing endpoint; since marks a starting point."
+      }
+    },
+    {
+      "id": "gr-2-4-1",
+      "file": "grammar-practice.json",
+      "category": "agreement-convention",
+      "before": {
+        "prompt": "Neither the director nor the assistants ___ available right now.",
+        "options": [
+          "Is",
+          "Has",
+          "Was",
+          "Are",
+          "Be"
+        ],
+        "answer": "Are",
+        "solution": "The nearer subject assistants is plural; are is the usual proximity agreement here."
+      },
+      "after": {
+        "prompt": "Neither the director nor the assistants ___ available right now. Apply the conventional proximity agreement rule.",
+        "options": [
+          "Is",
+          "Has",
+          "Was",
+          "Are",
+          "Be"
+        ],
+        "answer": "Are",
+        "solution": "With neither...nor, the conventional exam rule agrees with the nearer subject, assistants, which is plural. Are is therefore the expected answer under the specified convention."
+      }
+    },
+    {
+      "id": "gr-air1-b1-004",
+      "file": "grammar-air1-batch1.json",
+      "category": "grammar-framework",
+      "before": {
+        "prompt": "In 'Before the guests arrived, we arranged the chairs', what is before?",
+        "options": [
+          "Subordinating conjunction introducing a time clause",
+          "Preposition followed by a noun phrase",
+          "Adjective modifying guests",
+          "Coordinating conjunction",
+          "Adverb without a complement"
+        ],
+        "answer": "Subordinating conjunction introducing a time clause",
+        "solution": "Before introduces the finite subordinate clause the guests arrived. In traditional exam grammar it is a subordinating conjunction in this use."
+      },
+      "after": {
+        "prompt": "In traditional examination grammar, what is the function of before in 'Before the guests arrived, we arranged the chairs'?",
+        "options": [
+          "Subordinating conjunction introducing a time clause",
+          "Preposition followed by a noun phrase",
+          "Adjective modifying guests",
+          "Coordinating conjunction",
+          "Adverb without a complement"
+        ],
+        "answer": "Subordinating conjunction introducing a time clause",
+        "solution": "Before introduces the finite subordinate time clause the guests arrived. Traditional exam grammar calls it a subordinating conjunction in this construction; some modern grammatical frameworks classify it differently."
+      }
+    },
+    {
+      "id": "gr-air1-b1-032",
+      "file": "grammar-air1-batch1.json",
+      "category": "agreement-convention",
+      "before": {
+        "prompt": "Each of the participants ___ received a certificate.",
+        "options": [
+          "have",
+          "are",
+          "were",
+          "having",
+          "has"
+        ],
+        "answer": "has",
+        "solution": "Each is singular in this construction. The plural participants belongs to an intervening prepositional phrase, not the subject head."
+      },
+      "after": {
+        "prompt": "Each of the participants ___ received a certificate. Apply formal subject-verb agreement.",
+        "options": [
+          "have",
+          "are",
+          "were",
+          "having",
+          "has"
+        ],
+        "answer": "has",
+        "solution": "Each is the singular subject head in formal usage; participants is within the of-phrase. Has received is the expected perfect construction."
+      }
+    },
+    {
+      "id": "gr-air1-b1-040",
+      "file": "grammar-air1-batch1.json",
+      "category": "relative-clause-scope",
+      "before": {
+        "prompt": "One of the employees who ___ responsible for maintaining the system has resigned.",
+        "options": [
+          "are",
+          "is",
+          "has",
+          "was",
+          "be"
+        ],
+        "answer": "are",
+        "solution": "The relative clause who are responsible modifies the plural employees. The main subject one separately takes has resigned."
+      },
+      "after": {
+        "prompt": "One of the employees who ___ responsible for maintaining the system has resigned. The relative clause describes the group of employees, not just the individual who resigned.",
+        "options": [
+          "are",
+          "is",
+          "has",
+          "was",
+          "be"
+        ],
+        "answer": "are",
+        "solution": "The stated antecedent of who is the plural employees, so are responsible is required. The main clause separately has the singular subject one and the verb has resigned."
+      }
+    },
+    {
+      "id": "gr-air1-b2-001",
+      "file": "grammar-air1-batch2.json",
+      "category": "tense-ambiguity",
+      "before": {
+        "prompt": "The museum ___ visitors every Monday except on public holidays.",
+        "options": [
+          "is welcoming",
+          "has welcomed",
+          "welcomes",
+          "will have welcomed",
+          "had welcomed"
+        ],
+        "answer": "welcomes",
+        "solution": "The sentence describes a recurring schedule, so the simple present welcomes is the natural choice. The other forms refer to ongoing, completed or future events."
+      },
+      "after": {
+        "prompt": "The museum ___ visitors every Monday except on public holidays. Choose the simple present form for this regular schedule.",
+        "options": [
+          "is welcoming",
+          "has welcomed",
+          "welcomes",
+          "will have welcomed",
+          "had welcomed"
+        ],
+        "answer": "welcomes",
+        "solution": "Welcomes is the third-person singular simple present form for a regular schedule. Other tense forms can express different contexts, but do not satisfy the explicit simple-present instruction."
+      }
+    },
+    {
+      "id": "gr-air1-b4-004",
+      "file": "grammar-air1-batch4.json",
+      "category": "overstated-modifier-rule",
+      "before": {
+        "prompt": "Which revision fixes the dangling modifier in 'To improve accuracy, the figures were checked twice' by naming the person responsible?",
+        "options": [
+          "To improve accuracy, the analyst checked the figures twice.",
+          "To improve accuracy, the figures checked the analyst twice.",
+          "To improve accuracy, the calculator was on the desk.",
+          "To improve accuracy, the deadline was extended yesterday.",
+          "To improve accuracy, twice the figures were checked by themselves."
+        ],
+        "answer": "To improve accuracy, the analyst checked the figures twice.",
+        "solution": "The purpose phrase describes the analyst's intention. Giving the analyst the subject position makes the intended actor explicit."
+      },
+      "after": {
+        "prompt": "Which active-voice revision of 'To improve accuracy, the figures were checked twice' explicitly identifies the analyst as the person pursuing that purpose?",
+        "options": [
+          "To improve accuracy, the analyst checked the figures twice.",
+          "To improve accuracy, the figures checked the analyst twice.",
+          "To improve accuracy, the calculator was on the desk.",
+          "To improve accuracy, the deadline was extended yesterday.",
+          "To improve accuracy, twice the figures were checked by themselves."
+        ],
+        "answer": "To improve accuracy, the analyst checked the figures twice.",
+        "solution": "The active revision names the analyst as the subject performing the checks and pursuing the purpose. A purpose infinitive with a passive clause is not necessarily a dangling modifier; the requested revision removes any uncertainty about the actor."
+      }
+    },
+    {
+      "id": "gr-air1-b5-010",
+      "file": "grammar-air1-batch5.json",
+      "category": "adverb-classification",
+      "before": {
+        "prompt": "The temperature fell ___ during the night. Choose the manner adverb meaning by a considerable amount.",
+        "options": [
+          "considerable",
+          "consideration",
+          "considerably",
+          "consider",
+          "considerate"
+        ],
+        "answer": "considerably",
+        "solution": "Considerably modifies the verb fell and indicates the extent of the decrease. Considerable is an adjective; consideration is a noun."
+      },
+      "after": {
+        "prompt": "The temperature fell ___ during the night. Choose the adverb of degree meaning by a considerable amount.",
+        "options": [
+          "considerable",
+          "consideration",
+          "considerably",
+          "consider",
+          "considerate"
+        ],
+        "answer": "considerably",
+        "solution": "Considerably modifies fell and specifies the extent or degree of the decrease, not the manner of falling. Considerable is an adjective and consideration is a noun."
+      }
+    },
+    {
+      "id": "gr-air1-b5-012",
+      "file": "grammar-air1-batch5.json",
+      "category": "semantic-precision",
+      "before": {
+        "prompt": "The parcel arrived ___ enough for the morning distribution. Choose the adverb meaning before the expected time.",
+        "options": [
+          "early",
+          "earliness",
+          "earlierly",
+          "earliestly",
+          "earlily"
+        ],
+        "answer": "early",
+        "solution": "Early functions as both an adjective and an adverb. Here it modifies arrived; the noun earliness and the nonstandard adverb forms do not fit."
+      },
+      "after": {
+        "prompt": "The parcel arrived ___ enough for the morning distribution. Choose the adverb meaning sufficiently soon rather than late.",
+        "options": [
+          "early",
+          "earliness",
+          "earlierly",
+          "earliestly",
+          "earlily"
+        ],
+        "answer": "early",
+        "solution": "Early functions as an adjective or adverb. Here it modifies arrived and enough marks sufficient timeliness for distribution; earliness is a noun and the other forms are not standard adverbs in this context."
+      }
+    }
+  ],
+  "limitations": [
+    "Screened timed stems, options and keys; reread explanations for flagged items, not all unchanged explanations.",
+    "Formal exam conventions are specified where they are narrower than everyday usage.",
+    "No independent expert verification, authentic PYQ certification or difficulty calibration; unflagged items may still contain defects.",
+    "Unchanged question IDs preserve progress; older attempts may refer to earlier wording."
+  ]
+}

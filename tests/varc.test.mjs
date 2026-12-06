@@ -843,3 +843,20 @@ test('Fill in the Blanks editorial review: corrected stems and keyed answers rem
  assert.equal(contrast.answer,'tenuous');assert.match(contrast.prompt,/empirical evidence/);assert.match(contrast.solution,/weak or insubstantial/);assert.ok(!contrast.prompt.includes('40%'));
  assert.equal(stable.answer,'unchanged');assert.match(stable.prompt,/40% in both periods/);
 });
+
+
+test('Grammar and Sentence Correction editorial review: formal usage and meaning preservation regressions',()=>{
+ for(const [chapter,n,total] of [['grammar',5,252],['sentence-correction',4,200]]){
+  const review=read('varc/'+chapter+'-editorial-review.json'),bank=[chapter+'-practice',...Array.from({length:n},(_,i)=>chapter+'-air1-batch'+(i+1))].flatMap(f=>read('varc/'+f+'.json'));
+  assert.equal(review.scope.timedItemsScreened,total);assert.equal(review.scope.correctedItems,9);assert.equal(review.changes.length,9);assert.equal(new Set(review.changes.map(c=>c.id)).size,9);assert.equal(bank.length,total);
+  for(const c of review.changes){const q=bank.find(q=>q.id===c.id);assert.ok(q,c.id);assert.equal(q.prompt,c.after.prompt);assert.deepEqual(q.options,c.after.options);assert.equal(q.answer,c.after.answer);assert.equal(q.solution,c.after.solution);assert.equal(q.options.indexOf(q.answer),c.before.options.indexOf(c.before.answer));}
+  const byId=id=>bank.find(q=>q.id===id);
+  if(chapter==='grammar'){
+   assert.match(byId('gr-3-3-1').prompt,/endpoint/);assert.equal(byId('gr-3-3-1').answer,'Until');assert.ok(!byId('gr-3-3-1').options.includes('Into'));
+   assert.match(byId('gr-air1-b5-010').prompt,/adverb of degree/);assert.match(byId('gr-air1-b4-004').solution,/not necessarily a dangling modifier/);assert.match(byId('gr-air1-b1-040').prompt,/group of employees/);
+  }else{
+   assert.match(byId('sc-1-3-1').prompt,/formal singular-agreement/);assert.match(byId('sc-1-3-1').solution,/Plural agreement/);
+   assert.equal(byId('sc-air1-b2-008').answer,'The manager promised to release the payment on Tuesday.');assert.match(byId('sc-air1-b2-005').solution,/not automatically a dangling modifier/);
+  }
+ }
+});

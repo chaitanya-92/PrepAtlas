@@ -4,7 +4,7 @@
     "type": "Modifier attachment and limiting words",
     "concept": "VARC-SC-3-1",
     "difficulty": "Medium",
-    "prompt": "Correct the dangling modifier, retaining the investigator as the person examining the documents: While examining the documents, several discrepancies became apparent.",
+    "prompt": "Correct the dangling modifier by making the investigator, who examined the documents, the main subject: While examining the documents, several discrepancies became apparent.",
     "options": [
       "While examining the documents, several discrepancies were obvious.",
       "While examining the documents, the documents revealed several discrepancies.",
@@ -13,7 +13,7 @@
       "While examining the documents, the investigation was completed."
     ],
     "answer": "While examining the documents, the investigator noticed several discrepancies.",
-    "solution": "The opening phrase requires an animate examiner as its understood subject. Naming the investigator in the main clause resolves the dangling modifier.",
+    "solution": "The investigator performed the examination. The opening participial phrase must attach to that person rather than the discrepancies, so the investigator noticed several discrepancies while examining the documents.",
     "expected": 25,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -84,7 +84,7 @@
     "type": "Modifier attachment and limiting words",
     "concept": "VARC-SC-3-1",
     "difficulty": "Medium",
-    "prompt": "Correct the dangling phrase: To understand the findings, the chart was examined by the students.",
+    "prompt": "Choose the active-voice revision that explicitly makes the students the subject and retains their purpose: To understand the findings, the chart was examined by the students.",
     "options": [
       "To understand the findings, the chart examined the students.",
       "To understand the findings, the findings were charted.",
@@ -93,7 +93,7 @@
       "To understand the findings, the chart became clearer."
     ],
     "answer": "To understand the findings, the students examined the chart.",
-    "solution": "The students intend to understand the findings, so they should be the main subject controlling the purpose phrase.",
+    "solution": "The students intend to understand the findings and perform the examination. Making them the subject achieves the requested active revision. A purpose infinitive with a passive clause is not automatically a dangling modifier.",
     "expected": 25,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -144,16 +144,16 @@
     "type": "Modifier attachment and limiting words",
     "concept": "VARC-SC-3-1",
     "difficulty": "Hard",
-    "prompt": "Choose the revision that places the time modifier next to the intended action: The manager promised on Tuesday to release the payment. The release, not the promise, was scheduled for Tuesday.",
+    "prompt": "Choose the revision that preserves the manager's commitment to release the payment personally, and explicitly schedules the release rather than the promise for Tuesday: The manager promised on Tuesday to release the payment.",
     "options": [
-      "The manager promised that the payment would be released on Tuesday.",
+      "The manager promised to release the payment on Tuesday.",
       "On Tuesday, the manager made a promise to release the payment.",
       "The manager, on Tuesday, promised to release the payment later.",
       "The manager promised on Tuesday to release the payment on Wednesday.",
       "The manager made the promise on Tuesday without setting a release date."
     ],
-    "answer": "The manager promised that the payment would be released on Tuesday.",
-    "solution": "The time phrase is inside the reported content clause, explicitly scheduling the payment release for Tuesday rather than locating the act of promising.",
+    "answer": "The manager promised to release the payment on Tuesday.",
+    "solution": "Moving on Tuesday into the infinitival complement makes Tuesday the release date. Keeping the manager as the understood actor of to release preserves the original commitment instead of replacing it with an unspecified agent.",
     "expected": 35,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -624,7 +624,7 @@
     "type": "Redundancy and concise expression",
     "concept": "VARC-SC-4-1",
     "difficulty": "Medium",
-    "prompt": "Choose the most concise equivalent: We need to repeat the same procedure again.",
+    "prompt": "The procedure has been performed exactly once. Choose the most concise equivalent: We need to repeat the same procedure again.",
     "options": [
       "We need to abandon the procedure.",
       "We need to revise the procedure.",
@@ -633,7 +633,7 @@
       "We need to repeat the procedure."
     ],
     "answer": "We need to repeat the procedure.",
-    "solution": "Repeat already means perform again. Removing same and again preserves the instruction without unnecessary duplication.",
+    "solution": "Repeat means perform a prior action again. Because the procedure has been performed exactly once, again adds no further repetition beyond the single repetition intended. The definite article identifies the same procedure, so the shorter version preserves the instruction.",
     "expected": 25,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
