@@ -1,3 +1,4 @@
+import {WeightedNetwork} from './WeightedNetwork';
 import {SetRegionBoard} from './SetRegionBoard';
 import {LogicTable} from './LogicTable';
 import {SeatingBoard} from './SeatingBoard';
@@ -12,6 +13,7 @@ export function ReasoningVisual({spec,solution=false}:{spec:DiagramSpec;solution
  const {kind}=spec,labels=spec.labels||[];const label=(x:number,y:number,s:string)=><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fill={ink} fontSize="12">{s}</text>;
  const node=(x:number,y:number,s:string,i:number,r=18)=><g key={i}><circle cx={x} cy={y} r={r} fill={selected===i?accent:surface} stroke={selected===i?accent:border} strokeWidth="1.5"/><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize="12" fill={selected===i?'white':ink}>{s}</text></g>;
  let graphic;let total=0;let explanation='';
+ if(kind==='weighted-network')return <WeightedNetwork key={JSON.stringify(spec.cells)} cells={spec.cells||[]}/>;
  if(kind==='set-regions')return <SetRegionBoard key={JSON.stringify(spec.cells)} cells={spec.cells||[]}/>;
  if(kind==='logic-table')return <LogicTable key={JSON.stringify(spec.cells)} cells={spec.cells||[]} solved={solution}/>;
  if(kind==='seating-layout')return <SeatingBoard layout={spec.relations?.[0]||'rows'} labels={labels} solved={solution}/>;
