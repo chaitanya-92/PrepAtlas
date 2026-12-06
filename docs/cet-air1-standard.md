@@ -68,3 +68,6 @@ Fourteen concepts with ten timed original MCQs per concept: reciprocal and symme
 
 ### Data Interpretation — foundations and calculation shortcuts
 Ten concepts with ten timed original MCQs each: data scale and units, fraction-to-percentage shares, relative change versus percentage points, proportional allocation, totals and means, weighted rates, successive changes, missing entries, option-based approximation and rate normalisation. Add specific decision flows, worked tables, two responsive diagrams and mathematical regression checks. This is standalone calculation training before grouped table, bar, line, pie, caselet, missing-data and mixed DI sets. Original questions include parameter variants; difficulty labels are provisional.
+
+### Data Interpretation — tabular data
+Eight concepts, 20 complete shared datasets with four timed original MCQs each, and 32 lesson examples/checks. Cover totals, shares, cross-category growth, linked sales and unit rates, profit margins, missing values and weighted success rates. Register shared-set practice for DI without mixing its sets into All LR chapters. Render accessible row/column headers and preserve tables in practice and CET reviews. Datasets are generated numerical variants; difficulty calibration and browser/CI verification remain outstanding.
