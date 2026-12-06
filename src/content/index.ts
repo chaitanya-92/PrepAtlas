@@ -58,6 +58,7 @@ import grammar from './varc/grammar.json';
 import grammarPractice from './varc/grammar-practice.json';
 import lrPractice from './lr-practice.json';
 import lrSets from './lr-sets.json';
+import verbalLR from './lr-verbal-practice.json';
 import advancedLR from './lr-advanced-practice.json';
 import advancedSets from './lr-advanced-sets.json';
 import curriculum from './curriculum.json';
@@ -85,7 +86,7 @@ export type ReasoningSet={id:string;chapter:string;title:string;context:string;d
 export const questionSets:ReasoningSet[]=[...lrSets,...advancedSets];
 export type Question={chapter?:string;setId?:string;diagram?:DiagramSpec;id:string;type:string;concept?:string;difficulty:string;prompt:string;options:(string|number)[];answer:string|number;solution:string;expected:number;passage?:string;passageTitle?:string};
 export const practiceBanks=[{id:'number-series',title:'Number Series',subject:'Logical Reasoning',questions:numberPractice as Question[]},{id:'reading-comprehension',title:'Reading Comprehension',subject:'VARC',questions:readingPractice as Question[]},{id:'vocabulary',title:'Vocabulary',subject:'VARC',questions:vocabularyPractice as Question[]},{id:'grammar',title:'Grammar',subject:'VARC',questions:grammarPractice as Question[]}];
-const expandedLR=curriculum[0].chapters.map((title,i)=>({id:'lr-'+(i+1),title,subject:'Logical Reasoning',questions:([...lrPractice,...advancedLR] as Question[]).filter(q=>q.chapter===title)}));
+const expandedLR=curriculum[0].chapters.map((title,i)=>({id:'lr-'+(i+1),title,subject:'Logical Reasoning',questions:([...lrPractice,...advancedLR,...verbalLR] as Question[]).filter(q=>q.chapter===title).map(q=>q.id.startsWith('lr-verbal-')?{...q,type:concepts.find(c=>c.id===q.concept)?.title||q.type}:q)}));
 practiceBanks.splice(1,0,...expandedLR);
 export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({...q,chapter:q.chapter||b.title})));
 export const questionById=new Map(questions.map(q=>[q.id,q]));
