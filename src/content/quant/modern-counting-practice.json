@@ -1,0 +1,3326 @@
+[
+  {
+    "id": "QA06-01-1-P1",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A commuter can choose one of 9 bus services or 15 train services, all distinct. How many single-service options are there?",
+    "options": [
+      24,
+      135,
+      35,
+      26,
+      99
+    ],
+    "answer": 24,
+    "solution": "Add mutually exclusive choices: 9+15=24.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Bus services",
+          "9"
+        ],
+        [
+          "Train services",
+          "15"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P2",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "There are 39 mutually exclusive choices across three categories. The first has 10 and second 17. How many are in the third?",
+    "options": [
+      170,
+      12,
+      39,
+      27,
+      29
+    ],
+    "answer": 12,
+    "solution": "Subtract known categories: 39−10−17=12.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Total",
+          "39"
+        ],
+        [
+          "Category A",
+          "10"
+        ],
+        [
+          "Category B",
+          "17"
+        ],
+        [
+          "Category C",
+          "?"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P3",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A library has 11 distinct maths books, 19 distinct reasoning books and 13 distinct English books, in disjoint categories. Choose exactly one book. How many choices?",
+    "options": [
+      209,
+      30,
+      43,
+      32,
+      143
+    ],
+    "answer": 43,
+    "solution": "Exactly one category: 11+19+13=43.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Category A",
+          "11"
+        ],
+        [
+          "Category B",
+          "19"
+        ],
+        [
+          "Category C",
+          "13"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P4",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A commuter can choose one of 12 bus services or 21 train services, all distinct. How many single-service options are there?",
+    "options": [
+      252,
+      47,
+      35,
+      33,
+      168
+    ],
+    "answer": 33,
+    "solution": "Add mutually exclusive choices: 12+21=33.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Bus services",
+          "12"
+        ],
+        [
+          "Train services",
+          "21"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P5",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "There are 51 mutually exclusive choices across three categories. The first has 13 and second 23. How many are in the third?",
+    "options": [
+      299,
+      51,
+      36,
+      38,
+      15
+    ],
+    "answer": 15,
+    "solution": "Subtract known categories: 51−13−23=15.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Total",
+          "51"
+        ],
+        [
+          "Category A",
+          "13"
+        ],
+        [
+          "Category B",
+          "23"
+        ],
+        [
+          "Category C",
+          "?"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P6",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A library has 14 distinct maths books, 25 distinct reasoning books and 16 distinct English books, in disjoint categories. Choose exactly one book. How many choices?",
+    "options": [
+      55,
+      350,
+      39,
+      41,
+      224
+    ],
+    "answer": 55,
+    "solution": "Exactly one category: 14+25+16=55.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Category A",
+          "14"
+        ],
+        [
+          "Category B",
+          "25"
+        ],
+        [
+          "Category C",
+          "16"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P7",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A commuter can choose one of 15 bus services or 27 train services, all distinct. How many single-service options are there?",
+    "options": [
+      405,
+      42,
+      59,
+      44,
+      255
+    ],
+    "answer": 42,
+    "solution": "Add mutually exclusive choices: 15+27=42.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Bus services",
+          "15"
+        ],
+        [
+          "Train services",
+          "27"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P8",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "There are 63 mutually exclusive choices across three categories. The first has 16 and second 29. How many are in the third?",
+    "options": [
+      464,
+      63,
+      18,
+      45,
+      47
+    ],
+    "answer": 18,
+    "solution": "Subtract known categories: 63−16−29=18.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Total",
+          "63"
+        ],
+        [
+          "Category A",
+          "16"
+        ],
+        [
+          "Category B",
+          "29"
+        ],
+        [
+          "Category C",
+          "?"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P9",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A library has 17 distinct maths books, 31 distinct reasoning books and 19 distinct English books, in disjoint categories. Choose exactly one book. How many choices?",
+    "options": [
+      527,
+      48,
+      50,
+      67,
+      323
+    ],
+    "answer": 67,
+    "solution": "Exactly one category: 17+31+19=67.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Category A",
+          "17"
+        ],
+        [
+          "Category B",
+          "31"
+        ],
+        [
+          "Category C",
+          "19"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-1-P10",
+    "concept": "QA06-01-1",
+    "type": "Addition principle: mutually exclusive cases",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A commuter can choose one of 18 bus services or 33 train services, all distinct. How many single-service options are there?",
+    "options": [
+      594,
+      71,
+      53,
+      360,
+      51
+    ],
+    "answer": 51,
+    "solution": "Add mutually exclusive choices: 18+33=51.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "alternatives"
+        ],
+        [
+          "Bus services",
+          "18"
+        ],
+        [
+          "Train services",
+          "33"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P1",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "There are 7 roads from A to B and 3 roads from B to C. A journey uses one road on each leg. How many journeys from A to C via B?",
+    "options": [
+      13,
+      21,
+      9,
+      63,
+      22
+    ],
+    "answer": 21,
+    "solution": "7×3=21.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "A → B",
+          "7"
+        ],
+        [
+          "B → C",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P2",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "An outfit consists of one shirt, one of 4 trousers and one of 4 pairs of shoes. All combinations are allowed. There are 128 outfits. How many shirts?",
+    "options": [
+      16,
+      32,
+      8,
+      128,
+      9
+    ],
+    "answer": 8,
+    "solution": "Shirts=128/(4×4)=8.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "Shirts",
+          "?"
+        ],
+        [
+          "Trousers",
+          "4"
+        ],
+        [
+          "Shoes",
+          "4"
+        ],
+        [
+          "Total outfits",
+          "128"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P3",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A meal consists of one starter from 9, one main from 5, and one dessert from 2 choices. Every combination is allowed. How many meals?",
+    "options": [
+      16,
+      45,
+      10,
+      90,
+      18
+    ],
+    "answer": 90,
+    "solution": "9×5×2=90.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "Stage 1",
+          "9"
+        ],
+        [
+          "Stage 2",
+          "5"
+        ],
+        [
+          "Stage 3",
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P4",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "There are 10 roads from A to B and 6 roads from B to C. A journey uses one road on each leg. How many journeys from A to C via B?",
+    "options": [
+      19,
+      18,
+      30,
+      180,
+      60
+    ],
+    "answer": 60,
+    "solution": "10×6=60.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "A → B",
+          "10"
+        ],
+        [
+          "B → C",
+          "6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P5",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "An outfit consists of one shirt, one of 3 trousers and one of 4 pairs of shoes. All combinations are allowed. There are 132 outfits. How many shirts?",
+    "options": [
+      11,
+      18,
+      33,
+      12,
+      44
+    ],
+    "answer": 11,
+    "solution": "Shirts=132/(3×4)=11.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "Shirts",
+          "?"
+        ],
+        [
+          "Trousers",
+          "3"
+        ],
+        [
+          "Shoes",
+          "4"
+        ],
+        [
+          "Total outfits",
+          "132"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P6",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A meal consists of one starter from 12, one main from 4, and one dessert from 2 choices. Every combination is allowed. How many meals?",
+    "options": [
+      18,
+      96,
+      48,
+      8,
+      24
+    ],
+    "answer": 96,
+    "solution": "12×4×2=96.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "Stage 1",
+          "12"
+        ],
+        [
+          "Stage 2",
+          "4"
+        ],
+        [
+          "Stage 3",
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P7",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "There are 13 roads from A to B and 5 roads from B to C. A journey uses one road on each leg. How many journeys from A to C via B?",
+    "options": [
+      21,
+      15,
+      65,
+      39,
+      195
+    ],
+    "answer": 65,
+    "solution": "13×5=65.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "A → B",
+          "13"
+        ],
+        [
+          "B → C",
+          "5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P8",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "An outfit consists of one shirt, one of 6 trousers and one of 4 pairs of shoes. All combinations are allowed. There are 336 outfits. How many shirts?",
+    "options": [
+      24,
+      84,
+      56,
+      14,
+      336
+    ],
+    "answer": 14,
+    "solution": "Shirts=336/(6×4)=14.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "Shirts",
+          "?"
+        ],
+        [
+          "Trousers",
+          "6"
+        ],
+        [
+          "Shoes",
+          "4"
+        ],
+        [
+          "Total outfits",
+          "336"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P9",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A meal consists of one starter from 15, one main from 3, and one dessert from 2 choices. Every combination is allowed. How many meals?",
+    "options": [
+      20,
+      45,
+      6,
+      30,
+      90
+    ],
+    "answer": 90,
+    "solution": "15×3×2=90.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "Stage 1",
+          "15"
+        ],
+        [
+          "Stage 2",
+          "3"
+        ],
+        [
+          "Stage 3",
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-01-2-P10",
+    "concept": "QA06-01-2",
+    "type": "Multiplication principle: successive choices",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "There are 16 roads from A to B and 4 roads from B to C. A journey uses one road on each leg. How many journeys from A to C via B?",
+    "options": [
+      64,
+      23,
+      12,
+      48,
+      192
+    ],
+    "answer": 64,
+    "solution": "16×4=64.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "stages"
+        ],
+        [
+          "A → B",
+          "16"
+        ],
+        [
+          "B → C",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P1",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A meal is either vegetarian (7 starters, 2 mains) or non-vegetarian (8 starters, 4 mains). Each meal uses one starter and one main within its category. Count meals.",
+    "options": [
+      90,
+      14,
+      46,
+      32,
+      21
+    ],
+    "answer": 46,
+    "solution": "Add category products: 7×2+8×4=46.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Veg starters",
+          "7"
+        ],
+        [
+          "Veg mains",
+          "2"
+        ],
+        [
+          "Non-veg starters",
+          "8"
+        ],
+        [
+          "Non-veg mains",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P2",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "There are 69 journeys via two distinct intermediate towns. Via X, 8 first-leg and 3 second-leg choices; via Y, 9 first-leg choices. How many second-leg choices via Y? All within-route combinations are allowed.",
+    "options": [
+      136,
+      24,
+      45,
+      5,
+      25
+    ],
+    "answer": 5,
+    "solution": "Subtract X's 24 journeys, then divide by 9: 5.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Via X: first leg",
+          "8"
+        ],
+        [
+          "Via X: second leg",
+          "3"
+        ],
+        [
+          "Via Y: first leg",
+          "9"
+        ],
+        [
+          "Via Y: second leg",
+          "?"
+        ],
+        [
+          "Total",
+          "69"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P3",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "To reach a destination via X there are 9 first-leg and 4 onward choices; via Y there are 10 first-leg and 3 onward choices. The routes are disjoint and all within-route combinations are possible. How many journeys?",
+    "options": [
+      133,
+      36,
+      30,
+      26,
+      66
+    ],
+    "answer": 66,
+    "solution": "Via X=36; via Y=30; total=66.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Route A first leg",
+          "9"
+        ],
+        [
+          "Route A second leg",
+          "4"
+        ],
+        [
+          "Route B first leg",
+          "10"
+        ],
+        [
+          "Route B second leg",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P4",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A meal is either vegetarian (10 starters, 5 mains) or non-vegetarian (11 starters, 4 mains). Each meal uses one starter and one main within its category. Count meals.",
+    "options": [
+      94,
+      189,
+      50,
+      44,
+      30
+    ],
+    "answer": 94,
+    "solution": "Add category products: 10×5+11×4=94.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Veg starters",
+          "10"
+        ],
+        [
+          "Veg mains",
+          "5"
+        ],
+        [
+          "Non-veg starters",
+          "11"
+        ],
+        [
+          "Non-veg mains",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P5",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "There are 82 journeys via two distinct intermediate towns. Via X, 11 first-leg and 2 second-leg choices; via Y, 12 first-leg choices. How many second-leg choices via Y? All within-route combinations are allowed.",
+    "options": [
+      161,
+      5,
+      22,
+      60,
+      30
+    ],
+    "answer": 5,
+    "solution": "Subtract X's 22 journeys, then divide by 12: 5.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Via X: first leg",
+          "11"
+        ],
+        [
+          "Via X: second leg",
+          "2"
+        ],
+        [
+          "Via Y: first leg",
+          "12"
+        ],
+        [
+          "Via Y: second leg",
+          "?"
+        ],
+        [
+          "Total",
+          "82"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P6",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "To reach a destination via X there are 12 first-leg and 3 onward choices; via Y there are 13 first-leg and 3 onward choices. The routes are disjoint and all within-route combinations are possible. How many journeys?",
+    "options": [
+      150,
+      36,
+      75,
+      39,
+      31
+    ],
+    "answer": 75,
+    "solution": "Via X=36; via Y=39; total=75.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Route A first leg",
+          "12"
+        ],
+        [
+          "Route A second leg",
+          "3"
+        ],
+        [
+          "Route B first leg",
+          "13"
+        ],
+        [
+          "Route B second leg",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P7",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A meal is either vegetarian (13 starters, 4 mains) or non-vegetarian (14 starters, 4 mains). Each meal uses one starter and one main within its category. Count meals.",
+    "options": [
+      216,
+      52,
+      56,
+      108,
+      35
+    ],
+    "answer": 108,
+    "solution": "Add category products: 13×4+14×4=108.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Veg starters",
+          "13"
+        ],
+        [
+          "Veg mains",
+          "4"
+        ],
+        [
+          "Non-veg starters",
+          "14"
+        ],
+        [
+          "Non-veg mains",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P8",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "There are 145 journeys via two distinct intermediate towns. Via X, 14 first-leg and 5 second-leg choices; via Y, 15 first-leg choices. How many second-leg choices via Y? All within-route combinations are allowed.",
+    "options": [
+      290,
+      70,
+      75,
+      39,
+      5
+    ],
+    "answer": 5,
+    "solution": "Subtract X's 70 journeys, then divide by 15: 5.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Via X: first leg",
+          "14"
+        ],
+        [
+          "Via X: second leg",
+          "5"
+        ],
+        [
+          "Via Y: first leg",
+          "15"
+        ],
+        [
+          "Via Y: second leg",
+          "?"
+        ],
+        [
+          "Total",
+          "145"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P9",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "To reach a destination via X there are 15 first-leg and 2 onward choices; via Y there are 16 first-leg and 3 onward choices. The routes are disjoint and all within-route combinations are possible. How many journeys?",
+    "options": [
+      78,
+      155,
+      30,
+      48,
+      36
+    ],
+    "answer": 78,
+    "solution": "Via X=30; via Y=48; total=78.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Route A first leg",
+          "15"
+        ],
+        [
+          "Route A second leg",
+          "2"
+        ],
+        [
+          "Route B first leg",
+          "16"
+        ],
+        [
+          "Route B second leg",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-1-P10",
+    "concept": "QA06-02-1",
+    "type": "Decision trees and conditional routes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A meal is either vegetarian (16 starters, 3 mains) or non-vegetarian (17 starters, 4 mains). Each meal uses one starter and one main within its category. Count meals.",
+    "options": [
+      231,
+      116,
+      48,
+      68,
+      40
+    ],
+    "answer": 116,
+    "solution": "Add category products: 16×3+17×4=116.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "branches"
+        ],
+        [
+          "Veg starters",
+          "16"
+        ],
+        [
+          "Veg mains",
+          "3"
+        ],
+        [
+          "Non-veg starters",
+          "17"
+        ],
+        [
+          "Non-veg mains",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P1",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many 2-digit codes can be formed from digits 0, 1, 2, 3, 4, 5, 6, 7, 8, allowing repetition and leading zero?",
+    "options": [
+      72,
+      64,
+      40,
+      81,
+      90
+    ],
+    "answer": 81,
+    "solution": "Each of 2 positions has 9 choices: 9^2=81.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7, 8"
+        ],
+        [
+          "Positions",
+          "2"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P2",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Using only digits 0, 1, 2, 3, 4, count positive integers having exactly 3 digits if repeated digits are permitted.",
+    "options": [
+      125,
+      60,
+      48,
+      50,
+      100
+    ],
+    "answer": 100,
+    "solution": "First position has 4 nonzero choices; each remaining position has 5. Count=4×5^2=100.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P3",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many positive 3-digit integers can be formed from digits 0, 1, 2, 3, 4, 5, allowing repetition?",
+    "options": [
+      180,
+      216,
+      120,
+      100,
+      90
+    ],
+    "answer": 180,
+    "solution": "First position has 5 nonzero choices; each remaining position has 6. Count=5×6^2=180.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P4",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many 3-digit codes can be formed from digits 0, 1, 2, 3, 4, 5, 6, allowing repetition and leading zero?",
+    "options": [
+      210,
+      343,
+      294,
+      180,
+      171
+    ],
+    "answer": 343,
+    "solution": "Each of 3 positions has 7 choices: 7^3=343.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P5",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Using only digits 0, 1, 2, 3, 4, 5, 6, 7, count positive integers having exactly 3 digits if repeated digits are permitted.",
+    "options": [
+      512,
+      336,
+      448,
+      294,
+      224
+    ],
+    "answer": 448,
+    "solution": "First position has 7 nonzero choices; each remaining position has 8. Count=7×8^2=448.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P6",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many positive 3-digit integers can be formed from digits 0, 1, 2, 3, 4, 5, 6, 7, 8, allowing repetition?",
+    "options": [
+      729,
+      504,
+      448,
+      648,
+      324
+    ],
+    "answer": 648,
+    "solution": "First position has 8 nonzero choices; each remaining position has 9. Count=8×9^2=648.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7, 8"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P7",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many 4-digit codes can be formed from digits 0, 1, 2, 3, 4, allowing repetition and leading zero?",
+    "options": [
+      120,
+      500,
+      96,
+      312,
+      625
+    ],
+    "answer": 625,
+    "solution": "Each of 4 positions has 5 choices: 5^4=625.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P8",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Using only digits 0, 1, 2, 3, 4, 5, count positive integers having exactly 4 digits if repeated digits are permitted.",
+    "options": [
+      1080,
+      1296,
+      360,
+      300,
+      540
+    ],
+    "answer": 1080,
+    "solution": "First position has 5 nonzero choices; each remaining position has 6. Count=5×6^3=1080.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P9",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many positive 4-digit integers can be formed from digits 0, 1, 2, 3, 4, 5, 6, allowing repetition?",
+    "options": [
+      2401,
+      2058,
+      840,
+      720,
+      1029
+    ],
+    "answer": 2058,
+    "solution": "First position has 6 nonzero choices; each remaining position has 7. Count=6×7^3=2058.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-02-2-P10",
+    "concept": "QA06-02-2",
+    "type": "Digit formation with repetition and leading zero",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many 4-digit codes can be formed from digits 0, 1, 2, 3, 4, 5, 6, 7, allowing repetition and leading zero?",
+    "options": [
+      1680,
+      3584,
+      4096,
+      1470,
+      2048
+    ],
+    "answer": 4096,
+    "solution": "Each of 4 positions has 8 choices: 8^4=4096.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Allowed"
+        ],
+        [
+          "Leading zero",
+          "Allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P1",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 2-digit integers with distinct digits can be formed from 1, 2, 3, 4, 5, 6, 7, 8?",
+    "options": [
+      81,
+      72,
+      64,
+      28,
+      56
+    ],
+    "answer": 56,
+    "solution": "No zero is present. Multiply descending counts 8×7=56.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "1, 2, 3, 4, 5, 6, 7, 8"
+        ],
+        [
+          "Positions",
+          "2"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P2",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 3-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4?",
+    "options": [
+      48,
+      125,
+      60,
+      100,
+      24
+    ],
+    "answer": 48,
+    "solution": "First digit has 4 choices, then 4×3 for the remaining positions. Total=48.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P3",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 3-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4, 5?",
+    "options": [
+      216,
+      100,
+      120,
+      180,
+      50
+    ],
+    "answer": 100,
+    "solution": "First digit has 5 choices, then 5×4 for the remaining positions. Total=100.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P4",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 3-digit integers with distinct digits can be formed from 1, 2, 3, 4, 5, 6?",
+    "options": [
+      343,
+      210,
+      120,
+      294,
+      180
+    ],
+    "answer": 120,
+    "solution": "No zero is present. Multiply descending counts 6×5×4=120.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "1, 2, 3, 4, 5, 6"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P5",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 3-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4, 5, 6, 7?",
+    "options": [
+      512,
+      336,
+      448,
+      294,
+      147
+    ],
+    "answer": 294,
+    "solution": "First digit has 7 choices, then 7×6 for the remaining positions. Total=294.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P6",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 3-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4, 5, 6, 7, 8?",
+    "options": [
+      729,
+      504,
+      648,
+      224,
+      448
+    ],
+    "answer": 448,
+    "solution": "First digit has 8 choices, then 8×7 for the remaining positions. Total=448.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7, 8"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P7",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 4-digit integers with distinct digits can be formed from 1, 2, 3, 4?",
+    "options": [
+      24,
+      625,
+      120,
+      500,
+      96
+    ],
+    "answer": 24,
+    "solution": "No zero is present. Multiply descending counts 4×3×2×1=24.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "1, 2, 3, 4"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P8",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 4-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4, 5?",
+    "options": [
+      1296,
+      300,
+      360,
+      1080,
+      150
+    ],
+    "answer": 300,
+    "solution": "First digit has 5 choices, then 5×4×3 for the remaining positions. Total=300.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P9",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 4-digit integers with distinct digits can be formed from 0, 1, 2, 3, 4, 5, 6?",
+    "options": [
+      2401,
+      840,
+      720,
+      2058,
+      360
+    ],
+    "answer": 720,
+    "solution": "First digit has 6 choices, then 6×5×4 for the remaining positions. Total=720.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-1-P10",
+    "concept": "QA06-03-1",
+    "type": "Digit formation without repetition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive 4-digit integers with distinct digits can be formed from 1, 2, 3, 4, 5, 6, 7?",
+    "options": [
+      4096,
+      1680,
+      3584,
+      840,
+      1470
+    ],
+    "answer": 840,
+    "solution": "No zero is present. Multiply descending counts 7×6×5×4=840.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "1, 2, 3, 4, 5, 6, 7"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P1",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 2-digit integers that are odd can be made from digits 0, 1, 2, 3, 4, 5, 6, 7, 8, with no repetition?",
+    "options": [
+      28,
+      81,
+      72,
+      64,
+      14
+    ],
+    "answer": 28,
+    "solution": "Allowed last digits: 1, 3, 5, 7. Ending in 0 contributes 0; nonzero endings contribute 4×7×1=28. Total=28.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7, 8"
+        ],
+        [
+          "Positions",
+          "2"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "odd"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P2",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 3-digit integers divisible by 5 can be made from digits 0, 1, 2, 3, 4, with no repetition?",
+    "options": [
+      125,
+      12,
+      60,
+      100,
+      48
+    ],
+    "answer": 12,
+    "solution": "Allowed last digits: 0. Ending in 0 contributes 12; nonzero endings contribute 0×3×3=0. Total=12.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "divisible by 5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P3",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 3-digit integers that are even can be made from digits 0, 1, 2, 3, 4, 5, with no repetition?",
+    "options": [
+      216,
+      120,
+      52,
+      180,
+      100
+    ],
+    "answer": 52,
+    "solution": "Allowed last digits: 0, 2, 4. Ending in 0 contributes 20; nonzero endings contribute 2×4×4=32. Total=52.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "even"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P4",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 3-digit integers that are odd can be made from digits 0, 1, 2, 3, 4, 5, 6, with no repetition?",
+    "options": [
+      343,
+      210,
+      294,
+      75,
+      180
+    ],
+    "answer": 75,
+    "solution": "Allowed last digits: 1, 3, 5. Ending in 0 contributes 0; nonzero endings contribute 3×5×5=75. Total=75.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "odd"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P5",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 3-digit integers divisible by 5 can be made from digits 0, 1, 2, 3, 4, 5, 6, 7, with no repetition?",
+    "options": [
+      512,
+      336,
+      448,
+      294,
+      78
+    ],
+    "answer": 78,
+    "solution": "Allowed last digits: 0, 5. Ending in 0 contributes 42; nonzero endings contribute 1×6×6=36. Total=78.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "divisible by 5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P6",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 3-digit integers that are even can be made from digits 0, 1, 2, 3, 4, 5, 6, 7, 8, with no repetition?",
+    "options": [
+      252,
+      729,
+      504,
+      648,
+      448
+    ],
+    "answer": 252,
+    "solution": "Allowed last digits: 0, 2, 4, 6, 8. Ending in 0 contributes 56; nonzero endings contribute 4×7×7=196. Total=252.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7, 8"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "even"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P7",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 4-digit integers that are odd can be made from digits 0, 1, 2, 3, 4, with no repetition?",
+    "options": [
+      625,
+      36,
+      120,
+      500,
+      96
+    ],
+    "answer": 36,
+    "solution": "Allowed last digits: 1, 3. Ending in 0 contributes 0; nonzero endings contribute 2×3×6=36. Total=36.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "odd"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P8",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 4-digit integers divisible by 5 can be made from digits 0, 1, 2, 3, 4, 5, with no repetition?",
+    "options": [
+      1296,
+      360,
+      108,
+      1080,
+      300
+    ],
+    "answer": 108,
+    "solution": "Allowed last digits: 0, 5. Ending in 0 contributes 60; nonzero endings contribute 1×4×12=48. Total=108.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "divisible by 5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P9",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 4-digit integers that are even can be made from digits 0, 1, 2, 3, 4, 5, 6, with no repetition?",
+    "options": [
+      2401,
+      840,
+      2058,
+      420,
+      720
+    ],
+    "answer": 420,
+    "solution": "Allowed last digits: 0, 2, 4, 6. Ending in 0 contributes 120; nonzero endings contribute 3×5×20=300. Total=420.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "even"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-03-2-P10",
+    "concept": "QA06-03-2",
+    "type": "Parity and divisibility constraints",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive 4-digit integers that are odd can be made from digits 0, 1, 2, 3, 4, 5, 6, 7, with no repetition?",
+    "options": [
+      4096,
+      1680,
+      3584,
+      1470,
+      720
+    ],
+    "answer": 720,
+    "solution": "Allowed last digits: 1, 3, 5, 7. Ending in 0 contributes 0; nonzero endings contribute 4×6×30=720. Total=720.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "digits"
+        ],
+        [
+          "Available digits",
+          "0, 1, 2, 3, 4, 5, 6, 7"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Repetition",
+          "Not allowed"
+        ],
+        [
+          "Leading zero",
+          "Not allowed"
+        ],
+        [
+          "Units digit rule",
+          "odd"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P1",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 2-character code uses 7 distinct symbols including X. Repetition is allowed. How many codes contain no X?",
+    "options": [
+      49,
+      36,
+      12,
+      14,
+      37
+    ],
+    "answer": 36,
+    "solution": "Each position has 6 choices, so 6^2=36.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "2"
+        ],
+        [
+          "Available choices",
+          "7"
+        ],
+        [
+          "Distinguished symbol",
+          "X"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P2",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 3-question quiz allows 3 answer choices per question, one labelled A. How many complete answer patterns use A at least once?",
+    "options": [
+      27,
+      8,
+      19,
+      12,
+      9
+    ],
+    "answer": 19,
+    "solution": "All patterns=27; patterns never using A=8; valid=19.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Available choices",
+          "3"
+        ],
+        [
+          "Distinguished symbol",
+          "A"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P3",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 3-character code uses 4 distinct symbols, one of which is X. Repetition is allowed. How many codes contain X at least once?",
+    "options": [
+      64,
+      27,
+      12,
+      37,
+      38
+    ],
+    "answer": 37,
+    "solution": "Total=64, no X=27. Subtract: 37.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Available choices",
+          "4"
+        ],
+        [
+          "Distinguished symbol",
+          "X"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P4",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 3-character code uses 5 distinct symbols including X. Repetition is allowed. How many codes contain no X?",
+    "options": [
+      125,
+      48,
+      15,
+      65,
+      64
+    ],
+    "answer": 64,
+    "solution": "Each position has 4 choices, so 4^3=64.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Available choices",
+          "5"
+        ],
+        [
+          "Distinguished symbol",
+          "X"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P5",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 3-question quiz allows 6 answer choices per question, one labelled A. How many complete answer patterns use A at least once?",
+    "options": [
+      91,
+      216,
+      125,
+      75,
+      18
+    ],
+    "answer": 91,
+    "solution": "All patterns=216; patterns never using A=125; valid=91.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Available choices",
+          "6"
+        ],
+        [
+          "Distinguished symbol",
+          "A"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P6",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 3-character code uses 7 distinct symbols, one of which is X. Repetition is allowed. How many codes contain X at least once?",
+    "options": [
+      343,
+      127,
+      216,
+      108,
+      21
+    ],
+    "answer": 127,
+    "solution": "Total=343, no X=216. Subtract: 127.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "3"
+        ],
+        [
+          "Available choices",
+          "7"
+        ],
+        [
+          "Distinguished symbol",
+          "X"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P7",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 4-character code uses 3 distinct symbols including X. Repetition is allowed. How many codes contain no X?",
+    "options": [
+      81,
+      32,
+      16,
+      12,
+      17
+    ],
+    "answer": 16,
+    "solution": "Each position has 2 choices, so 2^4=16.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Available choices",
+          "3"
+        ],
+        [
+          "Distinguished symbol",
+          "X"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P8",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 4-question quiz allows 4 answer choices per question, one labelled A. How many complete answer patterns use A at least once?",
+    "options": [
+      256,
+      81,
+      108,
+      175,
+      16
+    ],
+    "answer": 175,
+    "solution": "All patterns=256; patterns never using A=81; valid=175.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Available choices",
+          "4"
+        ],
+        [
+          "Distinguished symbol",
+          "A"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P9",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 4-character code uses 5 distinct symbols, one of which is X. Repetition is allowed. How many codes contain X at least once?",
+    "options": [
+      625,
+      256,
+      20,
+      370,
+      369
+    ],
+    "answer": 369,
+    "solution": "Total=625, no X=256. Subtract: 369.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Available choices",
+          "5"
+        ],
+        [
+          "Distinguished symbol",
+          "X"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-1-P10",
+    "concept": "QA06-04-1",
+    "type": "Complementary counting",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A 4-character code uses 6 distinct symbols including X. Repetition is allowed. How many codes contain no X?",
+    "options": [
+      625,
+      1296,
+      500,
+      24,
+      626
+    ],
+    "answer": 625,
+    "solution": "Each position has 5 choices, so 5^4=625.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "complement"
+        ],
+        [
+          "Positions",
+          "4"
+        ],
+        [
+          "Available choices",
+          "6"
+        ],
+        [
+          "Distinguished symbol",
+          "X"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P1",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 54, how many are divisible by neither 3 nor 4?",
+    "options": [
+      31,
+      23,
+      27,
+      4,
+      18
+    ],
+    "answer": 27,
+    "solution": "Union=18+13−4; complement=54−27=27.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–54"
+        ],
+        [
+          "Condition A",
+          "Multiple of 3"
+        ],
+        [
+          "Condition B",
+          "Multiple of 4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P2",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 60, how many are divisible by exactly one of 4 and 5?",
+    "options": [
+      27,
+      24,
+      36,
+      21,
+      3
+    ],
+    "answer": 21,
+    "solution": "Subtract common multiples twice: 15+12−2×3=21.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–60"
+        ],
+        [
+          "Condition A",
+          "Multiple of 4"
+        ],
+        [
+          "Condition B",
+          "Multiple of 5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P3",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 66, how many are divisible by 2 or 6 (or both)?",
+    "options": [
+      44,
+      22,
+      11,
+      34,
+      33
+    ],
+    "answer": 33,
+    "solution": "Multiples: 33 and 11. Common multiples of 6: 11. Union=33+11−11=33.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–66"
+        ],
+        [
+          "Condition A",
+          "Multiple of 2"
+        ],
+        [
+          "Condition B",
+          "Multiple of 6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P4",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 72, how many are divisible by neither 3 nor 4?",
+    "options": [
+      36,
+      42,
+      30,
+      6,
+      24
+    ],
+    "answer": 36,
+    "solution": "Union=24+18−6; complement=72−36=36.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–72"
+        ],
+        [
+          "Condition A",
+          "Multiple of 3"
+        ],
+        [
+          "Condition B",
+          "Multiple of 4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P5",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 78, how many are divisible by exactly one of 4 and 5?",
+    "options": [
+      34,
+      28,
+      31,
+      47,
+      3
+    ],
+    "answer": 28,
+    "solution": "Subtract common multiples twice: 19+15−2×3=28.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–78"
+        ],
+        [
+          "Condition A",
+          "Multiple of 4"
+        ],
+        [
+          "Condition B",
+          "Multiple of 5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P6",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 84, how many are divisible by 2 or 5 (or both)?",
+    "options": [
+      58,
+      42,
+      50,
+      34,
+      8
+    ],
+    "answer": 50,
+    "solution": "Multiples: 42 and 16. Common multiples of 10: 8. Union=42+16−8=50.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–84"
+        ],
+        [
+          "Condition A",
+          "Multiple of 2"
+        ],
+        [
+          "Condition B",
+          "Multiple of 5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P7",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 90, how many are divisible by neither 3 nor 6?",
+    "options": [
+      45,
+      30,
+      15,
+      60,
+      61
+    ],
+    "answer": 60,
+    "solution": "Union=30+15−15; complement=90−30=60.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–90"
+        ],
+        [
+          "Condition A",
+          "Multiple of 3"
+        ],
+        [
+          "Condition B",
+          "Multiple of 6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P8",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 96, how many are divisible by exactly one of 4 and 3?",
+    "options": [
+      56,
+      48,
+      8,
+      24,
+      40
+    ],
+    "answer": 40,
+    "solution": "Subtract common multiples twice: 24+32−2×8=40.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–96"
+        ],
+        [
+          "Condition A",
+          "Multiple of 4"
+        ],
+        [
+          "Condition B",
+          "Multiple of 3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P9",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 102, how many are divisible by 2 or 4 (or both)?",
+    "options": [
+      51,
+      76,
+      26,
+      25,
+      52
+    ],
+    "answer": 51,
+    "solution": "Multiples: 51 and 25. Common multiples of 4: 25. Union=51+25−25=51.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–102"
+        ],
+        [
+          "Condition A",
+          "Multiple of 2"
+        ],
+        [
+          "Condition B",
+          "Multiple of 4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-04-2-P10",
+    "concept": "QA06-04-2",
+    "type": "Overlapping cases and inclusion-exclusion",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Among integers 1 through 108, how many are divisible by neither 3 nor 5?",
+    "options": [
+      57,
+      58,
+      50,
+      43,
+      7
+    ],
+    "answer": 58,
+    "solution": "Union=36+21−7; complement=108−50=58.",
+    "diagram": {
+      "kind": "modern-counting",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "Range",
+          "1–108"
+        ],
+        [
+          "Condition A",
+          "Multiple of 3"
+        ],
+        [
+          "Condition B",
+          "Multiple of 5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]
