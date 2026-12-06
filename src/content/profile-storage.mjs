@@ -3,7 +3,7 @@ import {validCohortRecords} from './calibration-evidence.mjs';
 import {validAnnotationBook} from './reading-annotations.mjs';
 // Validate known persisted containers before loading or overwriting a profile.
 const arrays=['archivedSessions','cetHistory','completed','attempts','tasks','revisions'];
-const maps=['dailyRevision','dailyRecall','drillProgress','reviewFlags','educatorReviews','bookPractice','recall','notes','study','examAttempts'];
+const maps=['dailyRevision','dailyRecall','drillProgress','reviewFlags','educatorReviews','bookPractice','recall','notes','study','examAttempts','studyOverrides'];
 const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
 export function decodeProfile(raw){
  if(raw===null)return {};
