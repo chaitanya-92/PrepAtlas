@@ -1,0 +1,1197 @@
+[
+  {
+    "id": "QA04-31",
+    "title": "Coordinate basics and section formula",
+    "concepts": [
+      {
+        "id": "QA04-31-1",
+        "title": "Coordinate plane and distance formula",
+        "clue": "Two points are specified by ordered coordinates (x,y).",
+        "explanation": "The x-coordinate is horizontal; the y-coordinate is vertical. Quadrants I–IV have signs (+,+), (−,+), (−,−), (+,−). Distance AB=√[(x₂−x₁)²+(y₂−y₁)²].",
+        "method": "Subtract corresponding coordinates, square, add and take the positive root.",
+        "shortcut": "Recognise 3–4–5 and 5–12–13 coordinate differences.",
+        "trap": "Do not add coordinates instead of subtracting them.",
+        "seconds": 35,
+        "example": "Find distance AB for A(-2, -4) and B(4, 4).",
+        "answer": "10",
+        "solution": "Differences 6, 8. Distance=√(6²+8²)=10.",
+        "variant": {
+          "question": "A(-3, -3) and B(6, -3) lie on a horizontal line. Find AB.",
+          "answer": "9",
+          "solution": "Same y-coordinate: |6−(-3)|=9."
+        },
+        "advanced": {
+          "question": "A(-4, -2) and B(-4, 14) lie on a vertical line. Find AB.",
+          "answer": "16",
+          "solution": "Same x-coordinate: |14−(-2)|=16."
+        },
+        "check": {
+          "question": "Find distance AB for A(-5, -1) and B(10, 19).",
+          "answer": "25",
+          "feedback": "Differences 15, 20. Distance=√(15²+20²)=25."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-2",
+                "-4"
+              ],
+              [
+                "point",
+                "B",
+                "4",
+                "4"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-3",
+                "-3"
+              ],
+              [
+                "point",
+                "B",
+                "6",
+                "-3"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-4",
+                "-2"
+              ],
+              [
+                "point",
+                "B",
+                "-4",
+                "14"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-5",
+                "-1"
+              ],
+              [
+                "point",
+                "B",
+                "10",
+                "19"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-31-2",
+        "title": "Midpoint and internal section formula",
+        "clue": "A point divides a segment into a specified ratio.",
+        "explanation": "Midpoint=((x₁+x₂)/2,(y₁+y₂)/2). If AP:PB=m:n, P=((nx₁+mx₂)/(m+n),(ny₁+my₂)/(m+n)).",
+        "method": "Weight each endpoint by the opposite ratio term, separately for x and y.",
+        "shortcut": "For AP:PB=1:2, move one-third of the way from A to B.",
+        "trap": "Do not reverse the weights or confuse internal with external division.",
+        "seconds": 40,
+        "example": "Find the x-coordinate of the midpoint of A(-2, 2) and B(10, 8).",
+        "answer": "4",
+        "solution": "x=(-2+10)/2=4.",
+        "variant": {
+          "question": "P divides A(-3, 3) and B(15, 12) internally in ratio AP:PB=1:2. Find its y-coordinate.",
+          "answer": "6",
+          "solution": "Move one-third from A: 3+9/3=6."
+        },
+        "advanced": {
+          "question": "P divides A(-4, 4) and B(20, 16) internally in ratio AP:PB=2:1. Find its x-coordinate.",
+          "answer": "12",
+          "solution": "Move two-thirds from A: -4+2×24/3=12."
+        },
+        "check": {
+          "question": "Find the x-coordinate of the midpoint of A(-5, 5) and B(25, 20).",
+          "answer": "10",
+          "feedback": "x=(-5+25)/2=10."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-2",
+                "2"
+              ],
+              [
+                "point",
+                "B",
+                "10",
+                "8"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-3",
+                "3"
+              ],
+              [
+                "point",
+                "B",
+                "15",
+                "12"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-4",
+                "4"
+              ],
+              [
+                "point",
+                "B",
+                "20",
+                "16"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-5",
+                "5"
+              ],
+              [
+                "point",
+                "B",
+                "25",
+                "20"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-32",
+    "title": "Slope and line relationships",
+    "concepts": [
+      {
+        "id": "QA04-32-1",
+        "title": "Slope and inclination of a straight line",
+        "clue": "Two distinct points specify a straight line.",
+        "explanation": "Slope m=(y₂−y₁)/(x₂−x₁). Horizontal slope is zero; vertical slope is undefined. For inclination θ, m=tan θ where defined.",
+        "method": "Find rise over run using consistent point order.",
+        "shortcut": "A negative slope means the line falls as x increases.",
+        "trap": "A vertical line does not have zero slope.",
+        "seconds": 35,
+        "example": "Find the slope of the line through A(-2, 0) and B(1, 6).",
+        "answer": "2",
+        "solution": "Rise/run=6/3=2.",
+        "variant": {
+          "question": "Find the slope through A(-3, 1) and B(1, 1).",
+          "answer": "0",
+          "solution": "Rise=0, run=4; slope=0."
+        },
+        "advanced": {
+          "question": "Find the slope through A(-4, 2) and B(-4, 7).",
+          "answer": "Undefined",
+          "solution": "Run=0, so the vertical line's slope is undefined."
+        },
+        "check": {
+          "question": "Find the slope of the line through A(-5, 3) and B(1, -27).",
+          "answer": "-5",
+          "feedback": "Rise/run=-30/6=-5."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-2",
+                "0"
+              ],
+              [
+                "point",
+                "B",
+                "1",
+                "6"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-3",
+                "1"
+              ],
+              [
+                "point",
+                "B",
+                "1",
+                "1"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-4",
+                "2"
+              ],
+              [
+                "point",
+                "B",
+                "-4",
+                "7"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-5",
+                "3"
+              ],
+              [
+                "point",
+                "B",
+                "1",
+                "-27"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-32-2",
+        "title": "Parallel and perpendicular lines",
+        "clue": "Slopes of nonvertical straight lines are known.",
+        "explanation": "Parallel distinct nonvertical lines have equal slopes; perpendicular nonvertical, nonhorizontal lines have slopes with product −1. Horizontal and vertical lines are perpendicular.",
+        "method": "Copy the slope for parallel lines; take negative reciprocal for perpendicular lines.",
+        "shortcut": "Check sign and reciprocal separately.",
+        "trap": "Do not apply −1/m to a horizontal line; its perpendicular is vertical.",
+        "seconds": 40,
+        "example": "A line has slope 2. Find the slope of a distinct parallel line.",
+        "answer": "2",
+        "solution": "Parallel lines have equal slopes: 2.",
+        "variant": {
+          "question": "A line has slope -3. Find the slope of a perpendicular line, rounded to two decimals.",
+          "answer": "0.33",
+          "solution": "Negative reciprocal=−1/(-3)≈0.33."
+        },
+        "advanced": {
+          "question": "A line perpendicular to a line of slope -1/4 has what slope?",
+          "answer": "4",
+          "solution": "The product must be −1. Required slope=4."
+        },
+        "check": {
+          "question": "A line has slope -5. Find the slope of a distinct parallel line.",
+          "answer": "-5",
+          "feedback": "Parallel lines have equal slopes: -5."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Known slope",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Known slope",
+                "-3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Known slope",
+                "−1/(4)"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Known slope",
+                "-5"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-33",
+    "title": "Equations and coordinate areas",
+    "concepts": [
+      {
+        "id": "QA04-33-1",
+        "title": "Line equations and intercepts",
+        "clue": "A line is defined by slope and point or by its equation.",
+        "explanation": "Slope-intercept form y=mx+c; point-slope form y−y₁=m(x−x₁). For ax+by+c=0, slope=−a/b if b≠0. Set y=0 for x-intercept and x=0 for y-intercept.",
+        "method": "Substitute the known point to find c, or set the other coordinate to zero.",
+        "shortcut": "For ax+by=c, intercepts are c/a and c/b when defined.",
+        "trap": "The y-intercept is the constant only in slope-intercept form.",
+        "seconds": 45,
+        "example": "Find the y-intercept (y-coordinate) of y=2x+8.",
+        "answer": "8",
+        "solution": "Set x=0: y=8.",
+        "variant": {
+          "question": "Find the x-intercept (x-coordinate) of y=-3x−18.",
+          "answer": "-6",
+          "solution": "Set y=0; x=−(-18)/-3=-6."
+        },
+        "advanced": {
+          "question": "A line has slope 4 and y-intercept 32. Find y when x=4.",
+          "answer": "48",
+          "solution": "y=4×4+(32)=48."
+        },
+        "check": {
+          "question": "Find the y-intercept (y-coordinate) of y=-5x−50.",
+          "answer": "-50",
+          "feedback": "Set x=0: y=-50."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Line",
+                "y = 2x + 8"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Line",
+                "y = -3x − 18"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Line",
+                "y = 4x + 32"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Line",
+                "y = -5x − 50"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-33-2",
+        "title": "Coordinate area and collinearity",
+        "clue": "Three vertices are specified in a Cartesian plane.",
+        "explanation": "Triangle area=|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|/2. Three distinct points are collinear exactly when this determinant vanishes.",
+        "method": "Use base-height if a side is horizontal or vertical; otherwise use determinant.",
+        "shortcut": "Translate one vertex to origin to simplify the cross product.",
+        "trap": "Take absolute value; area is nonnegative.",
+        "seconds": 45,
+        "example": "Find the area of triangle with vertices A(-2, 0), B(6, 0), C(0, 6).",
+        "answer": "24",
+        "solution": "Horizontal base=8, perpendicular height=6. Area=8×6/2=24.",
+        "variant": {
+          "question": "Find area of triangle with A(-3, -1), B(-3, 11), C(-12, 2).",
+          "answer": "54",
+          "solution": "Vertical base=12, perpendicular height=9; area=54."
+        },
+        "advanced": {
+          "question": "A(-4, -2), B(12, 10) and C(28, t) are collinear. Find t.",
+          "answer": "22",
+          "solution": "Equal successive x-differences 16 require equal rises 12. t=10+12=22."
+        },
+        "check": {
+          "question": "Find the area of triangle with vertices A(-5, -3), B(15, -3), C(0, 12).",
+          "answer": "150",
+          "feedback": "Horizontal base=20, perpendicular height=15. Area=20×15/2=150."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-2",
+                "0"
+              ],
+              [
+                "point",
+                "B",
+                "6",
+                "0"
+              ],
+              [
+                "point",
+                "C",
+                "0",
+                "6"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ],
+              [
+                "segment",
+                "B",
+                "C"
+              ],
+              [
+                "segment",
+                "C",
+                "A"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-3",
+                "-1"
+              ],
+              [
+                "point",
+                "B",
+                "-3",
+                "11"
+              ],
+              [
+                "point",
+                "C",
+                "-12",
+                "2"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ],
+              [
+                "segment",
+                "B",
+                "C"
+              ],
+              [
+                "segment",
+                "C",
+                "A"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-4",
+                "-2"
+              ],
+              [
+                "point",
+                "B",
+                "12",
+                "10"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ],
+              [
+                "given",
+                "C",
+                "(28, t)"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "plane"
+              ],
+              [
+                "point",
+                "A",
+                "-5",
+                "-3"
+              ],
+              [
+                "point",
+                "B",
+                "15",
+                "-3"
+              ],
+              [
+                "point",
+                "C",
+                "0",
+                "12"
+              ],
+              [
+                "segment",
+                "A",
+                "B"
+              ],
+              [
+                "segment",
+                "B",
+                "C"
+              ],
+              [
+                "segment",
+                "C",
+                "A"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-34",
+    "title": "Trigonometric ratios and standard angles",
+    "concepts": [
+      {
+        "id": "QA04-34-1",
+        "title": "Right-triangle trigonometric ratios",
+        "clue": "An acute reference angle θ in a right triangle.",
+        "explanation": "sin θ=opposite/hypotenuse; cos θ=adjacent/hypotenuse; tan θ=opposite/adjacent. cosec, sec and cot are the respective reciprocals.",
+        "method": "Mark the reference angle and identify the three sides relative to it.",
+        "shortcut": "SOH–CAH–TOA; find missing side using Pythagoras.",
+        "trap": "Adjacent and opposite swap if the reference angle changes.",
+        "seconds": 40,
+        "example": "In right triangle ABC (right at B), BC=6, AB=8. Find AC.",
+        "answer": "10",
+        "solution": "AC=√(6²+8²)=10; sin A=BC/AC and cos A=AB/AC.",
+        "variant": {
+          "question": "In triangle ABC right at B, sin A=3/5 and AC=15. Find BC.",
+          "answer": "9",
+          "solution": "BC=AC×sin A=15×3/5=9."
+        },
+        "advanced": {
+          "question": "In triangle ABC right at B, tan A=3/4 and BC=12. Find AB.",
+          "answer": "16",
+          "solution": "tan A=BC/AB; AB=12×4/3=16."
+        },
+        "check": {
+          "question": "In right triangle ABC (right at B), BC=15, AB=20. Find AC.",
+          "answer": "25",
+          "feedback": "AC=√(15²+20²)=25; sin A=BC/AC and cos A=AB/AC."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "triangle"
+              ],
+              [
+                "given",
+                "Reference angle",
+                "A"
+              ],
+              [
+                "given",
+                "Opposite BC",
+                "6"
+              ],
+              [
+                "given",
+                "Adjacent AB",
+                "8"
+              ],
+              [
+                "given",
+                "Hypotenuse AC",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "triangle"
+              ],
+              [
+                "given",
+                "Reference angle",
+                "A"
+              ],
+              [
+                "given",
+                "Opposite BC",
+                "?"
+              ],
+              [
+                "given",
+                "Adjacent AB",
+                "12"
+              ],
+              [
+                "given",
+                "Hypotenuse AC",
+                "15"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "triangle"
+              ],
+              [
+                "given",
+                "Reference angle",
+                "A"
+              ],
+              [
+                "given",
+                "Opposite BC",
+                "12"
+              ],
+              [
+                "given",
+                "Adjacent AB",
+                "?"
+              ],
+              [
+                "given",
+                "Hypotenuse AC",
+                "20"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "triangle"
+              ],
+              [
+                "given",
+                "Reference angle",
+                "A"
+              ],
+              [
+                "given",
+                "Opposite BC",
+                "15"
+              ],
+              [
+                "given",
+                "Adjacent AB",
+                "20"
+              ],
+              [
+                "given",
+                "Hypotenuse AC",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-34-2",
+        "title": "Standard angles and complementary ratios",
+        "clue": "Use exact values for 0°,30°,45°,60°,90° where defined.",
+        "explanation": "sin θ: 0,1/2,√2/2,√3/2,1. cos θ is the reverse sequence. tan θ: 0,1/√3,1,√3,undefined. sin θ=cos(90°−θ); tan θ=cot(90°−θ) where defined.",
+        "method": "Recall exact ratio; simplify radicals or use complementary-angle relation.",
+        "shortcut": "For sine remember √0/2,√1/2,√2/2,√3/2,√4/2.",
+        "trap": "tan 90° is undefined, not infinity as a numerical value.",
+        "seconds": 35,
+        "example": "Find the exact value of sin 30°.",
+        "answer": "1/2",
+        "solution": "sin 30°=1/2, using the standard-angle table.",
+        "variant": {
+          "question": "Find the exact value of cos 60°.",
+          "answer": "1/2",
+          "solution": "cos 60°=1/2, using the standard-angle table."
+        },
+        "advanced": {
+          "question": "Find the exact value of tan 45°.",
+          "answer": "1",
+          "solution": "tan 45°=1, using the standard-angle table."
+        },
+        "check": {
+          "question": "Find the exact value of cos 0°.",
+          "answer": "1",
+          "feedback": "cos 0°=1, using the standard-angle table."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Expression",
+                "sin 30°"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Expression",
+                "cos 60°"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Expression",
+                "tan 45°"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "Expression",
+                "cos 0°"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-35",
+    "title": "Identities and heights and distances",
+    "concepts": [
+      {
+        "id": "QA04-35-1",
+        "title": "Trigonometric identities and missing ratios",
+        "clue": "One acute-angle trigonometric ratio is supplied.",
+        "explanation": "sin²θ+cos²θ=1; 1+tan²θ=sec²θ; 1+cot²θ=cosec²θ. tan θ=sin θ/cos θ. Acute-angle ratios are positive.",
+        "method": "Use the identity with the known ratio; take the positive root for an acute angle.",
+        "shortcut": "Convert rational ratios to a right triangle with convenient integer sides.",
+        "trap": "Do not confuse sin²θ with sin(θ²).",
+        "seconds": 45,
+        "example": "For acute θ, sin θ=3/5. Find cos θ to two decimals.",
+        "answer": "0.8",
+        "solution": "cos θ=√(1−(3/5)²)=4/5≈0.8.",
+        "variant": {
+          "question": "For acute θ, sin θ=5/13. Find cos θ to two decimals.",
+          "answer": "0.92",
+          "solution": "cos θ=√(1−(5/13)²)=12/13≈0.92."
+        },
+        "advanced": {
+          "question": "For acute θ, sin θ=8/17. Find cos θ to two decimals.",
+          "answer": "0.88",
+          "solution": "cos θ=√(1−(8/17)²)=15/17≈0.88."
+        },
+        "check": {
+          "question": "For acute θ, sin θ=7/25. Find cos θ to two decimals.",
+          "answer": "0.96",
+          "feedback": "cos θ=√(1−(7/25)²)=24/25≈0.96."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "sin θ",
+                "3/5"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "sin θ",
+                "5/13"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "sin θ",
+                "8/17"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "given",
+                "sin θ",
+                "7/25"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-35-2",
+        "title": "Heights, distances and elevation/depression",
+        "clue": "A vertical object and horizontal ground form a right triangle with a line of sight.",
+        "explanation": "tan θ=vertical difference/horizontal distance. Elevation is above the horizontal; depression is below it. Observer eye height must be added or subtracted as stated.",
+        "method": "Draw the horizontal and vertical distances, solve the relative height, then adjust for eye level.",
+        "shortcut": "At 45°, vertical difference equals horizontal distance; at 30° use 1/√3.",
+        "trap": "Do not use the slant line of sight as the horizontal distance.",
+        "seconds": 55,
+        "example": "From a point on level ground 10 m from a vertical tower, its angle of elevation is 45°. Find tower height in metres.",
+        "answer": "10",
+        "solution": "Height=10 tan 45°=10 m.",
+        "variant": {
+          "question": "An observer's eyes are 3 m above level ground, 15 m horizontally from a vertical tower. The elevation of its top is 45°. Find tower height in metres.",
+          "answer": "18",
+          "solution": "Vertical difference=15 tan 45°=15; add eye height 3: 18 m."
+        },
+        "advanced": {
+          "question": "From the top of a vertical tower 24 m high, the angle of depression to a target 4 m above level ground is 45°. Find their horizontal separation in metres.",
+          "answer": "20",
+          "solution": "Vertical difference=24−4=20; horizontal distance=20/tan 45°=20 m."
+        },
+        "check": {
+          "question": "From a point on level ground 25 m from a vertical tower, its angle of elevation is 45°. Find tower height in metres.",
+          "answer": "25",
+          "feedback": "Height=25 tan 45°=25 m."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "height"
+              ],
+              [
+                "given",
+                "Horizontal distance",
+                "10"
+              ],
+              [
+                "given",
+                "Elevation",
+                "45°"
+              ],
+              [
+                "given",
+                "Eye height",
+                "0"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "height"
+              ],
+              [
+                "given",
+                "Horizontal distance",
+                "15"
+              ],
+              [
+                "given",
+                "Elevation",
+                "45°"
+              ],
+              [
+                "given",
+                "Eye height",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "height"
+              ],
+              [
+                "given",
+                "Tower height",
+                "24"
+              ],
+              [
+                "given",
+                "Target height",
+                "4"
+              ],
+              [
+                "given",
+                "Depression",
+                "45°"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-coordinate-trig",
+            "cells": [
+              [
+                "height"
+              ],
+              [
+                "given",
+                "Horizontal distance",
+                "25"
+              ],
+              [
+                "given",
+                "Elevation",
+                "45°"
+              ],
+              [
+                "given",
+                "Eye height",
+                "0"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
