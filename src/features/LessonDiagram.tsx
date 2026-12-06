@@ -1,3 +1,4 @@
+import {LogicTable} from './LogicTable';
 import {SeatingBoard} from './SeatingBoard';
 import {AbstractGeometry} from './AbstractGeometry';
 import {AbstractPanels} from './AbstractPanels';
@@ -11,6 +12,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='logic-table')return <LogicTable key={JSON.stringify(d.cells)} cells={d.cells}/>;
  if(d.layout==='seating-layout')return <SeatingBoard layout={d.cells[0]?.[0]||'rows'}/>;
  if(d.layout==='abstract-geometry')return <AbstractGeometry cells={d.cells}/>;
  if(d.layout==='abstract-panels')return <AbstractPanels cells={d.cells}/>;

@@ -38,3 +38,6 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 
 ## Advanced LR seating batch
 7 concepts, 56 timed shared-stimulus sets, 280 five-option MCQs and 28 separate lesson exercises. Double rows, mixed-facing circle, concentric circles, rectangle/square perimeter, colour attributes, and conditional constraints. Independent occupant-order enumeration verifies every set has a single solution, conditional sets require the conditional clues, and all keys agree. New scratch/solved diagram renderer. Original generated practice; educator review, difficulty and browser layout validation pending.
+
+## Advanced linked-category logical puzzles
+8 concepts, 64 shared-stimulus timed sets, 320 MCQs, 32 separate lesson exercises. Six positions, six people, two linked all-different attribute categories; floor/flat, stack, day, month/year, profession/city, comparative rank, conditional distribution and linked attributes. Sequentially solvable category anchors connect prior categories; independent exhaustive checks verify unique category mappings and answer keys, including essential XOR conditions. Interactive scratch and solved tables. Legacy LR quality test updated to include generated modules rather than attempting to read undefined JSON. Original generated content; empirical difficulty and educator/browser review remain pending.
