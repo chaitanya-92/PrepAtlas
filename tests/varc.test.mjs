@@ -488,3 +488,12 @@ test('Sentence Correction AIR 1 batch 1: error spotting, no-error, multiple-erro
  assert.ok(slots.every(n=>n===9||n===10));assert.deepEqual(counts,{'VARC-SC-1-1':10,'VARC-SC-1-2':6,'VARC-SC-1-3':8,'VARC-SC-2-1':8,'VARC-SC-2-2':8,'VARC-SC-2-3':8});
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'sentence-correction',title:'Sentence Correction',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('sentenceCorrectionAir1Batch1'));
 });
+
+test('Sentence Correction AIR 1 batch 2: modifiers, parallelism, comparisons, concision and meaning preservation',()=>{
+ const bank=read('varc/sentence-correction-air1-batch2.json'),prior=['sentence-correction-practice','sentence-correction-air1-batch1'].flatMap(f=>read('varc/'+f+'.json')),ids=new Set(read('varc/sentence-correction.json').flatMap(m=>m.concepts).map(c=>c.id)),slots=[0,0,0,0,0],counts={};
+ assert.equal(bank.length,50);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,128);assert.equal(new Set([...prior,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,128);
+ for(const q of [...prior,...bank]){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.prompt&&q.solution&&Number.isFinite(q.expected)&&q.expected>0);}
+ for(const q of bank){slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=65);assert.equal(q.source,'original-practice');assert.ok(q.options.every(o=>typeof o==='string'&&o.length>0));counts[q.concept]=(counts[q.concept]||0)+1;}
+ assert.deepEqual(slots,[10,10,10,10,10]);assert.deepEqual(counts,{'VARC-SC-3-1':10,'VARC-SC-3-2':10,'VARC-SC-3-3':10,'VARC-SC-4-1':10,'VARC-SC-4-2':10});
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'sentence-correction',title:'Sentence Correction',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);for(let i=1;i<=2;i++)assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('sentenceCorrectionAir1Batch'+i));
+});
