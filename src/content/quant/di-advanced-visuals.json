@@ -1,0 +1,424 @@
+{
+  "QA07-28-1": {
+    "steps": [
+      "Identify universe and union",
+      "Recover overlap",
+      "Derive exclusive counts"
+    ],
+    "prevention": "Never sum overlapping totals as though disjoint.",
+    "trace": [
+      "180+160−(400−80)=20."
+    ],
+    "table": [
+      [
+        "Group",
+        "Count"
+      ],
+      [
+        "Only A",
+        "160"
+      ],
+      [
+        "Both",
+        "20"
+      ],
+      [
+        "Only B",
+        "140"
+      ],
+      [
+        "Neither",
+        "80"
+      ],
+      [
+        "Total",
+        "400"
+      ]
+    ]
+  },
+  "QA07-28-2": {
+    "steps": [
+      "Partition into disjoint groups",
+      "Select conditional denominator",
+      "Compute or compare"
+    ],
+    "prevention": "A share of the whole is different from a share of one group.",
+    "trace": [
+      "20/180×100≈11.11%."
+    ],
+    "table": [
+      [
+        "Group",
+        "Count"
+      ],
+      [
+        "Only A",
+        "160"
+      ],
+      [
+        "Both",
+        "20"
+      ],
+      [
+        "Only B",
+        "140"
+      ],
+      [
+        "Neither",
+        "80"
+      ],
+      [
+        "Total",
+        "400"
+      ]
+    ]
+  },
+  "QA07-29-1": {
+    "steps": [
+      "Match stages and categories",
+      "Calculate intermediate and final counts",
+      "Aggregate requested result"
+    ],
+    "prevention": "Do not add conversion percentages or apply both to the original population.",
+    "trace": [
+      "Qualification counts: 1600+4000+1500=7100."
+    ],
+    "table": [
+      [
+        "Channel",
+        "Incoming",
+        "Qualified",
+        "Purchases"
+      ],
+      [
+        "A",
+        "4000",
+        "1600",
+        "800"
+      ],
+      [
+        "B",
+        "8000",
+        "4000",
+        "1600"
+      ],
+      [
+        "C",
+        "5000",
+        "1500",
+        "900"
+      ],
+      [
+        "Total",
+        "17000",
+        "7100",
+        "3300"
+      ]
+    ]
+  },
+  "QA07-29-2": {
+    "steps": [
+      "Compute baseline",
+      "Isolate changed stage",
+      "Combine and normalise"
+    ],
+    "prevention": "Percentage points and percentage growth are distinct.",
+    "trace": [
+      "3300/17000×100≈19.41%."
+    ],
+    "table": [
+      [
+        "Channel",
+        "Incoming",
+        "Qualified",
+        "Purchases"
+      ],
+      [
+        "A",
+        "4000",
+        "1600",
+        "800"
+      ],
+      [
+        "B",
+        "8000",
+        "4000",
+        "1600"
+      ],
+      [
+        "C",
+        "5000",
+        "1500",
+        "900"
+      ],
+      [
+        "Total",
+        "17000",
+        "7100",
+        "3300"
+      ]
+    ]
+  },
+  "QA07-30-1": {
+    "steps": [
+      "Write conservation equation",
+      "Resolve missing cells chronologically",
+      "Check closing balances"
+    ],
+    "prevention": "Do not add opening balances as independent receipts.",
+    "trace": [
+      "P1 closing=100. P2 sales=100+140−120=120."
+    ],
+    "table": [
+      [
+        "Period",
+        "Opening",
+        "Receipts",
+        "Sales",
+        "Closing",
+        "Revenue ₹"
+      ],
+      [
+        "P1",
+        "120",
+        "160",
+        "180",
+        "100",
+        "3600"
+      ],
+      [
+        "P2",
+        "100",
+        "140",
+        "120",
+        "120",
+        "3600"
+      ],
+      [
+        "P3",
+        "120",
+        "200",
+        "220",
+        "100",
+        "5500"
+      ]
+    ]
+  },
+  "QA07-30-2": {
+    "steps": [
+      "Recover sales volumes",
+      "Join period prices",
+      "Compute revenue or weighted rate"
+    ],
+    "prevention": "A simple mean of prices need not equal realised price.",
+    "trace": [
+      "Revenue=3600+3600+5500=12700."
+    ],
+    "table": [
+      [
+        "Period",
+        "Opening",
+        "Receipts",
+        "Sales",
+        "Closing",
+        "Revenue ₹"
+      ],
+      [
+        "P1",
+        "120",
+        "160",
+        "180",
+        "100",
+        "3600"
+      ],
+      [
+        "P2",
+        "100",
+        "140",
+        "120",
+        "120",
+        "3600"
+      ],
+      [
+        "P3",
+        "120",
+        "200",
+        "220",
+        "100",
+        "5500"
+      ]
+    ]
+  },
+  "QA07-31-1": {
+    "steps": [
+      "Align product data",
+      "Calculate contributions",
+      "Evaluate total or scenario"
+    ],
+    "prevention": "Profit margin divides by revenue; markup divides by cost.",
+    "trace": [
+      "Revenue 20800−cost 14600=6200."
+    ],
+    "table": [
+      [
+        "Product",
+        "Revenue",
+        "Cost",
+        "Profit"
+      ],
+      [
+        "A",
+        "2400",
+        "1600",
+        "800"
+      ],
+      [
+        "B",
+        "6400",
+        "4000",
+        "2400"
+      ],
+      [
+        "C",
+        "12000",
+        "9000",
+        "3000"
+      ],
+      [
+        "Total",
+        "20800",
+        "14600",
+        "6200"
+      ]
+    ]
+  },
+  "QA07-31-2": {
+    "steps": [
+      "Identify target equation",
+      "Recover required revenue",
+      "Solve unknown price"
+    ],
+    "prevention": "A target margin increase is not a direct price increase.",
+    "trace": [
+      "Extra profit required=6600−6200=400; divide by B volume 80 to get ₹5. New price ₹85."
+    ],
+    "table": [
+      [
+        "Product",
+        "Revenue",
+        "Cost",
+        "Profit"
+      ],
+      [
+        "A",
+        "2400",
+        "1600",
+        "800"
+      ],
+      [
+        "B",
+        "6400",
+        "4000",
+        "2400"
+      ],
+      [
+        "C",
+        "12000",
+        "9000",
+        "3000"
+      ],
+      [
+        "Total",
+        "20800",
+        "14600",
+        "6200"
+      ]
+    ]
+  },
+  "QA07-32-1": {
+    "steps": [
+      "Compare local supply and demand",
+      "Compute shortage and spare",
+      "Apply transfer constraint"
+    ],
+    "prevention": "A surplus at one site does not automatically eliminate another site's shortage.",
+    "trace": [
+      "Sum local shortages=120."
+    ],
+    "table": [
+      [
+        "Centre",
+        "Served",
+        "Spare",
+        "Unserved"
+      ],
+      [
+        "A",
+        "320",
+        "40",
+        "0"
+      ],
+      [
+        "B",
+        "280",
+        "0",
+        "120"
+      ],
+      [
+        "C",
+        "360",
+        "120",
+        "0"
+      ],
+      [
+        "Total",
+        "960",
+        "160",
+        "120"
+      ]
+    ]
+  },
+  "QA07-32-2": {
+    "steps": [
+      "Calculate available spare and shortage",
+      "Apply transfer limit",
+      "Recompute service rate"
+    ],
+    "prevention": "Do not count transferred demand as new demand.",
+    "trace": [
+      "min(160,120,60)=60."
+    ],
+    "table": [
+      [
+        "Centre",
+        "Served",
+        "Spare",
+        "Unserved"
+      ],
+      [
+        "A",
+        "320",
+        "40",
+        "0"
+      ],
+      [
+        "B",
+        "280",
+        "0",
+        "120"
+      ],
+      [
+        "C",
+        "360",
+        "120",
+        "0"
+      ],
+      [
+        "Total",
+        "960",
+        "160",
+        "120"
+      ]
+    ]
+  }
+}
