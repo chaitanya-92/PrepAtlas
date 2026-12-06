@@ -1,7 +1,7 @@
 export const blocks=[{id:'speed',title:'Speed maths',minutes:15},{id:'formula',title:'Quant formulas',minutes:15},{id:'verbal',title:'Vocabulary & grammar',minutes:15},{id:'reasoning',title:'LR & Abstract patterns',minutes:10},{id:'recall',title:'Active recall & errors',minutes:5}];
-export const intervals=[1,2,4,7]; // cumulative days 1,3,7,14 after initial successful recall
+export const intervals=[1,2,4,8,15]; // cumulative days 1,3,7,15,30 after initial successful recall
 export function shiftDay(date,days){const d=new Date(date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+days);return d.toISOString().slice(0,10)}
-export function nextReview(old,correct,date){if(correct&&old&&(!old.due||old.due>date))return {...old,last:date,correct};const stage=correct?(old?.due&&old.due<=date?Math.min(4,old.stage+1):old?.stage??0):0;return {stage,due:correct&&stage===4?null:shiftDay(date,correct?intervals[stage]:1),last:date,correct};}
+export function nextReview(old,correct,date){if(correct&&old&&(!old.due||old.due>date))return {...old,last:date,correct};const stage=correct?(old?.due&&old.due<=date?Math.min(5,old.stage+1):old?.stage??0):0;return {stage,due:correct&&stage===5?null:shiftDay(date,correct?intervals[stage]:1),last:date,correct};}
 export function seedDay(date){return Math.floor(Date.parse(date+'T00:00:00Z')/86400000)}
 export function rotate(items,count,date,salt=0){if(!items.length)return [];const start=((seedDay(date)*count+salt)%items.length+items.length)%items.length;return Array.from({length:Math.min(count,items.length)},(_,i)=>items[(start+i)%items.length]);}
 export function pickCards(pool,count,date,progress,salt=0){const due=pool.filter(c=>progress[c.id]?.due&&progress[c.id].due<=date&&progress[c.id].last!==date).sort((a,b)=>progress[a.id].due.localeCompare(progress[b.id].due));const used=due.slice(0,count);const ids=new Set(used.map(c=>c.id));return [...used,...rotate(pool.filter(c=>!ids.has(c.id)),count-used.length,date,salt)];}
