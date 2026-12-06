@@ -3,6 +3,8 @@ export const policy:{foundation:number;standard:number;weak:number;accuracy:numb
 export function indiaDay(now?:number):string;
 export function countdown(date:string,time:string,now?:number):{days:number;calendarDays:number;seconds:number;timed:boolean;passed:boolean}|null;
 export function availableToday(goal:number,studied:number,stopTime:string,now?:number):number;
+export function preparationBudget(date:string,goal:number,studied:number,stopTime:string,now?:number):number;
+export function freshGroups<T extends {id:string}>(groups:T[][],attempts:{questionId:string}[]):T[][];
 export function horizon(date:string,now:number,goal:number,studied:number,stopTime?:string):{days:number;remainingToday:number;minutes:number;reserveDays:number;reserveMinutes:number;foundationMinutes:number;phase:string}|null;
 export type ReadinessRow=Concept&{read:boolean;recalled:boolean;seen:number;answered:number;correct:number;accuracy:number|null;pace:number|null;weak:boolean;target:number;remaining:number;unseen:number;available:number;gap:number;bank:number;unresolved:number;good:boolean;estimate:number;score:number;bookAttempted:number};
 export type ScopedQuestion=Question&{subject:string;chapter:string};
