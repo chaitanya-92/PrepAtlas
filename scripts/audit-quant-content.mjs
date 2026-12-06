@@ -20,6 +20,7 @@ export function auditQuant(root=fileURLToPath(new URL('..',import.meta.url))){
  const inspect=(q,chapter,concepts,holdout=false)=>{
   if(!nonempty(q.id)||globalIds.has(q.id))add('duplicate-or-empty-question-id',q.id,chapter);globalIds.add(q.id);
   if(!holdout&&!concepts.has(q.concept))add('orphan-question-concept',q.id,q.concept);
+  if(holdout&&!q.setId)add('missing-holdout-set',q.id,chapter);
   if(!positive(q.expected))add('invalid-question-timing',q.id,q.expected);
   if(!nonempty(q.prompt)||!nonempty(q.solution))add('missing-question-text',q.id,chapter);
   if(!Array.isArray(q.options)||q.options.length!==5||new Set(q.options.map(String)).size!==5||q.options.some(o=>!['number','string'].includes(typeof o)||String(o).trim()===''||(typeof o==='number'&&!Number.isFinite(o))))add('invalid-options',q.id,chapter);
@@ -59,8 +60,8 @@ export function auditQuant(root=fileURLToPath(new URL('..',import.meta.url))){
   chapters.push({chapter,parts:chapterParts.length,concepts:concepts.size,questions,target:policy.chapterTargets[chapter],targetGap:Math.max(0,policy.chapterTargets[chapter]-questions),coverageGap:coverageGaps.reduce((s,c)=>s+c.missing,0),coverageGaps,duplicateStems,untaggedSource,files});
  }
  const holdout=load('diHoldoutQuestionsRaw');for(const q of holdout)inspect(q,'DI holdout',new Map(),true);
- for(const id of setIds)if(!setCounts.has(id))add('unused-registered-set',id,'No question in registered Quant or DI holdout banks');
- const totals={parts:parts.length,concepts:chapters.reduce((a,c)=>a+c.concepts,0),ordinaryQuestions:chapters.reduce((a,c)=>a+c.questions,0),target:chapters.reduce((a,c)=>a+c.target,0),targetGap:chapters.reduce((a,c)=>a+c.targetGap,0),coverageGap:chapters.reduce((a,c)=>a+c.coverageGap,0),holdoutQuestions:holdout.length,structuralIssues:issues.length};
+ for(const id of setIds){const n=setCounts.get(id)||0;if(n!==4)add('invalid-set-question-count',id,n);}
+ const totals={registeredSets:setIds.size,parts:parts.length,concepts:chapters.reduce((a,c)=>a+c.concepts,0),ordinaryQuestions:chapters.reduce((a,c)=>a+c.questions,0),target:chapters.reduce((a,c)=>a+c.target,0),targetGap:chapters.reduce((a,c)=>a+c.targetGap,0),coverageGap:chapters.reduce((a,c)=>a+c.coverageGap,0),holdoutQuestions:holdout.length,structuralIssues:issues.length};
  return {totals,chapters,issues,warnings};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href){
