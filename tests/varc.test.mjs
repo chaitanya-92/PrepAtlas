@@ -728,3 +728,17 @@ test('Odd Sentence Out final expansion: 140 timed exclusions and cumulative reco
   assert.deepEqual(positions,[8,8,8,8,8]);assert.deepEqual(lessons.map(c=>perConcept[c.id]),lessons.map((c,i)=>batch===2?(i<8?3:4):(i<8?4:2)));
  }
 });
+
+
+test('Fill in the Blanks AIR 1 batch 1: 45 original questions across 15 concepts',()=>{
+ const bank=read('varc/fill-in-the-blanks-air1-batch1.json'),prior=read('varc/fill-in-the-blanks-practice.json'),lessons=read('varc/fill-in-the-blanks.json').flatMap(m=>m.concepts);
+ const ids=new Set(prior.map(q=>q.id)),stems=new Set([...prior.map(q=>q.prompt.split('\n')[1]),...lessons.flatMap(c=>[c.example,c.variant.question,c.advanced.question,c.check.question].map(s=>s.split('\n')[1]))]),slots=[0,0,0,0,0],counts={},formats={};
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes("import fillBlanksAir1Batch1 from './varc/fill-in-the-blanks-air1-batch1.json'"));assert.ok(index.includes('questions:[...fillBlanksPractice,...fillBlanksAir1Batch1'));
+ assert.equal(bank.length,45);assert.equal(lessons.length,15);
+ for(const q of bank){const p=q.prompt.split('\n')[1],n=p.split('___').length-1,parts=q.answer.split(' / ');assert.ok(!ids.has(q.id)&&!stems.has(p));ids.add(q.id);stems.add(p);
+  assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));assert.ok(n===1||n===2);assert.equal(parts.length,n);assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.options.every(o=>o.split(' / ').length===n));
+  let k=0;assert.ok(q.solution.includes('Completed text: '+p.replace(/___/g,()=>parts[k++])));assert.ok(q.solution.split('\n\n')[0].length>=90);assert.equal(q.format,n===1?'single-blank':'double-blank');assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(['Medium','Hard'].includes(q.difficulty));assert.ok(q.expected>=30&&q.expected<=55);
+  counts[q.concept]=(counts[q.concept]||0)+1;slots[q.options.indexOf(q.answer)]++;formats[q.format]=(formats[q.format]||0)+1;
+ }
+ assert.equal(ids.size,75);assert.equal(stems.size,135);assert.deepEqual(slots,[9,9,9,9,9]);assert.deepEqual(formats,{'single-blank':29,'double-blank':16});assert.ok(lessons.every(c=>counts[c.id]===3&&[...prior,...bank].filter(q=>q.concept===c.id).length===5));
+});
