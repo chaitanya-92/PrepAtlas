@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "QA02-5-1-P1",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive divisors of 2160 are multiples of 18 but not multiples of 36?",
+    "options": [
+      4,
+      16,
+      12,
+      40,
+      28
+    ],
+    "answer": 4,
+    "solution": "2160=2^4 × 3^3 × 5. Multiples of 18: 16. Multiples of both: τ(2160/36) if divisible, otherwise 0 = 12. Difference=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P2",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive divisors of 2520 are multiples of 14 but not multiples of 21?",
+    "options": [
+      18,
+      6,
+      12,
+      48,
+      30
+    ],
+    "answer": 6,
+    "solution": "2520=2^3 × 3^2 × 5 × 7. Multiples of 14: 18. Multiples of both: τ(2520/42) if divisible, otherwise 0 = 12. Difference=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P3",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive divisors of 2700 are multiples of 25 but not multiples of 50?",
+    "options": [
+      12,
+      8,
+      4,
+      36,
+      20
+    ],
+    "answer": 4,
+    "solution": "2700=2^2 × 3^3 × 5^2. Multiples of 25: 12. Multiples of both: τ(2700/50) if divisible, otherwise 0 = 8. Difference=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P4",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive divisors of 3600 are multiples of 6 but not multiples of 12?",
+    "options": [
+      24,
+      18,
+      45,
+      6,
+      42
+    ],
+    "answer": 6,
+    "solution": "3600=2^4 × 3^2 × 5^2. Multiples of 6: 24. Multiples of both: τ(3600/12) if divisible, otherwise 0 = 18. Difference=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P5",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive divisors of 4320 are multiples of 12 but not multiples of 18?",
+    "options": [
+      24,
+      16,
+      48,
+      40,
+      8
+    ],
+    "answer": 8,
+    "solution": "4320=2^5 × 3^3 × 5. Multiples of 12: 24. Multiples of both: τ(4320/36) if divisible, otherwise 0 = 16. Difference=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P6",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive divisors of 5400 are multiples of 15 but not multiples of 30?",
+    "options": [
+      6,
+      24,
+      18,
+      48,
+      42
+    ],
+    "answer": 6,
+    "solution": "5400=2^3 × 3^3 × 5^2. Multiples of 15: 24. Multiples of both: τ(5400/30) if divisible, otherwise 0 = 18. Difference=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P7",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive divisors of 6300 are multiples of 10 but not multiples of 20?",
+    "options": [
+      24,
+      12,
+      54,
+      36,
+      13
+    ],
+    "answer": 12,
+    "solution": "6300=2^2 × 3^2 × 5^2 × 7. Multiples of 10: 24. Multiples of both: τ(6300/20) if divisible, otherwise 0 = 12. Difference=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P8",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive divisors of 7200 are multiples of 18 but not multiples of 36?",
+    "options": [
+      15,
+      12,
+      3,
+      54,
+      27
+    ],
+    "answer": 3,
+    "solution": "7200=2^5 × 3^2 × 5^2. Multiples of 18: 15. Multiples of both: τ(7200/36) if divisible, otherwise 0 = 12. Difference=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P9",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive divisors of 7560 are multiples of 14 but not multiples of 21?",
+    "options": [
+      24,
+      18,
+      64,
+      6,
+      42
+    ],
+    "answer": 6,
+    "solution": "7560=2^3 × 3^3 × 5 × 7. Multiples of 14: 24. Multiples of both: τ(7560/42) if divisible, otherwise 0 = 18. Difference=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-1-P10",
+    "concept": "QA02-5-1",
+    "type": "Divisors with simultaneous restrictions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive divisors of 9000 are multiples of 25 but not multiples of 50?",
+    "options": [
+      24,
+      18,
+      48,
+      42,
+      6
+    ],
+    "answer": 6,
+    "solution": "9000=2^3 × 3^2 × 5^3. Multiples of 25: 24. Multiples of both: τ(9000/50) if divisible, otherwise 0 = 18. Difference=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P1",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many positive divisors of 900 are perfect squares?",
+    "options": [
+      8,
+      27,
+      7,
+      9,
+      1
+    ],
+    "answer": 8,
+    "solution": "900=2^2 × 3^2 × 5^2. Allowed exponent counts: 2: 2, 3: 2, 5: 2. Product=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P2",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many positive divisors of 21600 are perfect cubes?",
+    "options": [
+      72,
+      4,
+      3,
+      5,
+      0
+    ],
+    "answer": 4,
+    "solution": "21600=2^5 × 3^3 × 5^2. Allowed exponent counts: 2: 2, 3: 2, 5: 1. Product=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P3",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many positive divisors of 64000 are perfect squares?",
+    "options": [
+      40,
+      9,
+      10,
+      11,
+      4
+    ],
+    "answer": 10,
+    "solution": "64000=2^9 × 5^3. Allowed exponent counts: 2: 5, 5: 2. Product=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P4",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many positive divisors of 8100 are perfect cubes?",
+    "options": [
+      45,
+      1,
+      3,
+      2,
+      0
+    ],
+    "answer": 2,
+    "solution": "8100=2^2 × 3^4 × 5^2. Allowed exponent counts: 2: 1, 3: 2, 5: 1. Product=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P5",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive divisors of 46656 are perfect squares?",
+    "options": [
+      49,
+      15,
+      17,
+      9,
+      16
+    ],
+    "answer": 16,
+    "solution": "46656=2^6 × 3^6. Allowed exponent counts: 2: 4, 3: 4. Product=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P6",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive divisors of 7560 are perfect cubes?",
+    "options": [
+      4,
+      64,
+      3,
+      5,
+      0
+    ],
+    "answer": 4,
+    "solution": "7560=2^3 × 3^3 × 5 × 7. Allowed exponent counts: 2: 2, 3: 2, 5: 1, 7: 1. Product=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P7",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive divisors of 19600 are perfect squares?",
+    "options": [
+      45,
+      12,
+      11,
+      13,
+      2
+    ],
+    "answer": 12,
+    "solution": "19600=2^4 × 5^2 × 7^2. Allowed exponent counts: 2: 3, 5: 2, 7: 2. Product=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P8",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive divisors of 5832 are perfect cubes?",
+    "options": [
+      28,
+      5,
+      6,
+      7,
+      2
+    ],
+    "answer": 6,
+    "solution": "5832=2^3 × 3^6. Allowed exponent counts: 2: 2, 3: 3. Product=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P9",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive divisors of 90000 are perfect squares?",
+    "options": [
+      75,
+      17,
+      19,
+      18,
+      4
+    ],
+    "answer": 18,
+    "solution": "90000=2^4 × 3^2 × 5^4. Allowed exponent counts: 2: 3, 3: 2, 5: 3. Product=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-5-2-P10",
+    "concept": "QA02-5-2",
+    "type": "Perfect-square and perfect-cube divisors",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many positive divisors of 100000 are perfect cubes?",
+    "options": [
+      36,
+      3,
+      5,
+      1,
+      4
+    ],
+    "answer": 4,
+    "solution": "100000=2^5 × 5^5. Allowed exponent counts: 2: 2, 5: 2. Product=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P1",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "What is the smallest positive integer by which 240 must be multiplied to make a perfect square?",
+    "options": [
+      15,
+      30,
+      1,
+      16,
+      17
+    ],
+    "answer": 15,
+    "solution": "240=2^4 × 3 × 5. Add exponents 2: 0, 3: 1, 5: 1. Correction=15; result=3600.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P2",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "What is the smallest positive integer divisor of 270 by which it must be divided to leave a perfect square?",
+    "options": [
+      1,
+      30,
+      60,
+      31,
+      32
+    ],
+    "answer": 30,
+    "solution": "270=2 × 3^3 × 5. Remove exponents 2: 1, 3: 1, 5: 1. Correction=30; result=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P3",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "What is the smallest positive integer by which 300 must be multiplied to make a perfect square?",
+    "options": [
+      30,
+      1,
+      3,
+      6,
+      4
+    ],
+    "answer": 3,
+    "solution": "300=2^2 × 3 × 5^2. Add exponents 2: 0, 3: 1, 5: 0. Correction=3; result=900.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P4",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "What is the smallest positive integer divisor of 392 by which it must be divided to leave a perfect square?",
+    "options": [
+      14,
+      1,
+      4,
+      2,
+      3
+    ],
+    "answer": 2,
+    "solution": "392=2^3 × 7^2. Remove exponents 2: 1, 7: 0. Correction=2; result=196.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P5",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the smallest positive integer by which 450 must be multiplied to make a perfect square?",
+    "options": [
+      30,
+      1,
+      4,
+      3,
+      2
+    ],
+    "answer": 2,
+    "solution": "450=2 × 3^2 × 5^2. Add exponents 2: 1, 3: 0, 5: 0. Correction=2; result=900.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P6",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the smallest positive integer divisor of 500 by which it must be divided to leave a perfect square?",
+    "options": [
+      5,
+      10,
+      1,
+      6,
+      7
+    ],
+    "answer": 5,
+    "solution": "500=2^2 × 5^3. Remove exponents 2: 0, 5: 1. Correction=5; result=100.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P7",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the smallest positive integer by which 540 must be multiplied to make a perfect square?",
+    "options": [
+      30,
+      15,
+      1,
+      16,
+      17
+    ],
+    "answer": 15,
+    "solution": "540=2^2 × 3^3 × 5. Add exponents 2: 0, 3: 1, 5: 1. Correction=15; result=8100.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P8",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the smallest positive integer divisor of 675 by which it must be divided to leave a perfect square?",
+    "options": [
+      15,
+      1,
+      3,
+      6,
+      4
+    ],
+    "answer": 3,
+    "solution": "675=3^3 × 5^2. Remove exponents 3: 1, 5: 0. Correction=3; result=225.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P9",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the smallest positive integer by which 882 must be multiplied to make a perfect square?",
+    "options": [
+      42,
+      1,
+      4,
+      2,
+      3
+    ],
+    "answer": 2,
+    "solution": "882=2 × 3^2 × 7^2. Add exponents 2: 1, 3: 0, 7: 0. Correction=2; result=1764.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-1-P10",
+    "concept": "QA02-6-1",
+    "type": "Minimum multiplier or divisor for a perfect square",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the smallest positive integer divisor of 980 by which it must be divided to leave a perfect square?",
+    "options": [
+      70,
+      1,
+      10,
+      6,
+      5
+    ],
+    "answer": 5,
+    "solution": "980=2^2 × 5 × 7^2. Remove exponents 2: 0, 5: 1, 7: 0. Correction=5; result=196.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P1",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "What is the smallest positive integer by which 240 must be multiplied to make a perfect cube?",
+    "options": [
+      900,
+      30,
+      1,
+      2700,
+      901
+    ],
+    "answer": 900,
+    "solution": "240=2^4 × 3 × 5. Add exponents 2: 2, 3: 2, 5: 2. Correction=900; result=216000.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P2",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "What is the smallest positive integer divisor of 270 by which it must be divided to leave a perfect cube?",
+    "options": [
+      100,
+      10,
+      30,
+      1,
+      11
+    ],
+    "answer": 10,
+    "solution": "270=2 × 3^3 × 5. Remove exponents 2: 1, 3: 0, 5: 1. Correction=10; result=27.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P3",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "What is the smallest positive integer by which 300 must be multiplied to make a perfect cube?",
+    "options": [
+      300,
+      30,
+      90,
+      1,
+      270
+    ],
+    "answer": 90,
+    "solution": "300=2^2 × 3 × 5^2. Add exponents 2: 1, 3: 2, 5: 1. Correction=90; result=27000.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P4",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "What is the smallest positive integer divisor of 392 by which it must be divided to leave a perfect cube?",
+    "options": [
+      7,
+      14,
+      1,
+      49,
+      147
+    ],
+    "answer": 49,
+    "solution": "392=2^3 × 7^2. Remove exponents 2: 0, 7: 2. Correction=49; result=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P5",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "What is the smallest positive integer by which 450 must be multiplied to make a perfect cube?",
+    "options": [
+      450,
+      30,
+      1,
+      180,
+      60
+    ],
+    "answer": 60,
+    "solution": "450=2 × 3^2 × 5^2. Add exponents 2: 2, 3: 1, 5: 1. Correction=60; result=27000.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P6",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "What is the smallest positive integer divisor of 500 by which it must be divided to leave a perfect cube?",
+    "options": [
+      4,
+      2,
+      10,
+      1,
+      12
+    ],
+    "answer": 4,
+    "solution": "500=2^2 × 5^3. Remove exponents 2: 2, 5: 0. Correction=4; result=125.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P7",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "What is the smallest positive integer by which 540 must be multiplied to make a perfect cube?",
+    "options": [
+      20,
+      50,
+      30,
+      1,
+      150
+    ],
+    "answer": 50,
+    "solution": "540=2^2 × 3^3 × 5. Add exponents 2: 1, 3: 0, 5: 2. Correction=50; result=27000.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P8",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "What is the smallest positive integer divisor of 675 by which it must be divided to leave a perfect cube?",
+    "options": [
+      5,
+      15,
+      25,
+      1,
+      75
+    ],
+    "answer": 25,
+    "solution": "675=3^3 × 5^2. Remove exponents 3: 0, 5: 2. Correction=25; result=27.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P9",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "What is the smallest positive integer by which 882 must be multiplied to make a perfect cube?",
+    "options": [
+      882,
+      42,
+      1,
+      84,
+      252
+    ],
+    "answer": 84,
+    "solution": "882=2 × 3^2 × 7^2. Add exponents 2: 2, 3: 1, 7: 1. Correction=84; result=74088.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-6-2-P10",
+    "concept": "QA02-6-2",
+    "type": "Minimum multiplier or divisor for a perfect cube",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "What is the smallest positive integer divisor of 980 by which it must be divided to leave a perfect cube?",
+    "options": [
+      350,
+      70,
+      1,
+      2940,
+      980
+    ],
+    "answer": 980,
+    "solution": "980=2^2 × 5 × 7^2. Remove exponents 2: 2, 5: 1, 7: 2. Correction=980; result=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P1",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=210?",
+    "options": [
+      8,
+      16,
+      7,
+      9,
+      4
+    ],
+    "answer": 8,
+    "solution": "210=2 × 3 × 5 × 7. τ(n)=16; floor((τ(n)+1)/2)=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P2",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=900 and HCF(a,b)=1?",
+    "options": [
+      27,
+      4,
+      8,
+      3,
+      5
+    ],
+    "answer": 4,
+    "solution": "900=2^2 × 3^2 × 5^2. 3 distinct prime powers: 2^(3−1)=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P3",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=2310 and HCF(a,b)=1?",
+    "options": [
+      32,
+      15,
+      16,
+      17,
+      18
+    ],
+    "answer": 16,
+    "solution": "2310=2 × 3 × 5 × 7 × 11. 5 distinct prime powers: 2^(5−1)=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P4",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=1296?",
+    "options": [
+      25,
+      26,
+      12,
+      13,
+      14
+    ],
+    "answer": 13,
+    "solution": "1296=2^4 × 3^4. τ(n)=25; floor((τ(n)+1)/2)=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P5",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=420 and HCF(a,b)=1?",
+    "options": [
+      24,
+      16,
+      7,
+      9,
+      8
+    ],
+    "answer": 8,
+    "solution": "420=2^2 × 3 × 5 × 7. 4 distinct prime powers: 2^(4−1)=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P6",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=3600 and HCF(a,b)=1?",
+    "options": [
+      4,
+      45,
+      8,
+      3,
+      5
+    ],
+    "answer": 4,
+    "solution": "3600=2^4 × 3^2 × 5^2. 3 distinct prime powers: 2^(3−1)=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P7",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=4620?",
+    "options": [
+      48,
+      24,
+      23,
+      25,
+      5
+    ],
+    "answer": 24,
+    "solution": "4620=2^2 × 3 × 5 × 7 × 11. τ(n)=48; floor((τ(n)+1)/2)=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P8",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=625 and HCF(a,b)=1?",
+    "options": [
+      5,
+      2,
+      1,
+      0,
+      3
+    ],
+    "answer": 1,
+    "solution": "625=5^4. 1 distinct prime powers: 2^(1−1)=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P9",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=6930 and HCF(a,b)=1?",
+    "options": [
+      48,
+      32,
+      15,
+      16,
+      17
+    ],
+    "answer": 16,
+    "solution": "6930=2 × 3^2 × 5 × 7 × 11. 5 distinct prime powers: 2^(5−1)=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-1-P10",
+    "concept": "QA02-7-1",
+    "type": "Factor pairs and coprime factor pairs",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many unordered positive integer pairs (a,b), a ≤ b, satisfy ab=10000?",
+    "options": [
+      25,
+      26,
+      12,
+      14,
+      13
+    ],
+    "answer": 13,
+    "solution": "10000=2^4 × 5^4. τ(n)=25; floor((τ(n)+1)/2)=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P1",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "What is the smallest positive integer with exactly 10 positive divisors?",
+    "options": [
+      48,
+      512,
+      96,
+      49,
+      47
+    ],
+    "answer": 48,
+    "solution": "Compare exponent-plus-one patterns: 5×2 → 48; 10 → 512. Smallest=48, with 10 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P2",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "What is the smallest positive integer with exactly 12 positive divisors?",
+    "options": [
+      72,
+      60,
+      96,
+      2048,
+      120
+    ],
+    "answer": 60,
+    "solution": "Compare exponent-plus-one patterns: 3×2×2 → 60; 4×3 → 72; 6×2 → 96; 12 → 2048. Smallest=60, with 12 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P3",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "What is the smallest positive integer with exactly 14 positive divisors?",
+    "options": [
+      8192,
+      384,
+      192,
+      193,
+      191
+    ],
+    "answer": 192,
+    "solution": "Compare exponent-plus-one patterns: 7×2 → 192; 14 → 8192. Smallest=192, with 14 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P4",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "What is the smallest positive integer with exactly 15 positive divisors?",
+    "options": [
+      16384,
+      288,
+      145,
+      144,
+      143
+    ],
+    "answer": 144,
+    "solution": "Compare exponent-plus-one patterns: 5×3 → 144; 15 → 16384. Smallest=144, with 15 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P5",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "What is the smallest positive integer with exactly 16 positive divisors?",
+    "options": [
+      210,
+      216,
+      384,
+      32768,
+      120
+    ],
+    "answer": 120,
+    "solution": "Compare exponent-plus-one patterns: 4×2×2 → 120; 2×2×2×2 → 210; 4×4 → 216; 8×2 → 384; 16 → 32768. Smallest=120, with 16 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P6",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "What is the smallest positive integer with exactly 18 positive divisors?",
+    "options": [
+      180,
+      288,
+      768,
+      131072,
+      360
+    ],
+    "answer": 180,
+    "solution": "Compare exponent-plus-one patterns: 3×3×2 → 180; 6×3 → 288; 9×2 → 768; 18 → 131072. Smallest=180, with 18 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P7",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "What is the smallest positive integer with exactly 20 positive divisors?",
+    "options": [
+      432,
+      240,
+      1536,
+      524288,
+      480
+    ],
+    "answer": 240,
+    "solution": "Compare exponent-plus-one patterns: 5×2×2 → 240; 5×4 → 432; 10×2 → 1536; 20 → 524288. Smallest=240, with 20 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P8",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "What is the smallest positive integer with exactly 21 positive divisors?",
+    "options": [
+      1048576,
+      1152,
+      576,
+      577,
+      575
+    ],
+    "answer": 576,
+    "solution": "Compare exponent-plus-one patterns: 7×3 → 576; 21 → 1048576. Smallest=576, with 21 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P9",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "What is the smallest positive integer with exactly 24 positive divisors?",
+    "options": [
+      420,
+      480,
+      864,
+      360,
+      1152
+    ],
+    "answer": 360,
+    "solution": "Compare exponent-plus-one patterns: 4×3×2 → 360; 3×2×2×2 → 420; 6×2×2 → 480; 6×4 → 864; 8×3 → 1152; 12×2 → 6144; 24 → 8388608. Smallest=360, with 24 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-7-2-P10",
+    "concept": "QA02-7-2",
+    "type": "Smallest number with exactly k divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "What is the smallest positive integer with exactly 25 positive divisors?",
+    "options": [
+      16777216,
+      2592,
+      1297,
+      1295,
+      1296
+    ],
+    "answer": 1296,
+    "solution": "Compare exponent-plus-one patterns: 5×5 → 1296; 25 → 16777216. Smallest=1296, with 25 divisors.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P1",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many unordered pairs of positive integers have HCF 15 and LCM 1050?",
+    "options": [
+      4,
+      8,
+      3,
+      5,
+      6
+    ],
+    "answer": 4,
+    "solution": "Write a=15x,b=15y. Then xy=70=2 × 5 × 7 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P2",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many unordered pairs of positive integers have HCF 18 and LCM 1512?",
+    "options": [
+      12,
+      4,
+      6,
+      8,
+      3
+    ],
+    "answer": 4,
+    "solution": "Write a=18x,b=18y. Then xy=84=2^2 × 3 × 7 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P3",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many unordered pairs of positive integers have HCF 20 and LCM 1800?",
+    "options": [
+      12,
+      6,
+      4,
+      8,
+      3
+    ],
+    "answer": 4,
+    "solution": "Write a=20x,b=20y. Then xy=90=2 × 3^2 × 5 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P4",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many unordered pairs of positive integers have HCF 6 and LCM 630?",
+    "options": [
+      8,
+      3,
+      5,
+      4,
+      6
+    ],
+    "answer": 4,
+    "solution": "Write a=6x,b=6y. Then xy=105=3 × 5 × 7 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P5",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many unordered pairs of positive integers have HCF 8 and LCM 960?",
+    "options": [
+      16,
+      8,
+      3,
+      5,
+      4
+    ],
+    "answer": 4,
+    "solution": "Write a=8x,b=8y. Then xy=120=2^3 × 3 × 5 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P6",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many unordered pairs of positive integers have HCF 10 and LCM 1500?",
+    "options": [
+      4,
+      12,
+      6,
+      8,
+      3
+    ],
+    "answer": 4,
+    "solution": "Write a=10x,b=10y. Then xy=150=2 × 3 × 5^2 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P7",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many unordered pairs of positive integers have HCF 12 and LCM 2160?",
+    "options": [
+      18,
+      4,
+      9,
+      8,
+      3
+    ],
+    "answer": 4,
+    "solution": "Write a=12x,b=12y. Then xy=180=2^2 × 3^2 × 5 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P8",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many unordered pairs of positive integers have HCF 15 and LCM 3150?",
+    "options": [
+      16,
+      7,
+      8,
+      9,
+      10
+    ],
+    "answer": 8,
+    "solution": "Write a=15x,b=15y. Then xy=210=2 × 3 × 5 × 7 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P9",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many unordered pairs of positive integers have HCF 18 and LCM 5940?",
+    "options": [
+      16,
+      7,
+      9,
+      8,
+      10
+    ],
+    "answer": 8,
+    "solution": "Write a=18x,b=18y. Then xy=330=2 × 3 × 5 × 11 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-1-P10",
+    "concept": "QA02-8-1",
+    "type": "HCF and LCM with constrained integer pairs",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many unordered pairs of positive integers have HCF 20 and LCM 8400?",
+    "options": [
+      24,
+      12,
+      16,
+      7,
+      8
+    ],
+    "answer": 8,
+    "solution": "Write a=20x,b=20y. Then xy=420=2^2 × 3 × 5 × 7 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P1",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many odd positive common divisors do 720, 1080 and 1800 have?",
+    "options": [
+      6,
+      24,
+      5,
+      7,
+      12
+    ],
+    "answer": 6,
+    "solution": "HCF=360=2^3 × 3^2 × 5. Eligible divisors: 1, 3, 5, 9, 15, 45. Count=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P2",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many perfect-square positive common divisors do 840, 1260 and 2100 have?",
+    "options": [
+      24,
+      2,
+      8,
+      1,
+      3
+    ],
+    "answer": 2,
+    "solution": "HCF=420=2^2 × 3 × 5 × 7. Eligible divisors: 1, 4. Count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P3",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive common divisors that are multiples of 6 do 1080, 1620 and 2700 have?",
+    "options": [
+      24,
+      8,
+      12,
+      11,
+      13
+    ],
+    "answer": 12,
+    "solution": "HCF=540=2^2 × 3^3 × 5. Eligible divisors: 6, 12, 18, 30, 36, 54, 60, 90, 108, 180, 270, 540. Count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P4",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many even positive common divisors do 1200, 1800 and 3000 have?",
+    "options": [
+      24,
+      6,
+      17,
+      18,
+      19
+    ],
+    "answer": 18,
+    "solution": "HCF=600=2^3 × 3 × 5^2. Eligible divisors: 2, 4, 6, 8, 10, 12, 20, 24, 30, 40, 50, 60, 100, 120, 150, 200, 300, 600. Count=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P5",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many odd positive common divisors do 1440, 2160 and 3600 have?",
+    "options": [
+      30,
+      5,
+      7,
+      12,
+      6
+    ],
+    "answer": 6,
+    "solution": "HCF=720=2^4 × 3^2 × 5. Eligible divisors: 1, 3, 5, 9, 15, 45. Count=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P6",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many perfect-square positive common divisors do 1680, 2520 and 4200 have?",
+    "options": [
+      2,
+      32,
+      8,
+      1,
+      3
+    ],
+    "answer": 2,
+    "solution": "HCF=840=2^3 × 3 × 5 × 7. Eligible divisors: 1, 4. Count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P7",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive common divisors that are multiples of 6 do 1800, 2700 and 4500 have?",
+    "options": [
+      27,
+      12,
+      9,
+      11,
+      13
+    ],
+    "answer": 12,
+    "solution": "HCF=900=2^2 × 3^2 × 5^2. Eligible divisors: 6, 12, 18, 30, 36, 60, 90, 150, 180, 300, 450, 900. Count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P8",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many even positive common divisors do 2160, 3240 and 5400 have?",
+    "options": [
+      32,
+      8,
+      24,
+      23,
+      25
+    ],
+    "answer": 24,
+    "solution": "HCF=1080=2^3 × 3^3 × 5. Eligible divisors: 2, 4, 6, 8, 10, 12, 18, 20, 24, 30, 36, 40, 54, 60, 72, 90, 108, 120, 180, 216, 270, 360, 540, 1080. Count=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P9",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many odd positive common divisors do 2520, 3780 and 6300 have?",
+    "options": [
+      36,
+      11,
+      13,
+      12,
+      24
+    ],
+    "answer": 12,
+    "solution": "HCF=1260=2^2 × 3^2 × 5 × 7. Eligible divisors: 1, 3, 5, 7, 9, 15, 21, 35, 45, 63, 105, 315. Count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-8-2-P10",
+    "concept": "QA02-8-2",
+    "type": "Common divisors under extra conditions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many perfect-square positive common divisors do 2880, 4320 and 7200 have?",
+    "options": [
+      36,
+      5,
+      7,
+      12,
+      6
+    ],
+    "answer": 6,
+    "solution": "HCF=1440=2^5 × 3^2 × 5. Eligible divisors: 1, 4, 9, 16, 36, 144. Count=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]
