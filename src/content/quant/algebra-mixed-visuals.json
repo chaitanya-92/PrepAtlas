@@ -1,0 +1,400 @@
+{
+  "QA03-48-1": {
+    "steps": [
+      "Recognise reciprocal symmetry",
+      "Choose power identity",
+      "Substitute and simplify"
+    ],
+    "prevention": "x must be nonzero; the cube identity has a subtraction term.",
+    "trace": [
+      "Square the pair: (x+1/x)²=x²+1/x²+2. Hence 3²−2=7."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Given sum",
+        "3"
+      ],
+      [
+        "Target",
+        "7"
+      ]
+    ]
+  },
+  "QA03-48-2": {
+    "steps": [
+      "Extract S and P",
+      "Reduce the squared sum",
+      "Evaluate target power"
+    ],
+    "prevention": "The second subtraction uses P², not P.",
+    "trace": [
+      "(x−y)²=(x+y)²−4xy=14²−4×40=36."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "S",
+        "14"
+      ],
+      [
+        "P",
+        "40"
+      ],
+      [
+        "Target",
+        "36"
+      ]
+    ]
+  },
+  "QA03-48-3": {
+    "steps": [
+      "Record domain",
+      "Substitute and factor",
+      "Reject extraneous root"
+    ],
+    "prevention": "Never accept a negative right-hand side after squaring.",
+    "trace": [
+      "Put u=x−2≥0. Then u²−u−12=0, so u=4 or -3. Reject -3; x=6. Requested value 6."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Valid u",
+        "4"
+      ],
+      [
+        "Rejected u",
+        "-3"
+      ],
+      [
+        "x",
+        "6"
+      ]
+    ]
+  },
+  "QA03-48-4": {
+    "steps": [
+      "Exclude zero",
+      "Factor using Vieta",
+      "Apply branch restriction"
+    ],
+    "prevention": "Multiplying by x is valid only when x≠0.",
+    "trace": [
+      "Multiply by x≠0: x²−10x+21=0=(x−3)(x−7). Restriction x>3 selects 7; requested value 7."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Roots",
+        "3, 7"
+      ],
+      [
+        "Allowed",
+        "7"
+      ],
+      [
+        "Target",
+        "7"
+      ]
+    ]
+  },
+  "QA03-48-5": {
+    "steps": [
+      "Require positive arguments",
+      "Convert log sum to product",
+      "Verify original domain"
+    ],
+    "prevention": "A positive product of two negative arguments does not make the original logs valid.",
+    "trace": [
+      "Require x>5. Put t=x−5>0; t(t+2)=8. Thus t=2 or −4; reject the negative root. x=7, target 7."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Domain",
+        "x>5"
+      ],
+      [
+        "Valid t",
+        "2"
+      ],
+      [
+        "Target",
+        "7"
+      ]
+    ]
+  },
+  "QA03-49-1": {
+    "steps": [
+      "Extract root midpoint",
+      "Use discriminant or half-gap",
+      "Recover parameter"
+    ],
+    "prevention": "Do not confuse half the separation with the whole separation.",
+    "trace": [
+      "The midpoint is 5 and half-gap is 2. Roots 3 and 7; product c=21. Requested value 21."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Midpoint",
+        "5"
+      ],
+      [
+        "Half-gap",
+        "2"
+      ],
+      [
+        "Parameter",
+        "21"
+      ]
+    ]
+  },
+  "QA03-49-2": {
+    "steps": [
+      "Identify given invariants",
+      "Form squared difference",
+      "Apply ordering"
+    ],
+    "prevention": "A difference has two signs unless an order is specified.",
+    "trace": [
+      "(x−y)²=2×52−10²=4; x>y gives x−y=2. Also xy=(10²−52)/2=24. Requested value 2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Positive gap",
+        "2"
+      ],
+      [
+        "Product",
+        "24"
+      ]
+    ]
+  },
+  "QA03-49-3": {
+    "steps": [
+      "Compare coefficient ratios",
+      "Set determinant to zero",
+      "Check constants"
+    ],
+    "prevention": "A zero determinant alone also allows infinitely many solutions.",
+    "trace": [
+      "Parallel coefficient rows require m/3=4/2=2, hence m=6. But 11≠2×5, so the lines are distinct and inconsistent."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Row multiplier",
+        "2"
+      ],
+      [
+        "Expected constant",
+        "10"
+      ],
+      [
+        "Actual constant",
+        "11"
+      ],
+      [
+        "m",
+        "6"
+      ]
+    ]
+  },
+  "QA03-50-1": {
+    "steps": [
+      "Eliminate y",
+      "Convert to distance bound",
+      "Count feasible integers"
+    ],
+    "prevention": "Count ordered pairs only when the question specifies them.",
+    "trace": [
+      "xy=5²−(x−5)²≥21 gives |x−5|≤2. Thus x ranges from 3 to 7. Count 5."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Lower x",
+        "3"
+      ],
+      [
+        "Upper x",
+        "7"
+      ],
+      [
+        "Count",
+        "5"
+      ]
+    ]
+  },
+  "QA03-50-2": {
+    "steps": [
+      "Set nonnegative substitution",
+      "Solve for distance",
+      "Recover both roots"
+    ],
+    "prevention": "Reject negative u; u=0 yields only one root.",
+    "trace": [
+      "Let u=|x−5|≥0. u²+u−6=0 has roots 2 and −3; reject the negative value. Then x=5±2; product=21."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Distance",
+        "2"
+      ],
+      [
+        "Roots",
+        "3, 7"
+      ],
+      [
+        "Target",
+        "21"
+      ]
+    ]
+  },
+  "QA03-50-3": {
+    "steps": [
+      "Use endpoint average",
+      "Find first term",
+      "Recover common difference"
+    ],
+    "prevention": "Use n−1 gaps, not n.",
+    "trace": [
+      "Endpoint average gives first term 2×32/4−11=5. Difference (11−5)/3=2. Requested value 2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "First term",
+        "5"
+      ],
+      [
+        "Last term",
+        "11"
+      ],
+      [
+        "Difference",
+        "2"
+      ]
+    ]
+  },
+  "QA03-51-1": {
+    "steps": [
+      "Eliminate one variable",
+      "Locate vertex",
+      "Check feasible boundary"
+    ],
+    "prevention": "Balancing x=y is not the right condition for a weighted budget.",
+    "trace": [
+      "xy=x(20−2x)=50−2(x−5)². Vertex 5 is excluded; nearest feasible x=7, y=6. Requested value 42."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Unconstrained x",
+        "5"
+      ],
+      [
+        "Feasible optimum x",
+        "7"
+      ],
+      [
+        "Optimal y",
+        "6"
+      ]
+    ]
+  },
+  "QA03-51-2": {
+    "steps": [
+      "Undo outer operation",
+      "Solve both linear branches",
+      "Find requested root expression"
+    ],
+    "prevention": "Do not take only the positive square-root branch.",
+    "trace": [
+      "(2x+2−12)²=16, so 2x−10=±4. The roots are 3, 7; product=21."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Preimages",
+        "3, 7"
+      ],
+      [
+        "Target",
+        "21"
+      ]
+    ]
+  },
+  "QA03-51-3": {
+    "steps": [
+      "Substitute positive t",
+      "Factor quadratic",
+      "Recover valid exponents"
+    ],
+    "prevention": "A nonpositive substituted root has no real logarithm.",
+    "trace": [
+      "Let t=2ˣ>0. Factor t²−6t+8=(t−2)(t−4). Both t values are positive, so x=1 or 2. Requested value 3."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Substitution roots",
+        "2, 4"
+      ],
+      [
+        "Exponents",
+        "1, 2"
+      ],
+      [
+        "Target",
+        "3"
+      ]
+    ]
+  }
+}
