@@ -11,3 +11,19 @@ test('Learning owns its scroll, footer and shell remain pinned, next concept res
 test('LR mastery starts exact unseen 60-question test and can discard without recording',async({page})=>{await navigate(page,'CET tests');await expect(page.getByRole('heading',{name:'LR mastery · AIR 1 training'})).toBeVisible();await page.getByRole('button',{name:'Start LR mastery test'}).click();await expect(page.getByRole('heading',{name:'Question 1 / 60'})).toBeVisible();await page.getByRole('button',{name:'Discard test',exact:true}).click();await page.getByRole('button',{name:'Discard without saving'}).click();await expect(page.getByRole('status').filter({hasText:'Session discarded'})).toBeVisible();await expect(page.getByRole('button',{name:'Start LR mastery test'})).toBeEnabled()});
 
 test('Live LR integrity audit exposes actual registered bank counts',async({page})=>{await navigate(page,'Content quality');await page.getByRole('combobox',{name:'Workspace'}).click();await page.getByRole('option',{name:'LR integrity audit'}).click();await expect(page.getByRole('heading',{name:'Live LR inventory audit'})).toBeVisible();await expect(page.getByRole('heading',{name:'Chapter inventory'})).toBeVisible();await expect(page.getByRole('button',{name:'Export LR audit'})).toBeEnabled();});
+
+
+test('Minimal Monochrome shell is unified and content stays distinct in both appearances',async({page})=>{
+ const shell=()=>page.evaluate(()=>{const bg=(selector:string)=>getComputedStyle(document.querySelector(selector)!).backgroundColor;return {sidebar:bg('.sidebar'),topbar:bg('.topbar'),workspace:bg('.workspace'),primary:getComputedStyle(document.documentElement).getPropertyValue('--primary').trim()}});
+ const light=await shell();expect(light.sidebar).toBe('rgb(240, 240, 240)');expect(light.topbar).toBe(light.sidebar);expect(light.workspace).toBe('rgb(255, 255, 255)');expect(light.primary.toLowerCase()).toBe('#27272a');
+ await page.getByRole('button',{name:'Toggle theme'}).click();await expect(page.locator('html')).toHaveAttribute('data-theme','dark');const dark=await shell();expect(dark.topbar).toBe(dark.sidebar);expect(dark.workspace).not.toBe(dark.sidebar);expect(dark.primary.toLowerCase()).toBe('#f4f4f5');
+ await page.reload();await expect(page.locator('html')).toHaveAttribute('data-theme','dark');expect((await shell()).sidebar).toBe(dark.sidebar);
+});
+
+test('Every primary navigation route renders without page errors',async({page})=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const name of ['Exam roadmap','Daily planner','PYQ weightage','Chapterwise Learning','Daily 60m revision','Notebook','Practice','Concept drills','CET tests','Revision','Error log','Analytics','Content quality','Settings','Dashboard']){
+  await navigate(page,name);await expect(page.locator('.workspace')).toBeVisible();await expect(page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name,exact:true})).toHaveAttribute('aria-current','page');
+  await expect.poll(()=>page.locator('.workspace').evaluate(e=>e.scrollWidth<=e.clientWidth+1)).toBe(true);
+ }expect(errors).toEqual([]);
+});
