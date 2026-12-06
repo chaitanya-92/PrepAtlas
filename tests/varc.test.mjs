@@ -434,3 +434,12 @@ test('Vocabulary final batch: 400 questions, all 17 concepts and cumulative stru
  const lastSlots=[0,0,0,0,0];for(const q of last){assert.equal(q.source,'pyq-pattern-original');assert.ok(q.solution.length>=65);lastSlots[q.options.indexOf(q.answer)]++;if(q.format==='single-filler')assert.equal((q.prompt.match(/___/g)||[]).length,1);}assert.ok(lastSlots.every(n=>n===5||n===6));
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');for(let i=1;i<=8;i++)assert.ok(vocabularyRegistered(index,'vocabularyAir1Batch'+i));
 });
+
+test('Grammar AIR 1 batch 1: foundational grammar and subject verb agreement',()=>{
+ const bank=read('varc/grammar-air1-batch1.json'),prior=read('varc/grammar-practice.json'),ids=new Set(read('varc/grammar.json').flatMap(m=>m.concepts).map(c=>c.id)),slots=[0,0,0,0,0],counts={};
+ assert.equal(bank.length,40);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,90);assert.equal(new Set([...prior,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,90);
+ for(const q of [...prior,...bank]){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution&&q.expected>0);}
+ for(const q of bank){slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=65);assert.equal(q.source,'original-practice');counts[q.concept]=(counts[q.concept]||0)+1;}
+ assert.deepEqual(slots,[8,8,8,8,8]);assert.deepEqual(counts,{'VARC-GR-1-1':5,'VARC-GR-1-2':5,'VARC-GR-1-3':5,'VARC-GR-1-4':5,'VARC-GR-3-1':5,'VARC-GR-3-2':5,'VARC-GR-2-4':10});
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'grammar',title:'Grammar',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('grammarAir1Batch1'));
+});
