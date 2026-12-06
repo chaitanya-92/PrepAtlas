@@ -1,0 +1,424 @@
+{
+  "QA03-30-1": {
+    "steps": [
+      "Check base and argument",
+      "Write equivalent power",
+      "Read exponent"
+    ],
+    "prevention": "Base 1 and nonpositive arguments are forbidden.",
+    "trace": [
+      "2^(-6)=1/64. The inverse power gives -6."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Base",
+        "2"
+      ],
+      [
+        "Argument",
+        "1/64"
+      ],
+      [
+        "Answer",
+        "-6"
+      ]
+    ]
+  },
+  "QA03-30-2": {
+    "steps": [
+      "Identify operation",
+      "Convert to powers",
+      "Combine exponents"
+    ],
+    "prevention": "There is no log addition law for M+N.",
+    "trace": [
+      "The logarithms equal 2 and 1. 2+1=3."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "First log",
+        "2"
+      ],
+      [
+        "Second log",
+        "1"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-30-3": {
+    "steps": [
+      "Find common base",
+      "Equate exponents",
+      "Reduce fraction"
+    ],
+    "prevention": "Do not invert the exponent ratio.",
+    "trace": [
+      "The base is 2^2 and argument 2^1; 2x=1, hence x=1/2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Base exponent",
+        "2"
+      ],
+      [
+        "Argument exponent",
+        "1"
+      ],
+      [
+        "Answer",
+        "1/2"
+      ]
+    ]
+  },
+  "QA03-30-4": {
+    "steps": [
+      "Choose common base",
+      "Cancel intermediate logarithms",
+      "Evaluate remaining ratio"
+    ],
+    "prevention": "Intermediate bases cannot be 1.",
+    "trace": [
+      "Change base to 2: (3/2)×(1/3)=1/2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "First factor",
+        "3/2"
+      ],
+      [
+        "Second factor",
+        "1/3"
+      ],
+      [
+        "Answer",
+        "1/2"
+      ]
+    ]
+  },
+  "QA03-31-1": {
+    "steps": [
+      "Convert to power equation",
+      "Solve for positive base",
+      "Verify restrictions"
+    ],
+    "prevention": "Reject zero, negative and unit bases.",
+    "trace": [
+      "b^(2)=4=2^2; the positive base is 2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Exponent",
+        "2"
+      ],
+      [
+        "Argument",
+        "4"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-31-2": {
+    "steps": [
+      "Write all domain restrictions",
+      "Intersect intervals",
+      "Remove base-one point"
+    ],
+    "prevention": "An argument of zero is undefined.",
+    "trace": [
+      "Require 2<x<7, excluding 3 because base 1 is invalid. Count=3."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Lower bound",
+        "2"
+      ],
+      [
+        "Upper bound",
+        "7"
+      ],
+      [
+        "Excluded value",
+        "3"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-32-1": {
+    "steps": [
+      "Require each argument positive",
+      "Solve product equation",
+      "Reject extraneous roots"
+    ],
+    "prevention": "A positive product may have two negative factors.",
+    "trace": [
+      "Domain x>4. Product equation has candidates 5 and 1. Only 5 lies in the domain."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Domain",
+        "x>4"
+      ],
+      [
+        "Product",
+        "3"
+      ],
+      [
+        "Rejected root",
+        "1"
+      ],
+      [
+        "Answer",
+        "5"
+      ]
+    ]
+  },
+  "QA03-32-2": {
+    "steps": [
+      "Record original domain",
+      "Combine quotient",
+      "Solve and verify"
+    ],
+    "prevention": "A positive quotient does not guarantee positive individual arguments.",
+    "trace": [
+      "Domain x>4. Equate quotient to 2; (2−1)x=6. Valid x=6."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Domain",
+        "x>4"
+      ],
+      [
+        "Ratio",
+        "2"
+      ],
+      [
+        "Answer",
+        "6"
+      ]
+    ]
+  },
+  "QA03-32-3": {
+    "steps": [
+      "Rewrite common base",
+      "Equate exponents",
+      "Solve linear equation"
+    ],
+    "prevention": "Equal exponents cannot be inferred until bases match.",
+    "trace": [
+      "RHS=2^(2x+2). Equating exponents gives x=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Common base",
+        "2"
+      ],
+      [
+        "Net coefficient",
+        "1"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-32-4": {
+    "steps": [
+      "Substitute T=b^x",
+      "Factor and filter positive roots",
+      "Recover and aggregate x"
+    ],
+    "prevention": "Negative T cannot equal a positive-base exponential.",
+    "trace": [
+      "Set T=2^x>0. T roots 2, 8. Exponents 1,3; sum=4."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "First T",
+        "2"
+      ],
+      [
+        "Second T",
+        "8"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-33-1": {
+    "steps": [
+      "Require U>0",
+      "Exponentiate preserving order",
+      "Count valid integers"
+    ],
+    "prevention": "Exclude argument zero even for inclusive comparisons.",
+    "trace": [
+      "Increasing base preserves the comparison. Require 0<x−2<2. Count=1."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Lower endpoint",
+        "2"
+      ],
+      [
+        "Upper endpoint",
+        "4"
+      ],
+      [
+        "Upper boundary",
+        "Excluded"
+      ],
+      [
+        "Answer",
+        "1"
+      ]
+    ]
+  },
+  "QA03-33-2": {
+    "steps": [
+      "Identify decreasing base",
+      "Reverse comparison",
+      "Intersect valid domain"
+    ],
+    "prevention": "Do not reverse twice.",
+    "trace": [
+      "Decreasing base reverses the comparison. Require 0<x−2<2. Count=1."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Lower endpoint",
+        "2"
+      ],
+      [
+        "Upper endpoint",
+        "4"
+      ],
+      [
+        "Upper boundary",
+        "Excluded"
+      ],
+      [
+        "Answer",
+        "1"
+      ]
+    ]
+  },
+  "QA03-34-1": {
+    "steps": [
+      "Check base restrictions",
+      "Recover squared base",
+      "Solve both square branches"
+    ],
+    "prevention": "The variable x itself need not be positive.",
+    "trace": [
+      "Recovered base 4>1. Solve (x−3)²=4: x=1, 5; sum=6."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Recovered base",
+        "4"
+      ],
+      [
+        "Roots",
+        "1, 5"
+      ],
+      [
+        "Answer",
+        "6"
+      ]
+    ]
+  },
+  "QA03-34-2": {
+    "steps": [
+      "Substitute logarithm",
+      "Factor quadratic",
+      "Recover positive x values"
+    ],
+    "prevention": "Do not reject negative logarithms.",
+    "trace": [
+      "L roots 2, -1. Then x=4, 1/2. Product=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Log roots",
+        "2, -1"
+      ],
+      [
+        "Original roots",
+        "4, 1/2"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  }
+}
