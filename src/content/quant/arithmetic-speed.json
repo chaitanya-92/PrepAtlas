@@ -14,21 +14,21 @@
         "seconds": 15,
         "example": "Find 467+298.",
         "answer": "765",
-        "solution": "467+300−(2)=765.",
+        "solution": "Round 298 to 300; signed correction=-2. 467+300=767; 767+(-2)=765.",
         "variant": {
           "question": "Find 589+397.",
           "answer": "986",
-          "solution": "589+400−(3)=986."
+          "solution": "Round 397 to 400; signed correction=-3. 589+400=989; 989+(-3)=986."
         },
         "advanced": {
           "question": "Find 1487+998.",
           "answer": "2485",
-          "solution": "1487+1000−(2)=2485."
+          "solution": "Round 998 to 1000; signed correction=-2. 1487+1000=2487; 2487+(-2)=2485."
         },
         "check": {
           "question": "Find 725+499.",
           "answer": "1224",
-          "feedback": "725+500−(1)=1224."
+          "feedback": "Round 499 to 500; signed correction=-1. 725+500=1225; 1225+(-1)=1224."
         }
       },
       {
@@ -65,26 +65,26 @@
         "clue": "Squares near 100",
         "explanation": "(100+d)²=10000+200d+d².",
         "method": "Compute signed d, then its square.",
-        "shortcut": "Near 100 this avoids long multiplication.",
+        "shortcut": "General form (B+d)²=B²+2Bd+d²; choose a convenient B, and keep signed d.",
         "trap": "The middle term is signed; d² is nonnegative.",
         "seconds": 20,
         "example": "Find 98².",
         "answer": "9604",
-        "solution": "10000+200×(-2)+(-2)²=9604.",
+        "solution": "98=100+(-2). Square=10000+200×(-2)+(-2)²=10000+(-400)+4=9604.",
         "variant": {
           "question": "Find 104².",
           "answer": "10816",
-          "solution": "10000+200×(4)+(4)²=10816."
+          "solution": "104=100+(4). Square=10000+200×(4)+(4)²=10000+(800)+16=10816."
         },
         "advanced": {
           "question": "Find 113².",
           "answer": "12769",
-          "solution": "10000+200×(13)+(13)²=12769."
+          "solution": "113=100+(13). Square=10000+200×(13)+(13)²=10000+(2600)+169=12769."
         },
         "check": {
           "question": "Find 97².",
           "answer": "9409",
-          "feedback": "10000+200×(-3)+(-3)²=9409."
+          "feedback": "97=100+(-3). Square=10000+200×(-3)+(-3)²=10000+(-600)+9=9409."
         }
       },
       {
@@ -132,21 +132,21 @@
         "seconds": 25,
         "example": "Evaluate (48×35)÷12.",
         "answer": "140",
-        "solution": "(48÷12)×35=140.",
+        "solution": "GCD(48,12)=12; cancel to (4×35)/1. Cancel remaining common factor 1: 4×35/1=140.",
         "variant": {
           "question": "Evaluate (75×84)÷15.",
           "answer": "420",
-          "solution": "(75÷15)×84=420."
+          "solution": "GCD(75,15)=15; cancel to (5×84)/1. Cancel remaining common factor 1: 5×84/1=420."
         },
         "advanced": {
           "question": "Evaluate (144×125)÷24.",
           "answer": "750",
-          "solution": "(144÷24)×125=750."
+          "solution": "GCD(144,24)=24; cancel to (6×125)/1. Cancel remaining common factor 1: 6×125/1=750."
         },
         "check": {
           "question": "Evaluate (96×45)÷16.",
           "answer": "270",
-          "feedback": "(96÷16)×45=270."
+          "feedback": "GCD(96,16)=16; cancel to (6×45)/1. Cancel remaining common factor 1: 6×45/1=270."
         }
       },
       {
@@ -160,21 +160,21 @@
         "seconds": 25,
         "example": "Evaluate 72÷8×3+5.",
         "answer": "32",
-        "solution": "9×3+5=32.",
+        "solution": "Division and multiplication have equal precedence. 72÷8=9; 9×3=27; add 5 to obtain 32.",
         "variant": {
           "question": "Evaluate 84÷7×4+9.",
           "answer": "57",
-          "solution": "12×4+9=57."
+          "solution": "Division and multiplication have equal precedence. 84÷7=12; 12×4=48; add 9 to obtain 57."
         },
         "advanced": {
           "question": "Evaluate 144÷12×7+13.",
           "answer": "97",
-          "solution": "12×7+13=97."
+          "solution": "Division and multiplication have equal precedence. 144÷12=12; 12×7=84; add 13 to obtain 97."
         },
         "check": {
           "question": "Evaluate 96÷8×5+11.",
           "answer": "71",
-          "feedback": "12×5+11=71."
+          "feedback": "Division and multiplication have equal precedence. 96÷8=12; 12×5=60; add 11 to obtain 71."
         }
       },
       {
