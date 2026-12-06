@@ -777,3 +777,17 @@ test('Fill in the Blanks final expansion: 200 timed exercises and cumulative cov
  for(const q of final){assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(q.expected>=30&&q.expected<=55);slots[q.options.indexOf(q.answer)]++;perConcept[q.concept]=(perConcept[q.concept]||0)+1;level[q.difficulty]=(level[q.difficulty]||0)+1;kind[q.format]=(kind[q.format]||0)+1;}
  assert.deepEqual(slots,[7,7,7,7,7]);assert.deepEqual(level,{Medium:11,Hard:24});assert.deepEqual(kind,{'single-blank':19,'double-blank':16});assert.deepEqual(lessons.map((c,i)=>perConcept[c.id]),lessons.map((c,i)=>extra.includes(i)?3:2));
 });
+
+
+test('Critical Reading AIR 1 batch 1: 45 original argument and inference questions',()=>{
+ const bank=read('varc/critical-reading-air1-batch1.json'),prior=read('varc/critical-reading-practice.json'),lessons=read('varc/critical-reading.json').flatMap(m=>m.concepts),kinds=["main-conclusion","argument-structure","claim-classification","necessary-assumption","deduction","supported-inference","strengthen","weaken","counterexample-alternative","causal-flaw","evidence-bias","logical-fallacy","author-stance","evaluate-evidence","mixed-critical-reading"];
+ const ids=new Set(),keys=new Set(),stems=new Set(lessons.flatMap(c=>[c.example,c.variant.question,c.advanced.question].map(s=>s.split('\n\n')[0]).concat(c.check.question))),counts={},slots=[0,0,0,0,0],difficulty={},formats={};
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes("import criticalReadingAir1Batch1 from './varc/critical-reading-air1-batch1.json'"));assert.ok(index.includes('questions:[...criticalReadingPractice,...criticalReadingAir1Batch1'));
+ assert.equal(bank.length,45);assert.equal(lessons.length,15);
+ for(const q of [...prior,...bank]){const key=q.prompt+'\n'+q.options.slice().sort().join('|'),ci=lessons.findIndex(c=>c.id===q.concept&&c.title===q.type);
+  assert.ok(ci>=0);assert.ok(!ids.has(q.id)&&!keys.has(key)&&!stems.has(q.prompt));ids.add(q.id);keys.add(key);stems.add(q.prompt);
+  assert.ok(q.prompt.length>70);assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution.length>35);assert.ok(Number.isFinite(q.expected)&&q.expected>0);counts[q.concept]=(counts[q.concept]||0)+1;
+  if(bank.includes(q)){assert.ok(q.prompt.length>=150&&q.solution.length>=110);assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.equal(q.format,kinds[ci]);assert.ok(['Medium','Hard'].includes(q.difficulty));assert.ok(q.expected>=45&&q.expected<=65);slots[q.options.indexOf(q.answer)]++;difficulty[q.difficulty]=(difficulty[q.difficulty]||0)+1;formats[q.format]=(formats[q.format]||0)+1;}
+ }
+ assert.equal(ids.size,75);assert.equal(keys.size,75);assert.equal(stems.size,135);assert.ok(lessons.every(c=>counts[c.id]===5));assert.deepEqual(slots,[9,9,9,9,9]);assert.deepEqual(difficulty,{Medium:15,Hard:30});assert.ok(kinds.every(k=>formats[k]===3));
+});
