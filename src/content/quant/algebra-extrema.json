@@ -1,0 +1,418 @@
+[
+  {
+    "id": "QA03-44",
+    "title": "Quadratic optimisation",
+    "concepts": [
+      {
+        "id": "QA03-44-1",
+        "title": "Quadratic minimum by completing the square",
+        "clue": "Positive coefficient of x²; unrestricted real variable.",
+        "explanation": "a(x−h)²+k≥k for a>0, with equality at x=h.",
+        "method": "Complete the square and read the constant.",
+        "shortcut": "For ax²+bx+c, vertex value c−b²/(4a).",
+        "trap": "A negative leading coefficient gives a maximum, not a minimum.",
+        "seconds": 35,
+        "example": "Find the minimum of 2x²−8x+15 over real x.",
+        "answer": "7",
+        "solution": "Complete the square: 2(x−2)²+7. Since the square is nonnegative, minimum 7 occurs at x=2.",
+        "variant": {
+          "question": "Find the minimum of 3x²−18x+37 over real x.",
+          "answer": "10",
+          "solution": "Complete the square: 3(x−3)²+10. Since the square is nonnegative, minimum 10 occurs at x=3."
+        },
+        "advanced": {
+          "question": "Find the minimum of 4x²−32x+77 over real x.",
+          "answer": "13",
+          "solution": "Complete the square: 4(x−4)²+13. Since the square is nonnegative, minimum 13 occurs at x=4."
+        },
+        "check": {
+          "question": "Find the minimum of 5x²−50x+141 over real x.",
+          "answer": "16",
+          "feedback": "Complete the square: 5(x−5)²+16. Since the square is nonnegative, minimum 16 occurs at x=5."
+        }
+      },
+      {
+        "id": "QA03-44-2",
+        "title": "Quadratic maximum and optimum input",
+        "clue": "Negative coefficient of x².",
+        "explanation": "−a(x−h)²+k≤k for a>0; equality at h.",
+        "method": "Rewrite as a negative square plus constant.",
+        "shortcut": "For −ax²+bx+c, maximum c+b²/(4a).",
+        "trap": "Distinguish the maximum value from its attaining input.",
+        "seconds": 35,
+        "example": "Find the maximum of −2x²+8x+(-1) over real x.",
+        "answer": "7",
+        "solution": "Rewrite as 7−2(x−2)². The maximum is 7 at x=2.",
+        "variant": {
+          "question": "Find the maximum of −3x²+18x+(-17) over real x.",
+          "answer": "10",
+          "solution": "Rewrite as 10−3(x−3)². The maximum is 10 at x=3."
+        },
+        "advanced": {
+          "question": "Find the maximum of −4x²+32x+(-51) over real x.",
+          "answer": "13",
+          "solution": "Rewrite as 13−4(x−4)². The maximum is 13 at x=4."
+        },
+        "check": {
+          "question": "Find the maximum of −5x²+50x+(-109) over real x.",
+          "answer": "16",
+          "feedback": "Rewrite as 16−5(x−5)². The maximum is 16 at x=5."
+        }
+      },
+      {
+        "id": "QA03-44-3",
+        "title": "Restricted quadratic minimum",
+        "clue": "Quadratic with a closed real interval.",
+        "explanation": "The nearest feasible point to the vertex minimizes an upward quadratic.",
+        "method": "Find vertex, clamp it to the interval, evaluate.",
+        "shortcut": "If the vertex lies outside, choose the nearer endpoint.",
+        "trap": "An unconstrained vertex may not be feasible.",
+        "seconds": 45,
+        "example": "For real x in [3, 6], find the minimum of 2(x−2)²+7.",
+        "answer": "9",
+        "solution": "Vertex 2 is outside the interval. Nearest endpoint 3 is 1 units away; value 2×1²+7=9.",
+        "variant": {
+          "question": "For real x in [-3, 1], find the minimum of 3(x−3)²+10.",
+          "answer": "22",
+          "solution": "Vertex 3 is outside the interval. Nearest endpoint 1 is 2 units away; value 3×2²+10=22."
+        },
+        "advanced": {
+          "question": "For real x in [7, 12], find the minimum of 4(x−4)²+13.",
+          "answer": "49",
+          "solution": "Vertex 4 is outside the interval. Nearest endpoint 7 is 3 units away; value 4×3²+13=49."
+        },
+        "check": {
+          "question": "For real x in [-2, 4], find the minimum of 5(x−5)²+16.",
+          "answer": "21",
+          "feedback": "Vertex 5 is outside the interval. Nearest endpoint 4 is 1 units away; value 5×1²+16=21."
+        }
+      },
+      {
+        "id": "QA03-44-4",
+        "title": "Integer quadratic optimisation",
+        "clue": "Integer variable and a half-integer vertex.",
+        "explanation": "For an upward quadratic, compare the nearest admissible integers to its real vertex.",
+        "method": "Find real vertex, inspect floor and ceiling.",
+        "shortcut": "A half-integer vertex gives two equal minima when both are allowed.",
+        "trap": "Do not round the optimal value instead of the input.",
+        "seconds": 45,
+        "example": "Find the minimum of 2(2x−5)²+7 for integer x.",
+        "answer": "9",
+        "solution": "The real vertex is 2+1/2. Integers 2 and 3 make the squared term 1, so minimum 2+7=9.",
+        "variant": {
+          "question": "Find the minimum of 3(2x−7)²+10 for integer x.",
+          "answer": "13",
+          "solution": "The real vertex is 3+1/2. Integers 3 and 4 make the squared term 1, so minimum 3+10=13."
+        },
+        "advanced": {
+          "question": "Find the minimum of 4(2x−9)²+13 for integer x.",
+          "answer": "17",
+          "solution": "The real vertex is 4+1/2. Integers 4 and 5 make the squared term 1, so minimum 4+13=17."
+        },
+        "check": {
+          "question": "Find the minimum of 5(2x−11)²+16 for integer x.",
+          "answer": "21",
+          "feedback": "The real vertex is 5+1/2. Integers 5 and 6 make the squared term 1, so minimum 5+16=21."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-45",
+    "title": "AM–GM and fixed quantities",
+    "concepts": [
+      {
+        "id": "QA03-45-1",
+        "title": "Fixed-sum maximum product",
+        "clue": "Two nonnegative numbers with a fixed sum.",
+        "explanation": "xy≤(x+y)²/4; equality x=y.",
+        "method": "Substitute y=S−x or apply AM–GM.",
+        "shortcut": "For even integer S, balanced factors give the maximum.",
+        "trap": "AM–GM requires nonnegative terms.",
+        "seconds": 30,
+        "example": "Two nonnegative real numbers sum to 4. What is their largest possible product?",
+        "answer": "4",
+        "solution": "By AM–GM, xy≤((4)/2)²=4, attained at x=y=2.",
+        "variant": {
+          "question": "Two nonnegative real numbers sum to 6. What is their largest possible product?",
+          "answer": "9",
+          "solution": "By AM–GM, xy≤((6)/2)²=9, attained at x=y=3."
+        },
+        "advanced": {
+          "question": "Two nonnegative real numbers sum to 8. What is their largest possible product?",
+          "answer": "16",
+          "solution": "By AM–GM, xy≤((8)/2)²=16, attained at x=y=4."
+        },
+        "check": {
+          "question": "Two nonnegative real numbers sum to 10. What is their largest possible product?",
+          "answer": "25",
+          "feedback": "By AM–GM, xy≤((10)/2)²=25, attained at x=y=5."
+        }
+      },
+      {
+        "id": "QA03-45-2",
+        "title": "Fixed-product minimum sum",
+        "clue": "Positive variables with fixed product.",
+        "explanation": "x+y≥2√(xy), equality x=y.",
+        "method": "Take the square root of the product and double it.",
+        "shortcut": "For a perfect-square product, the equality pair is immediate.",
+        "trap": "If negatives are allowed, this lower bound is invalid.",
+        "seconds": 30,
+        "example": "Two positive real numbers have product 4. Find the least possible sum.",
+        "answer": "4",
+        "solution": "AM–GM gives x+y≥2√4=4, attained at x=y=2.",
+        "variant": {
+          "question": "Two positive real numbers have product 9. Find the least possible sum.",
+          "answer": "6",
+          "solution": "AM–GM gives x+y≥2√9=6, attained at x=y=3."
+        },
+        "advanced": {
+          "question": "Two positive real numbers have product 16. Find the least possible sum.",
+          "answer": "8",
+          "solution": "AM–GM gives x+y≥2√16=8, attained at x=y=4."
+        },
+        "check": {
+          "question": "Two positive real numbers have product 25. Find the least possible sum.",
+          "answer": "10",
+          "feedback": "AM–GM gives x+y≥2√25=10, attained at x=y=5."
+        }
+      },
+      {
+        "id": "QA03-45-3",
+        "title": "Weighted reciprocal optimisation",
+        "clue": "Expression ax+b/x with x>0.",
+        "explanation": "ax+b/x≥2√(ab) for a,b>0; equality at x=√(b/a).",
+        "method": "Apply AM–GM to the two weighted terms.",
+        "shortcut": "Balance terms, not necessarily x and 1/x.",
+        "trap": "The candidate must be in the original domain.",
+        "seconds": 45,
+        "example": "For x>0, find the minimum of 2x+8/x.",
+        "answer": "8",
+        "solution": "AM–GM gives at least 2√(2×8)=8. Equality requires 2x=8/x, hence x=2.",
+        "variant": {
+          "question": "For x>0, find the minimum of 3x+27/x.",
+          "answer": "18",
+          "solution": "AM–GM gives at least 2√(3×27)=18. Equality requires 3x=27/x, hence x=3."
+        },
+        "advanced": {
+          "question": "For x>0, find the minimum of 4x+64/x.",
+          "answer": "32",
+          "solution": "AM–GM gives at least 2√(4×64)=32. Equality requires 4x=64/x, hence x=4."
+        },
+        "check": {
+          "question": "For x>0, find the minimum of 5x+125/x.",
+          "answer": "50",
+          "feedback": "AM–GM gives at least 2√(5×125)=50. Equality requires 5x=125/x, hence x=5."
+        }
+      },
+      {
+        "id": "QA03-45-4",
+        "title": "Minimum sum of squares",
+        "clue": "Fixed sum with multiple terms.",
+        "explanation": "x²+y²≥(x+y)²/2, equality x=y; equivalently (x−y)²≥0.",
+        "method": "Rewrite via sum and squared difference.",
+        "shortcut": "For n real numbers with sum S, minimum squared sum is S²/n.",
+        "trap": "An extra inequality may prevent the equality case.",
+        "seconds": 35,
+        "example": "If real x+y=4, find the minimum possible value of x²+y².",
+        "answer": "8",
+        "solution": "2(x²+y²)=(x+y)²+(x−y)²≥16. Equality at x=y=2; minimum 8.",
+        "variant": {
+          "question": "If real x+y=6, find the minimum possible value of x²+y².",
+          "answer": "18",
+          "solution": "2(x²+y²)=(x+y)²+(x−y)²≥36. Equality at x=y=3; minimum 18."
+        },
+        "advanced": {
+          "question": "If real x+y=8, find the minimum possible value of x²+y².",
+          "answer": "32",
+          "solution": "2(x²+y²)=(x+y)²+(x−y)²≥64. Equality at x=y=4; minimum 32."
+        },
+        "check": {
+          "question": "If real x+y=10, find the minimum possible value of x²+y².",
+          "answer": "50",
+          "feedback": "2(x²+y²)=(x+y)²+(x−y)²≥100. Equality at x=y=5; minimum 50."
+        }
+      },
+      {
+        "id": "QA03-45-5",
+        "title": "Three-variable maximum product",
+        "clue": "Three nonnegative numbers with fixed sum.",
+        "explanation": "xyz≤(S/3)³ by AM–GM; equality x=y=z.",
+        "method": "Divide sum into three equal parts.",
+        "shortcut": "Use AM–GM over all three terms, not just two.",
+        "trap": "Integer or distinctness restrictions may invalidate equal allocation.",
+        "seconds": 45,
+        "example": "Three nonnegative real numbers sum to 6. Find their maximum product.",
+        "answer": "8",
+        "solution": "AM–GM: xyz≤((6)/3)³=8; equality when all three equal 2.",
+        "variant": {
+          "question": "Three nonnegative real numbers sum to 9. Find their maximum product.",
+          "answer": "27",
+          "solution": "AM–GM: xyz≤((9)/3)³=27; equality when all three equal 3."
+        },
+        "advanced": {
+          "question": "Three nonnegative real numbers sum to 12. Find their maximum product.",
+          "answer": "64",
+          "solution": "AM–GM: xyz≤((12)/3)³=64; equality when all three equal 4."
+        },
+        "check": {
+          "question": "Three nonnegative real numbers sum to 15. Find their maximum product.",
+          "answer": "125",
+          "feedback": "AM–GM: xyz≤((15)/3)³=125; equality when all three equal 5."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-46",
+    "title": "Constrained and discrete optimisation",
+    "concepts": [
+      {
+        "id": "QA03-46-1",
+        "title": "Bounded fixed-sum product",
+        "clue": "Fixed sum but one variable has a restrictive lower bound.",
+        "explanation": "Product is a downward quadratic; clamp its vertex to the feasible interval.",
+        "method": "Substitute the second variable and identify the feasible interval.",
+        "shortcut": "If the lower bound exceeds S/2, product decreases throughout feasible range.",
+        "trap": "Do not use the unconstrained equal pair.",
+        "seconds": 55,
+        "example": "Nonnegative real x,y satisfy x+y=8 and x≥5. Find the largest xy.",
+        "answer": "15",
+        "solution": "Balanced x=4 is infeasible. On [5, 8], x(8−x) decreases, so maximum is 5×3=15.",
+        "variant": {
+          "question": "Nonnegative real x,y satisfy x+y=12 and x≥8. Find the largest xy.",
+          "answer": "32",
+          "solution": "Balanced x=6 is infeasible. On [8, 12], x(12−x) decreases, so maximum is 8×4=32."
+        },
+        "advanced": {
+          "question": "Nonnegative real x,y satisfy x+y=16 and x≥11. Find the largest xy.",
+          "answer": "55",
+          "solution": "Balanced x=8 is infeasible. On [11, 16], x(16−x) decreases, so maximum is 11×5=55."
+        },
+        "check": {
+          "question": "Nonnegative real x,y satisfy x+y=20 and x≥11. Find the largest xy.",
+          "answer": "99",
+          "feedback": "Balanced x=10 is infeasible. On [11, 20], x(20−x) decreases, so maximum is 11×9=99."
+        }
+      },
+      {
+        "id": "QA03-46-2",
+        "title": "Odd-sum integer product",
+        "clue": "Positive integers with odd fixed sum.",
+        "explanation": "The product is maximized by adjacent integers around half the sum.",
+        "method": "Use floor(S/2) and ceiling(S/2).",
+        "shortcut": "For odd S, max product=(S²−1)/4.",
+        "trap": "The real-number maximum S²/4 is not attainable.",
+        "seconds": 35,
+        "example": "Two positive integers sum to 5. Find the maximum product.",
+        "answer": "6",
+        "solution": "Closest integer pair is 2, 3. Any move away from balance reduces product, so maximum 6.",
+        "variant": {
+          "question": "Two positive integers sum to 7. Find the maximum product.",
+          "answer": "12",
+          "solution": "Closest integer pair is 3, 4. Any move away from balance reduces product, so maximum 12."
+        },
+        "advanced": {
+          "question": "Two positive integers sum to 9. Find the maximum product.",
+          "answer": "20",
+          "solution": "Closest integer pair is 4, 5. Any move away from balance reduces product, so maximum 20."
+        },
+        "check": {
+          "question": "Two positive integers sum to 11. Find the maximum product.",
+          "answer": "30",
+          "feedback": "Closest integer pair is 5, 6. Any move away from balance reduces product, so maximum 30."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-47",
+    "title": "Exam applications",
+    "concepts": [
+      {
+        "id": "QA03-47-1",
+        "title": "Fencing and area optimisation",
+        "clue": "Three fenced sides against a wall.",
+        "explanation": "With total fencing L, length=L−2w; area=w(L−2w).",
+        "method": "Express area in one variable; maximize at w=L/4.",
+        "shortcut": "At optimum, wall-parallel side is twice the perpendicular side.",
+        "trap": "Do not use the four-side perimeter equation.",
+        "seconds": 60,
+        "example": "A rectangular enclosure uses 8 m of fencing for three sides, with an existing straight wall forming the fourth. Find maximum area in square metres.",
+        "answer": "8",
+        "solution": "Let width w be perpendicular to the wall. A=w(8−2w)=8−2(w−2)². Maximum at w=2, length=4, area=8.",
+        "variant": {
+          "question": "A rectangular enclosure uses 12 m of fencing for three sides, with an existing straight wall forming the fourth. Find maximum area in square metres.",
+          "answer": "18",
+          "solution": "Let width w be perpendicular to the wall. A=w(12−2w)=18−2(w−3)². Maximum at w=3, length=6, area=18."
+        },
+        "advanced": {
+          "question": "A rectangular enclosure uses 16 m of fencing for three sides, with an existing straight wall forming the fourth. Find maximum area in square metres.",
+          "answer": "32",
+          "solution": "Let width w be perpendicular to the wall. A=w(16−2w)=32−2(w−4)². Maximum at w=4, length=8, area=32."
+        },
+        "check": {
+          "question": "A rectangular enclosure uses 20 m of fencing for three sides, with an existing straight wall forming the fourth. Find maximum area in square metres.",
+          "answer": "50",
+          "feedback": "Let width w be perpendicular to the wall. A=w(20−2w)=50−2(w−5)². Maximum at w=5, length=10, area=50."
+        }
+      },
+      {
+        "id": "QA03-47-2",
+        "title": "Revenue optimisation under linear demand",
+        "clue": "Price rises while quantity falls linearly.",
+        "explanation": "Revenue is price times quantity, yielding a concave quadratic.",
+        "method": "Express both in one decision variable, then check feasible range.",
+        "shortcut": "For symmetric factors (a+t)(b−t), balance the two factors.",
+        "trap": "Revenue and profit are not interchangeable.",
+        "seconds": 65,
+        "example": "A vendor sells 4 units at ₹2 each. For each ₹1 increase in price, one fewer unit sells. If the price increase is a nonnegative integer and units sold remain nonnegative, find the maximum revenue in rupees.",
+        "answer": "9",
+        "solution": "For increase t, R=(2+t)(4−t). Their sum is 6; equality at t=1, a feasible integer. Maximum revenue 9.",
+        "variant": {
+          "question": "A vendor sells 7 units at ₹3 each. For each ₹1 increase in price, one fewer unit sells. If the price increase is a nonnegative integer and units sold remain nonnegative, find the maximum revenue in rupees.",
+          "answer": "25",
+          "solution": "For increase t, R=(3+t)(7−t). Their sum is 10; equality at t=2, a feasible integer. Maximum revenue 25."
+        },
+        "advanced": {
+          "question": "A vendor sells 10 units at ₹4 each. For each ₹1 increase in price, one fewer unit sells. If the price increase is a nonnegative integer and units sold remain nonnegative, find the maximum revenue in rupees.",
+          "answer": "49",
+          "solution": "For increase t, R=(4+t)(10−t). Their sum is 14; equality at t=3, a feasible integer. Maximum revenue 49."
+        },
+        "check": {
+          "question": "A vendor sells 7 units at ₹5 each. For each ₹1 increase in price, one fewer unit sells. If the price increase is a nonnegative integer and units sold remain nonnegative, find the maximum revenue in rupees.",
+          "answer": "36",
+          "feedback": "For increase t, R=(5+t)(7−t). Their sum is 12; equality at t=1, a feasible integer. Maximum revenue 36."
+        }
+      },
+      {
+        "id": "QA03-47-3",
+        "title": "Rational-expression maximum",
+        "clue": "Positive x and a denominator containing x²+a².",
+        "explanation": "x²+a²≥2ax; therefore 2akx/(x²+a²)≤k for a,k>0.",
+        "method": "Use (x−a)²≥0 or AM–GM, then check equality.",
+        "shortcut": "Convert rational optimisation into a known nonnegative square.",
+        "trap": "Multiplication by the denominator is safe only after checking positivity.",
+        "seconds": 60,
+        "example": "For positive real x, find the maximum of 28x/(x²+4).",
+        "answer": "7",
+        "solution": "(x−2)²≥0 implies x²+4≥4x. Since denominator is positive, the ratio is at most 7, attained at x=2.",
+        "variant": {
+          "question": "For positive real x, find the maximum of 60x/(x²+9).",
+          "answer": "10",
+          "solution": "(x−3)²≥0 implies x²+9≥6x. Since denominator is positive, the ratio is at most 10, attained at x=3."
+        },
+        "advanced": {
+          "question": "For positive real x, find the maximum of 104x/(x²+16).",
+          "answer": "13",
+          "solution": "(x−4)²≥0 implies x²+16≥8x. Since denominator is positive, the ratio is at most 13, attained at x=4."
+        },
+        "check": {
+          "question": "For positive real x, find the maximum of 160x/(x²+25).",
+          "answer": "16",
+          "feedback": "(x−5)²≥0 implies x²+25≥10x. Since denominator is positive, the ratio is at most 16, attained at x=5."
+        }
+      }
+    ]
+  }
+]
