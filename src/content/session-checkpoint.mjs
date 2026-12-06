@@ -1,3 +1,4 @@
+import {validAnnotationBook} from './reading-annotations.mjs';
 // Unsubmitted work lives outside scored history, independently per study profile.
 const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
 const nonnegative=x=>Number.isFinite(x)&&x>=0;
@@ -13,6 +14,7 @@ export function validCheckpoint(d){
  if(!object(d.answers)||!object(d.times)||!object(d.scratch)||!object(d.marked)||!Object.values(d.answers).every(answer)||!Object.values(d.times).every(nonnegative)||!Object.values(d.scratch).every(x=>typeof x==='string')||!Object.values(d.marked).every(x=>typeof x==='boolean'))return false;
  const ids=new Set(d.questions.map(q=>q.id));if([...Object.keys(d.answers),...Object.keys(d.times),...Object.keys(d.marked)].some(id=>!ids.has(id)))return false;
  if(typeof d.mode!=='string'||typeof d.chapter!=='string'||typeof d.tag!=='boolean'||!nonnegative(d.deadline)||!nonnegative(d.duration)||!nonnegative(d.reused))return false;
+ if(d.readingAnnotations!==undefined&&(!validAnnotationBook(d.readingAnnotations,true)||d.kind!=='cet'))return false;
  return d.kind!=='cet'||d.duration>0&&d.deadline>0;
 }
 export function resolveCheckpoint(d,bank){

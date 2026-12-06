@@ -1,3 +1,4 @@
+import {validAnnotationBook} from './reading-annotations.mjs';
 // Validate known persisted containers before loading or overwriting a profile.
 const arrays=['archivedSessions','cetHistory','completed','attempts','tasks','revisions'];
 const maps=['dailyRevision','dailyRecall','drillProgress','reviewFlags','educatorReviews','bookPractice','recall','notes','study','examAttempts'];
@@ -8,6 +9,7 @@ export function decodeProfile(raw){
  for(const key of arrays)if(key in data&&!Array.isArray(data[key]))throw Error('Invalid profile field: '+key);
  for(const key of maps)if(key in data&&!object(data[key]))throw Error('Invalid profile field: '+key);
  for(const key of ['attempts','cetHistory','tasks','revisions','archivedSessions'])if(data[key]?.some(x=>!object(x)))throw Error('Invalid profile row: '+key);
+ if('readingAnnotations' in data&&!validAnnotationBook(data.readingAnnotations))throw Error('Invalid reading annotations');
  if('theme' in data&&!['light','dark'].includes(data.theme))throw Error('Invalid profile theme');
  return data;
 }
