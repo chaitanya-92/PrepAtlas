@@ -74,7 +74,7 @@ runs("4D-4",range(5,j=>String(b+j).repeat(j+1)),"Digit increases by one and run 
 pattern("4E-1",v?"RKT":"DMQ",12,[1,5,7],"the shortest repeated three-letter block");
 pattern("4E-2",v?"GJH":"NPS",12,[2,3,8,9],"a repeated three-letter block across boundaries");
 pattern("4E-3",v?"GHGHXTTX":"ABABXDDX",24,[2,7,13,19],"a repeated composite block containing a shorter motif and a separator");
-choice("4E-4",`Only the fragment ${v?"ABAB":"XYXY"} is given, with no rule specified. Which claim is justified?`,"Several continuations can fit",["Only a two-letter cycle is possible","The next character must be Z","The next character must repeat the final letter","The pattern is impossible"],"A finite fragment cannot uniquely specify an unrestricted rule.");
+choice("4E-4",`Only the fragment ${v?"ABAB":"XYXY"} is given, with no rule specified. Which claim is justified?`,"Several continuations can fit","A finite fragment cannot uniquely specify an unrestricted rule.",["Only a two-letter cycle is possible","The next character must be Z","The next character must repeat the final letter","The pattern is impossible"]);
 // Alphabet test
 chapter="Alphabet Test";
 letter("AT-A-1",`Find the ${9+v}th letter from the right.`,L(27-9-v),"Convert reverse rank to forward rank.");
