@@ -1,0 +1,50 @@
+/* Imported by each diagram component; never depend on the order of legacy lesson rules. */
+.pa-diagram{container-type:inline-size;box-sizing:border-box;min-width:0;width:100%;margin:9px 0 4px;padding:12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);color:var(--text);font:400 12px/1.5 var(--font-body,Inter,system-ui,sans-serif)}
+.pa-diagram-heading{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin-bottom:10px}
+.pa-diagram-heading>span{display:inline-flex;align-items:center;gap:5px;color:var(--primary);font-size:12px;font-weight:700}
+.pa-diagram-heading small{font-size:10px;color:var(--muted)}
+.pa-flow-track{display:flex;align-items:stretch;gap:5px;min-width:0}
+.pa-flow-unit{display:flex;align-items:stretch;gap:5px;flex:1 1 0;min-width:0}
+.pa-flow-card{display:flex;flex-direction:column;justify-content:center;gap:5px;flex:1 1 0;min-width:0;padding:9px 10px;min-height:78px;border:1px solid var(--border);border-radius:7px;background:var(--surface);font-size:12px;font-weight:600;line-height:1.45;overflow-wrap:anywhere}
+.pa-step-number{font-size:10px;color:var(--primary);font-weight:700;letter-spacing:.05em}
+.pa-diagram-connector{flex:0 0 19px;display:flex;align-items:center;justify-content:center;color:var(--muted);align-self:stretch}
+.pa-arrow-horizontal{display:block}.pa-arrow-vertical{display:none}
+.pa-decision-flow{display:flex;flex-direction:column;align-items:center;width:min(100%,440px);margin:0 auto}
+.pa-down-link{height:24px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.pa-decision-node{padding:7px 14px;border:1px solid var(--primary);border-radius:7px;background:var(--selected);font-size:11px;font-weight:650;text-align:center}
+.pa-fork{position:relative;width:50%;height:20px;border-top:1px solid var(--muted);border-left:1px solid var(--muted);border-right:1px solid var(--muted);margin-top:10px}
+.pa-fork::before{content:"";position:absolute;left:50%;height:10px;bottom:100%;border-left:1px solid var(--muted)}
+.pa-fork::after{content:"";position:absolute;bottom:0;left:-4px;width:6px;height:6px;border-right:1px solid var(--muted);border-bottom:1px solid var(--muted);transform:rotate(45deg)}
+.pa-outcomes{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.pa-outcome{display:flex;gap:7px;align-items:center;padding:7px 9px;border:1px solid var(--border);border-radius:7px;background:var(--surface);min-width:0}
+.pa-outcome>svg{flex:none}.pa-outcome small{font-size:9px;font-weight:700;letter-spacing:.05em}.pa-outcome strong{font-size:11px;display:block;line-height:1.4}.pa-outcome-pass{color:var(--good);border-color:var(--good)}.pa-outcome-retry{color:var(--text)}
+.pa-trap-track{display:flex;gap:8px;align-items:stretch}
+.pa-trap-card{flex:1;min-width:0;padding:9px 10px;border:1px solid var(--border);border-left:3px solid var(--bad);border-radius:6px;background:var(--surface);overflow-wrap:anywhere}
+.pa-trap-card small{font-size:9px;letter-spacing:.06em;font-weight:700;color:var(--bad);margin-bottom:4px}
+.pa-trap-card strong{font-weight:500;font-size:12px;line-height:1.5}
+.pa-trap-prevent{border-left-color:var(--good)}.pa-trap-prevent small{color:var(--good)}
+.pa-sequence-scroll{overflow-x:auto;padding:2px 0 5px}
+.pa-sequence-track{display:flex;align-items:center;justify-content:flex-start;width:max-content;min-width:0;gap:4px}
+.pa-sequence-value{display:grid;place-items:center;min-width:48px;padding:9px 12px;border:1px solid var(--border);border-radius:7px;background:var(--surface);font-size:14px;font-variant-numeric:tabular-nums;font-weight:650;white-space:nowrap}
+.pa-sequence-value:last-child{border-color:var(--primary);color:var(--primary);background:var(--selected)}
+.pa-sequence-gap{display:flex;flex-direction:column;align-items:center;min-width:38px;color:var(--primary);font-size:10px;font-weight:600;white-space:nowrap}
+.pa-diagram .pa-sequence-note{margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
+.pa-venn-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
+.pa-venn-layout svg,.pa-venn-sketch{display:block;width:100%;max-width:340px;height:auto;margin:auto;color:var(--text)}
+.pa-diagram svg text{fill:currentColor;font-family:var(--font-body,Inter,system-ui,sans-serif)}
+.pa-region-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0}
+.pa-region-fields label{display:grid;gap:3px;margin:0!important;min-width:0;font-size:11px}
+.pa-region-fields input{min-width:0;width:100%;padding:5px 7px;font-variant-numeric:tabular-nums}
+.pa-worked-row{display:flex;flex-wrap:wrap;gap:6px;margin:5px 0}
+.pa-worked-row span{min-width:42px;max-width:100%;padding:8px 10px;border:1px solid var(--border);background:var(--surface);border-radius:6px;text-align:center;overflow-wrap:anywhere;font-size:12px;font-weight:600}
+.pa-worked-arrow{display:block;margin:5px auto;color:var(--primary)}
+@container (max-width:520px){
+ .pa-flow-track,.pa-trap-track{flex-direction:column;gap:0}
+ .pa-flow-unit{flex-direction:column;gap:0;flex:auto}
+ .pa-flow-card{min-height:0;padding:9px;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px}
+ .pa-diagram-connector{flex:0 0 22px}
+ .pa-arrow-horizontal{display:none}.pa-arrow-vertical{display:block}
+ .pa-venn-layout{grid-template-columns:minmax(0,1fr)}
+}
+@supports not (container-type:inline-size){@media(max-width:1050px){.pa-flow-track,.pa-trap-track,.pa-flow-unit{flex-direction:column}.pa-arrow-horizontal{display:none}.pa-arrow-vertical{display:block}.pa-venn-layout{grid-template-columns:minmax(0,1fr)}}}
+@media print{.pa-diagram{break-inside:avoid;background:white;color:black}.pa-diagram-heading>span{color:black}}

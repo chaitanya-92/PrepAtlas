@@ -39,5 +39,5 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 ## Expanded LR practice
 790 new five-option training questions across all 30 LR chapters, plus the original 30 Number Series MCQs. 46 four-question shared-stimulus sets (184 questions included in the 790), covering linear/circular seating, floor and attribute puzzles, Venn surveys, message coding and league tables. Chapter/type/level filters, complete-set selection, scratchpad, timer, review, revision and diagrams. Generated variants are not official PYQs; difficulty labels are internal training labels. Six verbal-logic chapters start with five new authored MCQs each, and many concepts still need dedicated fresh drills. Automated verification is not independent human review.
 
-## Quantitative Aptitude — Arithmetic parts 1–11
-172 original concepts, 516 worked examples, 172 recall checks and 344 timed five-option MCQs. Part 11 adds 20 concepts covering speed conversions, travel-time changes, average and relative speed, meeting points, races and circular tracks. Remaining arithmetic parts and other Quant chapters are outlines. Independent educational and native verification pending.
+## Quantitative Aptitude — Arithmetic parts 1–12
+188 original concepts, 564 worked examples, 188 recall checks and 376 timed five-option MCQs. Part 12 adds 16 concepts covering train lengths, poles, platforms, tunnels, relative motion, passengers and crossing gaps. Remaining arithmetic part and other Quant chapters are outlines. Independent educational and native verification pending.

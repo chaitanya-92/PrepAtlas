@@ -1,0 +1,1 @@
+export function seriesTrace(id:string,prompt:string,answer:string):{values:string[];labels:string[];note:string}|null;

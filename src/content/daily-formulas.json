@@ -1,0 +1,359 @@
+[
+  {
+    "id": "f1",
+    "topic": "percent",
+    "title": "Percentage change",
+    "formula": "Change % = (new−old)/old × 100; old ≠ 0.",
+    "example": "80 to 100: 25%. Base is old value."
+  },
+  {
+    "id": "f2",
+    "topic": "percent",
+    "title": "Successive changes",
+    "formula": "Net % = a+b+ab/100; a,b signed percentage changes.",
+    "example": "+20%, −10% → +8%."
+  },
+  {
+    "id": "f3",
+    "topic": "percent",
+    "title": "Reverse percentage",
+    "formula": "Original = final/(1+r/100); r is signed change, denominator nonzero.",
+    "example": "120 after +20% → 100."
+  },
+  {
+    "id": "f4",
+    "topic": "percent",
+    "title": "Percentage points",
+    "formula": "Difference in rates = final % − initial %; relative change divides by initial rate.",
+    "example": "20% to 25% = +5 points, +25% relative."
+  },
+  {
+    "id": "f5",
+    "topic": "ratio",
+    "title": "Ratio split",
+    "formula": "Share of A = total×a/(a+b); a:b positive weights.",
+    "example": "₹840 in 3:4 → ₹360, ₹480."
+  },
+  {
+    "id": "f6",
+    "topic": "ratio",
+    "title": "Direct variation",
+    "formula": "y=kx; y₂/y₁=x₂/x₁ for nonzero initial values.",
+    "example": "3 units cost 90; 5 cost 150."
+  },
+  {
+    "id": "f7",
+    "topic": "ratio",
+    "title": "Inverse variation",
+    "formula": "xy=k, with positive x,y.",
+    "example": "6 workers × 10 days = 12 workers × 5 days, equal rates."
+  },
+  {
+    "id": "f8",
+    "topic": "average",
+    "title": "Mean",
+    "formula": "Mean = Σx/n; n is number of observations.",
+    "example": "12,18,30 → 20."
+  },
+  {
+    "id": "f9",
+    "topic": "average",
+    "title": "Weighted mean",
+    "formula": "Σ(wx)/Σw; w are nonnegative weights, total weight positive.",
+    "example": "20 at 30, 30 at 40 → 36."
+  },
+  {
+    "id": "f10",
+    "topic": "average",
+    "title": "Replacement",
+    "formula": "New mean = old mean+(new value−removed value)/n.",
+    "example": "10 items average 20; replace 15 with 35 → 22."
+  },
+  {
+    "id": "f11",
+    "topic": "profit",
+    "title": "Profit and loss",
+    "formula": "Profit=SP−CP; profit %=(SP−CP)/CP×100; CP>0.",
+    "example": "CP 400, SP 460 → 15%."
+  },
+  {
+    "id": "f12",
+    "topic": "profit",
+    "title": "Discount",
+    "formula": "SP=MP(1−d/100); MP marked price, d discount %.",
+    "example": "MP 800, d=15 → 680."
+  },
+  {
+    "id": "f13",
+    "topic": "profit",
+    "title": "Markup then discount",
+    "formula": "SP=CP(1+m/100)(1−d/100).",
+    "example": "CP 500, markup 40%, discount 10% → 630."
+  },
+  {
+    "id": "f14",
+    "topic": "interest",
+    "title": "Simple interest",
+    "formula": "SI=P×r×t/100; P principal, r annual %, t years.",
+    "example": "1000 at 8% for 2 years → 160."
+  },
+  {
+    "id": "f15",
+    "topic": "interest",
+    "title": "Compound interest",
+    "formula": "A=P(1+r/100)^t; CI=A−P, annual compounding.",
+    "example": "1000 at 10% for 2 years → CI 210."
+  },
+  {
+    "id": "f16",
+    "topic": "interest",
+    "title": "Compounding frequency",
+    "formula": "A=P(1+r/(100m))^(mt); m compounds per year.",
+    "example": "1000 at 10% for 1 year, half-yearly → 1102.50."
+  },
+  {
+    "id": "f17",
+    "topic": "work",
+    "title": "Work rates",
+    "formula": "Rate=1/t jobs per unit time; add rates when independent.",
+    "example": "A 6 days, B 3 days → together 2 days."
+  },
+  {
+    "id": "f18",
+    "topic": "work",
+    "title": "Combined time",
+    "formula": "T=ab/(a+b), a,b individual completion times at constant rates.",
+    "example": "12 and 18 days → 7.2 days."
+  },
+  {
+    "id": "f19",
+    "topic": "work",
+    "title": "Pipes",
+    "formula": "Net rate = inlet rates − outlet rates, common units.",
+    "example": "Fill 4h, drain 12h → net 1/6 tank/h."
+  },
+  {
+    "id": "f20",
+    "topic": "speed",
+    "title": "Speed distance time",
+    "formula": "d=vt; use consistent units.",
+    "example": "60 km/h × 1.5h = 90 km."
+  },
+  {
+    "id": "f21",
+    "topic": "speed",
+    "title": "Equal-distance average speed",
+    "formula": "2uv/(u+v), for two equal-distance legs with positive speeds.",
+    "example": "40 and 60 km/h → 48 km/h."
+  },
+  {
+    "id": "f22",
+    "topic": "speed",
+    "title": "Relative speed",
+    "formula": "Opposite directions: u+v; same direction: absolute difference.",
+    "example": "Trains 50,70 km/h opposite → 120 km/h."
+  },
+  {
+    "id": "f23",
+    "topic": "speed",
+    "title": "Train crossing",
+    "formula": "Time=(train length + object length)/relative speed; use metres and seconds.",
+    "example": "150m train at 15m/s passes a pole in 10s."
+  },
+  {
+    "id": "f24",
+    "topic": "speed",
+    "title": "Boats and streams",
+    "formula": "Downstream=u+v, upstream=u−v; u still-water speed, v current, u>v.",
+    "example": "12 and 3 km/h → 15 and 9."
+  },
+  {
+    "id": "f25",
+    "topic": "mixture",
+    "title": "Alligation",
+    "formula": "Low:high quantity = (high−mean):(mean−low), mean between concentrations.",
+    "example": "20%,50% to make 30% → 2:1."
+  },
+  {
+    "id": "f26",
+    "topic": "mixture",
+    "title": "Repeated replacement",
+    "formula": "Remaining original=V(1−x/V)^n; fully mixed, V constant, x removed each round.",
+    "example": "20L, replace 5L twice → 11.25L original."
+  },
+  {
+    "id": "f27",
+    "topic": "number",
+    "title": "HCF and LCM",
+    "formula": "For positive integers a,b: HCF(a,b)×LCM(a,b)=ab.",
+    "example": "12,18 → HCF 6, LCM 36."
+  },
+  {
+    "id": "f28",
+    "topic": "number",
+    "title": "Divisibility",
+    "formula": "3/9: digit sum divisible by 3/9; 4: last 2 digits; 8: last 3 digits.",
+    "example": "7392 divisible by 3,4,8, not 9."
+  },
+  {
+    "id": "f29",
+    "topic": "number",
+    "title": "Remainders",
+    "formula": "If a≡r mod m and b≡s mod m, ab≡rs mod m; m positive.",
+    "example": "17×19 mod 5 = 2×4 mod 5 = 3."
+  },
+  {
+    "id": "f30",
+    "topic": "number",
+    "title": "Factor count",
+    "formula": "If N=∏pᵉ, positive divisors=∏(e+1).",
+    "example": "72=2³×3² → 12."
+  },
+  {
+    "id": "f31",
+    "topic": "number",
+    "title": "Trailing zeros",
+    "formula": "Zeros in n! = floor(n/5)+floor(n/25)+…",
+    "example": "100! → 20+4=24."
+  },
+  {
+    "id": "f32",
+    "topic": "algebra",
+    "title": "Quadratic roots",
+    "formula": "ax²+bx+c=0, a≠0: x=(−b±√(b²−4ac))/(2a).",
+    "example": "x²−5x+6=0 → 2,3."
+  },
+  {
+    "id": "f33",
+    "topic": "algebra",
+    "title": "Identities",
+    "formula": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b².",
+    "example": "103²=(100+3)²=10609."
+  },
+  {
+    "id": "f34",
+    "topic": "algebra",
+    "title": "Difference of squares",
+    "formula": "a²−b²=(a−b)(a+b).",
+    "example": "51²−49²=200."
+  },
+  {
+    "id": "f35",
+    "topic": "algebra",
+    "title": "Arithmetic progression",
+    "formula": "aₙ=a+(n−1)d; Sₙ=n[2a+(n−1)d]/2.",
+    "example": "a=3,d=4,n=5 → a₅=19,S₅=55."
+  },
+  {
+    "id": "f36",
+    "topic": "algebra",
+    "title": "Geometric progression",
+    "formula": "aₙ=ar^(n−1); Sₙ=a(1−rⁿ)/(1−r), r≠1; r=1 gives na.",
+    "example": "2,6,18,54 → S₄=80."
+  },
+  {
+    "id": "f37",
+    "topic": "geometry",
+    "title": "Triangle area",
+    "formula": "A=bh/2, b base and h perpendicular height.",
+    "example": "b=12,h=7 → 42."
+  },
+  {
+    "id": "f38",
+    "topic": "geometry",
+    "title": "Right triangle",
+    "formula": "c²=a²+b²; c hypotenuse.",
+    "example": "legs 9,12 → c=15."
+  },
+  {
+    "id": "f39",
+    "topic": "geometry",
+    "title": "Similar triangles",
+    "formula": "Corresponding side ratio k → area ratio k².",
+    "example": "Sides 2:3 → areas 4:9."
+  },
+  {
+    "id": "f40",
+    "topic": "geometry",
+    "title": "Circle",
+    "formula": "Area=πr²; circumference=2πr; r radius.",
+    "example": "r=7 → area 49π, perimeter 14π."
+  },
+  {
+    "id": "f41",
+    "topic": "geometry",
+    "title": "Polygon interior angles",
+    "formula": "Sum=(n−2)×180°; n≥3.",
+    "example": "Hexagon → 720°."
+  },
+  {
+    "id": "f42",
+    "topic": "mensuration",
+    "title": "Rectangle and cuboid",
+    "formula": "Area=lw; cuboid volume=lwh; surface area=2(lw+lh+wh).",
+    "example": "2×3×4 cuboid → volume 24, SA 52."
+  },
+  {
+    "id": "f43",
+    "topic": "mensuration",
+    "title": "Cylinder",
+    "formula": "Volume=πr²h; curved area=2πrh; total=2πr(h+r).",
+    "example": "r=3,h=5 → volume 45π."
+  },
+  {
+    "id": "f44",
+    "topic": "mensuration",
+    "title": "Cone and sphere",
+    "formula": "Cone V=πr²h/3; sphere V=4πr³/3, surface=4πr².",
+    "example": "Cone r=3,h=6 → 18π."
+  },
+  {
+    "id": "f45",
+    "topic": "counting",
+    "title": "Permutations",
+    "formula": "nPr=n!/(n−r)!; ordered choice of r distinct from n.",
+    "example": "5P2=20."
+  },
+  {
+    "id": "f46",
+    "topic": "counting",
+    "title": "Combinations",
+    "formula": "nCr=n!/[r!(n−r)!]; unordered distinct choice.",
+    "example": "5C2=10."
+  },
+  {
+    "id": "f47",
+    "topic": "counting",
+    "title": "Probability",
+    "formula": "P(E)=favourable/equally likely outcomes; P(not E)=1−P(E).",
+    "example": "Fair die, even → 1/2."
+  },
+  {
+    "id": "f48",
+    "topic": "counting",
+    "title": "Independent events",
+    "formula": "P(A∩B)=P(A)P(B) if independent.",
+    "example": "Two fair heads → 1/4."
+  },
+  {
+    "id": "f49",
+    "topic": "di",
+    "title": "Growth and comparison",
+    "formula": "Growth %=(current−previous)/previous×100; share %=part/total×100.",
+    "example": "60→75: 25% growth."
+  },
+  {
+    "id": "f50",
+    "topic": "di",
+    "title": "Ratio from charts",
+    "formula": "Compare like units; ratio A:B reduces by common factor.",
+    "example": "120:180=2:3."
+  },
+  {
+    "id": "f51",
+    "topic": "di",
+    "title": "Weighted rate",
+    "formula": "Combined rate=Σnumerators/Σdenominators, not average of unequal-size rates.",
+    "example": "20/50 and 30/100 → 50/150=33⅓%."
+  }
+]
