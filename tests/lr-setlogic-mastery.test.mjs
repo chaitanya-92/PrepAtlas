@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {dsLessons,vennLessons,sets,questions} from '../src/content/lr-setlogic-mastery.mjs';
+function verify(questions){const A=(b,m)=>{if(!b)throw Error(m)},R=n=>Array.from({length:n},(_,i)=>i),pop=m=>m.toString(2).replace(/0/g,'').length;
+ const possible=(v,m)=>{let count=0,values=new Set();for(let x=1;x<=12;x++)for(let y=1;y<=12;y++){let a=[x,y,x+y,x-y,x*y,Math.abs(x-y),x>y?x:y,x<y?x:y];if(v.s.every(([k,o,c],i)=>!(m&(1<<i))||(o===0?a[k]===c:o===1?a[k]>c:o===2?a[k]<c:Math.abs(a[k]%2)===c))){count++;values.add(v.target[1]?a[v.target[0]]>v.target[2]:a[v.target[0]]);}}return {count,unique:values.size===1};};
+ for(let q of questions){A(q.options.length===5&&new Set(q.options).size===5&&q.options.includes(q.answer),q.id+' options');let v=q.verification,answer;
+ if(v.family==='ds'){let a=possible(v,1),b=possible(v,2),ab=possible(v,3);if(v.mode==='three'){let good=R(7).map(i=>i+1).filter(m=>possible(v,m).unique),minimal=good.filter(m=>!good.some(n=>n!==m&&(m&n)===n));A(minimal.length===1,q.id+' minimal');answer=q.options[v.cand.indexOf(minimal[0])];}else if(v.mode==='conflict')answer=q.options[!ab.count?0:ab.unique?1:2];else answer=q.options[a.unique&&b.unique?2:a.unique?0:b.unique?1:ab.unique?3:4];}
+ else if(v.family==='bounds'){let valid=R(v.N+1).filter(x=>v.a-x>=0&&v.b-x>=0&&v.N-v.a-v.b+x>=0);answer=String(v.k===0?valid[0]:valid.at(-1));}
+ else{let a=R(1<<v.n).map(m=>v.inclusive.reduce((s,x,k)=>(k&m)===m?s+x*((pop(k)-pop(m))%2?-1:1):s,0));A(a.every(x=>Number.isInteger(x)&&x>=0),q.id+' infeasible');const predicates=[m=>pop(m)===1,m=>pop(m)===2,m=>pop(m)>=2,m=>m===0,m=>m>0,m=>(m&1)!==0&&(m&2)===0,m=>pop(m)===3,m=>(m&3)===3&&(m&4)===0];answer=String(a.reduce((s,x,m)=>s+(predicates[v.metric](m)?x:0),0));}A(answer===q.answer,q.id+' key '+answer+' != '+q.answer);}
+}
+test('12 concepts, 304 original timed questions and eight shared surveys',()=>{assert.equal(dsLessons.length,6);assert.equal(vennLessons.length,6);assert.equal(questions.length,304);assert.equal(sets.length,8);assert.equal(new Set(questions.map(q=>q.id)).size,304);for(const s of sets)assert.equal(questions.filter(q=>q.setId===s.id).length,5);verify(questions);});
