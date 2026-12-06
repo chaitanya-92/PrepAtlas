@@ -10,7 +10,7 @@
         "explanation": "Adding the same value preserves order; multiplying or dividing by a negative reverses the inequality.",
         "method": "Isolate x, reversing the sign only when dividing or multiplying by a negative.",
         "shortcut": "For integer solutions, translate strict bounds using floor or ceiling.",
-        "trap": "Do not reverse the sign just because a negative term is moved.",
+        "trap": "Multiplication by zero loses information. Reverse the inequality only when multiplying or dividing by a negative nonzero number.",
         "seconds": 30,
         "example": "Find the smallest integer x satisfying −2x+2 ≤ -4.",
         "answer": "3",
@@ -125,7 +125,7 @@
         "id": "QA03-26-2",
         "title": "Rational inequalities with poles",
         "clue": "Rational inequalities with poles",
-        "explanation": "For (x−a)/(x−b), zeros and poles divide the number line. A pole is always excluded.",
+        "explanation": "For distinct a,b, the rational function (x−a)/(x−b) is negative strictly between a and b and positive outside. The pole b is always excluded; zero a is included only when equality is allowed.",
         "method": "Mark numerator zero and denominator zero, test one point in each interval.",
         "shortcut": "For a<b, the ratio is negative only between a and b.",
         "trap": "Never cross-multiply by x−b without checking sign.",
@@ -160,21 +160,21 @@
         "seconds": 50,
         "example": "How many integers x satisfy ((x+2)(x−4))/(x−1)² < 0?",
         "answer": "4",
-        "solution": "Squared denominator is positive except at 1, where undefined. Numerator negative for -2<x<4; exclude pole 1. Count=4.",
+        "solution": "Zeros at x=-2, 4; forbidden denominator zero x=1. The squared denominator is positive wherever defined. Numerator is negative only for -2<x<4. Remove the pole and both strict endpoints. Valid integers: -1, 0, 2, 3. Count=4.",
         "variant": {
           "question": "How many integers x satisfy ((x+3)(x−5))/(x−2)² < 0?",
           "answer": "6",
-          "solution": "Squared denominator is positive except at 2, where undefined. Numerator negative for -3<x<5; exclude pole 2. Count=6."
+          "solution": "Zeros at x=-3, 5; forbidden denominator zero x=2. The squared denominator is positive wherever defined. Numerator is negative only for -3<x<5. Remove the pole and both strict endpoints. Valid integers: -2, -1, 0, 1, 3, 4. Count=6."
         },
         "advanced": {
           "question": "How many integers x satisfy ((x+4)(x−6))/(x−3)² < 0?",
           "answer": "8",
-          "solution": "Squared denominator is positive except at 3, where undefined. Numerator negative for -4<x<6; exclude pole 3. Count=8."
+          "solution": "Zeros at x=-4, 6; forbidden denominator zero x=3. The squared denominator is positive wherever defined. Numerator is negative only for -4<x<6. Remove the pole and both strict endpoints. Valid integers: -3, -2, -1, 0, 1, 2, 4, 5. Count=8."
         },
         "check": {
           "question": "How many integers x satisfy ((x+5)(x−7))/(x−1)² < 0?",
           "answer": "10",
-          "feedback": "Squared denominator is positive except at 1, where undefined. Numerator negative for -5<x<7; exclude pole 1. Count=10."
+          "feedback": "Zeros at x=-5, 7; forbidden denominator zero x=1. The squared denominator is positive wherever defined. Numerator is negative only for -5<x<7. Remove the pole and both strict endpoints. Valid integers: -4, -3, -2, -1, 0, 2, 3, 4, 5, 6. Count=10."
         }
       }
     ]
@@ -189,7 +189,7 @@
         "clue": "Absolute value as distance",
         "explanation": "|x−a| is distance from a on the real line. |x−a|<r is equivalent to a−r<x<a+r for r>0.",
         "method": "Translate the distance condition to an interval.",
-        "shortcut": "An inclusive interval with integer center and radius r contains 2r+1 integers.",
+        "shortcut": "An inclusive interval with integer center and nonnegative integer radius r has 2r+1 integer points. For fractional endpoints use floor and ceiling.",
         "trap": "For negative radius no distance can be smaller.",
         "seconds": 30,
         "example": "How many integers x satisfy |x−2| < 2?",
@@ -218,7 +218,7 @@
         "explanation": "For c>0, |ax+b|=c gives ax+b=±c. If c=0 the two branches coincide; if c<0 no solution.",
         "method": "Split into two equations and solve both.",
         "shortcut": "The roots are symmetric about −b/a.",
-        "trap": "Check restrictions on x and avoid counting the same root twice.",
+        "trap": "If a=0, |ax+b|=c becomes a constant equality (all or no solutions). For a≠0, c=0 yields one root, c<0 none.",
         "seconds": 40,
         "example": "The equation |2x−4|=2 has two real roots. Find their sum.",
         "answer": "4",
@@ -341,7 +341,7 @@
         "clue": "AM–GM for positive variables",
         "explanation": "For positive u,v, u+v≥2√(uv), with equality exactly when u=v.",
         "method": "For x>0, minimize ax+b/x by equalizing the two positive terms.",
-        "shortcut": "If ab is a square, the minimum is an integer 2√(ab).",
+        "shortcut": "For a,b>0 and x>0, ax+b/x≥2√(ab); equality at x=√(b/a).",
         "trap": "AM–GM needs nonnegative terms; check equality is feasible.",
         "seconds": 45,
         "example": "Find minimum of 4x+4/x for x>0.",
@@ -370,7 +370,7 @@
         "explanation": "A quadratic with positive leading coefficient is nonnegative for every real x iff its minimum is nonnegative, equivalently D≤0.",
         "method": "Complete the square and constrain the constant.",
         "shortcut": "For x²−2hx+k, require k≥h².",
-        "trap": "Strict positivity for every x requires D<0.",
+        "trap": "The discriminant condition assumes strictly positive leading coefficient. If it is zero, classify the resulting linear or constant expression separately.",
         "seconds": 50,
         "example": "Find the smallest real k for which 1x²−4x+k≥0 for all real x.",
         "answer": "4",
