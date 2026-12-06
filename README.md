@@ -65,3 +65,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Number Systems Part 09 — Advanced Mixed Number Systems Problems
 14 mixed-concept lessons, 42 worked examples, 14 recalls, 140 timed MCQs, 14 specific approach maps and tables, and a factor-pair comparison SVG. 196 exercises checked by direct calculation and independent-search regression tests. Initial Number Systems curriculum complete (9/9 parts): 96 concepts, 888 timed MCQs of a 1000-question expansion target. Quant totals: 300 concepts, 900 worked examples, 300 recalls and 1296 timed MCQs. Coverage is not evidence of AIR 1 readiness; difficulty calibration, independent educator review, authentic PYQs, and more varied mixed problems remain pending.
+
+### Algebra Part 01 — Algebraic Fundamentals and Identities
+12 concepts, 36 worked examples, 12 recall checks, 120 timed five-option MCQs, 12 approach maps and worked tables, plus square-area and telescoping SVG explanations. 168 exercise values checked; independent regression included. Quant total: 312 concepts, 936 worked examples, 312 recall assessments and 1416 timed MCQs. Algebra initial bank: 120/500. Original training items, provisional difficulty; independent educator review and further diverse questions pending.

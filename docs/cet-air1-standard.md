@@ -32,3 +32,6 @@ Ten concepts, ten timed MCQs per concept; cover positional weights, repeated div
 
 ### Mixed Number Systems and initial chapter completion
 Fourteen lessons combine remainder restrictions, HCF/LCM optimization, terminating fractions and square divisors, factorial valuations, cube constraints, power towers, cyclic sums, digit and base restrictions, surds, and fractional powers. Ten distinct timed questions per concept; 196 mathematical answer checks. Some are parameter variants; difficulty labels are provisional. Initial chapter coverage is complete, but 112 timed items remain against the internal 1000-item expansion target. Do not equate curriculum coverage or bank size with mastery or rank readiness.
+
+### Algebra fundamentals
+Teach signed substitution, coefficients, square/cube identities, factorisation, domain-safe cancellation, reciprocal and symmetric power recurrences, telescoping and mixed expressions. Each of 12 concepts has ten timed questions; verify 168 exercises using direct substitution, exact rational sums or alternative calculations. Include area and cancellation visuals. Difficulty remains provisional; some questions are parameter variants.
