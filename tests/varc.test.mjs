@@ -397,3 +397,12 @@ test('Vocabulary AIR 1 batch 4: roots, prefixes, word families, substitutions an
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(vocabularyRegistered(index,'vocabularyAir1Batch4'));
  const repaired=read('varc/vocabulary-air1-batch3.json');assert.ok(repaired.every(q=>q.options.every(o=>o.length<100)));
 });
+
+test('Vocabulary AIR 1 batch 5: contextual fillers and minimum ten per concept',()=>{
+ const bank=read('varc/vocabulary-air1-batch5.json'),prior=['vocabulary-practice',...Array.from({length:4},(_,i)=>'vocabulary-air1-batch'+(i+1))].flatMap(f=>read('varc/'+f+'.json')),ids=new Set(read('varc/vocabulary.json').flatMap(m=>m.concepts).map(c=>c.id)),registry=read('varc/pyq-sources.json'),slots=[0,0,0,0,0],counts={},formats={};
+ assert.equal(bank.length,50);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,274);assert.equal(new Set([...prior,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,274);
+ for(const q of [...prior,...bank]){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));counts[q.concept]=(counts[q.concept]||0)+1;}
+ for(const q of bank){slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=65&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id));formats[q.format]=(formats[q.format]||0)+1;if(q.format==='double-filler'){assert.equal((q.prompt.match(/___/g)||[]).length,2);assert.ok(q.options.every(o=>o.split(' — ').length===2));}else if(q.format==='single-filler'){assert.equal((q.prompt.match(/___/g)||[]).length,1);}}
+ assert.deepEqual(slots,[10,10,10,10,10]);assert.deepEqual(formats,{'single-filler':15,'double-filler':10,connotation:3,register:2,intensity:5,confusable:5,synonym:5,antonym:5});assert.equal(Object.keys(counts).length,17);assert.ok(Object.values(counts).every(n=>n>=10));
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(vocabularyRegistered(index,'vocabularyAir1Batch5'));
+});
