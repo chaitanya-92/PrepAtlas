@@ -631,3 +631,25 @@ test('Para Completion AIR 1 batch 2: 39 contextual gaps and qualified endings',(
  assert.equal(ids.size,104);assert.equal(keys.size,104);assert.equal(stems.size,156);assert.deepEqual(slots,[7,8,8,8,8]);assert.ok(lessons.every(c=>counts[c.id]===3));
  assert.deepEqual(formats,{"opening-sentence-completion":3,"middle-sentence-completion":25,"closing-sentence-completion":11});assert.ok(lessons.every(c=>[...prior,...bank].filter(q=>q.concept===c.id).length===8));
 });
+
+
+test('Para Completion final expansion: 180 timed gaps, every concept above minimum and cumulative audit',()=>{
+ const files=['para-completion-practice',...Array.from({length:4},(_,i)=>'para-completion-air1-batch'+(i+1))],bank=files.flatMap(f=>read('varc/'+f+'.json')),lessons=read('varc/para-completion.json').flatMap(m=>m.concepts),audit=read('varc/para-completion-coverage-audit.json'),policy=read('varc/air1-policy.json');
+ const ids=new Set(),keys=new Set(),stems=new Set(lessons.flatMap(c=>[c.example,c.variant.question,c.advanced.question,c.check.question].map(s=>s.split('\n')[1]))),completed=new Set(),counts={},difficulty={},sources={},formats={},slots=[0,0,0,0,0];
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8'),reg=index.match(/id:'para-completion',title:'Para Completion',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(reg);
+ for(let i=1;i<=4;i++)assert.ok(reg[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('paraCompletionAir1Batch'+i));
+ assert.equal(bank.length,180);assert.equal(bank.length,policy.chapterTargets['Para Completion']);assert.equal(lessons.length,13);
+ for(const q of bank){
+  const p=q.prompt.split('\n')[1],key=q.prompt+'\n'+q.options.slice().sort().join('|'),full=p.replace('___',q.answer),format=(p.startsWith('___')?'opening':p.endsWith('___')?'closing':'middle')+'-sentence-completion';
+  assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));assert.ok(!ids.has(q.id)&&!keys.has(key)&&!stems.has(p)&&!completed.has(full));ids.add(q.id);keys.add(key);stems.add(p);completed.add(full);
+  assert.equal(p.split('___').length,2);assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution.includes('Completed paragraph: '+full));assert.ok(Number.isFinite(q.expected)&&q.expected>0);if(q.format)assert.equal(q.format,format);
+  counts[q.concept]=(counts[q.concept]||0)+1;difficulty[q.difficulty]=(difficulty[q.difficulty]||0)+1;slots[q.options.indexOf(q.answer)]++;sources[q.source||'unspecified']=(sources[q.source||'unspecified']||0)+1;formats[format]=(formats[format]||0)+1;
+ }
+ assert.equal(ids.size,180);assert.equal(keys.size,180);assert.equal(stems.size,232);assert.equal(completed.size,180);assert.ok(lessons.every((c,i)=>counts[c.id]===(i<11?14:13)&&counts[c.id]>=policy.mastery.minimumFreshPerConcept));
+ assert.deepEqual(audit.concepts.map(c=>c.timedQuestions),lessons.map(c=>counts[c.id]));assert.deepEqual(audit.difficulty,difficulty);assert.deepEqual(audit.answerPositions,slots);assert.deepEqual(audit.sources,sources);assert.deepEqual(audit.formats,formats);assert.equal(audit.timedQuestions,180);assert.equal(audit.target,180);assert.equal(audit.status,'structural-coverage-complete');assert.equal(audit.checks.minimumQuestionsPerConcept,13);
+ for(const batch of [3,4]){
+  const added=read('varc/para-completion-air1-batch'+batch+'.json'),positions=[0,0,0,0,0],perConcept={};assert.equal(added.length,batch===3?39:37);
+  for(const q of added){assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(q.expected>=45&&q.expected<=60);assert.ok(q.solution.split('\n\n')[0].length>=100);assert.ok(['Medium','Hard'].includes(q.difficulty));positions[q.options.indexOf(q.answer)]++;perConcept[q.concept]=(perConcept[q.concept]||0)+1;}
+  assert.ok(positions.every(n=>n===7||n===8));assert.deepEqual(lessons.map(c=>perConcept[c.id]),lessons.map((c,i)=>batch===3||i<11?3:2));
+ }
+});
