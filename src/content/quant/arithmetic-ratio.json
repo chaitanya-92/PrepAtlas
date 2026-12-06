@@ -1,0 +1,418 @@
+[
+  {
+    "id": "QA01-5",
+    "title": "Ratio fundamentals",
+    "concepts": [
+      {
+        "id": "QA01-5-1",
+        "title": "Simplifying ratios",
+        "clue": "Simplifying ratios",
+        "explanation": "A ratio a:b compares quantities in the same units; divide both by their greatest common divisor.",
+        "method": "Convert units, find the GCD, then divide both terms.",
+        "shortcut": "Look for common factors before calculating.",
+        "trap": "Do not subtract the same number from both terms.",
+        "seconds": 20,
+        "example": "If the ratio is 36:60, find the sum of its two terms in simplest form.",
+        "answer": "8",
+        "solution": "Divide both by 12: 3:5; sum=8.",
+        "variant": {
+          "question": "If the ratio is 36:63, find the sum of its two terms in simplest form.",
+          "answer": "11",
+          "solution": "Divide both by 9: 4:7; sum=11."
+        },
+        "advanced": {
+          "question": "If the ratio is 56:88, find the sum of its two terms in simplest form.",
+          "answer": "18",
+          "solution": "Divide both by 8: 7:11; sum=18."
+        },
+        "check": {
+          "question": "If the ratio is 70:126, find the sum of its two terms in simplest form.",
+          "answer": "14",
+          "feedback": "Divide both by 14: 5:9; sum=14."
+        }
+      },
+      {
+        "id": "QA01-5-2",
+        "title": "Ratios with different units",
+        "clue": "Ratios with different units",
+        "explanation": "Ratios are dimensionless only after comparing the same kind of quantity in common units.",
+        "method": "Convert metres to centimetres using 1 m=100 cm; reduce the ratio.",
+        "shortcut": "Use the smallest convenient common unit.",
+        "trap": "Do not compare the raw numerals from different units.",
+        "seconds": 25,
+        "example": "Express 2 m : 150 cm in simplest form. What is the first term?",
+        "answer": "4",
+        "solution": "2 m=200 cm; 200:150=4:3.",
+        "variant": {
+          "question": "Express 3 m : 125 cm in simplest form. What is the first term?",
+          "answer": "12",
+          "solution": "3 m=300 cm; 300:125=12:5."
+        },
+        "advanced": {
+          "question": "Express 4 m : 280 cm in simplest form. What is the first term?",
+          "answer": "10",
+          "solution": "4 m=400 cm; 400:280=10:7."
+        },
+        "check": {
+          "question": "Express 5 m : 350 cm in simplest form. What is the first term?",
+          "answer": "10",
+          "feedback": "5 m=500 cm; 500:350=10:7."
+        }
+      },
+      {
+        "id": "QA01-5-3",
+        "title": "Equivalent ratios and missing terms",
+        "clue": "Equivalent ratios and missing terms",
+        "explanation": "a:b=c:d iff ad=bc, with nonzero denominators.",
+        "method": "Cross-multiply and isolate the missing term.",
+        "shortcut": "Scale directly when the known terms are multiples.",
+        "trap": "Keep corresponding terms in the same order.",
+        "seconds": 20,
+        "example": "If 3:7=12:x, find x.",
+        "answer": "28",
+        "solution": "3x=7×12; x=28.",
+        "variant": {
+          "question": "If 5:8=30:x, find x.",
+          "answer": "48",
+          "solution": "5x=8×30; x=48."
+        },
+        "advanced": {
+          "question": "If 7:12=63:x, find x.",
+          "answer": "108",
+          "solution": "7x=12×63; x=108."
+        },
+        "check": {
+          "question": "If 9:11=45:x, find x.",
+          "answer": "55",
+          "feedback": "9x=11×45; x=55."
+        }
+      },
+      {
+        "id": "QA01-5-4",
+        "title": "Comparing two ratios",
+        "clue": "Comparing two ratios",
+        "explanation": "Compare a/b and c/d using cross products ad and bc when denominators are positive.",
+        "method": "Compute the cross products; the larger product identifies the larger ratio.",
+        "shortcut": "For common denominators compare numerators directly.",
+        "trap": "Do not compare only numerator or only denominator.",
+        "seconds": 25,
+        "example": "Which ratio is greater: 3:7 or 4:9? Enter 1 for first or 2 for second.",
+        "answer": "2",
+        "solution": "3×9=27; 4×7=28; ratio 2 is greater.",
+        "variant": {
+          "question": "Which ratio is greater: 5:8 or 7:12? Enter 1 for first or 2 for second.",
+          "answer": "1",
+          "solution": "5×12=60; 7×8=56; ratio 1 is greater."
+        },
+        "advanced": {
+          "question": "Which ratio is greater: 11:17 or 13:20? Enter 1 for first or 2 for second.",
+          "answer": "2",
+          "solution": "11×20=220; 13×17=221; ratio 2 is greater."
+        },
+        "check": {
+          "question": "Which ratio is greater: 7:13 or 8:15? Enter 1 for first or 2 for second.",
+          "answer": "1",
+          "feedback": "7×15=105; 8×13=104; ratio 1 is greater."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-6",
+    "title": "Ratio distribution and linked ratios",
+    "concepts": [
+      {
+        "id": "QA01-6-1",
+        "title": "Division in a given ratio",
+        "clue": "Division in a given ratio",
+        "explanation": "For a total T divided in ratio a:b, each share equals its fraction of the total.",
+        "method": "Add ratio terms, divide the total by that sum, multiply by the requested term.",
+        "shortcut": "A unit-share approach keeps calculations short.",
+        "trap": "The denominator is a+b, not b.",
+        "seconds": 25,
+        "example": "Divide ₹960 in ratio 3:5. Find the first share in rupees.",
+        "answer": "360",
+        "solution": "One share=₹120; first=3×120=₹360.",
+        "variant": {
+          "question": "Divide ₹935 in ratio 4:7. Find the first share in rupees.",
+          "answer": "340",
+          "solution": "One share=₹85; first=4×85=₹340."
+        },
+        "advanced": {
+          "question": "Divide ₹2520 in ratio 7:11. Find the first share in rupees.",
+          "answer": "980",
+          "solution": "One share=₹140; first=7×140=₹980."
+        },
+        "check": {
+          "question": "Divide ₹1248 in ratio 5:8. Find the first share in rupees.",
+          "answer": "480",
+          "feedback": "One share=₹96; first=5×96=₹480."
+        }
+      },
+      {
+        "id": "QA01-6-2",
+        "title": "Three-way ratio distribution",
+        "clue": "Three-way ratio distribution",
+        "explanation": "For a:b:c, one unit is T/(a+b+c).",
+        "method": "Find one unit then multiply by the desired share.",
+        "shortcut": "Check all three shares sum to the given total.",
+        "trap": "Do not omit one term from the denominator.",
+        "seconds": 30,
+        "example": "₹1000 is split in ratio 2:3:5. Find the middle share.",
+        "answer": "300",
+        "solution": "Total ratio units=10; each=₹100; middle=3×100=₹300.",
+        "variant": {
+          "question": "₹1120 is split in ratio 3:4:7. Find the middle share.",
+          "answer": "320",
+          "solution": "Total ratio units=14; each=₹80; middle=4×80=₹320."
+        },
+        "advanced": {
+          "question": "₹2250 is split in ratio 5:8:12. Find the middle share.",
+          "answer": "720",
+          "solution": "Total ratio units=25; each=₹90; middle=8×90=₹720."
+        },
+        "check": {
+          "question": "₹1800 is split in ratio 7:9:14. Find the middle share.",
+          "answer": "540",
+          "feedback": "Total ratio units=30; each=₹60; middle=9×60=₹540."
+        }
+      },
+      {
+        "id": "QA01-6-3",
+        "title": "Ratio and difference",
+        "clue": "Ratio and difference",
+        "explanation": "When two quantities are a:b and their difference is D, one unit equals D/|a−b|.",
+        "method": "Divide the difference by the difference of ratio terms.",
+        "shortcut": "Use the resulting unit to recover both values.",
+        "trap": "Do not divide the difference by a+b.",
+        "seconds": 25,
+        "example": "Two positive quantities are in ratio 3:7; the larger exceeds the smaller by 80. Find the larger.",
+        "answer": "140",
+        "solution": "One unit=80/4=20; larger=140.",
+        "variant": {
+          "question": "Two positive quantities are in ratio 5:8; the larger exceeds the smaller by 105. Find the larger.",
+          "answer": "280",
+          "solution": "One unit=105/3=35; larger=280."
+        },
+        "advanced": {
+          "question": "Two positive quantities are in ratio 9:13; the larger exceeds the smaller by 96. Find the larger.",
+          "answer": "312",
+          "solution": "One unit=96/4=24; larger=312."
+        },
+        "check": {
+          "question": "Two positive quantities are in ratio 7:11; the larger exceeds the smaller by 72. Find the larger.",
+          "answer": "198",
+          "feedback": "One unit=72/4=18; larger=198."
+        }
+      },
+      {
+        "id": "QA01-6-4",
+        "title": "Combining linked ratios",
+        "clue": "Combining linked ratios",
+        "explanation": "If A:B=a:b and B:C=c:d, scale the first ratio by c and second by b, obtaining A:B:C=ac:bc:bd before simplification.",
+        "method": "Make the shared B value equal using the LCM or cross scaling.",
+        "shortcut": "Use A:C=ac:bd directly when only endpoints matter.",
+        "trap": "Do not concatenate ratios without matching B.",
+        "seconds": 35,
+        "example": "A:B=2:3 and B:C=4:5. Find the sum of the terms of simplified A:C.",
+        "answer": "23",
+        "solution": "A:C=8:15=8:15; sum=23.",
+        "variant": {
+          "question": "A:B=3:5 and B:C=2:7. Find the sum of the terms of simplified A:C.",
+          "answer": "41",
+          "solution": "A:C=6:35=6:35; sum=41."
+        },
+        "advanced": {
+          "question": "A:B=5:8 and B:C=6:7. Find the sum of the terms of simplified A:C.",
+          "answer": "43",
+          "solution": "A:C=30:56=15:28; sum=43."
+        },
+        "check": {
+          "question": "A:B=4:9 and B:C=3:5. Find the sum of the terms of simplified A:C.",
+          "answer": "19",
+          "feedback": "A:C=12:45=4:15; sum=19."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-7",
+    "title": "Direct, inverse and compound proportion",
+    "concepts": [
+      {
+        "id": "QA01-7-1",
+        "title": "Direct proportion",
+        "clue": "Direct proportion",
+        "explanation": "If y∝x then y/x is constant (with x nonzero).",
+        "method": "Compute the unit rate, or scale y by x₂/x₁.",
+        "shortcut": "Use cross multiplication for unknown values.",
+        "trap": "Direct proportion assumes the same unit rate throughout.",
+        "seconds": 25,
+        "example": "At a fixed unit price, 6 items cost ₹90. What do 14 items cost?",
+        "answer": "210",
+        "solution": "Unit price=₹15; total=14×15=₹210.",
+        "variant": {
+          "question": "At a fixed unit price, 8 items cost ₹192. What do 13 items cost?",
+          "answer": "312",
+          "solution": "Unit price=₹24; total=13×24=₹312."
+        },
+        "advanced": {
+          "question": "At a fixed unit price, 12 items cost ₹420. What do 17 items cost?",
+          "answer": "595",
+          "solution": "Unit price=₹35; total=17×35=₹595."
+        },
+        "check": {
+          "question": "At a fixed unit price, 9 items cost ₹162. What do 25 items cost?",
+          "answer": "450",
+          "feedback": "Unit price=₹18; total=25×18=₹450."
+        }
+      },
+      {
+        "id": "QA01-7-2",
+        "title": "Inverse proportion",
+        "clue": "Inverse proportion",
+        "explanation": "For y∝1/x, xy is constant. For equal worker productivity, worker-days stay constant for a fixed job.",
+        "method": "Multiply the original two values, then divide by the new known value.",
+        "shortcut": "More workers imply fewer days if all work at the same rate.",
+        "trap": "Do not use direct scaling for inverse proportion.",
+        "seconds": 30,
+        "example": "If 6 equal-rate workers finish a fixed job in 12 days, how many days for 9 such workers?",
+        "answer": "8",
+        "solution": "6×12=9×days; days=8.",
+        "variant": {
+          "question": "If 8 equal-rate workers finish a fixed job in 15 days, how many days for 12 such workers?",
+          "answer": "10",
+          "solution": "8×15=12×days; days=10."
+        },
+        "advanced": {
+          "question": "If 15 equal-rate workers finish a fixed job in 16 days, how many days for 20 such workers?",
+          "answer": "12",
+          "solution": "15×16=20×days; days=12."
+        },
+        "check": {
+          "question": "If 10 equal-rate workers finish a fixed job in 18 days, how many days for 15 such workers?",
+          "answer": "12",
+          "feedback": "10×18=15×days; days=12."
+        }
+      },
+      {
+        "id": "QA01-7-3",
+        "title": "Compound proportion",
+        "clue": "Compound proportion",
+        "explanation": "When output is proportional to workers and hours, output=k×workers×hours, assuming equal and constant productivity.",
+        "method": "Compute output per worker-hour, then multiply by new worker-hours.",
+        "shortcut": "Use a ratio of new to old worker-hours to avoid finding k.",
+        "trap": "Do not apply direct scaling to variables that are inverse.",
+        "seconds": 35,
+        "example": "At a constant rate, 4 workers produce 60 units in 5 hours. How many units do 6 workers produce in 8 hours?",
+        "answer": "144",
+        "solution": "Output per worker-hour=3; new output=6×8×3=144.",
+        "variant": {
+          "question": "At a constant rate, 6 workers produce 120 units in 4 hours. How many units do 8 workers produce in 7 hours?",
+          "answer": "280",
+          "solution": "Output per worker-hour=5; new output=8×7×5=280."
+        },
+        "advanced": {
+          "question": "At a constant rate, 8 workers produce 192 units in 6 hours. How many units do 10 workers produce in 9 hours?",
+          "answer": "360",
+          "solution": "Output per worker-hour=4; new output=10×9×4=360."
+        },
+        "check": {
+          "question": "At a constant rate, 5 workers produce 240 units in 8 hours. How many units do 9 workers produce in 4 hours?",
+          "answer": "216",
+          "feedback": "Output per worker-hour=6; new output=9×4×6=216."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-8",
+    "title": "Applied ratio and partnership",
+    "concepts": [
+      {
+        "id": "QA01-8-1",
+        "title": "Ratio after adding equal amounts",
+        "clue": "Ratio after adding equal amounts",
+        "explanation": "Let initial values be ak and bk. After adding x to both, (ak+x)/(bk+x)=c/d.",
+        "method": "Cross-multiply and solve the linear equation for k.",
+        "shortcut": "If only the new ratio is asked, compute the two new amounts directly.",
+        "trap": "Adding the same amount does not preserve a ratio.",
+        "seconds": 40,
+        "example": "Two amounts are in ratio 2:5. After adding 10 to each, ratio becomes 1:2. Find the original smaller amount.",
+        "answer": "20",
+        "solution": "Let original amounts be 2t and 5t. (2t+10)/(5t+10)=1/2; t=10; smaller=20.",
+        "variant": {
+          "question": "Two amounts are in ratio 3:7. After adding 12 to each, ratio becomes 9:17. Find the original smaller amount.",
+          "answer": "24",
+          "solution": "Let original amounts be 3t and 7t. (3t+12)/(7t+12)=9/17; t=8; smaller=24."
+        },
+        "advanced": {
+          "question": "Two amounts are in ratio 4:9. After adding 20 to each, ratio becomes 16:31. Find the original smaller amount.",
+          "answer": "60",
+          "solution": "Let original amounts be 4t and 9t. (4t+20)/(9t+20)=16/31; t=15; smaller=60."
+        },
+        "check": {
+          "question": "Two amounts are in ratio 5:8. After adding 24 to each, ratio becomes 7:10. Find the original smaller amount.",
+          "answer": "60",
+          "feedback": "Let original amounts be 5t and 8t. (5t+24)/(8t+24)=7/10; t=12; smaller=60."
+        }
+      },
+      {
+        "id": "QA01-8-2",
+        "title": "Income, expenditure and savings",
+        "clue": "Income, expenditure and savings",
+        "explanation": "Income−expenditure=savings. Separate ratio scales may be needed for income and expenditure.",
+        "method": "Translate each ratio into its own unit and use given absolute values or savings equations.",
+        "shortcut": "If one income is known, use its income ratio to recover the other.",
+        "trap": "Do not subtract ratio terms from unrelated scales.",
+        "seconds": 40,
+        "example": "A:B income ratio is 3:4. A earns ₹30000. B spends ₹27000. Find B's savings in rupees.",
+        "answer": "13000",
+        "solution": "Income unit=₹10000; B earns ₹40000; savings=40000−27000=₹13000.",
+        "variant": {
+          "question": "A:B income ratio is 4:5. A earns ₹32000. B spends ₹29000. Find B's savings in rupees.",
+          "answer": "11000",
+          "solution": "Income unit=₹8000; B earns ₹40000; savings=40000−29000=₹11000."
+        },
+        "advanced": {
+          "question": "A:B income ratio is 5:7. A earns ₹30000. B spends ₹31500. Find B's savings in rupees.",
+          "answer": "10500",
+          "solution": "Income unit=₹6000; B earns ₹42000; savings=42000−31500=₹10500."
+        },
+        "check": {
+          "question": "A:B income ratio is 6:7. A earns ₹45000. B spends ₹42000. Find B's savings in rupees.",
+          "answer": "10500",
+          "feedback": "Income unit=₹7500; B earns ₹52500; savings=52500−42000=₹10500."
+        }
+      },
+      {
+        "id": "QA01-8-3",
+        "title": "Partnership: capital × time",
+        "clue": "Partnership: capital × time",
+        "explanation": "Profit shares are proportional to invested capital multiplied by investment duration when other terms are equal.",
+        "method": "Compute capital-months, add them, and divide profit in that ratio.",
+        "shortcut": "Cancel common factors before dividing profits.",
+        "trap": "Do not compare capital alone when durations differ.",
+        "seconds": 40,
+        "example": "A invests ₹10000 for 12 months; B invests ₹15000 for 8 months. Profit ₹24000. Find A's share.",
+        "answer": "12000",
+        "solution": "Capital-month ratio=120:120; A share=24000×120/240=₹12000.",
+        "variant": {
+          "question": "A invests ₹12000 for 10 months; B invests ₹16000 for 9 months. Profit ₹13200. Find A's share.",
+          "answer": "6000",
+          "solution": "Capital-month ratio=120:144; A share=13200×120/264=₹6000."
+        },
+        "advanced": {
+          "question": "A invests ₹20000 for 9 months; B invests ₹25000 for 12 months. Profit ₹19200. Find A's share.",
+          "answer": "7200",
+          "solution": "Capital-month ratio=180:300; A share=19200×180/480=₹7200."
+        },
+        "check": {
+          "question": "A invests ₹15000 for 12 months; B invests ₹18000 for 10 months. Profit ₹21600. Find A's share.",
+          "answer": "10800",
+          "feedback": "Capital-month ratio=180:180; A share=21600×180/360=₹10800."
+        }
+      }
+    ]
+  }
+]
