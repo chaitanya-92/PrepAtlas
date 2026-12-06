@@ -74,3 +74,6 @@ Eight concepts, 20 complete shared datasets with four timed original MCQs each, 
 
 ### Data Interpretation — bar graphs
 Eight concepts, 20 complete datasets with four timed original MCQs per set and 32 lesson examples/checks. Cover single, grouped, stacked and 100% stacked bars, scales, totals, growth comparisons, segment lengths, proportions, actual counts and weighted shares. A shared responsive SVG renderer provides zero baselines, legends, axis ticks, optional value labels, per-bar descriptions and an accessible data table. Charts remain available in practice and CET review. Numerical calculations were independently checked; generated variants and difficulty labels require external calibration, and full build/browser verification is pending.
+
+### Data Interpretation — line graphs
+Eight concepts, 20 complete shared datasets, 80 timed original MCQs and 32 lesson exercises. Includes single and multiple lines, extrema, fluctuations, crossovers at observed points, relative growth, cumulative increments and interval averages, CAGR and base-year indexes. The responsive SVG chart includes marked observations, accessible data tables, optional value labels and dashed secondary series. Numerical reference checks are included; full build, browser testing and difficulty calibration remain pending.
