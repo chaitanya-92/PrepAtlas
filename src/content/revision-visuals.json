@@ -333,7 +333,8 @@
         "Increase = 20",
         "20 ÷ 80 × 100",
         "25%"
-      ]
+      ],
+      "trap": "Use the original value as denominator."
     },
     "f2": {
       "use": "Apply successive percentage changes to the changing base.",
@@ -342,7 +343,8 @@
         "120 after +20%",
         "108 after −10%",
         "+8% net"
-      ]
+      ],
+      "trap": "Apply the second percentage to the changed value."
     },
     "f3": {
       "use": "Recover the starting value.",
@@ -351,7 +353,8 @@
         "Factor 1.2",
         "120 ÷ 1.2",
         "100"
-      ]
+      ],
+      "trap": "Divide by the growth factor, not by the percentage."
     },
     "f4": {
       "use": "Compare two percentage rates.",
@@ -360,7 +363,8 @@
         "25 − 20 = 5 points",
         "5 ÷ 20 × 100",
         "25% relative"
-      ]
+      ],
+      "trap": "Percentage points are not relative percentage change."
     },
     "f5": {
       "use": "Divide a total according to a ratio.",
@@ -369,7 +373,8 @@
         "7 parts",
         "840 ÷ 7 = 120",
         "360 and 480"
-      ]
+      ],
+      "trap": "Divide the total by the sum of ratio parts."
     },
     "f6": {
       "use": "A quantity scales directly with another.",
@@ -378,7 +383,8 @@
         "1 unit = 30",
         "5 × 30",
         "150"
-      ]
+      ],
+      "trap": "Direct proportionality requires a constant ratio."
     },
     "f7": {
       "use": "Fixed work with equal individual rates.",
@@ -387,7 +393,8 @@
         "60 worker-days",
         "60 ÷ 12",
         "5 days"
-      ]
+      ],
+      "trap": "Inverse proportionality requires fixed total work or another fixed product."
     },
     "f8": {
       "use": "Find the arithmetic mean.",
@@ -396,7 +403,8 @@
         "Sum = 60",
         "60 ÷ 3",
         "20"
-      ]
+      ],
+      "trap": "Count every observation, including repeated values."
     },
     "f9": {
       "use": "Combine groups of unequal sizes.",
@@ -405,7 +413,8 @@
         "600 + 1200",
         "1800 ÷ 50",
         "36"
-      ]
+      ],
+      "trap": "Weight each group by its number of observations."
     },
     "f10": {
       "use": "One value in a fixed-size group changes.",
@@ -414,7 +423,8 @@
         "35 − 15 = 20",
         "20 ÷ 10 = 2",
         "22"
-      ]
+      ],
+      "trap": "Divide the difference by the unchanged number of items."
     },
     "f11": {
       "use": "Compare sale price with cost price.",
@@ -423,7 +433,8 @@
         "Profit 60",
         "60 ÷ 400 × 100",
         "15%"
-      ]
+      ],
+      "trap": "Profit percentage uses cost price unless specified otherwise."
     },
     "f12": {
       "use": "Apply a discount to marked price.",
@@ -432,7 +443,8 @@
         "15% off = 120",
         "800 − 120",
         "680"
-      ]
+      ],
+      "trap": "Discount percentage uses marked price."
     },
     "f13": {
       "use": "Markup followed by discount.",
@@ -441,7 +453,8 @@
         "×1.4 = 700",
         "×0.9",
         "630"
-      ]
+      ],
+      "trap": "Markup and discount percentages have different bases."
     },
     "f14": {
       "use": "Interest on original principal only.",
@@ -450,7 +463,8 @@
         "80 per year",
         "80 × 2",
         "160"
-      ]
+      ],
+      "trap": "Convert time to years when using an annual rate."
     },
     "f15": {
       "use": "Interest on the growing balance.",
@@ -459,7 +473,8 @@
         "1100 after year 1",
         "1210 after year 2",
         "CI = 210"
-      ]
+      ],
+      "trap": "Compound interest is amount minus principal."
     },
     "f16": {
       "use": "Compounding more than once per year.",
@@ -468,7 +483,8 @@
         "Rate 5% per half-year",
         "1000 × 1.05²",
         "1102.50"
-      ]
+      ],
+      "trap": "Divide annual rate by the compounding frequency and multiply the period count."
     },
     "f17": {
       "use": "Add independent constant work rates.",
@@ -477,7 +493,8 @@
         "3/6 = 1/2 job/day",
         "1 ÷ (1/2)",
         "2 days"
-      ]
+      ],
+      "trap": "Add rates, not completion times."
     },
     "f18": {
       "use": "Two workers with constant independent rates.",
@@ -486,7 +503,8 @@
         "12×18 = 216",
         "216 ÷ 30",
         "7.2 days"
-      ]
+      ],
+      "trap": "The two-worker shortcut assumes independent constant rates."
     },
     "f19": {
       "use": "Combine filling and draining rates.",
@@ -495,7 +513,8 @@
         "3/12 − 1/12",
         "2/12",
         "1/6 tank/h"
-      ]
+      ],
+      "trap": "Subtract drain rate; use consistent time units."
     },
     "f20": {
       "use": "Distance at constant speed.",
@@ -504,7 +523,8 @@
         "×1.5 h",
         "Units cancel",
         "90 km"
-      ]
+      ],
+      "trap": "Convert time and distance to compatible units."
     },
     "f21": {
       "use": "Average speed on two equal-distance legs.",
@@ -513,7 +533,8 @@
         "2×40×60",
         "4800 ÷ 100",
         "48 km/h"
-      ]
+      ],
+      "trap": "The harmonic mean shortcut requires equal distances."
     },
     "f22": {
       "use": "Two moving objects approach each other.",
@@ -522,7 +543,8 @@
         "Add speeds",
         "50 + 70",
         "120 km/h"
-      ]
+      ],
+      "trap": "Add speeds only for opposite motion along the same line."
     },
     "f23": {
       "use": "Time for a train to pass an object.",
@@ -531,7 +553,8 @@
         "Distance ÷ speed",
         "150 ÷ 15",
         "10 s"
-      ]
+      ],
+      "trap": "Include the length of the object when it is not a point."
     },
     "f24": {
       "use": "Speed with and against a current.",
@@ -540,7 +563,8 @@
         "12+3 downstream",
         "12−3 upstream",
         "15; 9 km/h"
-      ]
+      ],
+      "trap": "Upstream speed must stay positive for upstream progress."
     },
     "f25": {
       "use": "Mix two concentrations to reach an intermediate mean.",
@@ -549,7 +573,8 @@
         "50−30=20",
         "30−20=10",
         "Low:high = 2:1"
-      ]
+      ],
+      "trap": "The target concentration must lie between the two concentrations."
     },
     "f26": {
       "use": "Repeat removal and replacement from a well-mixed container.",
@@ -558,7 +583,8 @@
         "Retain 3/4 → 15 L",
         "Retain 3/4 again",
         "11.25 L"
-      ]
+      ],
+      "trap": "The mixture must be uniform before each equal-volume replacement."
     },
     "f27": {
       "use": "Relate HCF and LCM of two positive integers.",
@@ -567,7 +593,8 @@
         "HCF 6",
         "12×18 ÷ 6",
         "LCM 36"
-      ]
+      ],
+      "trap": "The product identity here is for two positive integers."
     },
     "f28": {
       "use": "Test divisibility without full division.",
@@ -576,7 +603,8 @@
         "Digit sum 21; last 2 = 92",
         "Last 3 = 392",
         "3,4,8 yes; 9 no"
-      ]
+      ],
+      "trap": "For divisibility by 8 check three digits, not two."
     },
     "f29": {
       "use": "Reduce factors modulo a positive divisor.",
@@ -585,7 +613,8 @@
         "2×4",
         "8 mod 5",
         "3"
-      ]
+      ],
+      "trap": "The final remainder must be between zero and modulus minus one."
     },
     "f30": {
       "use": "Count positive divisors from prime exponents.",
@@ -594,7 +623,8 @@
         "Exponents 3 and 2",
         "(3+1)(2+1)",
         "12"
-      ]
+      ],
+      "trap": "Include exponent zero when counting divisor choices."
     },
     "f31": {
       "use": "Count factors of 5 in a factorial.",
@@ -603,7 +633,8 @@
         "floor(100/5)=20",
         "floor(100/25)=4",
         "24 zeros"
-      ]
+      ],
+      "trap": "Count repeated factors of 5 in multiples of 25, 125 and so on."
     },
     "f32": {
       "use": "Solve a quadratic equation.",
@@ -612,7 +643,8 @@
         "(x−2)(x−3)=0",
         "Set each factor to zero",
         "2, 3"
-      ]
+      ],
+      "trap": "The coefficient a cannot be zero; for real roots check the discriminant."
     },
     "f33": {
       "use": "Expand a square using an identity.",
@@ -621,7 +653,8 @@
         "(100+3)²",
         "10000+600+9",
         "10609"
-      ]
+      ],
+      "trap": "The middle term has coefficient 2 and a signed product."
     },
     "f34": {
       "use": "Find difference of two squares.",
@@ -630,7 +663,8 @@
         "(51−49)(51+49)",
         "2×100",
         "200"
-      ]
+      ],
+      "trap": "Factor the difference of squares, not the sum."
     },
     "f35": {
       "use": "Constant-difference sequence.",
@@ -639,7 +673,8 @@
         "a₅=3+4×4=19",
         "5×(3+19)/2",
         "S₅=55"
-      ]
+      ],
+      "trap": "The first term corresponds to zero jumps."
     },
     "f36": {
       "use": "Constant-ratio sequence.",
@@ -648,7 +683,8 @@
         "r=3; n=4",
         "2(1−81)/(1−3)",
         "80"
-      ]
+      ],
+      "trap": "Use the separate r=1 case to avoid division by zero."
     },
     "f37": {
       "use": "Area using perpendicular height.",
@@ -657,7 +693,8 @@
         "12 × 7",
         "84 ÷ 2",
         "42"
-      ]
+      ],
+      "trap": "Height is perpendicular to the selected base."
     },
     "f38": {
       "use": "Right triangle; find hypotenuse.",
@@ -666,7 +703,8 @@
         "81 + 144",
         "√225",
         "15"
-      ]
+      ],
+      "trap": "Use the hypotenuse as c, not an arbitrary side."
     },
     "f39": {
       "use": "Compare areas of similar triangles.",
@@ -675,7 +713,8 @@
         "Square both parts",
         "2²:3²",
         "4:9"
-      ]
+      ],
+      "trap": "Square the side ratio, not the angle ratio."
     },
     "f40": {
       "use": "Area and perimeter from radius.",
@@ -684,7 +723,8 @@
         "π×7²",
         "2π×7",
         "49π; 14π"
-      ]
+      ],
+      "trap": "Radius is half the diameter."
     },
     "f41": {
       "use": "Sum interior angles of a simple polygon.",
@@ -693,7 +733,8 @@
         "6−2 = 4 triangles",
         "4 × 180°",
         "720°"
-      ]
+      ],
+      "trap": "This gives the sum of interior angles, not each angle unless regular."
     },
     "f42": {
       "use": "Volume and surface of a rectangular cuboid.",
@@ -702,7 +743,8 @@
         "2×3×4",
         "2(6+12+8)",
         "V=24; SA=52"
-      ]
+      ],
+      "trap": "Surface area includes all six faces; volume uses cubic units."
     },
     "f43": {
       "use": "Cylinder volume from base and height.",
@@ -711,7 +753,8 @@
         "Base area 9π",
         "9π × 5",
         "45π"
-      ]
+      ],
+      "trap": "Do not confuse curved area with total area."
     },
     "f44": {
       "use": "Cone volume from circular base and height.",
@@ -720,7 +763,8 @@
         "Base area 9π",
         "9π × 6 ÷ 3",
         "18π"
-      ]
+      ],
+      "trap": "A cone has one third the volume of a matching cylinder; a sphere has its own formula."
     },
     "f45": {
       "use": "Choose distinct items when order matters.",
@@ -729,7 +773,8 @@
         "5 choices first",
         "4 choices second",
         "20"
-      ]
+      ],
+      "trap": "Order matters in permutations."
     },
     "f46": {
       "use": "Choose distinct items without order.",
@@ -738,7 +783,8 @@
         "5×4 ordered choices",
         "Divide by 2!",
         "10"
-      ]
+      ],
+      "trap": "Order does not matter in combinations."
     },
     "f47": {
       "use": "Probability with equally likely outcomes.",
@@ -747,7 +793,8 @@
         "Even outcomes 2,4,6",
         "3 out of 6",
         "1/2"
-      ]
+      ],
+      "trap": "Counting favourable outcomes assumes equally likely elementary outcomes."
     },
     "f48": {
       "use": "Joint probability of independent events.",
@@ -756,7 +803,8 @@
         "P(H)=1/2 each",
         "1/2 × 1/2",
         "1/4"
-      ]
+      ],
+      "trap": "Multiply marginal probabilities only when independent."
     },
     "f49": {
       "use": "Measure growth relative to the previous value.",
@@ -765,7 +813,8 @@
         "Increase 15",
         "15 ÷ 60 × 100",
         "25%"
-      ]
+      ],
+      "trap": "Growth divides by the old value; share divides by total."
     },
     "f50": {
       "use": "Compare chart values with matching units.",
@@ -774,7 +823,8 @@
         "Common factor 60",
         "120÷60 : 180÷60",
         "2:3"
-      ]
+      ],
+      "trap": "Convert values to matching units before forming ratios."
     },
     "f51": {
       "use": "Combine rates with different denominators.",
@@ -783,7 +833,8 @@
         "Numerators 20+30",
         "Denominators 50+100",
         "50/150 = 33⅓%"
-      ]
+      ],
+      "trap": "Combine numerators and denominators rather than averaging rates."
     }
   }
 }
