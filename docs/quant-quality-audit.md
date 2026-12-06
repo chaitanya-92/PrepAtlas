@@ -26,3 +26,6 @@ Run `node scripts/audit-quant-content.mjs` for full lesson-to-bank mapping, regi
 2. Expand Arithmetic from 408 to 2,040, prioritising distinct problem structures and checked answers. Expand Number Systems to 1,000.
 3. Review answer explanations, diagrams, source rights and distractors; independently calibrate unseen items and sectional performance.
 4. Verify offline browser/desktop workflow and only then consider merge.
+
+## Speed Maths expansion — follow-up
+Added 64 original timed MCQs to the eight Speed Maths and Simplification concepts, preserving the existing 16. Each now has ten questions. Generation-time arithmetic checks passed for all 64 additions; dedicated reference inputs and a regression test were committed. The ordinary Quant inventory is now 5,280/6,960; Arithmetic is 472/2,040. Remaining target gap: 1,680 (Arithmetic 1,568; Number Systems 112). The earlier table remains the baseline snapshot. Full required-field/timing checks across all 59 lesson parts (692 concepts) found no further malformed fields or within-chapter duplicate module/concept IDs after the composite mensuration repair. Full cross-reference audit, repository test/build execution, difficulty review and offline/browser tests remain pending. Next expansion: Percentages, seven concepts, 56 new items to reach ten per concept.
