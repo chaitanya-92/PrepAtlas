@@ -29,11 +29,11 @@ export function questionEvidence(items,records,reviews,flags,structural,semantic
 export function benchmarkEvidence(history,attempts,pattern){
  const sessions=new Map();for(const a of attempts){if(!a.sessionId)continue;const list=sessions.get(a.sessionId)||[];list.push(a);sessions.set(a.sessionId,list)}
  // Verify freshness against earlier submitted history including archived records. Same-timestamp or unlinked data is conservative.
- const first=new Map();for(const a of attempts){const prev=first.get(a.questionId);if(!prev||String(a.at)<String(prev.at))first.set(a.questionId,a)}
+ const first=new Map(),ties=new Set();for(const a of attempts){const prev=first.get(a.questionId);if(!prev||String(a.at)<String(prev.at)){first.set(a.questionId,a);ties.delete(a.questionId)}else if(String(a.at)===String(prev.at)&&a.sessionId!==prev.sessionId)ties.add(a.questionId)}
  const rows=[];for(const r of history){if(r.mode!=='Full mock')continue;const sectionOK=r.sections.length===pattern.sections.length&&pattern.sections.every(s=>{const x=r.sections.find(t=>t.subject===s.subject);return x&&x.total===s.questions&&[x.correct,x.wrong,x.skipped,x.attempted].every(integer)&&x.correct+x.wrong===x.attempted&&x.attempted+x.skipped===x.total});
  const records=sessions.get(r.id)||[],score=r.sections.reduce((n,s)=>n+s.correct,0),skips=r.sections.reduce((n,s)=>n+s.skipped,0);
  const complete=sectionOK&&records.length===pattern.questions&&new Set(records.map(a=>a.questionId)).size===pattern.questions&&records.filter(a=>a.correct&&a.answer!==null).length===score&&records.filter(a=>a.answer===null).length===skips;
- const fresh=r.reused===0&&complete&&records.every(a=>first.get(a.questionId)?.sessionId===r.id);
+ const fresh=r.reused===0&&complete&&records.every(a=>!ties.has(a.questionId)&&first.get(a.questionId)?.sessionId===r.id);
  const timed=Number.isFinite(r.seconds)&&r.seconds>0&&r.seconds<=pattern.minutes*60;
  rows.push({id:r.id,at:r.at,score,skips,seconds:r.seconds,complete,fresh,timed,eligible:complete&&fresh&&timed,reason:!complete?'Incomplete evidence':!fresh?'Previously exposed / reused':!timed?'Invalid timing':'Locally fresh full mock'});
  }
