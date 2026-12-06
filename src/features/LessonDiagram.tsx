@@ -1,3 +1,4 @@
+import {Mensuration3DDiagram} from './Mensuration3DDiagram';
 import {Mensuration2DDiagram} from './Mensuration2DDiagram';
 import {GeometryMixedDiagram} from './GeometryMixedDiagram';
 import {GeometryCoordinateTrigDiagram} from './GeometryCoordinateTrigDiagram';
@@ -21,6 +22,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='mensuration-3d')return <Mensuration3DDiagram cells={d.cells}/>;
  if(d.layout==='mensuration-2d')return <Mensuration2DDiagram cells={d.cells}/>;
  if(d.layout==='geometry-mixed')return <GeometryMixedDiagram cells={d.cells}/>;
  if(d.layout==='geometry-coordinate-trig')return <GeometryCoordinateTrigDiagram cells={d.cells}/>;
