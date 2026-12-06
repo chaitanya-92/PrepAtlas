@@ -1,0 +1,557 @@
+[
+  {
+    "id": "VARC-CR-1",
+    "title": "Argument foundations",
+    "concepts": [
+      {
+        "id": "VARC-CR-1-1",
+        "title": "Premises and main conclusions",
+        "clue": "Distinguish what is offered as evidence from what the author wants you to accept.",
+        "explanation": "An argument contains a conclusion supported by one or more premises. A premise can be an observation, principle, definition or another established claim. Therefore, consequently and hence often introduce conclusions; because and since often introduce reasons, but indicators are not guarantees. The main conclusion may appear before its evidence. Separate the author's conclusion from views attributed to other people and from background facts.",
+        "method": "Ask what the author is trying to establish, then ask why the author believes it. Label the claim C and its supporting reasons P. Check that the selected conclusion has the correct strength and scope.",
+        "shortcut": "Remove a sentence mentally: if the remaining reasons are intended to support that sentence, it is likely the conclusion.",
+        "trap": "Selecting the first sentence automatically or confusing a supporting statistic with the author's recommendation.",
+        "seconds": 55,
+        "example": "A library has more visitors after school than at midday. Its current opening hours allocate equal staffing to both periods. The director argues that staffing should be increased after school. What is the main conclusion?\n\nA. The library has visitors at midday.\nB. Staffing is currently equal.\nC. Increase staffing after school.\nD. Visitor numbers differ by period.\nE. Reduce all opening hours.",
+        "answer": "Increase staffing after school.",
+        "solution": "The first two statements supply evidence about demand and staffing. The recommendation to increase after-school staffing is what the director seeks to establish.",
+        "variant": {
+          "question": "The author writes: 'The revised signs should be retained. During the trial, fewer visitors asked for directions, and the signs were inexpensive to install.' Which statement is a premise?\n\nA. Fewer visitors asked for directions during the trial.\nB. The revised signs should be retained.\nC. All signs are equally effective.\nD. Every visitor understood the signs.\nE. The trial must be repeated annually.",
+          "answer": "Fewer visitors asked for directions during the trial.",
+          "solution": "The observation supports retaining the signs. The first sentence is the conclusion; the other options introduce claims not stated."
+        },
+        "advanced": {
+          "question": "A committee claims that a new booking system is fairer. Its reason is that all applications are now processed in submission order. Which statement expresses the conclusion?\n\nA. Applications are processed in submission order.\nB. The previous system used identical rules.\nC. All applicants receive approval.\nD. The new booking system is fairer.\nE. The committee examined every possible system.",
+          "answer": "The new booking system is fairer.",
+          "solution": "Fairness is the claim supported by the stated submission-order procedure. The procedure itself is a premise."
+        },
+        "check": {
+          "question": "An editorial notes that a road restriction may reduce congestion but that residents need alternative transport. It calls for bus improvements before implementing the restriction. Identify the recommendation.",
+          "answer": "Improve bus services before implementing the road restriction.",
+          "feedback": "The author uses the benefit and access concern to support a conditional implementation sequence. The possible congestion reduction is not the recommendation.",
+          "options": [
+            "Road restrictions never reduce congestion.",
+            "Improve bus services before implementing the road restriction.",
+            "Residents do not need alternative transport.",
+            "Congestion may be reduced by restrictions.",
+            "Introduce the restriction without delay."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-1-2",
+        "title": "Intermediate conclusions and argument structure",
+        "clue": "A supported claim may itself support a further claim.",
+        "explanation": "Arguments often form a chain: evidence supports an intermediate conclusion, which then supports the main conclusion. In other cases, several independent premises converge on one conclusion or several linked premises work together. Identify each claim's role in the particular passage; the same proposition can be a conclusion in one step and a premise in the next. An intermediate claim is not merely background or the final recommendation.",
+        "method": "Draw arrows from evidence to supported claims. Find which supported claim is used as a reason for a further claim. Identify the endpoint of the chain.",
+        "shortcut": "Ask both 'What supports this?' and 'What does this support?' An intermediate conclusion has an answer to both.",
+        "trap": "Treating every sentence with therefore as the main conclusion or overlooking a linked premise.",
+        "seconds": 55,
+        "example": "The new filter removes more particles in laboratory tests. Thus it performs better on the tested filtration measure. Since that measure is the buyer's main criterion, the buyer should select the new filter. What is the intermediate conclusion?\n\nA. The new filter performs better on the tested filtration measure.\nB. The filter removes more particles in laboratory tests.\nC. The buyer should select the new filter.\nD. Filtration is irrelevant to the buyer.\nE. Every filter performs equally well.",
+        "answer": "The new filter performs better on the tested filtration measure.",
+        "solution": "The laboratory result supports the performance assessment, which combines with the buyer's criterion to support selection.",
+        "variant": {
+          "question": "The survey shows that most delays occur during handovers. This suggests handovers are a major bottleneck. The manager therefore proposes redesigning the handover procedure. Which claim connects the evidence to the final recommendation?\n\nA. The manager proposes redesigning handovers.\nB. Most delays occur during handovers.\nC. All delays are unavoidable.\nD. Handovers are a major bottleneck.\nE. The survey was never conducted.",
+          "answer": "Handovers are a major bottleneck.",
+          "solution": "The bottleneck assessment is inferred from the survey and then used to justify redesign."
+        },
+        "advanced": {
+          "question": "A device costs less to operate and meets the required safety standard. Since affordability and safety are the only stated selection criteria, the committee recommends the device. How do the two performance facts function?\n\nA. They are unrelated final conclusions.\nB. They work together as reasons supporting selection.\nC. They contradict the selection criteria.\nD. They establish that every competing device is unsafe.\nE. They show that price is the only criterion.",
+          "answer": "They work together as reasons supporting selection.",
+          "solution": "The lower operating cost and safety compliance jointly address the specified criteria; neither implies competitors are unsafe."
+        },
+        "check": {
+          "question": "The new layout reduced search time. Consequently, staff spent fewer hours retrieving files. As staff time is a major expense, the report recommends adopting the layout. Identify the intermediate conclusion.",
+          "answer": "Staff spent fewer hours retrieving files.",
+          "feedback": "The reduced retrieval workload is inferred from the search improvement and then supports adoption with the cost premise.",
+          "options": [
+            "The report recommends adopting the layout.",
+            "The new layout reduced search time.",
+            "Staff time is a major expense.",
+            "The layout will eliminate all expenses.",
+            "Staff spent fewer hours retrieving files."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-1-3",
+        "title": "Fact, opinion, evidence and attributed views",
+        "clue": "Separate observations from interpretation, recommendation and reported opinion.",
+        "explanation": "Critical reading requires identifying the status of a statement within a passage. A reported measurement is evidence as presented, not necessarily independently verified truth. An interpretation assigns meaning to evidence; a recommendation proposes action; an attributed view belongs to the person or group named. A normative claim depends on a value or criterion. Quoting an opinion does not establish that the author endorses it.",
+        "method": "Mark claims as observed, inferred, recommended or attributed. Identify whose voice expresses each claim and whether the passage supplies evidence for it.",
+        "shortcut": "Watch phrases such as critics argue, the authors found, the report suggests and the committee recommends.",
+        "trap": "Treating a reported viewpoint as a measured fact or attributing a critic's position to the author.",
+        "seconds": 55,
+        "example": "A survey recorded that 62% of respondents preferred option A. The author says the organisation should choose A because majority preference is the most important criterion. Which is a normative claim?\n\nA. The survey recorded a 62% preference for A.\nB. Respondents were asked about preferences.\nC. A was one of the options.\nD. Majority preference should determine the organisation's choice.\nE. The survey produced a percentage.",
+        "answer": "Majority preference should determine the organisation's choice.",
+        "solution": "The criterion about what should determine a decision expresses a value judgment; the recorded percentage is a reported observation.",
+        "variant": {
+          "question": "The passage states: 'Some critics call the policy ineffective, but the available data do not permit that conclusion.' What position does the author take?\n\nA. The policy is certainly ineffective.\nB. The evidence is insufficient to establish ineffectiveness.\nC. The policy is certainly effective.\nD. The critics never expressed an opinion.\nE. The available data prove the critics dishonest.",
+          "answer": "The evidence is insufficient to establish ineffectiveness.",
+          "solution": "The author challenges the evidential basis of the critics' claim without asserting the opposite conclusion."
+        },
+        "advanced": {
+          "question": "A report records a fall in average processing time from 12 to 9 minutes. It describes this as a sign of greater efficiency. Which is the interpretation?\n\nA. The reported initial average was 12 minutes.\nB. The reported later average was 9 minutes.\nC. Processing time was measured.\nD. The two reported averages differ.\nE. The reduction indicates greater efficiency.",
+          "answer": "The reduction indicates greater efficiency.",
+          "solution": "Calling the change an efficiency improvement interprets the measurements; efficiency might also depend on other factors."
+        },
+        "check": {
+          "question": "A researcher writes: 'Participants reported less discomfort, but no physical measurements were taken.' Which statement is supported as an observation in the passage?",
+          "answer": "Participants reported less discomfort.",
+          "feedback": "The evidence is self-reported discomfort. Objective physical change and causal cure were not established.",
+          "options": [
+            "Their physical condition objectively improved.",
+            "The intervention cured the underlying problem.",
+            "Participants reported less discomfort.",
+            "No participant felt discomfort.",
+            "The reported responses were experimentally verified."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-CR-2",
+    "title": "Assumptions and inference",
+    "concepts": [
+      {
+        "id": "VARC-CR-2-1",
+        "title": "Necessary assumptions and negation",
+        "clue": "A necessary assumption is an unstated bridge the argument depends on.",
+        "explanation": "A necessary assumption must hold for the stated reasoning to establish its conclusion. It need not be sufficient on its own. To test a candidate, negate it precisely and ask whether the argument loses an essential bridge. Negate all as not all, not none; negate some as none. Prefer the modest assumption required by the argument rather than a stronger generalisation that merely helps it.",
+        "method": "Identify the conclusion and evidence, locate the missing link, then negate each candidate. Keep the assumption whose denial undermines that particular inference.",
+        "shortcut": "Necessary does not mean guaranteed to prove the conclusion; it means the reasoning cannot work as stated without it.",
+        "trap": "Choosing a sufficient but unnecessarily strong claim or negating an option by replacing it with its extreme opposite.",
+        "seconds": 55,
+        "example": "A library plans to replace printed notices with digital notices because every intended reader can access the digital system. It concludes that no intended reader will lose access to notices solely because of the change. What does this reasoning require?\n\nA. Every reader prefers digital notices.\nB. The intended readers can use the digital system to obtain the notices.\nC. Digital notices always cost less.\nD. Printed notices have never been useful.\nE. The library will eliminate all paper documents.",
+        "answer": "The intended readers can use the digital system to obtain the notices.",
+        "solution": "Access to a system is relevant only if readers can actually obtain the notices through it. Preference, cost and unrelated paper use are unnecessary.",
+        "variant": {
+          "question": "A shop concludes that a price reduction will increase profit because it expects more sales and says unit production cost is unchanged. Which assumption is necessary for its stated profit inference?\n\nA. Every customer will buy twice as much.\nB. The shop has no competitors.\nC. The original price was unfair.\nD. Production costs will fall to zero.\nE. The expected additional contribution from sales outweighs the loss of margin on units that would otherwise be sold.",
+          "answer": "The expected additional contribution from sales outweighs the loss of margin on units that would otherwise be sold.",
+          "solution": "More sales with unchanged unit cost do not guarantee higher profit. The gain must offset lost margin, subject to the stated pricing rationale."
+        },
+        "advanced": {
+          "question": "A team recommends a route because its recorded travel time is shorter than the alternative. The aim is to minimise tomorrow's travel time. What assumption does using those records depend on?\n\nA. Tomorrow's journey will take exactly the recorded time.\nB. The shorter route has fewer turns.\nC. The recorded comparison is relevant to tomorrow's expected travel conditions.\nD. The alternative route is always unsafe.\nE. No traffic variation is possible anywhere.",
+          "answer": "The recorded comparison is relevant to tomorrow's expected travel conditions.",
+          "solution": "Historical measurements need relevance to the target journey; exact equality and universal stability are not required."
+        },
+        "check": {
+          "question": "A school estimates that its new course caused score gains because pupils scored higher after instruction. Which assumption is necessary if this before-and-after difference alone is to establish the course's effect?",
+          "answer": "Other influences cannot fully explain the observed gain.",
+          "feedback": "If other influences fully account for improvement, the gain cannot establish a positive course effect by itself.",
+          "options": [
+            "Other influences cannot fully explain the observed gain.",
+            "Every pupil improved by the same amount.",
+            "The course used no textbook.",
+            "All pupils enjoyed the course.",
+            "The final test was longer than the first."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-2-2",
+        "title": "Valid deduction and must-be-true inference",
+        "clue": "Infer only what holds in every situation consistent with the stated premises.",
+        "explanation": "A valid deduction follows necessarily from the premises, even if the premises are hypothetical. Do not treat a plausible outcome as inevitable. For conditionals, if P then Q permits P implies Q and not Q implies not P; Q does not imply P. Quantifiers also matter: all A are B does not imply all B are A or that A exists. Distinguish strict entailment from best-supported reading inference.",
+        "method": "Translate the essential premises into rules. Test each candidate by trying to construct a counterexample consistent with all premises. Reject any candidate that can be false.",
+        "shortcut": "If every approved application has a signature, an unsigned application cannot be approved; a signed application need not be approved.",
+        "trap": "Affirming the consequent, assuming existence from a universal claim, or substituting real-world beliefs for the given rules.",
+        "seconds": 55,
+        "example": "Every approved report has been reviewed. Report R has not been reviewed. Which must be true?\n\nA. Every reviewed report is approved.\nB. Report R will never be reviewed.\nC. No report has been approved.\nD. Report R is inaccurate.\nE. Report R has not been approved.",
+        "answer": "Report R has not been approved.",
+        "solution": "Approval implies review, so lack of review rules out approval. The premises do not establish future action or accuracy.",
+        "variant": {
+          "question": "Some members of a panel are engineers. Every engineer on the panel completed the training. What follows?\n\nA. Every panel member completed training.\nB. Every trained member is an engineer.\nC. Some panel members completed the training.\nD. Some engineers did not complete training.\nE. No other member completed training.",
+          "answer": "Some panel members completed the training.",
+          "solution": "The engineers known to exist are trained, establishing at least some trained panel members."
+        },
+        "advanced": {
+          "question": "If an order qualifies for express delivery, it receives priority handling. Order K received priority handling. What follows necessarily?\n\nA. Express eligibility cannot be determined from this information alone.\nB. Order K qualifies for express delivery.\nC. Order K is ineligible for express delivery.\nD. No other order received priority handling.\nE. Every priority order is an express order.",
+          "answer": "Express eligibility cannot be determined from this information alone.",
+          "solution": "Priority may be assigned for other reasons. Inferring express eligibility would affirm the consequent."
+        },
+        "check": {
+          "question": "All valid permits have a unique identification code. Some submitted documents have no identification code. What must follow?",
+          "answer": "Some submitted documents are not valid permits.",
+          "feedback": "The documents lacking a code cannot meet the necessary condition for a valid permit.",
+          "options": [
+            "All submitted documents are invalid permits.",
+            "Some valid permits have no code.",
+            "Every document with a code is a valid permit.",
+            "Some submitted documents are not valid permits.",
+            "No submitted documents have a code."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-2-3",
+        "title": "Supported inference versus speculation",
+        "clue": "Choose the narrow inference supported by the evidence, not an attractive possibility.",
+        "explanation": "Reading inference often asks what is most reasonably supported rather than what is deductively certain. Infer only the claim warranted by the evidence's scope and strength. A lack of evidence for X is not proof that X is false. An association may be informative without proving cause. Avoid importing background knowledge or extending a limited observation to a whole population.",
+        "method": "Identify the observations and explicit qualifications. Compare candidate claims by how much additional assumption each needs. Choose the strongest supported claim without overstatement.",
+        "shortcut": "Preserve modal strength: may, suggests and is consistent with are not equivalent to proves.",
+        "trap": "Confusing an untested hypothesis with a disproved hypothesis or treating possible explanations as established.",
+        "seconds": 55,
+        "example": "A pilot programme reduced errors in a group of twenty trainees, but no comparison group was used. What inference is best supported?\n\nA. The programme caused the entire reduction.\nB. The programme had no effect.\nC. The result is encouraging but does not isolate the programme's effect.\nD. All future trainees will improve equally.\nE. The comparison group performed worse.",
+        "answer": "The result is encouraging but does not isolate the programme's effect.",
+        "solution": "The improvement was observed, but without comparison other explanations remain possible.",
+        "variant": {
+          "question": "Visitors who used a new museum guide reported greater confidence navigating the building. Nonusers were not surveyed. What follows most reasonably?\n\nA. The guide was positively assessed by its surveyed users.\nB. Every visitor preferred the guide.\nC. Nonusers were less confident than users.\nD. The guide increased museum profits.\nE. No visitor needs staff assistance anymore.",
+          "answer": "The guide was positively assessed by its surveyed users.",
+          "solution": "Only guide users were surveyed. A comparison with nonusers or revenue claim is unsupported."
+        },
+        "advanced": {
+          "question": "A study found that a new material performed well in dry conditions. It did not test humid conditions. Which is the best inference?\n\nA. The material necessarily fails in humidity.\nB. The material necessarily performs equally well in humidity.\nC. Humidity never affects material performance.\nD. Performance under humidity remains uncertain.\nE. The dry-condition test was invalid.",
+          "answer": "Performance under humidity remains uncertain.",
+          "solution": "Absence of humid-condition evidence leaves the outcome unknown rather than establishing success or failure."
+        },
+        "check": {
+          "question": "A company's satisfaction rating rose after it changed its service hours and hired additional staff. Which claim is warranted?",
+          "answer": "Satisfaction improved after both changes, but their individual contributions are uncertain.",
+          "feedback": "Concurrent changes prevent isolated attribution without further evidence.",
+          "options": [
+            "The changed hours caused all improvement.",
+            "Satisfaction improved after both changes, but their individual contributions are uncertain.",
+            "Hiring alone caused all improvement.",
+            "Neither change contributed to satisfaction.",
+            "Both changes contributed equally."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-CR-3",
+    "title": "Strengthening and weakening arguments",
+    "concepts": [
+      {
+        "id": "VARC-CR-3-1",
+        "title": "Strengthening evidence",
+        "clue": "Select new information that increases support for the exact conclusion.",
+        "explanation": "A strengthener improves the evidential link between premises and conclusion. It may corroborate a finding, establish representativeness, rule out a competing explanation, demonstrate a relevant mechanism or show that an assumed condition holds. It need not prove the conclusion. Compare choices according to their impact on the stated argument, not how favourable they sound in general.",
+        "method": "State the exact conclusion and identify its weakest bridge. Ask which new fact makes that bridge more credible while keeping the argument's scope.",
+        "shortcut": "For causal claims, comparable groups and control of competing changes usually provide stronger support than a second unadjusted observation.",
+        "trap": "Choosing evidence about a different outcome or a fact already stated without adding support.",
+        "seconds": 55,
+        "example": "A teacher argues that retrieval practice improves test performance because one class improved after using it. Which new fact most strengthens the causal claim?\n\nA. Comparable pupils randomly assigned to retrieval practice improved more than those assigned equal-time rereading.\nB. The class enjoyed its new classroom.\nC. The teacher prefers retrieval practice.\nD. The school owns many books.\nE. The pupils were told retrieval practice was effective.",
+        "answer": "Comparable pupils randomly assigned to retrieval practice improved more than those assigned equal-time rereading.",
+        "solution": "Random assignment and equal study time make the groups more comparable and reduce competing explanations.",
+        "variant": {
+          "question": "A retailer argues that clearer product descriptions reduced compatibility-related support requests. Which evidence strengthens the claim?\n\nA. The retailer hired a new logo designer.\nB. All requests were counted without distinguishing their type.\nC. The retailer removed several popular products simultaneously.\nD. Similar products with unchanged descriptions showed no comparable decline during the same period.\nE. The new descriptions contained more words.",
+          "answer": "Similar products with unchanged descriptions showed no comparable decline during the same period.",
+          "solution": "A relevant comparison supports attributing the specific decline to descriptions rather than a general time trend."
+        },
+        "advanced": {
+          "question": "A council argues that street lighting improvements increased perceived safety at junctions. Which fact strengthens the argument most directly?\n\nA. The lights were purchased from a local supplier.\nB. Surveyed residents reported greater perceived safety at improved junctions but not at comparable unchanged junctions.\nC. The junctions are located near shops.\nD. The council reduced its printing budget.\nE. The improvements were advertised nationally.",
+          "answer": "Surveyed residents reported greater perceived safety at improved junctions but not at comparable unchanged junctions.",
+          "solution": "The comparison measures the exact outcome and helps distinguish the lighting effect from a general change."
+        },
+        "check": {
+          "question": "A manager recommends a new scheduling tool to save labour hours. Which new finding most strengthens the net-saving argument?",
+          "answer": "Total hours spent scheduling and maintaining the tool fell during a representative trial.",
+          "feedback": "Measuring combined scheduling and maintenance hours directly addresses net savings.",
+          "options": [
+            "The tool has a modern interface.",
+            "The tool automates some steps but its maintenance time was not measured.",
+            "Employees received new laptops during the trial.",
+            "The vendor predicts future feature updates.",
+            "Total hours spent scheduling and maintaining the tool fell during a representative trial."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-3-2",
+        "title": "Weakening evidence",
+        "clue": "Find information that undermines the specific evidential link.",
+        "explanation": "A weakener makes the conclusion less well supported without necessarily proving it false. It may reveal confounding variables, biased sampling, measurement flaws, a counterexample to a universal claim, overlooked costs or a violated assumption. It must target the author's reasoning rather than merely present an unrelated negative fact. A relevant limitation may weaken a broad conclusion more than a criticism of peripheral details.",
+        "method": "Find the assumption connecting evidence to conclusion. Test which new fact challenges that assumption or supplies an alternative explanation.",
+        "shortcut": "For before-and-after arguments, look for a concurrent change capable of explaining the same outcome.",
+        "trap": "Choosing the most negative-sounding option even if it concerns an unrelated subject.",
+        "seconds": 55,
+        "example": "A company attributes a decline in complaints to its new support chatbot. Which new fact most weakens this attribution?\n\nA. The chatbot uses a blue interface.\nB. The support office is on the second floor.\nC. Some employees prefer tea to coffee.\nD. The company simultaneously removed a defective product that had generated most earlier complaints.\nE. The chatbot was launched on a Monday.",
+        "answer": "The company simultaneously removed a defective product that had generated most earlier complaints.",
+        "solution": "Removal of the defective product provides a direct competing explanation for the decline.",
+        "variant": {
+          "question": "A study claims a training programme improves scores, comparing volunteers who took it with those who declined. Which fact most weakens the inference?\n\nA. The programme included written exercises.\nB. Volunteers had substantially higher prior scores and study motivation before the programme.\nC. The training room had twenty chairs.\nD. The final test contained multiple-choice questions.\nE. Participants received their results on Friday.",
+          "answer": "Volunteers had substantially higher prior scores and study motivation before the programme.",
+          "solution": "Baseline differences and self-selection may explain score differences independently of training."
+        },
+        "advanced": {
+          "question": "A retailer concludes that its free-delivery policy increased profit because order volume rose. Which fact most weakens the conclusion?\n\nA. The retailer updated its product photographs.\nB. Some customers ordered on weekends.\nC. The website has a search feature.\nD. The policy was mentioned in an advertisement.\nE. Additional fulfilment expenses exceeded the contribution from the extra orders.",
+          "answer": "Additional fulfilment expenses exceeded the contribution from the extra orders.",
+          "solution": "Higher order volume does not ensure profit; the additional expenses directly undermine the net-benefit inference."
+        },
+        "check": {
+          "question": "A report claims all users prefer a redesigned interface, based on feedback from users who continued using it. Which fact most weakens the claim?",
+          "answer": "Many former users stopped using the product because they disliked the redesign and were not surveyed.",
+          "feedback": "The excluded dissatisfied users create selection bias and counter the universal preference claim.",
+          "options": [
+            "The product has a new icon.",
+            "The survey included a date field.",
+            "Many former users stopped using the product because they disliked the redesign and were not surveyed.",
+            "Some surveyed users accessed the product at night.",
+            "The company stores responses electronically."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-3-3",
+        "title": "Alternative explanations and counterexamples",
+        "clue": "Distinguish an alternative causal account from a direct exception to a general rule.",
+        "explanation": "An alternative explanation offers another mechanism consistent with the observed evidence. A counterexample supplies a case satisfying a claim's stated conditions but violating its conclusion. One genuine counterexample defeats a universal claim, but not necessarily a probabilistic tendency. Evaluate whether the alternative actually could account for the outcome and whether a counterexample falls within the stated scope.",
+        "method": "Identify whether the argument claims causation, universality or a tendency. Seek a competing mechanism or qualifying case with the same relevant conditions.",
+        "shortcut": "To challenge all X are Y, find one X that is not Y; to challenge a causal claim, find a plausible competing cause or a discriminating test.",
+        "trap": "Treating an unrelated exception as a counterexample or assuming one exception disproves a general tendency.",
+        "seconds": 55,
+        "example": "A report asserts that every reminder message prevents a missed appointment. Which is a direct counterexample?\n\nA. A patient received no reminder and missed an appointment.\nB. A patient received a reminder but still missed the appointment.\nC. A patient received a reminder and attended.\nD. A clinic sent appointment reminders.\nE. A patient without an appointment received a message.",
+        "answer": "A patient received a reminder but still missed the appointment.",
+        "solution": "The first case satisfies the condition of receiving a reminder and violates the claimed guaranteed outcome.",
+        "variant": {
+          "question": "A manager claims the new office layout caused productivity to rise. Which is a competing explanation?\n\nA. The office walls are a different colour.\nB. Productivity is measured in completed tasks.\nC. The new layout has more desks.\nD. The manager announced the result at a meeting.\nE. A simultaneous software upgrade reduced the time required for the measured tasks.",
+          "answer": "A simultaneous software upgrade reduced the time required for the measured tasks.",
+          "solution": "A software upgrade directly provides another mechanism for the productivity increase; the other details do not establish one."
+        },
+        "advanced": {
+          "question": "The author claims all downloadable lessons can be accessed without a network once downloaded. Which case refutes the claim?\n\nA. A lesson was never downloaded and needs a connection.\nB. A downloaded lesson opens offline.\nC. A fully downloaded lesson requires an online licence check before opening.\nD. A streaming-only video cannot be opened offline.\nE. A user prefers printed books.",
+          "answer": "A fully downloaded lesson requires an online licence check before opening.",
+          "solution": "A fully downloaded lesson is within the stated scope but fails offline access, refuting the universal claim."
+        },
+        "check": {
+          "question": "A study associates participation in a sports club with better attendance at school. Which alternative could explain the association?",
+          "answer": "Pupils with strong existing attendance habits are more likely to join the club.",
+          "feedback": "Pre-existing attendance habits could influence both club participation and later attendance, without the club causing the difference.",
+          "options": [
+            "Pupils with strong existing attendance habits are more likely to join the club.",
+            "The club's shirts are green.",
+            "The school has an assembly hall.",
+            "Attendance records contain dates.",
+            "Sports equipment is stored in a cupboard."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-CR-4",
+    "title": "Logical fallacies and flawed reasoning",
+    "concepts": [
+      {
+        "id": "VARC-CR-4-1",
+        "title": "Causal errors: correlation, post hoc and reverse causation",
+        "clue": "Temporal order or association is not sufficient proof of cause.",
+        "explanation": "Correlation means variables vary together; causal inference requires evidence that changes in one produce changes in the other. Post hoc reasoning infers causation solely because one event precedes another. Reverse causation occurs when the proposed effect may actually influence the proposed cause. A common cause can influence both. These alternatives do not prove there is no causal effect; they show that the stated evidence is insufficient.",
+        "method": "Identify the proposed cause and effect. Ask whether temporal order, reverse direction, shared influences or selection can explain the observation.",
+        "shortcut": "Replace 'caused' with 'was followed by' or 'was associated with' and see whether that is all the evidence establishes.",
+        "trap": "Rejecting every causal claim simply because it began with an observational finding, or inventing a rival cause as established fact.",
+        "seconds": 55,
+        "example": "After a company changed its logo, sales increased. Its director concludes that the logo caused the increase solely because the increase happened later. What is the flaw?\n\nA. Confusing a sample with a population size.\nB. Drawing a necessary conditional conclusion.\nC. Comparing two identical logos.\nD. Making a valid deductive inference.\nE. Inferring causation from temporal succession alone.",
+        "answer": "Inferring causation from temporal succession alone.",
+        "solution": "The sequence establishes that one event followed another, not that the earlier event produced the later change.",
+        "variant": {
+          "question": "A study finds that users who visit a learning platform often score higher. The author says platform use must cause the higher scores. Which possibility illustrates reverse direction or selection?\n\nA. The platform's background is white.\nB. All study participants took a test.\nC. Students already performing well may be more inclined to use the platform.\nD. The platform records visits by date.\nE. Test scores are expressed numerically.",
+          "answer": "Students already performing well may be more inclined to use the platform.",
+          "solution": "Prior performance may influence platform use, reversing the proposed direction or producing selection differences."
+        },
+        "advanced": {
+          "question": "Ice-cream sales and swimming-pool visits rise together. An author concludes that ice-cream sales cause swimming. Which alternative directly addresses the flaw?\n\nA. Warm weather may increase both activities.\nB. The two activities have different names.\nC. Swimming pools contain water.\nD. Ice cream is sold in containers.\nE. Some people dislike swimming.",
+          "answer": "Warm weather may increase both activities.",
+          "solution": "A common influence can create correlation between activities without either activity causing the other."
+        },
+        "check": {
+          "question": "A town introduces a recycling campaign and waste falls. The report ignores a simultaneous closure of a major waste-producing facility. What error is most relevant?",
+          "answer": "Failure to consider a confounding change.",
+          "feedback": "The facility closure could influence total waste independently of the campaign.",
+          "options": [
+            "Valid application of a definition.",
+            "Confusion between an adjective and adverb.",
+            "A deductively valid disjunction.",
+            "Failure to consider a confounding change.",
+            "Use of an irrelevant personal insult."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-4-2",
+        "title": "Hasty generalisation and biased evidence",
+        "clue": "Check representativeness, denominators and the scope of claims.",
+        "explanation": "Hasty generalisation draws a broad conclusion from insufficient or unrepresentative examples. Selection bias arises when inclusion relates to the outcome or relevant characteristics. Survivorship bias overlooks cases that did not remain in the observed group. Base rates and denominators matter when comparing raw counts. A large biased sample is not automatically representative; a small sample is not automatically useless for a narrow exploratory conclusion.",
+        "method": "Identify target population, sample selection, outcome measure and denominator. Compare the conclusion with the scope actually observed.",
+        "shortcut": "Ask who was excluded, what was counted and what proportion rather than raw total was observed.",
+        "trap": "Assuming a large sample eliminates every bias or treating any sample-based inference as invalid.",
+        "seconds": 55,
+        "example": "A company surveys only its most loyal customers and concludes that all customers are satisfied. What is the central flaw?\n\nA. The conclusion is a valid universal deduction.\nB. The company used too many answer choices.\nC. The selected sample may not represent the target customer population.\nD. The survey involved customers rather than employees.\nE. Satisfaction cannot ever be surveyed.",
+        "answer": "The selected sample may not represent the target customer population.",
+        "solution": "Loyal customers may systematically differ from other customers. Their opinions cannot justify a universal claim.",
+        "variant": {
+          "question": "An adviser interviews three successful businesses and claims that their strategy guarantees success for all businesses. Which flaw is clearest?\n\nA. Generalising from successful cases while ignoring failures and other outcomes.\nB. Using a necessary condition correctly.\nC. Reporting too many failed businesses.\nD. Distinguishing correlation from causation correctly.\nE. Examining a representative random sample.",
+          "answer": "Generalising from successful cases while ignoring failures and other outcomes.",
+          "solution": "The sample is small and selected on success, omitting cases where the same strategy failed."
+        },
+        "advanced": {
+          "question": "Two clinics record 20 and 10 complaints respectively. An author calls the first clinic worse without considering how many patients each treats. What is missing?\n\nA. The colour of each clinic's sign.\nB. The date on which the clinics were founded.\nC. The names of the survey designers.\nD. Comparable complaint rates relative to patient volume and relevant case mix.\nE. The number of chairs in each reception area.",
+          "answer": "Comparable complaint rates relative to patient volume and relevant case mix.",
+          "solution": "Raw counts alone cannot establish relative complaint frequency when patient volumes differ; case mix may also matter."
+        },
+        "check": {
+          "question": "A survey of 10,000 users recruited from a product's enthusiast group finds strong support for a feature. The author generalises to all users. Which objection is strongest?",
+          "answer": "Large sample size does not remove systematic recruitment bias.",
+          "feedback": "A large nonrepresentative sample can still produce biased estimates; enthusiasm itself does not invalidate respondents' opinions.",
+          "options": [
+            "A sample of 10,000 is always too small.",
+            "Large sample size does not remove systematic recruitment bias.",
+            "Enthusiasts cannot have any valid opinions.",
+            "A survey must include every user to provide any evidence.",
+            "The feature must be unpopular because enthusiasts support it."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-4-3",
+        "title": "False dilemma, circularity and irrelevant attacks",
+        "clue": "Evaluate the reasoning itself rather than labels, personalities or artificially limited choices.",
+        "explanation": "A false dilemma presents two options as exhaustive without establishing that no alternatives exist. Circular reasoning uses the conclusion, or a restatement of it, as its own support. An irrelevant ad hominem substitutes a personal attack for evaluation of the claim; a relevant credibility concern can matter when testimony is central. A straw man misrepresents another position to make it easier to attack. Identify the mechanism of the flaw rather than memorising labels in isolation.",
+        "method": "Paraphrase the claim and supporting reason. Check whether alternatives were unfairly excluded, the premise merely restates the conclusion, or an opponent's claim was distorted.",
+        "shortcut": "Ask whether the offered reason could be true even if the conclusion were false, and whether it actually provides independent support.",
+        "trap": "Calling every two-option choice a false dilemma, or every discussion of source credibility an irrelevant personal attack.",
+        "seconds": 55,
+        "example": "'We must either automate every task or accept that the company can never improve.' What is the primary flaw?\n\nA. False dilemma: intermediate approaches are ignored.\nB. Valid conditional deduction.\nC. Representative sampling.\nD. An appropriate causal experiment.\nE. A relevant comparison of costs.",
+        "answer": "False dilemma: intermediate approaches are ignored.",
+        "solution": "Partial automation, process redesign and other approaches are possible; the argument unjustifiably treats two extremes as exhaustive.",
+        "variant": {
+          "question": "'The policy is the right policy because it is the correct policy to adopt.' What is the flaw?\n\nA. Hasty generalisation from a sample.\nB. An adequate cost-benefit comparison.\nC. A counterexample to a universal claim.\nD. Circular reasoning: the reason restates the conclusion.\nE. A valid explanation of implementation costs.",
+          "answer": "Circular reasoning: the reason restates the conclusion.",
+          "solution": "Right and correct merely repeat the evaluation without supplying independent support."
+        },
+        "advanced": {
+          "question": "A reviewer rejects a mathematical argument solely because the author's clothes look untidy. What is the flaw?\n\nA. Reasonable assessment of mathematical evidence.\nB. Irrelevant personal attack instead of examining the argument.\nC. Valid use of a counterexample.\nD. Necessary assumption testing.\nE. A justified comparison of methods.",
+          "answer": "Irrelevant personal attack instead of examining the argument.",
+          "solution": "Clothing does not establish whether the mathematical reasoning is valid."
+        },
+        "check": {
+          "question": "A critic argues for adding an offline option alongside online applications. A reply says, 'The critic wants to abolish every online service.' Which flaw does the reply commit?",
+          "answer": "Straw man: it distorts the critic's actual proposal.",
+          "feedback": "Adding an alternative does not entail abolishing the online service; the reply attacks an exaggerated position.",
+          "options": [
+            "A faithful paraphrase of the proposal.",
+            "A direct counterexample to the proposal.",
+            "A representative survey of users.",
+            "A valid deduction from the critic's statement.",
+            "Straw man: it distorts the critic's actual proposal."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-CR-5",
+    "title": "Advanced critical passage evaluation",
+    "concepts": [
+      {
+        "id": "VARC-CR-5-1",
+        "title": "Author stance, concessions and competing positions",
+        "clue": "Distinguish the author's considered view from claims presented for discussion.",
+        "explanation": "Argumentative passages may introduce multiple viewpoints, acknowledge a valid objection, then qualify or defend the central thesis. A concession does not automatically reverse the author's position; a rebuttal must address the actual objection. Identify whether the author is explaining, evaluating, advocating or withholding judgment. Preserve the author's scope and certainty rather than choosing the most emphatic interpretation.",
+        "method": "Label each viewpoint by speaker; mark claim, objection, concession and response. Use the final evaluation together with the earlier reasoning to identify the author's position.",
+        "shortcut": "After however or nevertheless, check which part of the preceding claim is being qualified and what remains accepted.",
+        "trap": "Equating a quoted claim with endorsement, or treating a balanced position as neutrality on every issue.",
+        "seconds": 55,
+        "example": "Supporters say remote work reduces commuting. Critics point to coordination difficulties. The author accepts both observations and recommends common collaboration hours while retaining remote options. Which describes the author's stance?\n\nA. Unconditional support for remote work without coordination.\nB. Complete opposition to remote work.\nC. Agreement that commuting is irrelevant.\nD. Qualified support for remote work with a targeted coordination measure.\nE. A refusal to recommend any action.",
+        "answer": "Qualified support for remote work with a targeted coordination measure.",
+        "solution": "The author accepts the benefit and addresses the limitation through a compromise, rather than rejecting either observation.",
+        "variant": {
+          "question": "The passage praises automated screening for handling routine cases quickly. It warns that ambiguous cases may require judgment and recommends manual review for those cases. What is the author's main position?\n\nA. Automation should replace all human review.\nB. Automation is useful when complemented by human review where judgment is needed.\nC. Automated screening should be abandoned entirely.\nD. Human judgment is unnecessary for ambiguous cases.\nE. Speed is the only relevant measure.",
+          "answer": "Automation is useful when complemented by human review where judgment is needed.",
+          "solution": "The recommendation combines automation's benefit with selective human oversight."
+        },
+        "advanced": {
+          "question": "A writer notes that some advocates call a single test score a complete measure of ability. The writer argues that the score is informative but does not capture every relevant skill. What is the writer challenging?\n\nA. The existence of any useful test scores.\nB. Every form of ability assessment.\nC. The possibility that skills differ.\nD. The need to examine relevant skills.\nE. The claim that one score constitutes a complete assessment.",
+          "answer": "The claim that one score constitutes a complete assessment.",
+          "solution": "The author does not reject scores altogether; the challenge is to their claimed completeness."
+        },
+        "check": {
+          "question": "An editorial supports improving road safety but argues that one proposed restriction could harm access for people without alternatives. It calls for a transport-access assessment before adoption. Which interpretation is accurate?",
+          "answer": "The editorial supports the goal while questioning the implementation and requesting evidence.",
+          "feedback": "The concession to the goal is retained while implementation is scrutinised.",
+          "options": [
+            "The editorial rejects road safety as a goal.",
+            "It endorses immediate adoption without assessment.",
+            "The editorial supports the goal while questioning the implementation and requesting evidence.",
+            "It claims that all restrictions are harmful.",
+            "It merely describes roads without an evaluative position."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-5-2",
+        "title": "Evaluating evidence, methods and competing tests",
+        "clue": "Choose evidence that directly distinguishes between relevant explanations.",
+        "explanation": "Critical reading extends beyond identifying claims to evaluating the adequacy of evidence. Consider measurement validity, comparison groups, baseline differences, representativeness and whether the assessed outcome matches the conclusion. A useful evaluation question should have answers that could strengthen or weaken the claim. A more elaborate study is not automatically better if it measures the wrong outcome.",
+        "method": "Identify the claim, the main uncertainty, and what observable evidence would resolve it. Test whether opposite answers to the evaluation question would meaningfully change confidence.",
+        "shortcut": "Ask 'What result would make me change my assessment?' Prefer a test that addresses the disputed link directly.",
+        "trap": "Selecting an impressive but irrelevant measurement, or treating any controlled experiment as automatically generalisable.",
+        "seconds": 55,
+        "example": "A new training course claims to improve workplace accuracy rather than merely quiz scores. Which evidence is most diagnostic?\n\nA. Count the number of slides in the course.\nB. Compare workplace error rates for comparable trained and untrained employees over the same period.\nC. Ask only the course designer whether it is useful.\nD. Measure the training room's size.\nE. Record how many employees received certificates.",
+        "answer": "Compare workplace error rates for comparable trained and untrained employees over the same period.",
+        "solution": "Workplace error rates match the target outcome; a comparison helps assess the course's contribution.",
+        "variant": {
+          "question": "A delivery company claims its new route planner reduces fuel costs. Which evaluation question is most useful?\n\nA. What colour is the route planner's icon?\nB. How many meetings preceded its launch?\nC. Did employees receive new uniforms?\nD. What is the company's oldest vehicle model?\nE. Did fuel expenditure per comparable delivery fall after accounting for fuel prices and route distance?",
+          "answer": "Did fuel expenditure per comparable delivery fall after accounting for fuel prices and route distance?",
+          "solution": "The question targets fuel cost while considering key factors that could alter expenditure."
+        },
+        "advanced": {
+          "question": "A museum claims digital guides improve accessibility for visitors with limited vision. Which test directly assesses the claim?\n\nA. Count all guide downloads without identifying user needs.\nB. Measure guide screen brightness alone.\nC. Assess whether visitors with limited vision can obtain and understand exhibit information more successfully using the guides.\nD. Compare ticket prices with a different museum.\nE. Ask only designers whether the guides look modern.",
+          "answer": "Assess whether visitors with limited vision can obtain and understand exhibit information more successfully using the guides.",
+          "solution": "The target population and actual information access are essential; downloads and appearance are incomplete proxies."
+        },
+        "check": {
+          "question": "A survey claims employees prefer flexible start times. Only employees who already use flexible schedules were invited. Which change most improves the evidence?",
+          "answer": "Sample employees across both flexible and fixed schedules and assess nonresponse.",
+          "feedback": "Broader recruitment addresses selection bias; cosmetic or within-group changes do not.",
+          "options": [
+            "Sample employees across both flexible and fixed schedules and assess nonresponse.",
+            "Add more questions about office decor.",
+            "Increase the number of invitations only within the flexible group.",
+            "Remove respondents who express dissatisfaction.",
+            "Publish the survey using a different typeface."
+          ]
+        }
+      },
+      {
+        "id": "VARC-CR-5-3",
+        "title": "Mixed critical reading and timed elimination",
+        "clue": "Use claim → evidence → gap → task → verification.",
+        "explanation": "Mixed questions may ask for a premise, inference, assumption, strengthener, weakener, flaw or author's stance. Identify the question type before evaluating options: a necessary assumption is not the same as a fact that merely strengthens an argument; a must-be-true inference is stricter than a plausible explanation. Read the entire passage, map the argument and compare close options on their exact effect. Review errors by task type, scope, logic and evidence quality.",
+        "method": "State the conclusion in your own words, mark the premises and missing bridge, then apply the requested test. Eliminate options that are irrelevant, too strong, reverse direction or answer a different question.",
+        "shortcut": "For must-be-true use a counterexample test; for assumptions negate; for strengtheners and weakeners compare impact; for stance track the speaker.",
+        "trap": "Using the same elimination rule for every question type or selecting a true statement that answers a different question.",
+        "seconds": 55,
+        "example": "A company concludes that a new process saves money because it reduces material use. It has not measured labour costs. Which missing information is most relevant to the conclusion?\n\nA. Whether the company's logo is recognised.\nB. Whether material suppliers use email.\nC. Whether the process has a new name.\nD. Whether employees prefer morning meetings.\nE. Whether changes in labour costs offset the material savings.",
+        "answer": "Whether changes in labour costs offset the material savings.",
+        "solution": "The question evaluates net cost, not material consumption alone; labour changes may offset savings.",
+        "variant": {
+          "question": "Every applicant accepted for the programme completed an assessment. Neha completed the assessment. Which conclusion is logically justified?\n\nA. Neha was accepted.\nB. Neha was rejected.\nC. Neha's acceptance cannot be determined from these facts alone.\nD. Every assessed applicant was accepted.\nE. No applicant was accepted.",
+          "answer": "Neha's acceptance cannot be determined from these facts alone.",
+          "solution": "Completing the assessment is necessary for acceptance, not established as sufficient."
+        },
+        "advanced": {
+          "question": "The author argues that a decline in average waiting time does not establish improved service for all groups. Which evidence most directly supports that argument?\n\nA. Urgent-case waits decreased while routine-case waits increased during the same period.\nB. Every group's average wait decreased by the same amount.\nC. The report used a different chart design.\nD. Waiting time is measured in minutes.\nE. The clinic changed the colour of its signs.",
+          "answer": "Urgent-case waits decreased while routine-case waits increased during the same period.",
+          "solution": "The subgroup divergence provides direct evidence that an aggregate improvement need not benefit every group."
+        },
+        "check": {
+          "question": "A school attributes better scores to its new revision sessions. During the same term, it also replaced the final test with an easier one. Which flaw is most evident?",
+          "answer": "The argument fails to account for a competing explanation of score improvement.",
+          "feedback": "An easier assessment could increase scores without a corresponding improvement in learning.",
+          "options": [
+            "The argument correctly identifies an independently established cause.",
+            "It proves every pupil mastered the material.",
+            "It relies on a necessary deductive premise.",
+            "The argument fails to account for a competing explanation of score improvement.",
+            "It evaluates test comparability adequately."
+          ]
+        }
+      }
+    ]
+  }
+]
