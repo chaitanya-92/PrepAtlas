@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {lessons,ar,lr} from '../src/content/reasoning-air1.mjs';
+test('AR core curriculum and timed bank have registered unique IDs and five choices',()=>{assert.equal(lessons.length,9);const c=lessons.flatMap(l=>l.modules.flatMap(m=>m.concepts));assert.equal(c.length,27);assert.equal(new Set(c.map(x=>x.id)).size,c.length);assert.equal(new Set([...ar,...lr].map(x=>x.id)).size,ar.length+lr.length);for(const q of [...ar,...lr]){assert.equal(q.options.length,5,q.id);assert.equal(new Set(q.options).size,5,q.id);assert.ok(q.options.includes(q.answer),q.id);assert.ok(q.solution&&q.expected>0);assert.equal(q.reviewStatus,'pending-human-review');}for(const x of c){assert.ok(ar.some(q=>q.concept===x.id));assert.ok(x.example&&x.variant.question&&x.advanced.question&&x.check.question);}});
+test('Independent selection enumeration',()=>{for(const q of lr){const [a,b,c,d,e,f]=q.verification.names;let count=0;for(const x of [b,c,d,e,f])for(const y of [b,c,d,e,f])if(x<y){const s=new Set([a,x,y]);if(s.has(b)&&!(s.has(c)&&s.has(d))&&(s.has(e)||s.has(f)))count++;}assert.equal(Number(q.answer),count,q.id);}});
