@@ -1,0 +1,337 @@
+{
+  "QA02-24-1": {
+    "steps": [
+      "Rewrite common base",
+      "Multiply nested exponents",
+      "Combine signed exponents"
+    ],
+    "prevention": "Respect parentheses and operation precedence.",
+    "trace": [
+      "k=2×2+1−1=4."
+    ],
+    "table": [
+      [
+        "Operation",
+        "Exponent"
+      ],
+      [
+        "Nested power",
+        "4"
+      ],
+      [
+        "Product",
+        "5"
+      ],
+      [
+        "Quotient",
+        "4"
+      ]
+    ]
+  },
+  "QA02-24-2": {
+    "steps": [
+      "Check nonzero base",
+      "Invert fraction",
+      "Evaluate and reduce"
+    ],
+    "prevention": "Negative exponent does not mean negative value.",
+    "trace": [
+      "Invert: (3/2)^2=9/4=9/4."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Expression"
+      ],
+      [
+        "Reciprocal",
+        "3/2"
+      ],
+      [
+        "Powered",
+        "9/4"
+      ],
+      [
+        "Reduced",
+        "9/4"
+      ]
+    ]
+  },
+  "QA02-24-3": {
+    "steps": [
+      "Identify root degree",
+      "Take principal root",
+      "Raise to power, invert if needed"
+    ],
+    "prevention": "Check radicand and root domain.",
+    "trace": [
+      "2th root=2, then power 1 gives 2. Result=2."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Root",
+        "2"
+      ],
+      [
+        "Power",
+        "2"
+      ],
+      [
+        "Result",
+        "2"
+      ]
+    ]
+  },
+  "QA02-25-1": {
+    "steps": [
+      "Rewrite bases",
+      "Equate exponents",
+      "Solve and substitute"
+    ],
+    "prevention": "Check common base and positive domain.",
+    "trace": [
+      "2x+2=6; x=2."
+    ],
+    "table": [
+      [
+        "Term",
+        "Exponent"
+      ],
+      [
+        "4^x",
+        "2x"
+      ],
+      [
+        "4^1",
+        "2"
+      ],
+      [
+        "RHS",
+        "6"
+      ],
+      [
+        "x",
+        "2"
+      ]
+    ]
+  },
+  "QA02-25-2": {
+    "steps": [
+      "Find common base",
+      "Compute transformed exponents",
+      "Compare exponent difference"
+    ],
+    "prevention": "Reverse inequality for a base below one.",
+    "trace": [
+      "First exponent=4; second=12; difference=-8."
+    ],
+    "table": [
+      [
+        "Term",
+        "Common-base exponent"
+      ],
+      [
+        "First",
+        "4"
+      ],
+      [
+        "Second",
+        "12"
+      ],
+      [
+        "Difference",
+        "-8"
+      ]
+    ]
+  },
+  "QA02-26-1": {
+    "steps": [
+      "Factor radicand",
+      "Extract square factor",
+      "Verify squarefree remainder"
+    ],
+    "prevention": "Check result by squaring.",
+    "trace": [
+      "8=2²×2; k=2."
+    ],
+    "table": [
+      [
+        "Radicand",
+        "8"
+      ],
+      [
+        "Square factor",
+        "4"
+      ],
+      [
+        "Squarefree part",
+        "2"
+      ],
+      [
+        "Coefficient",
+        "2"
+      ]
+    ]
+  },
+  "QA02-26-2": {
+    "steps": [
+      "Simplify each radical",
+      "Group like roots",
+      "Combine coefficients"
+    ],
+    "prevention": "Retain the sign of each term.",
+    "trace": [
+      "3√2+2√2−1√2=4√2."
+    ],
+    "table": [
+      [
+        "Term",
+        "Coefficient"
+      ],
+      [
+        "18",
+        "3"
+      ],
+      [
+        "8",
+        "2"
+      ],
+      [
+        "2",
+        "-1"
+      ],
+      [
+        "Total",
+        "4"
+      ]
+    ]
+  },
+  "QA02-26-3": {
+    "steps": [
+      "Recognise conjugates",
+      "Subtract squares",
+      "Evaluate signed result"
+    ],
+    "prevention": "Negative products are possible.",
+    "trace": [
+      "3²−1²×2=7."
+    ],
+    "table": [
+      [
+        "Term",
+        "Value"
+      ],
+      [
+        "First square",
+        "9"
+      ],
+      [
+        "Second square",
+        "2"
+      ],
+      [
+        "Difference",
+        "7"
+      ]
+    ]
+  },
+  "QA02-27-1": {
+    "steps": [
+      "Choose conjugate",
+      "Multiply numerator and denominator",
+      "Normalize and reduce"
+    ],
+    "prevention": "Ensure positive denominator and lowest common integer terms.",
+    "trace": [
+      "Conjugate 2−1√2; reduce to (2 − 1√2)/2. A+B=1."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "A",
+        "2"
+      ],
+      [
+        "B",
+        "-1"
+      ],
+      [
+        "C",
+        "2"
+      ],
+      [
+        "A+B",
+        "1"
+      ]
+    ]
+  },
+  "QA02-27-2": {
+    "steps": [
+      "Match sum and product",
+      "Find factor pair",
+      "Verify squared expression"
+    ],
+    "prevention": "Use |√m−√n| for the minus form.",
+    "trace": [
+      "Factor pair 2,9 has sum 11; √2+√9 squares to the radicand. Larger=9."
+    ],
+    "table": [
+      [
+        "Condition",
+        "Value"
+      ],
+      [
+        "Sum",
+        "11"
+      ],
+      [
+        "Product",
+        "18"
+      ],
+      [
+        "Pair",
+        "2, 9"
+      ],
+      [
+        "Larger",
+        "9"
+      ]
+    ]
+  },
+  "QA02-28-1": {
+    "steps": [
+      "Impose domain",
+      "Square and factor",
+      "Substitute valid candidates"
+    ],
+    "prevention": "Reject negative right-hand sides.",
+    "trace": [
+      "Let y=x−2≥0. Squaring gives y²=1y+2; (y−2)(y+1)=0. Reject y=−1; x=4."
+    ],
+    "table": [
+      [
+        "Candidate y",
+        "Domain"
+      ],
+      [
+        "2",
+        "Valid"
+      ],
+      [
+        "-1",
+        "Reject"
+      ],
+      [
+        "x",
+        "4"
+      ]
+    ]
+  }
+}
