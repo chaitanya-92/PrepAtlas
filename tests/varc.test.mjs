@@ -706,3 +706,25 @@ test('Odd Sentence Out AIR 1 batch 1: 36 original exclusions across 12 concepts'
  }
  assert.equal(ids.size,60);assert.equal(paragraphs.size,108);assert.deepEqual(slots,[8,7,7,7,7]);assert.ok(lessons.every(c=>counts[c.id]===3&&[...prior,...bank].filter(q=>q.concept===c.id).length===5));
 });
+
+
+test('Odd Sentence Out final expansion: 140 timed exclusions and cumulative reconstruction audit',()=>{
+ const files=['odd-sentence-out-practice',...Array.from({length:3},(_,i)=>'odd-sentence-out-air1-batch'+(i+1))],bank=files.flatMap(f=>read('varc/'+f+'.json')),lessons=read('varc/odd-sentence-out.json').flatMap(m=>m.concepts),audit=read('varc/odd-sentence-out-coverage-audit.json'),policy=read('varc/air1-policy.json');
+ const ids=new Set(),prompts=new Set(),paragraphs=new Set(lessons.flatMap(c=>c.verification.map(v=>v.main.join(' ')))),counts={},difficulty={},sources={},slots=[0,0,0,0,0];
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8'),reg=index.match(/id:'odd-sentence-out',title:'Odd Sentence Out',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(reg);
+ for(let i=1;i<=3;i++)assert.ok(reg[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('oddSentenceAir1Batch'+i));
+ assert.equal(bank.length,140);assert.equal(bank.length,policy.chapterTargets['Odd Sentence Out']);assert.equal(lessons.length,12);
+ for(const q of bank){const v=q.verification,original=[...v.main,v.odd],paragraph=v.main.join(' '),order=v.main.map((_,i)=>v.display.indexOf(i)+1).join(' → ');
+  assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));assert.ok(!ids.has(q.id)&&!prompts.has(q.prompt)&&!paragraphs.has(paragraph));ids.add(q.id);prompts.add(q.prompt);paragraphs.add(paragraph);
+  assert.equal(v.main.length,4);assert.equal(new Set(original).size,5);assert.equal(v.display.slice().sort().join(''),'01234');assert.notEqual(v.display.filter(x=>x!==4).join(''),'0123');assert.equal(q.answer,String(v.display.indexOf(4)+1));assert.deepEqual(q.options,['1','2','3','4','5']);assert.ok(v.display.every((k,i)=>q.prompt.includes((i+1)+'. '+original[k])));
+  assert.ok(q.solution.includes(paragraph)&&q.solution.includes(v.why)&&q.solution.includes('Coherent order: '+order+'.'));assert.ok(Number.isFinite(q.expected)&&q.expected>0);
+  if(q.source==='original-practice'){assert.ok(v.why.length>=100);assert.equal(q.reviewStatus,'author-reviewed');assert.equal(q.format,'five-sentence-exclusion');}
+  counts[q.concept]=(counts[q.concept]||0)+1;difficulty[q.difficulty]=(difficulty[q.difficulty]||0)+1;slots[Number(q.answer)-1]++;sources[q.source||'unspecified']=(sources[q.source||'unspecified']||0)+1;
+ }
+ assert.equal(ids.size,140);assert.equal(prompts.size,140);assert.equal(paragraphs.size,188);assert.ok(lessons.every((c,i)=>counts[c.id]===(i<8?12:11)&&counts[c.id]>=policy.mastery.minimumFreshPerConcept));
+ assert.deepEqual(audit.concepts.map(c=>c.timedQuestions),lessons.map(c=>counts[c.id]));assert.deepEqual(audit.difficulty,difficulty);assert.deepEqual(audit.answerPositions,slots);assert.deepEqual(audit.sources,sources);assert.equal(audit.timedQuestions,140);assert.equal(audit.target,140);assert.equal(audit.status,'structural-coverage-complete');assert.equal(audit.checks.minimumQuestionsPerConcept,11);assert.equal(audit.checks.correctReconstructedOrders,140);
+ for(const batch of [2,3]){const added=read('varc/odd-sentence-out-air1-batch'+batch+'.json'),positions=[0,0,0,0,0],perConcept={};assert.equal(added.length,40);
+  for(const q of added){assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(q.expected>=45&&q.expected<=65);assert.ok(['Medium','Hard'].includes(q.difficulty));positions[Number(q.answer)-1]++;perConcept[q.concept]=(perConcept[q.concept]||0)+1;}
+  assert.deepEqual(positions,[8,8,8,8,8]);assert.deepEqual(lessons.map(c=>perConcept[c.id]),lessons.map((c,i)=>batch===2?(i<8?3:4):(i<8?4:2)));
+ }
+});
