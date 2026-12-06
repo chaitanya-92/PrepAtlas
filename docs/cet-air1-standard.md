@@ -56,3 +56,6 @@ Fourteen concepts with ten distinct timed questions each: inverse powers, produc
 
 ### Sequences and progressions
 Fourteen concepts with ten timed questions each: AP terms, recovery, sums and inverse sums; signed GP terms, finite sums including ratio one, convergent infinite sums and geometric means; harmonic progressions, arithmetic–geometric sums, prefix sums of natural numbers and squares, cubes, gapped telescoping and constant second differences. Use exact fractions, validate convergence and integer constraints, include method-specific tables and visual explanations. Difficulty labels are provisional and several stems use parameter variations; curriculum coverage does not imply rank readiness.
+
+### Functions and graphs
+Fourteen concepts with ten timed MCQs each: evaluation, radical/rational domain, restricted quadratic range, composition, affine and restricted quadratic inverses, piecewise rules, floor/ceiling, symmetry, graph translations, reflections and scaling, intersections, iteration and preimage constraints. Include domain and branch checks, four responsive visual explanations and mathematical regression. Some problems are parameter variants; difficulty is provisional and content coverage does not establish rank readiness.
