@@ -23,3 +23,6 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 
 ## Advanced cubes, dice and counting figures
 13 new concepts, 156 timed items (84 cube/dice, 72 counting) and 52 lesson exercises. Total 603 timed AR questions. Vector dice, cube nets, cuboid schematics and sparse/crossed lattices. Integer lattice corner restriction excludes half-cell crossings; broader freeform figures remain outstanding. Independent boundary polynomial, orientation, net and perimeter verification passed for timed keys. Provisional difficulty and independent educator review remain.
+
+## Advanced figure transformations
+15 concepts, 180 timed items (60 each in figure analogy, figure classification, mirror/water images), 60 lesson exercises. Total 783 timed AR items. Shared vector renderer draws symbols, arrows and fixed block glyphs in questions, options and answer comparisons; no font-dependent reflection. Independent coordinate and classification checks validate the timed keys. The compound-rule families are specified, so unrestricted pattern inference, freeform figures and independent educator/PYQ review remain outstanding. 78 disjoint sectional capacity.
