@@ -1,0 +1,647 @@
+{
+  "subject": "VARC",
+  "chapter": "Para Jumbles",
+  "reviewedOn": "2026-12-06",
+  "reviewedBaseCommit": "f2732823e718f69ddf90d0f7318faddb402185cf",
+  "reviewType": "second-pass-model-editorial-review",
+  "scope": {
+    "timedItemsScreened": 180,
+    "correctedItems": 8,
+    "remainingTimedItemsNotFlagged": 172,
+    "lessonExamplesNotSemanticallyReviewed": 60
+  },
+  "status": "editorial-pass-completed-independent-review-pending",
+  "changes": [
+    {
+      "id": "pj-1-3-1",
+      "file": "para-jumbles-practice.json",
+      "category": "mechanism-precision",
+      "before": {
+        "id": "pj-1-3-1",
+        "type": "Topic continuity and paragraph unity",
+        "concept": "VARC-PJ-1-3",
+        "difficulty": "Medium",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The prototype used a thin membrane.\nB. The signal was then processed by a computer.\nC. A scientist built a prototype sensor.\nD. The membrane responded to pressure changes.\nE. Those changes produced a measurable electrical signal.",
+        "options": [
+          "ACDEB",
+          "CDAEB",
+          "CAEDB",
+          "CADBE",
+          "CADEB"
+        ],
+        "answer": "CADEB",
+        "solution": "Correct order: CADEB. Each sentence develops the immediately introduced element; the signal must be produced before processing. Paragraph: A scientist built a prototype sensor. The prototype used a thin membrane. The membrane responded to pressure changes. Those changes produced a measurable electrical signal. The signal was then processed by a computer.",
+        "expected": 45,
+        "verification": {
+          "ordered": [
+            "A scientist built a prototype sensor.",
+            "The prototype used a thin membrane.",
+            "The membrane responded to pressure changes.",
+            "Those changes produced a measurable electrical signal.",
+            "The signal was then processed by a computer."
+          ],
+          "display": [
+            1,
+            4,
+            0,
+            2,
+            3
+          ],
+          "why": "Each sentence develops the immediately introduced element; the signal must be produced before processing."
+        }
+      },
+      "after": {
+        "id": "pj-1-3-1",
+        "type": "Topic continuity and paragraph unity",
+        "concept": "VARC-PJ-1-3",
+        "difficulty": "Medium",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The prototype used a thin membrane.\nB. The signal was then processed by a computer.\nC. A scientist built a prototype sensor.\nD. The membrane moved in response to changes in pressure.\nE. That movement produced a measurable electrical signal.",
+        "options": [
+          "ACDEB",
+          "CDAEB",
+          "CAEDB",
+          "CADBE",
+          "CADEB"
+        ],
+        "answer": "CADEB",
+        "solution": "Correct order: CADEB. Paragraph: A scientist built a prototype sensor. The prototype used a thin membrane. The membrane moved in response to changes in pressure. That movement produced a measurable electrical signal. The signal was then processed by a computer.\n\nDecisive links: C → A: The prototype is introduced before its membrane is described. A → D: The membrane must be introduced before its movement can be explained. D → E: That movement refers to the membrane's response to pressure. E → B: The signal is produced before it is processed.\n\nOption traps: ACDEB reverses C → A. The prototype is introduced before its membrane is described. CDAEB reverses A → D. The membrane must be introduced before its movement can be explained. CAEDB reverses D → E. That movement refers to the membrane's response to pressure. CADBE reverses E → B. The signal is produced before it is processed.",
+        "expected": 45,
+        "verification": {
+          "ordered": [
+            "A scientist built a prototype sensor.",
+            "The prototype used a thin membrane.",
+            "The membrane moved in response to changes in pressure.",
+            "That movement produced a measurable electrical signal.",
+            "The signal was then processed by a computer."
+          ],
+          "display": [
+            1,
+            4,
+            0,
+            2,
+            3
+          ],
+          "why": "C → A: The prototype is introduced before its membrane is described. A → D: The membrane must be introduced before its movement can be explained. D → E: That movement refers to the membrane's response to pressure. E → B: The signal is produced before it is processed."
+        }
+      }
+    },
+    {
+      "id": "pj-air1-b1-003",
+      "file": "para-jumbles-air1-batch1.json",
+      "category": "competing-order",
+      "before": {
+        "id": "pj-air1-b1-003",
+        "type": "Closing sentence identification",
+        "concept": "VARC-PJ-1-2",
+        "difficulty": "Medium",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. However, the electricity used to charge those vans still carried an environmental cost.\nB. Using electric vans reduced emissions during transport.\nC. The competing model used fewer vehicles but relied on conventional fuel.\nD. Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone.\nE. A firm measured the environmental impact of two delivery models.",
+        "options": [
+          "EBADC",
+          "DEBAC",
+          "EBCAD",
+          "EBACD",
+          "BEACD"
+        ],
+        "answer": "EBACD",
+        "solution": "Correct order: EBACD. Paragraph: A firm measured the environmental impact of two delivery models. Using electric vans reduced emissions during transport. However, the electricity used to charge those vans still carried an environmental cost. The competing model used fewer vehicles but relied on conventional fuel. Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone.\n\nDecisive links (E → B; B → A; A → C; C → D): The study introduces both models; however qualifies the advantage of electric vans; competing model supplies the second case; taken together requires the evidence from both.\n\nOption traps: EBADC reverses C → D; DEBAC reverses C → D; EBCAD reverses A → C; BEACD reverses E → B.",
+        "expected": 55,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A firm measured the environmental impact of two delivery models.",
+            "Using electric vans reduced emissions during transport.",
+            "However, the electricity used to charge those vans still carried an environmental cost.",
+            "The competing model used fewer vehicles but relied on conventional fuel.",
+            "Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone."
+          ],
+          "display": [
+            2,
+            1,
+            3,
+            4,
+            0
+          ],
+          "why": "The study introduces both models; however qualifies the advantage of electric vans; competing model supplies the second case; taken together requires the evidence from both."
+        }
+      },
+      "after": {
+        "id": "pj-air1-b1-003",
+        "type": "Closing sentence identification",
+        "concept": "VARC-PJ-1-2",
+        "difficulty": "Medium",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. However, the electricity used to charge those vans still carried an environmental cost.\nB. Using electric vans reduced emissions during transport.\nC. After accounting for both the transport and charging emissions of those vans, the firm examined the competing model, which used fewer vehicles but relied on conventional fuel.\nD. Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone.\nE. A firm measured the environmental impact of two delivery models.",
+        "options": [
+          "EBADC",
+          "DEBAC",
+          "EBCAD",
+          "EBACD",
+          "BEACD"
+        ],
+        "answer": "EBACD",
+        "solution": "Correct order: EBACD. Paragraph: A firm measured the environmental impact of two delivery models. Using electric vans reduced emissions during transport. However, the electricity used to charge those vans still carried an environmental cost. After accounting for both the transport and charging emissions of those vans, the firm examined the competing model, which used fewer vehicles but relied on conventional fuel. Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone.\n\nDecisive links: E → B: The comparison is introduced before the first model. B → A: However qualifies the benefit of the electric vans. A → C: After accounting for both emissions explicitly depends on the transport and charging details. C → D: Taken together synthesises evidence about both delivery models.\n\nOption traps: EBADC reverses C → D. Taken together synthesises evidence about both delivery models. DEBAC reverses C → D. Taken together synthesises evidence about both delivery models. EBCAD reverses A → C. After accounting for both emissions explicitly depends on the transport and charging details. BEACD reverses E → B. The comparison is introduced before the first model.",
+        "expected": 55,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A firm measured the environmental impact of two delivery models.",
+            "Using electric vans reduced emissions during transport.",
+            "However, the electricity used to charge those vans still carried an environmental cost.",
+            "After accounting for both the transport and charging emissions of those vans, the firm examined the competing model, which used fewer vehicles but relied on conventional fuel.",
+            "Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone."
+          ],
+          "display": [
+            2,
+            1,
+            3,
+            4,
+            0
+          ],
+          "why": "E → B: The comparison is introduced before the first model. B → A: However qualifies the benefit of the electric vans. A → C: After accounting for both emissions explicitly depends on the transport and charging details. C → D: Taken together synthesises evidence about both delivery models."
+        }
+      }
+    },
+    {
+      "id": "pj-air1-b1-012",
+      "file": "para-jumbles-air1-batch1.json",
+      "category": "metric-precision",
+      "before": {
+        "id": "pj-air1-b1-012",
+        "type": "Repeated concepts, synonyms and lexical chains",
+        "concept": "VARC-PJ-2-3",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction.\nB. A retailer began measuring the number of visitors who left without making a purchase.\nC. This proportion was initially treated as an indicator of lost sales.\nD. The original metric therefore needed to be interpreted alongside later purchasing behaviour.\nE. Such an interpretation overlooked the possibility that some visitors came only to compare prices.",
+        "options": [
+          "BCEDA",
+          "BCEAD",
+          "CEADB",
+          "CBEAD",
+          "BECAD"
+        ],
+        "answer": "BCEAD",
+        "solution": "Correct order: BCEAD. Paragraph: A retailer began measuring the number of visitors who left without making a purchase. This proportion was initially treated as an indicator of lost sales. Such an interpretation overlooked the possibility that some visitors came only to compare prices. For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction. The original metric therefore needed to be interpreted alongside later purchasing behaviour.\n\nDecisive links (B → C; C → E; E → A; A → D): This proportion retrieves the visitor measure; such an interpretation refers to lost sales rather than the measure itself; prospective buyers retrieves comparison shoppers; the final qualification follows the alternative interpretation.\n\nOption traps: BCEDA reverses A → D; CEADB reverses B → C; CBEAD reverses B → C; BECAD reverses C → E.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A retailer began measuring the number of visitors who left without making a purchase.",
+            "This proportion was initially treated as an indicator of lost sales.",
+            "Such an interpretation overlooked the possibility that some visitors came only to compare prices.",
+            "For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction.",
+            "The original metric therefore needed to be interpreted alongside later purchasing behaviour."
+          ],
+          "display": [
+            3,
+            0,
+            1,
+            4,
+            2
+          ],
+          "why": "This proportion retrieves the visitor measure; such an interpretation refers to lost sales rather than the measure itself; prospective buyers retrieves comparison shoppers; the final qualification follows the alternative interpretation."
+        }
+      },
+      "after": {
+        "id": "pj-air1-b1-012",
+        "type": "Repeated concepts, synonyms and lexical chains",
+        "concept": "VARC-PJ-2-3",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction.\nB. A retailer began measuring the proportion of its visitors who left without making a purchase.\nC. This proportion was initially treated as an indicator of lost sales.\nD. The original metric therefore needed to be interpreted alongside later purchasing behaviour.\nE. Such an interpretation overlooked the possibility that some visitors came only to compare prices.",
+        "options": [
+          "BCEDA",
+          "BCEAD",
+          "CEADB",
+          "CBEAD",
+          "BECAD"
+        ],
+        "answer": "BCEAD",
+        "solution": "Correct order: BCEAD. Paragraph: A retailer began measuring the proportion of its visitors who left without making a purchase. This proportion was initially treated as an indicator of lost sales. Such an interpretation overlooked the possibility that some visitors came only to compare prices. For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction. The original metric therefore needed to be interpreted alongside later purchasing behaviour.\n\nDecisive links: B → C: This proportion refers to the stated share of visitors, not an absolute count. C → E: Such an interpretation refers to the initial lost-sales interpretation. E → A: These prospective buyers refers to the visitors comparing prices. A → D: The original metric is qualified by the evidence about later purchasing behaviour.\n\nOption traps: BCEDA reverses A → D. The original metric is qualified by the evidence about later purchasing behaviour. CEADB reverses B → C. This proportion refers to the stated share of visitors, not an absolute count. CBEAD reverses B → C. This proportion refers to the stated share of visitors, not an absolute count. BECAD reverses C → E. Such an interpretation refers to the initial lost-sales interpretation.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A retailer began measuring the proportion of its visitors who left without making a purchase.",
+            "This proportion was initially treated as an indicator of lost sales.",
+            "Such an interpretation overlooked the possibility that some visitors came only to compare prices.",
+            "For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction.",
+            "The original metric therefore needed to be interpreted alongside later purchasing behaviour."
+          ],
+          "display": [
+            3,
+            0,
+            1,
+            4,
+            2
+          ],
+          "why": "B → C: This proportion refers to the stated share of visitors, not an absolute count. C → E: Such an interpretation refers to the initial lost-sales interpretation. E → A: These prospective buyers refers to the visitors comparing prices. A → D: The original metric is qualified by the evidence about later purchasing behaviour."
+        }
+      }
+    },
+    {
+      "id": "pj-air1-b1-030",
+      "file": "para-jumbles-air1-batch1.json",
+      "category": "ambiguous-reference",
+      "before": {
+        "id": "pj-air1-b1-030",
+        "type": "Speed, verification and error diagnosis",
+        "concept": "VARC-PJ-5-3",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The revised analysis was a better test of whether the elective itself was associated with salary.\nB. Graduates from the first track appeared to earn more, on average, than those from the second.\nC. Rather than treat this difference as evidence of a superior elective, they compared graduates with similar experience.\nD. A business school compared the salaries of graduates from two elective tracks.\nE. The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience.",
+        "options": [
+          "DEBCA",
+          "BECAD",
+          "DBECA",
+          "BDECA",
+          "DBEAC"
+        ],
+        "answer": "DBECA",
+        "solution": "Correct order: DBECA. Paragraph: A business school compared the salaries of graduates from two elective tracks. Graduates from the first track appeared to earn more, on average, than those from the second. The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience. Rather than treat this difference as evidence of a superior elective, they compared graduates with similar experience. The revised analysis was a better test of whether the elective itself was associated with salary.\n\nDecisive links (D → B; B → E; E → C; C → A): The salary comparison precedes the apparent result; prior experience qualifies that result; Rather than responds to the confounded salary gap; revised analysis retrieves the experience-matched comparison. Reject premature conclusions even when the initial pair is correct.\n\nOption traps: DEBCA reverses B → E; BECAD reverses D → B; BDECA reverses D → B; DBEAC reverses C → A.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A business school compared the salaries of graduates from two elective tracks.",
+            "Graduates from the first track appeared to earn more, on average, than those from the second.",
+            "The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience.",
+            "Rather than treat this difference as evidence of a superior elective, they compared graduates with similar experience.",
+            "The revised analysis was a better test of whether the elective itself was associated with salary."
+          ],
+          "display": [
+            4,
+            1,
+            3,
+            0,
+            2
+          ],
+          "why": "The salary comparison precedes the apparent result; prior experience qualifies that result; Rather than responds to the confounded salary gap; revised analysis retrieves the experience-matched comparison. Reject premature conclusions even when the initial pair is correct."
+        }
+      },
+      "after": {
+        "id": "pj-air1-b1-030",
+        "type": "Speed, verification and error diagnosis",
+        "concept": "VARC-PJ-5-3",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The revised analysis was a better test of whether the elective itself was associated with salary.\nB. Graduates from the first track appeared to earn more, on average, than those from the second.\nC. Rather than attribute the initial salary gap to the elective despite that imbalance in experience, the researchers compared graduates with similar experience.\nD. A business school compared the salaries of graduates from two elective tracks.\nE. The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience.",
+        "options": [
+          "DEBCA",
+          "BECAD",
+          "DBECA",
+          "BDECA",
+          "DBEAC"
+        ],
+        "answer": "DBECA",
+        "solution": "Correct order: DBECA. Paragraph: A business school compared the salaries of graduates from two elective tracks. Graduates from the first track appeared to earn more, on average, than those from the second. The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience. Rather than attribute the initial salary gap to the elective despite that imbalance in experience, the researchers compared graduates with similar experience. The revised analysis was a better test of whether the elective itself was associated with salary.\n\nDecisive links: D → B: The two elective tracks are introduced before their salaries are compared. B → E: The comparison refers to the apparent salary difference. E → C: That imbalance refers to the newly identified difference in experience; the revised comparison addresses it. C → A: The revised analysis follows the matched-experience comparison.\n\nOption traps: DEBCA reverses B → E. The comparison refers to the apparent salary difference. BECAD reverses D → B. The two elective tracks are introduced before their salaries are compared. BDECA reverses D → B. The two elective tracks are introduced before their salaries are compared. DBEAC reverses C → A. The revised analysis follows the matched-experience comparison.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A business school compared the salaries of graduates from two elective tracks.",
+            "Graduates from the first track appeared to earn more, on average, than those from the second.",
+            "The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience.",
+            "Rather than attribute the initial salary gap to the elective despite that imbalance in experience, the researchers compared graduates with similar experience.",
+            "The revised analysis was a better test of whether the elective itself was associated with salary."
+          ],
+          "display": [
+            4,
+            1,
+            3,
+            0,
+            2
+          ],
+          "why": "D → B: The two elective tracks are introduced before their salaries are compared. B → E: The comparison refers to the apparent salary difference. E → C: That imbalance refers to the newly identified difference in experience; the revised comparison addresses it. C → A: The revised analysis follows the matched-experience comparison."
+        }
+      }
+    },
+    {
+      "id": "pj-air1-b3-035",
+      "file": "para-jumbles-air1-batch3.json",
+      "category": "competing-closure",
+      "before": {
+        "id": "pj-air1-b3-035",
+        "type": "Independent ordering without options",
+        "concept": "VARC-PJ-5-2",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The distinction allows responsibility and constraint to be discussed together rather than as mutually exclusive ideas.\nB. Someone who chooses the least costly of several difficult alternatives illustrates the distinction.\nC. Treating the action as voluntary does not therefore require denying the significance of those restrictions.\nD. A philosopher argued that an action could be voluntary without being entirely free of external influence.\nE. The decision in such a case belongs to the individual, even though circumstances sharply restrict the available options.",
+        "options": [
+          "DBEAC",
+          "BDECA",
+          "BEDCA",
+          "DEBCA",
+          "DBECA"
+        ],
+        "answer": "DBECA",
+        "solution": "Correct order: DBECA. Paragraph: A philosopher argued that an action could be voluntary without being entirely free of external influence. Someone who chooses the least costly of several difficult alternatives illustrates the distinction. The decision in such a case belongs to the individual, even though circumstances sharply restrict the available options. Treating the action as voluntary does not therefore require denying the significance of those restrictions. The distinction allows responsibility and constraint to be discussed together rather than as mutually exclusive ideas.\n\nDecisive links: D → B: Example illustrates initial distinction. B → E: Such a case retrieves difficult alternatives. E → C: Those restrictions refers to constrained options. C → A: Final synthesis follows the reconciliation of choice and constraint.\n\nOption traps: DBEAC reverses C → A. Final synthesis follows the reconciliation of choice and constraint. BDECA reverses D → B. Example illustrates initial distinction. BEDCA reverses D → B. Example illustrates initial distinction. DEBCA reverses B → E. Such a case retrieves difficult alternatives.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A philosopher argued that an action could be voluntary without being entirely free of external influence.",
+            "Someone who chooses the least costly of several difficult alternatives illustrates the distinction.",
+            "The decision in such a case belongs to the individual, even though circumstances sharply restrict the available options.",
+            "Treating the action as voluntary does not therefore require denying the significance of those restrictions.",
+            "The distinction allows responsibility and constraint to be discussed together rather than as mutually exclusive ideas."
+          ],
+          "display": [
+            4,
+            1,
+            3,
+            0,
+            2
+          ],
+          "why": "D → B: Example illustrates initial distinction. B → E: Such a case retrieves difficult alternatives. E → C: Those restrictions refers to constrained options. C → A: Final synthesis follows the reconciliation of choice and constraint."
+        }
+      },
+      "after": {
+        "id": "pj-air1-b3-035",
+        "type": "Independent ordering without options",
+        "concept": "VARC-PJ-5-2",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. By explicitly recognising those restrictions even when describing an action as voluntary, the philosopher avoids treating responsibility and constraint as mutually exclusive ideas.\nB. Someone who chooses the least costly of several difficult alternatives illustrates the distinction.\nC. Treating the action as voluntary does not therefore require denying the significance of those restrictions.\nD. A philosopher argued that an action could be voluntary without being entirely free of external influence.\nE. The decision in such a case belongs to the individual, even though circumstances sharply restrict the available options.",
+        "options": [
+          "DBEAC",
+          "BDECA",
+          "BEDCA",
+          "DEBCA",
+          "DBECA"
+        ],
+        "answer": "DBECA",
+        "solution": "Correct order: DBECA. Paragraph: A philosopher argued that an action could be voluntary without being entirely free of external influence. Someone who chooses the least costly of several difficult alternatives illustrates the distinction. The decision in such a case belongs to the individual, even though circumstances sharply restrict the available options. Treating the action as voluntary does not therefore require denying the significance of those restrictions. By explicitly recognising those restrictions even when describing an action as voluntary, the philosopher avoids treating responsibility and constraint as mutually exclusive ideas.\n\nDecisive links: D → B: The example illustrates the opening distinction. B → E: Such a case refers to choosing among difficult alternatives. E → C: Those restrictions retrieves the constrained options. C → A: The final sentence synthesises the explicit recognition that voluntariness does not require denying the restrictions.\n\nOption traps: DBEAC reverses C → A. The final sentence synthesises the explicit recognition that voluntariness does not require denying the restrictions. BDECA reverses D → B. The example illustrates the opening distinction. BEDCA reverses D → B. The example illustrates the opening distinction. DEBCA reverses B → E. Such a case refers to choosing among difficult alternatives.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A philosopher argued that an action could be voluntary without being entirely free of external influence.",
+            "Someone who chooses the least costly of several difficult alternatives illustrates the distinction.",
+            "The decision in such a case belongs to the individual, even though circumstances sharply restrict the available options.",
+            "Treating the action as voluntary does not therefore require denying the significance of those restrictions.",
+            "By explicitly recognising those restrictions even when describing an action as voluntary, the philosopher avoids treating responsibility and constraint as mutually exclusive ideas."
+          ],
+          "display": [
+            4,
+            1,
+            3,
+            0,
+            2
+          ],
+          "why": "D → B: The example illustrates the opening distinction. B → E: Such a case refers to choosing among difficult alternatives. E → C: Those restrictions retrieves the constrained options. C → A: The final sentence synthesises the explicit recognition that voluntariness does not require denying the restrictions."
+        }
+      }
+    },
+    {
+      "id": "pj-air1-b4-003",
+      "file": "para-jumbles-air1-batch4.json",
+      "category": "economic-precision",
+      "before": {
+        "id": "pj-air1-b4-003",
+        "type": "Opening sentence identification",
+        "concept": "VARC-PJ-1-1",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position.\nB. Why might a firm deliberately sell a product that competes with one of its existing offerings?\nC. One reason is that a rival might otherwise introduce the competing product first.\nD. By entering that market itself, the firm can retain customers who would have switched to the rival.\nE. Some sales of the existing offering may still be lost, but the resulting loss of market share need not be as severe.",
+        "options": [
+          "BDCEA",
+          "CBDEA",
+          "ABCDE",
+          "BCDEA",
+          "BCEDA"
+        ],
+        "answer": "BCDEA",
+        "solution": "Correct order: BCDEA. Paragraph: Why might a firm deliberately sell a product that competes with one of its existing offerings? One reason is that a rival might otherwise introduce the competing product first. By entering that market itself, the firm can retain customers who would have switched to the rival. Some sales of the existing offering may still be lost, but the resulting loss of market share need not be as severe. The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position.\n\nDecisive links: B → C: One reason answers the opening question. C → D: That market and rival depend on the proposed competing product. D → E: The concession qualifies the claim about customer retention. E → A: Overall position resolves the opening puzzle using the trade-off.\n\nOption traps: BDCEA reverses C → D. That market and rival depend on the proposed competing product. CBDEA reverses B → C. One reason answers the opening question. ABCDE reverses E → A. Overall position resolves the opening puzzle using the trade-off. BCEDA reverses D → E. The concession qualifies the claim about customer retention.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "Why might a firm deliberately sell a product that competes with one of its existing offerings?",
+            "One reason is that a rival might otherwise introduce the competing product first.",
+            "By entering that market itself, the firm can retain customers who would have switched to the rival.",
+            "Some sales of the existing offering may still be lost, but the resulting loss of market share need not be as severe.",
+            "The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position."
+          ],
+          "display": [
+            4,
+            0,
+            1,
+            2,
+            3
+          ],
+          "why": "B → C: One reason answers the opening question. C → D: That market and rival depend on the proposed competing product. D → E: The concession qualifies the claim about customer retention. E → A: Overall position resolves the opening puzzle using the trade-off."
+        }
+      },
+      "after": {
+        "id": "pj-air1-b4-003",
+        "type": "Opening sentence identification",
+        "concept": "VARC-PJ-1-1",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position.\nB. Why might a firm deliberately sell a product that competes with one of its existing offerings?\nC. One reason is that a rival might otherwise introduce the competing product first.\nD. By entering that market itself, the firm can retain customers who would have switched to the rival.\nE. Some sales of the existing offering may still be lost, but the firm can retain those customers within its own product range rather than lose them to the rival.",
+        "options": [
+          "BDCEA",
+          "CBDEA",
+          "ABCDE",
+          "BCDEA",
+          "BCEDA"
+        ],
+        "answer": "BCDEA",
+        "solution": "Correct order: BCDEA. Paragraph: Why might a firm deliberately sell a product that competes with one of its existing offerings? One reason is that a rival might otherwise introduce the competing product first. By entering that market itself, the firm can retain customers who would have switched to the rival. Some sales of the existing offering may still be lost, but the firm can retain those customers within its own product range rather than lose them to the rival. The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position.\n\nDecisive links: B → C: One reason answers the opening question. C → D: That market refers to the competing product market. D → E: Those customers are the potential switchers introduced in the preceding sentence. E → A: The final synthesis explains the apparent conflict between products.\n\nOption traps: BDCEA reverses C → D. That market refers to the competing product market. CBDEA reverses B → C. One reason answers the opening question. ABCDE reverses E → A. The final synthesis explains the apparent conflict between products. BCEDA reverses D → E. Those customers are the potential switchers introduced in the preceding sentence.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "Why might a firm deliberately sell a product that competes with one of its existing offerings?",
+            "One reason is that a rival might otherwise introduce the competing product first.",
+            "By entering that market itself, the firm can retain customers who would have switched to the rival.",
+            "Some sales of the existing offering may still be lost, but the firm can retain those customers within its own product range rather than lose them to the rival.",
+            "The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position."
+          ],
+          "display": [
+            4,
+            0,
+            1,
+            2,
+            3
+          ],
+          "why": "B → C: One reason answers the opening question. C → D: That market refers to the competing product market. D → E: Those customers are the potential switchers introduced in the preceding sentence. E → A: The final synthesis explains the apparent conflict between products."
+        }
+      }
+    },
+    {
+      "id": "pj-air1-b4-033",
+      "file": "para-jumbles-air1-batch4.json",
+      "category": "inference-precision",
+      "before": {
+        "id": "pj-air1-b4-033",
+        "type": "Five-sentence arrangements and multi-link chains",
+        "concept": "VARC-PJ-4-3",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The inspection records were needed to interpret changes in reporting volume as changes in physical conditions.\nB. The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier.\nC. The number of reports increased sharply after the system became available.\nD. A public service introduced an online system for reporting damaged footpaths.\nE. To distinguish those possibilities, officials compared reports with observations from routine inspections.",
+        "options": [
+          "CDBEA",
+          "DBCEA",
+          "CBDEA",
+          "DCEBA",
+          "DCBEA"
+        ],
+        "answer": "DCBEA",
+        "solution": "Correct order: DCBEA. Paragraph: A public service introduced an online system for reporting damaged footpaths. The number of reports increased sharply after the system became available. The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier. To distinguish those possibilities, officials compared reports with observations from routine inspections. The inspection records were needed to interpret changes in reporting volume as changes in physical conditions.\n\nDecisive links: D → C: System precedes reporting change. C → B: Rise retrieves increased reports. B → E: Those possibilities refers to deterioration versus ease. E → A: Inspection records retrieve independent comparator.\n\nOption traps: CDBEA reverses D → C. System precedes reporting change. DBCEA reverses C → B. Rise retrieves increased reports. CBDEA reverses D → C. System precedes reporting change. DCEBA reverses B → E. Those possibilities refers to deterioration versus ease.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A public service introduced an online system for reporting damaged footpaths.",
+            "The number of reports increased sharply after the system became available.",
+            "The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier.",
+            "To distinguish those possibilities, officials compared reports with observations from routine inspections.",
+            "The inspection records were needed to interpret changes in reporting volume as changes in physical conditions."
+          ],
+          "display": [
+            4,
+            2,
+            1,
+            0,
+            3
+          ],
+          "why": "D → C: System precedes reporting change. C → B: Rise retrieves increased reports. B → E: Those possibilities refers to deterioration versus ease. E → A: Inspection records retrieve independent comparator."
+        }
+      },
+      "after": {
+        "id": "pj-air1-b4-033",
+        "type": "Five-sentence arrangements and multi-link chains",
+        "concept": "VARC-PJ-4-3",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. Only with that comparison could officials assess whether an increase in reports reflected deterioration rather than easier reporting.\nB. The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier.\nC. The number of reports increased sharply after the system became available.\nD. A public service introduced an online system for reporting damaged footpaths.\nE. To distinguish those possibilities, officials compared reports with observations from routine inspections.",
+        "options": [
+          "CDBEA",
+          "DBCEA",
+          "CBDEA",
+          "DCEBA",
+          "DCBEA"
+        ],
+        "answer": "DCBEA",
+        "solution": "Correct order: DCBEA. Paragraph: A public service introduced an online system for reporting damaged footpaths. The number of reports increased sharply after the system became available. The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier. To distinguish those possibilities, officials compared reports with observations from routine inspections. Only with that comparison could officials assess whether an increase in reports reflected deterioration rather than easier reporting.\n\nDecisive links: D → C: The system must be introduced before its report volume is described. C → B: The rise refers to the increase in reports. B → E: Those possibilities are deterioration and easier reporting. E → A: That comparison refers to routine inspections compared with reports, not an assumption that the physical condition changed.\n\nOption traps: CDBEA reverses D → C. The system must be introduced before its report volume is described. DBCEA reverses C → B. The rise refers to the increase in reports. CBDEA reverses D → C. The system must be introduced before its report volume is described. DCEBA reverses B → E. Those possibilities are deterioration and easier reporting.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A public service introduced an online system for reporting damaged footpaths.",
+            "The number of reports increased sharply after the system became available.",
+            "The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier.",
+            "To distinguish those possibilities, officials compared reports with observations from routine inspections.",
+            "Only with that comparison could officials assess whether an increase in reports reflected deterioration rather than easier reporting."
+          ],
+          "display": [
+            4,
+            2,
+            1,
+            0,
+            3
+          ],
+          "why": "D → C: The system must be introduced before its report volume is described. C → B: The rise refers to the increase in reports. B → E: Those possibilities are deterioration and easier reporting. E → A: That comparison refers to routine inspections compared with reports, not an assumption that the physical condition changed."
+        }
+      }
+    },
+    {
+      "id": "pj-air1-b4-037",
+      "file": "para-jumbles-air1-batch4.json",
+      "category": "competing-closure",
+      "before": {
+        "id": "pj-air1-b4-037",
+        "type": "Independent ordering without options",
+        "concept": "VARC-PJ-5-2",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. That social influence could explain the belief without providing evidence that the claim is true.\nB. A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it.\nC. Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed.\nD. A person might adopt a belief because it is widely accepted among friends.\nE. The distinction prevents a description of the origin of a belief from being mistaken for an argument in its favour.",
+        "options": [
+          "BDACE",
+          "DBACE",
+          "BDCAE",
+          "BDAEC",
+          "BCDAE"
+        ],
+        "answer": "BDACE",
+        "solution": "Correct order: BDACE. Paragraph: A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it. A person might adopt a belief because it is widely accepted among friends. That social influence could explain the belief without providing evidence that the claim is true. Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed. The distinction prevents a description of the origin of a belief from being mistaken for an argument in its favour.\n\nDecisive links: B → D: Distinction sets up example. D → A: That social influence retrieves friends' acceptance. A → C: Evidence requirement contrasts explanation with justification. C → E: Final synthesis follows contrast.\n\nOption traps: DBACE reverses B → D. Distinction sets up example. BDCAE reverses A → C. Evidence requirement contrasts explanation with justification. BDAEC reverses C → E. Final synthesis follows contrast. BCDAE reverses A → C. Evidence requirement contrasts explanation with justification.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it.",
+            "A person might adopt a belief because it is widely accepted among friends.",
+            "That social influence could explain the belief without providing evidence that the claim is true.",
+            "Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed.",
+            "The distinction prevents a description of the origin of a belief from being mistaken for an argument in its favour."
+          ],
+          "display": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ],
+          "why": "B → D: Distinction sets up example. D → A: That social influence retrieves friends' acceptance. A → C: Evidence requirement contrasts explanation with justification. C → E: Final synthesis follows contrast."
+        }
+      },
+      "after": {
+        "id": "pj-air1-b4-037",
+        "type": "Independent ordering without options",
+        "concept": "VARC-PJ-5-2",
+        "difficulty": "Hard",
+        "prompt": "Arrange the sentences into the most coherent paragraph.\nA. That social influence could explain the belief without providing evidence that the claim is true.\nB. A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it.\nC. Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed.\nD. A person might adopt a belief because it is widely accepted among friends.\nE. Keeping that independent assessment separate from an account of the belief's origin prevents a description of its origin from being mistaken for an argument in its favour.",
+        "options": [
+          "BDACE",
+          "DBACE",
+          "BDCAE",
+          "BDAEC",
+          "BCDAE"
+        ],
+        "answer": "BDACE",
+        "solution": "Correct order: BDACE. Paragraph: A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it. A person might adopt a belief because it is widely accepted among friends. That social influence could explain the belief without providing evidence that the claim is true. Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed. Keeping that independent assessment separate from an account of the belief's origin prevents a description of its origin from being mistaken for an argument in its favour.\n\nDecisive links: B → D: The example illustrates the distinction between explanation and justification. D → A: That social influence refers to the friends' acceptance. A → C: The absence of evidence motivates the independent truth assessment. C → E: That independent assessment requires the preceding sentence's proposed method.\n\nOption traps: DBACE reverses B → D. The example illustrates the distinction between explanation and justification. BDCAE reverses A → C. The absence of evidence motivates the independent truth assessment. BDAEC reverses C → E. That independent assessment requires the preceding sentence's proposed method. BCDAE reverses A → C. The absence of evidence motivates the independent truth assessment.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-arrangement",
+        "verification": {
+          "ordered": [
+            "A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it.",
+            "A person might adopt a belief because it is widely accepted among friends.",
+            "That social influence could explain the belief without providing evidence that the claim is true.",
+            "Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed.",
+            "Keeping that independent assessment separate from an account of the belief's origin prevents a description of its origin from being mistaken for an argument in its favour."
+          ],
+          "display": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ],
+          "why": "B → D: The example illustrates the distinction between explanation and justification. D → A: That social influence refers to the friends' acceptance. A → C: The absence of evidence motivates the independent truth assessment. C → E: That independent assessment requires the preceding sentence's proposed method."
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Screened intended paragraphs and supplied order options; reread and rebuilt explanations for changed items only.",
+    "Structural checks do not establish semantic uniqueness; alternate free-order paragraphs may remain defensible.",
+    "No independent expert verification or difficulty calibration; question IDs and answer positions preserved."
+  ]
+}

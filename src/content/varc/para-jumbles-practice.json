@@ -138,7 +138,7 @@
     "type": "Topic continuity and paragraph unity",
     "concept": "VARC-PJ-1-3",
     "difficulty": "Medium",
-    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The prototype used a thin membrane.\nB. The signal was then processed by a computer.\nC. A scientist built a prototype sensor.\nD. The membrane responded to pressure changes.\nE. Those changes produced a measurable electrical signal.",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The prototype used a thin membrane.\nB. The signal was then processed by a computer.\nC. A scientist built a prototype sensor.\nD. The membrane moved in response to changes in pressure.\nE. That movement produced a measurable electrical signal.",
     "options": [
       "ACDEB",
       "CDAEB",
@@ -147,14 +147,14 @@
       "CADEB"
     ],
     "answer": "CADEB",
-    "solution": "Correct order: CADEB. Each sentence develops the immediately introduced element; the signal must be produced before processing. Paragraph: A scientist built a prototype sensor. The prototype used a thin membrane. The membrane responded to pressure changes. Those changes produced a measurable electrical signal. The signal was then processed by a computer.",
+    "solution": "Correct order: CADEB. Paragraph: A scientist built a prototype sensor. The prototype used a thin membrane. The membrane moved in response to changes in pressure. That movement produced a measurable electrical signal. The signal was then processed by a computer.\n\nDecisive links: C → A: The prototype is introduced before its membrane is described. A → D: The membrane must be introduced before its movement can be explained. D → E: That movement refers to the membrane's response to pressure. E → B: The signal is produced before it is processed.\n\nOption traps: ACDEB reverses C → A. The prototype is introduced before its membrane is described. CDAEB reverses A → D. The membrane must be introduced before its movement can be explained. CAEDB reverses D → E. That movement refers to the membrane's response to pressure. CADBE reverses E → B. The signal is produced before it is processed.",
     "expected": 45,
     "verification": {
       "ordered": [
         "A scientist built a prototype sensor.",
         "The prototype used a thin membrane.",
-        "The membrane responded to pressure changes.",
-        "Those changes produced a measurable electrical signal.",
+        "The membrane moved in response to changes in pressure.",
+        "That movement produced a measurable electrical signal.",
         "The signal was then processed by a computer."
       ],
       "display": [
@@ -164,7 +164,7 @@
         2,
         3
       ],
-      "why": "Each sentence develops the immediately introduced element; the signal must be produced before processing."
+      "why": "C → A: The prototype is introduced before its membrane is described. A → D: The membrane must be introduced before its movement can be explained. D → E: That movement refers to the membrane's response to pressure. E → B: The signal is produced before it is processed."
     }
   },
   {

@@ -872,3 +872,22 @@ test('Vocabulary editorial review: precise meanings, contextual disambiguation a
  assert.equal(byId('voc-air1-b6-038').answer,'Halt the progression of');assert.match(byId('voc-air1-b7-037').solution,/does not require lifelong or permanent residence/);
  assert.match(byId('voc-air1-b8-022').prompt,/less reliable/);
 });
+
+
+test('Para Jumbles and Odd Sentence Out editorial review: dependencies and exclusion regressions',()=>{
+ for(const [chapter,n,total,corrected] of [['para-jumbles',4,180,8],['odd-sentence-out',3,140,7]]){
+  const review=read('varc/'+chapter+'-editorial-review.json'),bank=[chapter+'-practice',...Array.from({length:n},(_,i)=>chapter+'-air1-batch'+(i+1))].flatMap(f=>read('varc/'+f+'.json'));
+  assert.equal(bank.length,total);assert.equal(review.scope.timedItemsScreened,total);assert.equal(review.scope.correctedItems,corrected);assert.equal(review.changes.length,corrected);assert.equal(new Set(review.changes.map(c=>c.id)).size,corrected);
+  const byId=id=>bank.find(q=>q.id===id);
+  for(const c of review.changes){const q=byId(c.id);assert.ok(q,c.id);assert.deepEqual(q,c.after);assert.equal(q.answer,c.before.answer);assert.deepEqual(q.options,c.before.options);assert.deepEqual(q.verification.display,c.before.verification.display);assert.equal(q.concept,c.before.concept);assert.equal(q.difficulty,c.before.difficulty);assert.equal(q.expected,c.before.expected);}
+  if(chapter==='para-jumbles'){
+   assert.match(byId('pj-air1-b1-003').verification.ordered[3],/After accounting for both the transport and charging emissions/);
+   assert.match(byId('pj-air1-b1-012').verification.ordered[0],/proportion of its visitors/);
+   assert.match(byId('pj-air1-b4-037').verification.ordered[4],/that independent assessment/);
+  }else{
+   assert.match(byId('os-air1-b1-008').verification.main[3],/noise reduction persisted/);
+   assert.match(byId('os-air1-b2-001').verification.main[0],/observing people/);
+   assert.match(byId('os-air1-b3-040').verification.main[3],/without claiming/);
+  }
+ }
+});

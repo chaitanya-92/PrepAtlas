@@ -1,0 +1,574 @@
+{
+  "subject": "VARC",
+  "chapter": "Odd Sentence Out",
+  "reviewedOn": "2026-12-06",
+  "reviewedBaseCommit": "f2732823e718f69ddf90d0f7318faddb402185cf",
+  "reviewType": "second-pass-model-editorial-review",
+  "scope": {
+    "timedItemsScreened": 140,
+    "correctedItems": 7,
+    "remainingTimedItemsNotFlagged": 133,
+    "lessonExamplesNotSemanticallyReviewed": 48
+  },
+  "status": "editorial-pass-completed-independent-review-pending",
+  "changes": [
+    {
+      "id": "os-air1-b1-008",
+      "file": "odd-sentence-out-air1-batch1.json",
+      "category": "plausible-continuation",
+      "before": {
+        "id": "os-air1-b1-008",
+        "type": "Opening, development and closure",
+        "concept": "VARC-OS-1-3",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Researchers compared readings from the same locations before and after resurfacing.\n2. The readings showed a reduction under similar traffic conditions.\n3. The report therefore supported a noise-reduction claim but did not assess the surface's long-term durability.\n4. A report investigated whether a new road surface reduced noise near residential buildings.\n5. The durability of road surfaces is commonly examined by subjecting samples to repeated mechanical loads.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "5",
+        "solution": "Odd sentence: 5. The four give the question, comparison, result and explicit evidential limit; mechanical durability testing begins a new inquiry that the report expressly did not undertake.\n\nCoherent order: 4 → 1 → 2 → 3.\nReconstructed paragraph: A report investigated whether a new road surface reduced noise near residential buildings. Researchers compared readings from the same locations before and after resurfacing. The readings showed a reduction under similar traffic conditions. The report therefore supported a noise-reduction claim but did not assess the surface's long-term durability.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A report investigated whether a new road surface reduced noise near residential buildings.",
+            "Researchers compared readings from the same locations before and after resurfacing.",
+            "The readings showed a reduction under similar traffic conditions.",
+            "The report therefore supported a noise-reduction claim but did not assess the surface's long-term durability."
+          ],
+          "odd": "The durability of road surfaces is commonly examined by subjecting samples to repeated mechanical loads.",
+          "display": [
+            1,
+            2,
+            3,
+            0,
+            4
+          ],
+          "why": "The four give the question, comparison, result and explicit evidential limit; mechanical durability testing begins a new inquiry that the report expressly did not undertake."
+        }
+      },
+      "after": {
+        "id": "os-air1-b1-008",
+        "type": "Opening, development and closure",
+        "concept": "VARC-OS-1-3",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Researchers compared readings from the same locations before and after resurfacing.\n2. The readings showed a reduction under similar traffic conditions.\n3. The report consequently recommended testing whether the measured noise reduction persisted under heavier traffic.\n4. A report investigated whether a new road surface reduced noise near residential buildings.\n5. The durability of road surfaces is commonly examined by subjecting samples to repeated mechanical loads.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "5",
+        "solution": "Odd sentence: 5. The four sentences move from a specific noise-reduction investigation to its controlled comparison, measured outcome and proposed follow-up on noise. Mechanical durability is a different performance criterion; it does not supply evidence about noise or the proposed follow-up.\n\nCoherent order: 4 → 1 → 2 → 3.\nReconstructed paragraph: A report investigated whether a new road surface reduced noise near residential buildings. Researchers compared readings from the same locations before and after resurfacing. The readings showed a reduction under similar traffic conditions. The report consequently recommended testing whether the measured noise reduction persisted under heavier traffic.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A report investigated whether a new road surface reduced noise near residential buildings.",
+            "Researchers compared readings from the same locations before and after resurfacing.",
+            "The readings showed a reduction under similar traffic conditions.",
+            "The report consequently recommended testing whether the measured noise reduction persisted under heavier traffic."
+          ],
+          "odd": "The durability of road surfaces is commonly examined by subjecting samples to repeated mechanical loads.",
+          "display": [
+            1,
+            2,
+            3,
+            0,
+            4
+          ],
+          "why": "The four sentences move from a specific noise-reduction investigation to its controlled comparison, measured outcome and proposed follow-up on noise. Mechanical durability is a different performance criterion; it does not supply evidence about noise or the proposed follow-up."
+        }
+      }
+    },
+    {
+      "id": "os-air1-b1-029",
+      "file": "odd-sentence-out-air1-batch1.json",
+      "category": "competing-decision-criterion",
+      "before": {
+        "id": "os-air1-b1-029",
+        "type": "Four-sentence reconstruction and option elimination",
+        "concept": "VARC-OS-4-1",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The substitute was available from suppliers in several regions at comparable prices.\n2. However, the substitute expanded more than the existing material when heated.\n3. The manufacturer consequently restricted its use to assemblies capable of accommodating that movement.\n4. A manufacturer considered replacing a metal component with a lighter substitute.\n5. Initial tests established that the substitute met the required strength standard.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "1",
+        "solution": "Odd sentence: 1. Strength, thermal limitation and restricted use form an engineering decision chain; supplier availability does not justify the specific restriction.\n\nCoherent order: 4 → 5 → 2 → 3.\nReconstructed paragraph: A manufacturer considered replacing a metal component with a lighter substitute. Initial tests established that the substitute met the required strength standard. However, the substitute expanded more than the existing material when heated. The manufacturer consequently restricted its use to assemblies capable of accommodating that movement.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A manufacturer considered replacing a metal component with a lighter substitute.",
+            "Initial tests established that the substitute met the required strength standard.",
+            "However, the substitute expanded more than the existing material when heated.",
+            "The manufacturer consequently restricted its use to assemblies capable of accommodating that movement."
+          ],
+          "odd": "The substitute was available from suppliers in several regions at comparable prices.",
+          "display": [
+            4,
+            2,
+            3,
+            0,
+            1
+          ],
+          "why": "Strength, thermal limitation and restricted use form an engineering decision chain; supplier availability does not justify the specific restriction."
+        }
+      },
+      "after": {
+        "id": "os-air1-b1-029",
+        "type": "Four-sentence reconstruction and option elimination",
+        "concept": "VARC-OS-4-1",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Suppliers of the substitute used different catalogue numbering conventions for components of identical dimensions.\n2. However, the substitute expanded more than the existing material when heated.\n3. The manufacturer consequently restricted its use to assemblies capable of accommodating that movement.\n4. A manufacturer considered replacing a metal component with a lighter substitute.\n5. Initial tests established that the substitute met the required strength standard.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "1",
+        "solution": "Odd sentence: 1. The intended paragraph evaluates the substitute's strength and thermal expansion before restricting its use to assemblies that can accommodate movement. Catalogue numbering concerns supplier identification conventions, not the physical compatibility that determines the restriction.\n\nCoherent order: 4 → 5 → 2 → 3.\nReconstructed paragraph: A manufacturer considered replacing a metal component with a lighter substitute. Initial tests established that the substitute met the required strength standard. However, the substitute expanded more than the existing material when heated. The manufacturer consequently restricted its use to assemblies capable of accommodating that movement.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A manufacturer considered replacing a metal component with a lighter substitute.",
+            "Initial tests established that the substitute met the required strength standard.",
+            "However, the substitute expanded more than the existing material when heated.",
+            "The manufacturer consequently restricted its use to assemblies capable of accommodating that movement."
+          ],
+          "odd": "Suppliers of the substitute used different catalogue numbering conventions for components of identical dimensions.",
+          "display": [
+            4,
+            2,
+            3,
+            0,
+            1
+          ],
+          "why": "The intended paragraph evaluates the substitute's strength and thermal expansion before restricting its use to assemblies that can accommodate movement. Catalogue numbering concerns supplier identification conventions, not the physical compatibility that determines the restriction."
+        }
+      }
+    },
+    {
+      "id": "os-air1-b2-001",
+      "file": "odd-sentence-out-air1-batch2.json",
+      "category": "measurement-mismatch",
+      "before": {
+        "id": "os-air1-b2-001",
+        "type": "Central theme and topic boundary",
+        "concept": "VARC-OS-1-1",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey.\n2. Pedestrian crossings equipped with illuminated signs consume different quantities of electricity according to their design.\n3. The records revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted.\n4. A municipal authority assessed the effectiveness of its pedestrian crossings by recording the time people waited before crossing.\n5. The authority therefore supplemented waiting-time measurements with observations of crossing duration.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "2",
+        "solution": "Odd sentence: 2. The paragraph evaluates pedestrian access through waiting and crossing duration; electricity consumption is a different performance objective despite the shared infrastructure.\n\nCoherent order: 4 → 3 → 5 → 1.\nReconstructed paragraph: A municipal authority assessed the effectiveness of its pedestrian crossings by recording the time people waited before crossing. The records revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted. The authority therefore supplemented waiting-time measurements with observations of crossing duration. The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A municipal authority assessed the effectiveness of its pedestrian crossings by recording the time people waited before crossing.",
+            "The records revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted.",
+            "The authority therefore supplemented waiting-time measurements with observations of crossing duration.",
+            "The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey."
+          ],
+          "odd": "Pedestrian crossings equipped with illuminated signs consume different quantities of electricity according to their design.",
+          "display": [
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "why": "The paragraph evaluates pedestrian access through waiting and crossing duration; electricity consumption is a different performance objective despite the shared infrastructure."
+        }
+      },
+      "after": {
+        "id": "os-air1-b2-001",
+        "type": "Central theme and topic boundary",
+        "concept": "VARC-OS-1-1",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey.\n2. Pedestrian crossings equipped with illuminated signs consume different quantities of electricity according to their design.\n3. Those observations revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted.\n4. A municipal authority assessed its pedestrian crossings by recording waiting times and observing people with different mobility needs.\n5. The authority therefore supplemented its waiting-time statistics with systematic measurements of crossing duration.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "2",
+        "solution": "Odd sentence: 2. The observations reveal a barrier that waiting time alone cannot measure, prompting systematic recording of crossing duration. The four sentences distinguish access to the signal from completion of the crossing. Electricity consumption is a separate engineering metric, not evidence about either access measure.\n\nCoherent order: 4 → 3 → 5 → 1.\nReconstructed paragraph: A municipal authority assessed its pedestrian crossings by recording waiting times and observing people with different mobility needs. Those observations revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted. The authority therefore supplemented its waiting-time statistics with systematic measurements of crossing duration. The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A municipal authority assessed its pedestrian crossings by recording waiting times and observing people with different mobility needs.",
+            "Those observations revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted.",
+            "The authority therefore supplemented its waiting-time statistics with systematic measurements of crossing duration.",
+            "The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey."
+          ],
+          "odd": "Pedestrian crossings equipped with illuminated signs consume different quantities of electricity according to their design.",
+          "display": [
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "why": "The observations reveal a barrier that waiting time alone cannot measure, prompting systematic recording of crossing duration. The four sentences distinguish access to the signal from completion of the crossing. Electricity consumption is a separate engineering metric, not evidence about either access measure."
+        }
+      }
+    },
+    {
+      "id": "os-air1-b2-031",
+      "file": "odd-sentence-out-air1-batch2.json",
+      "category": "competing-exclusion",
+      "before": {
+        "id": "os-air1-b2-031",
+        "type": "Four-sentence reconstruction and option elimination",
+        "concept": "VARC-OS-4-1",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Parking charges varied between car parks according to their location and opening hours.\n2. Drivers could consult it before deciding which car park to approach.\n3. The council therefore prioritised keeping the occupancy information current.\n4. The map reduced reported search time among users who found its information accurate.\n5. A council introduced a map showing available spaces in public car parks.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "1",
+        "solution": "Odd sentence: 1. The four connect information to search decisions and the need for accuracy; pricing may affect parking choice but is not evidence for the map's information-quality priority.\n\nCoherent order: 5 → 2 → 4 → 3.\nReconstructed paragraph: A council introduced a map showing available spaces in public car parks. Drivers could consult it before deciding which car park to approach. The map reduced reported search time among users who found its information accurate. The council therefore prioritised keeping the occupancy information current.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A council introduced a map showing available spaces in public car parks.",
+            "Drivers could consult it before deciding which car park to approach.",
+            "The map reduced reported search time among users who found its information accurate.",
+            "The council therefore prioritised keeping the occupancy information current."
+          ],
+          "odd": "Parking charges varied between car parks according to their location and opening hours.",
+          "display": [
+            4,
+            1,
+            3,
+            2,
+            0
+          ],
+          "why": "The four connect information to search decisions and the need for accuracy; pricing may affect parking choice but is not evidence for the map's information-quality priority."
+        }
+      },
+      "after": {
+        "id": "os-air1-b2-031",
+        "type": "Four-sentence reconstruction and option elimination",
+        "concept": "VARC-OS-4-1",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The council allocated parking-fee revenue to different maintenance budgets according to the car park at which it was collected.\n2. Drivers could consult it before deciding which car park to approach.\n3. The council therefore prioritised keeping the occupancy information current.\n4. The map reduced reported search time among users who found its information accurate.\n5. A council introduced a map showing available spaces in public car parks.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "1",
+        "solution": "Odd sentence: 1. The four sentences connect occupancy information to drivers' choices, observed search time and the need to keep the map current. Allocation of parking-fee revenue concerns municipal accounting rather than the reliability or usefulness of occupancy information.\n\nCoherent order: 5 → 2 → 4 → 3.\nReconstructed paragraph: A council introduced a map showing available spaces in public car parks. Drivers could consult it before deciding which car park to approach. The map reduced reported search time among users who found its information accurate. The council therefore prioritised keeping the occupancy information current.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A council introduced a map showing available spaces in public car parks.",
+            "Drivers could consult it before deciding which car park to approach.",
+            "The map reduced reported search time among users who found its information accurate.",
+            "The council therefore prioritised keeping the occupancy information current."
+          ],
+          "odd": "The council allocated parking-fee revenue to different maintenance budgets according to the car park at which it was collected.",
+          "display": [
+            4,
+            1,
+            3,
+            2,
+            0
+          ],
+          "why": "The four sentences connect occupancy information to drivers' choices, observed search time and the need to keep the map current. Allocation of parking-fee revenue concerns municipal accounting rather than the reliability or usefulness of occupancy information."
+        }
+      }
+    },
+    {
+      "id": "os-air1-b3-012",
+      "file": "odd-sentence-out-air1-batch3.json",
+      "category": "semantic-precision",
+      "before": {
+        "id": "os-air1-b3-012",
+        "type": "Opening, development and closure",
+        "concept": "VARC-OS-1-3",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The new maps identified several flooded areas that the earlier method had missed.\n2. A team studied whether a new mapping method could identify small areas of flooding more accurately.\n3. It compared maps produced by the method against observations made at the affected locations.\n4. The team recommended further trials covering a wider variety of landscapes before routine adoption.\n5. Maps of flood risk are often used by insurers when estimating the value of policies offered to property owners.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "5",
+        "solution": "Odd sentence: 5. The sequence evaluates mapping accuracy and cautious adoption; insurance pricing begins a different application, not evidence for the mapping comparison.\n\nCoherent order: 2 → 3 → 1 → 4.\nReconstructed paragraph: A team studied whether a new mapping method could identify small areas of flooding more accurately. It compared maps produced by the method against observations made at the affected locations. The new maps identified several flooded areas that the earlier method had missed. The team recommended further trials covering a wider variety of landscapes before routine adoption.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A team studied whether a new mapping method could identify small areas of flooding more accurately.",
+            "It compared maps produced by the method against observations made at the affected locations.",
+            "The new maps identified several flooded areas that the earlier method had missed.",
+            "The team recommended further trials covering a wider variety of landscapes before routine adoption."
+          ],
+          "odd": "Maps of flood risk are often used by insurers when estimating the value of policies offered to property owners.",
+          "display": [
+            2,
+            0,
+            1,
+            3,
+            4
+          ],
+          "why": "The sequence evaluates mapping accuracy and cautious adoption; insurance pricing begins a different application, not evidence for the mapping comparison."
+        }
+      },
+      "after": {
+        "id": "os-air1-b3-012",
+        "type": "Opening, development and closure",
+        "concept": "VARC-OS-1-3",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The new maps identified several flooded areas that the earlier method had missed.\n2. A team studied whether a new mapping method could identify small areas of flooding more accurately.\n3. It compared maps produced by the method against observations made at the affected locations.\n4. The team recommended further trials covering a wider variety of landscapes before routine adoption.\n5. Maps of flood risk are often used by insurers when estimating premiums for property insurance.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "5",
+        "solution": "Odd sentence: 5. The coherent sequence tests a mapping method against observations, identifies improvements in detecting flooded locations and recommends broader validation. Insurance pricing is an application of risk information, not evidence that this method locates actual flooded areas accurately.\n\nCoherent order: 2 → 3 → 1 → 4.\nReconstructed paragraph: A team studied whether a new mapping method could identify small areas of flooding more accurately. It compared maps produced by the method against observations made at the affected locations. The new maps identified several flooded areas that the earlier method had missed. The team recommended further trials covering a wider variety of landscapes before routine adoption.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "A team studied whether a new mapping method could identify small areas of flooding more accurately.",
+            "It compared maps produced by the method against observations made at the affected locations.",
+            "The new maps identified several flooded areas that the earlier method had missed.",
+            "The team recommended further trials covering a wider variety of landscapes before routine adoption."
+          ],
+          "odd": "Maps of flood risk are often used by insurers when estimating premiums for property insurance.",
+          "display": [
+            2,
+            0,
+            1,
+            3,
+            4
+          ],
+          "why": "The coherent sequence tests a mapping method against observations, identifies improvements in detecting flooded locations and recommends broader validation. Insurance pricing is an application of risk information, not evidence that this method locates actual flooded areas accurately."
+        }
+      }
+    },
+    {
+      "id": "os-air1-b3-032",
+      "file": "odd-sentence-out-air1-batch3.json",
+      "category": "plausible-continuation",
+      "before": {
+        "id": "os-air1-b3-032",
+        "type": "Argument scope and level of analysis",
+        "concept": "VARC-OS-3-2",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The investigators cautioned that the study had not established changes in the regional diversity of insect species.\n2. A regional survey mapped the geographical distribution of several rare insect species across protected habitats.\n3. Investigators counted insects using the same sampling procedure before and after restoration.\n4. The counts indicated an increase in abundance on the monitored plots.\n5. An environmental survey estimated changes in insect abundance on several restored grassland plots.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "2",
+        "solution": "Odd sentence: 2. Plot-level abundance and its explicitly limited inference form the argument; regional species distribution is a separate metric and study, not evidence of the local treatment effect.\n\nCoherent order: 5 → 3 → 4 → 1.\nReconstructed paragraph: An environmental survey estimated changes in insect abundance on several restored grassland plots. Investigators counted insects using the same sampling procedure before and after restoration. The counts indicated an increase in abundance on the monitored plots. The investigators cautioned that the study had not established changes in the regional diversity of insect species.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "An environmental survey estimated changes in insect abundance on several restored grassland plots.",
+            "Investigators counted insects using the same sampling procedure before and after restoration.",
+            "The counts indicated an increase in abundance on the monitored plots.",
+            "The investigators cautioned that the study had not established changes in the regional diversity of insect species."
+          ],
+          "odd": "A regional survey mapped the geographical distribution of several rare insect species across protected habitats.",
+          "display": [
+            3,
+            4,
+            1,
+            2,
+            0
+          ],
+          "why": "Plot-level abundance and its explicitly limited inference form the argument; regional species distribution is a separate metric and study, not evidence of the local treatment effect."
+        }
+      },
+      "after": {
+        "id": "os-air1-b3-032",
+        "type": "Argument scope and level of analysis",
+        "concept": "VARC-OS-3-2",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The investigators cautioned that the study had not established changes in the regional diversity of insect species.\n2. A regional survey classified insect specimens according to the institutions responsible for preserving them.\n3. Investigators counted insects using the same sampling procedure before and after restoration.\n4. The counts indicated an increase in abundance on the monitored plots.\n5. An environmental survey estimated changes in insect abundance on several restored grassland plots.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "2",
+        "solution": "Odd sentence: 2. The paragraph concerns a change in abundance under a consistent sampling method, with an explicit limit on what can be inferred about species diversity. Classification by specimen custodian is an archival practice, not evidence about abundance or diversity on restored plots.\n\nCoherent order: 5 → 3 → 4 → 1.\nReconstructed paragraph: An environmental survey estimated changes in insect abundance on several restored grassland plots. Investigators counted insects using the same sampling procedure before and after restoration. The counts indicated an increase in abundance on the monitored plots. The investigators cautioned that the study had not established changes in the regional diversity of insect species.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "An environmental survey estimated changes in insect abundance on several restored grassland plots.",
+            "Investigators counted insects using the same sampling procedure before and after restoration.",
+            "The counts indicated an increase in abundance on the monitored plots.",
+            "The investigators cautioned that the study had not established changes in the regional diversity of insect species."
+          ],
+          "odd": "A regional survey classified insect specimens according to the institutions responsible for preserving them.",
+          "display": [
+            3,
+            4,
+            1,
+            2,
+            0
+          ],
+          "why": "The paragraph concerns a change in abundance under a consistent sampling method, with an explicit limit on what can be inferred about species diversity. Classification by specimen custodian is an archival practice, not evidence about abundance or diversity on restored plots."
+        }
+      }
+    },
+    {
+      "id": "os-air1-b3-040",
+      "file": "odd-sentence-out-air1-batch3.json",
+      "category": "inference-precision",
+      "before": {
+        "id": "os-air1-b3-040",
+        "type": "Independent solving and mistake diagnosis",
+        "concept": "VARC-OS-4-3",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. An organisation introduced an anonymous staff survey to encourage discussion of workplace difficulties.\n2. The survey's introductory page displayed the organisation's emblem beside instructions for participants.\n3. The organisation had not yet established whether the increase reflected more difficulties or a greater willingness to report existing ones.\n4. It therefore interpreted the figures as evidence about reporting behaviour rather than a direct measure of changing workplace conditions.\n5. The number of reported concerns increased after the survey became available.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "2",
+        "solution": "Odd sentence: 2. The ambiguity of complaint counts is indispensable to the cautious conclusion; the emblem is unrelated to distinguishing reporting from underlying incidence.\n\nCoherent order: 1 → 5 → 3 → 4.\nReconstructed paragraph: An organisation introduced an anonymous staff survey to encourage discussion of workplace difficulties. The number of reported concerns increased after the survey became available. The organisation had not yet established whether the increase reflected more difficulties or a greater willingness to report existing ones. It therefore interpreted the figures as evidence about reporting behaviour rather than a direct measure of changing workplace conditions.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "An organisation introduced an anonymous staff survey to encourage discussion of workplace difficulties.",
+            "The number of reported concerns increased after the survey became available.",
+            "The organisation had not yet established whether the increase reflected more difficulties or a greater willingness to report existing ones.",
+            "It therefore interpreted the figures as evidence about reporting behaviour rather than a direct measure of changing workplace conditions."
+          ],
+          "odd": "The survey's introductory page displayed the organisation's emblem beside instructions for participants.",
+          "display": [
+            0,
+            4,
+            2,
+            3,
+            1
+          ],
+          "why": "The ambiguity of complaint counts is indispensable to the cautious conclusion; the emblem is unrelated to distinguishing reporting from underlying incidence."
+        }
+      },
+      "after": {
+        "id": "os-air1-b3-040",
+        "type": "Independent solving and mistake diagnosis",
+        "concept": "VARC-OS-4-3",
+        "difficulty": "Hard",
+        "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. An organisation introduced an anonymous staff survey to encourage discussion of workplace difficulties.\n2. The survey's introductory page displayed the organisation's emblem beside instructions for participants.\n3. The organisation had not yet established whether the increase reflected more difficulties or a greater willingness to report existing ones.\n4. It therefore reported the increase as a change in the number of recorded concerns, without claiming that either the underlying difficulties or willingness to report them had increased.\n5. The number of reported concerns increased after the survey became available.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "2",
+        "solution": "Odd sentence: 2. The survey's introduction is followed by an increase in reported concerns and an explicit uncertainty about the mechanism. The conclusion correctly limits the observation to recorded counts. The emblem on the introductory page does not address that measurement or interpretation.\n\nCoherent order: 1 → 5 → 3 → 4.\nReconstructed paragraph: An organisation introduced an anonymous staff survey to encourage discussion of workplace difficulties. The number of reported concerns increased after the survey became available. The organisation had not yet established whether the increase reflected more difficulties or a greater willingness to report existing ones. It therefore reported the increase as a change in the number of recorded concerns, without claiming that either the underlying difficulties or willingness to report them had increased.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-sentence-exclusion",
+        "verification": {
+          "main": [
+            "An organisation introduced an anonymous staff survey to encourage discussion of workplace difficulties.",
+            "The number of reported concerns increased after the survey became available.",
+            "The organisation had not yet established whether the increase reflected more difficulties or a greater willingness to report existing ones.",
+            "It therefore reported the increase as a change in the number of recorded concerns, without claiming that either the underlying difficulties or willingness to report them had increased."
+          ],
+          "odd": "The survey's introductory page displayed the organisation's emblem beside instructions for participants.",
+          "display": [
+            0,
+            4,
+            2,
+            3,
+            1
+          ],
+          "why": "The survey's introduction is followed by an increase in reported concerns and an explicit uncertainty about the mechanism. The conclusion correctly limits the observation to recorded counts. The emblem on the introductory page does not address that measurement or interpretation."
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Screened four-sentence main groups and excluded sentences; reread and rebuilt explanations for changed items only.",
+    "Structural checks do not establish semantic uniqueness. Some distractors remain easier than their provisional difficulty labels suggest.",
+    "No independent expert verification or difficulty calibration; question IDs and exclusion positions preserved."
+  ]
+}

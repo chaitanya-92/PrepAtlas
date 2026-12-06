@@ -74,7 +74,7 @@
     "type": "Closing sentence identification",
     "concept": "VARC-PJ-1-2",
     "difficulty": "Medium",
-    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. However, the electricity used to charge those vans still carried an environmental cost.\nB. Using electric vans reduced emissions during transport.\nC. The competing model used fewer vehicles but relied on conventional fuel.\nD. Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone.\nE. A firm measured the environmental impact of two delivery models.",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. However, the electricity used to charge those vans still carried an environmental cost.\nB. Using electric vans reduced emissions during transport.\nC. After accounting for both the transport and charging emissions of those vans, the firm examined the competing model, which used fewer vehicles but relied on conventional fuel.\nD. Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone.\nE. A firm measured the environmental impact of two delivery models.",
     "options": [
       "EBADC",
       "DEBAC",
@@ -83,7 +83,7 @@
       "BEACD"
     ],
     "answer": "EBACD",
-    "solution": "Correct order: EBACD. Paragraph: A firm measured the environmental impact of two delivery models. Using electric vans reduced emissions during transport. However, the electricity used to charge those vans still carried an environmental cost. The competing model used fewer vehicles but relied on conventional fuel. Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone.\n\nDecisive links (E → B; B → A; A → C; C → D): The study introduces both models; however qualifies the advantage of electric vans; competing model supplies the second case; taken together requires the evidence from both.\n\nOption traps: EBADC reverses C → D; DEBAC reverses C → D; EBCAD reverses A → C; BEACD reverses E → B.",
+    "solution": "Correct order: EBACD. Paragraph: A firm measured the environmental impact of two delivery models. Using electric vans reduced emissions during transport. However, the electricity used to charge those vans still carried an environmental cost. After accounting for both the transport and charging emissions of those vans, the firm examined the competing model, which used fewer vehicles but relied on conventional fuel. Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone.\n\nDecisive links: E → B: The comparison is introduced before the first model. B → A: However qualifies the benefit of the electric vans. A → C: After accounting for both emissions explicitly depends on the transport and charging details. C → D: Taken together synthesises evidence about both delivery models.\n\nOption traps: EBADC reverses C → D. Taken together synthesises evidence about both delivery models. DEBAC reverses C → D. Taken together synthesises evidence about both delivery models. EBCAD reverses A → C. After accounting for both emissions explicitly depends on the transport and charging details. BEACD reverses E → B. The comparison is introduced before the first model.",
     "expected": 55,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -93,7 +93,7 @@
         "A firm measured the environmental impact of two delivery models.",
         "Using electric vans reduced emissions during transport.",
         "However, the electricity used to charge those vans still carried an environmental cost.",
-        "The competing model used fewer vehicles but relied on conventional fuel.",
+        "After accounting for both the transport and charging emissions of those vans, the firm examined the competing model, which used fewer vehicles but relied on conventional fuel.",
         "Taken together, these observations explain why the firm compared total emissions rather than tailpipe emissions alone."
       ],
       "display": [
@@ -103,7 +103,7 @@
         4,
         0
       ],
-      "why": "The study introduces both models; however qualifies the advantage of electric vans; competing model supplies the second case; taken together requires the evidence from both."
+      "why": "E → B: The comparison is introduced before the first model. B → A: However qualifies the benefit of the electric vans. A → C: After accounting for both emissions explicitly depends on the transport and charging details. C → D: Taken together synthesises evidence about both delivery models."
     }
   },
   {
@@ -397,7 +397,7 @@
     "type": "Repeated concepts, synonyms and lexical chains",
     "concept": "VARC-PJ-2-3",
     "difficulty": "Hard",
-    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction.\nB. A retailer began measuring the number of visitors who left without making a purchase.\nC. This proportion was initially treated as an indicator of lost sales.\nD. The original metric therefore needed to be interpreted alongside later purchasing behaviour.\nE. Such an interpretation overlooked the possibility that some visitors came only to compare prices.",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction.\nB. A retailer began measuring the proportion of its visitors who left without making a purchase.\nC. This proportion was initially treated as an indicator of lost sales.\nD. The original metric therefore needed to be interpreted alongside later purchasing behaviour.\nE. Such an interpretation overlooked the possibility that some visitors came only to compare prices.",
     "options": [
       "BCEDA",
       "BCEAD",
@@ -406,14 +406,14 @@
       "BECAD"
     ],
     "answer": "BCEAD",
-    "solution": "Correct order: BCEAD. Paragraph: A retailer began measuring the number of visitors who left without making a purchase. This proportion was initially treated as an indicator of lost sales. Such an interpretation overlooked the possibility that some visitors came only to compare prices. For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction. The original metric therefore needed to be interpreted alongside later purchasing behaviour.\n\nDecisive links (B → C; C → E; E → A; A → D): This proportion retrieves the visitor measure; such an interpretation refers to lost sales rather than the measure itself; prospective buyers retrieves comparison shoppers; the final qualification follows the alternative interpretation.\n\nOption traps: BCEDA reverses A → D; CEADB reverses B → C; CBEAD reverses B → C; BECAD reverses C → E.",
+    "solution": "Correct order: BCEAD. Paragraph: A retailer began measuring the proportion of its visitors who left without making a purchase. This proportion was initially treated as an indicator of lost sales. Such an interpretation overlooked the possibility that some visitors came only to compare prices. For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction. The original metric therefore needed to be interpreted alongside later purchasing behaviour.\n\nDecisive links: B → C: This proportion refers to the stated share of visitors, not an absolute count. C → E: Such an interpretation refers to the initial lost-sales interpretation. E → A: These prospective buyers refers to the visitors comparing prices. A → D: The original metric is qualified by the evidence about later purchasing behaviour.\n\nOption traps: BCEDA reverses A → D. The original metric is qualified by the evidence about later purchasing behaviour. CEADB reverses B → C. This proportion refers to the stated share of visitors, not an absolute count. CBEAD reverses B → C. This proportion refers to the stated share of visitors, not an absolute count. BECAD reverses C → E. Such an interpretation refers to the initial lost-sales interpretation.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
     "format": "five-sentence-arrangement",
     "verification": {
       "ordered": [
-        "A retailer began measuring the number of visitors who left without making a purchase.",
+        "A retailer began measuring the proportion of its visitors who left without making a purchase.",
         "This proportion was initially treated as an indicator of lost sales.",
         "Such an interpretation overlooked the possibility that some visitors came only to compare prices.",
         "For these prospective buyers, a visit could be part of a longer decision process rather than a failed transaction.",
@@ -426,7 +426,7 @@
         4,
         2
       ],
-      "why": "This proportion retrieves the visitor measure; such an interpretation refers to lost sales rather than the measure itself; prospective buyers retrieves comparison shoppers; the final qualification follows the alternative interpretation."
+      "why": "B → C: This proportion refers to the stated share of visitors, not an absolute count. C → E: Such an interpretation refers to the initial lost-sales interpretation. E → A: These prospective buyers refers to the visitors comparing prices. A → D: The original metric is qualified by the evidence about later purchasing behaviour."
     }
   },
   {
@@ -1041,7 +1041,7 @@
     "type": "Speed, verification and error diagnosis",
     "concept": "VARC-PJ-5-3",
     "difficulty": "Hard",
-    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The revised analysis was a better test of whether the elective itself was associated with salary.\nB. Graduates from the first track appeared to earn more, on average, than those from the second.\nC. Rather than treat this difference as evidence of a superior elective, they compared graduates with similar experience.\nD. A business school compared the salaries of graduates from two elective tracks.\nE. The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience.",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The revised analysis was a better test of whether the elective itself was associated with salary.\nB. Graduates from the first track appeared to earn more, on average, than those from the second.\nC. Rather than attribute the initial salary gap to the elective despite that imbalance in experience, the researchers compared graduates with similar experience.\nD. A business school compared the salaries of graduates from two elective tracks.\nE. The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience.",
     "options": [
       "DEBCA",
       "BECAD",
@@ -1050,7 +1050,7 @@
       "DBEAC"
     ],
     "answer": "DBECA",
-    "solution": "Correct order: DBECA. Paragraph: A business school compared the salaries of graduates from two elective tracks. Graduates from the first track appeared to earn more, on average, than those from the second. The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience. Rather than treat this difference as evidence of a superior elective, they compared graduates with similar experience. The revised analysis was a better test of whether the elective itself was associated with salary.\n\nDecisive links (D → B; B → E; E → C; C → A): The salary comparison precedes the apparent result; prior experience qualifies that result; Rather than responds to the confounded salary gap; revised analysis retrieves the experience-matched comparison. Reject premature conclusions even when the initial pair is correct.\n\nOption traps: DEBCA reverses B → E; BECAD reverses D → B; BDECA reverses D → B; DBEAC reverses C → A.",
+    "solution": "Correct order: DBECA. Paragraph: A business school compared the salaries of graduates from two elective tracks. Graduates from the first track appeared to earn more, on average, than those from the second. The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience. Rather than attribute the initial salary gap to the elective despite that imbalance in experience, the researchers compared graduates with similar experience. The revised analysis was a better test of whether the elective itself was associated with salary.\n\nDecisive links: D → B: The two elective tracks are introduced before their salaries are compared. B → E: The comparison refers to the apparent salary difference. E → C: That imbalance refers to the newly identified difference in experience; the revised comparison addresses it. C → A: The revised analysis follows the matched-experience comparison.\n\nOption traps: DEBCA reverses B → E. The comparison refers to the apparent salary difference. BECAD reverses D → B. The two elective tracks are introduced before their salaries are compared. BDECA reverses D → B. The two elective tracks are introduced before their salaries are compared. DBEAC reverses C → A. The revised analysis follows the matched-experience comparison.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -1060,7 +1060,7 @@
         "A business school compared the salaries of graduates from two elective tracks.",
         "Graduates from the first track appeared to earn more, on average, than those from the second.",
         "The comparison became harder to interpret when the researchers discovered that the first group had more prior work experience.",
-        "Rather than treat this difference as evidence of a superior elective, they compared graduates with similar experience.",
+        "Rather than attribute the initial salary gap to the elective despite that imbalance in experience, the researchers compared graduates with similar experience.",
         "The revised analysis was a better test of whether the elective itself was associated with salary."
       ],
       "display": [
@@ -1070,7 +1070,7 @@
         0,
         2
       ],
-      "why": "The salary comparison precedes the apparent result; prior experience qualifies that result; Rather than responds to the confounded salary gap; revised analysis retrieves the experience-matched comparison. Reject premature conclusions even when the initial pair is correct."
+      "why": "D → B: The two elective tracks are introduced before their salaries are compared. B → E: The comparison refers to the apparent salary difference. E → C: That imbalance refers to the newly identified difference in experience; the revised comparison addresses it. C → A: The revised analysis follows the matched-experience comparison."
     }
   }
 ]

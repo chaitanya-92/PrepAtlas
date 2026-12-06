@@ -76,7 +76,7 @@
     "type": "Opening sentence identification",
     "concept": "VARC-PJ-1-1",
     "difficulty": "Hard",
-    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position.\nB. Why might a firm deliberately sell a product that competes with one of its existing offerings?\nC. One reason is that a rival might otherwise introduce the competing product first.\nD. By entering that market itself, the firm can retain customers who would have switched to the rival.\nE. Some sales of the existing offering may still be lost, but the resulting loss of market share need not be as severe.",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position.\nB. Why might a firm deliberately sell a product that competes with one of its existing offerings?\nC. One reason is that a rival might otherwise introduce the competing product first.\nD. By entering that market itself, the firm can retain customers who would have switched to the rival.\nE. Some sales of the existing offering may still be lost, but the firm can retain those customers within its own product range rather than lose them to the rival.",
     "options": [
       "BDCEA",
       "CBDEA",
@@ -85,7 +85,7 @@
       "BCEDA"
     ],
     "answer": "BCDEA",
-    "solution": "Correct order: BCDEA. Paragraph: Why might a firm deliberately sell a product that competes with one of its existing offerings? One reason is that a rival might otherwise introduce the competing product first. By entering that market itself, the firm can retain customers who would have switched to the rival. Some sales of the existing offering may still be lost, but the resulting loss of market share need not be as severe. The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position.\n\nDecisive links: B → C: One reason answers the opening question. C → D: That market and rival depend on the proposed competing product. D → E: The concession qualifies the claim about customer retention. E → A: Overall position resolves the opening puzzle using the trade-off.\n\nOption traps: BDCEA reverses C → D. That market and rival depend on the proposed competing product. CBDEA reverses B → C. One reason answers the opening question. ABCDE reverses E → A. Overall position resolves the opening puzzle using the trade-off. BCEDA reverses D → E. The concession qualifies the claim about customer retention.",
+    "solution": "Correct order: BCDEA. Paragraph: Why might a firm deliberately sell a product that competes with one of its existing offerings? One reason is that a rival might otherwise introduce the competing product first. By entering that market itself, the firm can retain customers who would have switched to the rival. Some sales of the existing offering may still be lost, but the firm can retain those customers within its own product range rather than lose them to the rival. The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position.\n\nDecisive links: B → C: One reason answers the opening question. C → D: That market refers to the competing product market. D → E: Those customers are the potential switchers introduced in the preceding sentence. E → A: The final synthesis explains the apparent conflict between products.\n\nOption traps: BDCEA reverses C → D. That market refers to the competing product market. CBDEA reverses B → C. One reason answers the opening question. ABCDE reverses E → A. The final synthesis explains the apparent conflict between products. BCEDA reverses D → E. Those customers are the potential switchers introduced in the preceding sentence.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -95,7 +95,7 @@
         "Why might a firm deliberately sell a product that competes with one of its existing offerings?",
         "One reason is that a rival might otherwise introduce the competing product first.",
         "By entering that market itself, the firm can retain customers who would have switched to the rival.",
-        "Some sales of the existing offering may still be lost, but the resulting loss of market share need not be as severe.",
+        "Some sales of the existing offering may still be lost, but the firm can retain those customers within its own product range rather than lose them to the rival.",
         "The apparent conflict between the firm's two products can thus be part of a strategy for defending its overall position."
       ],
       "display": [
@@ -105,7 +105,7 @@
         2,
         3
       ],
-      "why": "B → C: One reason answers the opening question. C → D: That market and rival depend on the proposed competing product. D → E: The concession qualifies the claim about customer retention. E → A: Overall position resolves the opening puzzle using the trade-off."
+      "why": "B → C: One reason answers the opening question. C → D: That market refers to the competing product market. D → E: Those customers are the potential switchers introduced in the preceding sentence. E → A: The final synthesis explains the apparent conflict between products."
     }
   },
   {
@@ -1162,7 +1162,7 @@
     "type": "Five-sentence arrangements and multi-link chains",
     "concept": "VARC-PJ-4-3",
     "difficulty": "Hard",
-    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The inspection records were needed to interpret changes in reporting volume as changes in physical conditions.\nB. The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier.\nC. The number of reports increased sharply after the system became available.\nD. A public service introduced an online system for reporting damaged footpaths.\nE. To distinguish those possibilities, officials compared reports with observations from routine inspections.",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. Only with that comparison could officials assess whether an increase in reports reflected deterioration rather than easier reporting.\nB. The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier.\nC. The number of reports increased sharply after the system became available.\nD. A public service introduced an online system for reporting damaged footpaths.\nE. To distinguish those possibilities, officials compared reports with observations from routine inspections.",
     "options": [
       "CDBEA",
       "DBCEA",
@@ -1171,7 +1171,7 @@
       "DCBEA"
     ],
     "answer": "DCBEA",
-    "solution": "Correct order: DCBEA. Paragraph: A public service introduced an online system for reporting damaged footpaths. The number of reports increased sharply after the system became available. The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier. To distinguish those possibilities, officials compared reports with observations from routine inspections. The inspection records were needed to interpret changes in reporting volume as changes in physical conditions.\n\nDecisive links: D → C: System precedes reporting change. C → B: Rise retrieves increased reports. B → E: Those possibilities refers to deterioration versus ease. E → A: Inspection records retrieve independent comparator.\n\nOption traps: CDBEA reverses D → C. System precedes reporting change. DBCEA reverses C → B. Rise retrieves increased reports. CBDEA reverses D → C. System precedes reporting change. DCEBA reverses B → E. Those possibilities refers to deterioration versus ease.",
+    "solution": "Correct order: DCBEA. Paragraph: A public service introduced an online system for reporting damaged footpaths. The number of reports increased sharply after the system became available. The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier. To distinguish those possibilities, officials compared reports with observations from routine inspections. Only with that comparison could officials assess whether an increase in reports reflected deterioration rather than easier reporting.\n\nDecisive links: D → C: The system must be introduced before its report volume is described. C → B: The rise refers to the increase in reports. B → E: Those possibilities are deterioration and easier reporting. E → A: That comparison refers to routine inspections compared with reports, not an assumption that the physical condition changed.\n\nOption traps: CDBEA reverses D → C. The system must be introduced before its report volume is described. DBCEA reverses C → B. The rise refers to the increase in reports. CBDEA reverses D → C. The system must be introduced before its report volume is described. DCEBA reverses B → E. Those possibilities are deterioration and easier reporting.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -1182,7 +1182,7 @@
         "The number of reports increased sharply after the system became available.",
         "The rise did not establish whether footpaths were deteriorating faster or reporting had simply become easier.",
         "To distinguish those possibilities, officials compared reports with observations from routine inspections.",
-        "The inspection records were needed to interpret changes in reporting volume as changes in physical conditions."
+        "Only with that comparison could officials assess whether an increase in reports reflected deterioration rather than easier reporting."
       ],
       "display": [
         4,
@@ -1191,7 +1191,7 @@
         0,
         3
       ],
-      "why": "D → C: System precedes reporting change. C → B: Rise retrieves increased reports. B → E: Those possibilities refers to deterioration versus ease. E → A: Inspection records retrieve independent comparator."
+      "why": "D → C: The system must be introduced before its report volume is described. C → B: The rise refers to the increase in reports. B → E: Those possibilities are deterioration and easier reporting. E → A: That comparison refers to routine inspections compared with reports, not an assumption that the physical condition changed."
     }
   },
   {
@@ -1310,7 +1310,7 @@
     "type": "Independent ordering without options",
     "concept": "VARC-PJ-5-2",
     "difficulty": "Hard",
-    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. That social influence could explain the belief without providing evidence that the claim is true.\nB. A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it.\nC. Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed.\nD. A person might adopt a belief because it is widely accepted among friends.\nE. The distinction prevents a description of the origin of a belief from being mistaken for an argument in its favour.",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. That social influence could explain the belief without providing evidence that the claim is true.\nB. A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it.\nC. Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed.\nD. A person might adopt a belief because it is widely accepted among friends.\nE. Keeping that independent assessment separate from an account of the belief's origin prevents a description of its origin from being mistaken for an argument in its favour.",
     "options": [
       "BDACE",
       "DBACE",
@@ -1319,7 +1319,7 @@
       "BCDAE"
     ],
     "answer": "BDACE",
-    "solution": "Correct order: BDACE. Paragraph: A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it. A person might adopt a belief because it is widely accepted among friends. That social influence could explain the belief without providing evidence that the claim is true. Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed. The distinction prevents a description of the origin of a belief from being mistaken for an argument in its favour.\n\nDecisive links: B → D: Distinction sets up example. D → A: That social influence retrieves friends' acceptance. A → C: Evidence requirement contrasts explanation with justification. C → E: Final synthesis follows contrast.\n\nOption traps: DBACE reverses B → D. Distinction sets up example. BDCAE reverses A → C. Evidence requirement contrasts explanation with justification. BDAEC reverses C → E. Final synthesis follows contrast. BCDAE reverses A → C. Evidence requirement contrasts explanation with justification.",
+    "solution": "Correct order: BDACE. Paragraph: A philosopher distinguished between an explanation of why someone believes a claim and a justification for believing it. A person might adopt a belief because it is widely accepted among friends. That social influence could explain the belief without providing evidence that the claim is true. Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed. Keeping that independent assessment separate from an account of the belief's origin prevents a description of its origin from being mistaken for an argument in its favour.\n\nDecisive links: B → D: The example illustrates the distinction between explanation and justification. D → A: That social influence refers to the friends' acceptance. A → C: The absence of evidence motivates the independent truth assessment. C → E: That independent assessment requires the preceding sentence's proposed method.\n\nOption traps: DBACE reverses B → D. The example illustrates the distinction between explanation and justification. BDCAE reverses A → C. The absence of evidence motivates the independent truth assessment. BDAEC reverses C → E. That independent assessment requires the preceding sentence's proposed method. BCDAE reverses A → C. The absence of evidence motivates the independent truth assessment.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -1330,7 +1330,7 @@
         "A person might adopt a belief because it is widely accepted among friends.",
         "That social influence could explain the belief without providing evidence that the claim is true.",
         "Assessing the truth of the claim would require considering evidence independently of the circumstances in which the belief was formed.",
-        "The distinction prevents a description of the origin of a belief from being mistaken for an argument in its favour."
+        "Keeping that independent assessment separate from an account of the belief's origin prevents a description of its origin from being mistaken for an argument in its favour."
       ],
       "display": [
         2,
@@ -1339,7 +1339,7 @@
         1,
         4
       ],
-      "why": "B → D: Distinction sets up example. D → A: That social influence retrieves friends' acceptance. A → C: Evidence requirement contrasts explanation with justification. C → E: Final synthesis follows contrast."
+      "why": "B → D: The example illustrates the distinction between explanation and justification. D → A: That social influence refers to the friends' acceptance. A → C: The absence of evidence motivates the independent truth assessment. C → E: That independent assessment requires the preceding sentence's proposed method."
     }
   },
   {

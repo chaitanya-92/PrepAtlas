@@ -4,7 +4,7 @@
     "type": "Central theme and topic boundary",
     "concept": "VARC-OS-1-1",
     "difficulty": "Hard",
-    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey.\n2. Pedestrian crossings equipped with illuminated signs consume different quantities of electricity according to their design.\n3. The records revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted.\n4. A municipal authority assessed the effectiveness of its pedestrian crossings by recording the time people waited before crossing.\n5. The authority therefore supplemented waiting-time measurements with observations of crossing duration.",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey.\n2. Pedestrian crossings equipped with illuminated signs consume different quantities of electricity according to their design.\n3. Those observations revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted.\n4. A municipal authority assessed its pedestrian crossings by recording waiting times and observing people with different mobility needs.\n5. The authority therefore supplemented its waiting-time statistics with systematic measurements of crossing duration.",
     "options": [
       "1",
       "2",
@@ -13,16 +13,16 @@
       "5"
     ],
     "answer": "2",
-    "solution": "Odd sentence: 2. The paragraph evaluates pedestrian access through waiting and crossing duration; electricity consumption is a different performance objective despite the shared infrastructure.\n\nCoherent order: 4 → 3 → 5 → 1.\nReconstructed paragraph: A municipal authority assessed the effectiveness of its pedestrian crossings by recording the time people waited before crossing. The records revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted. The authority therefore supplemented waiting-time measurements with observations of crossing duration. The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey.",
+    "solution": "Odd sentence: 2. The observations reveal a barrier that waiting time alone cannot measure, prompting systematic recording of crossing duration. The four sentences distinguish access to the signal from completion of the crossing. Electricity consumption is a separate engineering metric, not evidence about either access measure.\n\nCoherent order: 4 → 3 → 5 → 1.\nReconstructed paragraph: A municipal authority assessed its pedestrian crossings by recording waiting times and observing people with different mobility needs. Those observations revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted. The authority therefore supplemented its waiting-time statistics with systematic measurements of crossing duration. The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
     "format": "five-sentence-exclusion",
     "verification": {
       "main": [
-        "A municipal authority assessed the effectiveness of its pedestrian crossings by recording the time people waited before crossing.",
-        "The records revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted.",
-        "The authority therefore supplemented waiting-time measurements with observations of crossing duration.",
+        "A municipal authority assessed its pedestrian crossings by recording waiting times and observing people with different mobility needs.",
+        "Those observations revealed that people with limited mobility often needed more time to complete a crossing than the signal permitted.",
+        "The authority therefore supplemented its waiting-time statistics with systematic measurements of crossing duration.",
         "The two measures allowed it to distinguish ease of obtaining a signal from ease of completing the journey."
       ],
       "odd": "Pedestrian crossings equipped with illuminated signs consume different quantities of electricity according to their design.",
@@ -33,7 +33,7 @@
         0,
         2
       ],
-      "why": "The paragraph evaluates pedestrian access through waiting and crossing duration; electricity consumption is a different performance objective despite the shared infrastructure."
+      "why": "The observations reveal a barrier that waiting time alone cannot measure, prompting systematic recording of crossing duration. The four sentences distinguish access to the signal from completion of the crossing. Electricity consumption is a separate engineering metric, not evidence about either access measure."
     }
   },
   {
@@ -1114,7 +1114,7 @@
     "type": "Four-sentence reconstruction and option elimination",
     "concept": "VARC-OS-4-1",
     "difficulty": "Hard",
-    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Parking charges varied between car parks according to their location and opening hours.\n2. Drivers could consult it before deciding which car park to approach.\n3. The council therefore prioritised keeping the occupancy information current.\n4. The map reduced reported search time among users who found its information accurate.\n5. A council introduced a map showing available spaces in public car parks.",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The council allocated parking-fee revenue to different maintenance budgets according to the car park at which it was collected.\n2. Drivers could consult it before deciding which car park to approach.\n3. The council therefore prioritised keeping the occupancy information current.\n4. The map reduced reported search time among users who found its information accurate.\n5. A council introduced a map showing available spaces in public car parks.",
     "options": [
       "1",
       "2",
@@ -1123,7 +1123,7 @@
       "5"
     ],
     "answer": "1",
-    "solution": "Odd sentence: 1. The four connect information to search decisions and the need for accuracy; pricing may affect parking choice but is not evidence for the map's information-quality priority.\n\nCoherent order: 5 → 2 → 4 → 3.\nReconstructed paragraph: A council introduced a map showing available spaces in public car parks. Drivers could consult it before deciding which car park to approach. The map reduced reported search time among users who found its information accurate. The council therefore prioritised keeping the occupancy information current.",
+    "solution": "Odd sentence: 1. The four sentences connect occupancy information to drivers' choices, observed search time and the need to keep the map current. Allocation of parking-fee revenue concerns municipal accounting rather than the reliability or usefulness of occupancy information.\n\nCoherent order: 5 → 2 → 4 → 3.\nReconstructed paragraph: A council introduced a map showing available spaces in public car parks. Drivers could consult it before deciding which car park to approach. The map reduced reported search time among users who found its information accurate. The council therefore prioritised keeping the occupancy information current.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -1135,7 +1135,7 @@
         "The map reduced reported search time among users who found its information accurate.",
         "The council therefore prioritised keeping the occupancy information current."
       ],
-      "odd": "Parking charges varied between car parks according to their location and opening hours.",
+      "odd": "The council allocated parking-fee revenue to different maintenance budgets according to the car park at which it was collected.",
       "display": [
         4,
         1,
@@ -1143,7 +1143,7 @@
         2,
         0
       ],
-      "why": "The four connect information to search decisions and the need for accuracy; pricing may affect parking choice but is not evidence for the map's information-quality priority."
+      "why": "The four sentences connect occupancy information to drivers' choices, observed search time and the need to keep the map current. Allocation of parking-fee revenue concerns municipal accounting rather than the reliability or usefulness of occupancy information."
     }
   },
   {

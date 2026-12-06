@@ -263,7 +263,7 @@
     "type": "Opening, development and closure",
     "concept": "VARC-OS-1-3",
     "difficulty": "Hard",
-    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Researchers compared readings from the same locations before and after resurfacing.\n2. The readings showed a reduction under similar traffic conditions.\n3. The report therefore supported a noise-reduction claim but did not assess the surface's long-term durability.\n4. A report investigated whether a new road surface reduced noise near residential buildings.\n5. The durability of road surfaces is commonly examined by subjecting samples to repeated mechanical loads.",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Researchers compared readings from the same locations before and after resurfacing.\n2. The readings showed a reduction under similar traffic conditions.\n3. The report consequently recommended testing whether the measured noise reduction persisted under heavier traffic.\n4. A report investigated whether a new road surface reduced noise near residential buildings.\n5. The durability of road surfaces is commonly examined by subjecting samples to repeated mechanical loads.",
     "options": [
       "1",
       "2",
@@ -272,7 +272,7 @@
       "5"
     ],
     "answer": "5",
-    "solution": "Odd sentence: 5. The four give the question, comparison, result and explicit evidential limit; mechanical durability testing begins a new inquiry that the report expressly did not undertake.\n\nCoherent order: 4 → 1 → 2 → 3.\nReconstructed paragraph: A report investigated whether a new road surface reduced noise near residential buildings. Researchers compared readings from the same locations before and after resurfacing. The readings showed a reduction under similar traffic conditions. The report therefore supported a noise-reduction claim but did not assess the surface's long-term durability.",
+    "solution": "Odd sentence: 5. The four sentences move from a specific noise-reduction investigation to its controlled comparison, measured outcome and proposed follow-up on noise. Mechanical durability is a different performance criterion; it does not supply evidence about noise or the proposed follow-up.\n\nCoherent order: 4 → 1 → 2 → 3.\nReconstructed paragraph: A report investigated whether a new road surface reduced noise near residential buildings. Researchers compared readings from the same locations before and after resurfacing. The readings showed a reduction under similar traffic conditions. The report consequently recommended testing whether the measured noise reduction persisted under heavier traffic.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -282,7 +282,7 @@
         "A report investigated whether a new road surface reduced noise near residential buildings.",
         "Researchers compared readings from the same locations before and after resurfacing.",
         "The readings showed a reduction under similar traffic conditions.",
-        "The report therefore supported a noise-reduction claim but did not assess the surface's long-term durability."
+        "The report consequently recommended testing whether the measured noise reduction persisted under heavier traffic."
       ],
       "odd": "The durability of road surfaces is commonly examined by subjecting samples to repeated mechanical loads.",
       "display": [
@@ -292,7 +292,7 @@
         0,
         4
       ],
-      "why": "The four give the question, comparison, result and explicit evidential limit; mechanical durability testing begins a new inquiry that the report expressly did not undertake."
+      "why": "The four sentences move from a specific noise-reduction investigation to its controlled comparison, measured outcome and proposed follow-up on noise. Mechanical durability is a different performance criterion; it does not supply evidence about noise or the proposed follow-up."
     }
   },
   {
@@ -1040,7 +1040,7 @@
     "type": "Four-sentence reconstruction and option elimination",
     "concept": "VARC-OS-4-1",
     "difficulty": "Hard",
-    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The substitute was available from suppliers in several regions at comparable prices.\n2. However, the substitute expanded more than the existing material when heated.\n3. The manufacturer consequently restricted its use to assemblies capable of accommodating that movement.\n4. A manufacturer considered replacing a metal component with a lighter substitute.\n5. Initial tests established that the substitute met the required strength standard.",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Suppliers of the substitute used different catalogue numbering conventions for components of identical dimensions.\n2. However, the substitute expanded more than the existing material when heated.\n3. The manufacturer consequently restricted its use to assemblies capable of accommodating that movement.\n4. A manufacturer considered replacing a metal component with a lighter substitute.\n5. Initial tests established that the substitute met the required strength standard.",
     "options": [
       "1",
       "2",
@@ -1049,7 +1049,7 @@
       "5"
     ],
     "answer": "1",
-    "solution": "Odd sentence: 1. Strength, thermal limitation and restricted use form an engineering decision chain; supplier availability does not justify the specific restriction.\n\nCoherent order: 4 → 5 → 2 → 3.\nReconstructed paragraph: A manufacturer considered replacing a metal component with a lighter substitute. Initial tests established that the substitute met the required strength standard. However, the substitute expanded more than the existing material when heated. The manufacturer consequently restricted its use to assemblies capable of accommodating that movement.",
+    "solution": "Odd sentence: 1. The intended paragraph evaluates the substitute's strength and thermal expansion before restricting its use to assemblies that can accommodate movement. Catalogue numbering concerns supplier identification conventions, not the physical compatibility that determines the restriction.\n\nCoherent order: 4 → 5 → 2 → 3.\nReconstructed paragraph: A manufacturer considered replacing a metal component with a lighter substitute. Initial tests established that the substitute met the required strength standard. However, the substitute expanded more than the existing material when heated. The manufacturer consequently restricted its use to assemblies capable of accommodating that movement.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -1061,7 +1061,7 @@
         "However, the substitute expanded more than the existing material when heated.",
         "The manufacturer consequently restricted its use to assemblies capable of accommodating that movement."
       ],
-      "odd": "The substitute was available from suppliers in several regions at comparable prices.",
+      "odd": "Suppliers of the substitute used different catalogue numbering conventions for components of identical dimensions.",
       "display": [
         4,
         2,
@@ -1069,7 +1069,7 @@
         0,
         1
       ],
-      "why": "Strength, thermal limitation and restricted use form an engineering decision chain; supplier availability does not justify the specific restriction."
+      "why": "The intended paragraph evaluates the substitute's strength and thermal expansion before restricting its use to assemblies that can accommodate movement. Catalogue numbering concerns supplier identification conventions, not the physical compatibility that determines the restriction."
     }
   },
   {
