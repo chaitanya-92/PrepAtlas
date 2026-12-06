@@ -1,0 +1,557 @@
+[
+  {
+    "id": "VARC-SC-1",
+    "title": "Error spotting and sentence diagnostics",
+    "concepts": [
+      {
+        "id": "VARC-SC-1-1",
+        "title": "Segmented error spotting",
+        "clue": "Find the segment containing the actual error, not the symptom.",
+        "explanation": "An error-spotting question divides a sentence into parts. Read the complete sentence first; then locate the grammatical relationship that fails. A noun in one segment may control a verb in another, but the correct choice is the segment requiring change. Check agreement, tense, pronouns, articles, prepositions and clause boundaries. A grammatical sentence may legitimately sound unfamiliar.",
+        "method": "Find the finite verb and subject. Check their agreement; then inspect noun phrases, verb complements and connectors. Substitute a minimal repair and reread.",
+        "shortcut": "Use the skeleton test: remove intervening modifiers and inspect the remaining subject-verb-object structure.",
+        "trap": "Selecting the segment containing a distracting nearby noun rather than the incorrect verb; correcting style when grammar is already valid.",
+        "seconds": 35,
+        "example": "Identify the erroneous segment: [A] The list of items [B] are displayed [C] on the board [D] near the entrance.\nA. B\nB. A\nC. C\nD. D\nE. No error",
+        "answer": "B",
+        "solution": "The head list is singular. B must read is displayed; items belongs to the intervening prepositional phrase.",
+        "variant": {
+          "question": "Identify the erroneous segment: [A] She has [B] submitted the report [C] yesterday morning [D] before the meeting.\nA. B\nB. C\nC. A\nD. D\nE. No error",
+          "answer": "A",
+          "solution": "The finished past time yesterday morning calls for submitted without has in this context. The intended report and time remain unchanged."
+        },
+        "advanced": {
+          "question": "Identify the erroneous segment: [A] The manager [B] asked the staff [C] to complete [D] the work in time.\nA. A\nB. B\nC. C\nD. D\nE. No error",
+          "answer": "No error",
+          "solution": "Ask + object + to-infinitive is correct, agreement is valid, and in time can mean before it is too late."
+        },
+        "check": {
+          "question": "Identify the erroneous segment: [A] Each of the candidates [B] have received [C] a separate email [D] from the office.",
+          "answer": "B",
+          "feedback": "Each is distributive and singular in this construction; change have to has.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "No error"
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-1-2",
+        "title": "No-error decisions and false corrections",
+        "clue": "Check whether the original is genuinely wrong; unusual wording is not proof.",
+        "explanation": "No-error options test restraint. Standard English permits alternatives such as who as an object relative in ordinary contexts, singular they, and certain British/American variation in spelling or collective agreement. Distinguish hard grammatical constraints from stylistic preferences. If the sentence has a consistent intended meaning and no demonstrable rule violation, retain it.",
+        "method": "Read for meaning, verify the subject and verb, check complements and determiners, then challenge your proposed correction: does it fix a real error or merely change style?",
+        "shortcut": "Require a named rule and a minimal repair before rejecting a no-error option.",
+        "trap": "Treating ending a sentence with a preposition, split infinitives or singular they as universally incorrect.",
+        "seconds": 35,
+        "example": "Choose the best revision, preserving meaning: Someone left their umbrella here.\nA. Someone left they umbrella here.\nB. Someone left them umbrella here.\nC. Someone left theirs umbrella here.\nD. No change\nE. Someone leave their umbrella here.",
+        "answer": "No change",
+        "solution": "Singular their can refer to an unspecified person. The other options misuse pronoun case or verb agreement.",
+        "variant": {
+          "question": "Choose the best revision: This is the colleague I spoke to.\nA. No change\nB. This is the colleague I spoke at.\nC. This is the colleague whom I spoke.\nD. This is the colleague I speaked to.\nE. This is the colleague to who spoke I.",
+          "answer": "No change",
+          "solution": "A stranded preposition is standard English, and the object relative may be omitted. No correction is necessary."
+        },
+        "advanced": {
+          "question": "Choose the best revision: The researchers aim to carefully examine the data.\nA. The researchers aims to carefully examine the data.\nB. The researchers aim carefully to examined the data.\nC. No change\nD. The researchers aim to careful examine the data.\nE. The researchers aim carefully examine the data.",
+          "answer": "No change",
+          "solution": "A split infinitive is not inherently ungrammatical. Carefully modifies examine, and the plural subject agrees with aim."
+        },
+        "check": {
+          "question": "Choose the best revision: I have a few questions before we begin.",
+          "answer": "No change",
+          "feedback": "A few correctly modifies plural countable questions; the sentence is grammatically complete.",
+          "options": [
+            "I have a little questions before we begin.",
+            "I has a few questions before we begin.",
+            "I have much questions before we begin.",
+            "I have few question before we begin.",
+            "No change"
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-1-3",
+        "title": "Multiple-error identification",
+        "clue": "Audit every independent rule; one repair may leave another error.",
+        "explanation": "Some questions contain more than one grammatical fault. Identify all independent problems before evaluating full-sentence options. Repairing a subject-verb mismatch does not repair an invalid complement or noun countability. Prefer the option that corrects every error while retaining the intended message; avoid gratuitous substitutions.",
+        "method": "Mark the subject and finite verbs, inspect each complement, then check determiners, pronouns, connectors and modifiers. Compare candidates against your error list.",
+        "shortcut": "When options repair different subsets, create a mental checklist of required repairs and eliminate incomplete candidates.",
+        "trap": "Stopping after the first detected error or accepting an option that introduces a new error.",
+        "seconds": 35,
+        "example": "Correct all errors: Each employee have received an advice.\nA. Each employee have received a piece of advice.\nB. Each employee has received a piece of advice.\nC. Each employee has received an advice.\nD. Each employees has received advice.\nE. Each employee have receive advice.",
+        "answer": "Each employee has received a piece of advice.",
+        "solution": "Each employee takes has; advice is noncount, so a piece of advice expresses one recommendation.",
+        "variant": {
+          "question": "Correct all errors: She did not knew where was the office.\nA. She did not knew where the office was.\nB. She did not know where was the office.\nC. She did not knows where the office was.\nD. She did not know where the office was.\nE. She did not knew where is office.",
+          "answer": "She did not know where the office was.",
+          "solution": "Did takes base know, and the embedded question uses statement order: the office was."
+        },
+        "advanced": {
+          "question": "Correct all errors: The informations were sent to Ravi and I.\nA. The information was sent to Ravi and me.\nB. The information were sent to Ravi and me.\nC. The informations was sent to Ravi and me.\nD. The information was sent to Ravi and I.\nE. The informations were sent to Ravi and I.",
+          "answer": "The information was sent to Ravi and me.",
+          "solution": "Information is noncount and singular; to requires object case me. All three repairs are required."
+        },
+        "check": {
+          "question": "Correct all errors: He suggested to postpone the meeting because of the manager was absent.",
+          "answer": "He suggested postponing the meeting because the manager was absent.",
+          "feedback": "Suggest takes the -ing complement here; because introduces the finite clause, whereas because of takes a noun phrase.",
+          "options": [
+            "He suggested to postpone the meeting because the manager was absent.",
+            "He suggested postponing the meeting because of the manager was absent.",
+            "He suggested postponing the meeting because the manager was absent.",
+            "He suggested postpone the meeting because the manager was absent.",
+            "He suggest postponing the meeting because the manager absent."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-SC-2",
+    "title": "Phrase replacement and sentence improvement",
+    "concepts": [
+      {
+        "id": "VARC-SC-2-1",
+        "title": "Agreement and tense correction",
+        "clue": "Preserve time reference and identify the actual controller of agreement.",
+        "explanation": "Agreement errors are common when a singular head is separated from its verb by plural nouns. Tense correction requires examining chronology and explicit time markers, not making all verbs identical. Different tenses may be necessary to express earlier, ongoing and current events. In phrase-replacement questions, keep the unchanged words grammatically compatible.",
+        "method": "Underline the target phrase mentally, identify the subject and time reference, and reconstruct the sentence with each viable replacement.",
+        "shortcut": "Check finite auxiliary first: has/have, is/are, did/base verb. Then check the main verb form.",
+        "trap": "Choosing a correct-looking phrase that conflicts with the unchanged subject or time marker.",
+        "seconds": 35,
+        "example": "Replace [are] in: The cost of the new machines [are] high.\nA. Have\nB. Is\nC. Were being\nD. Be\nE. Are",
+        "answer": "Is",
+        "solution": "Cost is the singular subject; machines is inside an of-phrase. Use is high.",
+        "variant": {
+          "question": "Replace [has went] in: He [has went] home already.\nA. Has go\nB. Have gone\nC. Has going\nD. Has gone\nE. Has went",
+          "answer": "Has gone",
+          "solution": "The perfect construction requires has + gone, the past participle of go."
+        },
+        "advanced": {
+          "question": "Replace [has completed] in: She [has completed] the course last year.\nA. Completed\nB. Completes\nC. Has complete\nD. Will complete\nE. Has completed",
+          "answer": "Completed",
+          "solution": "Last year is a finished past period; simple past completed fits the stated time."
+        },
+        "check": {
+          "question": "Replace [have] in: The number of complaints [have] declined.",
+          "answer": "Has",
+          "feedback": "The number is a singular quantity, so has declined is the correct agreement.",
+          "options": [
+            "Are",
+            "Were",
+            "Has",
+            "Be",
+            "Have"
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-2-2",
+        "title": "Articles, nouns and quantifier repair",
+        "clue": "Match countability, number, definiteness and initial sound.",
+        "explanation": "Article errors frequently occur with singular count nouns and vowel/consonant sounds. Quantifier errors arise from count versus mass meanings: many applications, much information, fewer errors, less confusion. Some nouns are countable in one sense but noncount in another. Keep the original sense when repairing the phrase.",
+        "method": "Identify the head noun, test countability in context, then match the determiner and agreement.",
+        "shortcut": "An hour, a university, an MBA; a piece of advice, an item of equipment.",
+        "trap": "Choosing an based on letters rather than sound; pluralising noncount nouns without changing their sense.",
+        "seconds": 35,
+        "example": "Replace [an useful guide] in: She bought [an useful guide].\nA. An useful guide\nB. A useful guides\nC. Much useful guide\nD. An usefully guide\nE. A useful guide",
+        "answer": "A useful guide",
+        "solution": "Useful starts with the consonant /j/ sound, so a precedes the singular count noun.",
+        "variant": {
+          "question": "Replace [many advice] in: He received [many advice] about his career.\nA. Many advices\nB. Much advice\nC. An advice\nD. Much advices\nE. Many advice",
+          "answer": "Much advice",
+          "solution": "Advice is noncount in this sense; much advice expresses a large quantity without pluralising it."
+        },
+        "advanced": {
+          "question": "Replace [a hour] in: The interview lasted [a hour].\nA. A hour\nB. An hours\nC. The an hour\nD. An hour\nE. A hours",
+          "answer": "An hour",
+          "solution": "Hour starts with a vowel sound because its h is silent; singular hour takes an."
+        },
+        "check": {
+          "question": "Replace [less mistakes] in: The revised process produces [less mistakes] than before. Use conventional formal count-noun usage.",
+          "answer": "Fewer mistakes",
+          "feedback": "Mistakes is a plural count noun; fewer is the conventional formal comparative here.",
+          "options": [
+            "Fewer mistakes",
+            "Little mistakes",
+            "Few mistake",
+            "Much mistakes",
+            "Less mistakes"
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-2-3",
+        "title": "Verb complements and idiomatic prepositions",
+        "clue": "Identify the governing word and its required complement pattern.",
+        "explanation": "Phrase replacement often tests verb + -ing, to-infinitive, bare infinitive or a dependent preposition. Standard patterns include avoid doing, decide to do, make someone do, look forward to doing, insist on doing and prevent someone from doing. Some verbs accept alternative complements with different meanings. Correct the target without replacing the intended action.",
+        "method": "Locate the governing verb, adjective or noun; recall its construction and check whether the complement preserves the intended meaning.",
+        "shortcut": "To is a preposition in object to and look forward to, so a following verb takes -ing.",
+        "trap": "Adding an unnecessary preposition after discuss; choosing an infinitive after avoid or enjoy.",
+        "seconds": 35,
+        "example": "Replace [to attend] in: She avoided [to attend] the crowded event.\nA. Attend\nB. To attending\nC. Attending\nD. Attended\nE. To attend",
+        "answer": "Attending",
+        "solution": "Avoid normally selects an -ing complement; attending preserves the intended action.",
+        "variant": {
+          "question": "Replace [about the issue] in: We discussed [about the issue].\nA. On the issue\nB. To the issue\nC. Of the issue\nD. About the issue\nE. The issue",
+          "answer": "The issue",
+          "solution": "Discuss takes a direct object in this standard construction; remove the extra preposition."
+        },
+        "advanced": {
+          "question": "Replace [to meet] in: I look forward [to meet] you.\nA. For meet\nB. To meeting\nC. To met\nD. At meeting\nE. To meet",
+          "answer": "To meeting",
+          "solution": "Look forward to ends in a preposition; use the gerund meeting."
+        },
+        "check": {
+          "question": "Replace [from attend] in: The illness prevented him [from attend] the session.",
+          "answer": "From attending",
+          "feedback": "Prevent someone from doing something requires the -ing form after from.",
+          "options": [
+            "To attending",
+            "From attended",
+            "Of attend",
+            "From attending",
+            "From attend"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-SC-3",
+    "title": "Structural and logical correction",
+    "concepts": [
+      {
+        "id": "VARC-SC-3-1",
+        "title": "Modifier attachment and limiting words",
+        "clue": "Locate the actor of the modifying phrase and the scope of only.",
+        "explanation": "A sentence may use grammatically recognisable words but attach a modifier to the wrong subject. Introductory participial phrases usually describe the subject of the main clause. Limiting words such as only and almost should make the intended restriction clear. Fixing modifiers requires preserving who performed the action, not merely moving words to any grammatical position.",
+        "method": "Ask who is doing the action in the modifier. Put that person or thing in the correct subject position. For limiting adverbs, identify precisely what is being restricted.",
+        "shortcut": "Read introductory phrases together with the first main-clause subject.",
+        "trap": "Replacing a dangling modifier with another dangling construction or changing the actor.",
+        "seconds": 35,
+        "example": "Correct: After reviewing the application, several mistakes were found.\nA. After reviewing the application, several mistakes appeared.\nB. After reviewing the application, the mistakes found the examiner.\nC. After reviewing the application, the examiner found several mistakes.\nD. After reviewing the application, the document was lengthy.\nE. After reviewing the application, several mistakes were found.",
+        "answer": "After reviewing the application, the examiner found several mistakes.",
+        "solution": "The examiner is the implied reviewer; supplying that subject resolves the dangling modifier.",
+        "variant": {
+          "question": "Correct the sentence to mean that Mira alone signed the form.\nA. Mira signed only the form.\nB. Mira signed the form only yesterday.\nC. Mira only signed the form.\nD. Mira signed the form only once.\nE. Only Mira signed the form.",
+          "answer": "Only Mira signed the form.",
+          "solution": "Only directly modifies Mira, restricting the signer rather than the object, action, time or frequency."
+        },
+        "advanced": {
+          "question": "Correct: Driving to the airport, the storm delayed us.\nA. Driving to the airport, the storm became severe.\nB. While we were driving to the airport, the storm delayed us.\nC. Driving to the airport, the road flooded.\nD. Driving to the airport, the delay was long.\nE. Driving to the airport, the storm delayed us.",
+          "answer": "While we were driving to the airport, the storm delayed us.",
+          "solution": "A finite while-clause supplies we as the driver, preventing the storm from being interpreted as the driver."
+        },
+        "check": {
+          "question": "Choose the revision meaning that exactly three files were deleted.",
+          "answer": "She deleted only three files.",
+          "feedback": "Only three files clearly restricts the quantity; the alternatives place the restriction elsewhere.",
+          "options": [
+            "Only she deleted three files.",
+            "She only deleted three files.",
+            "She deleted three files only yesterday.",
+            "She deleted only three files.",
+            "She deleted three files only from Pune."
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-3-2",
+        "title": "Parallelism and correlative repair",
+        "clue": "Align coordinated forms and the scope of paired conjunctions.",
+        "explanation": "Parallelism errors occur when a coordinated list mixes incompatible grammatical structures or when correlative conjunctions introduce different kinds of units. In a list after enjoys, use reading, writing and speaking; after intends to, use read, write and speak. Both/and and not only/but also should link comparable constituents. Shared words may be omitted if the resulting structure is grammatical.",
+        "method": "Identify the shared introductory phrase, read it before each coordinated element, then align forms and preserve the intended relationship.",
+        "shortcut": "Check the word immediately after both, either, neither or not only against its paired element.",
+        "trap": "Confusing superficial repetition with necessary grammatical parallelism.",
+        "seconds": 35,
+        "example": "Improve: The course teaches students to read, write and speaking.\nA. The course teaches students to read, write and speak.\nB. The course teaches students to read, writing and speak.\nC. The course teaches students reading, write and speaking.\nD. The course teaches students to read, wrote and speaking.\nE. The course teaches students to read, write and speaking.",
+        "answer": "The course teaches students to read, write and speak.",
+        "solution": "Read, write and speak are parallel base verbs sharing the infinitive marker to.",
+        "variant": {
+          "question": "Improve: Her duties include planning events, budgets and to supervise staff. Preserve planning events, preparing budgets and supervising staff.\nA. Her duties include planning events, prepare budgets and supervising staff.\nB. Her duties include plan events, preparing budgets and to supervise staff.\nC. Her duties include planning events, preparing budgets and supervising staff.\nD. Her duties include planning events, preparing budgets and to supervise staff.\nE. Her duties include planning events, prepare budgets and supervise staff.",
+          "answer": "Her duties include planning events, preparing budgets and supervising staff.",
+          "solution": "All three activities use parallel -ing phrases after include, and the stated responsibilities are preserved."
+        },
+        "advanced": {
+          "question": "Improve: He not only designed the system but also its implementation was managed by him.\nA. He not only designed the system but also managing its implementation.\nB. He designed not only the system but also managed its implementation.\nC. He not only designed the system but its implementation also managed.\nD. He neither designed the system but also managed its implementation.\nE. He not only designed the system but also managed its implementation.",
+          "answer": "He not only designed the system but also managed its implementation.",
+          "solution": "The correlative pair links two active verb phrases with the same subject: designed and managed."
+        },
+        "check": {
+          "question": "Improve: She is known for being reliable, punctual and honesty.",
+          "answer": "She is known for being reliable, punctual and honest.",
+          "feedback": "Reliable, punctual and honest are parallel adjectives functioning after being.",
+          "options": [
+            "She is known for being reliable, punctual and honestly.",
+            "She is known for being reliable, punctual and honest.",
+            "She is known for being reliability, punctual and honest.",
+            "She is known for being reliable, punctuality and honesty.",
+            "She is known for being reliable, punctual and honesty."
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-3-3",
+        "title": "Logical comparisons and reference",
+        "clue": "Compare like with like; ensure pronouns identify the intended referent.",
+        "explanation": "A comparison may be syntactically plausible but logically inconsistent: a company's revenue cannot be compared directly with another company when the intended comparison is revenue. Use that of, those of or a possessive form to restore the corresponding entity. Pronoun references should be explicit when two possible antecedents make a claim ambiguous. Do not infer which antecedent is intended without evidence.",
+        "method": "Identify the two entities being compared and the referent of each pronoun. Replace ambiguous reference with the stated intended noun.",
+        "shortcut": "That of for a singular noun; those of for plural nouns. Other excludes the item itself from a comparison group.",
+        "trap": "Adding a comparative twice, comparing an entity with itself or guessing a pronoun's referent.",
+        "seconds": 35,
+        "example": "Correct the comparison: The revenue of Company A is greater than Company B.\nA. The revenue of Company A is greater than Company B.\nB. Company A's revenue is more greater than Company B.\nC. The revenue of Company A is greatest than Company B.\nD. The revenue of Company A is greater than that of Company B.\nE. The revenue of Company A is greater than those of Company B.",
+        "answer": "The revenue of Company A is greater than that of Company B.",
+        "solution": "That of represents singular revenue, so the comparison is revenue against revenue.",
+        "variant": {
+          "question": "Correct: The results of this trial are better than the previous trial.\nA. The results of this trial are better than those of the previous trial.\nB. The results of this trial are better than that of the previous trial.\nC. The results of this trial are more better than the previous trial.\nD. The results of this trial are best than the previous trial.\nE. The results of this trial are better than the previous trial.",
+          "answer": "The results of this trial are better than those of the previous trial.",
+          "solution": "Those of replaces plural results; the sentence compares two sets of results."
+        },
+        "advanced": {
+          "question": "Remove ambiguity: Ravi told Amit that he had won. The intended winner is Amit.\nA. Ravi told Amit that Ravi had won.\nB. Ravi told Amit that they both had won.\nC. Ravi told Amit that Amit had won.\nD. Ravi told Amit that he had won.\nE. Ravi told Amit that neither had won.",
+          "answer": "Ravi told Amit that Amit had won.",
+          "solution": "Naming Amit resolves the ambiguous pronoun without changing the stipulated winner."
+        },
+        "check": {
+          "question": "Correct: This city is larger than any city in the region, including itself in the comparison group.",
+          "answer": "This city is larger than any other city in the region.",
+          "feedback": "Other excludes the subject city from the set of cities it is compared against.",
+          "options": [
+            "This city is larger than any city in the region.",
+            "This city is more larger than every city in the region.",
+            "This city is larger than itself.",
+            "This city is largest than any city in the region.",
+            "This city is larger than any other city in the region."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-SC-4",
+    "title": "Meaning, clarity and advanced correction",
+    "concepts": [
+      {
+        "id": "VARC-SC-4-1",
+        "title": "Redundancy and concise expression",
+        "clue": "Remove unnecessary duplication only when meaning stays intact.",
+        "explanation": "Sentence improvement sometimes tests needless repetition: return back, repeat again and advance planning can be redundant in particular contexts. Not every apparent repetition is wrong; repeat again may indicate an additional repetition, and intentional emphasis can be appropriate. The task is to choose a concise, precise version that preserves the proposition and any important qualifiers.",
+        "method": "Identify repeated semantic content. Remove the weaker repetition, then compare the revised meaning against the original.",
+        "shortcut": "Keep qualifiers such as almost, only, may and not; these often change meaning rather than merely add words.",
+        "trap": "Removing deliberate emphasis or essential detail; treating verbosity alone as a grammar error.",
+        "seconds": 35,
+        "example": "Choose the most concise equivalent: The reason for the delay is because the server failed.\nA. The delay occurred before the server failed.\nB. The server failed because of the delay.\nC. The delay occurred although the server worked.\nD. The delay occurred because the server failed.\nE. The delay occurred for no reason.",
+        "answer": "The delay occurred because the server failed.",
+        "solution": "The revision expresses the cause once and preserves the original causal direction.",
+        "variant": {
+          "question": "Choose the most concise equivalent: Please return back to the office immediately.\nA. Please return to the office immediately.\nB. Please leave the office immediately.\nC. Please return to the office tomorrow.\nD. Please return back again to the office immediately.\nE. Please remain outside the office.",
+          "answer": "Please return to the office immediately.",
+          "solution": "Return already expresses going back; retain the destination and the requirement of immediate action."
+        },
+        "advanced": {
+          "question": "Choose the most concise equivalent: The two solutions are exactly identical in every respect.\nA. The solutions are almost identical.\nB. The solutions differ slightly.\nC. The two solutions are identical.\nD. The solutions may be identical.\nE. The two solutions are identically different.",
+          "answer": "The two solutions are identical.",
+          "solution": "Identical already indicates sameness in the intended comparison; almost or may weakens the assertion."
+        },
+        "check": {
+          "question": "Choose the most concise equivalent: At this point in time, we cannot approve the request.",
+          "answer": "We cannot approve the request now.",
+          "feedback": "Now replaces the longer temporal phrase without turning a current inability into a permanent refusal.",
+          "options": [
+            "We will never approve the request.",
+            "We approved the request earlier.",
+            "We can approve the request now.",
+            "We cannot review any requests.",
+            "We cannot approve the request now."
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-4-2",
+        "title": "Meaning preservation and ambiguity",
+        "clue": "A grammatically valid alternative can still be wrong if it changes the original claim.",
+        "explanation": "Sentence improvement is not free rewriting. Preserve negation, modality, time, quantity, agent, object, cause and contrast. Ambiguity should be resolved only when the question provides the intended meaning. A longer option can be correct when it preserves an important distinction. Distinguish necessary grammatical repair from rewriting the author's position.",
+        "method": "Create a brief meaning skeleton; compare each candidate for what changes. Eliminate versions that strengthen, weaken, reverse or add claims.",
+        "shortcut": "Check modal verbs, quantifiers and negatives first; they are frequent sources of semantic drift.",
+        "trap": "Choosing a fluent sentence that changes may to must, some to all or cause to effect.",
+        "seconds": 35,
+        "example": "Correct grammar without changing uncertainty: The new system may reduces waiting time.\nA. The new system will reduce waiting time.\nB. The new system may reduce waiting time.\nC. The new system must reduce waiting time.\nD. The new system reduced waiting time.\nE. The new system may increase waiting time.",
+        "answer": "The new system may reduce waiting time.",
+        "solution": "May takes base reduce; uncertainty and the direction of the effect must remain unchanged.",
+        "variant": {
+          "question": "Correct without changing quantity: Only two of the applicants has qualified.\nA. All applicants have qualified.\nB. At least two applicants have qualified.\nC. Only one applicant has qualified.\nD. Only two of the applicants have qualified.\nE. Two applicants may qualify.",
+          "answer": "Only two of the applicants have qualified.",
+          "solution": "Two is plural and takes have; only preserves the exact restriction of the claim."
+        },
+        "advanced": {
+          "question": "Correct without changing chronology: She had finish the task before the manager arrived.\nA. She had finished the task before the manager arrived.\nB. She finished the task after the manager arrived.\nC. She will finish the task before the manager arrives.\nD. She had started the task before the manager arrived.\nE. The manager finished the task before she arrived.",
+          "answer": "She had finished the task before the manager arrived.",
+          "solution": "Had requires the participle finished; the earlier completion and later arrival are retained."
+        },
+        "check": {
+          "question": "Correct without changing prohibition: Employees must not enters this room.",
+          "answer": "Employees must not enter this room.",
+          "feedback": "Must not expresses prohibition and takes base enter; need not expresses lack of obligation, not prohibition.",
+          "options": [
+            "Employees need not enter this room.",
+            "Employees may enter this room.",
+            "Employees must not enter this room.",
+            "Employees must enter this room.",
+            "Employees entered this room."
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-4-3",
+        "title": "Clause boundaries, connectors and punctuation",
+        "clue": "Repair fragments, run-ons and incompatible linking structures.",
+        "explanation": "A sentence with two independent clauses needs an appropriate boundary or coordinator. A dependent although/because clause requires a main clause. However is a conjunctive adverb, not a coordinating conjunction. In formal writing, a semicolon or period may separate clauses before however. Choose punctuation that preserves the intended logic and avoid treating optional style conventions as errors.",
+        "method": "Locate independent clauses and dependency markers. Identify the intended logical link, then select a valid boundary and connector.",
+        "shortcut": "Although X, Y; X, but Y. X; however, Y. Do not combine redundant links to connect the same clauses.",
+        "trap": "Comma splices, fragments and using despite directly before a finite clause.",
+        "seconds": 35,
+        "example": "Choose the standard correction: Although the task was difficult, but we completed it.\nA. Although the task was difficult but we completed it.\nB. Although the task was difficult.\nC. Despite the task was difficult, we completed it.\nD. Although the task difficult, but completed it.\nE. Although the task was difficult, we completed it.",
+        "answer": "Although the task was difficult, we completed it.",
+        "solution": "Although already marks the concession; the independent clause we completed it completes the sentence.",
+        "variant": {
+          "question": "Choose the standard correction: The bus was late, we missed the appointment.\nA. The bus was late we missed the appointment.\nB. The bus was late, so we missed the appointment.\nC. The bus was late, we missed the appointment.\nD. Because the bus was late.\nE. The bus was late; because we missed the appointment.",
+          "answer": "The bus was late, so we missed the appointment.",
+          "solution": "So connects two independent clauses and expresses the stated consequence; a comma alone is insufficient."
+        },
+        "advanced": {
+          "question": "Choose the correction retaining contrast: The budget was limited, however the team succeeded.\nA. The budget was limited however the team succeeded.\nB. The budget was limited, however the team succeeded.\nC. The budget was limited; however the team, succeeded.\nD. The budget was limited; however, the team succeeded.\nE. However the budget was limited; because the team succeeded.",
+          "answer": "The budget was limited; however, the team succeeded.",
+          "solution": "The semicolon separates independent clauses and the comma sets off the conjunctive adverb however."
+        },
+        "check": {
+          "question": "Choose the complete version of the fragment: Because the server stopped responding. Intended result: the team restarted it.",
+          "answer": "Because the server stopped responding, the team restarted it.",
+          "feedback": "The dependent reason clause needs a main clause; the comma marks their boundary.",
+          "options": [
+            "Because the server stopped responding, the team restarted it.",
+            "Because the server stopped responding.",
+            "Because the server stopped responding; the team restarted it.",
+            "Because of the server stopped responding, the team restarted it.",
+            "Because stopped responding the server, the team restarted it."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "VARC-SC-5",
+    "title": "Mixed exam formats and speed strategy",
+    "concepts": [
+      {
+        "id": "VARC-SC-5-1",
+        "title": "Option elimination using grammar anchors",
+        "clue": "Compare only the differences among options before rereading the whole sentence.",
+        "explanation": "When five options repeat most of a sentence, identify the points of variation: verb form, article, preposition, connector, pronoun or modifier. Test the highest-confidence grammatical constraint first, then check remaining options for meaning and natural usage. This reduces unnecessary rereading. Never eliminate solely because an option is long or unfamiliar.",
+        "method": "Scan the option differences; isolate a rule anchor; eliminate failures; reconstruct the full sentence and confirm meaning.",
+        "shortcut": "A modal immediately demands a compatible base form. A perfect auxiliary demands a participle. These anchors often remove several options.",
+        "trap": "Using grammar anchors without verifying the remaining sentence, or selecting the shortest answer automatically.",
+        "seconds": 35,
+        "example": "Choose the only standard replacement: The committee should [reviewed] the proposal.\nA. Reviews\nB. Reviewed\nC. Reviewing\nD. To review\nE. Review",
+        "answer": "Review",
+        "solution": "Should takes a bare infinitive; review is the only compatible form.",
+        "variant": {
+          "question": "Choose the only standard replacement: The reports have [been submit].\nA. Been submit\nB. Been submitted\nC. Be submitted\nD. Being submit\nE. Been submitting them",
+          "answer": "Been submitted",
+          "solution": "The present perfect passive uses have been + past participle submitted."
+        },
+        "advanced": {
+          "question": "Choose the only standard replacement: She is capable [to manage] the team.\nA. To managing\nB. At manage\nC. For manage\nD. Of managing\nE. To manage",
+          "answer": "Of managing",
+          "solution": "Capable of + gerund is the standard complement construction in this sentence."
+        },
+        "check": {
+          "question": "Choose the only standard replacement: The number of available seats [are decreasing].",
+          "answer": "Is decreasing",
+          "feedback": "The singular head number takes is, and the progressive requires decreasing.",
+          "options": [
+            "Is decreasing",
+            "Are decreasing",
+            "Have decreasing",
+            "Be decrease",
+            "Is decrease"
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-5-2",
+        "title": "Mixed-rule sentence improvement",
+        "clue": "Check syntax, usage and meaning across several interacting rules.",
+        "explanation": "Mixed-rule questions combine several categories, so single-rule pattern matching is insufficient. A sentence may include a complex subject, dependent clause, verb complement and logical comparison. Make a rapid structural pass first; then check local usage and semantics. Prefer minimal changes unless the options require a full rewrite.",
+        "method": "Find the clause skeleton, validate each finite verb, inspect complements and coordinated items, then check connectors, reference and meaning.",
+        "shortcut": "Use a two-pass audit: structure first, meaning and idiom second. Flag difficult choices and return if time permits.",
+        "trap": "Fixing one salient issue while missing another; rewriting correct material unnecessarily.",
+        "seconds": 35,
+        "example": "Choose the fully corrected version: The list of tasks are lengthy, but each task need to be completed.\nA. The list of tasks are lengthy, but each task needs to be completed.\nB. The list of tasks is lengthy, but each task need to be completed.\nC. The list of tasks is lengthy, but each task needs to be completed.\nD. The list of tasks is lengthy, but each tasks needs to be completed.\nE. The list of tasks are lengthy, but each tasks need completion.",
+        "answer": "The list of tasks is lengthy, but each task needs to be completed.",
+        "solution": "List is singular and each task is singular; both finite verbs must agree with their respective subjects.",
+        "variant": {
+          "question": "Choose the fully corrected version: Although she had prepared well, but she did not performed confidently.\nA. Although she had prepared well, but she did not perform confidently.\nB. Although she had prepared well, she did not performed confidently.\nC. Although she had prepare well, she did not perform confidently.\nD. Although she had prepared well, she does not performed confidently.\nE. Although she had prepared well, she did not perform confidently.",
+          "answer": "Although she had prepared well, she did not perform confidently.",
+          "solution": "Remove redundant but after although; did requires base perform, while had prepared is already correct."
+        },
+        "advanced": {
+          "question": "Choose the fully corrected version: Having analysed the data, the results was presented by the researcher.\nA. Having analysed the data, the results were presented by the researcher.\nB. Having analysed the data, the researcher presented the results.\nC. Having analysed the data, the researcher present the results.\nD. Having analysed the data, the results was presented by the researcher.\nE. Having analyse the data, the researcher presented the results.",
+          "answer": "Having analysed the data, the researcher presented the results.",
+          "solution": "The researcher is the implied analyst and must be the main subject; presented retains past time."
+        },
+        "check": {
+          "question": "Choose the fully corrected version: She is interested to learn and to improving her writing.",
+          "answer": "She is interested in learning and improving her writing.",
+          "feedback": "Interested in takes -ing; learning and improving are parallel complements sharing in.",
+          "options": [
+            "She is interested in learning and to improving her writing.",
+            "She is interested to learn and improving her writing.",
+            "She is interested in learn and improve her writing.",
+            "She is interested in learning and improving her writing.",
+            "She is interested in learning and to improve her writing."
+          ]
+        }
+      },
+      {
+        "id": "VARC-SC-5-3",
+        "title": "Diagnostic review and speed management",
+        "clue": "Classify errors by rule and verify a minimal correction before submission.",
+        "explanation": "Improvement depends on diagnosing mistakes, not only accumulating question counts. Record the rule missed (agreement, tense, countability, complement, modifier, clause boundary or meaning), the incorrect cue you followed, and a corrected example. Distinguish knowledge errors from reading errors and time pressure. Practice under a training target, but do not sacrifice accuracy to a rigid seconds limit.",
+        "method": "After each answer, name the rule in a few words. During review, explain why each eliminated option fails. Reattempt errors without looking at the answer and compare accuracy and time across sessions.",
+        "shortcut": "If unsure between two options, identify exactly what differs and test that difference against the unchanged sentence.",
+        "trap": "Memorising an answer position, counting rereading as mastery or ignoring correct guesses.",
+        "seconds": 35,
+        "example": "A learner chose are in 'The list of items are ready'. Which diagnostic label best describes the error?\nA. Subject-verb agreement\nB. Article choice\nC. Spelling\nD. Punctuation\nE. Word order in questions",
+        "answer": "Subject-verb agreement",
+        "solution": "The learner agreed with nearby items rather than the singular head list; the verb must be is.",
+        "variant": {
+          "question": "A learner chose 'did not went'. Which reusable rule should be recorded?\nA. Did requires a past participle.\nB. Did requires a plural noun.\nC. Did takes the base verb.\nD. Did always takes a gerund.\nE. Did requires the past tense of the next verb.",
+          "answer": "Did takes the base verb.",
+          "solution": "Did already marks past tense, so the lexical verb remains go in this construction."
+        },
+        "advanced": {
+          "question": "A learner selected 'may eliminate' instead of 'may reduce' when the original said reduce. What error occurred?\nA. Subject-verb agreement failed.\nB. The article was incorrect.\nC. The relative clause was restrictive.\nD. The spelling was incorrect.\nE. Meaning was strengthened without evidence.",
+          "answer": "Meaning was strengthened without evidence.",
+          "solution": "Eliminate means remove entirely, while reduce means lessen. Grammatical fluency did not preserve the original claim."
+        },
+        "check": {
+          "question": "You have two options differing only in has versus have after 'the number of complaints'. What should you check first?",
+          "answer": "The head noun of the subject",
+          "feedback": "The number is the singular head, so has is correct despite the plural noun complaints.",
+          "options": [
+            "Which option is longer",
+            "The head noun of the subject",
+            "The final punctuation alone",
+            "The first letter of complaints",
+            "Whether complaints is the last word"
+          ]
+        }
+      }
+    ]
+  }
+]

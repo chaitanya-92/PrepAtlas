@@ -64,3 +64,25 @@ test('Grammar: 25 core lessons and 50 distinct timed questions',()=>{
   for(const q of qs){assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer)&&q.solution.length>30&&q.expected>0)}
  }
 });
+
+test('Sentence Correction: 15 concepts with 90 separate five-option exercises',()=>{
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes('makePart("Sentence Correction","Sentence Correction",1,sentenceCorrection,"VARC")'));
+ assert.equal(read('curriculum.json')[1].chapters[3],'Sentence Correction');
+ const modules=read('varc/sentence-correction.json'),entries=modules.flatMap(m=>m.concepts),bank=read('varc/sentence-correction-practice.json');
+ assert.deepEqual(modules.map(m=>m.concepts.length),[3,3,3,3,3]);assert.equal(entries.length,15);assert.equal(bank.length,30);
+ assert.equal(new Set(bank.map(q=>q.id)).size,30);
+ const previous=['reading-comprehension','vocabulary','grammar'].flatMap(f=>read('varc/'+f+'.json').flatMap(m=>m.concepts));
+ assert.equal(new Set([...previous,...entries].map(c=>c.id)).size,70);
+ for(const c of entries){
+  for(const k of ['title','clue','explanation','method','shortcut','trap','example','answer','solution'])assert.ok(c[k],c.id+' '+k);
+  assert.ok(c.explanation.length>100&&c.seconds>0);
+  for(const x of [{question:c.example,answer:c.answer,solution:c.solution},c.variant,c.advanced]){
+   const opts=x.question.split('\n').slice(1).map(s=>s.slice(3));assert.equal(opts.length,5);assert.equal(new Set(opts).size,5);assert.ok(opts.includes(x.answer)&&x.solution.length>30);
+  }
+  assert.equal(c.check.options.length,5);assert.equal(new Set(c.check.options).size,5);assert.ok(c.check.options.includes(c.check.answer)&&c.check.feedback.length>30);
+  const qs=bank.filter(q=>q.concept===c.id);assert.equal(qs.length,2);assert.deepEqual(qs.map(q=>q.difficulty),['Medium','Hard']);
+  assert.equal(new Set([c.example.split('\n')[0],c.variant.question.split('\n')[0],c.advanced.question.split('\n')[0],c.check.question,...qs.map(q=>q.prompt)]).size,6);
+  for(const q of qs){assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer)&&q.solution.length>30&&q.expected>0)}
+ }
+});
