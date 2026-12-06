@@ -122,20 +122,20 @@
   "practiceInventoryAudit": {
     "sourceCommit": "0dc9367b54799644304d42dc646778f8f51bf199",
     "status": "practice-inventory-checked-full-regression-pending",
-    "ordinaryQuestions": 6720,
+    "ordinaryQuestions": 6848,
     "holdoutQuestions": 120,
     "chapterTargetTotal": 6960,
-    "targetGap": 240,
-    "observedConceptIdsBelowMinimum": 28,
-    "minimumPerObservedConceptGap": 200,
+    "targetGap": 112,
+    "observedConceptIdsBelowMinimum": 12,
+    "minimumPerObservedConceptGap": 72,
     "chapters": [
       {
         "chapter": "Arithmetic",
-        "actual": 1912,
+        "actual": 2040,
         "target": 2040,
         "observedConceptIds": 204,
-        "belowMinimum": 16,
-        "minimumGap": 128
+        "belowMinimum": 0,
+        "minimumGap": 0
       },
       {
         "chapter": "Number Systems",
@@ -191,15 +191,15 @@
       "lessonTimings": 10,
       "visualWarnings": 10
     },
-    "note": "Baseline inventory plus checked expansions through Trains. All 59 lesson parts inspected for required fields, positive numeric timing and within-chapter unique concept/module IDs. Full cross-reference audit, regression execution, mathematical/qualitative review, browser/offline tests and external calibration remain pending.",
+    "note": "Baseline inventory plus all 13 checked Arithmetic expansions. Arithmetic reaches 2,040 ordinary questions across 204 concepts. Number Systems remains 888/1,000, with 72 items required to bring 12 concepts to ten each and 40 additional items to reach the chapter count target. Full cross-reference audit, regression execution, qualitative review, browser/offline tests and external calibration remain pending.",
     "latestExpansion": {
-      "part": "Trains",
+      "part": "Boats and Streams",
       "concepts": 16,
       "previousQuestions": 32,
       "currentQuestions": 160,
       "newQuestions": 128,
       "referenceChecks": 128,
-      "commit": "468f92cf2fb2c6221bbd0eb2e28a26b97a5e65e4"
+      "commit": "c1389b19a86b58009e63c68268f596b2dd6ea9cc"
     },
     "lessonFieldScan": {
       "parts": 59,
