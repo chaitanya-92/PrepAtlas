@@ -479,3 +479,12 @@ test('Grammar final batch: 252 timed questions, all 25 concepts and cumulative a
  const lastSlots=[0,0,0,0,0],added={};for(const q of last){assert.equal(q.source,'original-practice');assert.ok(q.solution.length>=65);lastSlots[q.options.indexOf(q.answer)]++;added[q.concept]=(added[q.concept]||0)+1;}assert.ok(lastSlots.every(n=>n===3||n===4));assert.deepEqual(added,{'VARC-GR-1-1':3,'VARC-GR-1-2':3,'VARC-GR-1-3':3,'VARC-GR-1-4':3,'VARC-GR-3-1':3,'VARC-GR-3-2':3});
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'grammar',title:'Grammar',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);for(let i=1;i<=5;i++)assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('grammarAir1Batch'+i));
 });
+
+test('Sentence Correction AIR 1 batch 1: error spotting, no-error, multiple-error and phrase replacement',()=>{
+ const bank=read('varc/sentence-correction-air1-batch1.json'),prior=read('varc/sentence-correction-practice.json'),ids=new Set(read('varc/sentence-correction.json').flatMap(m=>m.concepts).map(c=>c.id)),slots=[0,0,0,0,0],counts={};
+ assert.equal(bank.length,48);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,78);assert.equal(new Set([...prior,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,78);
+ for(const q of [...prior,...bank]){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.prompt&&q.solution&&Number.isFinite(q.expected)&&q.expected>0);}
+ for(const q of bank){slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=65);assert.equal(q.source,'original-practice');counts[q.concept]=(counts[q.concept]||0)+1;if(q.format==='segmented-error'){assert.deepEqual(q.options.slice().sort(),['A','B','C','D','No error']);for(const label of ['A','B','C','D'])assert.ok(q.prompt.includes('['+label+']'));}}
+ assert.ok(slots.every(n=>n===9||n===10));assert.deepEqual(counts,{'VARC-SC-1-1':10,'VARC-SC-1-2':6,'VARC-SC-1-3':8,'VARC-SC-2-1':8,'VARC-SC-2-2':8,'VARC-SC-2-3':8});
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'sentence-correction',title:'Sentence Correction',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('sentenceCorrectionAir1Batch1'));
+});
