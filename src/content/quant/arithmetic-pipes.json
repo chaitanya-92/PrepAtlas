@@ -7,7 +7,7 @@
         "id": "QA01-37-1",
         "title": "Filling rate and tank capacity",
         "clue": "Filling rate and tank capacity",
-        "explanation": "A pipe filling capacity V in t hours has constant rate V/t. With a known rate r, time=V/r.",
+        "explanation": "An initially empty tank of capacity V>0 fills at constant positive rate r in V/r hours. For a partially filled tank use remaining capacity instead.",
         "method": "Use litres/hour or tank fractions/hour consistently.",
         "shortcut": "Set capacity to a common multiple when only times are given.",
         "trap": "Do not add filling times.",
@@ -35,7 +35,7 @@
         "id": "QA01-37-2",
         "title": "Outlet and remaining water",
         "clue": "Outlet and remaining water",
-        "explanation": "An outlet removes water at a negative rate. Remaining volume=initial volume−rate×time, until empty.",
+        "explanation": "With positive drain magnitude r, remaining volume=max(0, initial volume−r×time) for an isolated tank. Equivalently use the signed outlet rate −r and add its contribution.",
         "method": "Subtract drained volume from initial content.",
         "shortcut": "For a full tank drained in t hours, outlet rate is −1/t tanks/hour.",
         "trap": "Water volume cannot become negative.",
@@ -126,27 +126,27 @@
         "title": "Two inlets and an outlet",
         "clue": "Two inlets and an outlet",
         "explanation": "Net filling rate=1/a+1/b−1/c, assuming positive net rate and constant flows.",
-        "method": "Use a common capacity, add inlet units and subtract outlet units.",
+        "method": "Choose the LCM of positive integer solo times as tank capacity, compute inlet and outlet units per hour, then divide capacity by positive net rate.",
         "shortcut": "Check the sign before taking the reciprocal.",
         "trap": "A zero or negative net rate cannot fill an initially empty tank.",
         "seconds": 35,
         "example": "Two inlets alone fill in 6 and 12 hours, an outlet empties in 12 hours. Find filling time with all open.",
         "answer": "6",
-        "solution": "Net rate=144/864 tanks/hour; time=864/144=6 hours.",
+        "solution": "Net rate=1/6+1/12−1/12 tanks/hour. Time=1/(1/6+1/12−1/12)=6 hours.",
         "variant": {
           "question": "Two inlets alone fill in 8 and 24 hours, an outlet empties in 12 hours. Find filling time with all open.",
           "answer": "12",
-          "solution": "Net rate=192/2304 tanks/hour; time=2304/192=12 hours."
+          "solution": "Net rate=1/8+1/24−1/12 tanks/hour. Time=1/(1/8+1/24−1/12)=12 hours."
         },
         "advanced": {
           "question": "Two inlets alone fill in 12 and 12 hours, an outlet empties in 24 hours. Find filling time with all open.",
           "answer": "8",
-          "solution": "Net rate=432/3456 tanks/hour; time=3456/432=8 hours."
+          "solution": "Net rate=1/12+1/12−1/24 tanks/hour. Time=1/(1/12+1/12−1/24)=8 hours."
         },
         "check": {
           "question": "Two inlets alone fill in 15 and 30 hours, an outlet empties in 30 hours. Find filling time with all open.",
           "answer": "15",
-          "feedback": "Net rate=900/13500 tanks/hour; time=13500/900=15 hours."
+          "feedback": "Net rate=1/15+1/30−1/30 tanks/hour. Time=1/(1/15+1/30−1/30)=15 hours."
         }
       },
       {
@@ -246,7 +246,7 @@
         "explanation": "For staged flows, compute volume in each time segment. Once outlet opens, use net inlet minus outlet rate.",
         "method": "Subtract initial filled volume from capacity and divide remaining capacity by new net rate.",
         "shortcut": "Total time includes the initial phase.",
-        "trap": "Do not apply outlet flow to time before it opens.",
+        "trap": "Apply outlet flow only after it opens. If the tank fills in the first phase, stop; if remaining capacity is positive but net inflow is nonpositive, the tank cannot fill in the second phase.",
         "seconds": 40,
         "example": "A 600 L empty tank fills at 100 L/hour for 2 hours. Then an outlet of 50 L/hour opens while inlet stays on. Find additional filling hours.",
         "answer": "8",
@@ -299,7 +299,7 @@
         "id": "QA01-39-3",
         "title": "Partially filled tank",
         "clue": "Partially filled tank",
-        "explanation": "If fraction f is already filled, remaining capacity=(1−f)V. Filling time is remaining capacity/net inflow.",
+        "explanation": "For fill fraction 0≤f≤1, remaining capacity=(1−f)V. With positive net inflow r, additional time=(1−f)V/r; a full tank needs zero additional time.",
         "method": "Calculate remaining litres or fraction, then divide by net rate.",
         "shortcut": "With a solo fill time a, remaining time=(1−f)a.",
         "trap": "Use empty capacity rather than existing water.",
@@ -334,21 +334,21 @@
         "seconds": 40,
         "example": "A supplies 60 L/hour and B 40 L/hour, alternating one-hour shifts starting with A. Fill an empty 250 L tank. Find hours, including a fractional final shift. Round to 2 decimal places.",
         "answer": "4.83",
-        "solution": "Cycle=100 L per 2 hours. Track A then B until capacity is reached: 4.833333333333333 hours. Rounded: 4.83.",
+        "solution": "One cycle completes 100 units in 2 hours. 2 full cycle(s) take 4 hours; 50 units remain. Final shifts take 50/60 hours. Total=4+50/60 ≈ 4.83 hours.",
         "variant": {
           "question": "A supplies 80 L/hour and B 40 L/hour, alternating one-hour shifts starting with A. Fill an empty 320 L tank. Find hours, including a fractional final shift.",
           "answer": "5",
-          "solution": "Cycle=120 L per 2 hours. Track A then B until capacity is reached: 5 hours."
+          "solution": "One cycle completes 120 units in 2 hours. 2 full cycle(s) take 4 hours; 80 units remain. Final shifts take 80/80 hours. Total=4+80/80 = 5 hours."
         },
         "advanced": {
           "question": "A supplies 50 L/hour and B 100 L/hour, alternating one-hour shifts starting with A. Fill an empty 350 L tank. Find hours, including a fractional final shift.",
           "answer": "5",
-          "solution": "Cycle=150 L per 2 hours. Track A then B until capacity is reached: 5 hours."
+          "solution": "One cycle completes 150 units in 2 hours. 2 full cycle(s) take 4 hours; 50 units remain. Final shifts take 50/50 hours. Total=4+50/50 = 5 hours."
         },
         "check": {
           "question": "A supplies 120 L/hour and B 60 L/hour, alternating one-hour shifts starting with A. Fill an empty 450 L tank. Find hours, including a fractional final shift.",
           "answer": "4.75",
-          "feedback": "Cycle=180 L per 2 hours. Track A then B until capacity is reached: 4.75 hours."
+          "feedback": "One cycle completes 180 units in 2 hours. 2 full cycle(s) take 4 hours; 90 units remain. Final shifts take 90/120 hours. Total=4+90/120 = 4.75 hours."
         }
       }
     ]
@@ -364,7 +364,7 @@
         "explanation": "In each complete fill/drain cycle, net gain=filled volume−drained volume. Check if tank fills during the inlet shift before counting the outlet.",
         "method": "Simulate the cycle, stopping at capacity or zero as required.",
         "shortcut": "For fixed shifts and positive net gain, count full cycles before the final inlet phase.",
-        "trap": "Do not count a drain shift after the tank has already filled.",
+        "trap": "Stop during the first inlet shift that reaches capacity. Clamp water at zero while draining; if each inlet shift cannot reach capacity and net cycle gain is nonpositive, the tank never fills from empty.",
         "seconds": 45,
         "example": "An inlet supplies 100 L/hour for one hour, then an outlet drains 40 L/hour for one hour; repeat. Starting empty, find hours until a 220 L tank first becomes full.",
         "answer": "5",
