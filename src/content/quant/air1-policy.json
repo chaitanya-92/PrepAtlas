@@ -299,10 +299,10 @@
   "lessonVerification": {
     "status": "in-progress",
     "checkedOn": "2026-12-06",
-    "conceptsChecked": 300,
+    "conceptsChecked": 450,
     "plannedConcepts": 692,
-    "lessonExercisesRecalculated": 1200,
-    "conceptsRevised": 101,
+    "lessonExercisesRecalculated": 1800,
+    "conceptsRevised": 165,
     "checkedParts": [
       "Speed Maths",
       "Percentages",
@@ -325,16 +325,46 @@
       "Indices and Surds",
       "Fractions and Decimals",
       "Bases and Digit Problems",
-      "Advanced Mixed Number Systems"
+      "Advanced Mixed Number Systems",
+      "Algebra Fundamentals",
+      "Linear Equations",
+      "Simultaneous Equations",
+      "Quadratics",
+      "Polynomials",
+      "Inequalities",
+      "Logarithms",
+      "Sequences and Series",
+      "Functions",
+      "Maxima and Minima",
+      "Advanced Mixed Algebra"
     ],
-    "note": "Arithmetic and Number Systems lesson batch reviews complete: 300 concepts and 1,200 lesson exercise answers recalculated. Number Systems checks cover all nine lesson banks; selected formula conditions and worked steps revised. Remaining Quant lessons, complete MCQ written-solution audit, educator review and build validation pending.",
+    "note": "Arithmetic, Number Systems and Algebra reviewed in lesson batches: 450 concepts, 1800 distinct exercise answers separately recalculated. Arithmetic follow-up improvements overlap earlier edits, so conceptsRevised excludes the follow-up count. Lesson review includes selected formula and solution improvements; remaining lesson banks, complete MCQ written-solution audit, external educator review, full Node test suite and build validation pending.",
     "regressionFiles": [
       "tests/arithmetic-foundation-lessons-math.test.mjs",
       "tests/arithmetic-commercial-mixtures-ages-lessons-math.test.mjs",
       "tests/arithmetic-work-flow-motion-lessons-math.test.mjs",
-      "tests/number-systems-lessons-math.test.mjs"
+      "tests/number-systems-lessons-math.test.mjs",
+      "tests/algebra-foundation-linear-simultaneous-lessons-math.test.mjs",
+      "tests/algebra-quadratic-polynomials-inequalities-lessons-math.test.mjs",
+      "tests/algebra-advanced-lessons-math.test.mjs"
     ],
     "arithmeticStatus": "all-204-concepts-reviewed-816-exercises-recalculated",
-    "numberSystemsStatus": "all-96-concepts-reviewed-384-exercises-recalculated"
+    "numberSystemsStatus": "all-96-concepts-reviewed-384-exercises-recalculated",
+    "algebraStatus": "all-150-concepts-exercise-answers-recalculated",
+    "arithmeticFollowup": {
+      "additionalConceptsTouched": 28,
+      "workedSolutionsExpanded": 96,
+      "lessonExercisesRechecked": 816,
+      "uniqueRevisedConceptsAcrossArithmeticPassesNotDeduplicated": true,
+      "regressionCommits": [
+        "95cd311f0caeb94c8fce47e899e458ff58d2c7ab",
+        "6cf3472c54dbeaea9b0d82f28262af3f21fe40e0",
+        "f897cd7d84d6fa393772876f68a99fc303f7efff"
+      ]
+    },
+    "algebraReview": {
+      "conceptsRevised": 64,
+      "workedSolutionsExpanded": 44
+    }
   }
 }
