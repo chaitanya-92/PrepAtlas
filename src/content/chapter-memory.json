@@ -1,0 +1,872 @@
+[
+  {
+    "id": "memory-v1:series",
+    "subject": "Logical Reasoning",
+    "chapter": "Series",
+    "cue": "Differences, ratios, alternating subsequences",
+    "steps": [
+      "Compare adjacent terms",
+      "Try second differences or ratios",
+      "Check odd/even subsequences"
+    ],
+    "prompt": "5, 11, 21, 35, 53, ?",
+    "answer": "75: gaps 6, 10, 14, 18, 22.",
+    "trapPrompt": "Why not assume a rule from just two terms?",
+    "trapAnswer": "Many rules fit two terms; test every supplied transition."
+  },
+  {
+    "id": "memory-v1:alphabet-test",
+    "subject": "Logical Reasoning",
+    "chapter": "Alphabet Test",
+    "cue": "Rank from either end",
+    "steps": [
+      "Convert letters to positions",
+      "Reverse rank = 27 − rank",
+      "Apply the requested order"
+    ],
+    "prompt": "What is the reverse rank of H?",
+    "answer": "19, because H is 8th from the left.",
+    "trapPrompt": "If asked for the letter 3 places after Z in a cyclic alphabet, what is it?",
+    "trapAnswer": "C. Wrap around only if the question allows cyclic order."
+  },
+  {
+    "id": "memory-v1:number-test",
+    "subject": "Logical Reasoning",
+    "chapter": "Number Test",
+    "cue": "Digits versus whole-number value",
+    "steps": [
+      "Identify the requested property",
+      "Calculate only relevant digits or positions",
+      "Verify against the exact condition"
+    ],
+    "prompt": "What is the digit sum of 5078?",
+    "answer": "20.",
+    "trapPrompt": "Does divisibility by 3 require the last digit to be divisible by 3?",
+    "trapAnswer": "No. The sum of digits must be divisible by 3."
+  },
+  {
+    "id": "memory-v1:missing-character",
+    "subject": "Logical Reasoning",
+    "chapter": "Missing Character",
+    "cue": "Consistent row, column or shape relation",
+    "steps": [
+      "Compare complete groups",
+      "Infer a candidate rule",
+      "Apply it to the missing position"
+    ],
+    "prompt": "Rows (2,3,6), (4,5,20), (6,7,?)",
+    "answer": "42, using multiplication.",
+    "trapPrompt": "Why not choose a rule fitting only the incomplete row?",
+    "trapAnswer": "A valid intended rule should fit all complete groups first."
+  },
+  {
+    "id": "memory-v1:analogy",
+    "subject": "Logical Reasoning",
+    "chapter": "Analogy",
+    "cue": "Preserve the relationship and direction",
+    "steps": [
+      "Describe A → B",
+      "Apply the same relation to C",
+      "Reject related but mismatched choices"
+    ],
+    "prompt": "Bird : nest :: bee : ?",
+    "answer": "Hive (typical dwelling).",
+    "trapPrompt": "Is doctor : hospital equivalent to hospital : doctor?",
+    "trapAnswer": "No; reversing the pair reverses the relationship."
+  },
+  {
+    "id": "memory-v1:classification",
+    "subject": "Logical Reasoning",
+    "chapter": "Classification",
+    "cue": "Common defining property",
+    "steps": [
+      "Find a precise shared rule",
+      "Check all candidates",
+      "Select the unique exception"
+    ],
+    "prompt": "2, 3, 5, 9, 11 — odd one out?",
+    "answer": "9; it is composite, the others are prime.",
+    "trapPrompt": "Should the odd item be selected just because it looks unusual?",
+    "trapAnswer": "No; identify a property shared by all other items."
+  },
+  {
+    "id": "memory-v1:coding",
+    "subject": "Logical Reasoning",
+    "chapter": "Coding-Decoding",
+    "cue": "Separate symbol mappings and position rules",
+    "steps": [
+      "Align example and code",
+      "Infer shifts or substitutions",
+      "Check consistency across examples"
+    ],
+    "prompt": "With A→C and B→D, encode CAT using the same +2 shift.",
+    "answer": "ECV.",
+    "trapPrompt": "Does AB→BA uniquely establish a full alphabet substitution?",
+    "trapAnswer": "No. Reversal is one possibility; more examples may be needed."
+  },
+  {
+    "id": "memory-v1:blood",
+    "subject": "Logical Reasoning",
+    "chapter": "Blood Relations",
+    "cue": "Generation and gender",
+    "steps": [
+      "Draw people as nodes",
+      "Label each directed relation",
+      "Read from the requested person's perspective"
+    ],
+    "prompt": "A is B's mother; B is C's father. A is C's what?",
+    "answer": "Paternal grandmother.",
+    "trapPrompt": "Does 'my parent's child' necessarily mean my sibling?",
+    "trapAnswer": "No. It may refer to me."
+  },
+  {
+    "id": "memory-v1:direction",
+    "subject": "Logical Reasoning",
+    "chapter": "Direction Sense",
+    "cue": "Facing direction versus displacement",
+    "steps": [
+      "Set north up and east right",
+      "Track each turn and move",
+      "Compare final and initial coordinates"
+    ],
+    "prompt": "Move 3 east, then 4 north. Straight-line displacement?",
+    "answer": "5 units, north-east.",
+    "trapPrompt": "Does a right turn always mean east?",
+    "trapAnswer": "No. Right is relative to the current facing direction."
+  },
+  {
+    "id": "memory-v1:ranking",
+    "subject": "Logical Reasoning",
+    "chapter": "Ranking and Ordering",
+    "cue": "Two ranks count the same person twice",
+    "steps": [
+      "Write rank from both ends",
+      "Add and subtract one",
+      "Distinguish people between from inclusive counts"
+    ],
+    "prompt": "12th from left, 9th from right: total?",
+    "answer": "20.",
+    "trapPrompt": "How many people stand between ranks 7 and 12?",
+    "trapAnswer": "4, because 12 − 7 − 1 = 4."
+  },
+  {
+    "id": "memory-v1:seating",
+    "subject": "Logical Reasoning",
+    "chapter": "Seating Arrangements",
+    "cue": "Anchor orientation before assigning places",
+    "steps": [
+      "Fix a reference seat",
+      "Apply inward/outward facing",
+      "Check every adjacency and distance clue"
+    ],
+    "prompt": "For people in one row facing north, where is B if B is immediately right of A?",
+    "answer": "East (page-right when north is up).",
+    "trapPrompt": "Do left and right stay the same for an outward-facing circular arrangement?",
+    "trapAnswer": "No. Relative left/right reverses compared with inward-facing seats."
+  },
+  {
+    "id": "memory-v1:puzzles",
+    "subject": "Logical Reasoning",
+    "chapter": "Puzzles",
+    "cue": "Constraint table and elimination",
+    "steps": [
+      "List entities and attributes",
+      "Enter fixed constraints",
+      "Eliminate contradictions and keep alternatives"
+    ],
+    "prompt": "Three people A, B, C occupy distinct floors 1–3; A is on 2, B above A. C?",
+    "answer": "Floor 1.",
+    "trapPrompt": "Can an unassigned cell be treated as impossible?",
+    "trapAnswer": "No. Unknown is different from ruled out."
+  },
+  {
+    "id": "memory-v1:input-output",
+    "subject": "Logical Reasoning",
+    "chapter": "Machine Input-Output",
+    "cue": "One operation per step or alternating operations",
+    "steps": [
+      "Compare consecutive states",
+      "Identify the moved item and retained order",
+      "Reproduce the next step"
+    ],
+    "prompt": "Move the smallest remaining number to the first free position: 8,3,6,1 → ?",
+    "answer": "1,8,3,6.",
+    "trapPrompt": "Why not sort the whole list immediately?",
+    "trapAnswer": "The question may ask an intermediate state, not the final result."
+  },
+  {
+    "id": "memory-v1:syllogism",
+    "subject": "Logical Reasoning",
+    "chapter": "Syllogism",
+    "cue": "Test all valid models",
+    "steps": [
+      "Translate quantifiers into sets",
+      "Draw a permissible model",
+      "Find a counterexample to doubtful conclusions"
+    ],
+    "prompt": "All A are B; all B are C. Must all A be C?",
+    "answer": "Yes, by subset transitivity.",
+    "trapPrompt": "All A are B. Does some B being A necessarily follow without existence?",
+    "trapAnswer": "No under modern set logic; use the exam's stated existence convention."
+  },
+  {
+    "id": "memory-v1:inequalities",
+    "subject": "Logical Reasoning",
+    "chapter": "Inequalities",
+    "cue": "Chain only compatible comparisons",
+    "steps": [
+      "Join inequalities at shared terms",
+      "Track strict versus weak signs",
+      "Check whether the requested relation is forced"
+    ],
+    "prompt": "A > B ≥ C. What is A versus C?",
+    "answer": "A > C.",
+    "trapPrompt": "A > B and C > B: can A and C be ranked?",
+    "trapAnswer": "No. Both exceed B, but their relative order is unknown."
+  },
+  {
+    "id": "memory-v1:conclusion",
+    "subject": "Logical Reasoning",
+    "chapter": "Statement and Conclusion",
+    "cue": "Conclusion must follow from stated information",
+    "steps": [
+      "Separate facts from opinions",
+      "Test necessity",
+      "Reject outside assumptions"
+    ],
+    "prompt": "All registered users have IDs. R is registered. What follows?",
+    "answer": "R has an ID.",
+    "trapPrompt": "Does a plausible conclusion automatically follow?",
+    "trapAnswer": "No; it must be supported by the given premises."
+  },
+  {
+    "id": "memory-v1:assumption",
+    "subject": "Logical Reasoning",
+    "chapter": "Statement and Assumption",
+    "cue": "Necessary unstated link",
+    "steps": [
+      "Identify the claim or proposed action",
+      "Find its required assumption",
+      "Negate it to test dependence"
+    ],
+    "prompt": "A library extends hours to help late-working students. What is a necessary practical assumption?",
+    "answer": "At least some intended users can benefit from the extended hours.",
+    "trapPrompt": "Is a fact merely consistent with an argument necessarily an assumption?",
+    "trapAnswer": "No. The relevant assumption is needed for the reasoning or action."
+  },
+  {
+    "id": "memory-v1:arguments",
+    "subject": "Logical Reasoning",
+    "chapter": "Statement and Arguments",
+    "cue": "Relevance and logical support",
+    "steps": [
+      "Locate the issue",
+      "Check argument relevance",
+      "Assess evidence and practical consequence"
+    ],
+    "prompt": "Question: Should buses be more frequent? Argument: current buses are overcrowded. Relevant?",
+    "answer": "Yes, it directly concerns capacity and frequency.",
+    "trapPrompt": "Does an emotionally strong statement automatically count as a strong argument?",
+    "trapAnswer": "No. Strength depends on relevance and reasoning."
+  },
+  {
+    "id": "memory-v1:course-action",
+    "subject": "Logical Reasoning",
+    "chapter": "Course of Action",
+    "cue": "Feasible action addressing the stated problem",
+    "steps": [
+      "Identify the harm or cause",
+      "Choose proportionate action",
+      "Check feasibility and unintended effects"
+    ],
+    "prompt": "A road has repeated accidents due to broken signals. Relevant immediate action?",
+    "answer": "Repair signals and manage traffic safely.",
+    "trapPrompt": "Should a solution be chosen solely because it sounds decisive?",
+    "trapAnswer": "No. It must address the problem and be feasible."
+  },
+  {
+    "id": "memory-v1:cause-effect",
+    "subject": "Logical Reasoning",
+    "chapter": "Cause and Effect",
+    "cue": "Temporal order is insufficient for causation",
+    "steps": [
+      "Identify possible causal direction",
+      "Check mechanism and timing",
+      "Consider common causes"
+    ],
+    "prompt": "Rain increases umbrella sales and puddles. How are sales and puddles related?",
+    "answer": "They may share rain as a common cause.",
+    "trapPrompt": "Two events occur together. Is one necessarily the cause of the other?",
+    "trapAnswer": "No; correlation alone does not establish causation."
+  },
+  {
+    "id": "memory-v1:critical-reasoning",
+    "subject": "Logical Reasoning",
+    "chapter": "Critical Reasoning",
+    "cue": "Premises → assumption → conclusion",
+    "steps": [
+      "Identify the conclusion",
+      "Locate supporting evidence",
+      "Test what strengthens or weakens the link"
+    ],
+    "prompt": "Sales rose after an ad campaign. What would weaken 'ads caused the increase'?",
+    "answer": "A simultaneous large price cut could explain the rise.",
+    "trapPrompt": "Should evidence repeating a conclusion count as independent support?",
+    "trapAnswer": "No; it may be circular reasoning."
+  },
+  {
+    "id": "memory-v1:venn",
+    "subject": "Logical Reasoning",
+    "chapter": "Venn Diagrams",
+    "cue": "Overlap counted once",
+    "steps": [
+      "Separate only A, only B, both, neither",
+      "Find the union",
+      "Check the total population"
+    ],
+    "prompt": "A=20, B=15, both=5. Union?",
+    "answer": "30 (20+15−5).",
+    "trapPrompt": "Total is 40 and union is 30. How many neither?",
+    "trapAnswer": "10, not the intersection."
+  },
+  {
+    "id": "memory-v1:sufficiency",
+    "subject": "Logical Reasoning",
+    "chapter": "Data Sufficiency",
+    "cue": "Uniqueness, not computation alone",
+    "steps": [
+      "Test statement I alone",
+      "Test statement II alone",
+      "Combine only if neither alone suffices"
+    ],
+    "prompt": "Find x. I: x+y=10. II: y=4. Are both together sufficient?",
+    "answer": "Yes; x=6, neither alone determines x.",
+    "trapPrompt": "If statement I alone is sufficient, must both be combined?",
+    "trapAnswer": "No. Judge each statement independently first."
+  },
+  {
+    "id": "memory-v1:clocks",
+    "subject": "Logical Reasoning",
+    "chapter": "Clocks and Calendars",
+    "cue": "Relative hand speed or modulo 7",
+    "steps": [
+      "Translate hours/minutes or elapsed days",
+      "Apply relative speed or weekday cycle",
+      "Choose the requested angle or day"
+    ],
+    "prompt": "At 3:30, smaller angle between hands?",
+    "answer": "75°: minute 180°, hour 105°.",
+    "trapPrompt": "Is 1900 a leap year in the Gregorian calendar?",
+    "trapAnswer": "No. Century years must be divisible by 400."
+  },
+  {
+    "id": "memory-v1:operations",
+    "subject": "Logical Reasoning",
+    "chapter": "Mathematical Operations",
+    "cue": "Decode before applying precedence",
+    "steps": [
+      "Substitute each defined operator",
+      "Apply stated order or standard precedence",
+      "Check parentheses"
+    ],
+    "prompt": "If @ means + and # means ×, evaluate 2 @ 3 # 4 under standard precedence.",
+    "answer": "14.",
+    "trapPrompt": "Should symbols be evaluated by their usual visual appearance?",
+    "trapAnswer": "No. Apply the definitions in the question."
+  },
+  {
+    "id": "memory-v1:logical-words",
+    "subject": "Logical Reasoning",
+    "chapter": "Logical Sequence of Words",
+    "cue": "Order by time, hierarchy or process",
+    "steps": [
+      "Identify the ordering dimension",
+      "Place the endpoints",
+      "Check intermediate relations"
+    ],
+    "prompt": "Order: fruit, seed, flower, plant.",
+    "answer": "Seed → plant → flower → fruit (typical flowering-plant life cycle).",
+    "trapPrompt": "Can two steps be swapped because both are related?",
+    "trapAnswer": "Only if the ordering rule permits it; preserve causal or temporal order."
+  },
+  {
+    "id": "memory-v1:selection",
+    "subject": "Logical Reasoning",
+    "chapter": "Selection and Distribution",
+    "cue": "Conditional constraints and capacities",
+    "steps": [
+      "List eligible entities",
+      "Apply mandatory and forbidden rules",
+      "Check capacity and all implications"
+    ],
+    "prompt": "Choose two of A,B,C; A implies B. Is {A,C} valid?",
+    "answer": "No; B must be included if A is selected.",
+    "trapPrompt": "Does A → B imply B → A?",
+    "trapAnswer": "No. An implication is not automatically reversible."
+  },
+  {
+    "id": "memory-v1:games",
+    "subject": "Logical Reasoning",
+    "chapter": "Games and Tournaments",
+    "cue": "Match count versus point totals",
+    "steps": [
+      "Identify competition format",
+      "Count unique pairings",
+      "Reconcile points and outcomes"
+    ],
+    "prompt": "Six teams each play every other team once. Number of matches?",
+    "answer": "15 = 6×5/2.",
+    "trapPrompt": "Are 30 team appearances equal to 30 matches?",
+    "trapAnswer": "No. Each match has two team appearances."
+  },
+  {
+    "id": "memory-v1:routes",
+    "subject": "Logical Reasoning",
+    "chapter": "Routes and Networks",
+    "cue": "Nodes, edges, direction and weights",
+    "steps": [
+      "Draw nodes and allowed edges",
+      "Compare possible path costs",
+      "Respect direction and revisiting rules"
+    ],
+    "prompt": "A–B=3, B–C=4, A–C=10. Shortest A to C?",
+    "answer": "7 via B.",
+    "trapPrompt": "Does the route with fewest edges always have smallest weight?",
+    "trapAnswer": "No. Edge weights may differ."
+  },
+  {
+    "id": "memory-v1:binary",
+    "subject": "Logical Reasoning",
+    "chapter": "Binary Logic",
+    "cue": "Truth values and consistency",
+    "steps": [
+      "Translate claims into truth conditions",
+      "Test possible assignments",
+      "Reject inconsistent cases"
+    ],
+    "prompt": "P true, Q false. P AND Q?",
+    "answer": "False.",
+    "trapPrompt": "Is NOT(P AND Q) equivalent to NOT P AND NOT Q?",
+    "trapAnswer": "No; it equals NOT P OR NOT Q."
+  },
+  {
+    "id": "memory-v1:rc",
+    "subject": "VARC",
+    "chapter": "Reading Comprehension",
+    "cue": "Central argument, evidence and scope",
+    "steps": [
+      "Locate the thesis",
+      "Map each paragraph's role",
+      "Check every option against the passage"
+    ],
+    "prompt": "A passage says a policy improved access but increased cost. What is its balanced summary?",
+    "answer": "It improved access at the expense of higher cost.",
+    "trapPrompt": "Does an option being true in real life make it correct?",
+    "trapAnswer": "No. The passage must support it within scope."
+  },
+  {
+    "id": "memory-v1:vocab",
+    "subject": "VARC",
+    "chapter": "Vocabulary",
+    "cue": "Meaning in context and word family",
+    "steps": [
+      "Identify the part of speech",
+      "Use surrounding clues",
+      "Check sense and collocation"
+    ],
+    "prompt": "In 'mitigate the risk', what does mitigate mean?",
+    "answer": "Reduce the severity or impact.",
+    "trapPrompt": "Does a synonym fit every sentence?",
+    "trapAnswer": "No. Context, register and collocation can differ."
+  },
+  {
+    "id": "memory-v1:grammar",
+    "subject": "VARC",
+    "chapter": "Grammar",
+    "cue": "Subject, verb and clause structure",
+    "steps": [
+      "Find the true subject",
+      "Check agreement and tense",
+      "Check modifiers and parallelism"
+    ],
+    "prompt": "Each of the students ___ ready: is/are?",
+    "answer": "Is; each is singular.",
+    "trapPrompt": "Does the nearest noun always control the verb?",
+    "trapAnswer": "No. Identify the grammatical subject."
+  },
+  {
+    "id": "memory-v1:sentence-correction",
+    "subject": "VARC",
+    "chapter": "Sentence Correction",
+    "cue": "Meaning plus grammatical form",
+    "steps": [
+      "Locate the grammatical core",
+      "Check agreement and modifiers",
+      "Compare corrected options for meaning"
+    ],
+    "prompt": "Correct: 'She enjoys to swim.'",
+    "answer": "She enjoys swimming.",
+    "trapPrompt": "Is a shorter sentence always a better correction?",
+    "trapAnswer": "No. It must be grammatical and preserve the intended meaning."
+  },
+  {
+    "id": "memory-v1:para-jumbles",
+    "subject": "VARC",
+    "chapter": "Para Jumbles",
+    "cue": "Reference chains and mandatory pairs",
+    "steps": [
+      "Identify a possible opener",
+      "Link pronouns and connectors",
+      "Check global paragraph flow"
+    ],
+    "prompt": "A: This reduced travel time. B: A new bridge opened. Correct order?",
+    "answer": "B → A.",
+    "trapPrompt": "Should 'however' automatically open a standalone paragraph?",
+    "trapAnswer": "Usually it refers to prior contrast; verify the available context."
+  },
+  {
+    "id": "memory-v1:para-completion",
+    "subject": "VARC",
+    "chapter": "Para Completion",
+    "cue": "Continue the existing argument",
+    "steps": [
+      "Identify the preceding claim",
+      "Check logical direction and tone",
+      "Reject new unsupported ideas"
+    ],
+    "prompt": "The results were promising, but the sample was small. Natural next idea?",
+    "answer": "Larger studies are needed before drawing firm conclusions.",
+    "trapPrompt": "Should the final sentence introduce a wholly unrelated argument?",
+    "trapAnswer": "No. It should fit the paragraph's direction and scope."
+  },
+  {
+    "id": "memory-v1:para-summary",
+    "subject": "VARC",
+    "chapter": "Para Summary",
+    "cue": "Main claim with necessary qualification",
+    "steps": [
+      "Remove minor examples",
+      "Keep central claim and qualifiers",
+      "Reject exaggeration or new facts"
+    ],
+    "prompt": "Remote work saves commute time but may reduce informal collaboration. Summary?",
+    "answer": "Remote work has time-saving benefits and collaboration trade-offs.",
+    "trapPrompt": "Can 'some' be summarised as 'all'?",
+    "trapAnswer": "No; that changes the claim's scope."
+  },
+  {
+    "id": "memory-v1:odd-sentence",
+    "subject": "VARC",
+    "chapter": "Odd Sentence Out",
+    "cue": "Coherence over shared keywords",
+    "steps": [
+      "Identify the central theme",
+      "Connect logically dependent sentences",
+      "Remove the sentence breaking the argument"
+    ],
+    "prompt": "A: Bees pollinate flowers. B: Pollination supports crops. C: Trains run on tracks. Odd?",
+    "answer": "C.",
+    "trapPrompt": "Is the sentence with unusual vocabulary always the odd one?",
+    "trapAnswer": "No. Judge its role in the paragraph's logic."
+  },
+  {
+    "id": "memory-v1:fill-blanks",
+    "subject": "VARC",
+    "chapter": "Fill in the Blanks",
+    "cue": "Context, syntax and collocation",
+    "steps": [
+      "Predict the required meaning",
+      "Check grammatical fit",
+      "Test the complete sentence"
+    ],
+    "prompt": "Despite the rain, the match ___: continued/continuing?",
+    "answer": "Continued.",
+    "trapPrompt": "Should a grammatically possible word always be accepted?",
+    "trapAnswer": "No. It must fit meaning and natural usage too."
+  },
+  {
+    "id": "memory-v1:critical-reading",
+    "subject": "VARC",
+    "chapter": "Critical Reading",
+    "cue": "Author intent, inference and evidence",
+    "steps": [
+      "Separate claim and support",
+      "Identify tone and qualifications",
+      "Test inference against the text"
+    ],
+    "prompt": "Author says 'the evidence remains preliminary.' Tone?",
+    "answer": "Cautious, not certain.",
+    "trapPrompt": "Can a strong inference contradict an explicit qualifier?",
+    "trapAnswer": "No. Preserve the author's stated uncertainty."
+  },
+  {
+    "id": "memory-v1:arithmetic",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Arithmetic",
+    "cue": "Base, rate, units",
+    "steps": [
+      "Identify reference quantity",
+      "Convert rate into multiplier or ratio",
+      "Check units and direction"
+    ],
+    "prompt": "Increase 100 by 20%, then decrease by 20%. Final?",
+    "answer": "96.",
+    "trapPrompt": "Why isn't the final value 100?",
+    "trapAnswer": "The second 20% is applied to 120, not 100."
+  },
+  {
+    "id": "memory-v1:number-systems",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number Systems",
+    "cue": "Prime factors, residues and bounds",
+    "steps": [
+      "Identify the relevant integer property",
+      "Use factorisation or modular reduction",
+      "Check sign and remainder bounds"
+    ],
+    "prompt": "47 divided by 7: remainder?",
+    "answer": "5; 47=6×7+5.",
+    "trapPrompt": "If a number ends in 0, is it divisible by 3?",
+    "trapAnswer": "Not necessarily. Check digit sum."
+  },
+  {
+    "id": "memory-v1:algebra",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra",
+    "cue": "Transform expressions without changing solutions",
+    "steps": [
+      "State domain and constraints",
+      "Apply reversible transformations",
+      "Check roots in original equation"
+    ],
+    "prompt": "Minimum of (x−3)²+4 over real x?",
+    "answer": "4 at x=3.",
+    "trapPrompt": "Can both sides of an equation be divided by x without conditions?",
+    "trapAnswer": "Only if x≠0; otherwise a valid root may be lost."
+  },
+  {
+    "id": "memory-v1:geometry",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry",
+    "cue": "Angles, similarity and perpendicular height",
+    "steps": [
+      "Sketch and label givens",
+      "Identify the applicable theorem",
+      "Check required conditions"
+    ],
+    "prompt": "Right triangle legs 6 and 8: hypotenuse?",
+    "answer": "10.",
+    "trapPrompt": "Does equal area imply two triangles are similar?",
+    "trapAnswer": "No. Similarity requires matching angle/side-ratio conditions."
+  },
+  {
+    "id": "memory-v1:mensuration",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Mensuration",
+    "cue": "Length, area and volume scale differently",
+    "steps": [
+      "Select the shape formula",
+      "Convert to consistent units",
+      "Check dimension and scaling"
+    ],
+    "prompt": "Cylinder radius 3, height 5: volume?",
+    "answer": "45π cubic units.",
+    "trapPrompt": "If all dimensions double, by what factor does volume change?",
+    "trapAnswer": "8, not 2 or 4."
+  },
+  {
+    "id": "memory-v1:modern-math",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Modern Mathematics",
+    "cue": "Count outcomes without double-counting",
+    "steps": [
+      "Define sample space",
+      "Decide order and replacement",
+      "Apply counting or probability rule"
+    ],
+    "prompt": "Choose 2 distinct people from 5 without order.",
+    "answer": "10.",
+    "trapPrompt": "When are favourable/total counts a valid probability formula?",
+    "trapAnswer": "When the elementary outcomes are equally likely."
+  },
+  {
+    "id": "memory-v1:di",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "cue": "Denominator, units and weighted totals",
+    "steps": [
+      "Read labels and units",
+      "Identify the comparison base",
+      "Calculate from underlying totals"
+    ],
+    "prompt": "Groups 40→60 and 60→70. Combined growth?",
+    "answer": "30%: total 100→130.",
+    "trapPrompt": "Can two group growth percentages always be averaged?",
+    "trapAnswer": "No. Weight by original group sizes or compute combined totals."
+  },
+  {
+    "id": "memory-v1:figure-series",
+    "subject": "Abstract Reasoning",
+    "chapter": "Figure Series",
+    "cue": "Track independent visual attributes",
+    "steps": [
+      "Track positions and orientation",
+      "Track count and shading",
+      "Verify transition and extend"
+    ],
+    "prompt": "An arrow points ↑, →, ↓, ←. Next?",
+    "answer": "↑; clockwise 90° each step.",
+    "trapPrompt": "Should all changes be attributed to rotation?",
+    "trapAnswer": "No. Shading, count and position may change independently."
+  },
+  {
+    "id": "memory-v1:figure-analogy",
+    "subject": "Abstract Reasoning",
+    "chapter": "Figure Analogy",
+    "cue": "Apply the same ordered transformation",
+    "steps": [
+      "Compare source and target",
+      "List transformations in sequence",
+      "Apply to the new figure"
+    ],
+    "prompt": "↑ becomes → by a clockwise quarter-turn. ↓ becomes?",
+    "answer": "←.",
+    "trapPrompt": "Can mirror and rotation be freely interchanged?",
+    "trapAnswer": "No. Their order can change the result."
+  },
+  {
+    "id": "memory-v1:figure-class",
+    "subject": "Abstract Reasoning",
+    "chapter": "Figure Classification",
+    "cue": "Find invariant shared by the group",
+    "steps": [
+      "List shape, count and symmetry",
+      "Check invariant across choices",
+      "Reject the one violating it"
+    ],
+    "prompt": "Three figures have four sides, one has three. Odd shape?",
+    "answer": "The triangle.",
+    "trapPrompt": "Is an outline versus filled shape always decisive?",
+    "trapAnswer": "No; check which property defines the common group."
+  },
+  {
+    "id": "memory-v1:mirror",
+    "subject": "Abstract Reasoning",
+    "chapter": "Mirror and Water Images",
+    "cue": "Vertical vs horizontal reflection",
+    "steps": [
+      "Identify mirror axis",
+      "Reverse perpendicular coordinates",
+      "Keep coordinates parallel to axis"
+    ],
+    "prompt": "Vertical mirror of an arrow pointing right?",
+    "answer": "Left.",
+    "trapPrompt": "What happens to an upward arrow in a vertical mirror?",
+    "trapAnswer": "It still points up; only left/right coordinates reverse."
+  },
+  {
+    "id": "memory-v1:folding",
+    "subject": "Abstract Reasoning",
+    "chapter": "Paper Folding and Cutting",
+    "cue": "Unfold in reverse order",
+    "steps": [
+      "Track the folds",
+      "Reflect marks across each crease in reverse order",
+      "Avoid duplicate holes on crease"
+    ],
+    "prompt": "One vertical fold, one hole strictly away from crease. Unfolded holes?",
+    "answer": "Two symmetric holes.",
+    "trapPrompt": "Does each fold always double the number of distinct holes?",
+    "trapAnswer": "No. Holes on a crease can coincide."
+  },
+  {
+    "id": "memory-v1:embedded",
+    "subject": "Abstract Reasoning",
+    "chapter": "Embedded Figures",
+    "cue": "Match exact edges, angles and connectivity",
+    "steps": [
+      "Identify distinctive vertices",
+      "Trace the target through the host",
+      "Check allowed transformations"
+    ],
+    "prompt": "A target triangle may appear within a larger polygon. What must match?",
+    "answer": "Its required three connected edges and geometry, under allowed transformations.",
+    "trapPrompt": "Can an extra host line invalidate an embedded target automatically?",
+    "trapAnswer": "No; extra lines can be irrelevant if the required figure remains present."
+  },
+  {
+    "id": "memory-v1:cubes",
+    "subject": "Abstract Reasoning",
+    "chapter": "Cubes and Dice",
+    "cue": "Adjacency and opposite faces",
+    "steps": [
+      "Track known neighbouring faces",
+      "Use rotations to align common faces",
+      "Infer only forced relations"
+    ],
+    "prompt": "A cube is painted on all faces and cut into 3×3×3 unit cubes. Three painted faces?",
+    "answer": "8 corner cubes.",
+    "trapPrompt": "Are opposite faces on a standard numbered die always inferable for arbitrary custom dice?",
+    "trapAnswer": "No. Use given face relations unless standard numbering is stated."
+  },
+  {
+    "id": "memory-v1:count-figures",
+    "subject": "Abstract Reasoning",
+    "chapter": "Counting Figures",
+    "cue": "Count by size and orientation",
+    "steps": [
+      "Choose a smallest unit",
+      "Enumerate each size and orientation",
+      "Deduplicate composite shapes"
+    ],
+    "prompt": "How many squares in a 2×2 square grid?",
+    "answer": "5: four small and one large.",
+    "trapPrompt": "Do four small squares mean there are only four squares?",
+    "trapAnswer": "No. Count larger composite squares as well."
+  },
+  {
+    "id": "memory-v1:figure-matrix",
+    "subject": "Abstract Reasoning",
+    "chapter": "Figure Matrix",
+    "cue": "Check row and column transformations",
+    "steps": [
+      "Compare complete rows and columns",
+      "Test overlay or count rule",
+      "Apply rule to missing cell"
+    ],
+    "prompt": "Each row has 1, 2, 3 dots. Third cell of an identical row?",
+    "answer": "3 dots.",
+    "trapPrompt": "Does a rule matching one row guarantee the intended matrix rule?",
+    "trapAnswer": "No. Check other complete rows and columns."
+  },
+  {
+    "id": "memory-v1:figure-completion",
+    "subject": "Abstract Reasoning",
+    "chapter": "Figure Completion",
+    "cue": "Match boundaries and internal continuity",
+    "steps": [
+      "Trace cut edges",
+      "Match line endpoints and orientation",
+      "Check the complete figure"
+    ],
+    "prompt": "A vertical line ends at the boundary of a missing patch. What must the patch do?",
+    "answer": "Continue that line at the matching boundary point, if the overall pattern requires continuity.",
+    "trapPrompt": "Should a visually similar patch be chosen without checking its edges?",
+    "trapAnswer": "No. Boundary alignment is a primary constraint."
+  },
+  {
+    "id": "memory-v1:assembly",
+    "subject": "Abstract Reasoning",
+    "chapter": "Pattern Assembly",
+    "cue": "Preserve pieces and allowed transformations",
+    "steps": [
+      "Track shape and size of pieces",
+      "Apply allowed rotations/reflections",
+      "Check gaps and overlaps"
+    ],
+    "prompt": "Two congruent right triangles from a rectangle: can they reconstruct it?",
+    "answer": "Yes, by joining along the matching diagonal.",
+    "trapPrompt": "May pieces overlap or change size to fit?",
+    "trapAnswer": "Not unless the problem explicitly permits it."
+  }
+]
