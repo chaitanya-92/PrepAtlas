@@ -1,0 +1,11 @@
+import {useState} from 'react';
+import {ArrowDown,ArrowRight,Check,AlertTriangle} from 'lucide-react';
+import strategies from '../content/cet-strategies.json';
+import type {Concept} from '../content';
+const lookup=strategies as Record<string,string[]>;
+export function CETApproach({concept:c}:{concept:Concept}){
+ const [active,setActive]=useState(0);
+ const steps=lookup[c.chapter]||['Inspect the given information','Identify the applicable rule','Apply it consistently','Check all constraints','Choose the matching option','Check direction, scope and units.'];
+ return <div className="cet-flow" aria-label="CET solving approach"><div className="cet-visual-heading">Approach map · {c.title}</div><div className="cet-flow-nodes">{steps.slice(0,5).map((s,i)=><div className="cet-flow-unit" key={s}><button type="button" className={'cet-flow-node '+(active===i?'selected':'secondary')} aria-pressed={active===i} onClick={()=>setActive(i)}><small>{String(i+1).padStart(2,'0')}</small><span>{s}</span></button>{i<4&&<ArrowRight className="cet-flow-arrow" size={15}/>}</div>)}</div><div className="cet-step-detail"><strong>{steps[active]}</strong><p>{active===0?c.clue:active<=2?c.method:active===3?c.shortcut:'Check the requested quantity, relationship or option against every relevant clue.'}</p></div><div className="cet-decision"><span>Rule fits all clues?</span><ArrowRight size={14}/><span className="good"><Check size={13}/> Yes → answer</span><span className="muted">No → test alternative / mark for return</span></div></div>
+}
+export function CETTrap({concept:c}:{concept:Concept}){const trap=(lookup[c.chapter]||[])[5]||'Check scope and consistency.';return <div className="cet-trap"><div className="cet-visual-heading"><AlertTriangle size={14}/> Trap map</div><div className="cet-trap-grid"><div><small>Watch for</small><strong>{c.trap}</strong></div><ArrowRight size={16}/><div><small>Why it costs marks</small><span>Wrong rule, interpretation or option.</span></div><ArrowRight size={16}/><div><small>Prevention check</small><strong>{trap}</strong></div></div><div className="cet-speed"><ArrowDown size={13}/> If the rule is still unclear, mark and return rather than spend the whole budget.</div></div>}

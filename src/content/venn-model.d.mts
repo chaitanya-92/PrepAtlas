@@ -1,0 +1,1 @@
+export type VennModel={triple:boolean;fields:Record<string,number>;regions:Record<string,number|undefined>;union:number|undefined;outside:number|undefined;invalid:boolean};export function vennModel(prompt:string):VennModel|null;

@@ -1,0 +1,378 @@
+{
+  "Series": [
+    "Compare first differences",
+    "If constant, extend the gap",
+    "Otherwise test ratios / higher differences",
+    "Split alternating lanes or test digit rules",
+    "Verify all supplied terms",
+    "Do not force a rule from two terms; test every transition."
+  ],
+  "Alphabet Test": [
+    "Write A=1 … Z=26",
+    "Translate left / right into signed positions",
+    "Apply removal, rearrangement or offset first",
+    "Convert the final position back to a letter",
+    "Check indexing and cyclic wrap",
+    "Count from the stated end, not automatically from A."
+  ],
+  "Number Test": [
+    "Identify digit or rank operation",
+    "Separate original digits / entries",
+    "Apply each operation in the specified order",
+    "Compare or count transformed results",
+    "Check leading zeros and inclusion",
+    "Do not mix original and transformed ranks."
+  ],
+  "Missing Character": [
+    "Identify row, column or shape orientation",
+    "Test addition, difference, product and division",
+    "Try squares or combined operations only if needed",
+    "Use same rule on every complete figure",
+    "Compute the missing cell",
+    "A rule fitting one figure is not enough."
+  ],
+  "Analogy": [
+    "Read first pair as a precise relation",
+    "Preserve direction and specificity",
+    "Apply the relation to the third term",
+    "Eliminate pairs that reverse or broaden it",
+    "Verify the selected option",
+    "Association alone is not analogy."
+  ],
+  "Classification": [
+    "Inspect all five options",
+    "Find a property shared by four",
+    "Test the same property on each option",
+    "Choose the single exception",
+    "Reject a competing rule if not unique",
+    "Do not select merely the unfamiliar item."
+  ],
+  "Coding-Decoding": [
+    "Align original and encoded positions",
+    "Find substitution, shift or rearrangement",
+    "Test on a second example where supplied",
+    "Apply steps in correct order",
+    "Reverse the mapping when decoding",
+    "Do not apply the encoding rule again when inverse is needed."
+  ],
+  "Blood Relations": [
+    "Start at reference person",
+    "Draw generations and sibling / spouse links",
+    "Mark gender only if given",
+    "Trace the requested direction",
+    "Name the resulting relationship",
+    "Do not infer gender from a name or neutral relation."
+  ],
+  "Direction Sense": [
+    "Draw north and east axes",
+    "Track facing before each turn",
+    "Add signed x/y movements",
+    "Find net displacement or requested facing",
+    "Use Pythagoras only for shortest distance",
+    "Total path length and displacement are different."
+  ],
+  "Ranking and Ordering": [
+    "Choose a single reference end",
+    "Convert opposite ranks using N−r+1",
+    "Place known ranks or inequalities",
+    "Count strictly between using gap−1",
+    "Check uniqueness or overlap",
+    "Do not count either endpoint among people between."
+  ],
+  "Seating Arrangements": [
+    "Draw empty seats and mark facing",
+    "Place fixed positions and opposite anchors",
+    "Join immediate-neighbour blocks",
+    "Apply relative clues; branch if needed",
+    "Verify every clue before answering",
+    "Left/right belongs to the reference person's facing."
+  ],
+  "Puzzles": [
+    "Create slots or attribute grid",
+    "Enter fixed values and exclusions",
+    "Use adjacency blocks and one-to-one constraints",
+    "Propagate forced cells; branch if required",
+    "Verify all constraints and answer the target",
+    "Never turn 'above' into 'immediately above'."
+  ],
+  "Machine Input-Output": [
+    "Compare input with Step 1",
+    "Identify which item moves / transforms",
+    "Check Step 2 and unchanged order",
+    "Apply the rule once per scheduled step",
+    "Stop at the requested step",
+    "Do not fully sort when asked for an intermediate step."
+  ],
+  "Syllogism": [
+    "Translate statements into set constraints",
+    "Mark universal inclusion / disjointness",
+    "Place witnesses for 'some' statements",
+    "Test whether a counterexample is possible",
+    "Accept only necessary conclusions",
+    "A single convenient drawing does not prove necessity."
+  ],
+  "Inequalities": [
+    "Decode symbols if needed",
+    "Put comparisons in a common direction",
+    "Join only compatible chains",
+    "Preserve strictness and equality",
+    "Test a counterexample if endpoints unclear",
+    "A shared upper bound does not order its two lower values."
+  ],
+  "Statement and Conclusion": [
+    "Separate facts from proposed conclusions",
+    "Check quantifiers and scope",
+    "Apply only necessary inference",
+    "Look for a model where conclusion fails",
+    "Choose what must follow",
+    "Do not confuse likely, possible and necessary."
+  ],
+  "Statement and Assumption": [
+    "Identify claim or proposed action",
+    "Find the missing logical bridge",
+    "Negate each candidate",
+    "If negation defeats reasoning, retain it",
+    "Reject excessive or already stated premises",
+    "Useful information is not necessarily a required assumption."
+  ],
+  "Statement and Arguments": [
+    "Identify exact proposal and objective",
+    "Check relevance of each reason",
+    "Evaluate evidence, feasibility and impact",
+    "Reject irrelevant or extreme claims",
+    "Assess each argument independently",
+    "Agreement with a conclusion does not make an argument strong."
+  ],
+  "Course of Action": [
+    "Identify verified problem",
+    "Choose immediate containment if needed",
+    "Find proportionate feasible remedy",
+    "Check prevention and monitoring",
+    "Evaluate each action independently",
+    "Do not assume authority or blame without evidence."
+  ],
+  "Cause and Effect": [
+    "Identify events and their time order",
+    "Check proposed mechanism",
+    "Test common cause and reverse causation",
+    "Compare controlled evidence if provided",
+    "Choose only supported causal relation",
+    "Sequence and correlation alone do not establish causality."
+  ],
+  "Critical Reasoning": [
+    "Identify conclusion and evidence",
+    "Locate assumption / logical gap",
+    "Read question task before evaluating options",
+    "Test each option against that gap",
+    "Choose strongest relevant effect",
+    "Do not select a true but irrelevant statement."
+  ],
+  "Venn Diagrams": [
+    "Write set totals outside circles",
+    "Enter innermost overlap first",
+    "Subtract it from pairwise overlaps",
+    "Fill exclusive regions; add union",
+    "Use total minus union; check nonnegative regions",
+    "Inclusive pair counts include the triple unless stated otherwise."
+  ],
+  "Data Sufficiency": [
+    "Identify exact quantity or yes/no target",
+    "Test Statement I independently",
+    "Test Statement II independently",
+    "Combine only if neither suffices alone",
+    "Choose sufficiency, not merely a possible value",
+    "Do not carry information from I into the independent II test."
+  ],
+  "Clocks and Calendars": [
+    "Identify clock or calendar task",
+    "For clock use moving hour hand; for calendar use day offsets",
+    "Reduce angle to smaller separation or days modulo 7",
+    "Check boundaries and leap rules",
+    "Answer requested time or weekday",
+    "Hour hand moves 0.5° per minute; century leap years require /400."
+  ],
+  "Mathematical Operations": [
+    "Copy the given operator meanings",
+    "Replace each symbol before computing",
+    "Apply standard precedence or stated custom rule",
+    "Evaluate inner operations first",
+    "Check sign and order",
+    "Do not compute original symbols before replacement."
+  ],
+  "Logical Sequence of Words": [
+    "Identify ordering dimension",
+    "Place obvious first and last items",
+    "Order intermediate dependencies or dictionary ranks",
+    "Check every adjacent relation",
+    "Choose the complete matching sequence",
+    "Do not mix chronological order with alphabetical order."
+  ],
+  "Selection and Distribution": [
+    "List eligible items and slots",
+    "Apply quotas and required selections",
+    "Propagate implications and exclusions",
+    "Test remaining assignments / bounds",
+    "Check exact quota and uniqueness",
+    "At least and exactly impose different constraints."
+  ],
+  "Games and Tournaments": [
+    "Identify tournament or game rule",
+    "Translate results into table / state",
+    "Count matches or compute points",
+    "Apply tie-break / winning-state rule if supplied",
+    "Check totals against the original conditions",
+    "A drawn match contributes two team-draws."
+  ],
+  "Routes and Networks": [
+    "Draw nodes and permitted edges",
+    "Mark direction and edge weights",
+    "List feasible routes or propagate path costs",
+    "Compare total weights / number of edges as asked",
+    "Verify final route against restrictions",
+    "Fewest edges need not mean cheapest path."
+  ],
+  "Binary Logic": [
+    "Assign given truth values",
+    "Resolve NOT and parentheses",
+    "Evaluate AND, OR, XOR or implication",
+    "Test alternate assignments if necessary",
+    "Check the exact requested truth value",
+    "XOR means exactly one true, not ordinary OR."
+  ],
+  "Reading Comprehension": [
+    "Read question stem and passage purpose",
+    "Locate the relevant sentence or paragraph",
+    "Distinguish evidence from inference",
+    "Eliminate extreme or unsupported options",
+    "Choose the answer supported by the passage",
+    "Do not substitute outside knowledge for passage evidence."
+  ],
+  "Vocabulary": [
+    "Read word in context",
+    "Identify part of speech and intended sense",
+    "Test meaning and collocation",
+    "Eliminate near-synonyms with wrong nuance",
+    "Check the sentence reads naturally",
+    "A familiar synonym may have the wrong register or sense."
+  ],
+  "Grammar": [
+    "Find subject and main verb",
+    "Check agreement, tense and modifier placement",
+    "Test pronoun reference and parallelism",
+    "Read corrected sentence as a whole",
+    "Choose grammatically sound option",
+    "Do not agree the verb with a nearby distractor noun."
+  ],
+  "Sentence Correction": [
+    "Find core subject–verb structure",
+    "Identify the error or awkward construction",
+    "Compare options for grammar and meaning",
+    "Reject unnecessary changes",
+    "Read final sentence once",
+    "A shorter sentence is not necessarily correct."
+  ],
+  "Para Jumbles": [
+    "Find independent opener",
+    "Link pronouns and repeated references",
+    "Follow chronology or cause and effect",
+    "Build mandatory pairs",
+    "Read the complete order",
+    "Do not start with an unresolved pronoun."
+  ],
+  "Para Completion": [
+    "Identify central claim",
+    "Locate preceding transition",
+    "Predict the missing idea",
+    "Eliminate topic shifts and contradictions",
+    "Read with selected sentence",
+    "Do not choose a related idea that breaks the paragraph."
+  ],
+  "Para Summary": [
+    "Identify main claim and scope",
+    "Separate examples from central argument",
+    "Preserve qualification and tone",
+    "Eliminate additions and overgeneralisation",
+    "Choose concise faithful option",
+    "Do not promote a supporting example to the main idea."
+  ],
+  "Odd Sentence Out": [
+    "Find common theme",
+    "Map links between sentences",
+    "Build the coherent sequence",
+    "Identify the sentence outside the chain",
+    "Check remaining continuity",
+    "A sentence may share vocabulary but serve a different argument."
+  ],
+  "Fill in the Blanks": [
+    "Read whole sentence",
+    "Predict grammar and meaning of blank",
+    "Test collocation and context",
+    "Eliminate incompatible choices",
+    "Read completed sentence",
+    "Do not choose on dictionary meaning alone."
+  ],
+  "Critical Reading": [
+    "Find the author’s claim",
+    "Separate evidence and assumption",
+    "Identify tone and strength of inference",
+    "Check options against text",
+    "Choose the narrowest supported answer",
+    "Do not infer certainty from qualified wording."
+  ],
+  "Arithmetic": [
+    "Translate quantities and units",
+    "Choose ratio, percentage or rate model",
+    "Simplify before calculation",
+    "Check magnitude and units",
+    "Verify option",
+    "Do not change percentage base midway."
+  ],
+  "Number Systems": [
+    "Identify divisibility or remainder constraint",
+    "Use factors, parity and modular rules",
+    "Simplify the numbers",
+    "Calculate target",
+    "Check against original conditions",
+    "Do not confuse factors and multiples."
+  ],
+  "Algebra": [
+    "Define variables",
+    "Translate conditions into equations",
+    "Simplify or eliminate",
+    "Solve and test restrictions",
+    "Verify by substitution",
+    "Check domain and extraneous roots."
+  ],
+  "Geometry": [
+    "Sketch and label",
+    "Identify given relationships",
+    "Choose applicable theorem",
+    "Compute target",
+    "Check scale and units",
+    "A sketch is not proof of equal lengths or angles."
+  ],
+  "Mensuration": [
+    "Identify shape and dimensions",
+    "Choose area, volume or surface formula",
+    "Use consistent units",
+    "Calculate and simplify",
+    "Check requested dimension",
+    "Area and volume use different powers of units."
+  ],
+  "Modern Mathematics": [
+    "Identify counting or probability model",
+    "Choose ordered/unordered and replacement rules",
+    "Count valid outcomes",
+    "Compute required quantity",
+    "Check bounds",
+    "Do not double-count arrangements."
+  ],
+  "Data Interpretation": [
+    "Read units and axes",
+    "Locate required values",
+    "Choose difference, ratio or percent",
+    "Calculate or estimate",
+    "Verify denominator",
+    "Do not ignore scale or percentage base."
+  ]
+}

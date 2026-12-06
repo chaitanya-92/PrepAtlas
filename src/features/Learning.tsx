@@ -20,7 +20,6 @@ const teachingDiagrams:Record<string,DiagramSpec>={
  'LR11-1-1':{kind:'seats',labels:['A','B','C','D','E']},
  'LR11-2-1':{kind:'ring',size:8,anchor:1,inward:true},
  'LR12-1-1':{kind:'floors',labels:['C','D','B','A']},
- 'LR22-1-2':{kind:'venn',labels:['A','B']},
  'LR24-1-1':{kind:'clock',hour:3,minute:0},
  'LR29-1-4':{kind:'network',nodes:['A','B','C'],edges:[['A','B',3],['B','C',4],['A','C',10]]}
 };

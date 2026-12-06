@@ -201,3 +201,63 @@ test('Odd Sentence Out: 12 lessons, 72 distinct paragraphs and correct exclusion
  }
  assert.equal(unique.size,72);assert.equal(answerCounts.size,5);assert.ok(Math.max(...answerCounts.values())-Math.min(...answerCounts.values())<=1);
 });
+
+test('Fill in the Blanks: 15 lessons, 90 distinct exercises and verified blank reconstruction',()=>{
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes('makePart("Fill in the Blanks","Fill in the Blanks",1,fillBlanks,"VARC")'));
+ assert.equal(read('curriculum.json')[1].chapters[8],'Fill in the Blanks');
+ const modules=read('varc/fill-in-the-blanks.json'),entries=modules.flatMap(m=>m.concepts),bank=read('varc/fill-in-the-blanks-practice.json');
+ assert.deepEqual(modules.map(m=>m.concepts.length),[3,3,3,3,3]);assert.equal(entries.length,15);assert.equal(bank.length,30);assert.equal(new Set(bank.map(q=>q.id)).size,30);
+ const previous=['reading-comprehension','vocabulary','grammar','sentence-correction','para-jumbles','para-completion','para-summary','odd-sentence-out'].flatMap(f=>read('varc/'+f+'.json').flatMap(m=>m.concepts));
+ assert.equal(new Set([...previous,...entries].map(c=>c.id)).size,139);
+ const unique=new Set();let single=0,double=0;
+ function verify(stem,answer,options,solution){
+  const p=stem.split('\n')[1],parts=answer.split(' / '),n=p.split('___').length-1;
+  assert.ok(n===1||n===2);assert.equal(parts.length,n);if(n===1)single++;else double++;
+  assert.equal(options.length,5);assert.equal(new Set(options).size,5);assert.ok(options.includes(answer));assert.ok(options.every(o=>o.split(' / ').length===n));
+  let k=0;assert.ok(solution.includes('Completed text: '+p.replace(/___/g,()=>parts[k++])));assert.ok(!unique.has(p));unique.add(p);
+ }
+ for(const c of entries){
+  assert.ok(c.explanation.length>100&&c.method&&c.trap&&c.shortcut&&c.seconds>0);
+  for(const x of [{question:c.example,answer:c.answer,solution:c.solution},c.variant,c.advanced])verify(x.question,x.answer,x.question.split('\n\n')[1].split('\n').map(s=>s.slice(3)),x.solution);
+  verify(c.check.question,c.check.answer,c.check.options,c.check.feedback);
+  const qs=bank.filter(q=>q.concept===c.id);assert.equal(qs.length,2);assert.deepEqual(qs.map(q=>q.difficulty),['Medium','Hard']);
+  for(const q of qs)verify(q.prompt,q.answer,q.options,q.solution);
+ }
+ assert.equal(unique.size,90);assert.ok(single>0&&double>0);
+});
+
+test('Critical Reading: 15 lessons, 90 original exercises and five-option answer integrity',()=>{
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes('makePart("Critical Reading","Critical Reading",1,criticalReading,"VARC")'));
+ assert.equal(read('curriculum.json')[1].chapters[9],'Critical Reading');
+ const modules=read('varc/critical-reading.json'),entries=modules.flatMap(m=>m.concepts),bank=read('varc/critical-reading-practice.json');
+ assert.deepEqual(modules.map(m=>m.concepts.length),[3,3,3,3,3]);assert.equal(entries.length,15);assert.equal(bank.length,30);assert.equal(new Set(bank.map(q=>q.id)).size,30);
+ const unique=new Set();
+ function verify(stem,answer,options,solution){assert.ok(stem&&stem.length>70);assert.ok(!unique.has(stem));unique.add(stem);assert.equal(options.length,5);assert.equal(new Set(options).size,5);assert.ok(options.includes(answer));assert.ok(solution.length>35)}
+ for(const c of entries){
+  assert.ok(c.explanation.length>100&&c.method&&c.trap&&c.shortcut&&c.clue&&c.seconds>0);
+  for(const x of [{question:c.example,answer:c.answer,solution:c.solution},c.variant,c.advanced]){const [stem,opt]=x.question.split('\n\n');verify(stem,x.answer,opt.split('\n').map(s=>s.slice(3)),x.solution)}
+  verify(c.check.question,c.check.answer,c.check.options,c.check.feedback);
+  const qs=bank.filter(q=>q.concept===c.id);assert.equal(qs.length,2);assert.deepEqual(qs.map(q=>q.difficulty),['Medium','Hard']);
+  for(const q of qs)verify(q.prompt,q.answer,q.options,q.solution);
+ }
+ assert.equal(unique.size,90);
+});
+test('All ten planned VARC chapters have unique lessons and registered timed practice',()=>{
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ const planned=read('curriculum.json')[1].chapters;
+ const files=['reading-comprehension','vocabulary','grammar','sentence-correction','para-jumbles','para-completion','para-summary','odd-sentence-out','fill-in-the-blanks','critical-reading'];
+ const practice=['reading-practice','vocabulary-practice','grammar-practice','sentence-correction-practice','para-jumbles-practice','para-completion-practice','para-summary-practice','odd-sentence-out-practice','fill-in-the-blanks-practice','critical-reading-practice'];
+ assert.equal(planned.length,10);const ids=new Set(),qids=new Set();let worked=0,recall=0;
+ planned.forEach((name,i)=>{
+  assert.ok(index.includes('makePart("'+name+'","'+name+'",1,'));
+  assert.ok(index.includes("title:'"+name+"',subject:'VARC',questions:"));
+  const cs=read('varc/'+files[i]+'.json').flatMap(m=>m.concepts);
+  assert.ok(cs.length>0);const chapterIds=new Set(cs.map(c=>c.id));
+  for(const c of cs){assert.ok(!ids.has(c.id));ids.add(c.id);worked+=1+Number(!!c.variant)+Number(!!c.advanced);recall+=Number(!!c.check);}
+  const qs=read('varc/'+practice[i]+'.json');assert.ok(qs.length>0);
+  for(const q of qs){assert.ok(!qids.has(q.id));qids.add(q.id);assert.ok(chapterIds.has(q.concept));}
+ });
+ assert.equal(ids.size,154);assert.equal(worked,462);assert.equal(recall,154);assert.equal(qids.size,294);
+});
