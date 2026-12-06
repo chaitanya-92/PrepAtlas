@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+const load=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+test('Release has local bundled frontend and Windows offline runtime installer',()=>{const base=load('src-tauri/tauri.conf.json'),release=load('src-tauri/tauri.release.conf.json');assert.equal(base.build.frontendDist,'../dist');assert.equal(release.bundle.active,true);assert.equal(release.bundle.windows.webviewInstallMode.type,'offlineInstaller');assert.equal(base.identifier,'com.prepatlas.desktop');assert.ok(base.app.security.csp.includes("connect-src 'self'"));});
