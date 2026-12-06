@@ -415,3 +415,13 @@ test('Vocabulary AIR 1 batch 6: mixed CET lexical meanings and usage',()=>{
  assert.deepEqual(slots,[10,10,10,10,10]);assert.deepEqual(formats,{idiom:10,'phrasal-verb':10,synonym:5,antonym:5,'context-clue':5,polysemy:5,collocation:5,usage:5});
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(vocabularyRegistered(index,'vocabularyAir1Batch6'));
 });
+
+test('Vocabulary AIR 1 batch 7: spelling, substitutions and targeted concept expansion',()=>{
+ const bank=read('varc/vocabulary-air1-batch7.json'),prior=['vocabulary-practice',...Array.from({length:6},(_,i)=>'vocabulary-air1-batch'+(i+1))].flatMap(f=>read('varc/'+f+'.json')),ids=new Set(read('varc/vocabulary.json').flatMap(m=>m.concepts).map(c=>c.id)),registry=read('varc/pyq-sources.json'),slots=[0,0,0,0,0],counts={},formats={};
+ assert.equal(bank.length,50);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,374);assert.equal(new Set([...prior,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,374);
+ const previousWords=new Set(prior.map(q=>q.headword?.toLowerCase()).filter(Boolean));assert.equal(new Set(bank.map(q=>q.headword)).size,50);
+ for(const q of [...prior,...bank]){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));counts[q.concept]=(counts[q.concept]||0)+1;}
+ for(const q of bank){slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=65&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');assert.ok(!previousWords.has(q.headword.toLowerCase()));for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id));formats[q.format]=(formats[q.format]||0)+1;}
+ assert.deepEqual(slots,[10,10,10,10,10]);assert.deepEqual(formats,{'one-word-substitution':10,spelling:10,root:5,prefix:5,'word-family':5,connotation:3,register:2,intensity:5,discrimination:5});assert.equal(Object.keys(counts).length,17);assert.ok(Object.values(counts).every(n=>n>=17));
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(vocabularyRegistered(index,'vocabularyAir1Batch7'));
+});
