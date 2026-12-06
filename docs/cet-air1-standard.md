@@ -59,3 +59,6 @@ Fourteen concepts with ten timed questions each: AP terms, recovery, sums and in
 
 ### Functions and graphs
 Fourteen concepts with ten timed MCQs each: evaluation, radical/rational domain, restricted quadratic range, composition, affine and restricted quadratic inverses, piecewise rules, floor/ceiling, symmetry, graph translations, reflections and scaling, intersections, iteration and preimage constraints. Include domain and branch checks, four responsive visual explanations and mathematical regression. Some problems are parameter variants; difficulty is provisional and content coverage does not establish rank readiness.
+
+### Maxima and minima
+Fourteen concepts with ten timed original MCQs per concept: upward and downward quadratic extrema, restricted real intervals, integer vertices, fixed-sum products, fixed-product sums, weighted reciprocal expressions, minimum sums of squares, three-variable AM–GM, bounded allocation, odd-sum integer products, fencing, revenue and rational bounds. Check equality attainability and original domains, and include concept-specific strategy maps, worked tables and independent numerical regression checks. Exercises are parameter variations; difficulty remains provisional and further mixed multi-step problems are needed for rank readiness.
