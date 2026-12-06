@@ -1,3 +1,4 @@
+import {GeometryCircleDiagram} from './GeometryCircleDiagram';
 import {GeometryPolygonDiagram} from './GeometryPolygonDiagram';
 import {GeometryQuadrilateralDiagram} from './GeometryQuadrilateralDiagram';
 import {GeometrySimilarityDiagram} from './GeometrySimilarityDiagram';
@@ -17,6 +18,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='geometry-circle')return <GeometryCircleDiagram cells={d.cells}/>;
  if(d.layout==='geometry-polygon')return <GeometryPolygonDiagram cells={d.cells}/>;
  if(d.layout==='geometry-quadrilateral')return <GeometryQuadrilateralDiagram cells={d.cells}/>;
  if(d.layout==='geometry-similarity')return <GeometrySimilarityDiagram cells={d.cells}/>;
