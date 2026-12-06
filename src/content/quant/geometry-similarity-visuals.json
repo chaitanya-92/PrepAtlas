@@ -1,0 +1,212 @@
+{
+  "QA04-10-1": {
+    "steps": [
+      "Match vertices",
+      "Identify sufficient information",
+      "Select theorem"
+    ],
+    "prevention": "Do not use a non-included angle as SAS.",
+    "trace": [
+      "Two angle equalities are sufficient."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Similarity criteria: AA, SAS and SSS",
+        "AA"
+      ]
+    ]
+  },
+  "QA04-10-2": {
+    "steps": [
+      "Match corresponding parts",
+      "Check side/angle position",
+      "Choose valid criterion"
+    ],
+    "prevention": "Equal perimeter or area alone does not imply congruence.",
+    "trace": [
+      "Three equal side pairs establish congruence."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Congruence criteria: SSS, SAS, ASA, AAS and RHS",
+        "SSS"
+      ]
+    ]
+  },
+  "QA04-11-1": {
+    "steps": [
+      "Match vertices in order",
+      "Find scale factor",
+      "Apply to requested length"
+    ],
+    "prevention": "Never pair sides merely because their names look alike.",
+    "trace": [
+      "Scale DE/AB=2. EF=9×2=18."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Corresponding sides and perimeter ratios",
+        "18"
+      ]
+    ]
+  },
+  "QA04-11-2": {
+    "steps": [
+      "Confirm DE ∥ BC",
+      "Choose part-part or part-whole ratio",
+      "Solve"
+    ],
+    "prevention": "AD/DB is not generally equal to DE/BC.",
+    "trace": [
+      "AD/DB=AE/EC ⇒ EC=12×9/6=18."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Basic proportionality theorem (Thales)",
+        "18"
+      ]
+    ]
+  },
+  "QA04-12-1": {
+    "steps": [
+      "Identify dividing points",
+      "Verify proportional division",
+      "Use parallel or half-length property"
+    ],
+    "prevention": "The line must join the two side points; equal segment lengths alone do not establish parallelism.",
+    "trace": [
+      "Midpoint theorem: DE=BC/2=7."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Converse of BPT and midpoint theorem",
+        "7"
+      ]
+    ]
+  },
+  "QA04-12-2": {
+    "steps": [
+      "Identify known linear or area ratio",
+      "Square or take square root",
+      "Find requested value"
+    ],
+    "prevention": "Do not use the linear ratio for areas.",
+    "trace": [
+      "Area scale=2². 15×4=60."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Area and scale-factor relationships",
+        "60"
+      ]
+    ]
+  },
+  "QA04-12-3": {
+    "steps": [
+      "Identify common altitude or base",
+      "Cancel shared dimension",
+      "Use linear area ratio"
+    ],
+    "prevention": "Do not square the ratio for triangles that are not known to be similar.",
+    "trace": [
+      "Same altitude ⇒ area ADC=36×9/6=54."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Equal-height and common-base area ratios",
+        "54"
+      ]
+    ]
+  },
+  "QA04-13-1": {
+    "steps": [
+      "Mark right-angle altitude",
+      "Identify hypotenuse segments",
+      "Apply geometric mean"
+    ],
+    "prevention": "Use altitude from the right-angle vertex, not an arbitrary median.",
+    "trace": [
+      "BD=√(27×48)=36."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Right-triangle altitude and geometric means",
+        "36"
+      ]
+    ]
+  },
+  "QA04-13-2": {
+    "steps": [
+      "Confirm same geometry",
+      "Match corresponding quantities",
+      "Scale unknown"
+    ],
+    "prevention": "Do not use the same shadow ratio at different sun angles or on uneven ground.",
+    "trace": [
+      "Equal sun angle ⇒ height/shadow=6/9. Tree height=18."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Similar triangles in shadows and indirect measurement",
+        "18"
+      ]
+    ]
+  },
+  "QA04-14-1": {
+    "steps": [
+      "Convert to side scale",
+      "Square to obtain area scale",
+      "Subtract or recover total"
+    ],
+    "prevention": "Do not subtract linear scale factors to find remaining area.",
+    "trace": [
+      "AD/AB=2/5. Area fraction remaining=1−4/25=21/25. 300×21/25=252."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Nested triangles and trapezoid area",
+        "252"
+      ]
+    ]
+  }
+}
