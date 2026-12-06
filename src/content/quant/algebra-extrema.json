@@ -63,7 +63,7 @@
         "id": "QA03-44-3",
         "title": "Restricted quadratic minimum",
         "clue": "Quadratic with a closed real interval.",
-        "explanation": "The nearest feasible point to the vertex minimizes an upward quadratic.",
+        "explanation": "On a nonempty closed interval [L,U], an upward quadratic is minimized at its vertex clamped to [L,U]. On an open interval a boundary infimum need not be attained.",
         "method": "Find vertex, clamp it to the interval, evaluate.",
         "shortcut": "If the vertex lies outside, choose the nearer endpoint.",
         "trap": "An unconstrained vertex may not be feasible.",
@@ -128,7 +128,7 @@
         "explanation": "xy≤(x+y)²/4; equality x=y.",
         "method": "Substitute y=S−x or apply AM–GM.",
         "shortcut": "For even integer S, balanced factors give the maximum.",
-        "trap": "AM–GM requires nonnegative terms.",
+        "trap": "The bound follows from (x−y)²≥0 for real x,y with fixed sum, even without nonnegativity. Equality x=y must be permitted; AM–GM itself requires nonnegative terms.",
         "seconds": 30,
         "example": "Two nonnegative real numbers sum to 4. What is their largest possible product?",
         "answer": "4",
@@ -181,28 +181,28 @@
         "id": "QA03-45-3",
         "title": "Weighted reciprocal optimisation",
         "clue": "Expression ax+b/x with x>0.",
-        "explanation": "ax+b/x≥2√(ab) for a,b>0; equality at x=√(b/a).",
+        "explanation": "For a,b>0 and x>0, ax+b/x≥2√(ab), attained exactly at x=√(b/a). A restricted domain may exclude the equality input.",
         "method": "Apply AM–GM to the two weighted terms.",
         "shortcut": "Balance terms, not necessarily x and 1/x.",
         "trap": "The candidate must be in the original domain.",
         "seconds": 45,
         "example": "For x>0, find the minimum of 2x+8/x.",
         "answer": "8",
-        "solution": "AM–GM gives at least 2√(2×8)=8. Equality requires 2x=8/x, hence x=2.",
+        "solution": "By AM–GM, 2x+8/x≥2√(2×8)=8. Equality when 2x=8/x, so x²=4 and x=2>0. Minimum=8.",
         "variant": {
           "question": "For x>0, find the minimum of 3x+27/x.",
           "answer": "18",
-          "solution": "AM–GM gives at least 2√(3×27)=18. Equality requires 3x=27/x, hence x=3."
+          "solution": "By AM–GM, 3x+27/x≥2√(3×27)=18. Equality when 3x=27/x, so x²=9 and x=3>0. Minimum=18."
         },
         "advanced": {
           "question": "For x>0, find the minimum of 4x+64/x.",
           "answer": "32",
-          "solution": "AM–GM gives at least 2√(4×64)=32. Equality requires 4x=64/x, hence x=4."
+          "solution": "By AM–GM, 4x+64/x≥2√(4×64)=32. Equality when 4x=64/x, so x²=16 and x=4>0. Minimum=32."
         },
         "check": {
           "question": "For x>0, find the minimum of 5x+125/x.",
           "answer": "50",
-          "feedback": "AM–GM gives at least 2√(5×125)=50. Equality requires 5x=125/x, hence x=5."
+          "feedback": "By AM–GM, 5x+125/x≥2√(5×125)=50. Equality when 5x=125/x, so x²=25 and x=5>0. Minimum=50."
         }
       },
       {
@@ -237,7 +237,7 @@
         "id": "QA03-45-5",
         "title": "Three-variable maximum product",
         "clue": "Three nonnegative numbers with fixed sum.",
-        "explanation": "xyz≤(S/3)³ by AM–GM; equality x=y=z.",
+        "explanation": "For nonnegative x,y,z with sum S, xyz≤(S/3)³, with equality when x=y=z=S/3. Negative inputs invalidate this AM–GM argument.",
         "method": "Divide sum into three equal parts.",
         "shortcut": "Use AM–GM over all three terms, not just two.",
         "trap": "Integer or distinctness restrictions may invalidate equal allocation.",
@@ -274,7 +274,7 @@
         "explanation": "Product is a downward quadratic; clamp its vertex to the feasible interval.",
         "method": "Substitute the second variable and identify the feasible interval.",
         "shortcut": "If the lower bound exceeds S/2, product decreases throughout feasible range.",
-        "trap": "Do not use the unconstrained equal pair.",
+        "trap": "With x,y≥0 and x+y=S≥0, feasible x lies in [0,S]. Intersect additional bounds with this interval; an empty intersection has no optimum.",
         "seconds": 55,
         "example": "Nonnegative real x,y satisfy x+y=8 and x≥5. Find the largest xy.",
         "answer": "15",
@@ -364,7 +364,7 @@
         "explanation": "Revenue is price times quantity, yielding a concave quadratic.",
         "method": "Express both in one decision variable, then check feasible range.",
         "shortcut": "For symmetric factors (a+t)(b−t), balance the two factors.",
-        "trap": "Revenue and profit are not interchangeable.",
+        "trap": "Revenue and profit differ. Require nonnegative demand, honor price-change bounds and compare the nearest feasible integers to the real vertex.",
         "seconds": 65,
         "example": "A vendor sells 4 units at ₹2 each. For each ₹1 increase in price, one fewer unit sells. If the price increase is a nonnegative integer and units sold remain nonnegative, find the maximum revenue in rupees.",
         "answer": "9",
