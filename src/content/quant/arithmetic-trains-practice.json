@@ -1,0 +1,546 @@
+[
+  {
+    "id": "QA01-46-1-P1",
+    "concept": "QA01-46-1",
+    "type": "Crossing a pole or stationary person",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A 300 m train travels at 90 km/h. Find seconds to cross a pole.",
+    "options": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "answer": 12,
+    "solution": "90×5/18=25 m/s; 300/25=12 s."
+  },
+  {
+    "id": "QA01-46-1-P2",
+    "concept": "QA01-46-1",
+    "type": "Crossing a pole or stationary person",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A 280 m train travels at 72 km/h. Find seconds to cross a pole.",
+    "options": [
+      14,
+      15,
+      16,
+      17,
+      13
+    ],
+    "answer": 14,
+    "solution": "72×5/18=20 m/s; 280/20=14 s."
+  },
+  {
+    "id": "QA01-46-2-P1",
+    "concept": "QA01-46-2",
+    "type": "Crossing a platform or bridge",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A 320 m train at 72 km/h crosses a 280 m platform. Find seconds to cross completely.",
+    "options": [
+      33,
+      36,
+      39,
+      27,
+      30
+    ],
+    "answer": 30,
+    "solution": "Distance=320+280=600 m; speed=20 m/s; time=30 s."
+  },
+  {
+    "id": "QA01-46-2-P2",
+    "concept": "QA01-46-2",
+    "type": "Crossing a platform or bridge",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A 225 m train at 90 km/h crosses a 375 m platform. Find seconds to cross completely.",
+    "options": [
+      28,
+      30,
+      22,
+      24,
+      26
+    ],
+    "answer": 24,
+    "solution": "Distance=225+375=600 m; speed=25 m/s; time=24 s."
+  },
+  {
+    "id": "QA01-46-3-P1",
+    "concept": "QA01-46-3",
+    "type": "Finding train length",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A train at 72 km/h crosses a 320 m platform in 30 seconds. Find train length in metres.",
+    "options": [
+      364,
+      252,
+      280,
+      308,
+      336
+    ],
+    "answer": 280,
+    "solution": "L=20×30−320=280 m."
+  },
+  {
+    "id": "QA01-46-3-P2",
+    "concept": "QA01-46-3",
+    "type": "Finding train length",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A train at 90 km/h crosses a 275 m platform in 20 seconds. Find train length in metres.",
+    "options": [
+      202,
+      225,
+      248,
+      271,
+      294
+    ],
+    "answer": 225,
+    "solution": "L=25×20−275=225 m."
+  },
+  {
+    "id": "QA01-46-4-P1",
+    "concept": "QA01-46-4",
+    "type": "Finding platform length",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A 320 m train at 72 km/h crosses a platform in 30 seconds. Find platform length in metres.",
+    "options": [
+      280,
+      308,
+      336,
+      364,
+      252
+    ],
+    "answer": 280,
+    "solution": "P=20×30−320=280 m."
+  },
+  {
+    "id": "QA01-46-4-P2",
+    "concept": "QA01-46-4",
+    "type": "Finding platform length",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A 225 m train at 90 km/h crosses a platform in 24 seconds. Find platform length in metres.",
+    "options": [
+      413,
+      451,
+      489,
+      337,
+      375
+    ],
+    "answer": 375,
+    "solution": "P=25×24−225=375 m."
+  },
+  {
+    "id": "QA01-47-1-P1",
+    "concept": "QA01-47-1",
+    "type": "Two trains crossing in opposite directions",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Trains of lengths 160 m and 240 m approach at 54 and 90 km/h. Find complete crossing time in seconds.",
+    "options": [
+      12,
+      13,
+      9,
+      10,
+      11
+    ],
+    "answer": 10,
+    "solution": "Relative speed=15+25=40 m/s; time=(160+240)/40=10 s."
+  },
+  {
+    "id": "QA01-47-1-P2",
+    "concept": "QA01-47-1",
+    "type": "Two trains crossing in opposite directions",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Trains of lengths 275 m and 325 m approach at 108 and 72 km/h. Find complete crossing time in seconds.",
+    "options": [
+      15,
+      11,
+      12,
+      13,
+      14
+    ],
+    "answer": 12,
+    "solution": "Relative speed=30+20=50 m/s; time=(275+325)/50=12 s."
+  },
+  {
+    "id": "QA01-47-2-P1",
+    "concept": "QA01-47-2",
+    "type": "Two trains overtaking in the same direction",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A 320 m train at 108 km/h overtakes a 280 m train at 54 km/h in the same direction. Find complete overtaking time in seconds.",
+    "options": [
+      36,
+      40,
+      44,
+      48,
+      52
+    ],
+    "answer": 40,
+    "solution": "Relative speed=30−15=15 m/s; time=(320+280)/15=40 s."
+  },
+  {
+    "id": "QA01-47-2-P2",
+    "concept": "QA01-47-2",
+    "type": "Two trains overtaking in the same direction",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A 225 m train at 126 km/h overtakes a 275 m train at 36 km/h in the same direction. Find complete overtaking time in seconds.",
+    "options": [
+      20,
+      22,
+      24,
+      26,
+      18
+    ],
+    "answer": 20,
+    "solution": "Relative speed=35−10=25 m/s; time=(225+275)/25=20 s."
+  },
+  {
+    "id": "QA01-47-3-P1",
+    "concept": "QA01-47-3",
+    "type": "Train crossing a moving person",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A 300 m train at 22 m/s passes a person moving at 2 m/s in the same direction. Find seconds to pass completely.",
+    "options": [
+      17,
+      19,
+      21,
+      13,
+      15
+    ],
+    "answer": 15,
+    "solution": "Relative speed=22−2=20 m/s; time=300/20=15 s."
+  },
+  {
+    "id": "QA01-47-3-P2",
+    "concept": "QA01-47-3",
+    "type": "Train crossing a moving person",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A 250 m train at 23 m/s passes a person moving at 2 m/s in the opposite direction. Find seconds to pass completely.",
+    "options": [
+      12,
+      13,
+      9,
+      10,
+      11
+    ],
+    "answer": 10,
+    "solution": "Relative speed=23+2=25 m/s; time=250/25=10 s."
+  },
+  {
+    "id": "QA01-47-4-P1",
+    "concept": "QA01-47-4",
+    "type": "Passenger observing a passing train",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A seated passenger in a train moving at 18 m/s observes a 420 m train moving at 24 m/s in the opposite direction. How many seconds does the other train take to pass the passenger?",
+    "options": [
+      13,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answer": 10,
+    "solution": "Only the observed length matters. Relative speed=42 m/s; time=420/42=10 s."
+  },
+  {
+    "id": "QA01-47-4-P2",
+    "concept": "QA01-47-4",
+    "type": "Passenger observing a passing train",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A seated passenger in a train moving at 15 m/s observes a 200 m train moving at 25 m/s in the same direction. How many seconds does the other train take to pass the passenger?",
+    "options": [
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "answer": 20,
+    "solution": "Only the observed length matters. Relative speed=10 m/s; time=200/10=20 s."
+  },
+  {
+    "id": "QA01-48-1-P1",
+    "concept": "QA01-48-1",
+    "type": "Speed from pole and platform times",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A train crosses a pole in 14 s and a 320 m platform in 30 s. Find speed in m/s.",
+    "options": [
+      20,
+      22,
+      24,
+      26,
+      18
+    ],
+    "answer": 20,
+    "solution": "v=320/(30−14)=20 m/s."
+  },
+  {
+    "id": "QA01-48-1-P2",
+    "concept": "QA01-48-1",
+    "type": "Speed from pole and platform times",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A train crosses a pole in 9 s and a 275 m platform in 20 s. Find speed in m/s.",
+    "options": [
+      28,
+      31,
+      34,
+      22,
+      25
+    ],
+    "answer": 25,
+    "solution": "v=275/(20−9)=25 m/s."
+  },
+  {
+    "id": "QA01-48-2-P1",
+    "concept": "QA01-48-2",
+    "type": "Unknown train speed from crossing time",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A 320 m train crosses a 280 m train moving at 25 m/s in 10 s. The trains move in the opposite direction. Find first train speed in m/s.",
+    "options": [
+      43,
+      47,
+      31,
+      35,
+      39
+    ],
+    "answer": 35,
+    "solution": "Relative speed=(320+280)/10=60; first speed=60−25=35 m/s."
+  },
+  {
+    "id": "QA01-48-2-P2",
+    "concept": "QA01-48-2",
+    "type": "Unknown train speed from crossing time",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A 225 m train crosses a 275 m train moving at 10 m/s in 20 s. The trains move in the same direction and the first train is faster. Find first train speed in m/s.",
+    "options": [
+      47,
+      31,
+      35,
+      39,
+      43
+    ],
+    "answer": 35,
+    "solution": "Relative speed=(225+275)/20=25; first speed=25+10=35 m/s."
+  },
+  {
+    "id": "QA01-48-3-P1",
+    "concept": "QA01-48-3",
+    "type": "Length from two platform crossings",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A train crosses platforms of 320 m and 520 m in 30 s and 40 s at constant speed. Find train length in metres.",
+    "options": [
+      252,
+      280,
+      308,
+      336,
+      364
+    ],
+    "answer": 280,
+    "solution": "v=(520−320)/(40−30)=20; L=20×30−320=280 m."
+  },
+  {
+    "id": "QA01-48-3-P2",
+    "concept": "QA01-48-3",
+    "type": "Length from two platform crossings",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A train crosses platforms of 275 m and 525 m in 20 s and 30 s at constant speed. Find train length in metres.",
+    "options": [
+      225,
+      248,
+      271,
+      294,
+      202
+    ],
+    "answer": 225,
+    "solution": "v=(525−275)/(30−20)=25; L=25×20−275=225 m."
+  },
+  {
+    "id": "QA01-48-4-P1",
+    "concept": "QA01-48-4",
+    "type": "Gap before complete overtaking",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A 320 m faster train at 30 m/s starts with its front 150 m behind the rear of a 280 m train at 15 m/s in the same direction. Find seconds until it completely overtakes.",
+    "options": [
+      55,
+      60,
+      65,
+      45,
+      50
+    ],
+    "answer": 50,
+    "solution": "Relative distance=150+320+280=750; speed difference=15; time=50 s."
+  },
+  {
+    "id": "QA01-48-4-P2",
+    "concept": "QA01-48-4",
+    "type": "Gap before complete overtaking",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A 225 m faster train at 35 m/s starts with its front 250 m behind the rear of a 275 m train at 10 m/s in the same direction. Find seconds until it completely overtakes.",
+    "options": [
+      36,
+      39,
+      27,
+      30,
+      33
+    ],
+    "answer": 30,
+    "solution": "Relative distance=250+225+275=750; speed difference=25; time=30 s."
+  },
+  {
+    "id": "QA01-49-1-P1",
+    "concept": "QA01-49-1",
+    "type": "Approaching trains with initial gap",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Two approaching trains, 160 m and 240 m long, have an initial front-to-front gap of 400 m. Their speeds are 15 and 25 m/s. Find seconds to complete crossing.",
+    "options": [
+      26,
+      18,
+      20,
+      22,
+      24
+    ],
+    "answer": 20,
+    "solution": "Relative distance=800 m; speed=40 m/s; time=20 s."
+  },
+  {
+    "id": "QA01-49-1-P2",
+    "concept": "QA01-49-1",
+    "type": "Approaching trains with initial gap",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Two approaching trains, 275 m and 325 m long, have an initial front-to-front gap of 900 m. Their speeds are 30 and 20 m/s. Find seconds to complete crossing.",
+    "options": [
+      27,
+      30,
+      33,
+      36,
+      39
+    ],
+    "answer": 30,
+    "solution": "Relative distance=1500 m; speed=50 m/s; time=30 s."
+  },
+  {
+    "id": "QA01-49-2-P1",
+    "concept": "QA01-49-2",
+    "type": "Train inside a long tunnel",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A 280 m train moving at 20 m/s passes through a 680 m tunnel. For how many seconds is the entire train inside the tunnel?",
+    "options": [
+      20,
+      22,
+      24,
+      26,
+      18
+    ],
+    "answer": 20,
+    "solution": "Fully-inside distance=680−280=400; time=20 s."
+  },
+  {
+    "id": "QA01-49-2-P2",
+    "concept": "QA01-49-2",
+    "type": "Train inside a long tunnel",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A 225 m train moving at 25 m/s passes through a 725 m tunnel. For how many seconds is the entire train inside the tunnel?",
+    "options": [
+      22,
+      24,
+      26,
+      18,
+      20
+    ],
+    "answer": 20,
+    "solution": "Fully-inside distance=725−225=500; time=20 s."
+  },
+  {
+    "id": "QA01-49-3-P1",
+    "concept": "QA01-49-3",
+    "type": "Train crossing two successive structures",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A 280 m train at 20 m/s crosses a 320 m platform, then a 200 m gap, then a 200 m platform. Find seconds from front entering first platform to rear leaving second.",
+    "options": [
+      60,
+      65,
+      45,
+      50,
+      55
+    ],
+    "answer": 50,
+    "solution": "Distance=280+320+200+200=1000; time=50 s."
+  },
+  {
+    "id": "QA01-49-3-P2",
+    "concept": "QA01-49-3",
+    "type": "Train crossing two successive structures",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A 225 m train at 25 m/s crosses a 275 m platform, then a 250 m gap, then a 250 m platform. Find seconds from front entering first platform to rear leaving second.",
+    "options": [
+      52,
+      36,
+      40,
+      44,
+      48
+    ],
+    "answer": 40,
+    "solution": "Distance=225+275+250+250=1000; time=40 s."
+  },
+  {
+    "id": "QA01-49-4-P1",
+    "concept": "QA01-49-4",
+    "type": "Two trains passing a fixed observer",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Two trains at 15 and 25 m/s take 20 s and 12 s respectively to pass a stationary observer. Moving in opposite directions, how many seconds do they take to cross each other completely?",
+    "options": [
+      13,
+      15,
+      17,
+      19,
+      21
+    ],
+    "answer": 15,
+    "solution": "Lengths=300 and 300 m; time=(300+300)/(15+25)=15 s."
+  },
+  {
+    "id": "QA01-49-4-P2",
+    "concept": "QA01-49-4",
+    "type": "Two trains passing a fixed observer",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Two trains at 20 and 30 m/s take 15 s and 10 s respectively to pass a stationary observer. Moving in opposite directions, how many seconds do they take to cross each other completely?",
+    "options": [
+      12,
+      13,
+      14,
+      15,
+      11
+    ],
+    "answer": 12,
+    "solution": "Lengths=300 and 300 m; time=(300+300)/(20+30)=12 s."
+  }
+]

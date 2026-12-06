@@ -1,0 +1,914 @@
+[
+  {
+    "id": "QA02-1-1-P1",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Which is irrational?",
+    "options": [
+      "√50",
+      "√49",
+      "0.125",
+      "−3/7",
+      "0"
+    ],
+    "answer": "√50",
+    "solution": "√50=5√2; the others are rational.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P2",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Which is rational but not integer?",
+    "options": [
+      "√36/3",
+      "√36/4",
+      "√10",
+      "−√25",
+      "0"
+    ],
+    "answer": "√36/4",
+    "solution": "6/4=3/2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P3",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "How many of −4, 0, √9, 5/2, √7 are integers?",
+    "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "answer": 3,
+    "solution": "−4,0,3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P4",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "How many of √16, −√25, 0, 8/3, √2 are rational?",
+    "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "answer": 4,
+    "solution": "Only √2 is irrational.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P1",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Which is prime?",
+    "options": [
+      133,
+      141,
+      143,
+      147,
+      137
+    ],
+    "answer": 137,
+    "solution": "No prime divisor ≤√137.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P2",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Which expression is always odd for integer n?",
+    "options": [
+      "2n+1",
+      "n+1",
+      "n²",
+      "2n",
+      "n(n+1)"
+    ],
+    "answer": "2n+1",
+    "solution": "2n is even; adding one makes it odd.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P3",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many primes from 40 through 60?",
+    "options": [
+      3,
+      5,
+      4,
+      6,
+      7
+    ],
+    "answer": 5,
+    "solution": "41,43,47,53,59.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P4",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many of 91,97,111,119,121,127 are prime?",
+    "options": [
+      1,
+      3,
+      2,
+      4,
+      5
+    ],
+    "answer": 2,
+    "solution": "97 and 127.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P1",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the sum of all digits x making 65x2 divisible by 9.",
+    "options": [
+      1,
+      8,
+      2,
+      5,
+      14
+    ],
+    "answer": 5,
+    "solution": "Valid digits: 5; sum=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P2",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the sum of all digits x making 2x64 divisible by 3.",
+    "options": [
+      4,
+      21,
+      15,
+      27,
+      18
+    ],
+    "answer": 18,
+    "solution": "Valid digits: 0, 3, 6, 9; sum=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P3",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the sum of all digits x making 57x2 divisible by 3.",
+    "options": [
+      12,
+      3,
+      15,
+      9,
+      21
+    ],
+    "answer": 12,
+    "solution": "Valid digits: 1, 4, 7; sum=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P4",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the sum of all digits x making 8x36 divisible by 9.",
+    "options": [
+      4,
+      1,
+      10,
+      9,
+      2
+    ],
+    "answer": 1,
+    "solution": "Valid digits: 1; sum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P1",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Count all digits x making 82x4 divisible by 8.",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "answer": 2,
+    "solution": "Valid digits: 2, 6; count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P2",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Count all digits x making 16x8 divisible by 4.",
+    "options": [
+      0,
+      1,
+      2,
+      5,
+      3
+    ],
+    "answer": 5,
+    "solution": "Valid digits: 0, 2, 4, 6, 8; count=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P3",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Count all digits x making 2x56 divisible by 8.",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "answer": 5,
+    "solution": "Valid digits: 0, 2, 4, 6, 8; count=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P4",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Count all digits x making 56x0 divisible by 8.",
+    "options": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ],
+    "answer": 3,
+    "solution": "Valid digits: 0, 4, 8; count=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P1",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find digit x making 5x74 divisible by 11.",
+    "options": [
+      0,
+      8,
+      1,
+      2,
+      3
+    ],
+    "answer": 8,
+    "solution": "Alternating digit sums differ by a multiple of 11 at x=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P2",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find digit x making 6x42 divisible by 11.",
+    "options": [
+      0,
+      1,
+      8,
+      2,
+      3
+    ],
+    "answer": 8,
+    "solution": "Alternating digit sums differ by a multiple of 11 at x=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P3",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find digit x making 9x63 divisible by 11.",
+    "options": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ],
+    "answer": 1,
+    "solution": "Alternating digit sums differ by a multiple of 11 at x=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P4",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find digit x making 2x57 divisible by 11.",
+    "options": [
+      1,
+      2,
+      3,
+      4,
+      0
+    ],
+    "answer": 0,
+    "solution": "Alternating digit sums differ by a multiple of 11 at x=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P1",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Count integers from 91 through 450 inclusive divisible by 9 and 15.",
+    "options": [
+      8,
+      40,
+      24,
+      7,
+      9
+    ],
+    "answer": 8,
+    "solution": "LCM=45; floor(450/45)−floor(90/45)=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P2",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Count integers from 100 through 500 inclusive divisible by 14 and 21.",
+    "options": [
+      28,
+      9,
+      19,
+      8,
+      10
+    ],
+    "answer": 9,
+    "solution": "LCM=42; floor(500/42)−floor(99/42)=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P3",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Count integers from 97 through 480 inclusive divisible by 16 and 24.",
+    "options": [
+      24,
+      16,
+      8,
+      7,
+      9
+    ],
+    "answer": 8,
+    "solution": "LCM=48; floor(480/48)−floor(96/48)=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P4",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Count integers from 1 through 300 inclusive divisible by 6 or 10.",
+    "options": [
+      50,
+      30,
+      10,
+      70,
+      69
+    ],
+    "answer": 70,
+    "solution": "Inclusion–exclusion: 50+30−10=70.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P1",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the number of odd positive divisors of 720.",
+    "options": [
+      30,
+      2418,
+      5,
+      7,
+      6
+    ],
+    "answer": 6,
+    "solution": "Eligible divisors: 1, 3, 5, 9, 15, 45. Count=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P2",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the number of even positive divisors of 540.",
+    "options": [
+      16,
+      24,
+      1680,
+      15,
+      17
+    ],
+    "answer": 16,
+    "solution": "Eligible divisors: 2, 4, 6, 10, 12, 18, 20, 30, 36, 54, 60, 90, 108, 180, 270, 540. Count=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P3",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the number of square positive divisors of 3600.",
+    "options": [
+      45,
+      12,
+      12493,
+      11,
+      13
+    ],
+    "answer": 12,
+    "solution": "Eligible divisors: 1, 4, 9, 16, 25, 36, 100, 144, 225, 400, 900, 3600. Count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P4",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the number of positive divisors of 900 that are multiples of 15.",
+    "options": [
+      27,
+      2821,
+      12,
+      11,
+      13
+    ],
+    "answer": 12,
+    "solution": "Eligible divisors: 15, 30, 45, 60, 75, 90, 150, 180, 225, 300, 450, 900. Count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P1",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the sum of proper positive divisors of 72.",
+    "options": [
+      12,
+      195,
+      122,
+      123,
+      124
+    ],
+    "answer": 123,
+    "solution": "Eligible divisors: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36. Sum=123.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P2",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the sum of odd positive divisors of 108.",
+    "options": [
+      12,
+      280,
+      39,
+      41,
+      40
+    ],
+    "answer": 40,
+    "solution": "Eligible divisors: 1, 3, 9, 27. Sum=40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P3",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the sum of even positive divisors of 144.",
+    "options": [
+      390,
+      15,
+      403,
+      389,
+      391
+    ],
+    "answer": 390,
+    "solution": "Eligible divisors: 2, 4, 6, 8, 12, 16, 18, 24, 36, 48, 72, 144. Sum=390.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P4",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the sum of positive divisors of 210.",
+    "options": [
+      16,
+      576,
+      575,
+      577,
+      578
+    ],
+    "answer": 576,
+    "solution": "Eligible divisors: 1, 2, 3, 5, 6, 7, 10, 14, 15, 21, 30, 35, 42, 70, 105, 210. Sum=576.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P1",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find HCF of 546, 390, 312.",
+    "options": [
+      1,
+      156,
+      78,
+      77,
+      79
+    ],
+    "answer": 78,
+    "solution": "HCF=78.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P2",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find HCF of 672, 420.",
+    "options": [
+      1,
+      168,
+      83,
+      84,
+      85
+    ],
+    "answer": 84,
+    "solution": "HCF=84.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P3",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find HCF of 1001, 715.",
+    "options": [
+      1,
+      286,
+      142,
+      144,
+      143
+    ],
+    "answer": 143,
+    "solution": "HCF=143.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P4",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Ropes 924, 660, 396 cm are cut into equal longest pieces. How many pieces in total?",
+    "options": [
+      15,
+      132,
+      1,
+      30,
+      14
+    ],
+    "answer": 15,
+    "solution": "HCF=132. Total length/HCF=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P1",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find LCM of 75, 90.",
+    "options": [
+      15,
+      450,
+      6750,
+      225,
+      900
+    ],
+    "answer": 450,
+    "solution": "Repeated LCM using ab/HCF(a,b) gives 450.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P2",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find LCM of 96, 144, 180.",
+    "options": [
+      12,
+      2488320,
+      1440,
+      720,
+      2880
+    ],
+    "answer": 1440,
+    "solution": "Repeated LCM using ab/HCF(a,b) gives 1440.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P3",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find LCM of 110, 154.",
+    "options": [
+      22,
+      16940,
+      385,
+      770,
+      1540
+    ],
+    "answer": 770,
+    "solution": "Repeated LCM using ab/HCF(a,b) gives 770.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P4",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find LCM of 108, 90.",
+    "options": [
+      18,
+      9720,
+      270,
+      1080,
+      540
+    ],
+    "answer": 540,
+    "solution": "Repeated LCM using ab/HCF(a,b) gives 540.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P1",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Greatest divisor leaving remainders 8, 8, 8 for 50,134,197 respectively?",
+    "options": [
+      21,
+      42,
+      22,
+      20,
+      1
+    ],
+    "answer": 21,
+    "solution": "Adjusted values 42, 126, 189; HCF=21; remainders 8, 8, 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P2",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Greatest divisor leaving equal remainder for 83,131,163?",
+    "options": [
+      32,
+      16,
+      17,
+      15,
+      1
+    ],
+    "answer": 16,
+    "solution": "Adjusted values 48, 80; HCF=16; remainders 3, 3, 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P3",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Greatest divisor leaving remainders 9, 5, 7 for 65,89,119 respectively?",
+    "options": [
+      56,
+      29,
+      28,
+      27,
+      1
+    ],
+    "answer": 28,
+    "solution": "Adjusted values 56, 84, 112; HCF=28; remainders 9, 5, 7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P4",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Greatest divisor leaving equal remainder for 117,257,432?",
+    "options": [
+      70,
+      36,
+      34,
+      35,
+      1
+    ],
+    "answer": 35,
+    "solution": "Adjusted values 140, 315; HCF=35; remainders 12, 12, 12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P1",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Smallest integer greater than 100 leaving remainder 5 when divided by 12,18,24?",
+    "options": [
+      72,
+      77,
+      221,
+      150,
+      149
+    ],
+    "answer": 149,
+    "solution": "LCM=72; first valid offset multiple=149.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P2",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Three alarms repeat every 15,20,30 minutes, starting together. Count simultaneous events after time zero through 180 minutes.",
+    "options": [
+      3,
+      60,
+      63,
+      4,
+      2
+    ],
+    "answer": 3,
+    "solution": "LCM=60; count of positive multiples=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P3",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Smallest integer greater than 200 leaving remainder 1 when divided by 16,24,36?",
+    "options": [
+      144,
+      289,
+      145,
+      433,
+      290
+    ],
+    "answer": 289,
+    "solution": "LCM=144; first valid offset multiple=289.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P4",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Smallest integer greater than 300 leaving remainder 4 when divided by 18,27,45?",
+    "options": [
+      270,
+      274,
+      544,
+      814,
+      545
+    ],
+    "answer": 544,
+    "solution": "LCM=270; first valid offset multiple=544.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]

@@ -1,0 +1,2662 @@
+[
+  {
+    "id": "QA02-37-1-P1",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Count integers from 1 through 274 with remainders 2 modulo 4 and 3 modulo 9, excluding multiples of 3.",
+    "options": [
+      0,
+      7,
+      2,
+      1,
+      3
+    ],
+    "answer": 0,
+    "solution": "Period=36; matches 30; allowed none. Full periods and prefix give 0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P2",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Count integers from 1 through 305 with remainders 3 modulo 5 and 4 modulo 5, excluding multiples of 4.",
+    "options": [
+      2,
+      0,
+      1,
+      3,
+      4
+    ],
+    "answer": 0,
+    "solution": "Period=20; matches none; allowed none. Full periods and prefix give 0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P3",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Count integers from 1 through 336 with remainders 1 modulo 6 and 2 modulo 6, excluding multiples of 5.",
+    "options": [
+      2,
+      1,
+      0,
+      3,
+      4
+    ],
+    "answer": 0,
+    "solution": "Period=30; matches none; allowed none. Full periods and prefix give 0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P4",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Count integers from 1 through 367 with remainders 2 modulo 7 and 3 modulo 7, excluding multiples of 6.",
+    "options": [
+      2,
+      1,
+      3,
+      0,
+      4
+    ],
+    "answer": 0,
+    "solution": "Period=42; matches none; allowed none. Full periods and prefix give 0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P5",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Count integers from 1 through 398 with remainders 3 modulo 4 and 4 modulo 8, excluding multiples of 3.",
+    "options": [
+      2,
+      1,
+      3,
+      4,
+      0
+    ],
+    "answer": 0,
+    "solution": "Period=24; matches none; allowed none. Full periods and prefix give 0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P6",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Count integers from 1 through 429 with remainders 1 modulo 5 and 2 modulo 9, excluding multiples of 4.",
+    "options": [
+      7,
+      10,
+      6,
+      9,
+      8
+    ],
+    "answer": 7,
+    "solution": "Period=180; matches 11, 56, 101, 146; allowed 11, 101, 146. Full periods and prefix give 7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P7",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Count integers from 1 through 460 with remainders 2 modulo 6 and 3 modulo 5, excluding multiples of 5.",
+    "options": [
+      15,
+      16,
+      18,
+      17,
+      19
+    ],
+    "answer": 16,
+    "solution": "Period=30; matches 8; allowed 8. Full periods and prefix give 16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P8",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Count integers from 1 through 491 with remainders 3 modulo 7 and 4 modulo 6, excluding multiples of 6.",
+    "options": [
+      11,
+      14,
+      12,
+      13,
+      15
+    ],
+    "answer": 12,
+    "solution": "Period=42; matches 10; allowed 10. Full periods and prefix give 12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P9",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Count integers from 1 through 522 with remainders 1 modulo 4 and 2 modulo 7, excluding multiples of 3.",
+    "options": [
+      19,
+      11,
+      14,
+      12,
+      13
+    ],
+    "answer": 12,
+    "solution": "Period=84; matches 9, 37, 65; allowed 37, 65. Full periods and prefix give 12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P10",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Count integers from 1 through 553 with remainders 2 modulo 5 and 3 modulo 8, excluding multiples of 4.",
+    "options": [
+      13,
+      16,
+      15,
+      17,
+      14
+    ],
+    "answer": 14,
+    "solution": "Period=40; matches 27; allowed 27. Full periods and prefix give 14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P1",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Two positive integers have HCF 7 and LCM 588. Find their minimum possible sum.",
+    "options": [
+      133,
+      595,
+      19,
+      126,
+      140
+    ],
+    "answer": 133,
+    "solution": "Normalized product 84. Closest coprime pair 7,12; multiply sum by 7: 133.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P2",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Two positive integers have HCF 8 and LCM 720. Find their minimum possible sum.",
+    "options": [
+      728,
+      152,
+      19,
+      144,
+      160
+    ],
+    "answer": 152,
+    "solution": "Normalized product 90. Closest coprime pair 9,10; multiply sum by 8: 152.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P3",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Two positive integers have HCF 9 and LCM 945. Find their minimum possible sum.",
+    "options": [
+      954,
+      22,
+      198,
+      189,
+      207
+    ],
+    "answer": 198,
+    "solution": "Normalized product 105. Closest coprime pair 7,15; multiply sum by 9: 198.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P4",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Two positive integers have HCF 10 and LCM 1200. Find their minimum possible sum.",
+    "options": [
+      1210,
+      23,
+      220,
+      230,
+      240
+    ],
+    "answer": 230,
+    "solution": "Normalized product 120. Closest coprime pair 8,15; multiply sum by 10: 230.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P5",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Two positive integers have HCF 11 and LCM 1386. Find their minimum possible sum.",
+    "options": [
+      1397,
+      23,
+      242,
+      264,
+      253
+    ],
+    "answer": 253,
+    "solution": "Normalized product 126. Closest coprime pair 9,14; multiply sum by 11: 253.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P6",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Two positive integers have HCF 12 and LCM 1680. Find their minimum possible sum.",
+    "options": [
+      324,
+      1692,
+      27,
+      312,
+      336
+    ],
+    "answer": 324,
+    "solution": "Normalized product 140. Closest coprime pair 7,20; multiply sum by 12: 324.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P7",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Two positive integers have HCF 13 and LCM 1950. Find their minimum possible sum.",
+    "options": [
+      1963,
+      403,
+      31,
+      390,
+      416
+    ],
+    "answer": 403,
+    "solution": "Normalized product 150. Closest coprime pair 6,25; multiply sum by 13: 403.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P8",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Two positive integers have HCF 14 and LCM 2520. Find their minimum possible sum.",
+    "options": [
+      2534,
+      29,
+      406,
+      392,
+      420
+    ],
+    "answer": 406,
+    "solution": "Normalized product 180. Closest coprime pair 9,20; multiply sum by 14: 406.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P9",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Two positive integers have HCF 15 and LCM 3150. Find their minimum possible sum.",
+    "options": [
+      3165,
+      29,
+      420,
+      435,
+      450
+    ],
+    "answer": 435,
+    "solution": "Normalized product 210. Closest coprime pair 14,15; multiply sum by 15: 435.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P10",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Two positive integers have HCF 16 and LCM 5280. Find their minimum possible sum.",
+    "options": [
+      5296,
+      37,
+      576,
+      608,
+      592
+    ],
+    "answer": 592,
+    "solution": "Normalized product 330. Closest coprime pair 15,22; multiply sum by 16: 592.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P1",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive perfect-square divisors d of 100800 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      8,
+      21,
+      16,
+      7,
+      9
+    ],
+    "answer": 8,
+    "solution": "100800=2^6 × 3^2 × 5^2 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 4 and 2 to get 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P2",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive perfect-square divisors d of 94500 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      12,
+      4,
+      8,
+      3,
+      5
+    ],
+    "answer": 4,
+    "solution": "94500=2^2 × 3^3 × 5^3 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 2 and 2 to get 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P3",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive perfect-square divisors d of 105000 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      20,
+      5,
+      6,
+      7,
+      8
+    ],
+    "answer": 6,
+    "solution": "105000=2^3 × 3^1 × 5^4 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 2 and 3 to get 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P4",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many positive perfect-square divisors d of 3150000 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      30,
+      18,
+      8,
+      9,
+      10
+    ],
+    "answer": 9,
+    "solution": "3150000=2^4 × 3^2 × 5^5 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 3 and 3 to get 9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P5",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive perfect-square divisors d of 151200 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      18,
+      12,
+      5,
+      7,
+      6
+    ],
+    "answer": 6,
+    "solution": "151200=2^5 × 3^3 × 5^2 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 3 and 2 to get 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P6",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive perfect-square divisors d of 168000 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      8,
+      28,
+      7,
+      9,
+      10
+    ],
+    "answer": 8,
+    "solution": "168000=2^6 × 3^1 × 5^3 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 4 and 2 to get 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P7",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive perfect-square divisors d of 157500 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      15,
+      6,
+      12,
+      5,
+      7
+    ],
+    "answer": 6,
+    "solution": "157500=2^2 × 3^2 × 5^4 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 2 and 3 to get 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P8",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive perfect-square divisors d of 4725000 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      24,
+      12,
+      6,
+      5,
+      7
+    ],
+    "answer": 6,
+    "solution": "4725000=2^3 × 3^3 × 5^5 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 2 and 3 to get 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P9",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive perfect-square divisors d of 8400 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      15,
+      5,
+      7,
+      6,
+      8
+    ],
+    "answer": 6,
+    "solution": "8400=2^4 × 3^1 × 5^2 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 3 and 2 to get 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P10",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many positive perfect-square divisors d of 252000 have a terminating decimal reciprocal 1/d?",
+    "options": [
+      24,
+      12,
+      5,
+      7,
+      6
+    ],
+    "answer": 6,
+    "solution": "252000=2^5 × 3^2 × 5^3 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 3 and 2 to get 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P1",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Count positive perfect-square divisors of 45! containing only primes 2 and 5 (if any), divisible by 10^5.",
+    "options": [
+      54,
+      222,
+      126,
+      21,
+      55
+    ],
+    "answer": 54,
+    "solution": "v₂=41, v₅=10; even exponents start at 6. Choices 18,3; product=54.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P2",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Count positive perfect-square divisors of 50! containing only primes 2 and 5 (if any), divisible by 10^6.",
+    "options": [
+      294,
+      84,
+      168,
+      25,
+      85
+    ],
+    "answer": 84,
+    "solution": "v₂=47, v₅=12; even exponents start at 6. Choices 21,4; product=84.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P3",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Count positive perfect-square divisors of 55! containing only primes 2 and 5 (if any), divisible by 10^1.",
+    "options": [
+      650,
+      182,
+      150,
+      31,
+      151
+    ],
+    "answer": 150,
+    "solution": "v₂=50, v₅=13; even exponents start at 2. Choices 25,6; product=150.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P4",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Count positive perfect-square divisors of 60! containing only primes 2 and 5 (if any), divisible by 10^2.",
+    "options": [
+      715,
+      232,
+      35,
+      196,
+      197
+    ],
+    "answer": 196,
+    "solution": "v₂=56, v₅=14; even exponents start at 2. Choices 28,7; product=196.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P5",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count positive perfect-square divisors of 65! containing only primes 2 and 5 (if any), divisible by 10^3.",
+    "options": [
+      793,
+      256,
+      36,
+      181,
+      180
+    ],
+    "answer": 180,
+    "solution": "v₂=63, v₅=15; even exponents start at 4. Choices 30,6; product=180.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P6",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count positive perfect-square divisors of 70! containing only primes 2 and 5 (if any), divisible by 10^4.",
+    "options": [
+      224,
+      832,
+      306,
+      39,
+      225
+    ],
+    "answer": 224,
+    "solution": "v₂=67, v₅=16; even exponents start at 4. Choices 32,7; product=224.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P7",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count positive perfect-square divisors of 75! containing only primes 2 and 5 (if any), divisible by 10^5.",
+    "options": [
+      938,
+      231,
+      360,
+      40,
+      232
+    ],
+    "answer": 231,
+    "solution": "v₂=71, v₅=18; even exponents start at 6. Choices 33,7; product=231.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P8",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count positive perfect-square divisors of 80! containing only primes 2 and 5 (if any), divisible by 10^6.",
+    "options": [
+      1022,
+      400,
+      259,
+      44,
+      260
+    ],
+    "answer": 259,
+    "solution": "v₂=78, v₅=19; even exponents start at 6. Choices 37,7; product=259.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P9",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count positive perfect-square divisors of 85! containing only primes 2 and 5 (if any), divisible by 10^1.",
+    "options": [
+      1620,
+      451,
+      50,
+      400,
+      401
+    ],
+    "answer": 400,
+    "solution": "v₂=81, v₅=20; even exponents start at 2. Choices 40,10; product=400.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P10",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count positive perfect-square divisors of 90! containing only primes 2 and 5 (if any), divisible by 10^2.",
+    "options": [
+      1700,
+      484,
+      53,
+      431,
+      430
+    ],
+    "answer": 430,
+    "solution": "v₂=86, v₅=21; even exponents start at 2. Choices 43,10; product=430.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P1",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of 63!/49!.",
+    "options": [
+      4,
+      3,
+      0,
+      2,
+      6
+    ],
+    "answer": 4,
+    "solution": "Interval 50…63: twos 11, fives 4, stripped residue 3. Cancel 4 pairs; restore surplus powers: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P2",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of 70!/55!.",
+    "options": [
+      3,
+      2,
+      0,
+      4,
+      6
+    ],
+    "answer": 2,
+    "solution": "Interval 56…70: twos 17, fives 3, stripped residue 3. Cancel 3 pairs; restore surplus powers: 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P3",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of 77!/61!.",
+    "options": [
+      9,
+      0,
+      8,
+      4,
+      2
+    ],
+    "answer": 8,
+    "solution": "Interval 62…77: twos 17, fives 4, stripped residue 9. Cancel 4 pairs; restore surplus powers: 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P4",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of 84!/67!.",
+    "options": [
+      3,
+      0,
+      4,
+      6,
+      2
+    ],
+    "answer": 6,
+    "solution": "Interval 68…84: twos 17, fives 4, stripped residue 3. Cancel 4 pairs; restore surplus powers: 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P5",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 91!/73!.",
+    "options": [
+      3,
+      0,
+      5,
+      2,
+      4
+    ],
+    "answer": 4,
+    "solution": "Interval 74…91: twos 16, fives 5, stripped residue 3. Cancel 5 pairs; restore surplus powers: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P6",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 98!/79!.",
+    "options": [
+      6,
+      3,
+      0,
+      4,
+      2
+    ],
+    "answer": 6,
+    "solution": "Interval 80…98: twos 21, fives 4, stripped residue 3. Cancel 4 pairs; restore surplus powers: 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P7",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 105!/85!.",
+    "options": [
+      3,
+      4,
+      0,
+      5,
+      2
+    ],
+    "answer": 4,
+    "solution": "Interval 86…105: twos 20, fives 5, stripped residue 3. Cancel 5 pairs; restore surplus powers: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P8",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 112!/91!.",
+    "options": [
+      3,
+      0,
+      2,
+      5,
+      4
+    ],
+    "answer": 2,
+    "solution": "Interval 92…112: twos 23, fives 5, stripped residue 3. Cancel 5 pairs; restore surplus powers: 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P9",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 119!/97!.",
+    "options": [
+      1,
+      0,
+      5,
+      4,
+      2
+    ],
+    "answer": 4,
+    "solution": "Interval 98…119: twos 19, fives 5, stripped residue 1. Cancel 5 pairs; restore surplus powers: 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P10",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 126!/103!.",
+    "options": [
+      9,
+      0,
+      7,
+      4,
+      2
+    ],
+    "answer": 2,
+    "solution": "Interval 104…126: twos 22, fives 7, stripped residue 9. Cancel 7 pairs; restore surplus powers: 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P1",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find smallest positive m such that 90×m is a perfect cube divisible by 10^1.",
+    "options": [
+      300,
+      10,
+      600,
+      301,
+      302
+    ],
+    "answer": 300,
+    "solution": "Required correction 2^2 × 3^1 × 5^2=300. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P2",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find smallest positive m such that 900×m is a perfect cube divisible by 10^2.",
+    "options": [
+      100,
+      30,
+      60,
+      31,
+      32
+    ],
+    "answer": 30,
+    "solution": "Required correction 2^1 × 3^1 × 5^1=30. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P3",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find smallest positive m such that 72×m is a perfect cube divisible by 10^3.",
+    "options": [
+      3,
+      1000,
+      375,
+      750,
+      376
+    ],
+    "answer": 375,
+    "solution": "Required correction 2^0 × 3^1 × 5^3=375. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P4",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find smallest positive m such that 720×m is a perfect cube divisible by 10^4.",
+    "options": [
+      300,
+      10000,
+      75000,
+      37500,
+      37501
+    ],
+    "answer": 37500,
+    "solution": "Required correction 2^2 × 3^1 × 5^5=37500. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P5",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find smallest positive m such that 1350×m is a perfect cube divisible by 10^1.",
+    "options": [
+      10,
+      40,
+      21,
+      22,
+      20
+    ],
+    "answer": 20,
+    "solution": "Required correction 2^2 × 3^0 × 5^1=20. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P6",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find smallest positive m such that 108×m is a perfect cube divisible by 10^2.",
+    "options": [
+      250,
+      2,
+      100,
+      500,
+      251
+    ],
+    "answer": 250,
+    "solution": "Required correction 2^1 × 3^0 × 5^3=250. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P7",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find smallest positive m such that 1080×m is a perfect cube divisible by 10^3.",
+    "options": [
+      1000,
+      25,
+      50,
+      26,
+      27
+    ],
+    "answer": 25,
+    "solution": "Required correction 2^0 × 3^0 × 5^2=25. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P8",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find smallest positive m such that 10800×m is a perfect cube divisible by 10^4.",
+    "options": [
+      20,
+      10000,
+      2500,
+      5000,
+      2501
+    ],
+    "answer": 2500,
+    "solution": "Required correction 2^2 × 3^0 × 5^4=2500. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P9",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find smallest positive m such that 162×m is a perfect cube divisible by 10^1.",
+    "options": [
+      36,
+      10,
+      9000,
+      4500,
+      4501
+    ],
+    "answer": 4500,
+    "solution": "Required correction 2^2 × 3^2 × 5^3=4500. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P10",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find smallest positive m such that 1620×m is a perfect cube divisible by 10^2.",
+    "options": [
+      100,
+      900,
+      451,
+      452,
+      450
+    ],
+    "answer": 450,
+    "solution": "Required correction 2^1 × 3^2 × 5^2=450. Each final exponent is the smallest permitted multiple of 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P1",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the last two decimal digits of 13^(2^6), as an integer from 0 through 99.",
+    "options": [
+      61,
+      81,
+      1,
+      71,
+      62
+    ],
+    "answer": 61,
+    "solution": "gcd(13,100)=1. Inner exponent residue modulo 40=24; outer residue=61 (ending 61).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P2",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the last two decimal digits of 17^(3^2), as an integer from 0 through 99.",
+    "options": [
+      69,
+      97,
+      17,
+      7,
+      98
+    ],
+    "answer": 97,
+    "solution": "gcd(17,100)=1. Inner exponent residue modulo 40=9; outer residue=97 (ending 97).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P3",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the last two decimal digits of 19^(4^3), as an integer from 0 through 99.",
+    "options": [
+      61,
+      1,
+      21,
+      31,
+      22
+    ],
+    "answer": 21,
+    "solution": "gcd(19,100)=1. Inner exponent residue modulo 40=24; outer residue=21 (ending 21).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P4",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the last two decimal digits of 21^(5^4), as an integer from 0 through 99.",
+    "options": [
+      21,
+      11,
+      2,
+      1,
+      3
+    ],
+    "answer": 1,
+    "solution": "gcd(21,100)=1. Inner exponent residue modulo 40=25; outer residue=1 (ending 01).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P5",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two decimal digits of 23^(2^5), as an integer from 0 through 99.",
+    "options": [
+      49,
+      1,
+      31,
+      22,
+      21
+    ],
+    "answer": 21,
+    "solution": "gcd(23,100)=1. Inner exponent residue modulo 40=32; outer residue=21 (ending 21).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P6",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two decimal digits of 27^(3^6), as an integer from 0 through 99.",
+    "options": [
+      87,
+      69,
+      27,
+      7,
+      97
+    ],
+    "answer": 87,
+    "solution": "gcd(27,100)=1. Inner exponent residue modulo 40=9; outer residue=87 (ending 87).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P7",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two decimal digits of 29^(4^2), as an integer from 0 through 99.",
+    "options": [
+      61,
+      21,
+      1,
+      31,
+      22
+    ],
+    "answer": 21,
+    "solution": "gcd(29,100)=1. Inner exponent residue modulo 40=16; outer residue=21 (ending 21).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P8",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two decimal digits of 31^(5^3), as an integer from 0 through 99.",
+    "options": [
+      31,
+      1,
+      51,
+      61,
+      52
+    ],
+    "answer": 51,
+    "solution": "gcd(31,100)=1. Inner exponent residue modulo 40=5; outer residue=51 (ending 51).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P9",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two decimal digits of 37^(2^4), as an integer from 0 through 99.",
+    "options": [
+      21,
+      1,
+      51,
+      41,
+      42
+    ],
+    "answer": 41,
+    "solution": "gcd(37,100)=1. Inner exponent residue modulo 40=16; outer residue=41 (ending 41).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P10",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two decimal digits of 39^(3^5), as an integer from 0 through 99.",
+    "options": [
+      99,
+      9,
+      29,
+      20,
+      19
+    ],
+    "answer": 19,
+    "solution": "gcd(39,100)=1. Inner exponent residue modulo 40=3; outer residue=19 (ending 19).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P1",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the least nonnegative integer to add to 6+6²+…+6^33 for divisibility by both 4 and 6.",
+    "options": [
+      6,
+      2,
+      0,
+      12,
+      7
+    ],
+    "answer": 6,
+    "solution": "LCM=12; sum residue=6; least correction=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P2",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the least nonnegative integer to add to 7+7²+…+7^36 for divisibility by both 5 and 7.",
+    "options": [
+      35,
+      0,
+      1,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "LCM=35; sum residue=0; least correction=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P3",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the least nonnegative integer to add to 2+2²+…+2^39 for divisibility by both 6 and 5.",
+    "options": [
+      14,
+      4,
+      16,
+      1,
+      30
+    ],
+    "answer": 16,
+    "solution": "LCM=30; sum residue=14; least correction=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P4",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the least nonnegative integer to add to 3+3²+…+3^42 for divisibility by both 7 and 6.",
+    "options": [
+      42,
+      1,
+      2,
+      0,
+      3
+    ],
+    "answer": 0,
+    "solution": "LCM=42; sum residue=0; least correction=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P5",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the least nonnegative integer to add to 4+4²+…+4^45 for divisibility by both 4 and 7.",
+    "options": [
+      28,
+      1,
+      2,
+      3,
+      0
+    ],
+    "answer": 0,
+    "solution": "LCM=28; sum residue=0; least correction=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P6",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the least nonnegative integer to add to 5+5²+…+5^48 for divisibility by both 5 and 5.",
+    "options": [
+      0,
+      5,
+      1,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "LCM=5; sum residue=0; least correction=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P7",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the least nonnegative integer to add to 6+6²+…+6^51 for divisibility by both 6 and 6.",
+    "options": [
+      6,
+      0,
+      1,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "LCM=6; sum residue=0; least correction=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P8",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the least nonnegative integer to add to 7+7²+…+7^54 for divisibility by both 7 and 7.",
+    "options": [
+      7,
+      1,
+      0,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "LCM=7; sum residue=0; least correction=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P9",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the least nonnegative integer to add to 2+2²+…+2^57 for divisibility by both 4 and 5.",
+    "options": [
+      2,
+      3,
+      20,
+      18,
+      19
+    ],
+    "answer": 18,
+    "solution": "LCM=20; sum residue=2; least correction=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P10",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the least nonnegative integer to add to 3+3²+…+3^60 for divisibility by both 5 and 6.",
+    "options": [
+      30,
+      1,
+      2,
+      3,
+      0
+    ],
+    "answer": 0,
+    "solution": "LCM=30; sum residue=0; least correction=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P1",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many digits x (0 through 8) make (2x0) in base 9 divisible by 7 in decimal value?",
+    "options": [
+      1,
+      0,
+      2,
+      3,
+      4
+    ],
+    "answer": 1,
+    "solution": "Expansion 162+9x+0; valid digits 3. Count=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P2",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many digits x (0 through 4) make (3x1) in base 5 divisible by 8 in decimal value?",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "answer": 1,
+    "solution": "Expansion 75+5x+1; valid digits 4. Count=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P3",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many digits x (0 through 5) make (1x2) in base 6 divisible by 9 in decimal value?",
+    "options": [
+      1,
+      2,
+      0,
+      3,
+      4
+    ],
+    "answer": 0,
+    "solution": "Expansion 36+6x+2; valid digits none. Count=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P4",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many digits x (0 through 6) make (2x3) in base 7 divisible by 3 in decimal value?",
+    "options": [
+      0,
+      1,
+      3,
+      2,
+      4
+    ],
+    "answer": 2,
+    "solution": "Expansion 98+7x+3; valid digits 1, 4. Count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P5",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many digits x (0 through 7) make (3x0) in base 8 divisible by 4 in decimal value?",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "answer": 8,
+    "solution": "Expansion 192+8x+0; valid digits 0, 1, 2, 3, 4, 5, 6, 7. Count=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P6",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many digits x (0 through 8) make (1x1) in base 9 divisible by 5 in decimal value?",
+    "options": [
+      2,
+      0,
+      1,
+      3,
+      4
+    ],
+    "answer": 2,
+    "solution": "Expansion 81+9x+1; valid digits 2, 7. Count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P7",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many digits x (0 through 4) make (2x2) in base 5 divisible by 6 in decimal value?",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "answer": 1,
+    "solution": "Expansion 50+5x+2; valid digits 4. Count=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P8",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many digits x (0 through 5) make (3x3) in base 6 divisible by 7 in decimal value?",
+    "options": [
+      1,
+      2,
+      0,
+      3,
+      4
+    ],
+    "answer": 0,
+    "solution": "Expansion 108+6x+3; valid digits none. Count=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P9",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many digits x (0 through 6) make (1x0) in base 7 divisible by 8 in decimal value?",
+    "options": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ],
+    "answer": 1,
+    "solution": "Expansion 49+7x+0; valid digits 1. Count=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P10",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many digits x (0 through 7) make (2x1) in base 8 divisible by 9 in decimal value?",
+    "options": [
+      0,
+      2,
+      3,
+      4,
+      1
+    ],
+    "answer": 1,
+    "solution": "Expansion 128+8x+1; valid digits 3. Count=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P1",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 7 without repetition and divisible by 6.",
+    "options": [
+      54,
+      120,
+      60,
+      55,
+      108
+    ],
+    "answer": 54,
+    "solution": "20 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit and even last digit: 54.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P2",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 8 without repetition and divisible by 3.",
+    "options": [
+      180,
+      160,
+      90,
+      161,
+      320
+    ],
+    "answer": 160,
+    "solution": "30 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit: 160.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P3",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 9 without repetition and divisible by 6.",
+    "options": [
+      252,
+      126,
+      115,
+      116,
+      230
+    ],
+    "answer": 115,
+    "solution": "42 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit and even last digit: 115.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P4",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 3 without repetition and divisible by 3.",
+    "options": [
+      12,
+      6,
+      11,
+      10,
+      20
+    ],
+    "answer": 10,
+    "solution": "2 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit: 10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P5",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 4 without repetition and divisible by 6.",
+    "options": [
+      24,
+      12,
+      14,
+      26,
+      13
+    ],
+    "answer": 13,
+    "solution": "4 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit and even last digit: 13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P6",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 5 without repetition and divisible by 3.",
+    "options": [
+      40,
+      48,
+      24,
+      41,
+      80
+    ],
+    "answer": 40,
+    "solution": "8 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit: 40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P7",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 6 without repetition and divisible by 6.",
+    "options": [
+      78,
+      39,
+      40,
+      41,
+      42
+    ],
+    "answer": 39,
+    "solution": "13 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit and even last digit: 39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P8",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 7 without repetition and divisible by 3.",
+    "options": [
+      120,
+      60,
+      106,
+      107,
+      212
+    ],
+    "answer": 106,
+    "solution": "20 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit: 106.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P9",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 8 without repetition and divisible by 6.",
+    "options": [
+      180,
+      91,
+      92,
+      90,
+      93
+    ],
+    "answer": 90,
+    "solution": "30 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit and even last digit: 90.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P10",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Count three-digit positive integers formed from digits 0 through 9 without repetition and divisible by 3.",
+    "options": [
+      252,
+      126,
+      229,
+      456,
+      228
+    ],
+    "answer": 228,
+    "solution": "42 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit: 228.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P1",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Convert 0.4(27) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      8,
+      24,
+      3,
+      7,
+      9
+    ],
+    "answer": 8,
+    "solution": "423/990 reduces to 47/110. Factor 110=2^1 × 5^1 × 11^1; divisor count=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P2",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Convert 0.12(3) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      27,
+      18,
+      3,
+      17,
+      19
+    ],
+    "answer": 18,
+    "solution": "111/900 reduces to 37/300. Factor 300=2^2 × 3^1 × 5^2; divisor count=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P3",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Convert 0.08(15) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      54,
+      4,
+      36,
+      35,
+      37
+    ],
+    "answer": 36,
+    "solution": "807/9900 reduces to 269/3300. Factor 3300=2^2 × 3^1 × 5^2 × 11^1; divisor count=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P4",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Convert 0.5(09) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      24,
+      2,
+      3,
+      4,
+      5
+    ],
+    "answer": 4,
+    "solution": "504/990 reduces to 28/55. Factor 55=5^1 × 11^1; divisor count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P5",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Convert 0.19(6) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      27,
+      3,
+      17,
+      19,
+      18
+    ],
+    "answer": 18,
+    "solution": "177/900 reduces to 59/300. Factor 300=2^2 × 3^1 × 5^2; divisor count=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P6",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Convert 0.0(23) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      24,
+      4,
+      23,
+      25,
+      26
+    ],
+    "answer": 24,
+    "solution": "23/990 reduces to 23/990. Factor 990=2^1 × 3^2 × 5^1 × 11^1; divisor count=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P7",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Convert 0.27(81) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      54,
+      12,
+      3,
+      11,
+      13
+    ],
+    "answer": 12,
+    "solution": "2754/9900 reduces to 153/550. Factor 550=2^1 × 5^2 × 11^1; divisor count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P8",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Convert 0.6(142) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      32,
+      3,
+      16,
+      15,
+      17
+    ],
+    "answer": 16,
+    "solution": "6136/9990 reduces to 3068/4995. Factor 4995=3^3 × 5^1 × 37^1; divisor count=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P9",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Convert 0.01(09) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      54,
+      2,
+      5,
+      6,
+      7
+    ],
+    "answer": 6,
+    "solution": "108/9900 reduces to 3/275. Factor 275=5^2 × 11^1; divisor count=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-1-P10",
+    "concept": "QA02-41-1",
+    "type": "Recurring decimal and denominator divisors",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Convert 0.18(27) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+    "options": [
+      54,
+      3,
+      17,
+      19,
+      18
+    ],
+    "answer": 18,
+    "solution": "1809/9900 reduces to 201/1100. Factor 1100=2^2 × 5^2 × 11^1; divisor count=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P1",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find minimum decimal places to express 1/[(8+2√7)(8−2√7)] exactly; choose −1 if nonterminating.",
+    "options": [
+      -1,
+      2,
+      0,
+      1,
+      3
+    ],
+    "answer": -1,
+    "solution": "Conjugate product 36; reduced positive denominator 36; powers 2,5 are 2,0, residual factor 9. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P2",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find minimum decimal places to express 2/[(4+3√10)(4−3√10)] exactly; choose −1 if nonterminating.",
+    "options": [
+      0,
+      -1,
+      1,
+      2,
+      3
+    ],
+    "answer": -1,
+    "solution": "Conjugate product -74; reduced positive denominator 37; powers 2,5 are 0,0, residual factor 37. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P3",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find minimum decimal places to express 3/[(5+1√11)(5−1√11)] exactly; choose −1 if nonterminating.",
+    "options": [
+      1,
+      0,
+      -1,
+      2,
+      3
+    ],
+    "answer": -1,
+    "solution": "Conjugate product 14; reduced positive denominator 14; powers 2,5 are 1,0, residual factor 7. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P4",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find minimum decimal places to express 4/[(6+2√13)(6−2√13)] exactly; choose −1 if nonterminating.",
+    "options": [
+      0,
+      -1,
+      3,
+      2,
+      4
+    ],
+    "answer": 2,
+    "solution": "Conjugate product -16; reduced positive denominator 4; powers 2,5 are 2,0, residual factor 1. Answer=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P5",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find minimum decimal places to express 1/[(7+3√14)(7−3√14)] exactly; choose −1 if nonterminating.",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      -1
+    ],
+    "answer": -1,
+    "solution": "Conjugate product -77; reduced positive denominator 77; powers 2,5 are 0,0, residual factor 77. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P6",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find minimum decimal places to express 2/[(8+1√15)(8−1√15)] exactly; choose −1 if nonterminating.",
+    "options": [
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "answer": -1,
+    "solution": "Conjugate product 49; reduced positive denominator 49; powers 2,5 are 0,0, residual factor 49. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P7",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find minimum decimal places to express 3/[(4+2√17)(4−2√17)] exactly; choose −1 if nonterminating.",
+    "options": [
+      2,
+      -1,
+      0,
+      1,
+      3
+    ],
+    "answer": -1,
+    "solution": "Conjugate product -52; reduced positive denominator 52; powers 2,5 are 2,0, residual factor 13. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P8",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find minimum decimal places to express 4/[(5+3√19)(5−3√19)] exactly; choose −1 if nonterminating.",
+    "options": [
+      0,
+      1,
+      -1,
+      2,
+      3
+    ],
+    "answer": -1,
+    "solution": "Conjugate product -146; reduced positive denominator 73; powers 2,5 are 0,0, residual factor 73. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P9",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find minimum decimal places to express 1/[(6+1√21)(6−1√21)] exactly; choose −1 if nonterminating.",
+    "options": [
+      1,
+      0,
+      2,
+      -1,
+      3
+    ],
+    "answer": -1,
+    "solution": "Conjugate product 15; reduced positive denominator 15; powers 2,5 are 0,1, residual factor 3. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-2-P10",
+    "concept": "QA02-41-2",
+    "type": "Surd conjugates and decimal termination",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find minimum decimal places to express 2/[(7+2√22)(7−2√22)] exactly; choose −1 if nonterminating.",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      -1
+    ],
+    "answer": -1,
+    "solution": "Conjugate product -39; reduced positive denominator 39; powers 2,5 are 0,0, residual factor 39. Answer=-1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P1",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Let N=100^(3/2). How many positive divisors of N are multiples of 2?",
+    "options": [
+      12,
+      16,
+      500,
+      11,
+      13
+    ],
+    "answer": 12,
+    "solution": "Root 10; N=1000. N/2=500; count its positive divisors. Answer=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P2",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Let N=1331^(4/3). How many positive divisors of N are multiples of 3?",
+    "options": [
+      5,
+      0,
+      4880,
+      1,
+      2
+    ],
+    "answer": 0,
+    "solution": "Root 11; N=14641. Required multiple does not divide N. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P3",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Let N=144^(2/2). How many positive divisors of N are multiples of 4?",
+    "options": [
+      15,
+      36,
+      9,
+      8,
+      10
+    ],
+    "answer": 9,
+    "solution": "Root 12; N=144. N/4=36; count its positive divisors. Answer=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P4",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Let N=2197^(3/3). How many positive divisors of N are multiples of 5?",
+    "options": [
+      4,
+      439,
+      1,
+      0,
+      2
+    ],
+    "answer": 0,
+    "solution": "Root 13; N=2197. Required multiple does not divide N. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P5",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Let N=196^(4/2). How many positive divisors of N are multiples of 2?",
+    "options": [
+      25,
+      19208,
+      19,
+      21,
+      20
+    ],
+    "answer": 20,
+    "solution": "Root 14; N=38416. N/2=19208; count its positive divisors. Answer=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P6",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Let N=3375^(2/3). How many positive divisors of N are multiples of 3?",
+    "options": [
+      6,
+      9,
+      75,
+      5,
+      7
+    ],
+    "answer": 6,
+    "solution": "Root 15; N=225. N/3=75; count its positive divisors. Answer=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P7",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Let N=256^(3/2). How many positive divisors of N are multiples of 4?",
+    "options": [
+      13,
+      11,
+      1024,
+      10,
+      12
+    ],
+    "answer": 11,
+    "solution": "Root 16; N=4096. N/4=1024; count its positive divisors. Answer=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P8",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Let N=4913^(4/3). How many positive divisors of N are multiples of 5?",
+    "options": [
+      5,
+      16704,
+      0,
+      1,
+      2
+    ],
+    "answer": 0,
+    "solution": "Root 17; N=83521. Required multiple does not divide N. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P9",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Let N=324^(2/2). How many positive divisors of N are multiples of 2?",
+    "options": [
+      15,
+      162,
+      9,
+      10,
+      11
+    ],
+    "answer": 10,
+    "solution": "Root 18; N=324. N/2=162; count its positive divisors. Answer=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-41-3-P10",
+    "concept": "QA02-41-3",
+    "type": "Fractional indices and restricted divisor counts",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Let N=6859^(3/3). How many positive divisors of N are multiples of 3?",
+    "options": [
+      4,
+      2286,
+      1,
+      2,
+      0
+    ],
+    "answer": 0,
+    "solution": "Root 19; N=6859. Required multiple does not divide N. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P1",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Among two-digit integers with nonzero digits summing to 7, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      1,
+      77,
+      9,
+      2,
+      3
+    ],
+    "answer": 1,
+    "solution": "Candidates and HCF: 43→1, 52→1, 61→1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P2",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Among two-digit integers with nonzero digits summing to 8, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      2,
+      1,
+      88,
+      9,
+      3
+    ],
+    "answer": 1,
+    "solution": "Candidates and HCF: 53→1, 62→2, 71→1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P3",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Among two-digit integers with nonzero digits summing to 9, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      99,
+      10,
+      9,
+      11,
+      12
+    ],
+    "answer": 9,
+    "solution": "Candidates and HCF: 54→9, 63→9, 72→9, 81→9. Minimum=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P4",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Among two-digit integers with nonzero digits summing to 10, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      2,
+      110,
+      9,
+      1,
+      3
+    ],
+    "answer": 1,
+    "solution": "Candidates and HCF: 64→2, 73→1, 82→2, 91→1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P5",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Among two-digit integers with nonzero digits summing to 11, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      121,
+      9,
+      2,
+      3,
+      1
+    ],
+    "answer": 1,
+    "solution": "Candidates and HCF: 65→1, 74→1, 83→1, 92→1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P6",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Among two-digit integers with nonzero digits summing to 12, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      3,
+      12,
+      132,
+      9,
+      4
+    ],
+    "answer": 3,
+    "solution": "Candidates and HCF: 75→3, 84→12, 93→3. Minimum=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P7",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Among two-digit integers with nonzero digits summing to 13, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      143,
+      1,
+      9,
+      2,
+      3
+    ],
+    "answer": 1,
+    "solution": "Candidates and HCF: 76→1, 85→1, 94→1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P8",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Among two-digit integers with nonzero digits summing to 14, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      2,
+      154,
+      1,
+      9,
+      3
+    ],
+    "answer": 1,
+    "solution": "Candidates and HCF: 86→2, 95→1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P9",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Among two-digit integers with nonzero digits summing to 15, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      165,
+      9,
+      4,
+      3,
+      5
+    ],
+    "answer": 3,
+    "solution": "Candidates and HCF: 87→3, 96→3. Minimum=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-3-P10",
+    "concept": "QA02-40-3",
+    "type": "Digit reversal and minimum HCF",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Among two-digit integers with nonzero digits summing to 16, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+    "options": [
+      176,
+      9,
+      2,
+      3,
+      1
+    ],
+    "answer": 1,
+    "solution": "Candidates and HCF: 97→1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]

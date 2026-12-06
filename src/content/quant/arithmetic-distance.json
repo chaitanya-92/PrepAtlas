@@ -1,0 +1,592 @@
+[
+  {
+    "id": "QA01-41",
+    "title": "Speed, distance and time foundations",
+    "concepts": [
+      {
+        "id": "QA01-41-1",
+        "title": "Distance, speed and time",
+        "clue": "Distance, speed and time",
+        "explanation": "For constant speed v, distance d=vt, time t=d/v and speed v=d/t.",
+        "method": "Identify the unknown and align all units before using d=vt.",
+        "shortcut": "Use familiar multiples and cancel factors first.",
+        "trap": "Do not mix minutes with hours or metres with kilometres.",
+        "seconds": 20,
+        "example": "A car travels at 48 km/h for 3 hours. Find distance in km.",
+        "answer": "144",
+        "solution": "48×3=144 km.",
+        "variant": {
+          "question": "A car travels at 72 km/h for 2.5 hours. Find distance in km.",
+          "answer": "180",
+          "solution": "72×2.5=180 km."
+        },
+        "advanced": {
+          "question": "A car travels at 64 km/h for 1.5 hours. Find distance in km.",
+          "answer": "96",
+          "solution": "64×1.5=96 km."
+        },
+        "check": {
+          "question": "A car travels at 54 km/h for 4 hours. Find distance in km.",
+          "answer": "216",
+          "feedback": "54×4=216 km."
+        }
+      },
+      {
+        "id": "QA01-41-2",
+        "title": "Speed unit conversion",
+        "clue": "Speed unit conversion",
+        "explanation": "1 km/h=5/18 m/s and 1 m/s=18/5 km/h.",
+        "method": "Multiply km/h by 5/18 to convert to m/s.",
+        "shortcut": "Divide a multiple of 18 by 18 before multiplying by 5.",
+        "trap": "Do not invert the conversion multiplier.",
+        "seconds": 15,
+        "example": "Convert 36 km/h to m/s.",
+        "answer": "10",
+        "solution": "36×5/18=10 m/s.",
+        "variant": {
+          "question": "Convert 54 km/h to m/s.",
+          "answer": "15",
+          "solution": "54×5/18=15 m/s."
+        },
+        "advanced": {
+          "question": "Convert 72 km/h to m/s.",
+          "answer": "20",
+          "solution": "72×5/18=20 m/s."
+        },
+        "check": {
+          "question": "Convert 90 km/h to m/s.",
+          "answer": "25",
+          "feedback": "90×5/18=25 m/s."
+        }
+      },
+      {
+        "id": "QA01-41-3",
+        "title": "Minutes and seconds in travel time",
+        "clue": "Minutes and seconds in travel time",
+        "explanation": "Time must be expressed in the unit used by the speed. At km/h, minutes correspond to minutes/60 hours.",
+        "method": "Multiply speed by minutes/60 to find kilometres.",
+        "shortcut": "For 15 minutes, multiply speed by 1/4.",
+        "trap": "A decimal hour is not a decimal number of minutes.",
+        "seconds": 20,
+        "example": "At 60 km/h, how many kilometres are covered in 45 minutes?",
+        "answer": "45",
+        "solution": "60×45/60=45 km.",
+        "variant": {
+          "question": "At 48 km/h, how many kilometres are covered in 25 minutes?",
+          "answer": "20",
+          "solution": "48×25/60=20 km."
+        },
+        "advanced": {
+          "question": "At 72 km/h, how many kilometres are covered in 35 minutes?",
+          "answer": "42",
+          "solution": "72×35/60=42 km."
+        },
+        "check": {
+          "question": "At 90 km/h, how many kilometres are covered in 16 minutes?",
+          "answer": "24",
+          "feedback": "90×16/60=24 km."
+        }
+      },
+      {
+        "id": "QA01-41-4",
+        "title": "Speed and time for a fixed distance",
+        "clue": "Speed and time for a fixed distance",
+        "explanation": "At fixed distance, speed and time are inversely proportional: v₁t₁=v₂t₂.",
+        "method": "Equate the two distances and solve for the unknown time.",
+        "shortcut": "If speed doubles, time halves.",
+        "trap": "Do not use direct proportion for time at fixed distance.",
+        "seconds": 25,
+        "example": "A journey takes 6 hours at 40 km/h. Find time in hours at 60 km/h over the same distance.",
+        "answer": "4",
+        "solution": "40×6/60=4 hours.",
+        "variant": {
+          "question": "A journey takes 3 hours at 48 km/h. Find time in hours at 72 km/h over the same distance.",
+          "answer": "2",
+          "solution": "48×3/72=2 hours."
+        },
+        "advanced": {
+          "question": "A journey takes 4 hours at 60 km/h. Find time in hours at 40 km/h over the same distance.",
+          "answer": "6",
+          "solution": "60×4/40=6 hours."
+        },
+        "check": {
+          "question": "A journey takes 4 hours at 80 km/h. Find time in hours at 64 km/h over the same distance.",
+          "answer": "5",
+          "feedback": "80×4/64=5 hours."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-42",
+    "title": "Speed changes and average speed",
+    "concepts": [
+      {
+        "id": "QA01-42-1",
+        "title": "Speed increase and time saving",
+        "clue": "Speed increase and time saving",
+        "explanation": "If speed increases by p%, new time=old time×100/(100+p). Time saved=old−new.",
+        "method": "Convert the percentage change into a speed multiplier and invert.",
+        "shortcut": "Time reduction %=100p/(100+p).",
+        "trap": "A p% speed increase does not cause a p% reduction in time.",
+        "seconds": 30,
+        "example": "A fixed journey normally takes 60 minutes. Speed rises by 25%. Find minutes saved.",
+        "answer": "12",
+        "solution": "60×25/125=12 minutes.",
+        "variant": {
+          "question": "A fixed journey normally takes 90 minutes. Speed rises by 50%. Find minutes saved.",
+          "answer": "30",
+          "solution": "90×50/150=30 minutes."
+        },
+        "advanced": {
+          "question": "A fixed journey normally takes 120 minutes. Speed rises by 20%. Find minutes saved.",
+          "answer": "20",
+          "solution": "120×20/120=20 minutes."
+        },
+        "check": {
+          "question": "A fixed journey normally takes 84 minutes. Speed rises by 40%. Find minutes saved.",
+          "answer": "24",
+          "feedback": "84×40/140=24 minutes."
+        }
+      },
+      {
+        "id": "QA01-42-2",
+        "title": "Early and late arrival",
+        "clue": "Early and late arrival",
+        "explanation": "If the same distance at slower speed a arrives L hours late and at faster speed b arrives E hours early, travel-time difference=L+E.",
+        "method": "Use D(1/a−1/b)=L+E; solve for D.",
+        "shortcut": "D=ab(L+E)/(b−a).",
+        "trap": "Add late and early offsets only when they are relative to the same scheduled time.",
+        "seconds": 40,
+        "example": "At 40 km/h a traveller arrives 30 minutes late; at 60 km/h arrives 30 minutes early. Find distance in km.",
+        "answer": "120",
+        "solution": "Travel-time difference=1 h; D=40×60×1/(60−40)=120 km.",
+        "variant": {
+          "question": "At 30 km/h a traveller arrives 30 minutes late; at 45 km/h arrives 30 minutes early. Find distance in km.",
+          "answer": "90",
+          "solution": "Travel-time difference=1 h; D=30×45×1/(45−30)=90 km."
+        },
+        "advanced": {
+          "question": "At 60 km/h a traveller arrives 15 minutes late; at 90 km/h arrives 15 minutes early. Find distance in km.",
+          "answer": "90",
+          "solution": "Travel-time difference=0.5 h; D=60×90×0.5/(90−60)=90 km."
+        },
+        "check": {
+          "question": "At 48 km/h a traveller arrives 15 minutes late; at 72 km/h arrives 15 minutes early. Find distance in km.",
+          "answer": "72",
+          "feedback": "Travel-time difference=0.5 h; D=48×72×0.5/(72−48)=72 km."
+        }
+      },
+      {
+        "id": "QA01-42-3",
+        "title": "Average speed over equal distances",
+        "clue": "Average speed over equal distances",
+        "explanation": "For equal distances at speeds a and b, average speed=2ab/(a+b), the harmonic mean.",
+        "method": "Assume convenient equal leg distances, sum time, divide total distance by total time.",
+        "shortcut": "Use 2ab/(a+b) only for two equal-distance legs.",
+        "trap": "The arithmetic mean of speeds is generally wrong for equal distances.",
+        "seconds": 30,
+        "example": "A traveller covers equal distances at 30 and 60 km/h. Find average speed in km/h.",
+        "answer": "40",
+        "solution": "2×30×60/(30+60)=40 km/h.",
+        "variant": {
+          "question": "A traveller covers equal distances at 40 and 60 km/h. Find average speed in km/h.",
+          "answer": "48",
+          "solution": "2×40×60/(40+60)=48 km/h."
+        },
+        "advanced": {
+          "question": "A traveller covers equal distances at 45 and 90 km/h. Find average speed in km/h.",
+          "answer": "60",
+          "solution": "2×45×90/(45+90)=60 km/h."
+        },
+        "check": {
+          "question": "A traveller covers equal distances at 60 and 120 km/h. Find average speed in km/h.",
+          "answer": "80",
+          "feedback": "2×60×120/(60+120)=80 km/h."
+        }
+      },
+      {
+        "id": "QA01-42-4",
+        "title": "Average speed over equal times",
+        "clue": "Average speed over equal times",
+        "explanation": "For equal travel durations, average speed equals the arithmetic mean of the speeds.",
+        "method": "Add distances vt for each leg and divide by total time.",
+        "shortcut": "For two equal-time legs, average=(a+b)/2.",
+        "trap": "Equal distances and equal times require different shortcuts.",
+        "seconds": 20,
+        "example": "A vehicle travels for equal durations at 40 and 60 km/h. Find average speed in km/h.",
+        "answer": "50",
+        "solution": "(40+60)/2=50 km/h.",
+        "variant": {
+          "question": "A vehicle travels for equal durations at 48 and 72 km/h. Find average speed in km/h.",
+          "answer": "60",
+          "solution": "(48+72)/2=60 km/h."
+        },
+        "advanced": {
+          "question": "A vehicle travels for equal durations at 35 and 65 km/h. Find average speed in km/h.",
+          "answer": "50",
+          "solution": "(35+65)/2=50 km/h."
+        },
+        "check": {
+          "question": "A vehicle travels for equal durations at 54 and 90 km/h. Find average speed in km/h.",
+          "answer": "72",
+          "feedback": "(54+90)/2=72 km/h."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-43",
+    "title": "Journey averages and relative speed",
+    "concepts": [
+      {
+        "id": "QA01-43-1",
+        "title": "Weighted average speed with stoppages",
+        "clue": "Weighted average speed with stoppages",
+        "explanation": "Average speed over the whole journey=total distance/total elapsed time, including stoppages if specified.",
+        "method": "Calculate each leg's distance or time and include idle time in the denominator.",
+        "shortcut": "Running speed excludes stops; overall speed includes them.",
+        "trap": "Do not average running speeds without considering their durations.",
+        "seconds": 35,
+        "example": "Travel 2 h at 40 km/h and 1 h at 60 km/h, with a 60-minute stop. Find overall average speed in km/h.",
+        "answer": "35",
+        "solution": "Distance=140 km; elapsed=4 h; average=140/4=35.",
+        "variant": {
+          "question": "Travel 1 h at 60 km/h and 2 h at 40 km/h, with a 30-minute stop. Find overall average speed in km/h.",
+          "answer": "40",
+          "solution": "Distance=140 km; elapsed=3.5 h; average=140/3.5=40."
+        },
+        "advanced": {
+          "question": "Travel 2 h at 48 km/h and 1 h at 72 km/h, with a 60-minute stop. Find overall average speed in km/h.",
+          "answer": "42",
+          "solution": "Distance=168 km; elapsed=4 h; average=168/4=42."
+        },
+        "check": {
+          "question": "Travel 2 h at 30 km/h and 2 h at 60 km/h, with a 60-minute stop. Find overall average speed in km/h.",
+          "answer": "36",
+          "feedback": "Distance=180 km; elapsed=5 h; average=180/5=36."
+        }
+      },
+      {
+        "id": "QA01-43-2",
+        "title": "Relative speed in opposite directions",
+        "clue": "Relative speed in opposite directions",
+        "explanation": "When moving towards each other on a straight line, closing speed is the sum of positive speeds.",
+        "method": "Divide initial separation by sum of speeds.",
+        "shortcut": "Distance covered by each is proportional to its speed until meeting.",
+        "trap": "Sum applies to approaching motion; check direction.",
+        "seconds": 25,
+        "example": "Two travellers start 180 km apart and move towards each other at 40 and 50 km/h. Find meeting time in hours.",
+        "answer": "2",
+        "solution": "180/(40+50)=2 hours.",
+        "variant": {
+          "question": "Two travellers start 225 km apart and move towards each other at 30 and 45 km/h. Find meeting time in hours.",
+          "answer": "3",
+          "solution": "225/(30+45)=3 hours."
+        },
+        "advanced": {
+          "question": "Two travellers start 300 km apart and move towards each other at 48 and 72 km/h. Find meeting time in hours.",
+          "answer": "2.5",
+          "solution": "300/(48+72)=2.5 hours."
+        },
+        "check": {
+          "question": "Two travellers start 270 km apart and move towards each other at 36 and 54 km/h. Find meeting time in hours.",
+          "answer": "3",
+          "feedback": "270/(36+54)=3 hours."
+        }
+      },
+      {
+        "id": "QA01-43-3",
+        "title": "Relative speed in the same direction",
+        "clue": "Relative speed in the same direction",
+        "explanation": "When a faster traveller follows a slower traveller, closing speed is the difference of their speeds.",
+        "method": "Divide initial lead by the positive speed difference.",
+        "shortcut": "A catch is impossible if the pursuer is not faster.",
+        "trap": "Do not add speeds in a same-direction chase.",
+        "seconds": 25,
+        "example": "A faster vehicle at 60 km/h follows one at 40 km/h with a 40 km lead. Find catch-up time in hours.",
+        "answer": "2",
+        "solution": "40/(60−40)=2 hours.",
+        "variant": {
+          "question": "A faster vehicle at 75 km/h follows one at 45 km/h with a 90 km lead. Find catch-up time in hours.",
+          "answer": "3",
+          "solution": "90/(75−45)=3 hours."
+        },
+        "advanced": {
+          "question": "A faster vehicle at 72 km/h follows one at 48 km/h with a 60 km lead. Find catch-up time in hours.",
+          "answer": "2.5",
+          "solution": "60/(72−48)=2.5 hours."
+        },
+        "check": {
+          "question": "A faster vehicle at 90 km/h follows one at 60 km/h with a 45 km lead. Find catch-up time in hours.",
+          "answer": "1.5",
+          "feedback": "45/(90−60)=1.5 hours."
+        }
+      },
+      {
+        "id": "QA01-43-4",
+        "title": "Delayed departure and pursuit",
+        "clue": "Delayed departure and pursuit",
+        "explanation": "A head start of t hours at speed b creates lead bt. A faster follower at speed a catches after bt/(a−b) hours from its departure.",
+        "method": "Find the initial lead then divide by relative speed.",
+        "shortcut": "Draw the departure timeline before calculating.",
+        "trap": "The catch-up time from the follower's departure excludes the head start.",
+        "seconds": 35,
+        "example": "A travels at 40 km/h. After 1 hours B starts from the same place at 60 km/h. Find hours B travels before catching A.",
+        "answer": "2",
+        "solution": "Lead=40×1=40 km; time=40/(60−40)=2 hours.",
+        "variant": {
+          "question": "A travels at 48 km/h. After 1.5 hours B starts from the same place at 72 km/h. Find hours B travels before catching A.",
+          "answer": "3",
+          "solution": "Lead=48×1.5=72 km; time=72/(72−48)=3 hours."
+        },
+        "advanced": {
+          "question": "A travels at 60 km/h. After 2 hours B starts from the same place at 90 km/h. Find hours B travels before catching A.",
+          "answer": "4",
+          "solution": "Lead=60×2=120 km; time=120/(90−60)=4 hours."
+        },
+        "check": {
+          "question": "A travels at 45 km/h. After 2 hours B starts from the same place at 75 km/h. Find hours B travels before catching A.",
+          "answer": "3",
+          "feedback": "Lead=45×2=90 km; time=90/(75−45)=3 hours."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-44",
+    "title": "Meeting points and races",
+    "concepts": [
+      {
+        "id": "QA01-44-1",
+        "title": "Meeting point and distance split",
+        "clue": "Meeting point and distance split",
+        "explanation": "Two travellers starting together from opposite ends meet after D/(a+b); first traveller's distance is Da/(a+b).",
+        "method": "Find meeting time and multiply by the requested speed.",
+        "shortcut": "The travelled distances split in the speed ratio.",
+        "trap": "Check which traveller's starting point is the reference.",
+        "seconds": 30,
+        "example": "A and B are 250 km apart, moving towards each other at 40 and 60 km/h. How many km from A's start do they meet?",
+        "answer": "100",
+        "solution": "250×40/(40+60)=100 km.",
+        "variant": {
+          "question": "A and B are 320 km apart, moving towards each other at 30 and 50 km/h. How many km from A's start do they meet?",
+          "answer": "120",
+          "solution": "320×30/(30+50)=120 km."
+        },
+        "advanced": {
+          "question": "A and B are 300 km apart, moving towards each other at 72 and 48 km/h. How many km from A's start do they meet?",
+          "answer": "180",
+          "solution": "300×72/(72+48)=180 km."
+        },
+        "check": {
+          "question": "A and B are 270 km apart, moving towards each other at 36 and 54 km/h. How many km from A's start do they meet?",
+          "answer": "108",
+          "feedback": "270×36/(36+54)=108 km."
+        }
+      },
+      {
+        "id": "QA01-44-2",
+        "title": "Time after meeting",
+        "clue": "Time after meeting",
+        "explanation": "If two travellers start simultaneously from opposite ends and meet, post-meeting times to the opposite endpoints satisfy tA/tB=(vB/vA)².",
+        "method": "Use the ratio of speeds to relate the remaining distances; divide by the respective speeds.",
+        "shortcut": "When meeting time is T, tA=T×vB/vA and tB=T×vA/vB.",
+        "trap": "The squared ratio requires simultaneous starts, fixed speeds and the same endpoints.",
+        "seconds": 40,
+        "example": "A and B start simultaneously from opposite ends at 40 and 60 km/h and meet after 2 hours. Find A's remaining travel time in hours.",
+        "answer": "3",
+        "solution": "A still covers B's earlier distance=60×2; remaining time=60×2/40=3 h.",
+        "variant": {
+          "question": "A and B start simultaneously from opposite ends at 60 and 40 km/h and meet after 3 hours. Find A's remaining travel time in hours.",
+          "answer": "2",
+          "solution": "A still covers B's earlier distance=40×3; remaining time=40×3/60=2 h."
+        },
+        "advanced": {
+          "question": "A and B start simultaneously from opposite ends at 30 and 75 km/h and meet after 2 hours. Find A's remaining travel time in hours.",
+          "answer": "5",
+          "solution": "A still covers B's earlier distance=75×2; remaining time=75×2/30=5 h."
+        },
+        "check": {
+          "question": "A and B start simultaneously from opposite ends at 72 and 48 km/h and meet after 3 hours. Find A's remaining travel time in hours.",
+          "answer": "2",
+          "feedback": "A still covers B's earlier distance=48×3; remaining time=48×3/72=2 h."
+        }
+      },
+      {
+        "id": "QA01-44-3",
+        "title": "Straight-line races and winning distance",
+        "clue": "Straight-line races and winning distance",
+        "explanation": "For race length D, when winner finishes, loser covers D×vLoser/vWinner. Winning margin=D−loser's distance.",
+        "method": "Use common race time for both contestants.",
+        "shortcut": "Speed ratio=whole distance:distance covered by loser.",
+        "trap": "A lead measured in metres is not a time difference.",
+        "seconds": 35,
+        "example": "In a 100 m race, A runs at 10 m/s and B at 8 m/s. By how many metres does A win?",
+        "answer": "20",
+        "solution": "100×(10−8)/10=20 m.",
+        "variant": {
+          "question": "In a 200 m race, A runs at 8 m/s and B at 6 m/s. By how many metres does A win?",
+          "answer": "50",
+          "solution": "200×(8−6)/8=50 m."
+        },
+        "advanced": {
+          "question": "In a 400 m race, A runs at 10 m/s and B at 9 m/s. By how many metres does A win?",
+          "answer": "40",
+          "solution": "400×(10−9)/10=40 m."
+        },
+        "check": {
+          "question": "In a 300 m race, A runs at 12 m/s and B at 8 m/s. By how many metres does A win?",
+          "answer": "100",
+          "feedback": "300×(12−8)/12=100 m."
+        }
+      },
+      {
+        "id": "QA01-44-4",
+        "title": "Race time margin and head start",
+        "clue": "Race time margin and head start",
+        "explanation": "The finishing time difference over D is D/vSlow−D/vFast. To dead heat, the slower runner needs a distance head start equal to the faster runner's winning margin.",
+        "method": "For a time margin, calculate both full-race times and subtract.",
+        "shortcut": "For a distance handicap, equate finish times.",
+        "trap": "Do not treat a metre handicap as a second handicap.",
+        "seconds": 35,
+        "example": "A runs 120 m at 6 m/s and B at 4 m/s. How many seconds earlier does A finish?",
+        "answer": "10",
+        "solution": "120/4−120/6=10 seconds.",
+        "variant": {
+          "question": "A runs 240 m at 8 m/s and B at 6 m/s. How many seconds earlier does A finish?",
+          "answer": "10",
+          "solution": "240/6−240/8=10 seconds."
+        },
+        "advanced": {
+          "question": "A runs 300 m at 10 m/s and B at 5 m/s. How many seconds earlier does A finish?",
+          "answer": "30",
+          "solution": "300/5−300/10=30 seconds."
+        },
+        "check": {
+          "question": "A runs 360 m at 12 m/s and B at 9 m/s. How many seconds earlier does A finish?",
+          "answer": "10",
+          "feedback": "360/9−360/12=10 seconds."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-45",
+    "title": "Circular tracks",
+    "concepts": [
+      {
+        "id": "QA01-45-1",
+        "title": "Circular tracks in opposite directions",
+        "clue": "Circular tracks in opposite directions",
+        "explanation": "On a circular track of length L, simultaneous starters running in opposite directions next meet after L/(a+b).",
+        "method": "Use the sum of speeds as the relative lap rate.",
+        "shortcut": "The same formula applies to each subsequent meeting interval at constant speeds.",
+        "trap": "First meeting after start need not be at the starting point.",
+        "seconds": 30,
+        "example": "Two runners start together on a 400 m circular track in opposite directions at 6 and 4 m/s. Find seconds to first meeting after start.",
+        "answer": "40",
+        "solution": "400/(6+4)=40 s.",
+        "variant": {
+          "question": "Two runners start together on a 600 m circular track in opposite directions at 8 and 7 m/s. Find seconds to first meeting after start.",
+          "answer": "40",
+          "solution": "600/(8+7)=40 s."
+        },
+        "advanced": {
+          "question": "Two runners start together on a 360 m circular track in opposite directions at 5 and 4 m/s. Find seconds to first meeting after start.",
+          "answer": "40",
+          "solution": "360/(5+4)=40 s."
+        },
+        "check": {
+          "question": "Two runners start together on a 500 m circular track in opposite directions at 7 and 3 m/s. Find seconds to first meeting after start.",
+          "answer": "50",
+          "feedback": "500/(7+3)=50 s."
+        }
+      },
+      {
+        "id": "QA01-45-2",
+        "title": "Circular tracks in the same direction",
+        "clue": "Circular tracks in the same direction",
+        "explanation": "On a circular track, simultaneous starters moving in the same direction meet again after L/|a−b| when speeds differ.",
+        "method": "Divide lap length by the difference of speeds.",
+        "shortcut": "Faster runner gains one full lap relative to slower runner.",
+        "trap": "Equal speeds imply they stay together if started together.",
+        "seconds": 30,
+        "example": "Two runners start together on a 400 m circular track in the same direction at 8 and 4 m/s. Find seconds to first meeting after start.",
+        "answer": "100",
+        "solution": "400/(8−4)=100 s.",
+        "variant": {
+          "question": "Two runners start together on a 600 m circular track in the same direction at 9 and 6 m/s. Find seconds to first meeting after start.",
+          "answer": "200",
+          "solution": "600/(9−6)=200 s."
+        },
+        "advanced": {
+          "question": "Two runners start together on a 360 m circular track in the same direction at 7 and 4 m/s. Find seconds to first meeting after start.",
+          "answer": "120",
+          "solution": "360/(7−4)=120 s."
+        },
+        "check": {
+          "question": "Two runners start together on a 500 m circular track in the same direction at 8 and 3 m/s. Find seconds to first meeting after start.",
+          "answer": "100",
+          "feedback": "500/(8−3)=100 s."
+        }
+      },
+      {
+        "id": "QA01-45-3",
+        "title": "Return together to the starting point",
+        "clue": "Return together to the starting point",
+        "explanation": "For integral lap times, first simultaneous return to the start is LCM of individual lap durations.",
+        "method": "Find each lap time L/v, then calculate their LCM.",
+        "shortcut": "Use a common time unit for fractional lap times before LCM.",
+        "trap": "Meeting somewhere on the track is not the same as both returning to the start.",
+        "seconds": 40,
+        "example": "Two runners start together on a 360 m track at 6 and 4 m/s. Find seconds until both first return simultaneously to the starting point.",
+        "answer": "180",
+        "solution": "Lap times=60, 90 seconds; LCM=180 seconds.",
+        "variant": {
+          "question": "Two runners start together on a 400 m track at 8 and 5 m/s. Find seconds until both first return simultaneously to the starting point.",
+          "answer": "400",
+          "solution": "Lap times=50, 80 seconds; LCM=400 seconds."
+        },
+        "advanced": {
+          "question": "Two runners start together on a 600 m track at 10 and 6 m/s. Find seconds until both first return simultaneously to the starting point.",
+          "answer": "300",
+          "solution": "Lap times=60, 100 seconds; LCM=300 seconds."
+        },
+        "check": {
+          "question": "Two runners start together on a 480 m track at 8 and 6 m/s. Find seconds until both first return simultaneously to the starting point.",
+          "answer": "240",
+          "feedback": "Lap times=60, 80 seconds; LCM=240 seconds."
+        }
+      },
+      {
+        "id": "QA01-45-4",
+        "title": "Counting meetings on a circular track",
+        "clue": "Counting meetings on a circular track",
+        "explanation": "With constant unequal speeds, the count of meetings after start and up to time T is floor(T×relative speed/L). Use sum for opposite and difference for same direction.",
+        "method": "Find the meeting interval; divide total time and take the floor, including a meeting at the exact end.",
+        "shortcut": "Count from the first positive meeting time, not from time zero.",
+        "trap": "Do not include the initial coincidence unless specifically requested.",
+        "seconds": 40,
+        "example": "Two runners start together on a 400 m track in opposite directions at 6 and 4 m/s. How many meetings occur after start and within 200 seconds, including an exact endpoint meeting?",
+        "answer": "5",
+        "solution": "Relative speed=10; meetings=floor(200×10/400)=5.",
+        "variant": {
+          "question": "Two runners start together on a 600 m track in opposite directions at 8 and 7 m/s. How many meetings occur after start and within 250 seconds, including an exact endpoint meeting?",
+          "answer": "6",
+          "solution": "Relative speed=15; meetings=floor(250×15/600)=6."
+        },
+        "advanced": {
+          "question": "Two runners start together on a 360 m track in opposite directions at 5 and 4 m/s. How many meetings occur after start and within 180 seconds, including an exact endpoint meeting?",
+          "answer": "4",
+          "solution": "Relative speed=9; meetings=floor(180×9/360)=4."
+        },
+        "check": {
+          "question": "Two runners start together on a 500 m track in opposite directions at 7 and 3 m/s. How many meetings occur after start and within 220 seconds, including an exact endpoint meeting?",
+          "answer": "4",
+          "feedback": "Relative speed=10; meetings=floor(220×10/500)=4."
+        }
+      }
+    ]
+  }
+]

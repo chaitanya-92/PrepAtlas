@@ -1,0 +1,614 @@
+[
+  {
+    "id": "QA01-23-1-P1",
+    "concept": "QA01-23-1",
+    "type": "Mixture concentration and component quantity",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A 160 L mixture is 62.5% milk by volume. Find litres of milk.",
+    "options": [
+      90,
+      100,
+      110,
+      120,
+      130
+    ],
+    "answer": 100,
+    "solution": "160×62.5/100=100 L."
+  },
+  {
+    "id": "QA01-23-1-P2",
+    "concept": "QA01-23-1",
+    "type": "Mixture concentration and component quantity",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A 240 L mixture is 12.5% milk by volume. Find litres of milk.",
+    "options": [
+      30,
+      33,
+      36,
+      39,
+      27
+    ],
+    "answer": 30,
+    "solution": "240×12.5/100=30 L."
+  },
+  {
+    "id": "QA01-23-2-P1",
+    "concept": "QA01-23-2",
+    "type": "Ratio to concentration",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Milk:water=11:9. Find milk percentage by volume.",
+    "options": [
+      60.5,
+      66,
+      71.5,
+      49.5,
+      55
+    ],
+    "answer": 55,
+    "solution": "100×11/(11+9)=55%."
+  },
+  {
+    "id": "QA01-23-2-P2",
+    "concept": "QA01-23-2",
+    "type": "Ratio to concentration",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Milk:water=7:9. Find milk percentage by volume.",
+    "options": [
+      52.75,
+      57.25,
+      39.25,
+      43.75,
+      48.25
+    ],
+    "answer": 43.75,
+    "solution": "100×7/(7+9)=43.75%."
+  },
+  {
+    "id": "QA01-23-3-P1",
+    "concept": "QA01-23-3",
+    "type": "Weighted concentration of two mixtures",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Mix 60 L of 10% solution and 40 L of 35% solution. Find resulting concentration percentage.",
+    "options": [
+      26,
+      18,
+      20,
+      22,
+      24
+    ],
+    "answer": 20,
+    "solution": "(60×10+40×35)/(60+40)=20%."
+  },
+  {
+    "id": "QA01-23-3-P2",
+    "concept": "QA01-23-3",
+    "type": "Weighted concentration of two mixtures",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Mix 35 L of 20% solution and 65 L of 60% solution. Find resulting concentration percentage.",
+    "options": [
+      41.5,
+      46,
+      50.5,
+      55,
+      59.5
+    ],
+    "answer": 46,
+    "solution": "(35×20+65×60)/(35+65)=46%."
+  },
+  {
+    "id": "QA01-23-4-P1",
+    "concept": "QA01-23-4",
+    "type": "Weighted price of a mixture",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Mix 60 kg priced ₹30/kg with 40 kg priced ₹55/kg. Find cost per kg.",
+    "options": [
+      40,
+      44,
+      48,
+      52,
+      36
+    ],
+    "answer": 40,
+    "solution": "(60×30+40×55)/(60+40)=₹40/kg."
+  },
+  {
+    "id": "QA01-23-4-P2",
+    "concept": "QA01-23-4",
+    "type": "Weighted price of a mixture",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Mix 35 kg priced ₹40/kg with 65 kg priced ₹60/kg. Find cost per kg.",
+    "options": [
+      58.25,
+      63.5,
+      68.75,
+      47.75,
+      53
+    ],
+    "answer": 53,
+    "solution": "(35×40+65×60)/(35+65)=₹53/kg."
+  },
+  {
+    "id": "QA01-24-1-P1",
+    "concept": "QA01-24-1",
+    "type": "Alligation rule for two ingredients",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Mix ₹48/kg and ₹88/kg ingredients for mean ₹68/kg. Find the sum of terms in simplest low:high quantity ratio.",
+    "options": [
+      2.5,
+      2.75,
+      1.75,
+      2,
+      2.25
+    ],
+    "answer": 2,
+    "solution": "Low:high=(88−68):(68−48)=1:1; sum=2."
+  },
+  {
+    "id": "QA01-24-1-P2",
+    "concept": "QA01-24-1",
+    "type": "Alligation rule for two ingredients",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Mix ₹35/kg and ₹75/kg ingredients for mean ₹60/kg. Find the sum of terms in simplest low:high quantity ratio.",
+    "options": [
+      10.25,
+      7.25,
+      8,
+      8.75,
+      9.5
+    ],
+    "answer": 8,
+    "solution": "Low:high=(75−60):(60−35)=3:5; sum=8."
+  },
+  {
+    "id": "QA01-24-2-P1",
+    "concept": "QA01-24-2",
+    "type": "Alligation with a fixed total",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Use 30% and 70% solutions to prepare 90 L at 50%. Find litres of lower-concentration solution.",
+    "options": [
+      40.5,
+      45,
+      49.5,
+      54,
+      58.5
+    ],
+    "answer": 45,
+    "solution": "90×(70−50)/(70−30)=45 L."
+  },
+  {
+    "id": "QA01-24-2-P2",
+    "concept": "QA01-24-2",
+    "type": "Alligation with a fixed total",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Use 40% and 80% solutions to prepare 160 L at 55%. Find litres of lower-concentration solution.",
+    "options": [
+      100,
+      110,
+      120,
+      130,
+      90
+    ],
+    "answer": 100,
+    "solution": "160×(80−55)/(80−40)=100 L."
+  },
+  {
+    "id": "QA01-24-3-P1",
+    "concept": "QA01-24-3",
+    "type": "Alligation with one known quantity",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "There are 80 L of 30% solution. How many litres of 90% solution must be added for 50%?",
+    "options": [
+      44,
+      48,
+      52,
+      36,
+      40
+    ],
+    "answer": 40,
+    "solution": "80×(50−30)/(90−50)=40 L."
+  },
+  {
+    "id": "QA01-24-3-P2",
+    "concept": "QA01-24-3",
+    "type": "Alligation with one known quantity",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "There are 25 L of 40% solution. How many litres of 80% solution must be added for 70%?",
+    "options": [
+      90,
+      97.5,
+      67.5,
+      75,
+      82.5
+    ],
+    "answer": 75,
+    "solution": "25×(70−40)/(80−70)=75 L."
+  },
+  {
+    "id": "QA01-24-4-P1",
+    "concept": "QA01-24-4",
+    "type": "Reverse alligation: missing ingredient strength",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Mix 60 L at 20% with 40 L of unknown strength; final concentration 40%. Find unknown percentage.",
+    "options": [
+      91,
+      63,
+      70,
+      77,
+      84
+    ],
+    "answer": 70,
+    "solution": "[(60+40)×40−60×20]/40=70%."
+  },
+  {
+    "id": "QA01-24-4-P2",
+    "concept": "QA01-24-4",
+    "type": "Reverse alligation: missing ingredient strength",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Mix 35 L at 40% with 65 L of unknown strength; final concentration 53%. Find unknown percentage.",
+    "options": [
+      54,
+      60,
+      66,
+      72,
+      78
+    ],
+    "answer": 60,
+    "solution": "[(35+65)×53−35×40]/65=60%."
+  },
+  {
+    "id": "QA01-25-1-P1",
+    "concept": "QA01-25-1",
+    "type": "Dilution by adding water",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A 100 L solution has 60% solute. How many litres of water produce 40%?",
+    "options": [
+      50,
+      55,
+      60,
+      65,
+      45
+    ],
+    "answer": 50,
+    "solution": "100×(60−40)/40=50 L."
+  },
+  {
+    "id": "QA01-25-1-P2",
+    "concept": "QA01-25-1",
+    "type": "Dilution by adding water",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A 150 L solution has 35% solute. How many litres of water produce 25%?",
+    "options": [
+      66,
+      72,
+      78,
+      54,
+      60
+    ],
+    "answer": 60,
+    "solution": "150×(35−25)/25=60 L."
+  },
+  {
+    "id": "QA01-25-2-P1",
+    "concept": "QA01-25-2",
+    "type": "Strengthening by adding pure component",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A 120 L milk-water mixture is 30% milk. Add pure milk to reach 65%. Find litres added.",
+    "options": [
+      144,
+      156,
+      108,
+      120,
+      132
+    ],
+    "answer": 120,
+    "solution": "120×(65−30)/(35)=120 L."
+  },
+  {
+    "id": "QA01-25-2-P2",
+    "concept": "QA01-25-2",
+    "type": "Strengthening by adding pure component",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A 150 L milk-water mixture is 40% milk. Add pure milk to reach 70%. Find litres added.",
+    "options": [
+      195,
+      135,
+      150,
+      165,
+      180
+    ],
+    "answer": 150,
+    "solution": "150×(70−40)/(30)=150 L."
+  },
+  {
+    "id": "QA01-25-3-P1",
+    "concept": "QA01-25-3",
+    "type": "Evaporation of solvent",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A 150 L solution is 30% nonvolatile solute. Only water evaporates until it is 50%. Find litres of water lost.",
+    "options": [
+      54,
+      60,
+      66,
+      72,
+      78
+    ],
+    "answer": 60,
+    "solution": "150−150×30/50=60 L."
+  },
+  {
+    "id": "QA01-25-3-P2",
+    "concept": "QA01-25-3",
+    "type": "Evaporation of solvent",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A 200 L solution is 24% nonvolatile solute. Only water evaporates until it is 40%. Find litres of water lost.",
+    "options": [
+      80,
+      88,
+      96,
+      104,
+      72
+    ],
+    "answer": 80,
+    "solution": "200−200×24/40=80 L."
+  },
+  {
+    "id": "QA01-25-4-P1",
+    "concept": "QA01-25-4",
+    "type": "Withdrawing a homogeneous mixture",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A well-mixed 100 L container is 35% milk. Remove 40 L of mixture. Find litres of milk remaining.",
+    "options": [
+      23,
+      25,
+      27,
+      19,
+      21
+    ],
+    "answer": 21,
+    "solution": "(100−40)×35/100=21 L."
+  },
+  {
+    "id": "QA01-25-4-P2",
+    "concept": "QA01-25-4",
+    "type": "Withdrawing a homogeneous mixture",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A well-mixed 160 L container is 62.5% milk. Remove 32 L of mixture. Find litres of milk remaining.",
+    "options": [
+      96,
+      104,
+      72,
+      80,
+      88
+    ],
+    "answer": 80,
+    "solution": "(160−32)×62.5/100=80 L."
+  },
+  {
+    "id": "QA01-26-1-P1",
+    "concept": "QA01-26-1",
+    "type": "Single replacement with water",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A 120 L mixture contains 75% milk. Remove 24 L of well-mixed liquid and replace with water. Find new milk percentage.",
+    "options": [
+      78,
+      54,
+      60,
+      66,
+      72
+    ],
+    "answer": 60,
+    "solution": "75×(120−24)/120=60%."
+  },
+  {
+    "id": "QA01-26-1-P2",
+    "concept": "QA01-26-1",
+    "type": "Single replacement with water",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A 160 L mixture contains 40% milk. Remove 40 L of well-mixed liquid and replace with water. Find new milk percentage.",
+    "options": [
+      27,
+      30,
+      33,
+      36,
+      39
+    ],
+    "answer": 30,
+    "solution": "40×(160−40)/160=30%."
+  },
+  {
+    "id": "QA01-26-2-P1",
+    "concept": "QA01-26-2",
+    "type": "Repeated equal-volume replacement",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A vessel initially holds 128 L pure milk. Remove 32 L of well-mixed liquid and replace with water, 3 times. Find litres of milk left.",
+    "options": [
+      54,
+      59.5,
+      65,
+      70.5,
+      48.5
+    ],
+    "answer": 54,
+    "solution": "128×[(128−32)/128]^3=54 L."
+  },
+  {
+    "id": "QA01-26-2-P2",
+    "concept": "QA01-26-2",
+    "type": "Repeated equal-volume replacement",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A vessel initially holds 200 L pure milk. Remove 50 L of well-mixed liquid and replace with water, 2 times. Find litres of milk left.",
+    "options": [
+      123.75,
+      135,
+      146.25,
+      101.25,
+      112.5
+    ],
+    "answer": 112.5,
+    "solution": "200×[(200−50)/200]^2=112.5 L."
+  },
+  {
+    "id": "QA01-26-3-P1",
+    "concept": "QA01-26-3",
+    "type": "Unequal successive replacement",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A 150 L vessel starts with pure milk. Remove 30 L and replace with water; mix, then remove 50 L and replace with water. Find litres of milk left.",
+    "options": [
+      96,
+      104,
+      72,
+      80,
+      88
+    ],
+    "answer": 80,
+    "solution": "150×(150−30)/150×(150−50)/150=80 L."
+  },
+  {
+    "id": "QA01-26-3-P2",
+    "concept": "QA01-26-3",
+    "type": "Unequal successive replacement",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A 160 L vessel starts with pure milk. Remove 40 L and replace with water; mix, then remove 60 L and replace with water. Find litres of milk left.",
+    "options": [
+      97.5,
+      67.5,
+      75,
+      82.5,
+      90
+    ],
+    "answer": 75,
+    "solution": "160×(160−40)/160×(160−60)/160=75 L."
+  },
+  {
+    "id": "QA01-26-4-P1",
+    "concept": "QA01-26-4",
+    "type": "Reverse replacement quantity",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A 150 L mixture is 90% milk. One withdrawal and equal water replacement leaves 60% milk. Find litres replaced.",
+    "options": [
+      45,
+      50,
+      55,
+      60,
+      65
+    ],
+    "answer": 50,
+    "solution": "150×(90−60)/90=50 L."
+  },
+  {
+    "id": "QA01-26-4-P2",
+    "concept": "QA01-26-4",
+    "type": "Reverse replacement quantity",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A 200 L mixture is 40% milk. One withdrawal and equal water replacement leaves 30% milk. Find litres replaced.",
+    "options": [
+      50,
+      55,
+      60,
+      65,
+      45
+    ],
+    "answer": 50,
+    "solution": "200×(40−30)/40=50 L."
+  },
+  {
+    "id": "QA01-27-1-P1",
+    "concept": "QA01-27-1",
+    "type": "Three-ingredient weighted mean",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Mix 10 kg at ₹50/kg, 30 kg at ₹70/kg and 60 kg at ₹90/kg. Find cost per kg.",
+    "options": [
+      88,
+      96,
+      104,
+      72,
+      80
+    ],
+    "answer": 80,
+    "solution": "(10×50+30×70+60×90)/(10+30+60)=₹80/kg."
+  },
+  {
+    "id": "QA01-27-1-P2",
+    "concept": "QA01-27-1",
+    "type": "Three-ingredient weighted mean",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Mix 40 kg at ₹20/kg, 20 kg at ₹40/kg and 40 kg at ₹60/kg. Find cost per kg.",
+    "options": [
+      48,
+      52,
+      36,
+      40,
+      44
+    ],
+    "answer": 40,
+    "solution": "(40×20+20×40+40×60)/(40+20+40)=₹40/kg."
+  },
+  {
+    "id": "QA01-27-2-P1",
+    "concept": "QA01-27-2",
+    "type": "Mixture cost and target profit",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Mix 60 kg at ₹30/kg and 40 kg at ₹55/kg. Find selling price per kg for 25% profit, with no other costs.",
+    "options": [
+      65,
+      45,
+      50,
+      55,
+      60
+    ],
+    "answer": 50,
+    "solution": "CP=₹40/kg; SP=40×125/100=₹50/kg."
+  },
+  {
+    "id": "QA01-27-2-P2",
+    "concept": "QA01-27-2",
+    "type": "Mixture cost and target profit",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Mix 50 kg at ₹48/kg and 50 kg at ₹72/kg. Find selling price per kg for 15% profit, with no other costs.",
+    "options": [
+      62,
+      69,
+      76,
+      83,
+      90
+    ],
+    "answer": 69,
+    "solution": "CP=₹60/kg; SP=60×115/100=₹69/kg."
+  }
+]

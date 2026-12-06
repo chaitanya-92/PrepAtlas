@@ -1,0 +1,306 @@
+[
+  {
+    "id": "QA02-33",
+    "title": "Base conversion and place value",
+    "concepts": [
+      {
+        "id": "QA02-33-1",
+        "title": "Place value and conversion to decimal",
+        "clue": "Place value and conversion to decimal",
+        "explanation": "A numeral in base b represents the sum of each digit times its positional power of b. Every digit must be smaller than b.",
+        "method": "Expand from rightmost position b⁰; add products.",
+        "shortcut": "Use Horner's method: multiply running value by b and add next digit.",
+        "trap": "Do not treat a base-b numeral as a decimal integer.",
+        "seconds": 30,
+        "example": "Convert (10101) in base 2 to decimal.",
+        "answer": "21",
+        "solution": "Expand positional weights: 1×1+0×2+1×4+0×8+1×16=21.",
+        "variant": {
+          "question": "Convert (1102) in base 3 to decimal.",
+          "answer": "38",
+          "solution": "Expand positional weights: 2×1+0×3+1×9+1×27=38."
+        },
+        "advanced": {
+          "question": "Convert (313) in base 4 to decimal.",
+          "answer": "55",
+          "solution": "Expand positional weights: 3×1+1×4+3×16=55."
+        },
+        "check": {
+          "question": "Convert (242) in base 5 to decimal.",
+          "answer": "72",
+          "feedback": "Expand positional weights: 2×1+4×5+2×25=72."
+        }
+      },
+      {
+        "id": "QA02-33-2",
+        "title": "Decimal to another base by repeated division",
+        "clue": "Decimal to another base by repeated division",
+        "explanation": "Repeated division by b gives the least significant digit first. Reverse the remainders to recover the numeral.",
+        "method": "Divide by target base until quotient zero; read remainders bottom to top.",
+        "shortcut": "Use largest positional power to estimate length.",
+        "trap": "Do not read remainders in division order.",
+        "seconds": 35,
+        "example": "Convert decimal 47 into base 2. Give digits only.",
+        "answer": "101111",
+        "solution": "Remainders read from bottom to top: 101111.",
+        "variant": {
+          "question": "Convert decimal 78 into base 3. Give digits only.",
+          "answer": "2220",
+          "solution": "Remainders read from bottom to top: 2220."
+        },
+        "advanced": {
+          "question": "Convert decimal 109 into base 4. Give digits only.",
+          "answer": "1231",
+          "solution": "Remainders read from bottom to top: 1231."
+        },
+        "check": {
+          "question": "Convert decimal 140 into base 5. Give digits only.",
+          "answer": "1030",
+          "feedback": "Remainders read from bottom to top: 1030."
+        }
+      },
+      {
+        "id": "QA02-33-3",
+        "title": "Binary, octal and hexadecimal grouping",
+        "clue": "Binary, octal and hexadecimal grouping",
+        "explanation": "One octal digit corresponds to three binary bits; one hexadecimal digit corresponds to four. Group from the right and pad leading zeros only.",
+        "method": "Convert each binary group into one target digit.",
+        "shortcut": "For octal to hex, use binary as an intermediate.",
+        "trap": "Grouping from the left can misalign the place values.",
+        "seconds": 35,
+        "example": "Convert binary 10101101 into base 16. Give digits only, using A–F when required.",
+        "answer": "AD",
+        "solution": "Remainders read from bottom to top: AD.",
+        "variant": {
+          "question": "Convert binary 11011000 into base 8. Give digits only, using A–F when required.",
+          "answer": "330",
+          "solution": "Remainders read from bottom to top: 330."
+        },
+        "advanced": {
+          "question": "Convert binary 100000011 into base 16. Give digits only, using A–F when required.",
+          "answer": "103",
+          "solution": "Remainders read from bottom to top: 103."
+        },
+        "check": {
+          "question": "Convert binary 100101110 into base 8. Give digits only, using A–F when required.",
+          "answer": "456",
+          "feedback": "Remainders read from bottom to top: 456."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-34",
+    "title": "Unknown bases and base arithmetic",
+    "concepts": [
+      {
+        "id": "QA02-34-1",
+        "title": "Unknown base from a numeral equation",
+        "clue": "Unknown base from a numeral equation",
+        "explanation": "A two-digit numeral (ab) in base B equals aB+b. Solve for B and check B exceeds every digit.",
+        "method": "Expand and solve linear equation, then verify integer base and digit validity.",
+        "shortcut": "For two digits, B=(value−units)/leading digit.",
+        "trap": "A solution with base ≤ maximum digit is invalid.",
+        "seconds": 45,
+        "example": "The numeral (20) in an unknown integer base B equals decimal 14. Find B.",
+        "answer": "7",
+        "solution": "2B+0=14; B=7.",
+        "variant": {
+          "question": "The numeral (31) in an unknown integer base B equals decimal 25. Find B.",
+          "answer": "8",
+          "solution": "3B+1=25; B=8."
+        },
+        "advanced": {
+          "question": "The numeral (42) in an unknown integer base B equals decimal 38. Find B.",
+          "answer": "9",
+          "solution": "4B+2=38; B=9."
+        },
+        "check": {
+          "question": "The numeral (50) in an unknown integer base B equals decimal 50. Find B.",
+          "answer": "10",
+          "feedback": "5B+0=50; B=10."
+        }
+      },
+      {
+        "id": "QA02-34-2",
+        "title": "Three-digit unknown-base equations",
+        "clue": "Three-digit unknown-base equations",
+        "explanation": "A three-digit numeral (abc) in base B equals aB²+bB+c. Solve the quadratic, retaining only an integer base above all digits.",
+        "method": "Use estimation or factor the quadratic; substitute the valid root.",
+        "shortcut": "When middle digit is zero, isolate B².",
+        "trap": "A negative or nonintegral root is not a valid base.",
+        "seconds": 50,
+        "example": "The numeral (100) in an unknown integer base B equals decimal 49. Find B.",
+        "answer": "7",
+        "solution": "1B²+0B+0=49; valid positive integer root B=7.",
+        "variant": {
+          "question": "The numeral (211) in an unknown integer base B equals decimal 137. Find B.",
+          "answer": "8",
+          "solution": "2B²+1B+1=137; valid positive integer root B=8."
+        },
+        "advanced": {
+          "question": "The numeral (322) in an unknown integer base B equals decimal 263. Find B.",
+          "answer": "9",
+          "solution": "3B²+2B+2=263; valid positive integer root B=9."
+        },
+        "check": {
+          "question": "The numeral (133) in an unknown integer base B equals decimal 133. Find B.",
+          "answer": "10",
+          "feedback": "1B²+3B+3=133; valid positive integer root B=10."
+        }
+      },
+      {
+        "id": "QA02-34-3",
+        "title": "Arithmetic in different bases",
+        "clue": "Arithmetic in different bases",
+        "explanation": "Numerals in the same base can be added with carries or subtracted with borrowing; carries occur at the base, not at ten.",
+        "method": "Convert to decimal for verification or work right-to-left with base-specific carries.",
+        "shortcut": "For addition, digit sum gives remainder and carry via division by base.",
+        "trap": "Do not use decimal carrying rules in other bases.",
+        "seconds": 45,
+        "example": "Add (100000) and (10001), both in base 2. Give the sum in base 2 (digits only).",
+        "answer": "110001",
+        "solution": "Add right to left with carries in base 2; result=110001. Decimal check: 32+17=49.",
+        "variant": {
+          "question": "Add (1200) and (222), both in base 3. Give the sum in base 3 (digits only).",
+          "answer": "2122",
+          "solution": "Add right to left with carries in base 3; result=2122. Decimal check: 45+26=71."
+        },
+        "advanced": {
+          "question": "Add (322) and (203), both in base 4. Give the sum in base 4 (digits only).",
+          "answer": "1131",
+          "solution": "Add right to left with carries in base 4; result=1131. Decimal check: 58+35=93."
+        },
+        "check": {
+          "question": "Add (241) and (134), both in base 5. Give the sum in base 5 (digits only).",
+          "answer": "430",
+          "feedback": "Add right to left with carries in base 5; result=430. Decimal check: 71+44=115."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-35",
+    "title": "Digit equations and reversals",
+    "concepts": [
+      {
+        "id": "QA02-35-1",
+        "title": "Two-digit reversal and digit sums",
+        "clue": "Two-digit reversal and digit sums",
+        "explanation": "A two-digit decimal number 10a+b reverses to 10b+a. Their difference is 9(a−b), and sum is 11(a+b).",
+        "method": "Recover digit sum and difference, solve for a and b, then verify digit bounds.",
+        "shortcut": "Reversal difference must be a multiple of 9.",
+        "trap": "Use signed difference in the order specified.",
+        "seconds": 40,
+        "example": "A two-digit positive integer has digit sum 3. Original minus its reversal equals 9. Find original.",
+        "answer": "21",
+        "solution": "a+b=3, a−b=1; digits 2,1; number=21.",
+        "variant": {
+          "question": "A two-digit positive integer has digit sum 7. Original minus its reversal equals -9. Find original.",
+          "answer": "34",
+          "solution": "a+b=7, a−b=-1; digits 3,4; number=34."
+        },
+        "advanced": {
+          "question": "A two-digit positive integer has digit sum 11. Original minus its reversal equals -27. Find original.",
+          "answer": "47",
+          "solution": "a+b=11, a−b=-3; digits 4,7; number=47."
+        },
+        "check": {
+          "question": "A two-digit positive integer has digit sum 6. Original minus its reversal equals 36. Find original.",
+          "answer": "51",
+          "feedback": "a+b=6, a−b=4; digits 5,1; number=51."
+        }
+      },
+      {
+        "id": "QA02-35-2",
+        "title": "Three-digit reversal and middle digit",
+        "clue": "Three-digit reversal and middle digit",
+        "explanation": "A three-digit number 100a+10b+c differs from its reversal by 99(a−c); middle digit cancels. With digit sum and middle digit known, recover outer digits.",
+        "method": "Use the signed difference divided by 99 and outer-digit sum, then solve.",
+        "shortcut": "The middle digit does not affect reversal difference.",
+        "trap": "The original leading digit must be nonzero.",
+        "seconds": 50,
+        "example": "A three-digit positive integer has digit sum 2, middle digit 0, and original minus reversal equals 0. Find original.",
+        "answer": "101",
+        "solution": "a+c=2, a−c=0; outer digits 1,1; number=101.",
+        "variant": {
+          "question": "A three-digit positive integer has digit sum 7, middle digit 1, and original minus reversal equals -198. Find original.",
+          "answer": "214",
+          "solution": "a+c=6, a−c=-2; outer digits 2,4; number=214."
+        },
+        "advanced": {
+          "question": "A three-digit positive integer has digit sum 12, middle digit 2, and original minus reversal equals -396. Find original.",
+          "answer": "327",
+          "solution": "a+c=10, a−c=-4; outer digits 3,7; number=327."
+        },
+        "check": {
+          "question": "A three-digit positive integer has digit sum 8, middle digit 3, and original minus reversal equals 297. Find original.",
+          "answer": "431",
+          "feedback": "a+c=5, a−c=3; outer digits 4,1; number=431."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-36",
+    "title": "Constrained digit problems",
+    "concepts": [
+      {
+        "id": "QA02-36-1",
+        "title": "Counting numbers with digit constraints",
+        "clue": "Counting numbers with digit constraints",
+        "explanation": "Count by choosing digits from left to right. A leading digit cannot be zero; if repetition is forbidden, remove each chosen digit from remaining choices.",
+        "method": "Count valid first digits then multiply the available choices at subsequent positions.",
+        "shortcut": "For even numbers, choose the final digit first and split zero from nonzero cases.",
+        "trap": "Do not count leading-zero strings as full-length numbers.",
+        "seconds": 50,
+        "example": "How many 3-digit decimal even positive integers can be formed using digits 0 through 4, without repetition?",
+        "answer": "30",
+        "solution": "Last digit 0: 4×P(3,1). Nonzero even last digit: 2×3×P(3,1). Total=30.",
+        "variant": {
+          "question": "How many 4-digit decimal positive integers can be formed using digits 0 through 5, without repetition?",
+          "answer": "300",
+          "solution": "First digit: 5 choices. Remaining: P(5,3). Total=300."
+        },
+        "advanced": {
+          "question": "How many 5-digit decimal even positive integers can be formed using digits 0 through 6, without repetition?",
+          "answer": "1260",
+          "solution": "Last digit 0: 6×P(5,3). Nonzero even last digit: 3×5×P(5,3). Total=1260."
+        },
+        "check": {
+          "question": "How many 3-digit decimal positive integers can be formed using digits 0 through 7, without repetition?",
+          "answer": "294",
+          "feedback": "First digit: 7 choices. Remaining: P(7,2). Total=294."
+        }
+      },
+      {
+        "id": "QA02-36-2",
+        "title": "Missing digits with combined divisibility",
+        "clue": "Missing digits with combined divisibility",
+        "explanation": "A number divisible by both 9 and 4 is divisible by 36; test digit sum and final two digits. For missing digits, enumerate legal possibilities only.",
+        "method": "Apply the restrictive suffix test first, then check digit sum.",
+        "shortcut": "For 36, use both 4 and 9 conditions; for 12 use 4 and 3.",
+        "trap": "Do not multiply noncoprime divisibility constraints blindly.",
+        "seconds": 45,
+        "example": "How many ordered digit pairs (x,y), each from 0 to 9, make 1x2y divisible by 36?",
+        "answer": "3",
+        "solution": "Require (2y) divisible by 4 and digit sum divisible by 9. Valid pairs: (2,4), (6,0), (7,8). Count=3.",
+        "variant": {
+          "question": "How many ordered digit pairs (x,y), each from 0 to 9, make 2x3y divisible by 12?",
+          "answer": "6",
+          "solution": "Require (3y) divisible by 4 and digit sum divisible by 3. Valid pairs: (1,6), (2,2), (4,6), (5,2), (7,6), (8,2). Count=6."
+        },
+        "advanced": {
+          "question": "How many ordered digit pairs (x,y), each from 0 to 9, make 3x4y divisible by 36?",
+          "answer": "3",
+          "solution": "Require (4y) divisible by 4 and digit sum divisible by 9. Valid pairs: (2,0), (3,8), (7,4). Count=3."
+        },
+        "check": {
+          "question": "How many ordered digit pairs (x,y), each from 0 to 9, make 4x5y divisible by 12?",
+          "answer": "7",
+          "feedback": "Require (5y) divisible by 4 and digit sum divisible by 3. Valid pairs: (0,6), (1,2), (3,6), (4,2), (6,6), (7,2), (9,6). Count=7."
+        }
+      }
+    ]
+  }
+]

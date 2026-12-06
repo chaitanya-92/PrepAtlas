@@ -1,0 +1,306 @@
+[
+  {
+    "id": "QA02-29",
+    "title": "Fraction operations and comparisons",
+    "concepts": [
+      {
+        "id": "QA02-29-1",
+        "title": "Comparing fractions by cross multiplication",
+        "clue": "Comparing fractions by cross multiplication",
+        "explanation": "For positive denominators, a/b > c/d exactly when ad > bc. Equal cross products mean equal fractions.",
+        "method": "Compare cross products or compare each fraction with a common benchmark such as 1/2.",
+        "shortcut": "For equal numerators, the smaller positive denominator gives the larger fraction.",
+        "trap": "Do not compare numerators and denominators separately.",
+        "seconds": 30,
+        "example": "For 5/9 and 7/12, find the signed cross-product difference (first numerator × second denominator) minus (second numerator × first denominator).",
+        "answer": "-3",
+        "solution": "5×12−7×9=-3. Its sign tells which fraction is larger.",
+        "variant": {
+          "question": "For 6/11 and 8/13, find the signed cross-product difference (first numerator × second denominator) minus (second numerator × first denominator).",
+          "answer": "-10",
+          "solution": "6×13−8×11=-10. Its sign tells which fraction is larger."
+        },
+        "advanced": {
+          "question": "For 7/13 and 9/14, find the signed cross-product difference (first numerator × second denominator) minus (second numerator × first denominator).",
+          "answer": "-19",
+          "solution": "7×14−9×13=-19. Its sign tells which fraction is larger."
+        },
+        "check": {
+          "question": "For 8/15 and 10/15, find the signed cross-product difference (first numerator × second denominator) minus (second numerator × first denominator).",
+          "answer": "-30",
+          "feedback": "8×15−10×15=-30. Its sign tells which fraction is larger."
+        }
+      },
+      {
+        "id": "QA02-29-2",
+        "title": "Fraction operations and cancellation",
+        "clue": "Fraction operations and cancellation",
+        "explanation": "Add or subtract fractions over a common denominator; multiply numerators and denominators, cancelling common factors before multiplying.",
+        "method": "Apply precedence, reduce factors before products, and use a common denominator for sums.",
+        "shortcut": "LCM minimizes the common denominator.",
+        "trap": "Do not cancel terms across addition or subtraction.",
+        "seconds": 35,
+        "example": "Evaluate 2/5 + (3/7 × 2/9) as a reduced fraction or integer.",
+        "answer": "52/105",
+        "solution": "Product=2/21. Add using denominator 315: 156/315=52/105.",
+        "variant": {
+          "question": "Evaluate 3/6 + (4/8 × 3/10) as a reduced fraction or integer.",
+          "answer": "13/20",
+          "solution": "Product=3/20. Add using denominator 480: 312/480=13/20."
+        },
+        "advanced": {
+          "question": "Evaluate 4/7 + (5/9 × 4/11) as a reduced fraction or integer.",
+          "answer": "536/693",
+          "solution": "Product=20/99. Add using denominator 693: 536/693=536/693."
+        },
+        "check": {
+          "question": "Evaluate 5/8 + (6/10 × 5/12) as a reduced fraction or integer.",
+          "answer": "7/8",
+          "feedback": "Product=1/4. Add using denominator 960: 840/960=7/8."
+        }
+      },
+      {
+        "id": "QA02-29-3",
+        "title": "Complex fractions and reciprocals",
+        "clue": "Complex fractions and reciprocals",
+        "explanation": "Dividing by a nonzero fraction means multiplying by its reciprocal. Simplify the numerator and denominator separately in a complex fraction.",
+        "method": "Find the numerator and denominator as rational numbers, invert the denominator, then reduce.",
+        "shortcut": "Use cancellation before multiplying.",
+        "trap": "A fraction with a zero denominator is undefined.",
+        "seconds": 40,
+        "example": "Evaluate (3/5 + 1/7) ÷ (2/9) as a reduced fraction or integer.",
+        "answer": "117/35",
+        "solution": "Sum=26/35. Multiply by reciprocal 9/2; result=117/35.",
+        "variant": {
+          "question": "Evaluate (4/6 + 2/8) ÷ (3/10) as a reduced fraction or integer.",
+          "answer": "55/18",
+          "solution": "Sum=11/12. Multiply by reciprocal 10/3; result=55/18."
+        },
+        "advanced": {
+          "question": "Evaluate (5/7 + 3/9) ÷ (4/11) as a reduced fraction or integer.",
+          "answer": "121/42",
+          "solution": "Sum=22/21. Multiply by reciprocal 11/4; result=121/42."
+        },
+        "check": {
+          "question": "Evaluate (6/8 + 1/10) ÷ (5/12) as a reduced fraction or integer.",
+          "answer": "51/25",
+          "feedback": "Sum=17/20. Multiply by reciprocal 12/5; result=51/25."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-30",
+    "title": "Decimal and recurring-decimal conversions",
+    "concepts": [
+      {
+        "id": "QA02-30-1",
+        "title": "Terminating decimals to reduced fractions",
+        "clue": "Terminating decimals to reduced fractions",
+        "explanation": "A decimal with k fractional digits is the corresponding integer divided by 10ᵏ, then reduced.",
+        "method": "Remove the decimal point, divide by its place-value denominator, and reduce.",
+        "shortcut": "Cancel factors of 2 and 5 early.",
+        "trap": "Trailing zero digits do not alter the value.",
+        "seconds": 25,
+        "example": "Convert 1.37 into a reduced fraction or integer.",
+        "answer": "137/100",
+        "solution": "There are 2 fractional digits; 137/100=137/100.",
+        "variant": {
+          "question": "Convert 0.174 into a reduced fraction or integer.",
+          "answer": "87/500",
+          "solution": "There are 3 fractional digits; 174/1000=87/500."
+        },
+        "advanced": {
+          "question": "Convert 0.0211 into a reduced fraction or integer.",
+          "answer": "211/10000",
+          "solution": "There are 4 fractional digits; 211/10000=211/10000."
+        },
+        "check": {
+          "question": "Convert 2.48 into a reduced fraction or integer.",
+          "answer": "62/25",
+          "feedback": "There are 2 fractional digits; 248/100=62/25."
+        }
+      },
+      {
+        "id": "QA02-30-2",
+        "title": "Pure recurring decimal conversion",
+        "clue": "Pure recurring decimal conversion",
+        "explanation": "For a repeating k-digit block B immediately after the decimal point, 0.overline(B)=B/(10ᵏ−1). Leading zeros count toward block length.",
+        "method": "Multiply by 10ᵏ, subtract the original number, and reduce.",
+        "shortcut": "A repeated one-digit block uses denominator 9; two digits use 99.",
+        "trap": "Do not use 10ᵏ as the denominator of a recurring decimal.",
+        "seconds": 35,
+        "example": "Convert 0.(03) into a reduced fraction, where the digits in parentheses repeat forever.",
+        "answer": "1/33",
+        "solution": "Let x be the decimal. Subtract 10^0x from 10^2x: 99x=3. Thus x=1/33.",
+        "variant": {
+          "question": "Convert 0.(27) into a reduced fraction, where the digits in parentheses repeat forever.",
+          "answer": "3/11",
+          "solution": "Let x be the decimal. Subtract 10^0x from 10^2x: 99x=27. Thus x=3/11."
+        },
+        "advanced": {
+          "question": "Convert 0.(142) into a reduced fraction, where the digits in parentheses repeat forever.",
+          "answer": "142/999",
+          "solution": "Let x be the decimal. Subtract 10^0x from 10^3x: 999x=142. Thus x=142/999."
+        },
+        "check": {
+          "question": "Convert 0.(08) into a reduced fraction, where the digits in parentheses repeat forever.",
+          "answer": "8/99",
+          "feedback": "Let x be the decimal. Subtract 10^0x from 10^2x: 99x=8. Thus x=8/99."
+        }
+      },
+      {
+        "id": "QA02-30-3",
+        "title": "Mixed recurring decimal conversion",
+        "clue": "Mixed recurring decimal conversion",
+        "explanation": "If P is the nonrepeating k-digit fractional prefix and R is the repeating l-digit block, the decimal equals (integer(PR)−integer(P))/(10ᵏ(10ˡ−1)).",
+        "method": "Multiply by 10ᵏ and 10ᵏ⁺ˡ, subtract, then reduce.",
+        "shortcut": "Denominator is l nines followed by k zeros.",
+        "trap": "Do not count the integer part or omit a leading zero in the prefix.",
+        "seconds": 45,
+        "example": "Convert 0.1(6) into a reduced fraction, where the digits in parentheses repeat forever.",
+        "answer": "1/6",
+        "solution": "Let x be the decimal. Subtract 10^1x from 10^2x: 90x=15. Thus x=1/6.",
+        "variant": {
+          "question": "Convert 0.03(7) into a reduced fraction, where the digits in parentheses repeat forever.",
+          "answer": "17/450",
+          "solution": "Let x be the decimal. Subtract 10^2x from 10^3x: 900x=34. Thus x=17/450."
+        },
+        "advanced": {
+          "question": "Convert 0.2(45) into a reduced fraction, where the digits in parentheses repeat forever.",
+          "answer": "27/110",
+          "solution": "Let x be the decimal. Subtract 10^1x from 10^3x: 990x=243. Thus x=27/110."
+        },
+        "check": {
+          "question": "Convert 0.07(12) into a reduced fraction, where the digits in parentheses repeat forever.",
+          "answer": "47/660",
+          "feedback": "Let x be the decimal. Subtract 10^2x from 10^4x: 9900x=705. Thus x=47/660."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-31",
+    "title": "Termination and repeating periods",
+    "concepts": [
+      {
+        "id": "QA02-31-1",
+        "title": "Terminating decimal condition and decimal places",
+        "clue": "Terminating decimal condition and decimal places",
+        "explanation": "A reduced fraction terminates in base ten iff its denominator contains only primes 2 and 5. For denominator 2ᵃ5ᵇ, minimal decimal places = max(a,b).",
+        "method": "Reduce first, remove factors of 2 and 5, and check the remaining denominator.",
+        "shortcut": "Denominator 1 means an integer with zero required decimal places.",
+        "trap": "Do not test the unreduced denominator.",
+        "seconds": 40,
+        "example": "Find the minimum number of decimal places needed to express 2/4 exactly; enter −1 if it is nonterminating.",
+        "answer": "1",
+        "solution": "Reduced fraction 1/2; denominator has 1 factors of 2 and 0 factors of 5, with remaining factor 1. Minimum=max(1,0)=1.",
+        "variant": {
+          "question": "Find the minimum number of decimal places needed to express 3/60 exactly; enter −1 if it is nonterminating.",
+          "answer": "2",
+          "solution": "Reduced fraction 1/20; denominator has 2 factors of 2 and 1 factors of 5, with remaining factor 1. Minimum=max(2,1)=2."
+        },
+        "advanced": {
+          "question": "Find the minimum number of decimal places needed to express 4/2400 exactly; enter −1 if it is nonterminating.",
+          "answer": "-1",
+          "solution": "Reduced fraction 1/600; denominator has 3 factors of 2 and 2 factors of 5, with remaining factor 3. A different prime remains; nonterminating, answer −1."
+        },
+        "check": {
+          "question": "Find the minimum number of decimal places needed to express 5/10000 exactly; enter −1 if it is nonterminating.",
+          "answer": "4",
+          "feedback": "Reduced fraction 1/2000; denominator has 4 factors of 2 and 3 factors of 5, with remaining factor 1. Minimum=max(4,3)=4."
+        }
+      },
+      {
+        "id": "QA02-31-2",
+        "title": "Length of a recurring decimal period",
+        "clue": "Length of a recurring decimal period",
+        "explanation": "For a reduced denominator q=2ᵃ5ᵇm, gcd(m,10)=1. The nonrepeating length is max(a,b); the repeating period is the least positive t with 10ᵗ≡1 mod m, when m>1.",
+        "method": "Reduce, strip factors of 2 and 5, then track residues of successive powers of 10.",
+        "shortcut": "For small m, use long-division remainder cycles.",
+        "trap": "Do not confuse the nonrepeating prefix length with the repeating period.",
+        "seconds": 45,
+        "example": "Find the length of the repeating block in the decimal expansion of 2/6.",
+        "answer": "1",
+        "solution": "Reduced denominator 3; remove factors of 2 and 5 to get 3. First return of 10^t modulo 3 to 1 occurs at t=1.",
+        "variant": {
+          "question": "Find the length of the repeating block in the decimal expansion of 3/21.",
+          "answer": "6",
+          "solution": "Reduced denominator 7; remove factors of 2 and 5 to get 7. First return of 10^t modulo 7 to 1 occurs at t=6."
+        },
+        "advanced": {
+          "question": "Find the length of the repeating block in the decimal expansion of 4/44.",
+          "answer": "2",
+          "solution": "Reduced denominator 11; remove factors of 2 and 5 to get 11. First return of 10^t modulo 11 to 1 occurs at t=2."
+        },
+        "check": {
+          "question": "Find the length of the repeating block in the decimal expansion of 5/65.",
+          "answer": "6",
+          "feedback": "Reduced denominator 13; remove factors of 2 and 5 to get 13. First return of 10^t modulo 13 to 1 occurs at t=6."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-32",
+    "title": "Advanced fraction and decimal problems",
+    "concepts": [
+      {
+        "id": "QA02-32-1",
+        "title": "Fractions strictly between two fractions",
+        "clue": "Fractions strictly between two fractions",
+        "explanation": "Fractions a/d and b/d bound integer numerators strictly between a and b. For unlike denominators and a target denominator N, use inequalities aN/b < k < cN/d.",
+        "method": "Compute smallest integer strictly above the lower bound and largest integer strictly below the upper bound.",
+        "shortcut": "Count = max(0, ceil(upper)−floor(lower)−1).",
+        "trap": "Do not include endpoints or require reduced fractions unless stated.",
+        "seconds": 45,
+        "example": "How many integers k satisfy 1/5 < k/25 < 3/5? Fractions need not be reduced.",
+        "answer": "9",
+        "solution": "Strict bounds give 6≤k≤14; count=9.",
+        "variant": {
+          "question": "How many integers k satisfy 2/6 < k/32 < 4/6? Fractions need not be reduced.",
+          "answer": "11",
+          "solution": "Strict bounds give 11≤k≤21; count=11."
+        },
+        "advanced": {
+          "question": "How many integers k satisfy 3/7 < k/39 < 5/7? Fractions need not be reduced.",
+          "answer": "11",
+          "solution": "Strict bounds give 17≤k≤27; count=11."
+        },
+        "check": {
+          "question": "How many integers k satisfy 1/8 < k/46 < 3/8? Fractions need not be reduced.",
+          "answer": "12",
+          "feedback": "Strict bounds give 6≤k≤17; count=12."
+        }
+      },
+      {
+        "id": "QA02-32-2",
+        "title": "Decimal place-value shifts and mixed simplification",
+        "clue": "Decimal place-value shifts and mixed simplification",
+        "explanation": "Multiplying or dividing by 10ᵏ shifts decimal place value by k. Represent decimals as integer ratios for exact arithmetic.",
+        "method": "Convert decimals to fractions, cancel powers of ten, and apply operations in order.",
+        "shortcut": "Track net powers of ten instead of counting visually.",
+        "trap": "Do not move a decimal point in the wrong direction when dividing.",
+        "seconds": 40,
+        "example": "Evaluate (1.25 ÷ 2.5) × 10^1 as a reduced fraction or integer.",
+        "answer": "5",
+        "solution": "(125/10^2) ÷ (25/10^1) × 10^1 = 12500/2500=5.",
+        "variant": {
+          "question": "Evaluate (0.142 ÷ 0.30) × 10^2 as a reduced fraction or integer.",
+          "answer": "142/3",
+          "solution": "(142/10^3) ÷ (30/10^2) × 10^2 = 1420000/30000=142/3."
+        },
+        "advanced": {
+          "question": "Evaluate (0.0159 ÷ 3.5) × 10^3 as a reduced fraction or integer.",
+          "answer": "159/35",
+          "solution": "(159/10^4) ÷ (35/10^1) × 10^3 = 1590000/350000=159/35."
+        },
+        "check": {
+          "question": "Evaluate (1.76 ÷ 0.40) × 10^1 as a reduced fraction or integer.",
+          "answer": "44",
+          "feedback": "(176/10^2) ÷ (40/10^2) × 10^1 = 176000/4000=44."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "QA01-9-1-P1",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "Find the mean of 63, 72, 90.",
+    "options": [
+      67,
+      75,
+      83,
+      91,
+      59
+    ],
+    "answer": 75,
+    "solution": "(63+72+90)/3=75."
+  },
+  {
+    "id": "QA01-9-1-P2",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "Find the mean of 115, 127, 139.",
+    "options": [
+      127,
+      140,
+      153,
+      101,
+      114
+    ],
+    "answer": 127,
+    "solution": "(115+127+139)/3=127."
+  },
+  {
+    "id": "QA01-9-2-P1",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Four observations have mean 60. Three are 45, 59, 68. Find the fourth.",
+    "options": [
+      75,
+      82,
+      54,
+      61,
+      68
+    ],
+    "answer": 68,
+    "solution": "Required total=240; known sum=172; missing=68."
+  },
+  {
+    "id": "QA01-9-2-P2",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Four observations have mean 125. Three are 105, 118, 132. Find the fourth.",
+    "options": [
+      175,
+      115,
+      130,
+      145,
+      160
+    ],
+    "answer": 145,
+    "solution": "Required total=500; known sum=355; missing=145."
+  },
+  {
+    "id": "QA01-9-3-P1",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Easy",
+    "expected": 15,
+    "prompt": "Find the mean of 10 equally spaced terms starting at 11 with common difference 7.",
+    "options": [
+      34.5,
+      38.5,
+      42.5,
+      46.5,
+      50.5
+    ],
+    "answer": 42.5,
+    "solution": "Last=11+9×7=74; mean=(11+74)/2=42.5."
+  },
+  {
+    "id": "QA01-9-3-P2",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Medium",
+    "expected": 15,
+    "prompt": "Find the mean of 18 equally spaced terms starting at 45 with common difference 6.",
+    "options": [
+      86,
+      96,
+      106,
+      116,
+      76
+    ],
+    "answer": 96,
+    "solution": "Last=45+17×6=147; mean=(45+147)/2=96."
+  },
+  {
+    "id": "QA01-9-4-P1",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Find the mean of 283, 305, 324 using reference 300.",
+    "options": [
+      304,
+      334,
+      364,
+      244,
+      274
+    ],
+    "answer": 304,
+    "solution": "Deviations=-17, 5, 24; mean=300+(12)/3=304."
+  },
+  {
+    "id": "QA01-9-4-P2",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the mean of 977, 1007, 1034 using reference 1000.",
+    "options": [
+      1107,
+      1208,
+      804,
+      905,
+      1006
+    ],
+    "answer": 1006,
+    "solution": "Deviations=-23, 7, 34; mean=1000+(18)/3=1006."
+  },
+  {
+    "id": "QA01-10-1-P1",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "The mean of 11 observations is 50. After adding 86, find the new mean.",
+    "options": [
+      63,
+      43,
+      48,
+      53,
+      58
+    ],
+    "answer": 53,
+    "solution": "(11×50+86)/12=53."
+  },
+  {
+    "id": "QA01-10-1-P2",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The mean of 14 observations is 32. After adding 77, find the new mean.",
+    "options": [
+      27,
+      31,
+      35,
+      39,
+      43
+    ],
+    "answer": 35,
+    "solution": "(14×32+77)/15=35."
+  },
+  {
+    "id": "QA01-10-2-P1",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "The mean of 13 observations is 62. After removing 86, find the new mean.",
+    "options": [
+      54,
+      60,
+      66,
+      72,
+      48
+    ],
+    "answer": 60,
+    "solution": "(13×62−86)/12=60."
+  },
+  {
+    "id": "QA01-10-2-P2",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The mean of 16 observations is 40. After removing 70, find the new mean.",
+    "options": [
+      38,
+      42,
+      46,
+      30,
+      34
+    ],
+    "answer": 38,
+    "solution": "(16×40−70)/15=38."
+  },
+  {
+    "id": "QA01-10-3-P1",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "The mean of 20 observations is 55. Replace 45 with 105. Find the new mean.",
+    "options": [
+      64,
+      70,
+      46,
+      52,
+      58
+    ],
+    "answer": 58,
+    "solution": "55+(105−45)/20=58."
+  },
+  {
+    "id": "QA01-10-3-P2",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "The mean of 16 observations is 48. Replace 80 with 32. Find the new mean.",
+    "options": [
+      55,
+      35,
+      40,
+      45,
+      50
+    ],
+    "answer": 45,
+    "solution": "48+(32−80)/16=45."
+  },
+  {
+    "id": "QA01-10-4-P1",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A mean of 40 for 25 values includes 85 wrongly recorded instead of 35. Find the corrected mean.",
+    "options": [
+      30,
+      34,
+      38,
+      42,
+      46
+    ],
+    "answer": 38,
+    "solution": "40+(35−85)/25=38."
+  },
+  {
+    "id": "QA01-10-4-P2",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A mean of 56 for 18 values includes 36 wrongly recorded instead of 90. Find the corrected mean.",
+    "options": [
+      53,
+      59,
+      65,
+      71,
+      47
+    ],
+    "answer": 59,
+    "solution": "56+(90−36)/18=59."
+  },
+  {
+    "id": "QA01-11-1-P1",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Find the weighted mean of 25 (weight 3) and 55 (weight 7).",
+    "options": [
+      46,
+      51,
+      56,
+      36,
+      41
+    ],
+    "answer": 46,
+    "solution": "(25×3+55×7)/(3+7)=46."
+  },
+  {
+    "id": "QA01-11-1-P2",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the weighted mean of 48 (weight 5) and 72 (weight 7).",
+    "options": [
+      68,
+      74,
+      50,
+      56,
+      62
+    ],
+    "answer": 62,
+    "solution": "(48×5+72×7)/(5+7)=62."
+  },
+  {
+    "id": "QA01-11-2-P1",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Group A has 35 people with average 50; group B has 15 with average 70. Find the combined average.",
+    "options": [
+      68,
+      44,
+      50,
+      56,
+      62
+    ],
+    "answer": 56,
+    "solution": "(35×50+15×70)/(35+15)=56."
+  },
+  {
+    "id": "QA01-11-2-P2",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Group A has 18 people with average 48; group B has 12 with average 68. Find the combined average.",
+    "options": [
+      44,
+      50,
+      56,
+      62,
+      68
+    ],
+    "answer": 56,
+    "solution": "(18×48+12×68)/(18+12)=56."
+  },
+  {
+    "id": "QA01-11-3-P1",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A group of 50 has mean 56. Of these, 35 have mean 50. Find the mean of the remaining 15.",
+    "options": [
+      63,
+      70,
+      77,
+      84,
+      56
+    ],
+    "answer": 70,
+    "solution": "(50×56−35×50)/15=70."
+  },
+  {
+    "id": "QA01-11-3-P2",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A group of 30 has mean 56. Of these, 18 have mean 48. Find the mean of the remaining 12.",
+    "options": [
+      68,
+      75,
+      82,
+      54,
+      61
+    ],
+    "answer": 68,
+    "solution": "(30×56−18×48)/12=68."
+  },
+  {
+    "id": "QA01-11-4-P1",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Group A has 35 people with mean 50; group B has mean 70. Combined mean is 56. Find group B size.",
+    "options": [
+      17,
+      19,
+      11,
+      13,
+      15
+    ],
+    "answer": 15,
+    "solution": "35×(56−50)=k×(70−56); k=15."
+  },
+  {
+    "id": "QA01-11-4-P2",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Group A has 18 people with mean 48; group B has mean 68. Combined mean is 56. Find group B size.",
+    "options": [
+      14,
+      10,
+      11,
+      12,
+      13
+    ],
+    "answer": 12,
+    "solution": "18×(56−48)=k×(68−56); k=12."
+  },
+  {
+    "id": "QA01-12-1-P1",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A vehicle covers equal distances at 24 and 72 km/h. Find its average speed in km/h.",
+    "options": [
+      28,
+      32,
+      36,
+      40,
+      44
+    ],
+    "answer": 36,
+    "solution": "2×24×72/(24+72)=36."
+  },
+  {
+    "id": "QA01-12-1-P2",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A vehicle covers equal distances at 36 and 54 km/h. Find its average speed in km/h.",
+    "options": [
+      39.2,
+      43.2,
+      47.2,
+      51.2,
+      35.2
+    ],
+    "answer": 43.2,
+    "solution": "2×36×54/(36+54)=43.2."
+  },
+  {
+    "id": "QA01-12-2-P1",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A vehicle travels 72 km at 24 km/h, then 120 km at 60 km/h. Find average speed in km/h.",
+    "options": [
+      38.4,
+      42.4,
+      46.4,
+      30.4,
+      34.4
+    ],
+    "answer": 38.4,
+    "solution": "Total distance=192; time=3+2=5 h; speed=38.4."
+  },
+  {
+    "id": "QA01-12-2-P2",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A vehicle travels 72 km at 36 km/h, then 288 km at 72 km/h. Find average speed in km/h.",
+    "options": [
+      66,
+      72,
+      48,
+      54,
+      60
+    ],
+    "answer": 60,
+    "solution": "Total distance=360; time=2+4=6 h; speed=60."
+  },
+  {
+    "id": "QA01-12-3-P1",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A player averages 45 runs over 11 innings. How many runs in the next innings to reach average 48? Assume no not-outs.",
+    "options": [
+      97,
+      65,
+      73,
+      81,
+      89
+    ],
+    "answer": 81,
+    "solution": "Target total=576; current=495; required=81."
+  },
+  {
+    "id": "QA01-12-3-P2",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A player averages 52 runs over 14 innings. How many runs in the next innings to reach average 55? Assume no not-outs.",
+    "options": [
+      77,
+      87,
+      97,
+      107,
+      117
+    ],
+    "answer": 97,
+    "solution": "Target total=825; current=728; required=97."
+  },
+  {
+    "id": "QA01-12-4-P1",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "The mean age of 11 people is 25. After 3 years, a person aged 52 joins. Find the new mean age.",
+    "options": [
+      27,
+      30,
+      33,
+      36,
+      24
+    ],
+    "answer": 30,
+    "solution": "Existing total=11×(25+3)=308; new mean=(308+52)/12=30."
+  },
+  {
+    "id": "QA01-12-4-P2",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "The mean age of 14 people is 32. After 2 years, a person aged 49 joins. Find the new mean age.",
+    "options": [
+      35,
+      39,
+      43,
+      27,
+      31
+    ],
+    "answer": 35,
+    "solution": "Existing total=14×(32+2)=476; new mean=(476+49)/15=35."
+  }
+]

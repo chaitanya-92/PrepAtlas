@@ -1,0 +1,474 @@
+[
+  {
+    "id": "QA01-46",
+    "title": "Train length and stationary objects",
+    "concepts": [
+      {
+        "id": "QA01-46-1",
+        "title": "Crossing a pole or stationary person",
+        "clue": "Crossing a pole or stationary person",
+        "explanation": "The whole train must move its own length L past a point object. With speed v in m/s, t=L/v seconds.",
+        "method": "Convert km/h to m/s, then divide train length by speed.",
+        "shortcut": "Multiply km/h by 5/18 to obtain m/s.",
+        "trap": "Do not add an arbitrary length for a pole.",
+        "seconds": 20,
+        "example": "A 180 m train travels at 54 km/h. Find seconds to cross a pole.",
+        "answer": "12",
+        "solution": "54×5/18=15 m/s; 180/15=12 s.",
+        "variant": {
+          "question": "A 240 m train travels at 72 km/h. Find seconds to cross a pole.",
+          "answer": "12",
+          "solution": "72×5/18=20 m/s; 240/20=12 s."
+        },
+        "advanced": {
+          "question": "A 350 m train travels at 90 km/h. Find seconds to cross a pole.",
+          "answer": "14",
+          "solution": "90×5/18=25 m/s; 350/25=14 s."
+        },
+        "check": {
+          "question": "A 216 m train travels at 64.8 km/h. Find seconds to cross a pole.",
+          "answer": "12",
+          "feedback": "64.8×5/18=18 m/s; 216/18=12 s."
+        }
+      },
+      {
+        "id": "QA01-46-2",
+        "title": "Crossing a platform or bridge",
+        "clue": "Crossing a platform or bridge",
+        "explanation": "To cross a stationary object of length P completely, a train of length L travels L+P from its front entering to its rear leaving.",
+        "method": "Add both lengths before dividing by speed.",
+        "shortcut": "Crossing time=(L+P)/v.",
+        "trap": "Do not subtract platform length.",
+        "seconds": 25,
+        "example": "A 150 m train at 72 km/h crosses a 250 m platform. Find seconds to cross completely.",
+        "answer": "20",
+        "solution": "Distance=150+250=400 m; speed=20 m/s; time=20 s.",
+        "variant": {
+          "question": "A 180 m train at 54 km/h crosses a 270 m platform. Find seconds to cross completely.",
+          "answer": "30",
+          "solution": "Distance=180+270=450 m; speed=15 m/s; time=30 s."
+        },
+        "advanced": {
+          "question": "A 240 m train at 90 km/h crosses a 360 m platform. Find seconds to cross completely.",
+          "answer": "24",
+          "solution": "Distance=240+360=600 m; speed=25 m/s; time=24 s."
+        },
+        "check": {
+          "question": "A 200 m train at 64.8 km/h crosses a 160 m platform. Find seconds to cross completely.",
+          "answer": "20",
+          "feedback": "Distance=200+160=360 m; speed=18 m/s; time=20 s."
+        }
+      },
+      {
+        "id": "QA01-46-3",
+        "title": "Finding train length",
+        "clue": "Finding train length",
+        "explanation": "Crossing distance equals speed×time. For a point object, that distance is train length; for a platform, subtract platform length.",
+        "method": "Convert speed to m/s and multiply by seconds; subtract fixed obstacle length if given.",
+        "shortcut": "L=vt−P; set P=0 for a pole.",
+        "trap": "A crossing distance is not always the train length.",
+        "seconds": 25,
+        "example": "A train at 54 km/h crosses a 120 m platform in 20 seconds. Find train length in metres.",
+        "answer": "180",
+        "solution": "L=15×20−120=180 m.",
+        "variant": {
+          "question": "A train at 72 km/h crosses a 160 m platform in 20 seconds. Find train length in metres.",
+          "answer": "240",
+          "solution": "L=20×20−160=240 m."
+        },
+        "advanced": {
+          "question": "A train at 90 km/h crosses a 150 m platform in 20 seconds. Find train length in metres.",
+          "answer": "350",
+          "solution": "L=25×20−150=350 m."
+        },
+        "check": {
+          "question": "A train at 64.8 km/h crosses a 144 m platform in 20 seconds. Find train length in metres.",
+          "answer": "216",
+          "feedback": "L=18×20−144=216 m."
+        }
+      },
+      {
+        "id": "QA01-46-4",
+        "title": "Finding platform length",
+        "clue": "Finding platform length",
+        "explanation": "From complete crossing time t, platform length P=vt−L.",
+        "method": "Find total crossing distance, then subtract train length.",
+        "shortcut": "Use a known pole-crossing time to get L if needed.",
+        "trap": "A negative platform length signals inconsistent assumptions or units.",
+        "seconds": 25,
+        "example": "A 150 m train at 72 km/h crosses a platform in 20 seconds. Find platform length in metres.",
+        "answer": "250",
+        "solution": "P=20×20−150=250 m.",
+        "variant": {
+          "question": "A 200 m train at 64.8 km/h crosses a platform in 20 seconds. Find platform length in metres.",
+          "answer": "160",
+          "solution": "P=18×20−200=160 m."
+        },
+        "advanced": {
+          "question": "A 240 m train at 90 km/h crosses a platform in 24 seconds. Find platform length in metres.",
+          "answer": "360",
+          "solution": "P=25×24−240=360 m."
+        },
+        "check": {
+          "question": "A 180 m train at 54 km/h crosses a platform in 20 seconds. Find platform length in metres.",
+          "answer": "120",
+          "feedback": "P=15×20−180=120 m."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-47",
+    "title": "Relative speed and moving observers",
+    "concepts": [
+      {
+        "id": "QA01-47-1",
+        "title": "Two trains crossing in opposite directions",
+        "clue": "Two trains crossing in opposite directions",
+        "explanation": "From first contact to complete separation, two approaching trains must cover the sum of their lengths at relative speed vA+vB.",
+        "method": "Convert both speeds to m/s, add speeds and lengths separately, divide.",
+        "shortcut": "t=(LA+LB)/(vA+vB).",
+        "trap": "Use sum of lengths even when speeds differ.",
+        "seconds": 30,
+        "example": "Trains of lengths 150 m and 210 m approach at 54 and 54 km/h. Find complete crossing time in seconds.",
+        "answer": "12",
+        "solution": "Relative speed=15+15=30 m/s; time=(150+210)/30=12 s.",
+        "variant": {
+          "question": "Trains of lengths 200 m and 250 m approach at 72 and 90 km/h. Find complete crossing time in seconds.",
+          "answer": "10",
+          "solution": "Relative speed=20+25=45 m/s; time=(200+250)/45=10 s."
+        },
+        "advanced": {
+          "question": "Trains of lengths 180 m and 220 m approach at 64.8 and 79.2 km/h. Find complete crossing time in seconds.",
+          "answer": "10",
+          "solution": "Relative speed=18+22=40 m/s; time=(180+220)/40=10 s."
+        },
+        "check": {
+          "question": "Trains of lengths 240 m and 360 m approach at 90 and 90 km/h. Find complete crossing time in seconds.",
+          "answer": "12",
+          "feedback": "Relative speed=25+25=50 m/s; time=(240+360)/50=12 s."
+        }
+      },
+      {
+        "id": "QA01-47-2",
+        "title": "Two trains overtaking in the same direction",
+        "clue": "Two trains overtaking in the same direction",
+        "explanation": "A faster train must move the sum of both lengths relative to the slower train to overtake completely.",
+        "method": "Subtract the slower speed from faster speed, then divide total length by relative speed.",
+        "shortcut": "t=(LA+LB)/(vFast−vSlow).",
+        "trap": "The faster train's speed must exceed the slower train's speed.",
+        "seconds": 30,
+        "example": "A 180 m train at 90 km/h overtakes a 120 m train at 54 km/h in the same direction. Find complete overtaking time in seconds.",
+        "answer": "30",
+        "solution": "Relative speed=25−15=10 m/s; time=(180+120)/10=30 s.",
+        "variant": {
+          "question": "A 240 m train at 108 km/h overtakes a 160 m train at 72 km/h in the same direction. Find complete overtaking time in seconds.",
+          "answer": "40",
+          "solution": "Relative speed=30−20=10 m/s; time=(240+160)/10=40 s."
+        },
+        "advanced": {
+          "question": "A 200 m train at 90 km/h overtakes a 250 m train at 36 km/h in the same direction. Find complete overtaking time in seconds.",
+          "answer": "30",
+          "solution": "Relative speed=25−10=15 m/s; time=(200+250)/15=30 s."
+        },
+        "check": {
+          "question": "A 216 m train at 100.8 km/h overtakes a 144 m train at 64.8 km/h in the same direction. Find complete overtaking time in seconds.",
+          "answer": "36",
+          "feedback": "Relative speed=28−18=10 m/s; time=(216+144)/10=36 s."
+        }
+      },
+      {
+        "id": "QA01-47-3",
+        "title": "Train crossing a moving person",
+        "clue": "Train crossing a moving person",
+        "explanation": "A person is treated as a point. Relative speed is difference for same direction and sum for approaching opposite directions.",
+        "method": "Determine direction, use relative speed, divide train length by it.",
+        "shortcut": "Train length is the only crossing distance in the point-person model.",
+        "trap": "Do not add person speed for same-direction overtaking.",
+        "seconds": 30,
+        "example": "A 180 m train at 20 m/s passes a person moving at 2 m/s in the same direction. Find seconds to pass completely.",
+        "answer": "10",
+        "solution": "Relative speed=20−2=18 m/s; time=180/18=10 s.",
+        "variant": {
+          "question": "A 240 m train at 18 m/s passes a person moving at 2 m/s in the opposite direction. Find seconds to pass completely.",
+          "answer": "12",
+          "solution": "Relative speed=18+2=20 m/s; time=240/20=12 s."
+        },
+        "advanced": {
+          "question": "A 210 m train at 24 m/s passes a person moving at 3 m/s in the same direction. Find seconds to pass completely.",
+          "answer": "10",
+          "solution": "Relative speed=24−3=21 m/s; time=210/21=10 s."
+        },
+        "check": {
+          "question": "A 220 m train at 20 m/s passes a person moving at 2 m/s in the opposite direction. Find seconds to pass completely.",
+          "answer": "10",
+          "feedback": "Relative speed=20+2=22 m/s; time=220/22=10 s."
+        }
+      },
+      {
+        "id": "QA01-47-4",
+        "title": "Passenger observing a passing train",
+        "clue": "Passenger observing a passing train",
+        "explanation": "A passenger seated at a fixed point in one train sees the entire length of the other train pass. The observer's own train length is irrelevant.",
+        "method": "Divide the passing train's length by the appropriate relative speed.",
+        "shortcut": "For opposite directions, use the sum; for same direction, use the absolute difference.",
+        "trap": "Do not add the observing train's length unless the question asks for both trains to cross.",
+        "seconds": 35,
+        "example": "A seated passenger in a train moving at 15 m/s observes a 300 m train moving at 25 m/s in the opposite direction. How many seconds does the other train take to pass the passenger?",
+        "answer": "7.5",
+        "solution": "Only the observed length matters. Relative speed=40 m/s; time=300/40=7.5 s.",
+        "variant": {
+          "question": "A seated passenger in a train moving at 18 m/s observes a 240 m train moving at 30 m/s in the same direction. How many seconds does the other train take to pass the passenger?",
+          "answer": "20",
+          "solution": "Only the observed length matters. Relative speed=12 m/s; time=240/12=20 s."
+        },
+        "advanced": {
+          "question": "A seated passenger in a train moving at 18 m/s observes a 360 m train moving at 22 m/s in the opposite direction. How many seconds does the other train take to pass the passenger?",
+          "answer": "9",
+          "solution": "Only the observed length matters. Relative speed=40 m/s; time=360/40=9 s."
+        },
+        "check": {
+          "question": "A seated passenger in a train moving at 12 m/s observes a 270 m train moving at 27 m/s in the same direction. How many seconds does the other train take to pass the passenger?",
+          "answer": "18",
+          "feedback": "Only the observed length matters. Relative speed=15 m/s; time=270/15=18 s."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-48",
+    "title": "Reverse calculations and overtaking gaps",
+    "concepts": [
+      {
+        "id": "QA01-48-1",
+        "title": "Speed from pole and platform times",
+        "clue": "Speed from pole and platform times",
+        "explanation": "At a constant speed, the difference between platform and pole crossing distances is platform length P. Thus v=P/(tPlatform−tPole).",
+        "method": "Subtract times, divide platform length by the time difference, then convert if required.",
+        "shortcut": "Train length cancels when subtracting the two equations.",
+        "trap": "The two crossing times must use the same speed.",
+        "seconds": 35,
+        "example": "A train crosses a pole in 12 s and a 120 m platform in 20 s. Find speed in m/s.",
+        "answer": "15",
+        "solution": "v=120/(20−12)=15 m/s.",
+        "variant": {
+          "question": "A train crosses a pole in 12 s and a 160 m platform in 20 s. Find speed in m/s.",
+          "answer": "20",
+          "solution": "v=160/(20−12)=20 m/s."
+        },
+        "advanced": {
+          "question": "A train crosses a pole in 14 s and a 150 m platform in 20 s. Find speed in m/s.",
+          "answer": "25",
+          "solution": "v=150/(20−14)=25 m/s."
+        },
+        "check": {
+          "question": "A train crosses a pole in 12 s and a 144 m platform in 20 s. Find speed in m/s.",
+          "answer": "18",
+          "feedback": "v=144/(20−12)=18 m/s."
+        }
+      },
+      {
+        "id": "QA01-48-2",
+        "title": "Unknown train speed from crossing time",
+        "clue": "Unknown train speed from crossing time",
+        "explanation": "For two trains, relative speed=(sum of lengths)/crossing time. Recover unknown speed using the direction relation.",
+        "method": "Find relative speed first, then subtract known speed for approaching trains or add it for a faster overtaking train.",
+        "shortcut": "If answer is in km/h, multiply final m/s by 18/5.",
+        "trap": "Use direction before choosing the sign.",
+        "seconds": 35,
+        "example": "A 150 m train crosses a 210 m train moving at 12 m/s in 12 s. The trains move in the opposite direction. Find first train speed in m/s.",
+        "answer": "18",
+        "solution": "Relative speed=(150+210)/12=30; first speed=30−12=18 m/s.",
+        "variant": {
+          "question": "A 240 m train crosses a 160 m train moving at 20 m/s in 40 s. The trains move in the same direction and the first train is faster. Find first train speed in m/s.",
+          "answer": "30",
+          "solution": "Relative speed=(240+160)/40=10; first speed=10+20=30 m/s."
+        },
+        "advanced": {
+          "question": "A 180 m train crosses a 220 m train moving at 18 m/s in 10 s. The trains move in the opposite direction. Find first train speed in m/s.",
+          "answer": "22",
+          "solution": "Relative speed=(180+220)/10=40; first speed=40−18=22 m/s."
+        },
+        "check": {
+          "question": "A 216 m train crosses a 144 m train moving at 18 m/s in 36 s. The trains move in the same direction and the first train is faster. Find first train speed in m/s.",
+          "answer": "28",
+          "feedback": "Relative speed=(216+144)/36=10; first speed=10+18=28 m/s."
+        }
+      },
+      {
+        "id": "QA01-48-3",
+        "title": "Length from two platform crossings",
+        "clue": "Length from two platform crossings",
+        "explanation": "At constant speed v, platform times satisfy L+P₁=vt₁ and L+P₂=vt₂. Subtract to obtain v, then substitute for L.",
+        "method": "Solve the difference equation first.",
+        "shortcut": "v=(P₂−P₁)/(t₂−t₁), followed by L=vt₁−P₁.",
+        "trap": "Do not calculate speed from a single platform's length alone.",
+        "seconds": 40,
+        "example": "A train crosses platforms of 120 m and 270 m in 20 s and 30 s at constant speed. Find train length in metres.",
+        "answer": "180",
+        "solution": "v=(270−120)/(30−20)=15; L=15×20−120=180 m.",
+        "variant": {
+          "question": "A train crosses platforms of 160 m and 360 m in 20 s and 30 s at constant speed. Find train length in metres.",
+          "answer": "240",
+          "solution": "v=(360−160)/(30−20)=20; L=20×20−160=240 m."
+        },
+        "advanced": {
+          "question": "A train crosses platforms of 150 m and 400 m in 20 s and 30 s at constant speed. Find train length in metres.",
+          "answer": "350",
+          "solution": "v=(400−150)/(30−20)=25; L=25×20−150=350 m."
+        },
+        "check": {
+          "question": "A train crosses platforms of 144 m and 324 m in 20 s and 30 s at constant speed. Find train length in metres.",
+          "answer": "216",
+          "feedback": "v=(324−144)/(30−20)=18; L=18×20−144=216 m."
+        }
+      },
+      {
+        "id": "QA01-48-4",
+        "title": "Gap before complete overtaking",
+        "clue": "Gap before complete overtaking",
+        "explanation": "When the faster train's front begins g metres behind the slower train's rear, relative travel to complete overtaking is g+LA+LB.",
+        "method": "Add the initial gap to the sum of train lengths, divide by closing speed.",
+        "shortcut": "For first contact alone, relative distance is just g.",
+        "trap": "Specify which ends define the initial gap.",
+        "seconds": 40,
+        "example": "A 180 m faster train at 25 m/s starts with its front 100 m behind the rear of a 120 m train at 15 m/s in the same direction. Find seconds until it completely overtakes.",
+        "answer": "40",
+        "solution": "Relative distance=100+180+120=400; speed difference=10; time=40 s.",
+        "variant": {
+          "question": "A 240 m faster train at 30 m/s starts with its front 200 m behind the rear of a 160 m train at 20 m/s in the same direction. Find seconds until it completely overtakes.",
+          "answer": "60",
+          "solution": "Relative distance=200+240+160=600; speed difference=10; time=60 s."
+        },
+        "advanced": {
+          "question": "A 200 m faster train at 25 m/s starts with its front 150 m behind the rear of a 250 m train at 10 m/s in the same direction. Find seconds until it completely overtakes.",
+          "answer": "40",
+          "solution": "Relative distance=150+200+250=600; speed difference=15; time=40 s."
+        },
+        "check": {
+          "question": "A 216 m faster train at 28 m/s starts with its front 90 m behind the rear of a 144 m train at 18 m/s in the same direction. Find seconds until it completely overtakes.",
+          "answer": "45",
+          "feedback": "Relative distance=90+216+144=450; speed difference=10; time=45 s."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-49",
+    "title": "Advanced crossing problems",
+    "concepts": [
+      {
+        "id": "QA01-49-1",
+        "title": "Approaching trains with initial gap",
+        "clue": "Approaching trains with initial gap",
+        "explanation": "If approaching trains initially have g metres between their fronts, complete crossing requires relative travel g+LA+LB.",
+        "method": "Add the initial front-to-front gap and both lengths; divide by the sum of speeds.",
+        "shortcut": "First contact time=g/(vA+vB).",
+        "trap": "Do not confuse first contact with complete crossing.",
+        "seconds": 40,
+        "example": "Two approaching trains, 150 m and 210 m long, have an initial front-to-front gap of 240 m. Their speeds are 18 and 12 m/s. Find seconds to complete crossing.",
+        "answer": "20",
+        "solution": "Relative distance=600 m; speed=30 m/s; time=20 s.",
+        "variant": {
+          "question": "Two approaching trains, 200 m and 250 m long, have an initial front-to-front gap of 450 m. Their speeds are 20 and 25 m/s. Find seconds to complete crossing.",
+          "answer": "20",
+          "solution": "Relative distance=900 m; speed=45 m/s; time=20 s."
+        },
+        "advanced": {
+          "question": "Two approaching trains, 180 m and 220 m long, have an initial front-to-front gap of 600 m. Their speeds are 18 and 22 m/s. Find seconds to complete crossing.",
+          "answer": "25",
+          "solution": "Relative distance=1000 m; speed=40 m/s; time=25 s."
+        },
+        "check": {
+          "question": "Two approaching trains, 240 m and 360 m long, have an initial front-to-front gap of 400 m. Their speeds are 25 and 25 m/s. Find seconds to complete crossing.",
+          "answer": "20",
+          "feedback": "Relative distance=1000 m; speed=50 m/s; time=20 s."
+        }
+      },
+      {
+        "id": "QA01-49-2",
+        "title": "Train inside a long tunnel",
+        "clue": "Train inside a long tunnel",
+        "explanation": "For a tunnel longer than a train, time with the entire train inside equals (tunnel length−train length)/speed, measured from rear entry to front exit.",
+        "method": "Subtract train length from tunnel length for the fully-inside interval.",
+        "shortcut": "Complete traversal instead uses the sum of lengths.",
+        "trap": "If the tunnel is shorter than the train, there is no fully-inside interval.",
+        "seconds": 35,
+        "example": "A 180 m train moving at 15 m/s passes through a 480 m tunnel. For how many seconds is the entire train inside the tunnel?",
+        "answer": "20",
+        "solution": "Fully-inside distance=480−180=300; time=20 s.",
+        "variant": {
+          "question": "A 240 m train moving at 20 m/s passes through a 640 m tunnel. For how many seconds is the entire train inside the tunnel?",
+          "answer": "20",
+          "solution": "Fully-inside distance=640−240=400; time=20 s."
+        },
+        "advanced": {
+          "question": "A 350 m train moving at 25 m/s passes through a 850 m tunnel. For how many seconds is the entire train inside the tunnel?",
+          "answer": "20",
+          "solution": "Fully-inside distance=850−350=500; time=20 s."
+        },
+        "check": {
+          "question": "A 216 m train moving at 18 m/s passes through a 576 m tunnel. For how many seconds is the entire train inside the tunnel?",
+          "answer": "20",
+          "feedback": "Fully-inside distance=576−216=360; time=20 s."
+        }
+      },
+      {
+        "id": "QA01-49-3",
+        "title": "Train crossing two successive structures",
+        "clue": "Train crossing two successive structures",
+        "explanation": "For two separated platforms, time from the front entering the first until the rear leaves the second equals (L+P₁+gap+P₂)/v.",
+        "method": "Draw the combined track segment; include the train length once.",
+        "shortcut": "If there is an empty gap, include it in elapsed travel distance.",
+        "trap": "Adding individual complete crossing times would count train length twice.",
+        "seconds": 40,
+        "example": "A 180 m train at 15 m/s crosses a 120 m platform, then a 150 m gap, then a 150 m platform. Find seconds from front entering first platform to rear leaving second.",
+        "answer": "40",
+        "solution": "Distance=180+120+150+150=600; time=40 s.",
+        "variant": {
+          "question": "A 240 m train at 20 m/s crosses a 160 m platform, then a 200 m gap, then a 200 m platform. Find seconds from front entering first platform to rear leaving second.",
+          "answer": "40",
+          "solution": "Distance=240+160+200+200=800; time=40 s."
+        },
+        "advanced": {
+          "question": "A 350 m train at 25 m/s crosses a 150 m platform, then a 250 m gap, then a 250 m platform. Find seconds from front entering first platform to rear leaving second.",
+          "answer": "40",
+          "solution": "Distance=350+150+250+250=1000; time=40 s."
+        },
+        "check": {
+          "question": "A 216 m train at 18 m/s crosses a 144 m platform, then a 180 m gap, then a 180 m platform. Find seconds from front entering first platform to rear leaving second.",
+          "answer": "40",
+          "feedback": "Distance=216+144+180+180=720; time=40 s."
+        }
+      },
+      {
+        "id": "QA01-49-4",
+        "title": "Two trains passing a fixed observer",
+        "clue": "Two trains passing a fixed observer",
+        "explanation": "Each train crossing a stationary observer satisfies L=vt. Recover both lengths, then use their combined length and relative speed for a crossing question.",
+        "method": "Find each length from its individual pole time, then compute mutual crossing time.",
+        "shortcut": "For approaching trains, combined crossing time is a speed-weighted average of the pole times.",
+        "trap": "Do not add individual pole crossing times directly.",
+        "seconds": 40,
+        "example": "Two trains at 15 and 15 m/s take 10 s and 14 s respectively to pass a stationary observer. Moving in opposite directions, how many seconds do they take to cross each other completely?",
+        "answer": "12",
+        "solution": "Lengths=150 and 210 m; time=(150+210)/(15+15)=12 s.",
+        "variant": {
+          "question": "Two trains at 20 and 20 m/s take 8 s and 16 s respectively to pass a stationary observer. Moving in opposite directions, how many seconds do they take to cross each other completely?",
+          "answer": "12",
+          "solution": "Lengths=160 and 320 m; time=(160+320)/(20+20)=12 s."
+        },
+        "advanced": {
+          "question": "Two trains at 25 and 25 m/s take 12 s and 20 s respectively to pass a stationary observer. Moving in opposite directions, how many seconds do they take to cross each other completely?",
+          "answer": "16",
+          "solution": "Lengths=300 and 500 m; time=(300+500)/(25+25)=16 s."
+        },
+        "check": {
+          "question": "Two trains at 18 and 18 m/s take 10 s and 18 s respectively to pass a stationary observer. Moving in opposite directions, how many seconds do they take to cross each other completely?",
+          "answer": "14",
+          "feedback": "Lengths=180 and 324 m; time=(180+324)/(18+18)=14 s."
+        }
+      }
+    ]
+  }
+]

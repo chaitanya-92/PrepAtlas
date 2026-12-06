@@ -1,0 +1,332 @@
+{
+  "QA02-14-1": {
+    "steps": [
+      "Reduce base to last digit",
+      "Identify positive-power cycle",
+      "Select exponent position"
+    ],
+    "prevention": "Use the last cycle element when exponent is a multiple of the cycle length.",
+    "trace": [
+      "Cycle: 2, 4, 8, 6; position 3 of 4; unit digit=8."
+    ],
+    "table": [
+      [
+        "Exponent position",
+        "Digit"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "4"
+      ],
+      [
+        "3",
+        "8"
+      ],
+      [
+        "4",
+        "6"
+      ]
+    ]
+  },
+  "QA02-14-2": {
+    "steps": [
+      "Find each power's cycle position",
+      "Perform signed sum",
+      "Normalize modulo 10"
+    ],
+    "prevention": "A negative intermediate value must be normalized to 0–9.",
+    "trace": [
+      "Power endings 2, 1. 2+1 ≡ 3 (mod 10)."
+    ],
+    "table": [
+      [
+        "Term",
+        "Residue"
+      ],
+      [
+        "2^21",
+        "2"
+      ],
+      [
+        "7^32",
+        "1"
+      ],
+      [
+        "Combined",
+        "3"
+      ]
+    ]
+  },
+  "QA02-14-3": {
+    "steps": [
+      "Reduce each power",
+      "Multiply the relevant factors",
+      "Add final term and normalize"
+    ],
+    "prevention": "Check operation precedence before combining residues.",
+    "trace": [
+      "Power endings 8, 9. 8×9+13 ≡ 5 (mod 10)."
+    ],
+    "table": [
+      [
+        "Term",
+        "Residue"
+      ],
+      [
+        "2^23",
+        "8"
+      ],
+      [
+        "9^19",
+        "9"
+      ],
+      [
+        "Combined",
+        "5"
+      ]
+    ]
+  },
+  "QA02-15-1": {
+    "steps": [
+      "Find outer base's cycle length",
+      "Reduce inner power modulo that length",
+      "Select the outer residue"
+    ],
+    "prevention": "A zero exponent residue is a positive multiple of the period, not an exponent of zero.",
+    "trace": [
+      "Outer cycle: 2, 4, 8, 6. Inner exponent ≡ 0 modulo 4; positive exponent selects position 4, digit 6."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Outer cycle",
+        "2, 4, 8, 6"
+      ],
+      [
+        "Inner residue",
+        "0"
+      ],
+      [
+        "Selected digit",
+        "6"
+      ]
+    ]
+  },
+  "QA02-15-2": {
+    "steps": [
+      "List positive-power cycle",
+      "Count full cycles and prefix",
+      "Count matching positions"
+    ],
+    "prevention": "Include the upper bound if its digit matches.",
+    "trace": [
+      "Cycle 2, 4, 8, 6; 6 complete cycles with 0 matches each, plus 0 in the leftover 1 terms. Answer=0."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Cycle",
+        "2, 4, 8, 6"
+      ],
+      [
+        "Full blocks",
+        "6"
+      ],
+      [
+        "Leftover matches",
+        "0"
+      ],
+      [
+        "Count",
+        "0"
+      ]
+    ]
+  },
+  "QA02-16-1": {
+    "steps": [
+      "Check gcd(base,100)=1",
+      "Reduce exponent modulo 40",
+      "Compute residue modulo 100"
+    ],
+    "prevention": "Residue 7 corresponds to the two-digit ending 07.",
+    "trace": [
+      "Base is coprime to 100; exponent 87 ≡ 7 (mod 40). Repeated squaring gives 87, i.e. ending 87."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Prefix length",
+        "0"
+      ],
+      [
+        "Period",
+        "20"
+      ],
+      [
+        "First residues",
+        "3, 9, 27, 81, 43, 29, 87, 61, 83, 49, 47, 41"
+      ],
+      [
+        "Ending",
+        "87"
+      ]
+    ]
+  },
+  "QA02-16-2": {
+    "steps": [
+      "Check divisibility by 2 and 5",
+      "Use repeated squaring or detect transient",
+      "Keep correct exponent offset"
+    ],
+    "prevention": "Check the initial prefix before using the repeating portion.",
+    "trace": [
+      "Positive-power residue sequence starts 2, 4, 8, 16, 32, 64, 28, 56, 12, 24, 48, 96. Prefix length 1, repeating period 20. Use the exponent offset to get 4, i.e. ending 04."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Prefix length",
+        "1"
+      ],
+      [
+        "Period",
+        "20"
+      ],
+      [
+        "First residues",
+        "2, 4, 8, 16, 32, 64, 28, 56, 12, 24, 48, 96"
+      ],
+      [
+        "Ending",
+        "04"
+      ]
+    ]
+  },
+  "QA02-17-1": {
+    "steps": [
+      "List unit-digit cycle",
+      "Split n into full blocks and leftover",
+      "Add block totals modulo 10"
+    ],
+    "prevention": "Use the cycle starting at exponent 1.",
+    "trace": [
+      "Cycle 2, 4, 8, 6 has sum 20; 10 full cycles and 3 leftover terms with sum 14. Total residue=4."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Block sum",
+        "20"
+      ],
+      [
+        "Full blocks",
+        "10"
+      ],
+      [
+        "Prefix sum",
+        "14"
+      ],
+      [
+        "Unit digit",
+        "4"
+      ]
+    ]
+  },
+  "QA02-17-2": {
+    "steps": [
+      "Factor out 2s and 5s",
+      "Cancel equal pairs",
+      "Restore unmatched powers and reduce"
+    ],
+    "prevention": "Remove exactly all trailing zeros, not every zero inside the decimal representation.",
+    "trace": [
+      "Counts of 2 and 5: 5, 3; cancel 3 pairs. Remaining coprime product has unit digit 9. Restore 2^2×5^0; answer=6."
+    ],
+    "table": [
+      [
+        "Factor",
+        "2s",
+        "5s",
+        "Remaining"
+      ],
+      [
+        "12",
+        "2",
+        "0",
+        "3"
+      ],
+      [
+        "25",
+        "0",
+        "2",
+        "1"
+      ],
+      [
+        "15",
+        "0",
+        "1",
+        "3"
+      ],
+      [
+        "8",
+        "3",
+        "0",
+        "1"
+      ],
+      [
+        "Total",
+        "5",
+        "3",
+        "Unit 9"
+      ]
+    ]
+  },
+  "QA02-17-3": {
+    "steps": [
+      "Find positive-power cycle",
+      "Compute factorial exponent modulo period",
+      "Use positive cycle index"
+    ],
+    "prevention": "Zero residue means a positive multiple of the cycle, not exponent zero.",
+    "trace": [
+      "1! ≡ 1 (mod 4); cycle 2, 4, 8, 6 selects digit 2."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Period",
+        "4"
+      ],
+      [
+        "Factorial residue",
+        "1"
+      ],
+      [
+        "Unit digit",
+        "2"
+      ]
+    ]
+  }
+}

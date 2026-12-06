@@ -1,0 +1,546 @@
+[
+  {
+    "id": "QA01-28-1-P1",
+    "concept": "QA01-28-1",
+    "type": "Present age from past or future",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A person's age 9 years ago was 19. Find present age.",
+    "options": [
+      25,
+      28,
+      31,
+      34,
+      22
+    ],
+    "answer": 28,
+    "solution": "19+9=28 years."
+  },
+  {
+    "id": "QA01-28-1-P2",
+    "concept": "QA01-28-1",
+    "type": "Present age from past or future",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A person's age 17 years ago was 39. Find present age.",
+    "options": [
+      56,
+      62,
+      68,
+      44,
+      50
+    ],
+    "answer": 56,
+    "solution": "39+17=56 years."
+  },
+  {
+    "id": "QA01-28-2-P1",
+    "concept": "QA01-28-2",
+    "type": "Constant age difference",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A is 48 and B is 19 today. Find their age difference after 10 years.",
+    "options": [
+      32,
+      35,
+      23,
+      26,
+      29
+    ],
+    "answer": 29,
+    "solution": "(48+10)−(19+10)=29 years."
+  },
+  {
+    "id": "QA01-28-2-P2",
+    "concept": "QA01-28-2",
+    "type": "Constant age difference",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A is 52 and B is 22 today. Find their age difference after 18 years.",
+    "options": [
+      36,
+      24,
+      27,
+      30,
+      33
+    ],
+    "answer": 30,
+    "solution": "(52+18)−(22+18)=30 years."
+  },
+  {
+    "id": "QA01-28-3-P1",
+    "concept": "QA01-28-3",
+    "type": "Age sum and difference",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Two ages sum to 74 years and differ by 22 years. Find the older age.",
+    "options": [
+      38,
+      43,
+      48,
+      53,
+      58
+    ],
+    "answer": 48,
+    "solution": "(74+22)/2=48 years."
+  },
+  {
+    "id": "QA01-28-3-P2",
+    "concept": "QA01-28-3",
+    "type": "Age sum and difference",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Two ages sum to 84 years and differ by 42 years. Find the older age.",
+    "options": [
+      57,
+      63,
+      69,
+      75,
+      51
+    ],
+    "answer": 63,
+    "solution": "(84+42)/2=63 years."
+  },
+  {
+    "id": "QA01-28-4-P1",
+    "concept": "QA01-28-4",
+    "type": "Total age across time",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "The present combined age of 6 people is 174. What is their combined age after 4 years?",
+    "options": [
+      198,
+      218,
+      238,
+      158,
+      178
+    ],
+    "answer": 198,
+    "solution": "174+6×4=198 years."
+  },
+  {
+    "id": "QA01-28-4-P2",
+    "concept": "QA01-28-4",
+    "type": "Total age across time",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The present combined age of 7 people is 224. What is their combined age after 6 years?",
+    "options": [
+      293,
+      320,
+      212,
+      239,
+      266
+    ],
+    "answer": 266,
+    "solution": "224+7×6=266 years."
+  },
+  {
+    "id": "QA01-29-1-P1",
+    "concept": "QA01-29-1",
+    "type": "Present age ratio and sum",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Two present ages are in the ratio 3:8 and sum to 99. Find the younger age.",
+    "options": [
+      33,
+      21,
+      24,
+      27,
+      30
+    ],
+    "answer": 27,
+    "solution": "One unit=99/11=9; younger=3×9=27."
+  },
+  {
+    "id": "QA01-29-1-P2",
+    "concept": "QA01-29-1",
+    "type": "Present age ratio and sum",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Two present ages are in the ratio 7:11 and sum to 72. Find the younger age.",
+    "options": [
+      22,
+      25,
+      28,
+      31,
+      34
+    ],
+    "answer": 28,
+    "solution": "One unit=72/18=4; younger=7×4=28."
+  },
+  {
+    "id": "QA01-29-2-P1",
+    "concept": "QA01-29-2",
+    "type": "Present age ratio and difference",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Two present ages are in ratio 7:13; their difference is 30 years. Find the older age.",
+    "options": [
+      58,
+      65,
+      72,
+      79,
+      51
+    ],
+    "answer": 65,
+    "solution": "One unit=30/6=5; older=65."
+  },
+  {
+    "id": "QA01-29-2-P2",
+    "concept": "QA01-29-2",
+    "type": "Present age ratio and difference",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Two present ages are in ratio 3:8; their difference is 40 years. Find the older age.",
+    "options": [
+      64,
+      70,
+      76,
+      52,
+      58
+    ],
+    "answer": 64,
+    "solution": "One unit=40/5=8; older=64."
+  },
+  {
+    "id": "QA01-29-3-P1",
+    "concept": "QA01-29-3",
+    "type": "Ratio at a future date",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Present ages are in ratio 3:8. After 7 years, ratio becomes 4:9. Find the younger present age.",
+    "options": [
+      23,
+      25,
+      17,
+      19,
+      21
+    ],
+    "answer": 21,
+    "solution": "(3x+7)/(8x+7)=4/9; x=7; younger=21."
+  },
+  {
+    "id": "QA01-29-3-P2",
+    "concept": "QA01-29-3",
+    "type": "Ratio at a future date",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Present ages are in ratio 7:11. After 12 years, ratio becomes 5:7. Find the younger present age.",
+    "options": [
+      34,
+      22,
+      25,
+      28,
+      31
+    ],
+    "answer": 28,
+    "solution": "(7x+12)/(11x+12)=5/7; x=4; younger=28."
+  },
+  {
+    "id": "QA01-29-4-P1",
+    "concept": "QA01-29-4",
+    "type": "Ratio at a past date",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Present ages are in ratio 3:8. 8 years ago, ratio was 2:7. Find the older present age.",
+    "options": [
+      52,
+      58,
+      64,
+      70,
+      76
+    ],
+    "answer": 64,
+    "solution": "(3x−8)/(8x−8)=2/7; x=8; older=64."
+  },
+  {
+    "id": "QA01-29-4-P2",
+    "concept": "QA01-29-4",
+    "type": "Ratio at a past date",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Present ages are in ratio 7:11. 15 years ago, ratio was 1:2. Find the older present age.",
+    "options": [
+      49,
+      55,
+      61,
+      67,
+      43
+    ],
+    "answer": 55,
+    "solution": "(7x−15)/(11x−15)=1/2; x=5; older=55."
+  },
+  {
+    "id": "QA01-30-1-P1",
+    "concept": "QA01-30-1",
+    "type": "Finding when an age ratio occurs",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A is 45 years old and B is 18. After how many years will A be 2 times B's age?",
+    "options": [
+      9,
+      10,
+      11,
+      7,
+      8
+    ],
+    "answer": 9,
+    "solution": "45+t=2(18+t); t=(45−2×18)/1=9."
+  },
+  {
+    "id": "QA01-30-1-P2",
+    "concept": "QA01-30-1",
+    "type": "Finding when an age ratio occurs",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A is 52 years old and B is 14. After how many years will A be 3 times B's age?",
+    "options": [
+      6,
+      7,
+      3,
+      4,
+      5
+    ],
+    "answer": 5,
+    "solution": "52+t=3(14+t); t=(52−3×14)/2=5."
+  },
+  {
+    "id": "QA01-30-2-P1",
+    "concept": "QA01-30-2",
+    "type": "Two dated ratios",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "6 years ago younger:older age ratio was 3:8. After 6 years it will be 1:2. Find younger present age.",
+    "options": [
+      28,
+      20,
+      22,
+      24,
+      26
+    ],
+    "answer": 24,
+    "solution": "Let ages y,o. (8)(y−6)=(3)(o−6); (2)(y+6)=(1)(o+6). Solving gives y=24, o=54."
+  },
+  {
+    "id": "QA01-30-2-P2",
+    "concept": "QA01-30-2",
+    "type": "Two dated ratios",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "4 years ago younger:older age ratio was 10:31. After 7 years it will be 1:2. Find younger present age.",
+    "options": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "answer": 14,
+    "solution": "Let ages y,o. (31)(y−4)=(10)(o−4); (2)(y+7)=(1)(o+7). Solving gives y=14, o=35."
+  },
+  {
+    "id": "QA01-30-3-P1",
+    "concept": "QA01-30-3",
+    "type": "Parent and child age equation",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A parent is currently 47. In 7 years the parent will be 3 times the child's age. Find child's present age.",
+    "options": [
+      10,
+      11,
+      12,
+      13,
+      9
+    ],
+    "answer": 11,
+    "solution": "47+7=3(c+7); c=(47+7)/3−7=11."
+  },
+  {
+    "id": "QA01-30-3-P2",
+    "concept": "QA01-30-3",
+    "type": "Parent and child age equation",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A parent is currently 44. In 12 years the parent will be 2 times the child's age. Find child's present age.",
+    "options": [
+      16,
+      18,
+      20,
+      12,
+      14
+    ],
+    "answer": 16,
+    "solution": "44+12=2(c+12); c=(44+12)/2−12=16."
+  },
+  {
+    "id": "QA01-30-4-P1",
+    "concept": "QA01-30-4",
+    "type": "Age at a birth or milestone",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A parent is 47 and their child is 16. How old was the parent when the child was born?",
+    "options": [
+      34,
+      37,
+      25,
+      28,
+      31
+    ],
+    "answer": 31,
+    "solution": "47−16=31 years."
+  },
+  {
+    "id": "QA01-30-4-P2",
+    "concept": "QA01-30-4",
+    "type": "Age at a birth or milestone",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A parent is 56 and their child is 27. How old was the parent when the child was born?",
+    "options": [
+      35,
+      23,
+      26,
+      29,
+      32
+    ],
+    "answer": 29,
+    "solution": "56−27=29 years."
+  },
+  {
+    "id": "QA01-31-1-P1",
+    "concept": "QA01-31-1",
+    "type": "Three-person linked ages",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A is 7 years older than B; C is 9 years older than A. Combined age is 77. Find B's age.",
+    "options": [
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "answer": 18,
+    "solution": "B=x, A=x+7, C=x+16; 3x+23=77; x=18."
+  },
+  {
+    "id": "QA01-31-1-P2",
+    "concept": "QA01-31-1",
+    "type": "Three-person linked ages",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A is 6 years older than B; C is 11 years older than A. Combined age is 98. Find B's age.",
+    "options": [
+      22,
+      25,
+      28,
+      31,
+      19
+    ],
+    "answer": 25,
+    "solution": "B=x, A=x+6, C=x+17; 3x+23=98; x=25."
+  },
+  {
+    "id": "QA01-31-2-P1",
+    "concept": "QA01-31-2",
+    "type": "Three-person pairwise sums",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A+B=47, B+C=76, C+A=61. Find A's age.",
+    "options": [
+      16,
+      18,
+      20,
+      12,
+      14
+    ],
+    "answer": 16,
+    "solution": "A=(47+61−76)/2=16."
+  },
+  {
+    "id": "QA01-31-2-P2",
+    "concept": "QA01-31-2",
+    "type": "Three-person pairwise sums",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A+B=61, B+C=80, C+A=75. Find A's age.",
+    "options": [
+      31,
+      34,
+      22,
+      25,
+      28
+    ],
+    "answer": 28,
+    "solution": "A=(61+75−80)/2=28."
+  },
+  {
+    "id": "QA01-31-3-P1",
+    "concept": "QA01-31-3",
+    "type": "Family average and newborn",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A family of 4 has average age 34. After 6 years, a newborn joins. Find new average age.",
+    "options": [
+      38,
+      26,
+      29,
+      32,
+      35
+    ],
+    "answer": 32,
+    "solution": "Existing total=4×(34+6)=160; average=160/5=32."
+  },
+  {
+    "id": "QA01-31-3-P2",
+    "concept": "QA01-31-3",
+    "type": "Family average and newborn",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A family of 5 has average age 33. After 3 years, a newborn joins. Find new average age.",
+    "options": [
+      24,
+      27,
+      30,
+      33,
+      36
+    ],
+    "answer": 30,
+    "solution": "Existing total=5×(33+3)=180; average=180/6=30."
+  },
+  {
+    "id": "QA01-31-4-P1",
+    "concept": "QA01-31-4",
+    "type": "Age replacement in a group",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A group of 4 has mean age 26. A person aged 18 leaves and one person joins. New mean is 29. Find the joining person's age.",
+    "options": [
+      27,
+      30,
+      33,
+      36,
+      24
+    ],
+    "answer": 30,
+    "solution": "New age=18+4×(29−26)=30."
+  },
+  {
+    "id": "QA01-31-4-P2",
+    "concept": "QA01-31-4",
+    "type": "Age replacement in a group",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A group of 12 has mean age 40. A person aged 48 leaves and one person joins. New mean is 38. Find the joining person's age.",
+    "options": [
+      24,
+      26,
+      28,
+      20,
+      22
+    ],
+    "answer": 24,
+    "solution": "New age=48+12×(38−40)=24."
+  }
+]

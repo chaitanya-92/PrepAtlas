@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "QA02-33-1-P1",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Convert (225) in base 6 to decimal.",
+    "options": [
+      89,
+      95,
+      83,
+      90,
+      178
+    ],
+    "answer": 89,
+    "solution": "Expand positional weights: 5×1+2×6+2×36=89.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P2",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Convert (211) in base 7 to decimal.",
+    "options": [
+      113,
+      106,
+      99,
+      107,
+      212
+    ],
+    "answer": 106,
+    "solution": "Expand positional weights: 1×1+1×7+2×49=106.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P3",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Convert (173) in base 8 to decimal.",
+    "options": [
+      131,
+      115,
+      123,
+      124,
+      246
+    ],
+    "answer": 123,
+    "solution": "Expand positional weights: 3×1+7×8+1×64=123.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P4",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Convert (10001100) in base 2 to decimal.",
+    "options": [
+      142,
+      138,
+      141,
+      140,
+      280
+    ],
+    "answer": 140,
+    "solution": "Expand positional weights: 0×1+0×2+1×4+1×8+0×16+0×32+0×64+1×128=140.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P5",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Convert (12211) in base 3 to decimal.",
+    "options": [
+      160,
+      154,
+      158,
+      314,
+      157
+    ],
+    "answer": 157,
+    "solution": "Expand positional weights: 1×1+1×3+2×9+2×27+1×81=157.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P6",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Convert (2232) in base 4 to decimal.",
+    "options": [
+      174,
+      178,
+      170,
+      175,
+      348
+    ],
+    "answer": 174,
+    "solution": "Expand positional weights: 2×1+3×4+2×16+2×64=174.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P7",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Convert (1231) in base 5 to decimal.",
+    "options": [
+      196,
+      191,
+      186,
+      192,
+      382
+    ],
+    "answer": 191,
+    "solution": "Expand positional weights: 1×1+3×5+2×25+1×125=191.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P8",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Convert (544) in base 6 to decimal.",
+    "options": [
+      214,
+      202,
+      208,
+      209,
+      416
+    ],
+    "answer": 208,
+    "solution": "Expand positional weights: 4×1+4×6+5×36=208.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P9",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Convert (441) in base 7 to decimal.",
+    "options": [
+      232,
+      218,
+      226,
+      225,
+      450
+    ],
+    "answer": 225,
+    "solution": "Expand positional weights: 1×1+4×7+4×49=225.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-1-P10",
+    "concept": "QA02-33-1",
+    "type": "Place value and conversion to decimal",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Convert (362) in base 8 to decimal.",
+    "options": [
+      250,
+      234,
+      243,
+      484,
+      242
+    ],
+    "answer": 242,
+    "solution": "Expand positional weights: 2×1+6×8+3×64=242.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P1",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Convert decimal 171 into base 6. Give digits only.",
+    "options": [
+      "443",
+      "444",
+      "442",
+      "453",
+      "503"
+    ],
+    "answer": "443",
+    "solution": "Remainders read from bottom to top: 443.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P2",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Convert decimal 202 into base 7. Give digits only.",
+    "options": [
+      "410",
+      "406",
+      "405",
+      "416",
+      "426"
+    ],
+    "answer": "406",
+    "solution": "Remainders read from bottom to top: 406.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P3",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Convert decimal 233 into base 8. Give digits only.",
+    "options": [
+      "352",
+      "350",
+      "351",
+      "361",
+      "371"
+    ],
+    "answer": "351",
+    "solution": "Remainders read from bottom to top: 351.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P4",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Convert decimal 264 into base 2. Give digits only.",
+    "options": [
+      "100001001",
+      "100000111",
+      "100001010",
+      "100001000",
+      "100001100"
+    ],
+    "answer": "100001000",
+    "solution": "Remainders read from bottom to top: 100001000.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P5",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert decimal 295 into base 3. Give digits only.",
+    "options": [
+      "101222",
+      "101220",
+      "102001",
+      "102011",
+      "101221"
+    ],
+    "answer": "101221",
+    "solution": "Remainders read from bottom to top: 101221.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P6",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert decimal 326 into base 4. Give digits only.",
+    "options": [
+      "11012",
+      "11013",
+      "11011",
+      "11022",
+      "11032"
+    ],
+    "answer": "11012",
+    "solution": "Remainders read from bottom to top: 11012.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P7",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert decimal 357 into base 5. Give digits only.",
+    "options": [
+      "2413",
+      "2412",
+      "2411",
+      "2422",
+      "2432"
+    ],
+    "answer": "2412",
+    "solution": "Remainders read from bottom to top: 2412.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P8",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert decimal 388 into base 6. Give digits only.",
+    "options": [
+      "1445",
+      "1443",
+      "1444",
+      "1454",
+      "1504"
+    ],
+    "answer": "1444",
+    "solution": "Remainders read from bottom to top: 1444.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P9",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert decimal 419 into base 7. Give digits only.",
+    "options": [
+      "1140",
+      "1135",
+      "1146",
+      "1136",
+      "1156"
+    ],
+    "answer": "1136",
+    "solution": "Remainders read from bottom to top: 1136.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-2-P10",
+    "concept": "QA02-33-2",
+    "type": "Decimal to another base by repeated division",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert decimal 450 into base 8. Give digits only.",
+    "options": [
+      "703",
+      "701",
+      "712",
+      "722",
+      "702"
+    ],
+    "answer": "702",
+    "solution": "Remainders read from bottom to top: 702.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P1",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Convert binary 101011001 into base 16. Give digits only, using A–F when required.",
+    "options": [
+      "159",
+      "15A",
+      "158",
+      "169",
+      "179"
+    ],
+    "answer": "159",
+    "solution": "Remainders read from bottom to top: 159.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P2",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Convert binary 110000100 into base 8. Give digits only, using A–F when required.",
+    "options": [
+      "605",
+      "604",
+      "603",
+      "614",
+      "624"
+    ],
+    "answer": "604",
+    "solution": "Remainders read from bottom to top: 604.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P3",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Convert binary 110101111 into base 16. Give digits only, using A–F when required.",
+    "options": [
+      "1B0",
+      "1AE",
+      "1AF",
+      "1BF",
+      "1CF"
+    ],
+    "answer": "1AF",
+    "solution": "Remainders read from bottom to top: 1AF.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P4",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Convert binary 111011010 into base 8. Give digits only, using A–F when required.",
+    "options": [
+      "733",
+      "731",
+      "742",
+      "732",
+      "752"
+    ],
+    "answer": "732",
+    "solution": "Remainders read from bottom to top: 732.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P5",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert binary 1000000101 into base 16. Give digits only, using A–F when required.",
+    "options": [
+      "206",
+      "204",
+      "215",
+      "225",
+      "205"
+    ],
+    "answer": "205",
+    "solution": "Remainders read from bottom to top: 205.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P6",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert binary 1000110000 into base 8. Give digits only, using A–F when required.",
+    "options": [
+      "1060",
+      "1061",
+      "1057",
+      "1070",
+      "1100"
+    ],
+    "answer": "1060",
+    "solution": "Remainders read from bottom to top: 1060.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P7",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert binary 1001011011 into base 16. Give digits only, using A–F when required.",
+    "options": [
+      "25C",
+      "25B",
+      "25A",
+      "26B",
+      "27B"
+    ],
+    "answer": "25B",
+    "solution": "Remainders read from bottom to top: 25B.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P8",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert binary 1010000110 into base 8. Give digits only, using A–F when required.",
+    "options": [
+      "1207",
+      "1205",
+      "1206",
+      "1216",
+      "1226"
+    ],
+    "answer": "1206",
+    "solution": "Remainders read from bottom to top: 1206.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P9",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert binary 1010110001 into base 16. Give digits only, using A–F when required.",
+    "options": [
+      "2B2",
+      "2B0",
+      "2C1",
+      "2B1",
+      "2D1"
+    ],
+    "answer": "2B1",
+    "solution": "Remainders read from bottom to top: 2B1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-33-3-P10",
+    "concept": "QA02-33-3",
+    "type": "Binary, octal and hexadecimal grouping",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Convert binary 1011011100 into base 8. Give digits only, using A–F when required.",
+    "options": [
+      "1335",
+      "1333",
+      "1344",
+      "1354",
+      "1334"
+    ],
+    "answer": "1334",
+    "solution": "Remainders read from bottom to top: 1334.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P1",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "The numeral (21) in an unknown integer base B equals decimal 23. Find B.",
+    "options": [
+      11,
+      10,
+      12,
+      13,
+      14
+    ],
+    "answer": 11,
+    "solution": "2B+1=23; B=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P2",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "The numeral (32) in an unknown integer base B equals decimal 38. Find B.",
+    "options": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "answer": 12,
+    "solution": "3B+2=38; B=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P3",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "The numeral (40) in an unknown integer base B equals decimal 52. Find B.",
+    "options": [
+      12,
+      14,
+      13,
+      15,
+      16
+    ],
+    "answer": 13,
+    "solution": "4B+0=52; B=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P4",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "The numeral (51) in an unknown integer base B equals decimal 71. Find B.",
+    "options": [
+      13,
+      15,
+      16,
+      14,
+      17
+    ],
+    "answer": 14,
+    "solution": "5B+1=71; B=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P5",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "The numeral (22) in an unknown integer base B equals decimal 32. Find B.",
+    "options": [
+      14,
+      16,
+      17,
+      18,
+      15
+    ],
+    "answer": 15,
+    "solution": "2B+2=32; B=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P6",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "The numeral (30) in an unknown integer base B equals decimal 48. Find B.",
+    "options": [
+      16,
+      15,
+      17,
+      18,
+      19
+    ],
+    "answer": 16,
+    "solution": "3B+0=48; B=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P7",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "The numeral (41) in an unknown integer base B equals decimal 69. Find B.",
+    "options": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "answer": 17,
+    "solution": "4B+1=69; B=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P8",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "The numeral (52) in an unknown integer base B equals decimal 92. Find B.",
+    "options": [
+      17,
+      19,
+      18,
+      20,
+      21
+    ],
+    "answer": 18,
+    "solution": "5B+2=92; B=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P9",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "The numeral (20) in an unknown integer base B equals decimal 38. Find B.",
+    "options": [
+      18,
+      20,
+      21,
+      19,
+      22
+    ],
+    "answer": 19,
+    "solution": "2B+0=38; B=19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-1-P10",
+    "concept": "QA02-34-1",
+    "type": "Unknown base from a numeral equation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "The numeral (31) in an unknown integer base B equals decimal 61. Find B.",
+    "options": [
+      19,
+      21,
+      22,
+      23,
+      20
+    ],
+    "answer": 20,
+    "solution": "3B+1=61; B=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P1",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "The numeral (204) in an unknown integer base B equals decimal 246. Find B.",
+    "options": [
+      11,
+      10,
+      12,
+      13,
+      14
+    ],
+    "answer": 11,
+    "solution": "2B²+0B+4=246; valid positive integer root B=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P2",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "The numeral (310) in an unknown integer base B equals decimal 444. Find B.",
+    "options": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "answer": 12,
+    "solution": "3B²+1B+0=444; valid positive integer root B=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P3",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "The numeral (121) in an unknown integer base B equals decimal 196. Find B.",
+    "options": [
+      12,
+      14,
+      13,
+      15,
+      16
+    ],
+    "answer": 13,
+    "solution": "1B²+2B+1=196; valid positive integer root B=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P4",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "The numeral (232) in an unknown integer base B equals decimal 436. Find B.",
+    "options": [
+      13,
+      15,
+      16,
+      14,
+      17
+    ],
+    "answer": 14,
+    "solution": "2B²+3B+2=436; valid positive integer root B=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P5",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "The numeral (303) in an unknown integer base B equals decimal 678. Find B.",
+    "options": [
+      14,
+      16,
+      17,
+      18,
+      15
+    ],
+    "answer": 15,
+    "solution": "3B²+0B+3=678; valid positive integer root B=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P6",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "The numeral (114) in an unknown integer base B equals decimal 276. Find B.",
+    "options": [
+      16,
+      15,
+      17,
+      18,
+      19
+    ],
+    "answer": 16,
+    "solution": "1B²+1B+4=276; valid positive integer root B=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P7",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "The numeral (220) in an unknown integer base B equals decimal 612. Find B.",
+    "options": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "answer": 17,
+    "solution": "2B²+2B+0=612; valid positive integer root B=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P8",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "The numeral (331) in an unknown integer base B equals decimal 1027. Find B.",
+    "options": [
+      17,
+      19,
+      18,
+      20,
+      21
+    ],
+    "answer": 18,
+    "solution": "3B²+3B+1=1027; valid positive integer root B=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P9",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "The numeral (102) in an unknown integer base B equals decimal 363. Find B.",
+    "options": [
+      18,
+      20,
+      21,
+      19,
+      22
+    ],
+    "answer": 19,
+    "solution": "1B²+0B+2=363; valid positive integer root B=19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-2-P10",
+    "concept": "QA02-34-2",
+    "type": "Three-digit unknown-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "The numeral (213) in an unknown integer base B equals decimal 823. Find B.",
+    "options": [
+      19,
+      21,
+      22,
+      23,
+      20
+    ],
+    "answer": 20,
+    "solution": "2B²+1B+3=823; valid positive integer root B=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P1",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Add (220) and (125), both in base 6. Give the sum in base 6 (digits only).",
+    "options": [
+      "345",
+      "350",
+      "344",
+      "355",
+      "405"
+    ],
+    "answer": "345",
+    "solution": "Add right to left with carries in base 6; result=345. Decimal check: 84+53=137.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P2",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Add (166) and (116), both in base 7. Give the sum in base 7 (digits only).",
+    "options": [
+      "316",
+      "315",
+      "314",
+      "325",
+      "335"
+    ],
+    "answer": "315",
+    "solution": "Add right to left with carries in base 7; result=315. Decimal check: 97+62=159.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P3",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Add (156) and (107), both in base 8. Give the sum in base 8 (digits only).",
+    "options": [
+      "266",
+      "264",
+      "265",
+      "275",
+      "305"
+    ],
+    "answer": "265",
+    "solution": "Add right to left with carries in base 8; result=265. Decimal check: 110+71=181.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P4",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Add (1111011) and (1010000), both in base 2. Give the sum in base 2 (digits only).",
+    "options": [
+      "11001100",
+      "11001010",
+      "11001101",
+      "11001011",
+      "11001111"
+    ],
+    "answer": "11001011",
+    "solution": "Add right to left with carries in base 2; result=11001011. Decimal check: 123+80=203.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P5",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Add (12001) and (10022), both in base 3. Give the sum in base 3 (digits only).",
+    "options": [
+      "22101",
+      "22022",
+      "22110",
+      "22120",
+      "22100"
+    ],
+    "answer": "22100",
+    "solution": "Add right to left with carries in base 3; result=22100. Decimal check: 136+89=225.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P6",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Add (2111) and (1202), both in base 4. Give the sum in base 4 (digits only).",
+    "options": [
+      "3313",
+      "3320",
+      "3312",
+      "3323",
+      "3333"
+    ],
+    "answer": "3313",
+    "solution": "Add right to left with carries in base 4; result=3313. Decimal check: 149+98=247.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P7",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Add (1122) and (412), both in base 5. Give the sum in base 5 (digits only).",
+    "options": [
+      "2040",
+      "2034",
+      "2033",
+      "2044",
+      "2104"
+    ],
+    "answer": "2034",
+    "solution": "Add right to left with carries in base 5; result=2034. Decimal check: 162+107=269.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P8",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Add (451) and (312), both in base 6. Give the sum in base 6 (digits only).",
+    "options": [
+      "1204",
+      "1202",
+      "1203",
+      "1213",
+      "1223"
+    ],
+    "answer": "1203",
+    "solution": "Add right to left with carries in base 6; result=1203. Decimal check: 175+116=291.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P9",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Add (356) and (236), both in base 7. Give the sum in base 7 (digits only).",
+    "options": [
+      "626",
+      "624",
+      "635",
+      "625",
+      "645"
+    ],
+    "answer": "625",
+    "solution": "Add right to left with carries in base 7; result=625. Decimal check: 188+125=313.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-34-3-P10",
+    "concept": "QA02-34-3",
+    "type": "Arithmetic in different bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Add (311) and (206), both in base 8. Give the sum in base 8 (digits only).",
+    "options": [
+      "520",
+      "516",
+      "527",
+      "537",
+      "517"
+    ],
+    "answer": "517",
+    "solution": "Add right to left with carries in base 8; result=517. Decimal check: 201+134=335.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P1",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A two-digit positive integer has digit sum 10. Original minus its reversal equals 18. Find original.",
+    "options": [
+      64,
+      46,
+      73,
+      55,
+      74
+    ],
+    "answer": 64,
+    "solution": "a+b=10, a−b=2; digits 6,4; number=64.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P2",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A two-digit positive integer has digit sum 14. Original minus its reversal equals 0. Find original.",
+    "options": [
+      86,
+      77,
+      68,
+      87,
+      78
+    ],
+    "answer": 77,
+    "solution": "a+b=14, a−b=0; digits 7,7; number=77.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P3",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A two-digit positive integer has digit sum 9. Original minus its reversal equals 63. Find original.",
+    "options": [
+      18,
+      90,
+      81,
+      72,
+      91
+    ],
+    "answer": 81,
+    "solution": "a+b=9, a−b=7; digits 8,1; number=81.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P4",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A two-digit positive integer has digit sum 6. Original minus its reversal equals -18. Find original.",
+    "options": [
+      42,
+      33,
+      15,
+      24,
+      34
+    ],
+    "answer": 24,
+    "solution": "a+b=6, a−b=-2; digits 2,4; number=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P5",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "A two-digit positive integer has digit sum 10. Original minus its reversal equals -36. Find original.",
+    "options": [
+      73,
+      46,
+      28,
+      47,
+      37
+    ],
+    "answer": 37,
+    "solution": "a+b=10, a−b=-4; digits 3,7; number=37.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P6",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "A two-digit positive integer has digit sum 5. Original minus its reversal equals 27. Find original.",
+    "options": [
+      41,
+      14,
+      50,
+      32,
+      51
+    ],
+    "answer": 41,
+    "solution": "a+b=5, a−b=3; digits 4,1; number=41.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P7",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "A two-digit positive integer has digit sum 9. Original minus its reversal equals 9. Find original.",
+    "options": [
+      45,
+      54,
+      63,
+      64,
+      55
+    ],
+    "answer": 54,
+    "solution": "a+b=9, a−b=1; digits 5,4; number=54.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P8",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "A two-digit positive integer has digit sum 13. Original minus its reversal equals -9. Find original.",
+    "options": [
+      76,
+      58,
+      67,
+      77,
+      68
+    ],
+    "answer": 67,
+    "solution": "a+b=13, a−b=-1; digits 6,7; number=67.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P9",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "A two-digit positive integer has digit sum 8. Original minus its reversal equals 54. Find original.",
+    "options": [
+      17,
+      80,
+      62,
+      71,
+      81
+    ],
+    "answer": 71,
+    "solution": "a+b=8, a−b=6; digits 7,1; number=71.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-1-P10",
+    "concept": "QA02-35-1",
+    "type": "Two-digit reversal and digit sums",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "A two-digit positive integer has digit sum 12. Original minus its reversal equals 36. Find original.",
+    "options": [
+      48,
+      93,
+      75,
+      94,
+      84
+    ],
+    "answer": 84,
+    "solution": "a+b=12, a−b=4; digits 8,4; number=84.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P1",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A three-digit positive integer has digit sum 13, middle digit 4, and original minus reversal equals 99. Find original.",
+    "options": [
+      544,
+      445,
+      553,
+      535,
+      554
+    ],
+    "answer": 544,
+    "solution": "a+c=9, a−c=1; outer digits 5,4; number=544.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P2",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A three-digit positive integer has digit sum 18, middle digit 5, and original minus reversal equals -99. Find original.",
+    "options": [
+      756,
+      657,
+      666,
+      648,
+      667
+    ],
+    "answer": 657,
+    "solution": "a+c=13, a−c=-1; outer digits 6,7; number=657.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P3",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A three-digit positive integer has digit sum 14, middle digit 6, and original minus reversal equals 594. Find original.",
+    "options": [
+      167,
+      770,
+      761,
+      752,
+      771
+    ],
+    "answer": 761,
+    "solution": "a+c=8, a−c=6; outer digits 7,1; number=761.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P4",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A three-digit positive integer has digit sum 19, middle digit 7, and original minus reversal equals 396. Find original.",
+    "options": [
+      478,
+      883,
+      865,
+      874,
+      884
+    ],
+    "answer": 874,
+    "solution": "a+c=12, a−c=4; outer digits 8,4; number=874.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P5",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A three-digit positive integer has digit sum 24, middle digit 8, and original minus reversal equals 198. Find original.",
+    "options": [
+      789,
+      996,
+      978,
+      997,
+      987
+    ],
+    "answer": 987,
+    "solution": "a+c=16, a−c=2; outer digits 9,7; number=987.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P6",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A three-digit positive integer has digit sum 11, middle digit 9, and original minus reversal equals 0. Find original.",
+    "options": [
+      191,
+      200,
+      182,
+      201,
+      192
+    ],
+    "answer": 191,
+    "solution": "a+c=2, a−c=0; outer digits 1,1; number=191.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P7",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A three-digit positive integer has digit sum 6, middle digit 0, and original minus reversal equals -198. Find original.",
+    "options": [
+      402,
+      204,
+      213,
+      195,
+      214
+    ],
+    "answer": 204,
+    "solution": "a+c=6, a−c=-2; outer digits 2,4; number=204.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P8",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A three-digit positive integer has digit sum 11, middle digit 1, and original minus reversal equals -396. Find original.",
+    "options": [
+      713,
+      326,
+      317,
+      308,
+      327
+    ],
+    "answer": 317,
+    "solution": "a+c=10, a−c=-4; outer digits 3,7; number=317.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P9",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A three-digit positive integer has digit sum 7, middle digit 2, and original minus reversal equals 297. Find original.",
+    "options": [
+      124,
+      430,
+      412,
+      421,
+      431
+    ],
+    "answer": 421,
+    "solution": "a+c=5, a−c=3; outer digits 4,1; number=421.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-35-2-P10",
+    "concept": "QA02-35-2",
+    "type": "Three-digit reversal and middle digit",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A three-digit positive integer has digit sum 12, middle digit 3, and original minus reversal equals 99. Find original.",
+    "options": [
+      435,
+      543,
+      525,
+      544,
+      534
+    ],
+    "answer": 534,
+    "solution": "a+c=9, a−c=1; outer digits 5,4; number=534.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P1",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "How many 4-digit decimal even positive integers can be formed using digits 0 through 8, without repetition?",
+    "options": [
+      1512,
+      3024,
+      2688,
+      1513,
+      1511
+    ],
+    "answer": 1512,
+    "solution": "Last digit 0: 8×P(7,2). Nonzero even last digit: 4×7×P(7,2). Total=1512.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P2",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "How many 5-digit decimal positive integers can be formed using digits 0 through 9, without repetition?",
+    "options": [
+      30240,
+      27216,
+      27217,
+      27215,
+      54432
+    ],
+    "answer": 27216,
+    "solution": "First digit: 9 choices. Remaining: P(9,4). Total=27216.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P3",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "How many 3-digit decimal even positive integers can be formed using digits 0 through 8, without repetition?",
+    "options": [
+      504,
+      253,
+      252,
+      251,
+      257
+    ],
+    "answer": 252,
+    "solution": "Last digit 0: 8×P(7,1). Nonzero even last digit: 4×7×P(7,1). Total=252.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P4",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "How many 4-digit decimal positive integers can be formed using digits 0 through 4, without repetition?",
+    "options": [
+      120,
+      97,
+      95,
+      96,
+      192
+    ],
+    "answer": 96,
+    "solution": "First digit: 4 choices. Remaining: P(4,3). Total=96.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P5",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many 5-digit decimal even positive integers can be formed using digits 0 through 5, without repetition?",
+    "options": [
+      720,
+      600,
+      313,
+      311,
+      312
+    ],
+    "answer": 312,
+    "solution": "Last digit 0: 5×P(4,3). Nonzero even last digit: 2×4×P(4,3). Total=312.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P6",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many 3-digit decimal positive integers can be formed using digits 0 through 6, without repetition?",
+    "options": [
+      180,
+      210,
+      181,
+      179,
+      360
+    ],
+    "answer": 180,
+    "solution": "First digit: 6 choices. Remaining: P(6,2). Total=180.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P7",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many 4-digit decimal even positive integers can be formed using digits 0 through 7, without repetition?",
+    "options": [
+      1680,
+      750,
+      1470,
+      751,
+      749
+    ],
+    "answer": 750,
+    "solution": "Last digit 0: 7×P(6,2). Nonzero even last digit: 3×6×P(6,2). Total=750.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P8",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many 5-digit decimal positive integers can be formed using digits 0 through 8, without repetition?",
+    "options": [
+      15120,
+      13441,
+      13440,
+      13439,
+      26880
+    ],
+    "answer": 13440,
+    "solution": "First digit: 8 choices. Remaining: P(8,4). Total=13440.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P9",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many 3-digit decimal even positive integers can be formed using digits 0 through 9, without repetition?",
+    "options": [
+      720,
+      648,
+      329,
+      328,
+      327
+    ],
+    "answer": 328,
+    "solution": "Last digit 0: 9×P(8,1). Nonzero even last digit: 4×8×P(8,1). Total=328.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-1-P10",
+    "concept": "QA02-36-1",
+    "type": "Counting numbers with digit constraints",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many 4-digit decimal positive integers can be formed using digits 0 through 9, without repetition?",
+    "options": [
+      5040,
+      4537,
+      4535,
+      9072,
+      4536
+    ],
+    "answer": 4536,
+    "solution": "First digit: 9 choices. Remaining: P(9,3). Total=4536.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P1",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 5x6y divisible by 36?",
+    "options": [
+      3,
+      4,
+      2,
+      5,
+      6
+    ],
+    "answer": 3,
+    "solution": "Require (6y) divisible by 4 and digit sum divisible by 9. Valid pairs: (3,4), (7,0), (8,8). Count=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P2",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 6x7y divisible by 12?",
+    "options": [
+      8,
+      7,
+      6,
+      9,
+      14
+    ],
+    "answer": 7,
+    "solution": "Require (7y) divisible by 4 and digit sum divisible by 3. Valid pairs: (0,2), (2,6), (3,2), (5,6), (6,2), (8,6), (9,2). Count=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P3",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 7x8y divisible by 36?",
+    "options": [
+      4,
+      2,
+      3,
+      5,
+      6
+    ],
+    "answer": 3,
+    "solution": "Require (8y) divisible by 4 and digit sum divisible by 9. Valid pairs: (3,0), (4,8), (8,4). Count=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P4",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 8x2y divisible by 12?",
+    "options": [
+      11,
+      9,
+      12,
+      10,
+      20
+    ],
+    "answer": 10,
+    "solution": "Require (2y) divisible by 4 and digit sum divisible by 3. Valid pairs: (0,8), (1,4), (2,0), (3,8), (4,4), (5,0), (6,8), (7,4), (8,0), (9,8). Count=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P5",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 9x3y divisible by 36?",
+    "options": [
+      4,
+      2,
+      5,
+      6,
+      3
+    ],
+    "answer": 3,
+    "solution": "Require (3y) divisible by 4 and digit sum divisible by 9. Valid pairs: (0,6), (4,2), (9,6). Count=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P6",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 1x4y divisible by 12?",
+    "options": [
+      10,
+      11,
+      9,
+      12,
+      20
+    ],
+    "answer": 10,
+    "solution": "Require (4y) divisible by 4 and digit sum divisible by 3. Valid pairs: (0,4), (1,0), (2,8), (3,4), (4,0), (5,8), (6,4), (7,0), (8,8), (9,4). Count=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P7",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 2x5y divisible by 36?",
+    "options": [
+      4,
+      3,
+      2,
+      5,
+      6
+    ],
+    "answer": 3,
+    "solution": "Require (5y) divisible by 4 and digit sum divisible by 9. Valid pairs: (0,2), (5,6), (9,2). Count=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P8",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 3x6y divisible by 12?",
+    "options": [
+      11,
+      9,
+      10,
+      12,
+      20
+    ],
+    "answer": 10,
+    "solution": "Require (6y) divisible by 4 and digit sum divisible by 3. Valid pairs: (0,0), (1,8), (2,4), (3,0), (4,8), (5,4), (6,0), (7,8), (8,4), (9,0). Count=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P9",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 4x7y divisible by 36?",
+    "options": [
+      3,
+      1,
+      4,
+      2,
+      10
+    ],
+    "answer": 2,
+    "solution": "Require (7y) divisible by 4 and digit sum divisible by 9. Valid pairs: (1,6), (5,2). Count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-36-2-P10",
+    "concept": "QA02-36-2",
+    "type": "Missing digits with combined divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many ordered digit pairs (x,y), each from 0 to 9, make 5x8y divisible by 12?",
+    "options": [
+      11,
+      9,
+      12,
+      20,
+      10
+    ],
+    "answer": 10,
+    "solution": "Require (8y) divisible by 4 and digit sum divisible by 3. Valid pairs: (0,8), (1,4), (2,0), (3,8), (4,4), (5,0), (6,8), (7,4), (8,0), (9,8). Count=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]

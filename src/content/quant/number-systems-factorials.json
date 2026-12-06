@@ -1,0 +1,346 @@
+[
+  {
+    "id": "QA02-18",
+    "title": "Prime valuations and composite powers",
+    "concepts": [
+      {
+        "id": "QA02-18-1",
+        "title": "Legendre's formula: prime exponent in a factorial",
+        "clue": "Legendre's formula: prime exponent in a factorial",
+        "explanation": "For prime p, vₚ(n!)=⌊n/p⌋+⌊n/p²⌋+… until the quotient becomes zero. Multiples of higher powers contribute extra copies.",
+        "method": "Divide n repeatedly by p, taking floors, and add every positive quotient.",
+        "shortcut": "Successive floors can be obtained by repeatedly dividing the previous quotient.",
+        "trap": "Counting only multiples of p misses multiples of p² and higher powers.",
+        "seconds": 35,
+        "example": "What is the highest exponent of 5 in the prime factorisation of 25!?",
+        "answer": "6",
+        "solution": "Legendre: floor(25/5)=5; floor(25/25)=1. Sum=6.",
+        "variant": {
+          "question": "What is the highest exponent of 2 in the prime factorisation of 32!?",
+          "answer": "31",
+          "solution": "Legendre: floor(32/2)=16; floor(32/4)=8; floor(32/8)=4; floor(32/16)=2; floor(32/32)=1. Sum=31."
+        },
+        "advanced": {
+          "question": "What is the highest exponent of 3 in the prime factorisation of 46!?",
+          "answer": "21",
+          "solution": "Legendre: floor(46/3)=15; floor(46/9)=5; floor(46/27)=1. Sum=21."
+        },
+        "check": {
+          "question": "What is the highest exponent of 7 in the prime factorisation of 58!?",
+          "answer": "9",
+          "feedback": "Legendre: floor(58/7)=8; floor(58/49)=1. Sum=9."
+        }
+      },
+      {
+        "id": "QA02-18-2",
+        "title": "Highest power of a composite integer dividing n!",
+        "clue": "Highest power of a composite integer dividing n!",
+        "explanation": "For k=∏pᵉ, the greatest t with kᵗ|n! is min floor(vₚ(n!)/e). Each prime requirement must be met.",
+        "method": "Factorise k, calculate factorial valuations, divide by required exponents and take minimum.",
+        "shortcut": "Identify the bottleneck prime, not necessarily the largest prime.",
+        "trap": "Do not apply Legendre's formula directly to a composite base.",
+        "seconds": 45,
+        "example": "Find the largest integer t such that 12^t divides 25!.",
+        "answer": "10",
+        "solution": "12=2^2×3^1; available exponents 2: 22 (requires 2 per copy), 3: 10 (requires 1 per copy). Minimum normalized count=10.",
+        "variant": {
+          "question": "Find the largest integer t such that 18^t divides 32!.",
+          "answer": "7",
+          "solution": "18=2^1×3^2; available exponents 2: 31 (requires 1 per copy), 3: 14 (requires 2 per copy). Minimum normalized count=7."
+        },
+        "advanced": {
+          "question": "Find the largest integer t such that 24^t divides 46!.",
+          "answer": "14",
+          "solution": "24=2^3×3^1; available exponents 2: 42 (requires 3 per copy), 3: 21 (requires 1 per copy). Minimum normalized count=14."
+        },
+        "check": {
+          "question": "Find the largest integer t such that 36^t divides 58!.",
+          "answer": "13",
+          "feedback": "36=2^2×3^2; available exponents 2: 54 (requires 2 per copy), 3: 27 (requires 2 per copy). Minimum normalized count=13."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-19",
+    "title": "Trailing zero foundations",
+    "concepts": [
+      {
+        "id": "QA02-19-1",
+        "title": "Trailing zeros in decimal factorials",
+        "clue": "Trailing zeros in decimal factorials",
+        "explanation": "Each trailing decimal zero consumes one factor 2 and one factor 5. In n!, factors of 2 are at least as abundant as factors of 5, so zeros=v₅(n!).",
+        "method": "Add floor(n/5), floor(n/25), floor(n/125), and higher contributions.",
+        "shortcut": "For n<25, floor(n/5) is sufficient; at 25 the second term matters.",
+        "trap": "Do not count only factors that end in zero.",
+        "seconds": 30,
+        "example": "How many trailing zeros does 42! have in decimal notation?",
+        "answer": "9",
+        "solution": "10=2^1×5^1; available exponents 2: 39 (requires 1 per copy), 5: 9 (requires 1 per copy). Minimum normalized count=9.",
+        "variant": {
+          "question": "How many trailing zeros does 49! have in decimal notation?",
+          "answer": "10",
+          "solution": "10=2^1×5^1; available exponents 2: 46 (requires 1 per copy), 5: 10 (requires 1 per copy). Minimum normalized count=10."
+        },
+        "advanced": {
+          "question": "How many trailing zeros does 63! have in decimal notation?",
+          "answer": "14",
+          "solution": "10=2^1×5^1; available exponents 2: 57 (requires 1 per copy), 5: 14 (requires 1 per copy). Minimum normalized count=14."
+        },
+        "check": {
+          "question": "How many trailing zeros does 75! have in decimal notation?",
+          "answer": "18",
+          "feedback": "10=2^1×5^1; available exponents 2: 71 (requires 1 per copy), 5: 18 (requires 1 per copy). Minimum normalized count=18."
+        }
+      },
+      {
+        "id": "QA02-19-2",
+        "title": "Trailing zeros in other number bases",
+        "clue": "Trailing zeros in other number bases",
+        "explanation": "An integer has t trailing zero digits in base B exactly when Bᵗ divides it but Bᵗ⁺¹ does not. For factorials use the minimum normalized prime valuation of B.",
+        "method": "Factorise B and calculate floor(vₚ(n!)/e) for each prime factor.",
+        "shortcut": "A base such as 12 requires 2² and 3 per zero; the smaller normalized supply limits the answer.",
+        "trap": "Decimal trailing zeros cannot be reused for a different base.",
+        "seconds": 45,
+        "example": "How many trailing zero digits does 33! have when written in base 45?",
+        "answer": "7",
+        "solution": "45=3^2×5^1; available exponents 3: 15 (requires 2 per copy), 5: 7 (requires 1 per copy). Minimum normalized count=7.",
+        "variant": {
+          "question": "How many trailing zero digits does 40! have when written in base 60?",
+          "answer": "9",
+          "solution": "60=2^2×3^1×5^1; available exponents 2: 38 (requires 2 per copy), 3: 18 (requires 1 per copy), 5: 9 (requires 1 per copy). Minimum normalized count=9."
+        },
+        "advanced": {
+          "question": "How many trailing zero digits does 54! have when written in base 72?",
+          "answer": "13",
+          "solution": "72=2^3×3^2; available exponents 2: 50 (requires 3 per copy), 3: 26 (requires 2 per copy). Minimum normalized count=13."
+        },
+        "check": {
+          "question": "How many trailing zero digits does 66! have when written in base 75?",
+          "answer": "7",
+          "feedback": "75=3^1×5^2; available exponents 3: 31 (requires 1 per copy), 5: 15 (requires 2 per copy). Minimum normalized count=7."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-20",
+    "title": "Factorial quotients and products",
+    "concepts": [
+      {
+        "id": "QA02-20-1",
+        "title": "Trailing zeros of factorial ratios and interval products",
+        "clue": "Trailing zeros of factorial ratios and interval products",
+        "explanation": "For n≥m≥0, n!/m!=∏ from m+1 to n. Prime valuations subtract: vₚ(n!/m!)=vₚ(n!)−vₚ(m!).",
+        "method": "Compute prime valuations at both endpoints; subtract; then find matched pairs of 2 and 5.",
+        "shortcut": "For intervals, both prime counts matter; 2 need not be more plentiful than 5.",
+        "trap": "Do not include m in the product or subtract the number of zeros blindly.",
+        "seconds": 45,
+        "example": "How many trailing decimal zeros does the integer 35!/23! have?",
+        "answer": "4",
+        "solution": "Twos: 32−19=13; fives: 8−4=4. Matched pairs=4.",
+        "variant": {
+          "question": "How many trailing decimal zeros does the integer 42!/29! have?",
+          "answer": "3",
+          "solution": "Twos: 39−25=14; fives: 9−6=3. Matched pairs=3."
+        },
+        "advanced": {
+          "question": "How many trailing decimal zeros does the integer 56!/42! have?",
+          "answer": "4",
+          "solution": "Twos: 53−39=14; fives: 13−9=4. Matched pairs=4."
+        },
+        "check": {
+          "question": "How many trailing decimal zeros does the integer 68!/53! have?",
+          "answer": "3",
+          "feedback": "Twos: 66−49=17; fives: 15−12=3. Matched pairs=3."
+        }
+      },
+      {
+        "id": "QA02-20-2",
+        "title": "Trailing zeros of products and powers of factorials",
+        "clue": "Trailing zeros of products and powers of factorials",
+        "explanation": "Prime valuations add over multiplication and scale by a positive power: vₚ((n!)ᵏ)=k vₚ(n!). For decimal zeros take min of valuations at 2 and 5.",
+        "method": "Compute weighted valuations for every factorial and add.",
+        "shortcut": "For products of ordinary factorials, v₅ is the limiting count; use weighted sums of v₅.",
+        "trap": "Do not multiply the zero counts of the separate factorials.",
+        "seconds": 45,
+        "example": "How many trailing decimal zeros does (25!)^2 × (12!)^1 have?",
+        "answer": "14",
+        "solution": "Combined valuations: 2 → 54, 5 → 14. Minimum=14.",
+        "variant": {
+          "question": "How many trailing decimal zeros does (32!)^3 × (13!)^2 have?",
+          "answer": "25",
+          "solution": "Combined valuations: 2 → 113, 5 → 25. Minimum=25."
+        },
+        "advanced": {
+          "question": "How many trailing decimal zeros does (46!)^4 × (14!)^3 have?",
+          "answer": "46",
+          "solution": "Combined valuations: 2 → 201, 5 → 46. Minimum=46."
+        },
+        "check": {
+          "question": "How many trailing decimal zeros does (58!)^2 × (15!)^4 have?",
+          "answer": "38",
+          "feedback": "Combined valuations: 2 → 152, 5 → 38. Minimum=38."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-21",
+    "title": "Reverse factorial problems",
+    "concepts": [
+      {
+        "id": "QA02-21-1",
+        "title": "Reverse factorial: minimum n for at least k zeros",
+        "clue": "Reverse factorial: minimum n for at least k zeros",
+        "explanation": "The zero count Z(n)=v₅(n!) is nondecreasing. Find the smallest n with Z(n)≥k using a bounded search; increases occur at multiples of 5.",
+        "method": "Start near 4k to 5k and binary-search for the first n meeting the threshold. Check n−1.",
+        "shortcut": "5k is a valid upper bound since floor(5k/5)=k.",
+        "trap": "The minimum n may have more than k zeros because Z can jump.",
+        "seconds": 50,
+        "example": "Find the smallest nonnegative integer n for which n! ends in at least 3 decimal zeros.",
+        "answer": "15",
+        "solution": "Z(14)=2 < 3, Z(15)=3 ≥ 3; smallest n=15.",
+        "variant": {
+          "question": "Find the smallest nonnegative integer n for which n! ends in at least 7 decimal zeros.",
+          "answer": "30",
+          "solution": "Z(29)=6 < 7, Z(30)=7 ≥ 7; smallest n=30."
+        },
+        "advanced": {
+          "question": "Find the smallest nonnegative integer n for which n! ends in at least 11 decimal zeros.",
+          "answer": "50",
+          "solution": "Z(49)=10 < 11, Z(50)=12 ≥ 11; smallest n=50."
+        },
+        "check": {
+          "question": "Find the smallest nonnegative integer n for which n! ends in at least 15 decimal zeros.",
+          "answer": "65",
+          "feedback": "Z(64)=14 < 15, Z(65)=15 ≥ 15; smallest n=65."
+        }
+      },
+      {
+        "id": "QA02-21-2",
+        "title": "Reverse factorial: exact count and skipped values",
+        "clue": "Reverse factorial: exact count and skipped values",
+        "explanation": "Z(n) stays constant for five consecutive n starting at a multiple of 5, and jumps by v₅(n) at positive multiples of 5. Some target counts are skipped.",
+        "method": "Find the first n with Z(n)≥k; if Z(n)=k, exactly n through n+4 qualify, otherwise none.",
+        "shortcut": "For k≥0, the number of nonnegative n with exactly k decimal zeros is either 0 or 5.",
+        "trap": "Do not assume every nonnegative zero count can occur.",
+        "seconds": 55,
+        "example": "Find the number of nonnegative integers n for which n! has exactly 5 trailing decimal zeros.",
+        "answer": "0",
+        "solution": "Z jumps from 4 to 6 at n=25; 5 is skipped. Answer=0.",
+        "variant": {
+          "question": "Find the sum (zero if none) of nonnegative integers n for which n! has exactly 6 trailing decimal zeros.",
+          "answer": "135",
+          "solution": "First n=25, Z(n)=6. Plateau n=25 through 29. Sum=135."
+        },
+        "advanced": {
+          "question": "Find the number of nonnegative integers n for which n! has exactly 10 trailing decimal zeros.",
+          "answer": "5",
+          "solution": "First n=45, Z(n)=10. Plateau n=45 through 49. Count=5."
+        },
+        "check": {
+          "question": "Find the sum (zero if none) of nonnegative integers n for which n! has exactly 11 trailing decimal zeros.",
+          "answer": "0",
+          "feedback": "Z jumps from 10 to 12 at n=50; 11 is skipped. Answer=0."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-22",
+    "title": "Advanced divisibility and combinations",
+    "concepts": [
+      {
+        "id": "QA02-22-1",
+        "title": "Smallest factorial divisible by a composite power",
+        "clue": "Smallest factorial divisible by a composite power",
+        "explanation": "For target kᵗ, each prime p with exponent e in k requires vₚ(n!)≥te. The condition is monotone in n.",
+        "method": "Factorise k, test all required valuations at a trial n, then find the first satisfying n.",
+        "shortcut": "An upper bound is n=k×t for positive k≥2: the product contains t multiples of k.",
+        "trap": "Checking just one prime can underestimate the minimum n.",
+        "seconds": 55,
+        "example": "Find the smallest nonnegative integer m such that 12^2 divides m!.",
+        "answer": "6",
+        "solution": "Required prime exponents: 2: 4, 3: 2. At m=6 all requirements hold; at m=5 at least one fails. Minimum=6.",
+        "variant": {
+          "question": "Find the smallest nonnegative integer m such that 18^3 divides m!.",
+          "answer": "15",
+          "solution": "Required prime exponents: 2: 3, 3: 6. At m=15 all requirements hold; at m=14 at least one fails. Minimum=15."
+        },
+        "advanced": {
+          "question": "Find the smallest nonnegative integer m such that 24^4 divides m!.",
+          "answer": "16",
+          "solution": "Required prime exponents: 2: 12, 3: 4. At m=16 all requirements hold; at m=15 at least one fails. Minimum=16."
+        },
+        "check": {
+          "question": "Find the smallest nonnegative integer m such that 36^5 divides m!.",
+          "answer": "24",
+          "feedback": "Required prime exponents: 2: 10, 3: 10. At m=24 all requirements hold; at m=23 at least one fails. Minimum=24."
+        }
+      },
+      {
+        "id": "QA02-22-2",
+        "title": "Trailing zeros of binomial coefficients",
+        "clue": "Trailing zeros of binomial coefficients",
+        "explanation": "For 0≤k≤n, C(n,k)=n!/(k!(n−k)!). Prime valuations subtract both denominator contributions. Decimal zeros are the minimum of the resulting 2 and 5 valuations.",
+        "method": "Use Legendre separately at n, k, n−k for 2 and 5, then take the smaller difference.",
+        "shortcut": "Use k↔n−k symmetry to shorten arithmetic.",
+        "trap": "The difference in decimal factorial zero counts alone may not give the answer.",
+        "seconds": 55,
+        "example": "How many trailing decimal zeros does the integer C(31,3) = 31!/(3!×28!) have?",
+        "answer": "0",
+        "solution": "Twos: 26−1−25=0. Fives: 7−0−6=1. Minimum=0.",
+        "variant": {
+          "question": "How many trailing decimal zeros does the integer C(38,4) = 38!/(4!×34!) have?",
+          "answer": "0",
+          "solution": "Twos: 35−3−32=0. Fives: 8−0−7=1. Minimum=0."
+        },
+        "advanced": {
+          "question": "How many trailing decimal zeros does the integer C(52,5) = 52!/(5!×47!) have?",
+          "answer": "1",
+          "solution": "Twos: 49−3−42=4. Fives: 12−1−10=1. Minimum=1."
+        },
+        "check": {
+          "question": "How many trailing decimal zeros does the integer C(64,6) = 64!/(6!×58!) have?",
+          "answer": "0",
+          "feedback": "Twos: 63−4−54=5. Fives: 14−1−13=0. Minimum=0."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-23",
+    "title": "Last nonzero digits",
+    "concepts": [
+      {
+        "id": "QA02-23-1",
+        "title": "Last nonzero digit of a factorial",
+        "clue": "Last nonzero digit of a factorial",
+        "explanation": "Remove factors of 2 and 5 from each integer in n!, multiply remaining residues modulo 10, then restore unmatched powers. This gives the digit just before all trailing zeros.",
+        "method": "Strip 2s and 5s from each factor, track counts, cancel equal pairs, multiply residual product by the unmatched power.",
+        "shortcut": "Factorial v₂≥v₅; the unmatched factor is a power of 2.",
+        "trap": "Removing all factors of 2 and 5 without restoring surplus twos changes the answer.",
+        "seconds": 55,
+        "example": "Find the last nonzero decimal digit of 8!.",
+        "answer": "2",
+        "solution": "Strip all twos and fives: v₂=7, v₅=1, remaining product residue=3. Restore 6 surplus twos (residue 4); final digit=2.",
+        "variant": {
+          "question": "Find the last nonzero decimal digit of 11!.",
+          "answer": "8",
+          "solution": "Strip all twos and fives: v₂=8, v₅=2, remaining product residue=7. Restore 6 surplus twos (residue 4); final digit=8."
+        },
+        "advanced": {
+          "question": "Find the last nonzero decimal digit of 14!.",
+          "answer": "2",
+          "solution": "Strip all twos and fives: v₂=11, v₅=2, remaining product residue=1. Restore 9 surplus twos (residue 2); final digit=2."
+        },
+        "check": {
+          "question": "Find the last nonzero decimal digit of 17!.",
+          "answer": "6",
+          "feedback": "Strip all twos and fives: v₂=15, v₅=3, remaining product residue=1. Restore 12 surplus twos (residue 6); final digit=6."
+        }
+      }
+    ]
+  }
+]

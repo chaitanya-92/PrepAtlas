@@ -1,0 +1,564 @@
+[
+  {
+    "id": "QA01-18",
+    "title": "Simple interest foundations",
+    "concepts": [
+      {
+        "id": "QA01-18-1",
+        "title": "Simple interest and amount",
+        "clue": "Simple interest and amount",
+        "explanation": "Simple interest accrues only on original principal: SI=Prt/100; amount=P+SI.",
+        "method": "Express time in years and use the annual percentage rate.",
+        "shortcut": "For r% per year over t years, SI is rt% of principal.",
+        "trap": "Do not apply interest to accumulated interest.",
+        "seconds": 25,
+        "example": "Find simple interest on ₹5000 at 8% per annum for 3 years.",
+        "answer": "1200",
+        "solution": "5000×8×3/100=₹1200.",
+        "variant": {
+          "question": "Find simple interest on ₹7200 at 5% per annum for 4 years.",
+          "answer": "1440",
+          "solution": "7200×5×4/100=₹1440."
+        },
+        "advanced": {
+          "question": "Find simple interest on ₹12500 at 6% per annum for 3 years.",
+          "answer": "2250",
+          "solution": "12500×6×3/100=₹2250."
+        },
+        "check": {
+          "question": "Find simple interest on ₹8400 at 7.5% per annum for 2 years.",
+          "answer": "1260",
+          "feedback": "8400×7.5×2/100=₹1260."
+        }
+      },
+      {
+        "id": "QA01-18-2",
+        "title": "Fractional years and months",
+        "clue": "Fractional years and months",
+        "explanation": "For simple interest at an annual rate, months/12 gives years; days require the stated year convention.",
+        "method": "Convert months to years before substituting into SI.",
+        "shortcut": "SI for m months = Prm/1200.",
+        "trap": "Do not treat months as years.",
+        "seconds": 25,
+        "example": "Find simple interest on ₹12000 at 8% annually for 9 months.",
+        "answer": "720",
+        "solution": "12000×8×9/1200=₹720.",
+        "variant": {
+          "question": "Find simple interest on ₹8000 at 9% annually for 15 months.",
+          "answer": "900",
+          "solution": "8000×9×15/1200=₹900."
+        },
+        "advanced": {
+          "question": "Find simple interest on ₹18000 at 10% annually for 7 months.",
+          "answer": "1050",
+          "solution": "18000×10×7/1200=₹1050."
+        },
+        "check": {
+          "question": "Find simple interest on ₹9600 at 12.5% annually for 6 months.",
+          "answer": "600",
+          "feedback": "9600×12.5×6/1200=₹600."
+        }
+      },
+      {
+        "id": "QA01-18-3",
+        "title": "Recover principal from simple interest",
+        "clue": "Recover principal from simple interest",
+        "explanation": "P=100SI/(rt), provided r and t are nonzero.",
+        "method": "Identify interest rather than amount, then rearrange.",
+        "shortcut": "If amount is given, P=A/(1+rt/100).",
+        "trap": "Do not substitute total amount for SI.",
+        "seconds": 30,
+        "example": "At 10% simple interest annually, amount after 3 years is ₹5200. Find principal.",
+        "answer": "4000",
+        "solution": "5200÷(1+10×3/100)=₹4000.",
+        "variant": {
+          "question": "At 8% simple interest annually, amount after 2 years is ₹8700. Find principal.",
+          "answer": "7500",
+          "solution": "8700÷(1+8×2/100)=₹7500."
+        },
+        "advanced": {
+          "question": "At 6% simple interest annually, amount after 4 years is ₹15500. Find principal.",
+          "answer": "12500",
+          "solution": "15500÷(1+6×4/100)=₹12500."
+        },
+        "check": {
+          "question": "At 12% simple interest annually, amount after 2 years is ₹11160. Find principal.",
+          "answer": "9000",
+          "feedback": "11160÷(1+12×2/100)=₹9000."
+        }
+      },
+      {
+        "id": "QA01-18-4",
+        "title": "Recover rate or time under SI",
+        "clue": "Recover rate or time under SI",
+        "explanation": "r=100SI/(Pt); t=100SI/(Pr). These identities assume the same rate and principal throughout.",
+        "method": "Subtract principal from amount if necessary; isolate the unknown.",
+        "shortcut": "Use percentage of principal earned over the entire period, then divide by years.",
+        "trap": "Do not report a total-period rate as an annual rate.",
+        "seconds": 30,
+        "example": "₹6000 earns ₹1440 simple interest in 3 years. Find annual percentage rate.",
+        "answer": "8",
+        "solution": "100×1440/(6000×3)=8%.",
+        "variant": {
+          "question": "₹9000 earns ₹3600 simple interest at 10% annually. Find time in years.",
+          "answer": "4",
+          "solution": "100×3600/(9000×10)=4 years."
+        },
+        "advanced": {
+          "question": "₹8000 earns ₹2000 simple interest in 2 years. Find annual percentage rate.",
+          "answer": "12.5",
+          "solution": "100×2000/(8000×2)=12.5%."
+        },
+        "check": {
+          "question": "₹15000 earns ₹2700 simple interest at 6% annually. Find time in years.",
+          "answer": "3",
+          "feedback": "100×2700/(15000×6)=3 years."
+        }
+      },
+      {
+        "id": "QA01-18-5",
+        "title": "Two amounts at different times under SI",
+        "clue": "Two amounts at different times under SI",
+        "explanation": "With unchanged principal and simple-interest rate, amount grows linearly: A₂−A₁=annual interest×(t₂−t₁).",
+        "method": "Divide the amount difference by the year difference; subtract earlier interest from earlier amount.",
+        "shortcut": "Principal is the zero-time intercept of the amount line.",
+        "trap": "This linear shortcut is not valid for compound interest.",
+        "seconds": 35,
+        "example": "At simple interest an investment amounts to ₹5800 in 2 years and ₹7000 in 5 years. Find principal.",
+        "answer": "5000",
+        "solution": "Annual interest=(7000−5800)/(5−2)=₹400; principal=5800−2×400=₹5000.",
+        "variant": {
+          "question": "At simple interest an investment amounts to ₹8820 in 3 years and ₹10980 in 7 years. Find principal.",
+          "answer": "7200",
+          "solution": "Annual interest=(10980−8820)/(7−3)=₹540; principal=8820−3×540=₹7200."
+        },
+        "advanced": {
+          "question": "At simple interest an investment amounts to ₹13000 in 4 years and ₹16000 in 8 years. Find principal.",
+          "answer": "10000",
+          "solution": "Annual interest=(16000−13000)/(8−4)=₹750; principal=13000−4×750=₹10000."
+        },
+        "check": {
+          "question": "At simple interest an investment amounts to ₹10800 in 2 years and ₹13200 in 6 years. Find principal.",
+          "answer": "9600",
+          "feedback": "Annual interest=(13200−10800)/(6−2)=₹600; principal=10800−2×600=₹9600."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-19",
+    "title": "Annual compound interest",
+    "concepts": [
+      {
+        "id": "QA01-19-1",
+        "title": "Compound interest with annual compounding",
+        "clue": "Compound interest with annual compounding",
+        "explanation": "For annual compounding A=P(1+r/100)^n; CI=A−P. Each year's interest becomes part of the next year's principal.",
+        "method": "Calculate the growth multiplier and raise to number of years.",
+        "shortcut": "Use fractional multipliers such as 11/10 for 10%.",
+        "trap": "Distinguish compound interest from final amount.",
+        "seconds": 30,
+        "example": "Find compound interest on ₹10000 at 10% annually for 2 years, compounded annually.",
+        "answer": "2100",
+        "solution": "10000×(1+10/100)^2−10000=2100.",
+        "variant": {
+          "question": "Find compound interest on ₹8000 at 5% annually for 3 years, compounded annually.",
+          "answer": "1261",
+          "solution": "8000×(1+5/100)^3−8000=1261."
+        },
+        "advanced": {
+          "question": "Find compound interest on ₹16000 at 12.5% annually for 2 years, compounded annually.",
+          "answer": "4250",
+          "solution": "16000×(1+12.5/100)^2−16000=4250."
+        },
+        "check": {
+          "question": "Find compound interest on ₹12500 at 20% annually for 3 years, compounded annually.",
+          "answer": "9100",
+          "feedback": "12500×(1+20/100)^3−12500=9100."
+        }
+      },
+      {
+        "id": "QA01-19-2",
+        "title": "Reverse compound amount",
+        "clue": "Reverse compound amount",
+        "explanation": "P=A/(1+r/100)^n with positive growth factor.",
+        "method": "Divide the final amount by the compound multiplier.",
+        "shortcut": "For two years at 10%, divide by 1.21.",
+        "trap": "Do not subtract n times the annual rate from final amount.",
+        "seconds": 35,
+        "example": "An amount of ₹12100 is obtained after 2 years at 10% compounded annually. Find principal.",
+        "answer": "10000",
+        "solution": "A/(1+10/100)^2=₹10000.",
+        "variant": {
+          "question": "An amount of ₹9261 is obtained after 3 years at 5% compounded annually. Find principal.",
+          "answer": "8000",
+          "solution": "A/(1+5/100)^3=₹8000."
+        },
+        "advanced": {
+          "question": "An amount of ₹10000 is obtained after 2 years at 25% compounded annually. Find principal.",
+          "answer": "6400",
+          "solution": "A/(1+25/100)^2=₹6400."
+        },
+        "check": {
+          "question": "An amount of ₹21600 is obtained after 3 years at 20% compounded annually. Find principal.",
+          "answer": "12500",
+          "feedback": "A/(1+20/100)^3=₹12500."
+        }
+      },
+      {
+        "id": "QA01-19-3",
+        "title": "Recover rate from compound amounts",
+        "clue": "Recover rate from compound amounts",
+        "explanation": "For n years, 1+r/100=(A/P)^(1/n). Use positive real root for positive amounts.",
+        "method": "Compute ratio A/P, extract the appropriate root, then subtract 1.",
+        "shortcut": "Recognise perfect squares or cubes of common rate multipliers.",
+        "trap": "Do not divide the total compound gain percentage by n.",
+        "seconds": 40,
+        "example": "₹10000 becomes ₹12100 in 2 years under annual compounding. Find annual percentage rate.",
+        "answer": "10",
+        "solution": "(12100/10000)^(1/2)=1+10/100; rate=10%.",
+        "variant": {
+          "question": "₹8000 becomes ₹9261 in 3 years under annual compounding. Find annual percentage rate.",
+          "answer": "5",
+          "solution": "(9261/8000)^(1/3)=1+5/100; rate=5%."
+        },
+        "advanced": {
+          "question": "₹6400 becomes ₹10000 in 2 years under annual compounding. Find annual percentage rate.",
+          "answer": "25",
+          "solution": "(10000/6400)^(1/2)=1+25/100; rate=25%."
+        },
+        "check": {
+          "question": "₹12500 becomes ₹21600 in 3 years under annual compounding. Find annual percentage rate.",
+          "answer": "20",
+          "feedback": "(21600/12500)^(1/3)=1+20/100; rate=20%."
+        }
+      },
+      {
+        "id": "QA01-19-4",
+        "title": "Recover duration from growth factor",
+        "clue": "Recover duration from growth factor",
+        "explanation": "A/P=(1+r/100)^n. For positive rate, n is uniquely determined; recognise integer powers for fast calculation.",
+        "method": "Compare A/P with successive powers of 1+r/100.",
+        "shortcut": "When multiplier is 1.1 and ratio is 1.331, n=3.",
+        "trap": "Do not divide total percentage increase by annual rate.",
+        "seconds": 35,
+        "example": "₹10000 grows to ₹13310 at 10% annually, compounded annually. Find the number of years.",
+        "answer": "3",
+        "solution": "13310/10000=(1+10/100)^3; n=3.",
+        "variant": {
+          "question": "₹8000 grows to ₹8820 at 5% annually, compounded annually. Find the number of years.",
+          "answer": "2",
+          "solution": "8820/8000=(1+5/100)^2; n=2."
+        },
+        "advanced": {
+          "question": "₹6400 grows to ₹10000 at 25% annually, compounded annually. Find the number of years.",
+          "answer": "2",
+          "solution": "10000/6400=(1+25/100)^2; n=2."
+        },
+        "check": {
+          "question": "₹12500 grows to ₹21600 at 20% annually, compounded annually. Find the number of years.",
+          "answer": "3",
+          "feedback": "21600/12500=(1+20/100)^3; n=3."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-20",
+    "title": "CI versus SI",
+    "concepts": [
+      {
+        "id": "QA01-20-1",
+        "title": "Difference between CI and SI for two years",
+        "clue": "Difference between CI and SI for two years",
+        "explanation": "For annual compounding over two years at constant rate, CI−SI=P(r/100)^2.",
+        "method": "Calculate the interest on first-year interest.",
+        "shortcut": "For 10% annually the difference is 1% of principal.",
+        "trap": "The formula applies only to exactly two years.",
+        "seconds": 25,
+        "example": "Find CI−SI on ₹10000 at 10% annually for two years (annual compounding).",
+        "answer": "100",
+        "solution": "10000×(10/100)^2=₹100.",
+        "variant": {
+          "question": "Find CI−SI on ₹8000 at 5% annually for two years (annual compounding).",
+          "answer": "20",
+          "solution": "8000×(5/100)^2=₹20."
+        },
+        "advanced": {
+          "question": "Find CI−SI on ₹16000 at 12.5% annually for two years (annual compounding).",
+          "answer": "250",
+          "solution": "16000×(12.5/100)^2=₹250."
+        },
+        "check": {
+          "question": "Find CI−SI on ₹12500 at 20% annually for two years (annual compounding).",
+          "answer": "500",
+          "feedback": "12500×(20/100)^2=₹500."
+        }
+      },
+      {
+        "id": "QA01-20-2",
+        "title": "Difference between CI and SI for three years",
+        "clue": "Difference between CI and SI for three years",
+        "explanation": "With x=r/100, annual compounding over three years gives CI−SI=P(3x²+x³).",
+        "method": "Expand (1+x)^3 and cancel the linear term 3x.",
+        "shortcut": "Equivalent difference=P x²(3+x).",
+        "trap": "Do not use the two-year difference formula for three years.",
+        "seconds": 35,
+        "example": "Find CI−SI on ₹10000 at 10% annually for three years (annual compounding).",
+        "answer": "310",
+        "solution": "10000×(10/100)^2×(3+10/100)=310.",
+        "variant": {
+          "question": "Find CI−SI on ₹8000 at 5% annually for three years (annual compounding).",
+          "answer": "61",
+          "solution": "8000×(5/100)^2×(3+5/100)=61."
+        },
+        "advanced": {
+          "question": "Find CI−SI on ₹16000 at 12.5% annually for three years (annual compounding).",
+          "answer": "781.25",
+          "solution": "16000×(12.5/100)^2×(3+12.5/100)=781.25."
+        },
+        "check": {
+          "question": "Find CI−SI on ₹12500 at 20% annually for three years (annual compounding).",
+          "answer": "1600",
+          "feedback": "12500×(20/100)^2×(3+20/100)=1600."
+        }
+      },
+      {
+        "id": "QA01-20-3",
+        "title": "Recover principal from CI−SI",
+        "clue": "Recover principal from CI−SI",
+        "explanation": "For exactly two years of annual compounding, P=(CI−SI)/(r/100)^2 with nonzero r.",
+        "method": "Divide the difference by the squared decimal rate.",
+        "shortcut": "At 10%, principal is 100 times the difference.",
+        "trap": "Do not divide by the rate only once.",
+        "seconds": 35,
+        "example": "CI exceeds SI by ₹100 over two years at 10% annually. Find principal (annual compounding).",
+        "answer": "10000",
+        "solution": "100/(10/100)^2=₹10000.",
+        "variant": {
+          "question": "CI exceeds SI by ₹20 over two years at 5% annually. Find principal (annual compounding).",
+          "answer": "8000",
+          "solution": "20/(5/100)^2=₹8000."
+        },
+        "advanced": {
+          "question": "CI exceeds SI by ₹250 over two years at 12.5% annually. Find principal (annual compounding).",
+          "answer": "16000",
+          "solution": "250/(12.5/100)^2=₹16000."
+        },
+        "check": {
+          "question": "CI exceeds SI by ₹500 over two years at 20% annually. Find principal (annual compounding).",
+          "answer": "12500",
+          "feedback": "500/(20/100)^2=₹12500."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-21",
+    "title": "Compounding frequency",
+    "concepts": [
+      {
+        "id": "QA01-21-1",
+        "title": "Half-yearly compounding",
+        "clue": "Half-yearly compounding",
+        "explanation": "At nominal annual rate r compounded twice yearly, periodic rate=r/2 percent and period count=2t.",
+        "method": "Use A=P(1+r/200)^(2t).",
+        "shortcut": "For one year at 20% nominal, use multiplier 1.1².",
+        "trap": "Do not use the annual rate for each half-year.",
+        "seconds": 35,
+        "example": "Find amount on ₹10000 at 20% nominal annually, compounded half-yearly for 1 years.",
+        "answer": "12100",
+        "solution": "10000×(1+20/200)^2=12100.",
+        "variant": {
+          "question": "Find amount on ₹8000 at 10% nominal annually, compounded half-yearly for 1.5 years.",
+          "answer": "9261",
+          "solution": "8000×(1+10/200)^3=9261."
+        },
+        "advanced": {
+          "question": "Find amount on ₹16000 at 25% nominal annually, compounded half-yearly for 1 years.",
+          "answer": "20250",
+          "solution": "16000×(1+25/200)^2=20250."
+        },
+        "check": {
+          "question": "Find amount on ₹12500 at 20% nominal annually, compounded half-yearly for 1.5 years.",
+          "answer": "16637.5",
+          "feedback": "12500×(1+20/200)^3=16637.5."
+        }
+      },
+      {
+        "id": "QA01-21-2",
+        "title": "Quarterly compounding",
+        "clue": "Quarterly compounding",
+        "explanation": "At nominal annual rate r compounded quarterly, periodic rate=r/4 percent and periods=4t.",
+        "method": "Use A=P(1+r/400)^(4t).",
+        "shortcut": "For six months, apply exactly two quarterly multipliers.",
+        "trap": "Divide rate by four, not time.",
+        "seconds": 40,
+        "example": "Find amount on ₹10000 at 20% nominal annually, compounded quarterly for 0.5 years.",
+        "answer": "11025",
+        "solution": "10000×(1+20/400)^2=11025.",
+        "variant": {
+          "question": "Find amount on ₹8000 at 40% nominal annually, compounded quarterly for 0.75 years.",
+          "answer": "10648",
+          "solution": "8000×(1+40/400)^3=10648."
+        },
+        "advanced": {
+          "question": "Find amount on ₹16000 at 10% nominal annually, compounded quarterly for 0.5 years.",
+          "answer": "16810",
+          "solution": "16000×(1+10/400)^2=16810."
+        },
+        "check": {
+          "question": "Find amount on ₹12500 at 20% nominal annually, compounded quarterly for 1 years. Round to two decimal places.",
+          "answer": "15193.83",
+          "feedback": "12500×(1+20/400)^4=15193.8281. Rounded result: 15193.83."
+        }
+      },
+      {
+        "id": "QA01-21-3",
+        "title": "Effective annual interest rate",
+        "clue": "Effective annual interest rate",
+        "explanation": "For nominal annual rate r compounded m times yearly, effective annual rate=100[(1+r/(100m))^m−1].",
+        "method": "Compute one-year growth factor and convert its excess over one to a percentage.",
+        "shortcut": "Effective rate is higher than nominal rate for positive r and m>1.",
+        "trap": "Do not simply multiply the nominal rate by compounding frequency.",
+        "seconds": 40,
+        "example": "Find effective annual percentage rate for 20% nominal compounded 2 times a year.",
+        "answer": "21",
+        "solution": "100×[(1+20/(200))^2−1]=21%.",
+        "variant": {
+          "question": "Find effective annual percentage rate for 10% nominal compounded 2 times a year.",
+          "answer": "10.25",
+          "solution": "100×[(1+10/(200))^2−1]=10.25%."
+        },
+        "advanced": {
+          "question": "Find effective annual percentage rate for 20% nominal compounded 4 times a year. Round to two decimal places.",
+          "answer": "21.55",
+          "solution": "100×[(1+20/(400))^4−1]=21.5506%. Rounded result: 21.55."
+        },
+        "check": {
+          "question": "Find effective annual percentage rate for 40% nominal compounded 4 times a year.",
+          "answer": "46.41",
+          "feedback": "100×[(1+40/(400))^4−1]=46.41%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-22",
+    "title": "Growth, depreciation and applications",
+    "concepts": [
+      {
+        "id": "QA01-22-1",
+        "title": "Variable rates and population growth",
+        "clue": "Variable rates and population growth",
+        "explanation": "When the rate changes each period, multiply the individual growth factors. Growth applies to the preceding value.",
+        "method": "Use A=P(1+r₁/100)(1+r₂/100) for two periods.",
+        "shortcut": "Rates may be negative; use signed multipliers.",
+        "trap": "Do not average rates and then compound unless justified.",
+        "seconds": 35,
+        "example": "Population starts at 10000 and increases by 10% in year 1 and 20% in year 2. Find final population.",
+        "answer": "13200",
+        "solution": "10000×110/100×120/100=13200.",
+        "variant": {
+          "question": "Population starts at 8000 and increases by 5% in year 1 and 10% in year 2. Find final population.",
+          "answer": "9240",
+          "solution": "8000×105/100×110/100=9240."
+        },
+        "advanced": {
+          "question": "Population starts at 16000 and increases by 12.5% in year 1 and 20% in year 2. Find final population.",
+          "answer": "21600",
+          "solution": "16000×112.5/100×120/100=21600."
+        },
+        "check": {
+          "question": "Population starts at 12500 and increases by 20% in year 1 and 10% in year 2. Find final population.",
+          "answer": "16500",
+          "feedback": "12500×120/100×110/100=16500."
+        }
+      },
+      {
+        "id": "QA01-22-2",
+        "title": "Depreciation and reverse depreciation",
+        "clue": "Depreciation and reverse depreciation",
+        "explanation": "If value falls by d% per period on its current value, remaining value=P(1−d/100)^n.",
+        "method": "Multiply by the remaining fraction each period; divide by it to reverse.",
+        "shortcut": "A 20% decline for two years leaves 64% of initial value.",
+        "trap": "Do not subtract nd% from initial value under reducing-balance depreciation.",
+        "seconds": 35,
+        "example": "Asset worth ₹10000 depreciates 20% each year on its current value for 2 years. Find remaining value.",
+        "answer": "6400",
+        "solution": "10000×(1−20/100)^2=₹6400.",
+        "variant": {
+          "question": "After 3 years of 10% annual reducing-balance depreciation, value is ₹5832. Find original value.",
+          "answer": "8000",
+          "solution": "5832/(1−10/100)^3=₹8000."
+        },
+        "advanced": {
+          "question": "Asset worth ₹16000 depreciates 12.5% each year on its current value for 2 years. Find remaining value.",
+          "answer": "12250",
+          "solution": "16000×(1−12.5/100)^2=₹12250."
+        },
+        "check": {
+          "question": "After 3 years of 20% annual reducing-balance depreciation, value is ₹6400. Find original value.",
+          "answer": "12500",
+          "feedback": "6400/(1−20/100)^3=₹12500."
+        }
+      },
+      {
+        "id": "QA01-22-3",
+        "title": "Equal annual instalments at compound interest",
+        "clue": "Equal annual instalments at compound interest",
+        "explanation": "For two equal end-of-year payments E repaying principal P at annual rate r, compare values at year 2: E(1+x)+E=P(1+x)^2, x=r/100.",
+        "method": "Choose a common valuation date and accumulate every cash flow to it.",
+        "shortcut": "For two payments E=P(1+x)^2/(2+x).",
+        "trap": "Payments are assumed at year ends, with no other charges.",
+        "seconds": 45,
+        "example": "A loan of ₹2100 is repaid by two equal end-of-year instalments at 10% annually compounded. Find each instalment (nearest paise).",
+        "answer": "1210",
+        "solution": "E×(2+0.1)=2100×(1+0.1)²; E≈₹1210.",
+        "variant": {
+          "question": "A loan of ₹20500 is repaid by two equal end-of-year instalments at 5% annually compounded. Find each instalment (nearest paise).",
+          "answer": "11025",
+          "solution": "E×(2+0.05)=20500×(1+0.05)²; E≈₹11025."
+        },
+        "advanced": {
+          "question": "A loan of ₹13600 is repaid by two equal end-of-year instalments at 12.5% annually compounded. Find each instalment (nearest paise).",
+          "answer": "8100",
+          "solution": "E×(2+0.125)=13600×(1+0.125)²; E≈₹8100."
+        },
+        "check": {
+          "question": "A loan of ₹11000 is repaid by two equal end-of-year instalments at 20% annually compounded. Find each instalment (nearest paise).",
+          "answer": "7200",
+          "feedback": "E×(2+0.2)=11000×(1+0.2)²; E≈₹7200."
+        }
+      },
+      {
+        "id": "QA01-22-4",
+        "title": "Split principal between two simple-interest rates",
+        "clue": "Split principal between two simple-interest rates",
+        "explanation": "For two portions P₁,P₂ earning simple interest at rates r₁,r₂ for the same time, total interest=t(P₁r₁+P₂r₂)/100.",
+        "method": "Use total principal plus total interest to form two linear equations.",
+        "shortcut": "Use weighted mean rate and deviations to recover allocation.",
+        "trap": "Rates must correspond to the correct principal portions.",
+        "seconds": 45,
+        "example": "₹10000 is split between 8% and 12% simple interest annually. Total interest after 2 years is ₹2080. Find amount invested at 8%.",
+        "answer": "4000",
+        "solution": "Let x be invested at 8%; 2×[8x+12(10000−x)]/100=2080; x=₹4000.",
+        "variant": {
+          "question": "₹10000 is split between 6% and 10% simple interest annually. Total interest after 3 years is ₹2100. Find amount invested at 6%.",
+          "answer": "7500",
+          "solution": "Let x be invested at 6%; 3×[6x+10(10000−x)]/100=2100; x=₹7500."
+        },
+        "advanced": {
+          "question": "₹20000 is split between 5% and 9% simple interest annually. Total interest after 4 years is ₹5280. Find amount invested at 5%.",
+          "answer": "12000",
+          "solution": "Let x be invested at 5%; 4×[5x+9(20000−x)]/100=5280; x=₹12000."
+        },
+        "check": {
+          "question": "₹15000 is split between 7% and 11% simple interest annually. Total interest after 2 years is ₹2580. Find amount invested at 7%.",
+          "answer": "9000",
+          "feedback": "Let x be invested at 7%; 2×[7x+11(15000−x)]/100=2580; x=₹9000."
+        }
+      }
+    ]
+  }
+]

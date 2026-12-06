@@ -2,6 +2,7 @@ import {ArrowDown,ArrowRight,AlertTriangle,CheckCircle2,RotateCcw} from 'lucide-
 import strategies from '../content/cet-strategies.json';
 import numberSeries from '../content/number-series-approaches.json';
 import type {Concept} from '../content';
+import {quantStrategy} from './QuantWorkedDiagram';
 import './diagram-layout.css';
 const lookup=strategies as Record<string,string[]>;
 const numbers=numberSeries as Record<string,string[]>;
@@ -11,6 +12,7 @@ const seriesParts:Record<string,string[]>={
  'Continuous Pattern Series':['Mark known characters and blank positions','Find the shortest consistent repeating or growing block','Fill blanks from left to right','Do not restart a block at each blank.']
 };
 function strategy(c:Concept){
+ if(c.subject==='Quantitative Aptitude'){const q=quantStrategy(c);if(q)return q;}
  const exact=numbers[c.id]||(c.chapter==='Series'?seriesParts[c.part]:undefined);
  const fallback=lookup[c.chapter]||['Inspect given information','Identify the rule','Apply it consistently','Check every constraint','Choose the matching option','Check scope and units.'];
  return exact?{steps:exact.slice(0,3),prevention:exact[3],specific:true}:{steps:fallback.slice(0,4),prevention:fallback[5],specific:false};

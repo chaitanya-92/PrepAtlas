@@ -1,0 +1,648 @@
+[
+  {
+    "id": "QA01-18-1-P1",
+    "concept": "QA01-18-1",
+    "type": "Simple interest and amount",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Find simple interest on ₹16000 at 9% per annum for 2 years.",
+    "options": [
+      2592,
+      2880,
+      3168,
+      3456,
+      2304
+    ],
+    "answer": 2880,
+    "solution": "16000×9×2/100=₹2880."
+  },
+  {
+    "id": "QA01-18-1-P2",
+    "concept": "QA01-18-1",
+    "type": "Simple interest and amount",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find simple interest on ₹9600 at 12.5% per annum for 3 years.",
+    "options": [
+      3600,
+      3960,
+      4320,
+      2880,
+      3240
+    ],
+    "answer": 3600,
+    "solution": "9600×12.5×3/100=₹3600."
+  },
+  {
+    "id": "QA01-18-2-P1",
+    "concept": "QA01-18-2",
+    "type": "Fractional years and months",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Find simple interest on ₹24000 at 7.5% annually for 10 months.",
+    "options": [
+      1650,
+      1800,
+      1200,
+      1350,
+      1500
+    ],
+    "answer": 1500,
+    "solution": "24000×7.5×10/1200=₹1500."
+  },
+  {
+    "id": "QA01-18-2-P2",
+    "concept": "QA01-18-2",
+    "type": "Fractional years and months",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find simple interest on ₹15000 at 12% annually for 18 months.",
+    "options": [
+      3240,
+      2160,
+      2430,
+      2700,
+      2970
+    ],
+    "answer": 2700,
+    "solution": "15000×12×18/1200=₹2700."
+  },
+  {
+    "id": "QA01-18-3-P1",
+    "concept": "QA01-18-3",
+    "type": "Recover principal from simple interest",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "At 7.5% simple interest annually, amount after 3 years is ₹19600. Find principal.",
+    "options": [
+      12800,
+      14400,
+      16000,
+      17600,
+      19200
+    ],
+    "answer": 16000,
+    "solution": "19600÷(1+7.5×3/100)=₹16000."
+  },
+  {
+    "id": "QA01-18-3-P2",
+    "concept": "QA01-18-3",
+    "type": "Recover principal from simple interest",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "At 5% simple interest annually, amount after 4 years is ₹28800. Find principal.",
+    "options": [
+      21600,
+      24000,
+      26400,
+      28800,
+      19200
+    ],
+    "answer": 24000,
+    "solution": "28800÷(1+5×4/100)=₹24000."
+  },
+  {
+    "id": "QA01-18-4-P1",
+    "concept": "QA01-18-4",
+    "type": "Recover rate or time under SI",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "₹12000 earns ₹5400 simple interest in 5 years. Find annual percentage rate.",
+    "options": [
+      9,
+      10,
+      11,
+      7,
+      8
+    ],
+    "answer": 9,
+    "solution": "100×5400/(12000×5)=9%."
+  },
+  {
+    "id": "QA01-18-4-P2",
+    "concept": "QA01-18-4",
+    "type": "Recover rate or time under SI",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "₹20000 earns ₹6000 simple interest at 7.5% annually. Find time in years.",
+    "options": [
+      5,
+      6,
+      2,
+      3,
+      4
+    ],
+    "answer": 4,
+    "solution": "100×6000/(20000×7.5)=4 years."
+  },
+  {
+    "id": "QA01-18-5-P1",
+    "concept": "QA01-18-5",
+    "type": "Two amounts at different times under SI",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "At simple interest an investment amounts to ₹17700 in 3 years and ₹22200 in 8 years. Find principal.",
+    "options": [
+      18000,
+      12000,
+      13500,
+      15000,
+      16500
+    ],
+    "answer": 15000,
+    "solution": "Annual interest=(22200−17700)/(8−3)=₹900; principal=17700−3×900=₹15000."
+  },
+  {
+    "id": "QA01-18-5-P2",
+    "concept": "QA01-18-5",
+    "type": "Two amounts at different times under SI",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "At simple interest an investment amounts to ₹24800 in 4 years and ₹30800 in 9 years. Find principal.",
+    "options": [
+      16000,
+      18000,
+      20000,
+      22000,
+      24000
+    ],
+    "answer": 20000,
+    "solution": "Annual interest=(30800−24800)/(9−4)=₹1200; principal=24800−4×1200=₹20000."
+  },
+  {
+    "id": "QA01-19-1-P1",
+    "concept": "QA01-19-1",
+    "type": "Compound interest with annual compounding",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Find compound interest on ₹20000 at 15% annually for 2 years, compounded annually.",
+    "options": [
+      5805,
+      6450,
+      7095,
+      7740,
+      5160
+    ],
+    "answer": 6450,
+    "solution": "20000×(1+15/100)^2−20000=6450."
+  },
+  {
+    "id": "QA01-19-1-P2",
+    "concept": "QA01-19-1",
+    "type": "Compound interest with annual compounding",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find compound interest on ₹10000 at 8% annually for 3 years, compounded annually.",
+    "options": [
+      2597.12,
+      2857.12,
+      3117.12,
+      2077.12,
+      2337.12
+    ],
+    "answer": 2597.12,
+    "solution": "10000×(1+8/100)^3−10000=2597.12."
+  },
+  {
+    "id": "QA01-19-2-P1",
+    "concept": "QA01-19-2",
+    "type": "Reverse compound amount",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "An amount of ₹20250 is obtained after 2 years at 12.5% compounded annually. Find principal.",
+    "options": [
+      17600,
+      19200,
+      12800,
+      14400,
+      16000
+    ],
+    "answer": 16000,
+    "solution": "A/(1+12.5/100)^2=₹16000."
+  },
+  {
+    "id": "QA01-19-2-P2",
+    "concept": "QA01-19-2",
+    "type": "Reverse compound amount",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "An amount of ₹26450 is obtained after 2 years at 15% compounded annually. Find principal.",
+    "options": [
+      24000,
+      16000,
+      18000,
+      20000,
+      22000
+    ],
+    "answer": 20000,
+    "solution": "A/(1+15/100)^2=₹20000."
+  },
+  {
+    "id": "QA01-19-3-P1",
+    "concept": "QA01-19-3",
+    "type": "Recover rate from compound amounts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "₹16000 becomes ₹20250 in 2 years under annual compounding. Find annual percentage rate.",
+    "options": [
+      10.5,
+      11.5,
+      12.5,
+      13.5,
+      14.5
+    ],
+    "answer": 12.5,
+    "solution": "(20250/16000)^(1/2)=1+12.5/100; rate=12.5%."
+  },
+  {
+    "id": "QA01-19-3-P2",
+    "concept": "QA01-19-3",
+    "type": "Recover rate from compound amounts",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "₹20000 becomes ₹26450 in 2 years under annual compounding. Find annual percentage rate.",
+    "options": [
+      13,
+      15,
+      17,
+      19,
+      11
+    ],
+    "answer": 15,
+    "solution": "(26450/20000)^(1/2)=1+15/100; rate=15%."
+  },
+  {
+    "id": "QA01-19-4-P1",
+    "concept": "QA01-19-4",
+    "type": "Recover duration from growth factor",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "₹16000 grows to ₹20250 at 12.5% annually, compounded annually. Find the number of years.",
+    "options": [
+      2,
+      3,
+      4,
+      0,
+      1
+    ],
+    "answer": 2,
+    "solution": "20250/16000=(1+12.5/100)^2; n=2."
+  },
+  {
+    "id": "QA01-19-4-P2",
+    "concept": "QA01-19-4",
+    "type": "Recover duration from growth factor",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "₹10000 grows to ₹12597.12 at 8% annually, compounded annually. Find the number of years.",
+    "options": [
+      4,
+      5,
+      1,
+      2,
+      3
+    ],
+    "answer": 3,
+    "solution": "12597.12/10000=(1+8/100)^3; n=3."
+  },
+  {
+    "id": "QA01-20-1-P1",
+    "concept": "QA01-20-1",
+    "type": "Difference between CI and SI for two years",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Find CI−SI on ₹20000 at 15% annually for two years (annual compounding).",
+    "options": [
+      540,
+      360,
+      405,
+      450,
+      495
+    ],
+    "answer": 450,
+    "solution": "20000×(15/100)^2=₹450."
+  },
+  {
+    "id": "QA01-20-1-P2",
+    "concept": "QA01-20-1",
+    "type": "Difference between CI and SI for two years",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find CI−SI on ₹10000 at 8% annually for two years (annual compounding).",
+    "options": [
+      52,
+      58,
+      64,
+      70,
+      76
+    ],
+    "answer": 64,
+    "solution": "10000×(8/100)^2=₹64."
+  },
+  {
+    "id": "QA01-20-2-P1",
+    "concept": "QA01-20-2",
+    "type": "Difference between CI and SI for three years",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find CI−SI on ₹20000 at 15% annually for three years (annual compounding).",
+    "options": [
+      1275.5,
+      1417.5,
+      1559.5,
+      1701.5,
+      1133.5
+    ],
+    "answer": 1417.5,
+    "solution": "20000×(15/100)^2×(3+15/100)=1417.5."
+  },
+  {
+    "id": "QA01-20-2-P2",
+    "concept": "QA01-20-2",
+    "type": "Difference between CI and SI for three years",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find CI−SI on ₹10000 at 8% annually for three years (annual compounding).",
+    "options": [
+      197.12,
+      217.12,
+      237.12,
+      157.12,
+      177.12
+    ],
+    "answer": 197.12,
+    "solution": "10000×(8/100)^2×(3+8/100)=197.12."
+  },
+  {
+    "id": "QA01-20-3-P1",
+    "concept": "QA01-20-3",
+    "type": "Recover principal from CI−SI",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "CI exceeds SI by ₹450 over two years at 15% annually. Find principal (annual compounding).",
+    "options": [
+      22000,
+      24000,
+      16000,
+      18000,
+      20000
+    ],
+    "answer": 20000,
+    "solution": "450/(15/100)^2=₹20000."
+  },
+  {
+    "id": "QA01-20-3-P2",
+    "concept": "QA01-20-3",
+    "type": "Recover principal from CI−SI",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "CI exceeds SI by ₹64 over two years at 8% annually. Find principal (annual compounding).",
+    "options": [
+      12000,
+      8000,
+      9000,
+      10000,
+      11000
+    ],
+    "answer": 10000,
+    "solution": "64/(8/100)^2=₹10000."
+  },
+  {
+    "id": "QA01-21-1-P1",
+    "concept": "QA01-21-1",
+    "type": "Half-yearly compounding",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find amount on ₹20000 at 10% nominal annually, compounded half-yearly for 2 years.",
+    "options": [
+      19448.125,
+      21879.125,
+      24310.125,
+      26741.125,
+      29172.125
+    ],
+    "answer": 24310.125,
+    "solution": "20000×(1+10/200)^4=24310.125."
+  },
+  {
+    "id": "QA01-21-1-P2",
+    "concept": "QA01-21-1",
+    "type": "Half-yearly compounding",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find amount on ₹10000 at 16% nominal annually, compounded half-yearly for 1 years.",
+    "options": [
+      10498,
+      11664,
+      12830,
+      13996,
+      9332
+    ],
+    "answer": 11664,
+    "solution": "10000×(1+16/200)^2=11664."
+  },
+  {
+    "id": "QA01-21-2-P1",
+    "concept": "QA01-21-2",
+    "type": "Quarterly compounding",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Find amount on ₹20000 at 40% nominal annually, compounded quarterly for 0.5 years.",
+    "options": [
+      24200,
+      26620,
+      29040,
+      19360,
+      21780
+    ],
+    "answer": 24200,
+    "solution": "20000×(1+40/400)^2=24200."
+  },
+  {
+    "id": "QA01-21-2-P2",
+    "concept": "QA01-21-2",
+    "type": "Quarterly compounding",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find amount on ₹10000 at 16% nominal annually, compounded quarterly for 1 years.",
+    "options": [
+      12868.5856,
+      14038.5856,
+      9358.5856,
+      10528.5856,
+      11698.5856
+    ],
+    "answer": 11698.5856,
+    "solution": "10000×(1+16/400)^4=11698.5856."
+  },
+  {
+    "id": "QA01-21-3-P1",
+    "concept": "QA01-21-3",
+    "type": "Effective annual interest rate",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Find effective annual percentage rate for 12% nominal compounded 2 times a year.",
+    "options": [
+      14.36,
+      10.36,
+      11.36,
+      12.36,
+      13.36
+    ],
+    "answer": 12.36,
+    "solution": "100×[(1+12/(200))^2−1]=12.36%."
+  },
+  {
+    "id": "QA01-21-3-P2",
+    "concept": "QA01-21-3",
+    "type": "Effective annual interest rate",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find effective annual percentage rate for 16% nominal compounded 4 times a year. Round to two decimal places.",
+    "options": [
+      12.99,
+      14.99,
+      16.99,
+      18.99,
+      20.99
+    ],
+    "answer": 16.99,
+    "solution": "100×[(1+16/(400))^4−1]=16.9859%. Rounded result: 16.99."
+  },
+  {
+    "id": "QA01-22-1-P1",
+    "concept": "QA01-22-1",
+    "type": "Variable rates and population growth",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Population starts at 20000 and increases by 15% in year 1 and 12% in year 2. Find final population.",
+    "options": [
+      23184,
+      25760,
+      28336,
+      30912,
+      20608
+    ],
+    "answer": 25760,
+    "solution": "20000×115/100×112/100=25760."
+  },
+  {
+    "id": "QA01-22-1-P2",
+    "concept": "QA01-22-1",
+    "type": "Variable rates and population growth",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Population starts at 10000 and increases by 8% in year 1 and 25% in year 2. Find final population.",
+    "options": [
+      13500,
+      14850,
+      16200,
+      10800,
+      12150
+    ],
+    "answer": 13500,
+    "solution": "10000×108/100×125/100=13500."
+  },
+  {
+    "id": "QA01-22-2-P1",
+    "concept": "QA01-22-2",
+    "type": "Depreciation and reverse depreciation",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Asset worth ₹20000 depreciates 15% each year on its current value for 2 years. Find remaining value.",
+    "options": [
+      15895,
+      17340,
+      11560,
+      13005,
+      14450
+    ],
+    "answer": 14450,
+    "solution": "20000×(1−15/100)^2=₹14450."
+  },
+  {
+    "id": "QA01-22-2-P2",
+    "concept": "QA01-22-2",
+    "type": "Depreciation and reverse depreciation",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "After 3 years of 8% annual reducing-balance depreciation, value is ₹7786.88. Find original value.",
+    "options": [
+      12000,
+      8000,
+      9000,
+      10000,
+      11000
+    ],
+    "answer": 10000,
+    "solution": "7786.88/(1−8/100)^3=₹10000."
+  },
+  {
+    "id": "QA01-22-3-P1",
+    "concept": "QA01-22-3",
+    "type": "Equal annual instalments at compound interest",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "A loan of ₹43000 is repaid by two equal end-of-year instalments at 15% annually compounded. Find each instalment (nearest paise).",
+    "options": [
+      21160,
+      23805,
+      26450,
+      29095,
+      31740
+    ],
+    "answer": 26450,
+    "solution": "E×(2+0.15)=43000×(1+0.15)²; E≈₹26450."
+  },
+  {
+    "id": "QA01-22-3-P2",
+    "concept": "QA01-22-3",
+    "type": "Equal annual instalments at compound interest",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A loan of ₹20800 is repaid by two equal end-of-year instalments at 8% annually compounded. Find each instalment (nearest paise).",
+    "options": [
+      10498,
+      11664,
+      12830,
+      13996,
+      9332
+    ],
+    "answer": 11664,
+    "solution": "E×(2+0.08)=20800×(1+0.08)²; E≈₹11664."
+  },
+  {
+    "id": "QA01-22-4-P1",
+    "concept": "QA01-22-4",
+    "type": "Split principal between two simple-interest rates",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "₹20000 is split between 8% and 13% simple interest annually. Total interest after 3 years is ₹5400. Find amount invested at 8%.",
+    "options": [
+      16000,
+      17600,
+      19200,
+      12800,
+      14400
+    ],
+    "answer": 16000,
+    "solution": "Let x be invested at 8%; 3×[8x+13(20000−x)]/100=5400; x=₹16000."
+  },
+  {
+    "id": "QA01-22-4-P2",
+    "concept": "QA01-22-4",
+    "type": "Split principal between two simple-interest rates",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "₹40000 is split between 6% and 9% simple interest annually. Total interest after 2 years is ₹5760. Find amount invested at 6%.",
+    "options": [
+      26400,
+      28800,
+      19200,
+      21600,
+      24000
+    ],
+    "answer": 24000,
+    "solution": "Let x be invested at 6%; 2×[6x+9(40000−x)]/100=5760; x=₹24000."
+  }
+]

@@ -1,0 +1,536 @@
+[
+  {
+    "id": "QA01-23",
+    "title": "Mixture fundamentals",
+    "concepts": [
+      {
+        "id": "QA01-23-1",
+        "title": "Mixture concentration and component quantity",
+        "clue": "Mixture concentration and component quantity",
+        "explanation": "Concentration c% means c units of a component per 100 units of mixture. Assume additive volumes for volume questions.",
+        "method": "Component quantity=total×c/100; use remaining quantity for the other component.",
+        "shortcut": "Use the fraction equivalent when convenient.",
+        "trap": "A percentage is not the component amount.",
+        "seconds": 20,
+        "example": "A 40 L mixture is 25% milk by volume. Find litres of milk.",
+        "answer": "10",
+        "solution": "40×25/100=10 L.",
+        "variant": {
+          "question": "A 60 L mixture is 40% milk by volume. Find litres of milk.",
+          "answer": "24",
+          "solution": "60×40/100=24 L."
+        },
+        "advanced": {
+          "question": "A 80 L mixture is 37.5% milk by volume. Find litres of milk.",
+          "answer": "30",
+          "solution": "80×37.5/100=30 L."
+        },
+        "check": {
+          "question": "A 120 L mixture is 15% milk by volume. Find litres of milk.",
+          "answer": "18",
+          "feedback": "120×15/100=18 L."
+        }
+      },
+      {
+        "id": "QA01-23-2",
+        "title": "Ratio to concentration",
+        "clue": "Ratio to concentration",
+        "explanation": "For milk:water=a:b, milk fraction=a/(a+b); water fraction=b/(a+b).",
+        "method": "Add ratio terms before converting to percentage.",
+        "shortcut": "For a:b=3:5, milk is 37.5%.",
+        "trap": "Do not use a/b as the concentration fraction.",
+        "seconds": 25,
+        "example": "Milk:water=3:5. Find milk percentage by volume.",
+        "answer": "37.5",
+        "solution": "100×3/(3+5)=37.5%.",
+        "variant": {
+          "question": "Milk:water=7:3. Find milk percentage by volume.",
+          "answer": "70",
+          "solution": "100×7/(7+3)=70%."
+        },
+        "advanced": {
+          "question": "Milk:water=9:11. Find milk percentage by volume.",
+          "answer": "45",
+          "solution": "100×9/(9+11)=45%."
+        },
+        "check": {
+          "question": "Milk:water=5:15. Find milk percentage by volume.",
+          "answer": "25",
+          "feedback": "100×5/(5+15)=25%."
+        }
+      },
+      {
+        "id": "QA01-23-3",
+        "title": "Weighted concentration of two mixtures",
+        "clue": "Weighted concentration of two mixtures",
+        "explanation": "For volumes v₁,v₂ with concentrations c₁,c₂, final concentration=(v₁c₁+v₂c₂)/(v₁+v₂), assuming additive volumes.",
+        "method": "Calculate component amounts and total volume separately.",
+        "shortcut": "Equal volumes allow arithmetic mean of concentrations.",
+        "trap": "Do not average concentrations directly for unequal volumes.",
+        "seconds": 30,
+        "example": "Mix 20 L of 30% solution and 30 L of 50% solution. Find resulting concentration percentage.",
+        "answer": "42",
+        "solution": "(20×30+30×50)/(20+30)=42%.",
+        "variant": {
+          "question": "Mix 40 L of 15% solution and 60 L of 35% solution. Find resulting concentration percentage.",
+          "answer": "27",
+          "solution": "(40×15+60×35)/(40+60)=27%."
+        },
+        "advanced": {
+          "question": "Mix 25 L of 20% solution and 75 L of 60% solution. Find resulting concentration percentage.",
+          "answer": "50",
+          "solution": "(25×20+75×60)/(25+75)=50%."
+        },
+        "check": {
+          "question": "Mix 30 L of 40% solution and 20 L of 65% solution. Find resulting concentration percentage.",
+          "answer": "50",
+          "feedback": "(30×40+20×65)/(30+20)=50%."
+        }
+      },
+      {
+        "id": "QA01-23-4",
+        "title": "Weighted price of a mixture",
+        "clue": "Weighted price of a mixture",
+        "explanation": "With no loss or extra costs, cost per unit=(total ingredient cost)/(total quantity).",
+        "method": "Multiply each quantity by its price, add the costs, divide by total quantity.",
+        "shortcut": "Use the weighted-mean adjustment from the cheaper price.",
+        "trap": "Do not mix kilograms and litres without a conversion.",
+        "seconds": 30,
+        "example": "Mix 20 kg priced ₹40/kg with 30 kg priced ₹60/kg. Find cost per kg.",
+        "answer": "52",
+        "solution": "(20×40+30×60)/(20+30)=₹52/kg.",
+        "variant": {
+          "question": "Mix 40 kg priced ₹55/kg with 60 kg priced ₹80/kg. Find cost per kg.",
+          "answer": "70",
+          "solution": "(40×55+60×80)/(40+60)=₹70/kg."
+        },
+        "advanced": {
+          "question": "Mix 25 kg priced ₹48/kg with 75 kg priced ₹72/kg. Find cost per kg.",
+          "answer": "66",
+          "solution": "(25×48+75×72)/(25+75)=₹66/kg."
+        },
+        "check": {
+          "question": "Mix 30 kg priced ₹50/kg with 20 kg priced ₹75/kg. Find cost per kg.",
+          "answer": "60",
+          "feedback": "(30×50+20×75)/(30+20)=₹60/kg."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-24",
+    "title": "Alligation and target mixtures",
+    "concepts": [
+      {
+        "id": "QA01-24-1",
+        "title": "Alligation rule for two ingredients",
+        "clue": "Alligation rule for two ingredients",
+        "explanation": "If L<M<H, the low:high quantity ratio is (H−M):(M−L), from balancing weighted deviations.",
+        "method": "Draw low and high values beside target mean; cross-subtract.",
+        "shortcut": "Check target lies strictly between ingredient values when both amounts must be positive.",
+        "trap": "The quantity ratio is opposite to the corresponding distances from the mean.",
+        "seconds": 25,
+        "example": "Mix ₹40/kg and ₹70/kg ingredients for mean ₹50/kg. Find the sum of terms in simplest low:high quantity ratio.",
+        "answer": "3",
+        "solution": "Low:high=(70−50):(50−40)=2:1; sum=3.",
+        "variant": {
+          "question": "Mix ₹25/kg and ₹55/kg ingredients for mean ₹45/kg. Find the sum of terms in simplest low:high quantity ratio.",
+          "answer": "3",
+          "solution": "Low:high=(55−45):(45−25)=1:2; sum=3."
+        },
+        "advanced": {
+          "question": "Mix ₹60/kg and ₹100/kg ingredients for mean ₹75/kg. Find the sum of terms in simplest low:high quantity ratio.",
+          "answer": "8",
+          "solution": "Low:high=(100−75):(75−60)=5:3; sum=8."
+        },
+        "check": {
+          "question": "Mix ₹30/kg and ₹90/kg ingredients for mean ₹55/kg. Find the sum of terms in simplest low:high quantity ratio.",
+          "answer": "12",
+          "feedback": "Low:high=(90−55):(55−30)=7:5; sum=12."
+        }
+      },
+      {
+        "id": "QA01-24-2",
+        "title": "Alligation with a fixed total",
+        "clue": "Alligation with a fixed total",
+        "explanation": "For target M between L and H, low amount=T(H−M)/(H−L).",
+        "method": "Find low:high ratio by alligation, then split the total.",
+        "shortcut": "High amount=T−low amount.",
+        "trap": "Do not interpret the ratio difference as an actual volume.",
+        "seconds": 30,
+        "example": "Use 20% and 60% solutions to prepare 80 L at 35%. Find litres of lower-concentration solution.",
+        "answer": "50",
+        "solution": "80×(60−35)/(60−20)=50 L.",
+        "variant": {
+          "question": "Use 10% and 50% solutions to prepare 100 L at 30%. Find litres of lower-concentration solution.",
+          "answer": "50",
+          "solution": "100×(50−30)/(50−10)=50 L."
+        },
+        "advanced": {
+          "question": "Use 25% and 75% solutions to prepare 150 L at 45%. Find litres of lower-concentration solution.",
+          "answer": "90",
+          "solution": "150×(75−45)/(75−25)=90 L."
+        },
+        "check": {
+          "question": "Use 15% and 55% solutions to prepare 120 L at 25%. Find litres of lower-concentration solution.",
+          "answer": "90",
+          "feedback": "120×(55−25)/(55−15)=90 L."
+        }
+      },
+      {
+        "id": "QA01-24-3",
+        "title": "Alligation with one known quantity",
+        "clue": "Alligation with one known quantity",
+        "explanation": "If a low-concentration amount is known, high amount=low×(M−L)/(H−M).",
+        "method": "Write component balance or solve the alligation proportion.",
+        "shortcut": "The target must lie between the two strengths for finite positive additions.",
+        "trap": "Do not invert low and high parts.",
+        "seconds": 35,
+        "example": "There are 30 L of 20% solution. How many litres of 60% solution must be added for 40%?",
+        "answer": "30",
+        "solution": "30×(40−20)/(60−40)=30 L.",
+        "variant": {
+          "question": "There are 60 L of 10% solution. How many litres of 50% solution must be added for 20%?",
+          "answer": "20",
+          "solution": "60×(20−10)/(50−20)=20 L."
+        },
+        "advanced": {
+          "question": "There are 40 L of 25% solution. How many litres of 75% solution must be added for 55%?",
+          "answer": "60",
+          "solution": "40×(55−25)/(75−55)=60 L."
+        },
+        "check": {
+          "question": "There are 45 L of 15% solution. How many litres of 55% solution must be added for 35%?",
+          "answer": "45",
+          "feedback": "45×(35−15)/(55−35)=45 L."
+        }
+      },
+      {
+        "id": "QA01-24-4",
+        "title": "Reverse alligation: missing ingredient strength",
+        "clue": "Reverse alligation: missing ingredient strength",
+        "explanation": "When one ingredient strength is unknown, use conservation: v₁c₁+v₂c₂=(v₁+v₂)M.",
+        "method": "Isolate unknown concentration after subtracting known component contribution.",
+        "shortcut": "Compare the result with the mean to check direction.",
+        "trap": "Concentration must be within 0–100%.",
+        "seconds": 35,
+        "example": "Mix 20 L at 20% with 30 L of unknown strength; final concentration 38%. Find unknown percentage.",
+        "answer": "50",
+        "solution": "[(20+30)×38−20×20]/30=50%.",
+        "variant": {
+          "question": "Mix 40 L at 10% with 60 L of unknown strength; final concentration 28%. Find unknown percentage.",
+          "answer": "40",
+          "solution": "[(40+60)×28−40×10]/60=40%."
+        },
+        "advanced": {
+          "question": "Mix 25 L at 40% with 75 L of unknown strength; final concentration 70%. Find unknown percentage.",
+          "answer": "80",
+          "solution": "[(25+75)×70−25×40]/75=80%."
+        },
+        "check": {
+          "question": "Mix 30 L at 25% with 20 L of unknown strength; final concentration 45%. Find unknown percentage.",
+          "answer": "75",
+          "feedback": "[(30+20)×45−30×25]/20=75%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-25",
+    "title": "Dilution and concentration changes",
+    "concepts": [
+      {
+        "id": "QA01-25-1",
+        "title": "Dilution by adding water",
+        "clue": "Dilution by adding water",
+        "explanation": "Adding pure water conserves the non-water component. For initial V at c%, target d<c, added water=V(c/d−1).",
+        "method": "Set initial component amount equal to final component amount.",
+        "shortcut": "Initial concentration×initial volume=target concentration×final volume.",
+        "trap": "Do not add water to the numerator of the component fraction.",
+        "seconds": 30,
+        "example": "A 40 L solution has 30% solute. How many litres of water produce 20%?",
+        "answer": "20",
+        "solution": "40×(30−20)/20=20 L.",
+        "variant": {
+          "question": "A 60 L solution has 40% solute. How many litres of water produce 25%?",
+          "answer": "36",
+          "solution": "60×(40−25)/25=36 L."
+        },
+        "advanced": {
+          "question": "A 80 L solution has 50% solute. How many litres of water produce 20%?",
+          "answer": "120",
+          "solution": "80×(50−20)/20=120 L."
+        },
+        "check": {
+          "question": "A 120 L solution has 45% solute. How many litres of water produce 30%?",
+          "answer": "60",
+          "feedback": "120×(45−30)/30=60 L."
+        }
+      },
+      {
+        "id": "QA01-25-2",
+        "title": "Strengthening by adding pure component",
+        "clue": "Strengthening by adding pure component",
+        "explanation": "Adding pure component to V at c% to reach d>c requires x=V(d−c)/(100−d), with d<100%.",
+        "method": "Balance component amounts: Vc/100+x=(V+x)d/100.",
+        "shortcut": "Treat pure component as 100% strength in alligation.",
+        "trap": "The denominator is 100−target, not 100−initial.",
+        "seconds": 35,
+        "example": "A 40 L milk-water mixture is 25% milk. Add pure milk to reach 50%. Find litres added.",
+        "answer": "20",
+        "solution": "40×(50−25)/(50)=20 L.",
+        "variant": {
+          "question": "A 60 L milk-water mixture is 40% milk. Add pure milk to reach 60%. Find litres added.",
+          "answer": "30",
+          "solution": "60×(60−40)/(40)=30 L."
+        },
+        "advanced": {
+          "question": "A 80 L milk-water mixture is 50% milk. Add pure milk to reach 75%. Find litres added.",
+          "answer": "80",
+          "solution": "80×(75−50)/(25)=80 L."
+        },
+        "check": {
+          "question": "A 100 L milk-water mixture is 20% milk. Add pure milk to reach 60%. Find litres added.",
+          "answer": "100",
+          "feedback": "100×(60−20)/(40)=100 L."
+        }
+      },
+      {
+        "id": "QA01-25-3",
+        "title": "Evaporation of solvent",
+        "clue": "Evaporation of solvent",
+        "explanation": "If only water evaporates, nonvolatile solute quantity is conserved. Final volume=Vc/d for target concentration d>c.",
+        "method": "Compute the final volume from solute balance; subtract from original.",
+        "shortcut": "Concentration increases when solvent alone is removed.",
+        "trap": "Do not assume solute evaporates in the same proportion.",
+        "seconds": 30,
+        "example": "A 60 L solution is 20% nonvolatile solute. Only water evaporates until it is 30%. Find litres of water lost.",
+        "answer": "20",
+        "solution": "60−60×20/30=20 L.",
+        "variant": {
+          "question": "A 80 L solution is 25% nonvolatile solute. Only water evaporates until it is 50%. Find litres of water lost.",
+          "answer": "40",
+          "solution": "80−80×25/50=40 L."
+        },
+        "advanced": {
+          "question": "A 120 L solution is 15% nonvolatile solute. Only water evaporates until it is 30%. Find litres of water lost.",
+          "answer": "60",
+          "solution": "120−120×15/30=60 L."
+        },
+        "check": {
+          "question": "A 100 L solution is 40% nonvolatile solute. Only water evaporates until it is 50%. Find litres of water lost.",
+          "answer": "20",
+          "feedback": "100−100×40/50=20 L."
+        }
+      },
+      {
+        "id": "QA01-25-4",
+        "title": "Withdrawing a homogeneous mixture",
+        "clue": "Withdrawing a homogeneous mixture",
+        "explanation": "Removing a representative sample decreases every component in the same proportion; concentration remains unchanged.",
+        "method": "Multiply withdrawn volume by original component fraction.",
+        "shortcut": "Remaining component=(V−x)c/100.",
+        "trap": "Stir thoroughly in the mathematical model before withdrawal.",
+        "seconds": 25,
+        "example": "A well-mixed 40 L container is 50% milk. Remove 10 L of mixture. Find litres of milk remaining.",
+        "answer": "15",
+        "solution": "(40−10)×50/100=15 L.",
+        "variant": {
+          "question": "A well-mixed 60 L container is 40% milk. Remove 15 L of mixture. Find litres of milk remaining.",
+          "answer": "18",
+          "solution": "(60−15)×40/100=18 L."
+        },
+        "advanced": {
+          "question": "A well-mixed 80 L container is 25% milk. Remove 20 L of mixture. Find litres of milk remaining.",
+          "answer": "15",
+          "solution": "(80−20)×25/100=15 L."
+        },
+        "check": {
+          "question": "A well-mixed 120 L container is 60% milk. Remove 30 L of mixture. Find litres of milk remaining.",
+          "answer": "54",
+          "feedback": "(120−30)×60/100=54 L."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-26",
+    "title": "Withdrawal and replacement",
+    "concepts": [
+      {
+        "id": "QA01-26-1",
+        "title": "Single replacement with water",
+        "clue": "Single replacement with water",
+        "explanation": "Remove x litres of well-mixed solution from V and replace with water. Component fraction is multiplied by 1−x/V.",
+        "method": "Subtract the component in the removed sample; final total volume returns to V.",
+        "shortcut": "New percentage=c(V−x)/V.",
+        "trap": "Replacement is not the same as merely adding water.",
+        "seconds": 30,
+        "example": "A 40 L mixture contains 100% milk. Remove 10 L of well-mixed liquid and replace with water. Find new milk percentage.",
+        "answer": "75",
+        "solution": "100×(40−10)/40=75%.",
+        "variant": {
+          "question": "A 60 L mixture contains 80% milk. Remove 15 L of well-mixed liquid and replace with water. Find new milk percentage.",
+          "answer": "60",
+          "solution": "80×(60−15)/60=60%."
+        },
+        "advanced": {
+          "question": "A 80 L mixture contains 50% milk. Remove 20 L of well-mixed liquid and replace with water. Find new milk percentage.",
+          "answer": "37.5",
+          "solution": "50×(80−20)/80=37.5%."
+        },
+        "check": {
+          "question": "A 100 L mixture contains 60% milk. Remove 25 L of well-mixed liquid and replace with water. Find new milk percentage.",
+          "answer": "45",
+          "feedback": "60×(100−25)/100=45%."
+        }
+      },
+      {
+        "id": "QA01-26-2",
+        "title": "Repeated equal-volume replacement",
+        "clue": "Repeated equal-volume replacement",
+        "explanation": "With fixed capacity V and x replaced by pure water each time after mixing, original component remaining=C₀(1−x/V)^n.",
+        "method": "Find retention factor and raise to number of cycles.",
+        "shortcut": "Repeated replacement compounds rather than subtracting a fixed original amount.",
+        "trap": "Mix fully each cycle; formula assumes equal x and pure replacement water.",
+        "seconds": 40,
+        "example": "A vessel initially holds 64 L pure milk. Remove 16 L of well-mixed liquid and replace with water, 2 times. Find litres of milk left.",
+        "answer": "36",
+        "solution": "64×[(64−16)/64]^2=36 L.",
+        "variant": {
+          "question": "A vessel initially holds 80 L pure milk. Remove 20 L of well-mixed liquid and replace with water, 3 times. Find litres of milk left.",
+          "answer": "33.75",
+          "solution": "80×[(80−20)/80]^3=33.75 L."
+        },
+        "advanced": {
+          "question": "A vessel initially holds 125 L pure milk. Remove 25 L of well-mixed liquid and replace with water, 3 times. Find litres of milk left.",
+          "answer": "64",
+          "solution": "125×[(125−25)/125]^3=64 L."
+        },
+        "check": {
+          "question": "A vessel initially holds 100 L pure milk. Remove 20 L of well-mixed liquid and replace with water, 2 times. Find litres of milk left.",
+          "answer": "64",
+          "feedback": "100×[(100−20)/100]^2=64 L."
+        }
+      },
+      {
+        "id": "QA01-26-3",
+        "title": "Unequal successive replacement",
+        "clue": "Unequal successive replacement",
+        "explanation": "With fixed V and different removal amounts x₁,x₂, the original component is multiplied by (1−x₁/V)(1−x₂/V).",
+        "method": "Compute each retention factor separately and multiply them.",
+        "shortcut": "Work directly with remaining fractions.",
+        "trap": "Do not substitute the sum of removed volumes into a single-cycle formula.",
+        "seconds": 40,
+        "example": "A 60 L vessel starts with pure milk. Remove 15 L and replace with water; mix, then remove 20 L and replace with water. Find litres of milk left.",
+        "answer": "30",
+        "solution": "60×(60−15)/60×(60−20)/60=30 L.",
+        "variant": {
+          "question": "A 80 L vessel starts with pure milk. Remove 20 L and replace with water; mix, then remove 40 L and replace with water. Find litres of milk left.",
+          "answer": "30",
+          "solution": "80×(80−20)/80×(80−40)/80=30 L."
+        },
+        "advanced": {
+          "question": "A 100 L vessel starts with pure milk. Remove 20 L and replace with water; mix, then remove 25 L and replace with water. Find litres of milk left.",
+          "answer": "60",
+          "solution": "100×(100−20)/100×(100−25)/100=60 L."
+        },
+        "check": {
+          "question": "A 120 L vessel starts with pure milk. Remove 30 L and replace with water; mix, then remove 40 L and replace with water. Find litres of milk left.",
+          "answer": "60",
+          "feedback": "120×(120−30)/120×(120−40)/120=60 L."
+        }
+      },
+      {
+        "id": "QA01-26-4",
+        "title": "Reverse replacement quantity",
+        "clue": "Reverse replacement quantity",
+        "explanation": "For a single water replacement at fixed V, initial c%, final d%, x=V(c−d)/c for c>0.",
+        "method": "Rearrange d=c(1−x/V).",
+        "shortcut": "When starting from pure component, x=V(100−d)/100.",
+        "trap": "Do not use the formula for ordinary dilution where final volume changes.",
+        "seconds": 35,
+        "example": "A 80 L mixture is 60% milk. One withdrawal and equal water replacement leaves 45% milk. Find litres replaced.",
+        "answer": "20",
+        "solution": "80×(60−45)/60=20 L.",
+        "variant": {
+          "question": "A 100 L mixture is 80% milk. One withdrawal and equal water replacement leaves 60% milk. Find litres replaced.",
+          "answer": "25",
+          "solution": "100×(80−60)/80=25 L."
+        },
+        "advanced": {
+          "question": "A 120 L mixture is 75% milk. One withdrawal and equal water replacement leaves 50% milk. Find litres replaced.",
+          "answer": "40",
+          "solution": "120×(75−50)/75=40 L."
+        },
+        "check": {
+          "question": "A 160 L mixture is 50% milk. One withdrawal and equal water replacement leaves 35% milk. Find litres replaced.",
+          "answer": "48",
+          "feedback": "160×(50−35)/50=48 L."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-27",
+    "title": "Multi-ingredient applications",
+    "concepts": [
+      {
+        "id": "QA01-27-1",
+        "title": "Three-ingredient weighted mean",
+        "clue": "Three-ingredient weighted mean",
+        "explanation": "For three ingredient quantities, mixture mean is total contribution divided by total quantity.",
+        "method": "Compute each weighted contribution and add all three.",
+        "shortcut": "Pairwise means can be combined only with correct group weights.",
+        "trap": "A single alligation ratio does not uniquely determine three unknown quantities.",
+        "seconds": 40,
+        "example": "Mix 10 kg at ₹40/kg, 20 kg at ₹50/kg and 30 kg at ₹60/kg. Find cost per kg. Round to 2 decimal places.",
+        "answer": "53.33",
+        "solution": "(10×40+20×50+30×60)/(10+20+30)=₹53.333333333333336/kg. Rounded answer: 53.33.",
+        "variant": {
+          "question": "Mix 20 kg at ₹30/kg, 30 kg at ₹50/kg and 50 kg at ₹70/kg. Find cost per kg.",
+          "answer": "56",
+          "solution": "(20×30+30×50+50×70)/(20+30+50)=₹56/kg."
+        },
+        "advanced": {
+          "question": "Mix 15 kg at ₹40/kg, 15 kg at ₹60/kg and 30 kg at ₹80/kg. Find cost per kg.",
+          "answer": "65",
+          "solution": "(15×40+15×60+30×80)/(15+15+30)=₹65/kg."
+        },
+        "check": {
+          "question": "Mix 25 kg at ₹20/kg, 25 kg at ₹40/kg and 50 kg at ₹60/kg. Find cost per kg.",
+          "answer": "45",
+          "feedback": "(25×20+25×40+50×60)/(25+25+50)=₹45/kg."
+        }
+      },
+      {
+        "id": "QA01-27-2",
+        "title": "Mixture cost and target profit",
+        "clue": "Mixture cost and target profit",
+        "explanation": "First compute mixture CP per unit from weighted ingredient prices. SP=CP(1+p/100).",
+        "method": "Calculate total cost and quantity; apply profit multiplier to unit cost.",
+        "shortcut": "If target SP and profit are known, reverse SP to target CP before alligation.",
+        "trap": "Profit is based on cost, not marked price.",
+        "seconds": 40,
+        "example": "Mix 20 kg at ₹30/kg and 30 kg at ₹50/kg. Find selling price per kg for 25% profit, with no other costs.",
+        "answer": "52.5",
+        "solution": "CP=₹42/kg; SP=42×125/100=₹52.5/kg.",
+        "variant": {
+          "question": "Mix 40 kg at ₹40/kg and 60 kg at ₹60/kg. Find selling price per kg for 25% profit, with no other costs.",
+          "answer": "65",
+          "solution": "CP=₹52/kg; SP=52×125/100=₹65/kg."
+        },
+        "advanced": {
+          "question": "Mix 25 kg at ₹40/kg and 75 kg at ₹80/kg. Find selling price per kg for 20% profit, with no other costs.",
+          "answer": "84",
+          "solution": "CP=₹70/kg; SP=70×120/100=₹84/kg."
+        },
+        "check": {
+          "question": "Mix 30 kg at ₹50/kg and 20 kg at ₹75/kg. Find selling price per kg for 10% profit, with no other costs.",
+          "answer": "66",
+          "feedback": "CP=₹60/kg; SP=60×110/100=₹66/kg."
+        }
+      }
+    ]
+  }
+]

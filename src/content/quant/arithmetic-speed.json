@@ -1,0 +1,238 @@
+[
+  {
+    "id": "QA01-1",
+    "title": "Mental calculation",
+    "concepts": [
+      {
+        "id": "QA01-1-1",
+        "title": "Compensation in addition",
+        "clue": "Compensation in addition",
+        "explanation": "Round a number to a convenient hundred, then compensate for the signed rounding adjustment.",
+        "method": "Subtract the amount rounded up or add the amount rounded down.",
+        "shortcut": "This is exact, not estimation.",
+        "trap": "Do not compensate in the wrong direction.",
+        "seconds": 15,
+        "example": "Find 467+298.",
+        "answer": "765",
+        "solution": "467+300−(2)=765.",
+        "variant": {
+          "question": "Find 589+397.",
+          "answer": "986",
+          "solution": "589+400−(3)=986."
+        },
+        "advanced": {
+          "question": "Find 1487+998.",
+          "answer": "2485",
+          "solution": "1487+1000−(2)=2485."
+        },
+        "check": {
+          "question": "Find 725+499.",
+          "answer": "1224",
+          "feedback": "725+500−(1)=1224."
+        }
+      },
+      {
+        "id": "QA01-1-2",
+        "title": "Multiplication near 100",
+        "clue": "Multiplication near 100",
+        "explanation": "(100+a)(100+b)=100(100+a+b)+ab.",
+        "method": "Compute signed deviations from 100, then add their product.",
+        "shortcut": "Works with both positive and negative deviations; choose a nearby base.",
+        "trap": "Keep the sign of the product of deviations.",
+        "seconds": 25,
+        "example": "Find 98×97.",
+        "answer": "9506",
+        "solution": "100×95+(-2)×(-3)=9506.",
+        "variant": {
+          "question": "Find 103×96.",
+          "answer": "9888",
+          "solution": "100×99+(3)×(-4)=9888."
+        },
+        "advanced": {
+          "question": "Find 112×108.",
+          "answer": "12096",
+          "solution": "100×120+(12)×(8)=12096."
+        },
+        "check": {
+          "question": "Find 97×104.",
+          "answer": "10088",
+          "feedback": "100×101+(-3)×(4)=10088."
+        }
+      },
+      {
+        "id": "QA01-1-3",
+        "title": "Squares near 100",
+        "clue": "Squares near 100",
+        "explanation": "(100+d)²=10000+200d+d².",
+        "method": "Compute signed d, then its square.",
+        "shortcut": "Near 100 this avoids long multiplication.",
+        "trap": "The middle term is signed; d² is nonnegative.",
+        "seconds": 20,
+        "example": "Find 98².",
+        "answer": "9604",
+        "solution": "10000+200×(-2)+(-2)²=9604.",
+        "variant": {
+          "question": "Find 104².",
+          "answer": "10816",
+          "solution": "10000+200×(4)+(4)²=10816."
+        },
+        "advanced": {
+          "question": "Find 113².",
+          "answer": "12769",
+          "solution": "10000+200×(13)+(13)²=12769."
+        },
+        "check": {
+          "question": "Find 97².",
+          "answer": "9409",
+          "feedback": "10000+200×(-3)+(-3)²=9409."
+        }
+      },
+      {
+        "id": "QA01-1-4",
+        "title": "Difference of squares",
+        "clue": "Difference of squares",
+        "explanation": "(m−d)(m+d)=m²−d².",
+        "method": "Find midpoint m and half-gap d.",
+        "shortcut": "Especially fast when midpoint is a round number.",
+        "trap": "Use half the difference, not the full gap.",
+        "seconds": 20,
+        "example": "Find 48×52.",
+        "answer": "2496",
+        "solution": "50²−2²=2496.",
+        "variant": {
+          "question": "Find 77×83.",
+          "answer": "6391",
+          "solution": "80²−3²=6391."
+        },
+        "advanced": {
+          "question": "Find 113×127.",
+          "answer": "14351",
+          "solution": "120²−7²=14351."
+        },
+        "check": {
+          "question": "Find 94×106.",
+          "answer": "9964",
+          "feedback": "100²−6²=9964."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-2",
+    "title": "Simplification and estimation",
+    "concepts": [
+      {
+        "id": "QA01-2-1",
+        "title": "Cancellation before multiplication",
+        "clue": "Cancellation before multiplication",
+        "explanation": "Common factors in a numerator and denominator may cancel across a product.",
+        "method": "Divide a factor first to reduce calculation.",
+        "shortcut": "Cancel across multiplication only.",
+        "trap": "Never cancel individual terms across a sum.",
+        "seconds": 25,
+        "example": "Evaluate (48×35)÷12.",
+        "answer": "140",
+        "solution": "(48÷12)×35=140.",
+        "variant": {
+          "question": "Evaluate (75×84)÷15.",
+          "answer": "420",
+          "solution": "(75÷15)×84=420."
+        },
+        "advanced": {
+          "question": "Evaluate (144×125)÷24.",
+          "answer": "750",
+          "solution": "(144÷24)×125=750."
+        },
+        "check": {
+          "question": "Evaluate (96×45)÷16.",
+          "answer": "270",
+          "feedback": "(96÷16)×45=270."
+        }
+      },
+      {
+        "id": "QA01-2-2",
+        "title": "Order of operations",
+        "clue": "Order of operations",
+        "explanation": "Brackets and powers first; multiplication/division left to right; addition/subtraction left to right.",
+        "method": "Process equal-precedence operations from left to right.",
+        "shortcut": "Write intermediate values when multiple operations occur.",
+        "trap": "Division does not always precede multiplication.",
+        "seconds": 25,
+        "example": "Evaluate 72÷8×3+5.",
+        "answer": "32",
+        "solution": "9×3+5=32.",
+        "variant": {
+          "question": "Evaluate 84÷7×4+9.",
+          "answer": "57",
+          "solution": "12×4+9=57."
+        },
+        "advanced": {
+          "question": "Evaluate 144÷12×7+13.",
+          "answer": "97",
+          "solution": "12×7+13=97."
+        },
+        "check": {
+          "question": "Evaluate 96÷8×5+11.",
+          "answer": "71",
+          "feedback": "12×5+11=71."
+        }
+      },
+      {
+        "id": "QA01-2-3",
+        "title": "Multiplying by 25 or 125",
+        "clue": "Multiplying by 25 or 125",
+        "explanation": "25=100/4; 125=1000/8.",
+        "method": "Divide by 4 or 8 and scale by 100 or 1000 respectively.",
+        "shortcut": "Exact even when division produces a fraction.",
+        "trap": "Use the correct power of ten.",
+        "seconds": 15,
+        "example": "Find 48×25.",
+        "answer": "1200",
+        "solution": "48÷4×100=1200.",
+        "variant": {
+          "question": "Find 72×125.",
+          "answer": "9000",
+          "solution": "72÷8×1000=9000."
+        },
+        "advanced": {
+          "question": "Find 136×125.",
+          "answer": "17000",
+          "solution": "136÷8×1000=17000."
+        },
+        "check": {
+          "question": "Find 84×25.",
+          "answer": "2100",
+          "feedback": "84÷4×100=2100."
+        }
+      },
+      {
+        "id": "QA01-2-4",
+        "title": "Estimation and option elimination",
+        "clue": "Estimation and option elimination",
+        "explanation": "Rounding speeds calculation but introduces error. Use estimates when options are well separated.",
+        "method": "Round as instructed; calculate exactly if close options remain.",
+        "shortcut": "Use nearest convenient numbers for estimation.",
+        "trap": "Do not present an estimate as an exact value.",
+        "seconds": 15,
+        "example": "Estimate 47×62 by rounding both factors to the nearest ten.",
+        "answer": "3000",
+        "solution": "50×60=3000 (estimate).",
+        "variant": {
+          "question": "Estimate 83×39 by rounding both factors to the nearest ten.",
+          "answer": "3200",
+          "solution": "80×40=3200 (estimate)."
+        },
+        "advanced": {
+          "question": "Estimate 118×72 by rounding both factors to the nearest ten.",
+          "answer": "8400",
+          "solution": "120×70=8400 (estimate)."
+        },
+        "check": {
+          "question": "Estimate 69×43 by rounding both factors to the nearest ten.",
+          "answer": "2800",
+          "feedback": "70×40=2800 (estimate)."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,474 @@
+[
+  {
+    "id": "QA01-37",
+    "title": "Tank and flow fundamentals",
+    "concepts": [
+      {
+        "id": "QA01-37-1",
+        "title": "Filling rate and tank capacity",
+        "clue": "Filling rate and tank capacity",
+        "explanation": "A pipe filling capacity V in t hours has constant rate V/t. With a known rate r, time=V/r.",
+        "method": "Use litres/hour or tank fractions/hour consistently.",
+        "shortcut": "Set capacity to a common multiple when only times are given.",
+        "trap": "Do not add filling times.",
+        "seconds": 20,
+        "example": "A tank holds 600 L and an inlet supplies 120 L/hour. Find filling time in hours.",
+        "answer": "5",
+        "solution": "600/120=5 hours.",
+        "variant": {
+          "question": "A tank holds 900 L and an inlet supplies 150 L/hour. Find filling time in hours.",
+          "answer": "6",
+          "solution": "900/150=6 hours."
+        },
+        "advanced": {
+          "question": "A tank holds 1200 L and an inlet supplies 80 L/hour. Find filling time in hours.",
+          "answer": "15",
+          "solution": "1200/80=15 hours."
+        },
+        "check": {
+          "question": "A tank holds 840 L and an inlet supplies 70 L/hour. Find filling time in hours.",
+          "answer": "12",
+          "feedback": "840/70=12 hours."
+        }
+      },
+      {
+        "id": "QA01-37-2",
+        "title": "Outlet and remaining water",
+        "clue": "Outlet and remaining water",
+        "explanation": "An outlet removes water at a negative rate. Remaining volume=initial volume−rate×time, until empty.",
+        "method": "Subtract drained volume from initial content.",
+        "shortcut": "For a full tank drained in t hours, outlet rate is −1/t tanks/hour.",
+        "trap": "Water volume cannot become negative.",
+        "seconds": 20,
+        "example": "A tank contains 600 L. An outlet drains 80 L/hour for 4 hours. How many litres remain?",
+        "answer": "280",
+        "solution": "600−80×4=280 L.",
+        "variant": {
+          "question": "A tank contains 900 L. An outlet drains 100 L/hour for 6 hours. How many litres remain?",
+          "answer": "300",
+          "solution": "900−100×6=300 L."
+        },
+        "advanced": {
+          "question": "A tank contains 1200 L. An outlet drains 150 L/hour for 5 hours. How many litres remain?",
+          "answer": "450",
+          "solution": "1200−150×5=450 L."
+        },
+        "check": {
+          "question": "A tank contains 840 L. An outlet drains 70 L/hour for 7 hours. How many litres remain?",
+          "answer": "350",
+          "feedback": "840−70×7=350 L."
+        }
+      },
+      {
+        "id": "QA01-37-3",
+        "title": "Two inlet pipes and LCM",
+        "clue": "Two inlet pipes and LCM",
+        "explanation": "With independent constant flows, combined inlet rate is 1/a+1/b tank/hour.",
+        "method": "Take tank capacity as LCM(a,b); add daily or hourly units, then divide capacity by net rate.",
+        "shortcut": "Combined time=ab/(a+b).",
+        "trap": "Combined time must be less than either solo filling time.",
+        "seconds": 25,
+        "example": "Pipes A and B fill a tank alone in 12 and 24 hours. Find time together in hours.",
+        "answer": "8",
+        "solution": "12×24/(12+24)=8 hours.",
+        "variant": {
+          "question": "Pipes A and B fill a tank alone in 15 and 30 hours. Find time together in hours.",
+          "answer": "10",
+          "solution": "15×30/(15+30)=10 hours."
+        },
+        "advanced": {
+          "question": "Pipes A and B fill a tank alone in 20 and 30 hours. Find time together in hours.",
+          "answer": "12",
+          "solution": "20×30/(20+30)=12 hours."
+        },
+        "check": {
+          "question": "Pipes A and B fill a tank alone in 18 and 36 hours. Find time together in hours.",
+          "answer": "12",
+          "feedback": "18×36/(18+36)=12 hours."
+        }
+      },
+      {
+        "id": "QA01-37-4",
+        "title": "One inlet and one outlet",
+        "clue": "One inlet and one outlet",
+        "explanation": "If inlet fills in a hours and outlet empties in b hours, net rate=1/a−1/b. Filling requires b>a.",
+        "method": "Subtract outlet rate from inlet rate and invert.",
+        "shortcut": "Filling time=ab/(b−a).",
+        "trap": "Do not add the outlet rate as if it were an inlet.",
+        "seconds": 30,
+        "example": "An inlet fills a tank in 6 hours; an outlet empties it in 12 hours. Both open in an empty tank. Find filling time.",
+        "answer": "12",
+        "solution": "6×12/(12−6)=12 hours.",
+        "variant": {
+          "question": "An inlet fills a tank in 8 hours; an outlet empties it in 24 hours. Both open in an empty tank. Find filling time.",
+          "answer": "12",
+          "solution": "8×24/(24−8)=12 hours."
+        },
+        "advanced": {
+          "question": "An inlet fills a tank in 10 hours; an outlet empties it in 15 hours. Both open in an empty tank. Find filling time.",
+          "answer": "30",
+          "solution": "10×15/(15−10)=30 hours."
+        },
+        "check": {
+          "question": "An inlet fills a tank in 12 hours; an outlet empties it in 36 hours. Both open in an empty tank. Find filling time.",
+          "answer": "18",
+          "feedback": "12×36/(36−12)=18 hours."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-38",
+    "title": "Combined pipes and leakage",
+    "concepts": [
+      {
+        "id": "QA01-38-1",
+        "title": "Two inlets and an outlet",
+        "clue": "Two inlets and an outlet",
+        "explanation": "Net filling rate=1/a+1/b−1/c, assuming positive net rate and constant flows.",
+        "method": "Use a common capacity, add inlet units and subtract outlet units.",
+        "shortcut": "Check the sign before taking the reciprocal.",
+        "trap": "A zero or negative net rate cannot fill an initially empty tank.",
+        "seconds": 35,
+        "example": "Two inlets alone fill in 6 and 12 hours, an outlet empties in 12 hours. Find filling time with all open.",
+        "answer": "6",
+        "solution": "Net rate=144/864 tanks/hour; time=864/144=6 hours.",
+        "variant": {
+          "question": "Two inlets alone fill in 8 and 24 hours, an outlet empties in 12 hours. Find filling time with all open.",
+          "answer": "12",
+          "solution": "Net rate=192/2304 tanks/hour; time=2304/192=12 hours."
+        },
+        "advanced": {
+          "question": "Two inlets alone fill in 12 and 12 hours, an outlet empties in 24 hours. Find filling time with all open.",
+          "answer": "8",
+          "solution": "Net rate=432/3456 tanks/hour; time=3456/432=8 hours."
+        },
+        "check": {
+          "question": "Two inlets alone fill in 15 and 30 hours, an outlet empties in 30 hours. Find filling time with all open.",
+          "answer": "15",
+          "feedback": "Net rate=900/13500 tanks/hour; time=13500/900=15 hours."
+        }
+      },
+      {
+        "id": "QA01-38-2",
+        "title": "Unknown inlet capacity or rate",
+        "clue": "Unknown inlet capacity or rate",
+        "explanation": "If combined filling rate is known, subtract the known inlet rate to recover the unknown inlet rate.",
+        "method": "Use 1/T−1/a for the unknown rate; invert for its solo time.",
+        "shortcut": "Unknown time=aT/(a−T).",
+        "trap": "Combined time must be less than the known inlet time.",
+        "seconds": 30,
+        "example": "A fills in 12 hours; A and B together fill in 8 hours. Find B's solo filling time.",
+        "answer": "24",
+        "solution": "12×8/(12−8)=24 hours.",
+        "variant": {
+          "question": "A fills in 20 hours; A and B together fill in 12 hours. Find B's solo filling time.",
+          "answer": "30",
+          "solution": "20×12/(20−12)=30 hours."
+        },
+        "advanced": {
+          "question": "A fills in 30 hours; A and B together fill in 18 hours. Find B's solo filling time.",
+          "answer": "45",
+          "solution": "30×18/(30−18)=45 hours."
+        },
+        "check": {
+          "question": "A fills in 24 hours; A and B together fill in 16 hours. Find B's solo filling time.",
+          "answer": "48",
+          "feedback": "24×16/(24−16)=48 hours."
+        }
+      },
+      {
+        "id": "QA01-38-3",
+        "title": "Leak slows an inlet",
+        "clue": "Leak slows an inlet",
+        "explanation": "If an inlet alone takes a hours but with a leak takes T>a, leak rate=1/a−1/T.",
+        "method": "Subtract observed net rate from inlet rate.",
+        "shortcut": "Leak alone empties full tank in aT/(T−a).",
+        "trap": "Assume the leak rate stays constant while water is available.",
+        "seconds": 35,
+        "example": "A pipe fills a tank in 6 hours without leakage and 9 hours with a leak. Find the leak's solo emptying time.",
+        "answer": "18",
+        "solution": "6×9/(9−6)=18 hours.",
+        "variant": {
+          "question": "A pipe fills a tank in 8 hours without leakage and 12 hours with a leak. Find the leak's solo emptying time.",
+          "answer": "24",
+          "solution": "8×12/(12−8)=24 hours."
+        },
+        "advanced": {
+          "question": "A pipe fills a tank in 10 hours without leakage and 15 hours with a leak. Find the leak's solo emptying time.",
+          "answer": "30",
+          "solution": "10×15/(15−10)=30 hours."
+        },
+        "check": {
+          "question": "A pipe fills a tank in 12 hours without leakage and 18 hours with a leak. Find the leak's solo emptying time.",
+          "answer": "36",
+          "feedback": "12×18/(18−12)=36 hours."
+        }
+      },
+      {
+        "id": "QA01-38-4",
+        "title": "Zero and negative net flow",
+        "clue": "Zero and negative net flow",
+        "explanation": "With equal inlet and outlet rates, volume remains unchanged while both operate. With larger outlet rate, volume falls until empty.",
+        "method": "Compute signed rate and check tank boundary.",
+        "shortcut": "For a partially full tank, emptying time=initial volume/(outlet−inlet).",
+        "trap": "An empty tank cannot drain below zero.",
+        "seconds": 25,
+        "example": "A partially filled tank contains 240 L. Inlet 30 L/hour and outlet 90 L/hour operate together. Find hours until empty.",
+        "answer": "4",
+        "solution": "240/(90−30)=4 hours.",
+        "variant": {
+          "question": "A partially filled tank contains 360 L. Inlet 40 L/hour and outlet 100 L/hour operate together. Find hours until empty.",
+          "answer": "6",
+          "solution": "360/(100−40)=6 hours."
+        },
+        "advanced": {
+          "question": "A partially filled tank contains 500 L. Inlet 25 L/hour and outlet 125 L/hour operate together. Find hours until empty.",
+          "answer": "5",
+          "solution": "500/(125−25)=5 hours."
+        },
+        "check": {
+          "question": "A partially filled tank contains 420 L. Inlet 50 L/hour and outlet 120 L/hour operate together. Find hours until empty.",
+          "answer": "6",
+          "feedback": "420/(120−50)=6 hours."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-39",
+    "title": "Staged filling and alternating inlets",
+    "concepts": [
+      {
+        "id": "QA01-39-1",
+        "title": "Outlet opens after initial filling",
+        "clue": "Outlet opens after initial filling",
+        "explanation": "For staged flows, compute volume in each time segment. Once outlet opens, use net inlet minus outlet rate.",
+        "method": "Subtract initial filled volume from capacity and divide remaining capacity by new net rate.",
+        "shortcut": "Total time includes the initial phase.",
+        "trap": "Do not apply outlet flow to time before it opens.",
+        "seconds": 40,
+        "example": "A 600 L empty tank fills at 100 L/hour for 2 hours. Then an outlet of 50 L/hour opens while inlet stays on. Find additional filling hours.",
+        "answer": "8",
+        "solution": "Remaining=600−100×2=400; net=50; additional time=8.",
+        "variant": {
+          "question": "A 900 L empty tank fills at 150 L/hour for 2 hours. Then an outlet of 75 L/hour opens while inlet stays on. Find additional filling hours.",
+          "answer": "8",
+          "solution": "Remaining=900−150×2=600; net=75; additional time=8."
+        },
+        "advanced": {
+          "question": "A 1000 L empty tank fills at 200 L/hour for 3 hours. Then an outlet of 100 L/hour opens while inlet stays on. Find additional filling hours.",
+          "answer": "4",
+          "solution": "Remaining=1000−200×3=400; net=100; additional time=4."
+        },
+        "check": {
+          "question": "A 840 L empty tank fills at 140 L/hour for 2 hours. Then an outlet of 70 L/hour opens while inlet stays on. Find additional filling hours.",
+          "answer": "8",
+          "feedback": "Remaining=840−140×2=560; net=70; additional time=8."
+        }
+      },
+      {
+        "id": "QA01-39-2",
+        "title": "Inlet closes partway through",
+        "clue": "Inlet closes partway through",
+        "explanation": "When one inlet closes, remaining work is done by the surviving pipe.",
+        "method": "Compute first phase volume using both rates, subtract it from tank capacity and divide by surviving rate.",
+        "shortcut": "Use net rates per stage.",
+        "trap": "Distinguish total elapsed time from additional time.",
+        "seconds": 35,
+        "example": "Two inlets deliver 100 and 50 L/hour into a 600 L empty tank for 2 hours, then B closes. Find additional hours for A alone.",
+        "answer": "3",
+        "solution": "Remaining=600−(100+50)×2=300; time=3.",
+        "variant": {
+          "question": "Two inlets deliver 100 and 100 L/hour into a 900 L empty tank for 3 hours, then B closes. Find additional hours for A alone.",
+          "answer": "3",
+          "solution": "Remaining=900−(100+100)×3=300; time=3."
+        },
+        "advanced": {
+          "question": "Two inlets deliver 150 and 150 L/hour into a 1200 L empty tank for 2 hours, then B closes. Find additional hours for A alone.",
+          "answer": "4",
+          "solution": "Remaining=1200−(150+150)×2=600; time=4."
+        },
+        "check": {
+          "question": "Two inlets deliver 100 and 150 L/hour into a 1000 L empty tank for 2 hours, then B closes. Find additional hours for A alone.",
+          "answer": "5",
+          "feedback": "Remaining=1000−(100+150)×2=500; time=5."
+        }
+      },
+      {
+        "id": "QA01-39-3",
+        "title": "Partially filled tank",
+        "clue": "Partially filled tank",
+        "explanation": "If fraction f is already filled, remaining capacity=(1−f)V. Filling time is remaining capacity/net inflow.",
+        "method": "Calculate remaining litres or fraction, then divide by net rate.",
+        "shortcut": "With a solo fill time a, remaining time=(1−f)a.",
+        "trap": "Use empty capacity rather than existing water.",
+        "seconds": 25,
+        "example": "A 800 L tank is 25% full. An inlet supplies 100 L/hour. How many hours to fill it?",
+        "answer": "6",
+        "solution": "Remaining=800×75/100=600 L; time=6.",
+        "variant": {
+          "question": "A 1200 L tank is 50% full. An inlet supplies 150 L/hour. How many hours to fill it?",
+          "answer": "4",
+          "solution": "Remaining=1200×50/100=600 L; time=4."
+        },
+        "advanced": {
+          "question": "A 900 L tank is 20% full. An inlet supplies 120 L/hour. How many hours to fill it?",
+          "answer": "6",
+          "solution": "Remaining=900×80/100=720 L; time=6."
+        },
+        "check": {
+          "question": "A 1000 L tank is 40% full. An inlet supplies 100 L/hour. How many hours to fill it?",
+          "answer": "6",
+          "feedback": "Remaining=1000×60/100=600 L; time=6."
+        }
+      },
+      {
+        "id": "QA01-39-4",
+        "title": "Alternating inlet pipes",
+        "clue": "Alternating inlet pipes",
+        "explanation": "For alternating equal-duration shifts, sum capacity per cycle and solve residual work in the actual order.",
+        "method": "Count completed cycles and divide final partial volume by the active rate.",
+        "shortcut": "Stop immediately when full; no further shift is needed.",
+        "trap": "Average rate alone may be wrong for a partial final cycle.",
+        "seconds": 40,
+        "example": "A supplies 60 L/hour and B 40 L/hour, alternating one-hour shifts starting with A. Fill an empty 250 L tank. Find hours, including a fractional final shift. Round to 2 decimal places.",
+        "answer": "4.83",
+        "solution": "Cycle=100 L per 2 hours. Track A then B until capacity is reached: 4.833333333333333 hours. Rounded: 4.83.",
+        "variant": {
+          "question": "A supplies 80 L/hour and B 40 L/hour, alternating one-hour shifts starting with A. Fill an empty 320 L tank. Find hours, including a fractional final shift.",
+          "answer": "5",
+          "solution": "Cycle=120 L per 2 hours. Track A then B until capacity is reached: 5 hours."
+        },
+        "advanced": {
+          "question": "A supplies 50 L/hour and B 100 L/hour, alternating one-hour shifts starting with A. Fill an empty 350 L tank. Find hours, including a fractional final shift.",
+          "answer": "5",
+          "solution": "Cycle=150 L per 2 hours. Track A then B until capacity is reached: 5 hours."
+        },
+        "check": {
+          "question": "A supplies 120 L/hour and B 60 L/hour, alternating one-hour shifts starting with A. Fill an empty 450 L tank. Find hours, including a fractional final shift.",
+          "answer": "4.75",
+          "feedback": "Cycle=180 L per 2 hours. Track A then B until capacity is reached: 4.75 hours."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-40",
+    "title": "Advanced flow schedules and unit conversion",
+    "concepts": [
+      {
+        "id": "QA01-40-1",
+        "title": "Alternating inlet and outlet",
+        "clue": "Alternating inlet and outlet",
+        "explanation": "In each complete fill/drain cycle, net gain=filled volume−drained volume. Check if tank fills during the inlet shift before counting the outlet.",
+        "method": "Simulate the cycle, stopping at capacity or zero as required.",
+        "shortcut": "For fixed shifts and positive net gain, count full cycles before the final inlet phase.",
+        "trap": "Do not count a drain shift after the tank has already filled.",
+        "seconds": 45,
+        "example": "An inlet supplies 100 L/hour for one hour, then an outlet drains 40 L/hour for one hour; repeat. Starting empty, find hours until a 220 L tank first becomes full.",
+        "answer": "5",
+        "solution": "Volume after complete cycles: 60; 120; final fill 100 L at 100 L/hour. Total=5 hours.",
+        "variant": {
+          "question": "An inlet supplies 80 L/hour for one hour, then an outlet drains 40 L/hour for one hour; repeat. Starting empty, find hours until a 200 L tank first becomes full.",
+          "answer": "7",
+          "solution": "Volume after complete cycles: 40; 80; 120; final fill 80 L at 80 L/hour. Total=7 hours."
+        },
+        "advanced": {
+          "question": "An inlet supplies 120 L/hour for one hour, then an outlet drains 60 L/hour for one hour; repeat. Starting empty, find hours until a 240 L tank first becomes full.",
+          "answer": "5",
+          "solution": "Volume after complete cycles: 60; 120; final fill 120 L at 120 L/hour. Total=5 hours."
+        },
+        "check": {
+          "question": "An inlet supplies 60 L/hour for one hour, then an outlet drains 20 L/hour for one hour; repeat. Starting empty, find hours until a 180 L tank first becomes full.",
+          "answer": "7",
+          "feedback": "Volume after complete cycles: 40; 80; 120; final fill 60 L at 60 L/hour. Total=7 hours."
+        }
+      },
+      {
+        "id": "QA01-40-2",
+        "title": "Flow rates in different time units",
+        "clue": "Flow rates in different time units",
+        "explanation": "Convert rates to a common unit before adding or subtracting. 1 hour=60 minutes.",
+        "method": "Convert litres/minute into litres/hour or all rates into litres/minute.",
+        "shortcut": "Use the unit matching the requested answer.",
+        "trap": "Do not combine L/min and L/hour directly.",
+        "seconds": 30,
+        "example": "An inlet supplies 5 L/min and another 300 L/hour. Find minutes to fill 600 L.",
+        "answer": "60",
+        "solution": "Combined=5+300/60=10 L/min; time=60 min.",
+        "variant": {
+          "question": "An inlet supplies 10 L/min and another 300 L/hour. Find minutes to fill 900 L.",
+          "answer": "60",
+          "solution": "Combined=10+300/60=15 L/min; time=60 min."
+        },
+        "advanced": {
+          "question": "An inlet supplies 15 L/min and another 300 L/hour. Find minutes to fill 1200 L.",
+          "answer": "60",
+          "solution": "Combined=15+300/60=20 L/min; time=60 min."
+        },
+        "check": {
+          "question": "An inlet supplies 7 L/min and another 420 L/hour. Find minutes to fill 840 L.",
+          "answer": "60",
+          "feedback": "Combined=7+420/60=14 L/min; time=60 min."
+        }
+      },
+      {
+        "id": "QA01-40-3",
+        "title": "Capacity from a change in flow",
+        "clue": "Capacity from a change in flow",
+        "explanation": "Capacity=net flow×filling time; if initial water is known, add it to volume filled.",
+        "method": "Use actual net inflow rather than inlet alone.",
+        "shortcut": "When tank is initially empty, capacity is simply net rate×elapsed time.",
+        "trap": "Rates must be constant over the specified interval.",
+        "seconds": 30,
+        "example": "An empty tank fills in 5 hours with an inlet of 120 L/hour and outlet of 40 L/hour. Find capacity in litres.",
+        "answer": "400",
+        "solution": "(120−40)×5=400 L.",
+        "variant": {
+          "question": "An empty tank fills in 6 hours with an inlet of 200 L/hour and outlet of 50 L/hour. Find capacity in litres.",
+          "answer": "900",
+          "solution": "(200−50)×6=900 L."
+        },
+        "advanced": {
+          "question": "An empty tank fills in 8 hours with an inlet of 240 L/hour and outlet of 90 L/hour. Find capacity in litres.",
+          "answer": "1200",
+          "solution": "(240−90)×8=1200 L."
+        },
+        "check": {
+          "question": "An empty tank fills in 7 hours with an inlet of 180 L/hour and outlet of 60 L/hour. Find capacity in litres.",
+          "answer": "840",
+          "feedback": "(180−60)×7=840 L."
+        }
+      },
+      {
+        "id": "QA01-40-4",
+        "title": "Variable flow by time segment",
+        "clue": "Variable flow by time segment",
+        "explanation": "When a pump changes rate at a known time, use volume balance over each constant-rate segment.",
+        "method": "Find volume filled in the first segment; solve remaining volume at the new rate.",
+        "shortcut": "Add phase durations only when total time is asked.",
+        "trap": "Avoid averaging rates unless time spent at each is known.",
+        "seconds": 40,
+        "example": "A pump fills a 600 L tank at 100 L/hour for 2 hours, then at 200 L/hour. Find total hours.",
+        "answer": "4",
+        "solution": "First volume=200; remaining=400; total=2+400/200=4 hours.",
+        "variant": {
+          "question": "A pump fills a 900 L tank at 150 L/hour for 2 hours, then at 300 L/hour. Find total hours.",
+          "answer": "4",
+          "solution": "First volume=300; remaining=600; total=2+600/300=4 hours."
+        },
+        "advanced": {
+          "question": "A pump fills a 1200 L tank at 200 L/hour for 3 hours, then at 150 L/hour. Find total hours.",
+          "answer": "7",
+          "solution": "First volume=600; remaining=600; total=3+600/150=7 hours."
+        },
+        "check": {
+          "question": "A pump fills a 840 L tank at 140 L/hour for 2 hours, then at 280 L/hour. Find total hours.",
+          "answer": "4",
+          "feedback": "First volume=280; remaining=560; total=2+560/280=4 hours."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "id": "QA02-14",
+    "title": "Unit-digit cycles and expressions",
+    "concepts": [
+      {
+        "id": "QA02-14-1",
+        "title": "Unit digit of positive powers",
+        "clue": "Unit digit of positive powers",
+        "explanation": "A positive power's unit digit depends only on its base's last digit. Digits 0,1,5,6 are fixed; 4,9 have period two; 2,3,7,8 have period four.",
+        "method": "Find the base's unit digit, then use exponent position (n−1) mod cycle length.",
+        "shortcut": "A remainder of zero in n mod cycle length selects the last element, not the first.",
+        "trap": "For exponent zero, a nonzero base gives 1; do not use the positive-exponent cycle.",
+        "seconds": 25,
+        "example": "Find the unit digit of 2^31.",
+        "answer": "8",
+        "solution": "Cycle: 2, 4, 8, 6; position 3 of 4; unit digit=8.",
+        "variant": {
+          "question": "Find the unit digit of 3^44.",
+          "answer": "1",
+          "solution": "Cycle: 3, 9, 7, 1; position 4 of 4; unit digit=1."
+        },
+        "advanced": {
+          "question": "Find the unit digit of 4^57.",
+          "answer": "4",
+          "solution": "Cycle: 4, 6; position 1 of 2; unit digit=4."
+        },
+        "check": {
+          "question": "Find the unit digit of 7^70.",
+          "answer": "9",
+          "feedback": "Cycle: 7, 9, 3, 1; position 2 of 4; unit digit=9."
+        }
+      },
+      {
+        "id": "QA02-14-2",
+        "title": "Unit digits of sums and differences of powers",
+        "clue": "Unit digits of sums and differences of powers",
+        "explanation": "Only the last digits of each term affect the last digit of an integer sum or difference. For a signed expression use the least nonnegative residue modulo 10.",
+        "method": "Evaluate each power's last digit separately, then add or subtract and normalize.",
+        "shortcut": "Combine repeated bases after reducing their last digits if this simplifies calculation.",
+        "trap": "Do not combine exponents across addition or subtraction.",
+        "seconds": 35,
+        "example": "Find the least nonnegative remainder modulo 10 of 2^21 + 7^32.",
+        "answer": "3",
+        "solution": "Power endings 2, 1. 2+1 ≡ 3 (mod 10).",
+        "variant": {
+          "question": "Find the least nonnegative remainder modulo 10 of 3^28 − 8^41.",
+          "answer": "3",
+          "solution": "Power endings 1, 8. 1−8 ≡ 3 (mod 10)."
+        },
+        "advanced": {
+          "question": "Find the least nonnegative remainder modulo 10 of 4^35 + 9^50.",
+          "answer": "5",
+          "solution": "Power endings 4, 1. 4+1 ≡ 5 (mod 10)."
+        },
+        "check": {
+          "question": "Find the least nonnegative remainder modulo 10 of 7^42 − 12^59.",
+          "answer": "1",
+          "feedback": "Power endings 9, 8. 9−8 ≡ 1 (mod 10)."
+        }
+      },
+      {
+        "id": "QA02-14-3",
+        "title": "Unit digits of products and mixed expressions",
+        "clue": "Unit digits of products and mixed expressions",
+        "explanation": "The unit digit of a product is the product of unit digits reduced modulo 10. Mixed expressions follow normal operation precedence.",
+        "method": "Reduce each factor; multiply first and then add any remaining term.",
+        "shortcut": "A factor ending in 0 forces a zero product; 5 times an even integer also ends in 0.",
+        "trap": "A zero-ending factor does not force an entire sum containing that product to end in zero.",
+        "seconds": 40,
+        "example": "Find the least nonnegative remainder modulo 10 of 2^23 × 9^19 + 13.",
+        "answer": "5",
+        "solution": "Power endings 8, 9. 8×9+13 ≡ 5 (mod 10).",
+        "variant": {
+          "question": "Find the least nonnegative remainder modulo 10 of 3^28 × 12^27 + 24.",
+          "answer": "2",
+          "solution": "Power endings 1, 8. 1×8+24 ≡ 2 (mod 10)."
+        },
+        "advanced": {
+          "question": "Find the least nonnegative remainder modulo 10 of 4^33 × 17^35 + 35.",
+          "answer": "7",
+          "solution": "Power endings 4, 3. 4×3+35 ≡ 7 (mod 10)."
+        },
+        "check": {
+          "question": "Find the least nonnegative remainder modulo 10 of 7^38 × 23^43 + 46.",
+          "answer": "9",
+          "feedback": "Power endings 9, 7. 9×7+46 ≡ 9 (mod 10)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-15",
+    "title": "Exponent structure and cycle counting",
+    "concepts": [
+      {
+        "id": "QA02-15-1",
+        "title": "Exponent towers and cycle reduction",
+        "clue": "Exponent towers and cycle reduction",
+        "explanation": "For a power a^(b^c), first identify the unit-digit cycle of a. Compute b^c modulo its period using modular exponentiation, then select the cycle position.",
+        "method": "Work from the top of the tower downward; compute the outer exponent modulo the cycle length.",
+        "shortcut": "Periods for unit digits are 1,2 or 4, so parity and residues modulo 4 often suffice.",
+        "trap": "a^(b^c) is not (a^b)^c. Do not use ordinary exponent multiplication.",
+        "seconds": 45,
+        "example": "Find the unit digit of 2^(2^3).",
+        "answer": "6",
+        "solution": "Outer cycle: 2, 4, 8, 6. Inner exponent ≡ 0 modulo 4; positive exponent selects position 4, digit 6.",
+        "variant": {
+          "question": "Find the unit digit of 3^(3^4).",
+          "answer": "3",
+          "solution": "Outer cycle: 3, 9, 7, 1. Inner exponent ≡ 1 modulo 4; positive exponent selects position 1, digit 3."
+        },
+        "advanced": {
+          "question": "Find the unit digit of 4^(4^5).",
+          "answer": "6",
+          "solution": "Outer cycle: 4, 6. Inner exponent ≡ 0 modulo 2; positive exponent selects position 2, digit 6."
+        },
+        "check": {
+          "question": "Find the unit digit of 7^(5^6).",
+          "answer": "7",
+          "feedback": "Outer cycle: 7, 9, 3, 1. Inner exponent ≡ 1 modulo 4; positive exponent selects position 1, digit 7."
+        }
+      },
+      {
+        "id": "QA02-15-2",
+        "title": "Unknown exponent from a last-digit condition",
+        "clue": "Unknown exponent from a last-digit condition",
+        "explanation": "For a positive exponent, the unit-digit pattern repeats. Count exponent positions matching a target digit using complete cycles and the remaining prefix.",
+        "method": "List the base cycle; count matching positions per full cycle, then inspect the leftover prefix.",
+        "shortcut": "If the target never occurs in the cycle, the count is zero.",
+        "trap": "Do not count exponent zero when the range begins at 1.",
+        "seconds": 45,
+        "example": "How many integers k from 1 through 25 have 2^k ending in 0?",
+        "answer": "0",
+        "solution": "Cycle 2, 4, 8, 6; 6 complete cycles with 0 matches each, plus 0 in the leftover 1 terms. Answer=0.",
+        "variant": {
+          "question": "How many integers k from 1 through 32 have 3^k ending in 9?",
+          "answer": "8",
+          "solution": "Cycle 3, 9, 7, 1; 8 complete cycles with 1 matches each, plus 0 in the leftover 0 terms. Answer=8."
+        },
+        "advanced": {
+          "question": "How many integers k from 1 through 39 have 4^k ending in 4?",
+          "answer": "20",
+          "solution": "Cycle 4, 6; 19 complete cycles with 1 matches each, plus 1 in the leftover 1 terms. Answer=20."
+        },
+        "check": {
+          "question": "How many integers k from 1 through 46 have 7^k ending in 1?",
+          "answer": "11",
+          "feedback": "Cycle 7, 9, 3, 1; 11 complete cycles with 1 matches each, plus 0 in the leftover 2 terms. Answer=11."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-16",
+    "title": "Last two digits",
+    "concepts": [
+      {
+        "id": "QA02-16-1",
+        "title": "Last two digits: coprime bases",
+        "clue": "Last two digits: coprime bases",
+        "explanation": "For gcd(a,100)=1, Euler's theorem gives a^40≡1 mod 100. A shorter verified cycle may be used. The last two digits are the residue modulo 100, written with a leading zero if needed.",
+        "method": "Reduce base modulo 100, reduce exponent modulo 40, then apply repeated squaring or a shorter cycle.",
+        "shortcut": "Odd bases not divisible by 5 are coprime to 100.",
+        "trap": "Do not apply Euler's exponent reduction to even bases or multiples of 5.",
+        "seconds": 45,
+        "example": "Find the last two digits of 3^87, expressed as a number from 0 to 99.",
+        "answer": "87",
+        "solution": "Base is coprime to 100; exponent 87 ≡ 7 (mod 40). Repeated squaring gives 87, i.e. ending 87.",
+        "variant": {
+          "question": "Find the last two digits of 7^104, expressed as a number from 0 to 99.",
+          "answer": "1",
+          "solution": "Base is coprime to 100; exponent 104 ≡ 24 (mod 40). Repeated squaring gives 1, i.e. ending 01."
+        },
+        "advanced": {
+          "question": "Find the last two digits of 9^121, expressed as a number from 0 to 99.",
+          "answer": "9",
+          "solution": "Base is coprime to 100; exponent 121 ≡ 1 (mod 40). Repeated squaring gives 9, i.e. ending 09."
+        },
+        "check": {
+          "question": "Find the last two digits of 11^138, expressed as a number from 0 to 99.",
+          "answer": "81",
+          "feedback": "Base is coprime to 100; exponent 138 ≡ 18 (mod 40). Repeated squaring gives 81, i.e. ending 81."
+        }
+      },
+      {
+        "id": "QA02-16-2",
+        "title": "Last two digits: noncoprime bases",
+        "clue": "Last two digits: noncoprime bases",
+        "explanation": "For bases sharing factors with 100, a pure cycle from exponent zero is not guaranteed. Use repeated squaring or determine the transient prefix and eventual period.",
+        "method": "Reduce modulo 100 directly; if using a cycle, track the first repeated residue and its starting exponent.",
+        "shortcut": "For a multiple of 10, all powers with exponent at least two end in 00.",
+        "trap": "Never substitute exponent n mod 40 for a noncoprime base without proving it is valid.",
+        "seconds": 50,
+        "example": "Find the last two digits of 2^42, expressed as a number from 0 to 99.",
+        "answer": "4",
+        "solution": "Positive-power residue sequence starts 2, 4, 8, 16, 32, 64, 28, 56, 12, 24, 48, 96. Prefix length 1, repeating period 20. Use the exponent offset to get 4, i.e. ending 04.",
+        "variant": {
+          "question": "Find the last two digits of 5^53, expressed as a number from 0 to 99.",
+          "answer": "25",
+          "solution": "Positive-power residue sequence starts 5, 25. Prefix length 1, repeating period 1. Use the exponent offset to get 25, i.e. ending 25."
+        },
+        "advanced": {
+          "question": "Find the last two digits of 6^64, expressed as a number from 0 to 99.",
+          "answer": "96",
+          "solution": "Positive-power residue sequence starts 6, 36, 16, 96, 76, 56. Prefix length 1, repeating period 5. Use the exponent offset to get 96, i.e. ending 96."
+        },
+        "check": {
+          "question": "Find the last two digits of 10^75, expressed as a number from 0 to 99.",
+          "answer": "0",
+          "feedback": "Positive-power residue sequence starts 10, 0. Prefix length 1, repeating period 1. Use the exponent offset to get 0, i.e. ending 00."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-17",
+    "title": "Advanced cyclicity applications",
+    "concepts": [
+      {
+        "id": "QA02-17-1",
+        "title": "Sum of consecutive powers by cycle blocks",
+        "clue": "Sum of consecutive powers by cycle blocks",
+        "explanation": "For positive powers modulo 10, the digit cycle repeats. Sum a complete block of residues, multiply by number of blocks, then add the prefix.",
+        "method": "Divide number of terms by period and sum the remainder terms explicitly.",
+        "shortcut": "Only the block sum modulo 10 matters.",
+        "trap": "Count terms carefully: a¹ through aⁿ has n terms, unlike a⁰ through aⁿ.",
+        "seconds": 45,
+        "example": "Find the unit digit of 2+2²+…+2^43.",
+        "answer": "4",
+        "solution": "Cycle 2, 4, 8, 6 has sum 20; 10 full cycles and 3 leftover terms with sum 14. Total residue=4.",
+        "variant": {
+          "question": "Find the unit digit of 3+3²+…+3^56.",
+          "answer": "0",
+          "solution": "Cycle 3, 9, 7, 1 has sum 20; 14 full cycles and 0 leftover terms with sum 0. Total residue=0."
+        },
+        "advanced": {
+          "question": "Find the unit digit of 4+4²+…+4^69.",
+          "answer": "4",
+          "solution": "Cycle 4, 6 has sum 10; 34 full cycles and 1 leftover terms with sum 4. Total residue=4."
+        },
+        "check": {
+          "question": "Find the unit digit of 7+7²+…+7^82.",
+          "answer": "6",
+          "feedback": "Cycle 7, 9, 3, 1 has sum 20; 20 full cycles and 2 leftover terms with sum 16. Total residue=6."
+        }
+      },
+      {
+        "id": "QA02-17-2",
+        "title": "Last digits after removing trailing zeros from a product",
+        "clue": "Last digits after removing trailing zeros from a product",
+        "explanation": "Trailing zeros arise from matched factors of 2 and 5. For a product of positive integers, remove all 2s and 5s from each factor, count them, and multiply the remaining factors by the unmatched power of 2 or 5.",
+        "method": "Strip factors 2 and 5, cancel pairs, then compute the last digit of the reduced product.",
+        "shortcut": "The number of zeros is min(v₂,v₅); unmatched factors determine the nonzero ending.",
+        "trap": "Do not strip every 2 and 5 without restoring unmatched factors.",
+        "seconds": 55,
+        "example": "Find the last nonzero digit of 12 × 25 × 15 × 8.",
+        "answer": "6",
+        "solution": "Counts of 2 and 5: 5, 3; cancel 3 pairs. Remaining coprime product has unit digit 9. Restore 2^2×5^0; answer=6.",
+        "variant": {
+          "question": "Find the last nonzero digit of 14 × 30 × 25 × 9.",
+          "answer": "5",
+          "solution": "Counts of 2 and 5: 2, 3; cancel 2 pairs. Remaining coprime product has unit digit 9. Restore 2^0×5^1; answer=5."
+        },
+        "advanced": {
+          "question": "Find the last nonzero digit of 16 × 35 × 35 × 10.",
+          "answer": "6",
+          "solution": "Counts of 2 and 5: 5, 3; cancel 3 pairs. Remaining coprime product has unit digit 9. Restore 2^2×5^0; answer=6."
+        },
+        "check": {
+          "question": "Find the last nonzero digit of 18 × 40 × 45 × 11.",
+          "answer": "4",
+          "feedback": "Counts of 2 and 5: 4, 2; cancel 2 pairs. Remaining coprime product has unit digit 1. Restore 2^2×5^0; answer=4."
+        }
+      },
+      {
+        "id": "QA02-17-3",
+        "title": "Cyclicity with factorial exponents",
+        "clue": "Cyclicity with factorial exponents",
+        "explanation": "For a^n! (positive n), the outer exponent is factorial. Compute n! modulo the base's unit-digit cycle length, without calculating the entire power.",
+        "method": "Find the cycle length L; multiply 1 through n modulo L and stop when the residue becomes zero.",
+        "shortcut": "For n≥4, n! is divisible by 4, hence by every unit-digit cycle length.",
+        "trap": "Distinguish a^(n!) from (a^n)!; n=1,2,3 need attention.",
+        "seconds": 50,
+        "example": "Find the unit digit of 2^(1!).",
+        "answer": "2",
+        "solution": "1! ≡ 1 (mod 4); cycle 2, 4, 8, 6 selects digit 2.",
+        "variant": {
+          "question": "Find the unit digit of 3^(2!).",
+          "answer": "9",
+          "solution": "2! ≡ 2 (mod 4); cycle 3, 9, 7, 1 selects digit 9."
+        },
+        "advanced": {
+          "question": "Find the unit digit of 4^(3!).",
+          "answer": "6",
+          "solution": "3! ≡ 0 (mod 2); cycle 4, 6 selects digit 6."
+        },
+        "check": {
+          "question": "Find the unit digit of 7^(4!).",
+          "answer": "1",
+          "feedback": "4! ≡ 0 (mod 4); cycle 7, 9, 3, 1 selects digit 1."
+        }
+      }
+    ]
+  }
+]

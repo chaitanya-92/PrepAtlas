@@ -1,0 +1,242 @@
+{
+  "QA02-5-1": {
+    "steps": [
+      "Factorise n and required multiples",
+      "Count admissible exponent choices",
+      "Subtract the intersection"
+    ],
+    "prevention": "Check that required multiples divide n and that the intersection uses LCM.",
+    "trace": [
+      "360=2^3 × 3^2 × 5. Multiples of 6: 12. Multiples of both: τ(360/12) if divisible, otherwise 0 = 8. Difference=4."
+    ],
+    "table": [
+      [
+        "Condition",
+        "Count"
+      ],
+      [
+        "Multiple of 6",
+        "12"
+      ],
+      [
+        "Multiple of 12",
+        "8"
+      ],
+      [
+        "Difference",
+        "4"
+      ]
+    ]
+  },
+  "QA02-5-2": {
+    "steps": [
+      "Factorise n",
+      "List allowed exponent multiples of k",
+      "Multiply independent choices"
+    ],
+    "prevention": "Include exponent zero for every prime.",
+    "trace": [
+      "3600=2^4 × 3^2 × 5^2. Allowed exponent counts: 2: 3, 3: 2, 5: 2. Product=12."
+    ],
+    "table": [
+      [
+        "Prime",
+        "Exponent",
+        "Allowed exponents"
+      ],
+      [
+        "2",
+        "4",
+        "0, 2, 4"
+      ],
+      [
+        "3",
+        "2",
+        "0, 2"
+      ],
+      [
+        "5",
+        "2",
+        "0, 2"
+      ]
+    ]
+  },
+  "QA02-6-1": {
+    "steps": [
+      "Factorise into primes",
+      "Mark odd exponents",
+      "Multiply the marked primes"
+    ],
+    "prevention": "Verify the resulting number is a square.",
+    "trace": [
+      "72=2^3 × 3^2. Add exponents 2: 1, 3: 0. Correction=2; result=144."
+    ],
+    "table": [
+      [
+        "Prime",
+        "Original exponent",
+        "Correction",
+        "Final exponent"
+      ],
+      [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      [
+        "3",
+        "2",
+        "0",
+        "2"
+      ]
+    ]
+  },
+  "QA02-6-2": {
+    "steps": [
+      "Reduce each exponent modulo 3",
+      "Choose addition or subtraction",
+      "Multiply correction powers"
+    ],
+    "prevention": "Check the corrected exponent is a nonnegative multiple of 3.",
+    "trace": [
+      "72=2^3 × 3^2. Add exponents 2: 0, 3: 1. Correction=3; result=216."
+    ],
+    "table": [
+      [
+        "Prime",
+        "Original exponent",
+        "Correction",
+        "Final exponent"
+      ],
+      [
+        "2",
+        "3",
+        "0",
+        "3"
+      ],
+      [
+        "3",
+        "2",
+        "1",
+        "3"
+      ]
+    ]
+  },
+  "QA02-7-1": {
+    "steps": [
+      "Identify pair condition and ordering",
+      "Count divisors or assign prime powers",
+      "Check square midpoint and (1,n)"
+    ],
+    "prevention": "If coprimality is required, no prime may occur in both factors.",
+    "trace": [
+      "360=2^3 × 3^2 × 5. 3 distinct prime powers: 2^(3−1)=4."
+    ],
+    "table": [
+      [
+        "Prime power",
+        "Assignment"
+      ],
+      [
+        "8",
+        "All to a or all to b"
+      ],
+      [
+        "9",
+        "All to a or all to b"
+      ],
+      [
+        "5",
+        "All to a or all to b"
+      ],
+      [
+        "Unordered pairs",
+        "4"
+      ]
+    ]
+  },
+  "QA02-7-2": {
+    "steps": [
+      "Partition divisor count into exponent-plus-one factors",
+      "Assign largest exponents to smallest primes",
+      "Compare candidate products"
+    ],
+    "prevention": "Verify divisor count and compare every multiplicative partition.",
+    "trace": [
+      "Compare exponent-plus-one patterns: 2×2 → 6; 4 → 8. Smallest=6, with 4 divisors."
+    ],
+    "table": [
+      [
+        "Exponent-plus-one pattern",
+        "Candidate"
+      ],
+      [
+        "2 × 2",
+        "6"
+      ],
+      [
+        "4",
+        "8"
+      ]
+    ]
+  },
+  "QA02-8-1": {
+    "steps": [
+      "Normalize by the HCF",
+      "Distribute prime powers without overlap",
+      "Count or recover integer pairs"
+    ],
+    "prevention": "Check both HCF and LCM; do not double-count reversed pairs.",
+    "trace": [
+      "Write a=6x,b=6y. Then xy=30=2 × 3 × 5 and gcd(x,y)=1. Assign each prime power wholly to one side; divide ordered assignments by 2: 4."
+    ],
+    "table": [
+      [
+        "Normalized product",
+        "30"
+      ],
+      [
+        "Prime powers",
+        "2, 3, 5"
+      ],
+      [
+        "Ordered assignments",
+        "8"
+      ],
+      [
+        "Unordered pairs",
+        "4"
+      ]
+    ]
+  },
+  "QA02-8-2": {
+    "steps": [
+      "Find HCF of the given numbers",
+      "Restrict its divisor exponents",
+      "Count eligible common divisors"
+    ],
+    "prevention": "Verify every counted divisor divides all original numbers.",
+    "trace": [
+      "HCF=72=2^3 × 3^2. Eligible divisors: 1, 3, 9. Count=3."
+    ],
+    "table": [
+      [
+        "Given integers",
+        "144, 216, 360"
+      ],
+      [
+        "HCF",
+        "72"
+      ],
+      [
+        "Restriction",
+        "odd"
+      ],
+      [
+        "Count",
+        "3"
+      ]
+    ]
+  }
+}

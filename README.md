@@ -38,3 +38,30 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 
 ## Expanded LR practice
 790 new five-option training questions across all 30 LR chapters, plus the original 30 Number Series MCQs. 46 four-question shared-stimulus sets (184 questions included in the 790), covering linear/circular seating, floor and attribute puzzles, Venn surveys, message coding and league tables. Chapter/type/level filters, complete-set selection, scratchpad, timer, review, revision and diagrams. Generated variants are not official PYQs; difficulty labels are internal training labels. Six verbal-logic chapters start with five new authored MCQs each, and many concepts still need dedicated fresh drills. Automated verification is not independent human review.
+
+## Quant · Mission AIR 1
+Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number Systems Part 01 adds 12 concepts, 36 worked examples, 12 recall items and 48 timed questions. Quant now has 216 concepts, 648 worked examples, 216 recall checks and 456 timed MCQs. The AIR 1 policy specifies 40/40 in a 34-minute training sectional, 95% unseen accuracy before speed progression, and ten fresh items per concept as an expansion goal. Includes concept-specific Number Systems approach maps, all 13 Arithmetic part maps, 22 visual traces and seven SVG illustrations. Initial coverage is not rank readiness; advanced expansion, independent educator review, source-verified PYQs and native verification remain pending.
+
+### Number Systems Part 02 — Advanced Factors and Prime Factorisation
+8 new concepts, 24 worked examples, 8 recall checks, 80 distinct timed five-option MCQs (10 per concept), eight concept-specific flow maps and worked calculation tables. All 112 answers checked by enumeration independently of the formula-based solution, with regression checks. Number Systems total: 20 concepts and 128 timed questions. Quant total: 224 concepts, 672 worked examples, 224 recall checks and 536 timed MCQs. Original training items; difficulty calibration, official PYQs and independent educator review remain pending.
+
+### Number Systems Part 03 — Remainder Theorems and Modular Arithmetic
+10 concepts, 30 worked examples, 10 recall assessments, 100 timed five-option MCQs, ten approach maps and calculation tables, plus two responsive residue diagrams. All 140 exercise answers independently recomputed by direct arithmetic or exhaustive search; regression checks included. Number Systems total: 30 concepts and 228 timed MCQs. Quant total: 234 concepts, 702 worked examples, 234 recalls and 636 timed MCQs. Original practice; difficulty calibration and independent educational review pending.
+
+### Number Systems Part 04 — Unit Digit and Cyclicity
+10 concepts, 30 worked examples, 10 recall assessments, 100 timed five-option MCQs, ten approach maps and calculation tables, and one responsive power-cycle diagram. All 140 exercise answers checked using direct BigInt arithmetic or exhaustive counts. Number Systems total: 40 concepts and 328 timed MCQs. Quant total: 244 concepts, 732 worked examples, 244 recalls and 736 timed MCQs. Original practice, provisional difficulty; independent educational review pending.
+
+### Number Systems Part 05 — Factorials and Trailing Zeros
+11 concepts, 33 worked examples, 11 recall assessments, 110 timed five-option MCQs, eleven approach maps and calculation tables, and a responsive trailing-zero plateau diagram. All 154 exercise answers checked against exact BigInt factorial arithmetic. Number Systems total: 51 concepts and 438 timed MCQs. Quant total: 255 concepts, 765 worked examples, 255 recalls and 846 timed MCQs. Original practice, provisional difficulty; independent educational review pending.
+
+### Number Systems Part 06 — Indices, Surds and Roots
+11 concepts, 33 worked examples, 11 recall checks, 110 timed MCQs, eleven approach maps and calculation tables, and a responsive rationalisation diagram. 154 exercises checked using exact power identities, rational identities, root substitution and numerical surd checks. Number Systems total: 62 concepts and 548 timed MCQs. Quant total: 266 concepts, 798 worked examples, 266 recalls and 956 timed MCQs. Original practice, provisional difficulty; independent educational review pending.
+
+### Number Systems Part 07 — Fractions and Decimal Numbers
+10 concepts, 30 worked examples, 10 recalls, 100 timed MCQs, ten approach maps and tables, and a recurring-decimal conversion diagram. 140 exercise answers checked; exact-rational and long-division regression included. Number Systems total: 72 concepts and 648 timed MCQs. Quant total: 276 concepts, 828 worked examples, 276 recalls and 1056 timed MCQs. Number Systems expansion target raised to 1000 to reflect the larger planned curriculum, not official weight. Adaptive planner and unseen-question filtering preserved. Original practice and provisional difficulty; independent educator review pending.
+
+### Number Systems Part 08 — Base Systems and Digit Problems
+10 concepts, 30 worked examples, 10 recalls, 100 timed MCQs, ten approach maps and tables and a binary place-value diagram. 140 exercise answers checked, with independent conversion and enumeration regression tests. Number Systems total: 82 concepts, 748 timed MCQs. Quant total: 286 concepts, 858 worked examples, 286 recalls, 1156 timed MCQs. Preserves new vocabulary, LR depth and native workflow. Original practice, provisional difficulty; educational review pending.
+
+### Number Systems Part 09 — Advanced Mixed Number Systems Problems
+14 mixed-concept lessons, 42 worked examples, 14 recalls, 140 timed MCQs, 14 specific approach maps and tables, and a factor-pair comparison SVG. 196 exercises checked by direct calculation and independent-search regression tests. Initial Number Systems curriculum complete (9/9 parts): 96 concepts, 888 timed MCQs of a 1000-question expansion target. Quant totals: 300 concepts, 900 worked examples, 300 recalls and 1296 timed MCQs. Coverage is not evidence of AIR 1 readiness; difficulty calibration, independent educator review, authentic PYQs, and more varied mixed problems remain pending.

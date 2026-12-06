@@ -1,0 +1,210 @@
+[
+  {
+    "id": "QA01-3",
+    "title": "Percentage foundations",
+    "concepts": [
+      {
+        "id": "QA01-3-1",
+        "title": "Percentage of a quantity",
+        "clue": "Percentage of a quantity",
+        "explanation": "p% means p/100 of a reference quantity.",
+        "method": "Identify the base and multiply by the fraction.",
+        "shortcut": "12.5%=1/8; 25%=1/4; 37.5%=3/8; 75%=3/4.",
+        "trap": "Do not confuse rate and quantity.",
+        "seconds": 20,
+        "example": "Find 12.5% of 480.",
+        "answer": "60",
+        "solution": "480×12.5/100=60.",
+        "variant": {
+          "question": "Find 37.5% of 720.",
+          "answer": "270",
+          "solution": "720×37.5/100=270."
+        },
+        "advanced": {
+          "question": "Find 15% of 1560.",
+          "answer": "234",
+          "solution": "1560×15/100=234."
+        },
+        "check": {
+          "question": "Find 62.5% of 640.",
+          "answer": "400",
+          "feedback": "640×62.5/100=400."
+        }
+      },
+      {
+        "id": "QA01-3-2",
+        "title": "Part as percentage of base",
+        "clue": "Part as percentage of base",
+        "explanation": "Percentage=part/base×100.",
+        "method": "Identify and simplify the ratio first.",
+        "shortcut": "Cancel common factors before multiplying by 100.",
+        "trap": "The reference quantity belongs in the denominator.",
+        "seconds": 25,
+        "example": "What percentage of 180 is 45? Give the numeric percentage.",
+        "answer": "25",
+        "solution": "45/180×100=25%.",
+        "variant": {
+          "question": "What percentage of 240 is 84? Give the numeric percentage.",
+          "answer": "35",
+          "solution": "84/240×100=35%."
+        },
+        "advanced": {
+          "question": "What percentage of 600 is 225? Give the numeric percentage.",
+          "answer": "37.5",
+          "solution": "225/600×100=37.5%."
+        },
+        "check": {
+          "question": "What percentage of 140 is 63? Give the numeric percentage.",
+          "answer": "45",
+          "feedback": "63/140×100=45%."
+        }
+      },
+      {
+        "id": "QA01-3-3",
+        "title": "Percentage increase and decrease",
+        "clue": "Percentage increase and decrease",
+        "explanation": "New value=original×(1±p/100).",
+        "method": "Convert signed rate into a multiplier.",
+        "shortcut": "A decrease of 20% means ×0.8.",
+        "trap": "Do not subtract a rate as an absolute amount.",
+        "seconds": 25,
+        "example": "A value of 450 changes by 20% (negative means decrease). Find the new value.",
+        "answer": "540",
+        "solution": "450×120/100=540.",
+        "variant": {
+          "question": "A value of 840 changes by -15% (negative means decrease). Find the new value.",
+          "answer": "714",
+          "solution": "840×85/100=714."
+        },
+        "advanced": {
+          "question": "A value of 1280 changes by -12.5% (negative means decrease). Find the new value.",
+          "answer": "1120",
+          "solution": "1280×87.5/100=1120."
+        },
+        "check": {
+          "question": "A value of 750 changes by 12% (negative means decrease). Find the new value.",
+          "answer": "840",
+          "feedback": "750×112/100=840."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-4",
+    "title": "Percentage applications",
+    "concepts": [
+      {
+        "id": "QA01-4-1",
+        "title": "Reverse percentages",
+        "clue": "Reverse percentages",
+        "explanation": "Original=final/(1±p/100), provided the multiplier is nonzero.",
+        "method": "Divide by the forward multiplier.",
+        "shortcut": "After a 20% reduction, divide by 0.8.",
+        "trap": "A 20% rise is not reversed by a 20% fall.",
+        "seconds": 30,
+        "example": "After a 20% increase, a value is 600. Find the original.",
+        "answer": "500",
+        "solution": "600÷(120/100)=500.",
+        "variant": {
+          "question": "After a 25% decrease, a value is 600. Find the original.",
+          "answer": "800",
+          "solution": "600÷(75/100)=800."
+        },
+        "advanced": {
+          "question": "After a 12.5% increase, a value is 1620. Find the original.",
+          "answer": "1440",
+          "solution": "1620÷(112.5/100)=1440."
+        },
+        "check": {
+          "question": "After a 15% decrease, a value is 1020. Find the original.",
+          "answer": "1200",
+          "feedback": "1020÷(85/100)=1200."
+        }
+      },
+      {
+        "id": "QA01-4-2",
+        "title": "Successive percentage changes",
+        "clue": "Successive percentage changes",
+        "explanation": "For signed rates a,b, net signed change=a+b+ab/100.",
+        "method": "Multiply the two factors or apply the formula.",
+        "shortcut": "Equal rise and fall p gives −p²/100%.",
+        "trap": "Do not simply add successive rates.",
+        "seconds": 35,
+        "example": "A price changes by 20% then -20% (negative means decrease). Find signed net percentage change.",
+        "answer": "-4",
+        "solution": "20+(-20)+(20×-20)/100=-4%.",
+        "variant": {
+          "question": "A price changes by 10% then 20% (negative means decrease). Find signed net percentage change.",
+          "answer": "32",
+          "solution": "10+(20)+(10×20)/100=32%."
+        },
+        "advanced": {
+          "question": "A price changes by -25% then 40% (negative means decrease). Find signed net percentage change.",
+          "answer": "5",
+          "solution": "-25+(40)+(-25×40)/100=5%."
+        },
+        "check": {
+          "question": "A price changes by 25% then -20% (negative means decrease). Find signed net percentage change.",
+          "answer": "0",
+          "feedback": "25+(-20)+(25×-20)/100=0%."
+        }
+      },
+      {
+        "id": "QA01-4-3",
+        "title": "Percentage points and relative change",
+        "clue": "Percentage points and relative change",
+        "explanation": "Percentage points are the difference of rates. Relative change divides that difference by the original rate.",
+        "method": "Read whether the question asks for points or relative change.",
+        "shortcut": "20% to 25% is +5 points but +25% relative.",
+        "trap": "Do not confuse the two measures.",
+        "seconds": 30,
+        "example": "A rate rises from 20% to 25%. Find its relative percentage increase, not percentage points.",
+        "answer": "25",
+        "solution": "5/20×100=25%.",
+        "variant": {
+          "question": "A rate rises from 40% to 50%. Find its relative percentage increase, not percentage points.",
+          "answer": "25",
+          "solution": "10/40×100=25%."
+        },
+        "advanced": {
+          "question": "A rate rises from 12% to 18%. Find its relative percentage increase, not percentage points.",
+          "answer": "50",
+          "solution": "6/12×100=50%."
+        },
+        "check": {
+          "question": "A rate rises from 30% to 42%. Find its relative percentage increase, not percentage points.",
+          "answer": "40",
+          "feedback": "12/30×100=40%."
+        }
+      },
+      {
+        "id": "QA01-4-4",
+        "title": "Constant expenditure",
+        "clue": "Constant expenditure",
+        "explanation": "Expenditure=price×quantity. For fixed expenditure the quantity multiplier is reciprocal to the price multiplier.",
+        "method": "Set old expenditure equal to new expenditure and solve for new quantity.",
+        "shortcut": "After p% price rise multiply old quantity by 100/(100+p).",
+        "trap": "Do not reduce quantity by the same percentage as the price rise.",
+        "seconds": 35,
+        "example": "Price rises by 20%. Old quantity was 60. Find new quantity for unchanged expenditure.",
+        "answer": "50",
+        "solution": "60×100/(120)=50.",
+        "variant": {
+          "question": "Price rises by 25%. Old quantity was 100. Find new quantity for unchanged expenditure.",
+          "answer": "80",
+          "solution": "100×100/(125)=80."
+        },
+        "advanced": {
+          "question": "Price rises by 40%. Old quantity was 140. Find new quantity for unchanged expenditure.",
+          "answer": "100",
+          "solution": "140×100/(140)=100."
+        },
+        "check": {
+          "question": "Price rises by 50%. Old quantity was 150. Find new quantity for unchanged expenditure.",
+          "answer": "100",
+          "feedback": "150×100/(150)=100."
+        }
+      }
+    ]
+  }
+]
