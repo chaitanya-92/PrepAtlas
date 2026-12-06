@@ -1,0 +1,12 @@
+export type BlockId='speed'|'formula'|'verbal'|'reasoning'|'recall';
+export type RecallCard={id:string;title:string;answer:string;detail:string;block:BlockId;context?:string;questionId?:string};
+export type ReviewProgress={stage:number;due:string|null;last:string;correct:boolean};
+export const blocks:{id:BlockId;title:string;minutes:number}[];
+export const intervals:number[];
+export function shiftDay(date:string,days:number):string;
+export function nextReview(old:ReviewProgress|undefined,correct:boolean,date:string):ReviewProgress;
+export function seedDay(date:string):number;
+export function rotate<T>(items:T[],count:number,date:string,salt?:number):T[];
+export function pickCards<T extends {id:string}>(pool:T[],count:number,date:string,progress:Record<string,ReviewProgress>,salt?:number):T[];
+export function elapsedTotal(seconds:Partial<Record<BlockId,number>>):number;
+export function speedCards():RecallCard[];
