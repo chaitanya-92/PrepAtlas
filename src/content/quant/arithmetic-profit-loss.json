@@ -1,0 +1,536 @@
+[
+  {
+    "id": "QA01-13",
+    "title": "Cost and selling price",
+    "concepts": [
+      {
+        "id": "QA01-13-1",
+        "title": "Profit and loss amounts",
+        "clue": "Profit and loss amounts",
+        "explanation": "Profit=SP−CP when SP>CP; loss=CP−SP when SP<CP. CP includes relevant acquisition expenses.",
+        "method": "Identify cost price and selling price; subtract in the appropriate order.",
+        "shortcut": "Use signed profit SP−CP to represent either outcome.",
+        "trap": "Do not calculate a profit rate on SP unless asked for margin.",
+        "seconds": 20,
+        "example": "Cost price ₹480, selling price ₹600. Find signed profit in rupees (negative for loss).",
+        "answer": "120",
+        "solution": "600−480=120.",
+        "variant": {
+          "question": "Cost price ₹750, selling price ₹690. Find signed profit in rupees (negative for loss).",
+          "answer": "-60",
+          "solution": "690−750=-60."
+        },
+        "advanced": {
+          "question": "Cost price ₹1250, selling price ₹1480. Find signed profit in rupees (negative for loss).",
+          "answer": "230",
+          "solution": "1480−1250=230."
+        },
+        "check": {
+          "question": "Cost price ₹920, selling price ₹850. Find signed profit in rupees (negative for loss).",
+          "answer": "-70",
+          "feedback": "850−920=-70."
+        }
+      },
+      {
+        "id": "QA01-13-2",
+        "title": "Profit percentage",
+        "clue": "Profit percentage",
+        "explanation": "Profit%=100(SP−CP)/CP for positive CP.",
+        "method": "Find the difference, divide by CP and multiply by 100.",
+        "shortcut": "If CP:SP=a:b, profit%=100(b−a)/a.",
+        "trap": "The denominator is CP, not SP.",
+        "seconds": 25,
+        "example": "An article costing ₹400 sells for ₹460. Find profit percentage.",
+        "answer": "15",
+        "solution": "(460−400)/400×100=15%.",
+        "variant": {
+          "question": "An article costing ₹800 sells for ₹900. Find profit percentage.",
+          "answer": "12.5",
+          "solution": "(900−800)/800×100=12.5%."
+        },
+        "advanced": {
+          "question": "An article costing ₹1250 sells for ₹1550. Find profit percentage.",
+          "answer": "24",
+          "solution": "(1550−1250)/1250×100=24%."
+        },
+        "check": {
+          "question": "An article costing ₹640 sells for ₹880. Find profit percentage.",
+          "answer": "37.5",
+          "feedback": "(880−640)/640×100=37.5%."
+        }
+      },
+      {
+        "id": "QA01-13-3",
+        "title": "Loss percentage",
+        "clue": "Loss percentage",
+        "explanation": "Loss%=100(CP−SP)/CP for positive CP.",
+        "method": "Subtract SP from CP, divide by CP, multiply by 100.",
+        "shortcut": "SP=CP×(1−loss%/100).",
+        "trap": "Loss percentage is positive when described as a loss.",
+        "seconds": 25,
+        "example": "An article costing ₹600 sells for ₹510. Find loss percentage.",
+        "answer": "15",
+        "solution": "(600−510)/600×100=15%.",
+        "variant": {
+          "question": "An article costing ₹800 sells for ₹700. Find loss percentage.",
+          "answer": "12.5",
+          "solution": "(800−700)/800×100=12.5%."
+        },
+        "advanced": {
+          "question": "An article costing ₹1200 sells for ₹936. Find loss percentage.",
+          "answer": "22",
+          "solution": "(1200−936)/1200×100=22%."
+        },
+        "check": {
+          "question": "An article costing ₹960 sells for ₹780. Find loss percentage.",
+          "answer": "18.75",
+          "feedback": "(960−780)/960×100=18.75%."
+        }
+      },
+      {
+        "id": "QA01-13-4",
+        "title": "Selling price from profit or loss rate",
+        "clue": "Selling price from profit or loss rate",
+        "explanation": "SP=CP×(1+r/100), where r is signed profit rate (negative for loss).",
+        "method": "Convert the signed rate to a multiplier and multiply CP.",
+        "shortcut": "Use familiar fraction equivalents for quick mental calculation.",
+        "trap": "A loss of 20% means multiplying by 0.8, not dividing by 1.2.",
+        "seconds": 20,
+        "example": "CP ₹500; 20% profit. Find SP.",
+        "answer": "600",
+        "solution": "500×120/100=₹600.",
+        "variant": {
+          "question": "CP ₹720; 25% loss. Find SP.",
+          "answer": "540",
+          "solution": "720×75/100=₹540."
+        },
+        "advanced": {
+          "question": "CP ₹1280; 12.5% profit. Find SP.",
+          "answer": "1440",
+          "solution": "1280×112.5/100=₹1440."
+        },
+        "check": {
+          "question": "CP ₹840; 15% loss. Find SP.",
+          "answer": "714",
+          "feedback": "840×85/100=₹714."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-14",
+    "title": "Markup and reverse calculations",
+    "concepts": [
+      {
+        "id": "QA01-14-1",
+        "title": "Recovering cost price",
+        "clue": "Recovering cost price",
+        "explanation": "CP=SP/(1+r/100) when signed rate r is greater than −100%.",
+        "method": "Divide SP by the forward multiplier.",
+        "shortcut": "If SP is 125% of CP, multiply SP by 4/5.",
+        "trap": "Do not apply the reverse percentage to SP as a subtraction.",
+        "seconds": 30,
+        "example": "SP is ₹1000 at 25% profit. Find CP.",
+        "answer": "800",
+        "solution": "1000÷(125/100)=₹800.",
+        "variant": {
+          "question": "SP is ₹1020 at 15% loss. Find CP.",
+          "answer": "1200",
+          "solution": "1020÷(85/100)=₹1200."
+        },
+        "advanced": {
+          "question": "SP is ₹1620 at 12.5% profit. Find CP.",
+          "answer": "1440",
+          "solution": "1620÷(112.5/100)=₹1440."
+        },
+        "check": {
+          "question": "SP is ₹600 at 20% loss. Find CP.",
+          "answer": "750",
+          "feedback": "600÷(80/100)=₹750."
+        }
+      },
+      {
+        "id": "QA01-14-2",
+        "title": "Markup on cost",
+        "clue": "Markup on cost",
+        "explanation": "Marked price MP=CP×(1+markup%/100). Markup is not realised profit until SP is known.",
+        "method": "Apply markup to CP, not to final discounted SP.",
+        "shortcut": "For 25% markup, MP=5CP/4.",
+        "trap": "A high marked price does not guarantee a profit.",
+        "seconds": 25,
+        "example": "CP ₹600; markup 25%. Find MP.",
+        "answer": "750",
+        "solution": "600×125/100=₹750.",
+        "variant": {
+          "question": "CP ₹800; markup 40%. Find MP.",
+          "answer": "1120",
+          "solution": "800×140/100=₹1120."
+        },
+        "advanced": {
+          "question": "CP ₹1250; markup 32%. Find MP.",
+          "answer": "1650",
+          "solution": "1250×132/100=₹1650."
+        },
+        "check": {
+          "question": "CP ₹960; markup 12.5%. Find MP.",
+          "answer": "1080",
+          "feedback": "960×112.5/100=₹1080."
+        }
+      },
+      {
+        "id": "QA01-14-3",
+        "title": "Discount and marked price",
+        "clue": "Discount and marked price",
+        "explanation": "Discount%=100(MP−SP)/MP; SP=MP×(1−d/100).",
+        "method": "Use marked price as the discount base.",
+        "shortcut": "A 25% discount leaves three quarters of MP.",
+        "trap": "Do not use cost price as the discount base.",
+        "seconds": 25,
+        "example": "Marked price ₹1000, discount 20%. Find SP.",
+        "answer": "800",
+        "solution": "1000×80/100=₹800.",
+        "variant": {
+          "question": "Marked price ₹840, discount 25%. Find SP.",
+          "answer": "630",
+          "solution": "840×75/100=₹630."
+        },
+        "advanced": {
+          "question": "Marked price ₹1600, discount 37.5%. Find SP.",
+          "answer": "1000",
+          "solution": "1600×62.5/100=₹1000."
+        },
+        "check": {
+          "question": "Marked price ₹1250, discount 12%. Find SP.",
+          "answer": "1100",
+          "feedback": "1250×88/100=₹1100."
+        }
+      },
+      {
+        "id": "QA01-14-4",
+        "title": "Reverse discount",
+        "clue": "Reverse discount",
+        "explanation": "MP=SP/(1−d/100), for discount below 100%.",
+        "method": "Recover the original marked price by dividing by the remaining fraction.",
+        "shortcut": "For 20% discount, MP=SP×5/4.",
+        "trap": "Adding 20% to the discounted price does not undo a 20% discount.",
+        "seconds": 30,
+        "example": "After 25% discount, a customer pays ₹900. Find MP.",
+        "answer": "1200",
+        "solution": "900÷(75/100)=₹1200.",
+        "variant": {
+          "question": "After 20% discount, a customer pays ₹1200. Find MP.",
+          "answer": "1500",
+          "solution": "1200÷(80/100)=₹1500."
+        },
+        "advanced": {
+          "question": "After 12.5% discount, a customer pays ₹1400. Find MP.",
+          "answer": "1600",
+          "solution": "1400÷(87.5/100)=₹1600."
+        },
+        "check": {
+          "question": "After 25% discount, a customer pays ₹630. Find MP.",
+          "answer": "840",
+          "feedback": "630÷(75/100)=₹840."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-15",
+    "title": "Successive discounts and target profit",
+    "concepts": [
+      {
+        "id": "QA01-15-1",
+        "title": "Successive discounts",
+        "clue": "Successive discounts",
+        "explanation": "Equivalent discount D=d₁+d₂−d₁d₂/100. Each discount applies to the reduced price.",
+        "method": "Multiply the remaining price fractions or use the equivalent-discount formula.",
+        "shortcut": "Two 20% discounts give 36%, not 40%.",
+        "trap": "Never add discounts directly when they are successive.",
+        "seconds": 30,
+        "example": "Find the equivalent single percentage discount for successive 20% and 10% discounts.",
+        "answer": "28",
+        "solution": "20+10−20×10/100=28%.",
+        "variant": {
+          "question": "Find the equivalent single percentage discount for successive 25% and 20% discounts.",
+          "answer": "40",
+          "solution": "25+20−25×20/100=40%."
+        },
+        "advanced": {
+          "question": "Find the equivalent single percentage discount for successive 30% and 15% discounts.",
+          "answer": "40.5",
+          "solution": "30+15−30×15/100=40.5%."
+        },
+        "check": {
+          "question": "Find the equivalent single percentage discount for successive 10% and 10% discounts.",
+          "answer": "19",
+          "feedback": "10+10−10×10/100=19%."
+        }
+      },
+      {
+        "id": "QA01-15-2",
+        "title": "Markup followed by discount",
+        "clue": "Markup followed by discount",
+        "explanation": "SP/CP=(1+m/100)(1−d/100); signed profit%=100(SP/CP−1).",
+        "method": "Take CP as 100 units and apply both multipliers.",
+        "shortcut": "Signed net rate=m−d−md/100.",
+        "trap": "Markup and discount are on different bases.",
+        "seconds": 35,
+        "example": "An article is marked up 40% over CP and discounted 20% on MP. Find signed profit percentage.",
+        "answer": "12",
+        "solution": "40−20−40×20/100=12%.",
+        "variant": {
+          "question": "An article is marked up 25% over CP and discounted 20% on MP. Find signed profit percentage.",
+          "answer": "0",
+          "solution": "25−20−25×20/100=0%."
+        },
+        "advanced": {
+          "question": "An article is marked up 60% over CP and discounted 25% on MP. Find signed profit percentage.",
+          "answer": "20",
+          "solution": "60−25−60×25/100=20%."
+        },
+        "check": {
+          "question": "An article is marked up 20% over CP and discounted 25% on MP. Find signed profit percentage.",
+          "answer": "-10",
+          "feedback": "20−25−20×25/100=-10%."
+        }
+      },
+      {
+        "id": "QA01-15-3",
+        "title": "Required markup for target profit",
+        "clue": "Required markup for target profit",
+        "explanation": "For target profit p and planned discount d, MP/CP=(100+p)/(100−d).",
+        "method": "Use CP=100, target SP=100+p, then divide by remaining price fraction.",
+        "shortcut": "Required markup%=100(p+d)/(100−d).",
+        "trap": "Do not simply add target profit and planned discount.",
+        "seconds": 40,
+        "example": "A seller wants 20% profit after giving 20% discount. Find required markup percentage on CP.",
+        "answer": "50",
+        "solution": "100×(20+20)/(80)=50%.",
+        "variant": {
+          "question": "A seller wants 12.5% profit after giving 25% discount. Find required markup percentage on CP.",
+          "answer": "50",
+          "solution": "100×(12.5+25)/(75)=50%."
+        },
+        "advanced": {
+          "question": "A seller wants 5% profit after giving 30% discount. Find required markup percentage on CP.",
+          "answer": "50",
+          "solution": "100×(5+30)/(70)=50%."
+        },
+        "check": {
+          "question": "A seller wants 15% profit after giving 8% discount. Find required markup percentage on CP.",
+          "answer": "25",
+          "feedback": "100×(15+8)/(92)=25%."
+        }
+      },
+      {
+        "id": "QA01-15-4",
+        "title": "Maximum discount for target profit",
+        "clue": "Maximum discount for target profit",
+        "explanation": "At markup m, maximum discount retaining at least profit p is 100(m−p)/(100+m), assuming m≥p.",
+        "method": "Use CP=100; MP=100+m and minimum SP=100+p.",
+        "shortcut": "Discount percentage is the permitted price drop divided by MP.",
+        "trap": "Do not divide the price drop by CP.",
+        "seconds": 40,
+        "example": "Markup is 25%; minimum desired profit 10%. Find maximum discount percentage.",
+        "answer": "12",
+        "solution": "100×(25−10)/(125)=12%.",
+        "variant": {
+          "question": "Markup is 50%; minimum desired profit 20%. Find maximum discount percentage.",
+          "answer": "20",
+          "solution": "100×(50−20)/(150)=20%."
+        },
+        "advanced": {
+          "question": "Markup is 60%; minimum desired profit 12%. Find maximum discount percentage.",
+          "answer": "30",
+          "solution": "100×(60−12)/(160)=30%."
+        },
+        "check": {
+          "question": "Markup is 40%; minimum desired profit 5%. Find maximum discount percentage.",
+          "answer": "25",
+          "feedback": "100×(40−5)/(140)=25%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-16",
+    "title": "Combined transactions",
+    "concepts": [
+      {
+        "id": "QA01-16-1",
+        "title": "Equal cost prices",
+        "clue": "Equal cost prices",
+        "explanation": "When two items have equal CP, overall signed profit rate is the arithmetic mean of their signed rates.",
+        "method": "Average the two signed rates only if both CPs match.",
+        "shortcut": "Equal CP with +p% and −p% yields break-even.",
+        "trap": "This shortcut does not work for equal selling prices.",
+        "seconds": 30,
+        "example": "Two articles have equal CP. Their signed profit rates are 20% and -10% (negative means loss). Find overall signed profit percentage.",
+        "answer": "5",
+        "solution": "(20+(-10))/2=5%.",
+        "variant": {
+          "question": "Two articles have equal CP. Their signed profit rates are 30% and -30% (negative means loss). Find overall signed profit percentage.",
+          "answer": "0",
+          "solution": "(30+(-30))/2=0%."
+        },
+        "advanced": {
+          "question": "Two articles have equal CP. Their signed profit rates are 25% and -15% (negative means loss). Find overall signed profit percentage.",
+          "answer": "5",
+          "solution": "(25+(-15))/2=5%."
+        },
+        "check": {
+          "question": "Two articles have equal CP. Their signed profit rates are 12.5% and -37.5% (negative means loss). Find overall signed profit percentage.",
+          "answer": "-12.5",
+          "feedback": "(12.5+(-37.5))/2=-12.5%."
+        }
+      },
+      {
+        "id": "QA01-16-2",
+        "title": "Equal selling prices, equal opposite rates",
+        "clue": "Equal selling prices, equal opposite rates",
+        "explanation": "If two articles sell at equal SP with profit p% and loss p%, the overall loss is p²/100 percent, for 0<p<100.",
+        "method": "Recover each CP from the common SP and calculate combined loss.",
+        "shortcut": "Equal SP and equal opposite rates always yield a loss.",
+        "trap": "The p²/100 shortcut requires both equal SP and equal opposite rates.",
+        "seconds": 40,
+        "example": "Two articles sell for the same price; one at 20% profit, the other at 20% loss. Find overall loss percentage.",
+        "answer": "4",
+        "solution": "20²/100=4%.",
+        "variant": {
+          "question": "Two articles sell for the same price; one at 25% profit, the other at 25% loss. Find overall loss percentage.",
+          "answer": "6.25",
+          "solution": "25²/100=6.25%."
+        },
+        "advanced": {
+          "question": "Two articles sell for the same price; one at 30% profit, the other at 30% loss. Find overall loss percentage.",
+          "answer": "9",
+          "solution": "30²/100=9%."
+        },
+        "check": {
+          "question": "Two articles sell for the same price; one at 12.5% profit, the other at 12.5% loss. Find overall loss percentage.",
+          "answer": "1.5625",
+          "feedback": "12.5²/100=1.5625%."
+        }
+      },
+      {
+        "id": "QA01-16-3",
+        "title": "Overall profit with unequal costs",
+        "clue": "Overall profit with unequal costs",
+        "explanation": "Overall profit%=100(total SP−total CP)/total CP. Individual profit rates are weighted by cost.",
+        "method": "Compute both profits, add, and divide by total CP.",
+        "shortcut": "Use cost-weighted mean of signed profit rates.",
+        "trap": "Do not simply average rates for unequal costs.",
+        "seconds": 40,
+        "example": "Item A costs ₹400 at signed profit 20%; B costs ₹600 at signed profit -10% (negative means loss). Find overall signed profit percentage.",
+        "answer": "2",
+        "solution": "(400×20+600×(-10))/(400+600)=2%.",
+        "variant": {
+          "question": "Item A costs ₹800 at signed profit 25%; B costs ₹1200 at signed profit -5% (negative means loss). Find overall signed profit percentage.",
+          "answer": "7",
+          "solution": "(800×25+1200×(-5))/(800+1200)=7%."
+        },
+        "advanced": {
+          "question": "Item A costs ₹600 at signed profit 30%; B costs ₹900 at signed profit -20% (negative means loss). Find overall signed profit percentage.",
+          "answer": "0",
+          "solution": "(600×30+900×(-20))/(600+900)=0%."
+        },
+        "check": {
+          "question": "Item A costs ₹750 at signed profit 16%; B costs ₹1250 at signed profit 8% (negative means loss). Find overall signed profit percentage.",
+          "answer": "11",
+          "feedback": "(750×16+1250×(8))/(750+1250)=11%."
+        }
+      },
+      {
+        "id": "QA01-16-4",
+        "title": "Short weight and effective profit",
+        "clue": "Short weight and effective profit",
+        "explanation": "If a seller charges the cost of nominal weight W but delivers w<W, effective profit%=100(W−w)/w, assuming proportional cost and no other costs.",
+        "method": "Compare money received for nominal quantity with cost of actual quantity delivered.",
+        "shortcut": "For nominal 1000 g and actual 800 g, profit=25%.",
+        "trap": "The actual delivered weight is the denominator. This is a math model of deceptive trade, not a recommendation.",
+        "seconds": 35,
+        "example": "At nominal cost price per kg, a trader charges for 1000 g but supplies 800 g. Find effective profit percentage.",
+        "answer": "25",
+        "solution": "100×(1000−800)/800=25%.",
+        "variant": {
+          "question": "At nominal cost price per kg, a trader charges for 1000 g but supplies 625 g. Find effective profit percentage.",
+          "answer": "60",
+          "solution": "100×(1000−625)/625=60%."
+        },
+        "advanced": {
+          "question": "At nominal cost price per kg, a trader charges for 1000 g but supplies 500 g. Find effective profit percentage.",
+          "answer": "100",
+          "solution": "100×(1000−500)/500=100%."
+        },
+        "check": {
+          "question": "At nominal cost price per kg, a trader charges for 1000 g but supplies 400 g. Find effective profit percentage.",
+          "answer": "150",
+          "feedback": "100×(1000−400)/400=150%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-17",
+    "title": "Applied cost and margin",
+    "concepts": [
+      {
+        "id": "QA01-17-1",
+        "title": "Overheads included in cost",
+        "clue": "Overheads included in cost",
+        "explanation": "Effective CP includes acquisition price and stated transport, repair or other direct costs.",
+        "method": "Add all listed cost components, then calculate profit rate or SP.",
+        "shortcut": "Do not use purchase price alone when overheads are specified.",
+        "trap": "Do not count unrelated costs unless specified.",
+        "seconds": 30,
+        "example": "Purchase ₹900, transport and repairs ₹100. Find SP for 20% profit on total cost.",
+        "answer": "1200",
+        "solution": "Total CP=1000; SP=1000×120/100=₹1200.",
+        "variant": {
+          "question": "Purchase ₹1400, transport and repairs ₹200. Find SP for 25% profit on total cost.",
+          "answer": "2000",
+          "solution": "Total CP=1600; SP=1600×125/100=₹2000."
+        },
+        "advanced": {
+          "question": "Purchase ₹720, transport and repairs ₹80. Find SP for 12.5% profit on total cost.",
+          "answer": "900",
+          "solution": "Total CP=800; SP=800×112.5/100=₹900."
+        },
+        "check": {
+          "question": "Purchase ₹1800, transport and repairs ₹200. Find SP for 15% profit on total cost.",
+          "answer": "2300",
+          "feedback": "Total CP=2000; SP=2000×115/100=₹2300."
+        }
+      },
+      {
+        "id": "QA01-17-2",
+        "title": "Profit margin versus markup",
+        "clue": "Profit margin versus markup",
+        "explanation": "Profit margin=profit/SP; markup or profit rate on cost=profit/CP. If markup rate is p%, margin=100p/(100+p) percent.",
+        "method": "Identify which denominator the question requests.",
+        "shortcut": "A 25% profit on CP is a 20% margin on SP.",
+        "trap": "Do not use the two percentage definitions interchangeably.",
+        "seconds": 35,
+        "example": "Profit is 25% of CP. Find profit as a percentage of SP.",
+        "answer": "20",
+        "solution": "100×25/(125)=20%.",
+        "variant": {
+          "question": "Profit is 20% of CP. Find profit as a percentage of SP. Round to 2 decimal places.",
+          "answer": "16.67",
+          "solution": "100×20/(120)=16.666666666666668%. Rounded to 2 decimal places: 16.67."
+        },
+        "advanced": {
+          "question": "Profit is 60% of CP. Find profit as a percentage of SP.",
+          "answer": "37.5",
+          "solution": "100×60/(160)=37.5%."
+        },
+        "check": {
+          "question": "Profit is 100% of CP. Find profit as a percentage of SP.",
+          "answer": "50",
+          "feedback": "100×100/(200)=50%."
+        }
+      }
+    ]
+  }
+]
