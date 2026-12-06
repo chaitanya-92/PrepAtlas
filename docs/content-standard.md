@@ -44,3 +44,6 @@ The reproducible bank contains 790 added questions and 46 four-question shared-s
 
 ### Quant Arithmetic parts 1–6
 82 original concepts with 492 numeric reference-value checks (328 lesson/recall and 164 practice answers). Simple and Compound Interest adds 19 concepts, 57 worked examples, 19 recalls and 38 timed MCQs. Fixed-value regression tests included. Timing and difficulty are provisional, not official PYQs; independent editorial review pending.
+
+### Mixture and Alligation
+18 original concepts with 108 numeric reference-value checks (72 lesson/recall answers and 36 practice answers). Fixed-value regression tests included. Assumptions for additive volumes and homogeneous replacement are explicit. Cumulative arithmetic parts 1–7: 600 answer checks. Independent educational review remains pending.

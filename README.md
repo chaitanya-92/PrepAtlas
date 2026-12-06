@@ -41,3 +41,6 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 
 ## Quantitative Aptitude — Arithmetic parts 1–6
 82 original concepts, 246 worked examples, 82 recall checks and 164 timed five-option MCQs. Part 06 adds 19 simple/compound interest concepts, including compounding frequency, reverse calculations, SI–CI differences, growth, depreciation and instalments. Remaining arithmetic parts and other Quant chapters are outlines. Editorial and native verification pending.
+
+### Arithmetic Part 07 — Mixture and Alligation
+18 new original concepts, 54 worked examples, 18 recall checks and 36 timed five-option MCQs, covering weighted mixtures, reverse alligation, dilution, evaporation, replacement and profit applications. Cumulative: 100 concepts, 300 worked examples, 100 recalls, 200 timed MCQs. Remaining parts and editorial verification pending.
