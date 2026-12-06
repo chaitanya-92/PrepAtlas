@@ -1563,16 +1563,16 @@
     "type": "Counting numbers with digit constraints",
     "difficulty": "Medium",
     "expected": 50,
-    "prompt": "How many 3-digit decimal even positive integers can be formed using digits 0 through 10, without repetition?",
+    "prompt": "How many 3-digit decimal even positive integers can be formed using digits 0 through 8, without repetition?",
     "options": [
-      990,
-      900,
-      495,
-      496,
-      494
+      504,
+      253,
+      252,
+      251,
+      257
     ],
-    "answer": 495,
-    "solution": "Last digit 0: 10×P(9,1). Nonzero even last digit: 5×9×P(9,1). Total=495.",
+    "answer": 252,
+    "solution": "Last digit 0: 8×P(7,1). Nonzero even last digit: 4×7×P(7,1). Total=252.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1696,16 +1696,16 @@
     "type": "Counting numbers with digit constraints",
     "difficulty": "Hard",
     "expected": 60,
-    "prompt": "How many 4-digit decimal positive integers can be formed using digits 0 through 10, without repetition?",
+    "prompt": "How many 4-digit decimal positive integers can be formed using digits 0 through 9, without repetition?",
     "options": [
-      7920,
-      7201,
-      7199,
-      14400,
-      7200
+      5040,
+      4537,
+      4535,
+      9072,
+      4536
     ],
-    "answer": 7200,
-    "solution": "First digit: 10 choices. Remaining: P(10,3). Total=7200.",
+    "answer": 4536,
+    "solution": "First digit: 9 choices. Remaining: P(9,3). Total=4536.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
