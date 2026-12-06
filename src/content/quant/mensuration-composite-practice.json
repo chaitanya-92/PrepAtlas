@@ -1,0 +1,3994 @@
+[
+  {
+    "id": "QA05-12-1-P1",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 84 m by 56 m field has a 7 m wide path along its inside boundary. Find path area in m².",
+    "options": [
+      1764,
+      2156,
+      1960,
+      882,
+      4704
+    ],
+    "answer": 1764,
+    "solution": "Inner dimensions 70×42; area=4704−2940=1764.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "inside"
+        ],
+        [
+          "Field length",
+          "84"
+        ],
+        [
+          "Field breadth",
+          "56"
+        ],
+        [
+          "Path width",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P2",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 96 m by 64 m lawn is surrounded by an external 8 m path with square corners. Find the combined area in m².",
+    "options": [
+      2816,
+      8960,
+      6144,
+      7488,
+      7168
+    ],
+    "answer": 8960,
+    "solution": "Combined area=(96+16)(64+16)=8960.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "96"
+        ],
+        [
+          "Lawn breadth",
+          "64"
+        ],
+        [
+          "Path width",
+          "8"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P3",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 108 m by 72 m rectangular lawn has a uniform 9 m wide path outside it, with square corners. Find path area in m².",
+    "options": [
+      2916,
+      3240,
+      3564,
+      1782,
+      7776
+    ],
+    "answer": 3564,
+    "solution": "Outer dimensions 126×90; subtract 7776. Path=3564.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "108"
+        ],
+        [
+          "Lawn breadth",
+          "72"
+        ],
+        [
+          "Path width",
+          "9"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P4",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 120 m by 80 m field has a 10 m wide path along its inside boundary. Find path area in m².",
+    "options": [
+      4400,
+      4000,
+      1800,
+      3600,
+      9600
+    ],
+    "answer": 3600,
+    "solution": "Inner dimensions 100×60; area=9600−6000=3600.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "inside"
+        ],
+        [
+          "Field length",
+          "120"
+        ],
+        [
+          "Field breadth",
+          "80"
+        ],
+        [
+          "Path width",
+          "10"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P5",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 132 m by 88 m lawn is surrounded by an external 11 m path with square corners. Find the combined area in m².",
+    "options": [
+      5324,
+      11616,
+      14157,
+      13552,
+      16940
+    ],
+    "answer": 16940,
+    "solution": "Combined area=(132+22)(88+22)=16940.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "132"
+        ],
+        [
+          "Lawn breadth",
+          "88"
+        ],
+        [
+          "Path width",
+          "11"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P6",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 144 m by 96 m rectangular lawn has a uniform 12 m wide path outside it, with square corners. Find path area in m².",
+    "options": [
+      6336,
+      5184,
+      5760,
+      3168,
+      13824
+    ],
+    "answer": 6336,
+    "solution": "Outer dimensions 168×120; subtract 13824. Path=6336.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "144"
+        ],
+        [
+          "Lawn breadth",
+          "96"
+        ],
+        [
+          "Path width",
+          "12"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P7",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 156 m by 104 m field has a 13 m wide path along its inside boundary. Find path area in m².",
+    "options": [
+      7436,
+      6084,
+      6760,
+      3042,
+      16224
+    ],
+    "answer": 6084,
+    "solution": "Inner dimensions 130×78; area=16224−10140=6084.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "inside"
+        ],
+        [
+          "Field length",
+          "156"
+        ],
+        [
+          "Field breadth",
+          "104"
+        ],
+        [
+          "Path width",
+          "13"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P8",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 168 m by 112 m lawn is surrounded by an external 14 m path with square corners. Find the combined area in m².",
+    "options": [
+      8624,
+      18816,
+      27440,
+      22932,
+      21952
+    ],
+    "answer": 27440,
+    "solution": "Combined area=(168+28)(112+28)=27440.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "168"
+        ],
+        [
+          "Lawn breadth",
+          "112"
+        ],
+        [
+          "Path width",
+          "14"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P9",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 180 m by 120 m rectangular lawn has a uniform 15 m wide path outside it, with square corners. Find path area in m².",
+    "options": [
+      8100,
+      9000,
+      4950,
+      9900,
+      21600
+    ],
+    "answer": 9900,
+    "solution": "Outer dimensions 210×150; subtract 21600. Path=9900.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "180"
+        ],
+        [
+          "Lawn breadth",
+          "120"
+        ],
+        [
+          "Path width",
+          "15"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-1-P10",
+    "concept": "QA05-12-1",
+    "type": "Uniform rectangular paths",
+    "difficulty": "Medium",
+    "expected": "Do not add width only once to a dimension.",
+    "prompt": "A 192 m by 128 m field has a 16 m wide path along its inside boundary. Find path area in m².",
+    "options": [
+      11264,
+      10240,
+      4608,
+      24576,
+      9216
+    ],
+    "answer": 9216,
+    "solution": "Inner dimensions 160×96; area=24576−15360=9216.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "inside"
+        ],
+        [
+          "Field length",
+          "192"
+        ],
+        [
+          "Field breadth",
+          "128"
+        ],
+        [
+          "Path width",
+          "16"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P1",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "A 105 m by 70 m field contains crossing paths of widths 7 m along its full length and 14 m along its full breadth. Find the remaining field area.",
+    "options": [
+      5635,
+      5733,
+      7350,
+      1617,
+      7252
+    ],
+    "answer": 5733,
+    "solution": "Path area=1617; remaining=7350−1617=5733.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "105"
+        ],
+        [
+          "Field breadth",
+          "70"
+        ],
+        [
+          "Lengthwise path width",
+          "7"
+        ],
+        [
+          "Breadthwise path width",
+          "14"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P2",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "The full-length and full-breadth paths in a 120 m by 80 m field have widths 8 m and 16 m, respectively. Paving costs ₹40 per m². Find total paving cost.",
+    "options": [
+      89600,
+      5120,
+      84480,
+      2112,
+      384000
+    ],
+    "answer": 84480,
+    "solution": "Net path area=2112; cost=2112×40=84480.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "120"
+        ],
+        [
+          "Field breadth",
+          "80"
+        ],
+        [
+          "Lengthwise path width",
+          "8"
+        ],
+        [
+          "Breadthwise path width",
+          "16"
+        ],
+        [
+          "Rate",
+          "40"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P3",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "Two paths cross at right angles through a 135 m by 90 m field. The path spanning the length is 9 m wide and the one spanning the breadth is 18 m wide. Find their combined area.",
+    "options": [
+      2835,
+      162,
+      1215,
+      2673,
+      1620
+    ],
+    "answer": 2673,
+    "solution": "Union=1215+1620−162=2673.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "135"
+        ],
+        [
+          "Field breadth",
+          "90"
+        ],
+        [
+          "Lengthwise path width",
+          "9"
+        ],
+        [
+          "Breadthwise path width",
+          "18"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P4",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "A 150 m by 100 m field contains crossing paths of widths 10 m along its full length and 20 m along its full breadth. Find the remaining field area.",
+    "options": [
+      11500,
+      15000,
+      3300,
+      14800,
+      11700
+    ],
+    "answer": 11700,
+    "solution": "Path area=3300; remaining=15000−3300=11700.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "150"
+        ],
+        [
+          "Field breadth",
+          "100"
+        ],
+        [
+          "Lengthwise path width",
+          "10"
+        ],
+        [
+          "Breadthwise path width",
+          "20"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P5",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "The full-length and full-breadth paths in a 165 m by 110 m field have widths 11 m and 22 m, respectively. Paving costs ₹55 per m². Find total paving cost.",
+    "options": [
+      219615,
+      232925,
+      13310,
+      3993,
+      998250
+    ],
+    "answer": 219615,
+    "solution": "Net path area=3993; cost=3993×55=219615.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "165"
+        ],
+        [
+          "Field breadth",
+          "110"
+        ],
+        [
+          "Lengthwise path width",
+          "11"
+        ],
+        [
+          "Breadthwise path width",
+          "22"
+        ],
+        [
+          "Rate",
+          "55"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P6",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "Two paths cross at right angles through a 180 m by 120 m field. The path spanning the length is 12 m wide and the one spanning the breadth is 24 m wide. Find their combined area.",
+    "options": [
+      5040,
+      4752,
+      288,
+      2160,
+      2880
+    ],
+    "answer": 4752,
+    "solution": "Union=2160+2880−288=4752.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "180"
+        ],
+        [
+          "Field breadth",
+          "120"
+        ],
+        [
+          "Lengthwise path width",
+          "12"
+        ],
+        [
+          "Breadthwise path width",
+          "24"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P7",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "A 195 m by 130 m field contains crossing paths of widths 13 m along its full length and 26 m along its full breadth. Find the remaining field area.",
+    "options": [
+      19435,
+      25350,
+      19773,
+      5577,
+      25012
+    ],
+    "answer": 19773,
+    "solution": "Path area=5577; remaining=25350−5577=19773.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "195"
+        ],
+        [
+          "Field breadth",
+          "130"
+        ],
+        [
+          "Lengthwise path width",
+          "13"
+        ],
+        [
+          "Breadthwise path width",
+          "26"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P8",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "The full-length and full-breadth paths in a 210 m by 140 m field have widths 14 m and 28 m, respectively. Paving costs ₹70 per m². Find total paving cost.",
+    "options": [
+      480200,
+      27440,
+      6468,
+      452760,
+      2058000
+    ],
+    "answer": 452760,
+    "solution": "Net path area=6468; cost=6468×70=452760.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "210"
+        ],
+        [
+          "Field breadth",
+          "140"
+        ],
+        [
+          "Lengthwise path width",
+          "14"
+        ],
+        [
+          "Breadthwise path width",
+          "28"
+        ],
+        [
+          "Rate",
+          "70"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P9",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "Two paths cross at right angles through a 225 m by 150 m field. The path spanning the length is 15 m wide and the one spanning the breadth is 30 m wide. Find their combined area.",
+    "options": [
+      7875,
+      450,
+      3375,
+      4500,
+      7425
+    ],
+    "answer": 7425,
+    "solution": "Union=3375+4500−450=7425.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "225"
+        ],
+        [
+          "Field breadth",
+          "150"
+        ],
+        [
+          "Lengthwise path width",
+          "15"
+        ],
+        [
+          "Breadthwise path width",
+          "30"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-12-2-P10",
+    "concept": "QA05-12-2",
+    "type": "Crossing paths and overlap",
+    "difficulty": "Medium",
+    "expected": "Adding both strip areas double-counts the intersection.",
+    "prompt": "A 240 m by 160 m field contains crossing paths of widths 16 m along its full length and 32 m along its full breadth. Find the remaining field area.",
+    "options": [
+      29952,
+      29440,
+      38400,
+      8448,
+      37888
+    ],
+    "answer": 29952,
+    "solution": "Path area=8448; remaining=38400−8448=29952.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cross"
+        ],
+        [
+          "Field length",
+          "240"
+        ],
+        [
+          "Field breadth",
+          "160"
+        ],
+        [
+          "Lengthwise path width",
+          "16"
+        ],
+        [
+          "Breadthwise path width",
+          "32"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P1",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "A circular track has outer radius 56 m and inner radius 49 m. Find total length of its two circular boundaries. Use π=22/7.",
+    "options": [
+      352,
+      308,
+      660,
+      44,
+      330
+    ],
+    "answer": 660,
+    "solution": "Boundary length=2π(56+49)=660.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Outer radius",
+          "56"
+        ],
+        [
+          "Inner radius",
+          "49"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P2",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "An annular region has outer radius 63 m and width 7 m. Find its area. Use π=22/7.",
+    "options": [
+      154,
+      12474,
+      9856,
+      2618,
+      5236
+    ],
+    "answer": 2618,
+    "solution": "Inner radius=63−7=56; area=πw(R+r)=2618.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Outer radius",
+          "63"
+        ],
+        [
+          "Width",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P3",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "A circular garden of radius 63 m has an external path 7 m wide. Find path area in m². Use π=22/7.",
+    "options": [
+      154,
+      15400,
+      12474,
+      1463,
+      2926
+    ],
+    "answer": 2926,
+    "solution": "Outer radius=70; area=π(70²−63²)=2926.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Inner radius",
+          "63"
+        ],
+        [
+          "Width",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P4",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "A circular track has outer radius 77 m and inner radius 70 m. Find total length of its two circular boundaries. Use π=22/7.",
+    "options": [
+      924,
+      484,
+      440,
+      44,
+      462
+    ],
+    "answer": 924,
+    "solution": "Boundary length=2π(77+70)=924.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Outer radius",
+          "77"
+        ],
+        [
+          "Inner radius",
+          "70"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P5",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "An annular region has outer radius 84 m and width 7 m. Find its area. Use π=22/7.",
+    "options": [
+      154,
+      3542,
+      22176,
+      18634,
+      7084
+    ],
+    "answer": 3542,
+    "solution": "Inner radius=84−7=77; area=πw(R+r)=3542.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Outer radius",
+          "84"
+        ],
+        [
+          "Width",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P6",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "A circular garden of radius 84 m has an external path 7 m wide. Find path area in m². Use π=22/7.",
+    "options": [
+      154,
+      26026,
+      3850,
+      22176,
+      1925
+    ],
+    "answer": 3850,
+    "solution": "Outer radius=91; area=π(91²−84²)=3850.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Inner radius",
+          "84"
+        ],
+        [
+          "Width",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P7",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "A circular track has outer radius 98 m and inner radius 91 m. Find total length of its two circular boundaries. Use π=22/7.",
+    "options": [
+      616,
+      572,
+      44,
+      1188,
+      594
+    ],
+    "answer": 1188,
+    "solution": "Boundary length=2π(98+91)=1188.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Outer radius",
+          "98"
+        ],
+        [
+          "Inner radius",
+          "91"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P8",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "An annular region has outer radius 105 m and width 7 m. Find its area. Use π=22/7.",
+    "options": [
+      154,
+      34650,
+      30184,
+      8932,
+      4466
+    ],
+    "answer": 4466,
+    "solution": "Inner radius=105−7=98; area=πw(R+r)=4466.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Outer radius",
+          "105"
+        ],
+        [
+          "Width",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P9",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "A circular garden of radius 105 m has an external path 7 m wide. Find path area in m². Use π=22/7.",
+    "options": [
+      4774,
+      154,
+      39424,
+      34650,
+      2387
+    ],
+    "answer": 4774,
+    "solution": "Outer radius=112; area=π(112²−105²)=4774.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Inner radius",
+          "105"
+        ],
+        [
+          "Width",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-1-P10",
+    "concept": "QA05-13-1",
+    "type": "Circular rings and paths",
+    "difficulty": "Medium",
+    "expected": "Do not calculate πw² unless the entire region is a disk of radius w.",
+    "prompt": "A circular track has outer radius 119 m and inner radius 112 m. Find total length of its two circular boundaries. Use π=22/7.",
+    "options": [
+      748,
+      1452,
+      704,
+      44,
+      726
+    ],
+    "answer": 1452,
+    "solution": "Boundary length=2π(119+112)=1452.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "ring"
+        ],
+        [
+          "Outer radius",
+          "119"
+        ],
+        [
+          "Inner radius",
+          "112"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P1",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A 196 cm by 98 cm rectangular sheet contains two disjoint circular holes of radius 49 cm. Find remaining area. Use π=22/7.",
+    "options": [
+      11662,
+      15092,
+      19208,
+      4116,
+      4117
+    ],
+    "answer": 4116,
+    "solution": "Rectangle−two disks=19208−15092=4116.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "two-holes"
+        ],
+        [
+          "Length",
+          "196"
+        ],
+        [
+          "Breadth",
+          "98"
+        ],
+        [
+          "Each radius",
+          "49"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P2",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A square of side 112 cm encloses its inscribed circle. Find the percentage of the square outside the circle to two decimals. Use π=22/7.",
+    "options": [
+      78.57,
+      60.71,
+      80.36,
+      25,
+      21.43
+    ],
+    "answer": 21.43,
+    "solution": "Fraction outside=(4−π)/4; ×100=21.43%.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cutout"
+        ],
+        [
+          "Square side",
+          "112"
+        ],
+        [
+          "Inscribed circle",
+          ""
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P3",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A circle of radius 63 cm is cut out of a square of side 126 cm. Find remaining area. Use π=22/7.",
+    "options": [
+      3402,
+      12474,
+      15876,
+      7938,
+      9639
+    ],
+    "answer": 3402,
+    "solution": "Square−circle=15876−12474=3402.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cutout"
+        ],
+        [
+          "Square side",
+          "126"
+        ],
+        [
+          "Radius",
+          "63"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P4",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A 280 cm by 140 cm rectangular sheet contains two disjoint circular holes of radius 70 cm. Find remaining area. Use π=22/7.",
+    "options": [
+      23800,
+      8400,
+      30800,
+      39200,
+      8401
+    ],
+    "answer": 8400,
+    "solution": "Rectangle−two disks=39200−30800=8400.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "two-holes"
+        ],
+        [
+          "Length",
+          "280"
+        ],
+        [
+          "Breadth",
+          "140"
+        ],
+        [
+          "Each radius",
+          "70"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P5",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A square of side 154 cm encloses its inscribed circle. Find the percentage of the square outside the circle to two decimals. Use π=22/7.",
+    "options": [
+      78.57,
+      60.71,
+      21.43,
+      80.36,
+      25
+    ],
+    "answer": 21.43,
+    "solution": "Fraction outside=(4−π)/4; ×100=21.43%.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cutout"
+        ],
+        [
+          "Square side",
+          "154"
+        ],
+        [
+          "Inscribed circle",
+          ""
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P6",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A circle of radius 84 cm is cut out of a square of side 168 cm. Find remaining area. Use π=22/7.",
+    "options": [
+      22176,
+      28224,
+      14112,
+      6048,
+      17136
+    ],
+    "answer": 6048,
+    "solution": "Square−circle=28224−22176=6048.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cutout"
+        ],
+        [
+          "Square side",
+          "168"
+        ],
+        [
+          "Radius",
+          "84"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P7",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A 364 cm by 182 cm rectangular sheet contains two disjoint circular holes of radius 91 cm. Find remaining area. Use π=22/7.",
+    "options": [
+      40222,
+      52052,
+      66248,
+      14197,
+      14196
+    ],
+    "answer": 14196,
+    "solution": "Rectangle−two disks=66248−52052=14196.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "two-holes"
+        ],
+        [
+          "Length",
+          "364"
+        ],
+        [
+          "Breadth",
+          "182"
+        ],
+        [
+          "Each radius",
+          "91"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P8",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A square of side 196 cm encloses its inscribed circle. Find the percentage of the square outside the circle to two decimals. Use π=22/7.",
+    "options": [
+      21.43,
+      78.57,
+      60.71,
+      80.36,
+      25
+    ],
+    "answer": 21.43,
+    "solution": "Fraction outside=(4−π)/4; ×100=21.43%.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cutout"
+        ],
+        [
+          "Square side",
+          "196"
+        ],
+        [
+          "Inscribed circle",
+          ""
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P9",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A circle of radius 105 cm is cut out of a square of side 210 cm. Find remaining area. Use π=22/7.",
+    "options": [
+      34650,
+      9450,
+      44100,
+      22050,
+      26775
+    ],
+    "answer": 9450,
+    "solution": "Square−circle=44100−34650=9450.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cutout"
+        ],
+        [
+          "Square side",
+          "210"
+        ],
+        [
+          "Radius",
+          "105"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-2-P10",
+    "concept": "QA05-13-2",
+    "type": "Shaded regions with cutouts",
+    "difficulty": "Medium",
+    "expected": "Do not subtract overlapping holes twice.",
+    "prompt": "A 448 cm by 224 cm rectangular sheet contains two disjoint circular holes of radius 112 cm. Find remaining area. Use π=22/7.",
+    "options": [
+      60928,
+      78848,
+      21504,
+      100352,
+      21505
+    ],
+    "answer": 21504,
+    "solution": "Rectangle−two disks=100352−78848=21504.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "two-holes"
+        ],
+        [
+          "Length",
+          "448"
+        ],
+        [
+          "Breadth",
+          "224"
+        ],
+        [
+          "Each radius",
+          "112"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P1",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "A 42 m by 28 m floor is to be tiled. Purchase 5% extra tile area to allow wastage. Find purchase area in m² to two decimals.",
+    "options": [
+      1176,
+      1117.2,
+      1181,
+      1764,
+      1234.8
+    ],
+    "answer": 1234.8,
+    "solution": "Area=1176; purchase area=1.05×1176=1234.8.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "42 m"
+        ],
+        [
+          "Floor breadth",
+          "28 m"
+        ],
+        [
+          "Allowance",
+          "5%"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P2",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "Square tiles of side 50 cm exactly cover a 48 m by 32 m floor. Each tile costs ₹64. Find tile cost, without wastage.",
+    "options": [
+      393216,
+      6144,
+      98304,
+      196608,
+      786432
+    ],
+    "answer": 393216,
+    "solution": "Count=6144; cost=6144×64=393216.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "48 m"
+        ],
+        [
+          "Floor breadth",
+          "32 m"
+        ],
+        [
+          "Tile side",
+          "50 cm"
+        ],
+        [
+          "Rate per tile",
+          "64"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P3",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "A floor 54 m by 36 m is covered in an aligned grid by square tiles of side 50 cm, with no gaps or cuts. Find number of tiles.",
+    "options": [
+      1944,
+      7776,
+      194400,
+      3888,
+      15552
+    ],
+    "answer": 7776,
+    "solution": "Rows=72, columns=108; total=7776.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "54 m"
+        ],
+        [
+          "Floor breadth",
+          "36 m"
+        ],
+        [
+          "Tile side",
+          "50 cm"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P4",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "A 60 m by 40 m floor is to be tiled. Purchase 5% extra tile area to allow wastage. Find purchase area in m² to two decimals.",
+    "options": [
+      2400,
+      2280,
+      2520,
+      2405,
+      3600
+    ],
+    "answer": 2520,
+    "solution": "Area=2400; purchase area=1.05×2400=2520.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "60 m"
+        ],
+        [
+          "Floor breadth",
+          "40 m"
+        ],
+        [
+          "Allowance",
+          "5%"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P5",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "Square tiles of side 50 cm exactly cover a 66 m by 44 m floor. Each tile costs ₹88. Find tile cost, without wastage.",
+    "options": [
+      11616,
+      255552,
+      511104,
+      1022208,
+      2044416
+    ],
+    "answer": 1022208,
+    "solution": "Count=11616; cost=11616×88=1022208.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "66 m"
+        ],
+        [
+          "Floor breadth",
+          "44 m"
+        ],
+        [
+          "Tile side",
+          "50 cm"
+        ],
+        [
+          "Rate per tile",
+          "88"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P6",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "A floor 72 m by 48 m is covered in an aligned grid by square tiles of side 50 cm, with no gaps or cuts. Find number of tiles.",
+    "options": [
+      3456,
+      345600,
+      6912,
+      27648,
+      13824
+    ],
+    "answer": 13824,
+    "solution": "Rows=96, columns=144; total=13824.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "72 m"
+        ],
+        [
+          "Floor breadth",
+          "48 m"
+        ],
+        [
+          "Tile side",
+          "50 cm"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P7",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "A 78 m by 52 m floor is to be tiled. Purchase 5% extra tile area to allow wastage. Find purchase area in m² to two decimals.",
+    "options": [
+      4258.8,
+      4056,
+      3853.2,
+      4061,
+      6084
+    ],
+    "answer": 4258.8,
+    "solution": "Area=4056; purchase area=1.05×4056=4258.8.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "78 m"
+        ],
+        [
+          "Floor breadth",
+          "52 m"
+        ],
+        [
+          "Allowance",
+          "5%"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P8",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "Square tiles of side 50 cm exactly cover a 84 m by 56 m floor. Each tile costs ₹112. Find tile cost, without wastage.",
+    "options": [
+      18816,
+      2107392,
+      526848,
+      1053696,
+      4214784
+    ],
+    "answer": 2107392,
+    "solution": "Count=18816; cost=18816×112=2107392.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "84 m"
+        ],
+        [
+          "Floor breadth",
+          "56 m"
+        ],
+        [
+          "Tile side",
+          "50 cm"
+        ],
+        [
+          "Rate per tile",
+          "112"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P9",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "A floor 90 m by 60 m is covered in an aligned grid by square tiles of side 50 cm, with no gaps or cuts. Find number of tiles.",
+    "options": [
+      5400,
+      540000,
+      21600,
+      10800,
+      43200
+    ],
+    "answer": 21600,
+    "solution": "Rows=120, columns=180; total=21600.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "90 m"
+        ],
+        [
+          "Floor breadth",
+          "60 m"
+        ],
+        [
+          "Tile side",
+          "50 cm"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-13-3-P10",
+    "concept": "QA05-13-3",
+    "type": "Flooring, tiles and wastage",
+    "difficulty": "Medium",
+    "expected": "Rounding area ratio alone does not guarantee tiles fit a specified layout.",
+    "prompt": "A 96 m by 64 m floor is to be tiled. Purchase 5% extra tile area to allow wastage. Find purchase area in m² to two decimals.",
+    "options": [
+      6144,
+      5836.8,
+      6149,
+      6451.2,
+      9216
+    ],
+    "answer": 6451.2,
+    "solution": "Area=6144; purchase area=1.05×6144=6451.2.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Floor length",
+          "96 m"
+        ],
+        [
+          "Floor breadth",
+          "64 m"
+        ],
+        [
+          "Allowance",
+          "5%"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P1",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "A 140 m by 84 m field has a 14 m gate. Three wire rounds each omit the gate. Find total wire length.",
+    "options": [
+      1302,
+      1330,
+      434,
+      1344,
+      868
+    ],
+    "answer": 1302,
+    "solution": "One round=434; three=1302.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "140"
+        ],
+        [
+          "Breadth",
+          "84"
+        ],
+        [
+          "Gate",
+          "14"
+        ],
+        [
+          "Rounds",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P2",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "Fencing a 160 m by 96 m rectangular field costs ₹18/m, excluding its 16 m gate. Find one-round cost.",
+    "options": [
+      9216,
+      8928,
+      496,
+      4464,
+      8929
+    ],
+    "answer": 8928,
+    "solution": "Fence length=496; cost=496×18=8928.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "160"
+        ],
+        [
+          "Breadth",
+          "96"
+        ],
+        [
+          "Gate",
+          "16"
+        ],
+        [
+          "Rate",
+          "18"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P3",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "A 180 m by 108 m rectangular field has a 18 m gate. Find fence length for one round excluding the gate.",
+    "options": [
+      576,
+      270,
+      558,
+      540,
+      559
+    ],
+    "answer": 558,
+    "solution": "Net=2(180+108)−18=558.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "180"
+        ],
+        [
+          "Breadth",
+          "108"
+        ],
+        [
+          "Gate",
+          "18"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P4",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "A 200 m by 120 m field has a 20 m gate. Three wire rounds each omit the gate. Find total wire length.",
+    "options": [
+      1900,
+      620,
+      1920,
+      1860,
+      1240
+    ],
+    "answer": 1860,
+    "solution": "One round=620; three=1860.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "200"
+        ],
+        [
+          "Breadth",
+          "120"
+        ],
+        [
+          "Gate",
+          "20"
+        ],
+        [
+          "Rounds",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P5",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "Fencing a 220 m by 132 m rectangular field costs ₹21/m, excluding its 22 m gate. Find one-round cost.",
+    "options": [
+      14784,
+      682,
+      7161,
+      14323,
+      14322
+    ],
+    "answer": 14322,
+    "solution": "Fence length=682; cost=682×21=14322.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "220"
+        ],
+        [
+          "Breadth",
+          "132"
+        ],
+        [
+          "Gate",
+          "22"
+        ],
+        [
+          "Rate",
+          "21"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P6",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "A 240 m by 144 m rectangular field has a 24 m gate. Find fence length for one round excluding the gate.",
+    "options": [
+      744,
+      768,
+      360,
+      720,
+      745
+    ],
+    "answer": 744,
+    "solution": "Net=2(240+144)−24=744.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "240"
+        ],
+        [
+          "Breadth",
+          "144"
+        ],
+        [
+          "Gate",
+          "24"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P7",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "A 260 m by 156 m field has a 26 m gate. Three wire rounds each omit the gate. Find total wire length.",
+    "options": [
+      2470,
+      2418,
+      806,
+      2496,
+      1612
+    ],
+    "answer": 2418,
+    "solution": "One round=806; three=2418.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "260"
+        ],
+        [
+          "Breadth",
+          "156"
+        ],
+        [
+          "Gate",
+          "26"
+        ],
+        [
+          "Rounds",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P8",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "Fencing a 280 m by 168 m rectangular field costs ₹24/m, excluding its 28 m gate. Find one-round cost.",
+    "options": [
+      21504,
+      868,
+      20832,
+      10416,
+      20833
+    ],
+    "answer": 20832,
+    "solution": "Fence length=868; cost=868×24=20832.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "280"
+        ],
+        [
+          "Breadth",
+          "168"
+        ],
+        [
+          "Gate",
+          "28"
+        ],
+        [
+          "Rate",
+          "24"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P9",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "A 300 m by 180 m rectangular field has a 30 m gate. Find fence length for one round excluding the gate.",
+    "options": [
+      960,
+      450,
+      900,
+      930,
+      931
+    ],
+    "answer": 930,
+    "solution": "Net=2(300+180)−30=930.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "300"
+        ],
+        [
+          "Breadth",
+          "180"
+        ],
+        [
+          "Gate",
+          "30"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-1-P10",
+    "concept": "QA05-14-1",
+    "type": "Fencing, gates and multiple rounds",
+    "difficulty": "Medium",
+    "expected": "Do not use area rates for fencing or subtract a gate only once when every round omits it.",
+    "prompt": "A 320 m by 192 m field has a 32 m gate. Three wire rounds each omit the gate. Find total wire length.",
+    "options": [
+      3040,
+      992,
+      3072,
+      1984,
+      2976
+    ],
+    "answer": 2976,
+    "solution": "One round=992; three=2976.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "fence"
+        ],
+        [
+          "Length",
+          "320"
+        ],
+        [
+          "Breadth",
+          "192"
+        ],
+        [
+          "Gate",
+          "32"
+        ],
+        [
+          "Rounds",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P1",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "A room 28 m by 21 m by 3 m has openings of total area 14 m². Paint four walls and ceiling, excluding openings. Find area.",
+    "options": [
+      280,
+      868,
+      1456,
+      882,
+      588
+    ],
+    "answer": 868,
+    "solution": "Net walls=280; ceiling=588; total=868.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "28"
+        ],
+        [
+          "Breadth",
+          "21"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "14"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P2",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "Four walls of a 32 m by 24 m by 3 m room are painted twice, excluding openings of total area 16 m². Paint labour costs ₹12 per m² per coat. Find cost.",
+    "options": [
+      3840,
+      8064,
+      7680,
+      26112,
+      640
+    ],
+    "answer": 7680,
+    "solution": "Net walls=320; two coats at ₹12/m²: 7680.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "32"
+        ],
+        [
+          "Breadth",
+          "24"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "16"
+        ],
+        [
+          "Coats",
+          "2"
+        ],
+        [
+          "Rate",
+          "12"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P3",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "A room is 36 m long, 27 m wide and 3 m high. Doors and windows occupy 18 m² in total. Find area of four walls to paint.",
+    "options": [
+      378,
+      1332,
+      972,
+      360,
+      396
+    ],
+    "answer": 360,
+    "solution": "Walls=378; subtract 18=360.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "36"
+        ],
+        [
+          "Breadth",
+          "27"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "18"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P4",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "A room 40 m by 30 m by 3 m has openings of total area 20 m². Paint four walls and ceiling, excluding openings. Find area.",
+    "options": [
+      400,
+      2800,
+      1620,
+      1200,
+      1600
+    ],
+    "answer": 1600,
+    "solution": "Net walls=400; ceiling=1200; total=1600.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "40"
+        ],
+        [
+          "Breadth",
+          "30"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "20"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P5",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "Four walls of a 44 m by 33 m by 3 m room are painted twice, excluding openings of total area 22 m². Paint labour costs ₹12 per m² per coat. Find cost.",
+    "options": [
+      10560,
+      5280,
+      11088,
+      45408,
+      880
+    ],
+    "answer": 10560,
+    "solution": "Net walls=440; two coats at ₹12/m²: 10560.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "44"
+        ],
+        [
+          "Breadth",
+          "33"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "22"
+        ],
+        [
+          "Coats",
+          "2"
+        ],
+        [
+          "Rate",
+          "12"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P6",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "A room is 48 m long, 36 m wide and 3 m high. Doors and windows occupy 24 m² in total. Find area of four walls to paint.",
+    "options": [
+      504,
+      480,
+      2208,
+      1728,
+      528
+    ],
+    "answer": 480,
+    "solution": "Walls=504; subtract 24=480.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "48"
+        ],
+        [
+          "Breadth",
+          "36"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "24"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P7",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "A room 52 m by 39 m by 3 m has openings of total area 26 m². Paint four walls and ceiling, excluding openings. Find area.",
+    "options": [
+      520,
+      4576,
+      2548,
+      2574,
+      2028
+    ],
+    "answer": 2548,
+    "solution": "Net walls=520; ceiling=2028; total=2548.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "52"
+        ],
+        [
+          "Breadth",
+          "39"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "26"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P8",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "Four walls of a 56 m by 42 m by 3 m room are painted twice, excluding openings of total area 28 m². Paint labour costs ₹12 per m² per coat. Find cost.",
+    "options": [
+      6720,
+      14112,
+      69888,
+      13440,
+      1120
+    ],
+    "answer": 13440,
+    "solution": "Net walls=560; two coats at ₹12/m²: 13440.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "56"
+        ],
+        [
+          "Breadth",
+          "42"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "28"
+        ],
+        [
+          "Coats",
+          "2"
+        ],
+        [
+          "Rate",
+          "12"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P9",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "A room is 60 m long, 45 m wide and 3 m high. Doors and windows occupy 30 m² in total. Find area of four walls to paint.",
+    "options": [
+      630,
+      3300,
+      2700,
+      660,
+      600
+    ],
+    "answer": 600,
+    "solution": "Walls=630; subtract 30=600.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "60"
+        ],
+        [
+          "Breadth",
+          "45"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "30"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-14-2-P10",
+    "concept": "QA05-14-2",
+    "type": "Painting and exposed surfaces",
+    "difficulty": "Medium",
+    "expected": "Do not paint excluded openings or contact surfaces.",
+    "prompt": "A room 64 m by 48 m by 3 m has openings of total area 32 m². Paint four walls and ceiling, excluding openings. Find area.",
+    "options": [
+      3712,
+      640,
+      6784,
+      3744,
+      3072
+    ],
+    "answer": 3712,
+    "solution": "Net walls=640; ceiling=3072; total=3712.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "room"
+        ],
+        [
+          "Length",
+          "64"
+        ],
+        [
+          "Breadth",
+          "48"
+        ],
+        [
+          "Height",
+          "3"
+        ],
+        [
+          "Openings area",
+          "32"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P1",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A closed solid cylinder of radius 147 cm and height 196 cm is joined to a solid hemisphere of the same radius along one circular face. Find exposed surface area. Use π=22/7.",
+    "options": [
+      520674,
+      316932,
+      384846,
+      452760,
+      67914
+    ],
+    "answer": 384846,
+    "solution": "Curved cylinder+hemisphere curved+bottom =2πrh+3πr²=384846.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cap"
+        ],
+        [
+          "Radius",
+          "147"
+        ],
+        [
+          "Cylinder height",
+          "196"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P2",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A cylinder of radius 168 cm and height 224 cm is joined along its top to a cone of the same radius and slant height 280 cm. Find exposed area, including the cylinder bottom. Use π=22/7.",
+    "options": [
+      650496,
+      384384,
+      561792,
+      473088,
+      147840
+    ],
+    "answer": 473088,
+    "solution": "Area=2πrh+πrl+πr²=473088.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cone-cap"
+        ],
+        [
+          "Radius",
+          "168"
+        ],
+        [
+          "Cylinder height",
+          "224"
+        ],
+        [
+          "Cone slant height",
+          "280"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P3",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A solid cylinder of radius 189 cm and height 252 cm has a solid hemisphere of the same radius attached to its top. Find combined volume. Use π=22/7.",
+    "options": [
+      28291032,
+      56582064,
+      14145516,
+      42436549,
+      42436548
+    ],
+    "answer": 42436548,
+    "solution": "Add cylinder and hemisphere volumes: 42436548.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cap"
+        ],
+        [
+          "Radius",
+          "189"
+        ],
+        [
+          "Cylinder height",
+          "252"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P4",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A closed solid cylinder of radius 210 cm and height 280 cm is joined to a solid hemisphere of the same radius along one circular face. Find exposed surface area. Use π=22/7.",
+    "options": [
+      785400,
+      1062600,
+      646800,
+      924000,
+      138600
+    ],
+    "answer": 785400,
+    "solution": "Curved cylinder+hemisphere curved+bottom =2πrh+3πr²=785400.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cap"
+        ],
+        [
+          "Radius",
+          "210"
+        ],
+        [
+          "Cylinder height",
+          "280"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P5",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A cylinder of radius 231 cm and height 308 cm is joined along its top to a cone of the same radius and slant height 385 cm. Find exposed area, including the cylinder bottom. Use π=22/7.",
+    "options": [
+      1229844,
+      894432,
+      726726,
+      1062138,
+      279510
+    ],
+    "answer": 894432,
+    "solution": "Area=2πrh+πrl+πr²=894432.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cone-cap"
+        ],
+        [
+          "Radius",
+          "231"
+        ],
+        [
+          "Cylinder height",
+          "308"
+        ],
+        [
+          "Cone slant height",
+          "385"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P6",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A solid cylinder of radius 252 cm and height 336 cm has a solid hemisphere of the same radius attached to its top. Find combined volume. Use π=22/7.",
+    "options": [
+      67060224,
+      134120448,
+      100590336,
+      33530112,
+      100590337
+    ],
+    "answer": 100590336,
+    "solution": "Add cylinder and hemisphere volumes: 100590336.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cap"
+        ],
+        [
+          "Radius",
+          "252"
+        ],
+        [
+          "Cylinder height",
+          "336"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P7",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A closed solid cylinder of radius 273 cm and height 364 cm is joined to a solid hemisphere of the same radius along one circular face. Find exposed surface area. Use π=22/7.",
+    "options": [
+      1795794,
+      1093092,
+      1561560,
+      1327326,
+      234234
+    ],
+    "answer": 1327326,
+    "solution": "Curved cylinder+hemisphere curved+bottom =2πrh+3πr²=1327326.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cap"
+        ],
+        [
+          "Radius",
+          "273"
+        ],
+        [
+          "Cylinder height",
+          "364"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P8",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A cylinder of radius 294 cm and height 392 cm is joined along its top to a cone of the same radius and slant height 490 cm. Find exposed area, including the cylinder bottom. Use π=22/7.",
+    "options": [
+      1992144,
+      1177176,
+      1720488,
+      452760,
+      1448832
+    ],
+    "answer": 1448832,
+    "solution": "Area=2πrh+πrl+πr²=1448832.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cone-cap"
+        ],
+        [
+          "Radius",
+          "294"
+        ],
+        [
+          "Cylinder height",
+          "392"
+        ],
+        [
+          "Cone slant height",
+          "490"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P9",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A solid cylinder of radius 315 cm and height 420 cm has a solid hemisphere of the same radius attached to its top. Find combined volume. Use π=22/7.",
+    "options": [
+      196465500,
+      130977000,
+      261954000,
+      65488500,
+      196465501
+    ],
+    "answer": 196465500,
+    "solution": "Add cylinder and hemisphere volumes: 196465500.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cap"
+        ],
+        [
+          "Radius",
+          "315"
+        ],
+        [
+          "Cylinder height",
+          "420"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-1-P10",
+    "concept": "QA05-15-1",
+    "type": "Combined solids and common interfaces",
+    "difficulty": "Hard",
+    "expected": "Do not include the common interface as an exposed surface.",
+    "prompt": "A closed solid cylinder of radius 336 cm and height 448 cm is joined to a solid hemisphere of the same radius along one circular face. Find exposed surface area. Use π=22/7.",
+    "options": [
+      2720256,
+      2010624,
+      1655808,
+      2365440,
+      354816
+    ],
+    "answer": 2010624,
+    "solution": "Curved cylinder+hemisphere curved+bottom =2πrh+3πr²=2010624.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "cap"
+        ],
+        [
+          "Radius",
+          "336"
+        ],
+        [
+          "Cylinder height",
+          "448"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P1",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A square-based cuboid of side 196 cm and height 147 cm has a central cylindrical through-hole of radius 49 cm. Find exposed surface area including the hole wall. Use π=22/7.",
+    "options": [
+      192080,
+      237356,
+      176988,
+      222264,
+      267540
+    ],
+    "answer": 222264,
+    "solution": "Original area=192080; subtract two disks and add hole wall: net=222264.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Square side",
+          "196"
+        ],
+        [
+          "Height",
+          "147"
+        ],
+        [
+          "Hole radius",
+          "49"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P2",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A cylindrical hole of radius 56 cm is drilled through the height 168 cm of a solid block. Find the increase in exposed surface area caused by this hole. Use π=22/7.",
+    "options": [
+      59136,
+      19712,
+      78848,
+      29568,
+      39424
+    ],
+    "answer": 39424,
+    "solution": "Added wall−removed disks=2πrh−2πr²=39424.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Height",
+          "168"
+        ],
+        [
+          "Hole radius",
+          "56"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P3",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A cuboid has square base side 252 cm and height 189 cm. A cylindrical hole of radius 63 cm is drilled centrally through its height. Find remaining volume. Use π=22/7.",
+    "options": [
+      9644670,
+      12002256,
+      2357586,
+      7287084,
+      4822335
+    ],
+    "answer": 9644670,
+    "solution": "Subtract hole volume: 12002256−2357586=9644670.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Square side",
+          "252"
+        ],
+        [
+          "Height",
+          "189"
+        ],
+        [
+          "Hole radius",
+          "63"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P4",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A square-based cuboid of side 280 cm and height 210 cm has a central cylindrical through-hole of radius 70 cm. Find exposed surface area including the hole wall. Use π=22/7.",
+    "options": [
+      392000,
+      453600,
+      484400,
+      361200,
+      546000
+    ],
+    "answer": 453600,
+    "solution": "Original area=392000; subtract two disks and add hole wall: net=453600.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Square side",
+          "280"
+        ],
+        [
+          "Height",
+          "210"
+        ],
+        [
+          "Hole radius",
+          "70"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P5",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A cylindrical hole of radius 77 cm is drilled through the height 231 cm of a solid block. Find the increase in exposed surface area caused by this hole. Use π=22/7.",
+    "options": [
+      111804,
+      37268,
+      74536,
+      149072,
+      55902
+    ],
+    "answer": 74536,
+    "solution": "Added wall−removed disks=2πrh−2πr²=74536.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Height",
+          "231"
+        ],
+        [
+          "Hole radius",
+          "77"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P6",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A cuboid has square base side 336 cm and height 252 cm. A cylindrical hole of radius 84 cm is drilled centrally through its height. Find remaining volume. Use π=22/7.",
+    "options": [
+      28449792,
+      5588352,
+      17273088,
+      22861440,
+      11430720
+    ],
+    "answer": 22861440,
+    "solution": "Subtract hole volume: 28449792−5588352=22861440.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Square side",
+          "336"
+        ],
+        [
+          "Height",
+          "252"
+        ],
+        [
+          "Hole radius",
+          "84"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P7",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A square-based cuboid of side 364 cm and height 273 cm has a central cylindrical through-hole of radius 91 cm. Find exposed surface area including the hole wall. Use π=22/7.",
+    "options": [
+      662480,
+      818636,
+      610428,
+      922740,
+      766584
+    ],
+    "answer": 766584,
+    "solution": "Original area=662480; subtract two disks and add hole wall: net=766584.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Square side",
+          "364"
+        ],
+        [
+          "Height",
+          "273"
+        ],
+        [
+          "Hole radius",
+          "91"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P8",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A cylindrical hole of radius 98 cm is drilled through the height 294 cm of a solid block. Find the increase in exposed surface area caused by this hole. Use π=22/7.",
+    "options": [
+      120736,
+      181104,
+      60368,
+      241472,
+      90552
+    ],
+    "answer": 120736,
+    "solution": "Added wall−removed disks=2πrh−2πr²=120736.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Height",
+          "294"
+        ],
+        [
+          "Hole radius",
+          "98"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P9",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A cuboid has square base side 420 cm and height 315 cm. A cylindrical hole of radius 105 cm is drilled centrally through its height. Find remaining volume. Use π=22/7.",
+    "options": [
+      55566000,
+      44651250,
+      10914750,
+      33736500,
+      22325625
+    ],
+    "answer": 44651250,
+    "solution": "Subtract hole volume: 55566000−10914750=44651250.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Square side",
+          "420"
+        ],
+        [
+          "Height",
+          "315"
+        ],
+        [
+          "Hole radius",
+          "105"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-15-2-P10",
+    "concept": "QA05-15-2",
+    "type": "Holes, grooves and remaining material",
+    "difficulty": "Hard",
+    "expected": "A blind hole and a through-hole have different exposed surfaces.",
+    "prompt": "A square-based cuboid of side 448 cm and height 336 cm has a central cylindrical through-hole of radius 112 cm. Find exposed surface area including the hole wall. Use π=22/7.",
+    "options": [
+      1003520,
+      1240064,
+      1161216,
+      924672,
+      1397760
+    ],
+    "answer": 1161216,
+    "solution": "Original area=1003520; subtract two disks and add hole wall: net=1161216.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "drill"
+        ],
+        [
+          "Square side",
+          "448"
+        ],
+        [
+          "Height",
+          "336"
+        ],
+        [
+          "Hole radius",
+          "112"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P1",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A 70 m by 42 m floor is polished at a uniform rate. Total bill is ₹65380, including a fixed charge ₹700. Find rate per m².",
+    "options": [
+      22.24,
+      722,
+      44,
+      11,
+      22
+    ],
+    "answer": 22,
+    "solution": "Variable cost=64680; divide by 2940=22.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Length",
+          "70"
+        ],
+        [
+          "Breadth",
+          "42"
+        ],
+        [
+          "Bill",
+          "65380"
+        ],
+        [
+          "Fixed fee",
+          "700"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P2",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A circular pond of radius 56 m needs fencing, excluding a 32 m opening. At ₹23/m, find total cost. Use π=22/7.",
+    "options": [
+      7360,
+      8096,
+      320,
+      8832,
+      3680
+    ],
+    "answer": 7360,
+    "solution": "Circumference=352; net=320; cost=7360.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "circular-fence"
+        ],
+        [
+          "Radius",
+          "56"
+        ],
+        [
+          "Opening",
+          "32"
+        ],
+        [
+          "Rate",
+          "23"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P3",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A 90 m by 54 m lawn has an external 9 m wide square-cornered path. Paving costs ₹24/m² and a fixed delivery charge ₹900. Find total cost.",
+    "options": [
+      69984,
+      70884,
+      69084,
+      117540,
+      3816
+    ],
+    "answer": 70884,
+    "solution": "Path area=2916; total=2916×24+900=70884.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "90"
+        ],
+        [
+          "Lawn breadth",
+          "54"
+        ],
+        [
+          "Width",
+          "9"
+        ],
+        [
+          "Rate",
+          "24"
+        ],
+        [
+          "Delivery",
+          "900"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P4",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A 100 m by 60 m floor is polished at a uniform rate. Total bill is ₹151000, including a fixed charge ₹1000. Find rate per m².",
+    "options": [
+      25.17,
+      1025,
+      25,
+      50,
+      12.5
+    ],
+    "answer": 25,
+    "solution": "Variable cost=150000; divide by 6000=25.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Length",
+          "100"
+        ],
+        [
+          "Breadth",
+          "60"
+        ],
+        [
+          "Bill",
+          "151000"
+        ],
+        [
+          "Fixed fee",
+          "1000"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P5",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A circular pond of radius 77 m needs fencing, excluding a 44 m opening. At ₹26/m, find total cost. Use π=22/7.",
+    "options": [
+      12584,
+      440,
+      13728,
+      11440,
+      5720
+    ],
+    "answer": 11440,
+    "solution": "Circumference=484; net=440; cost=11440.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "circular-fence"
+        ],
+        [
+          "Radius",
+          "77"
+        ],
+        [
+          "Opening",
+          "44"
+        ],
+        [
+          "Rate",
+          "26"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P6",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A 120 m by 72 m lawn has an external 12 m wide square-cornered path. Paving costs ₹27/m² and a fixed delivery charge ₹1200. Find total cost.",
+    "options": [
+      139968,
+      138768,
+      234480,
+      6384,
+      141168
+    ],
+    "answer": 141168,
+    "solution": "Path area=5184; total=5184×27+1200=141168.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "120"
+        ],
+        [
+          "Lawn breadth",
+          "72"
+        ],
+        [
+          "Width",
+          "12"
+        ],
+        [
+          "Rate",
+          "27"
+        ],
+        [
+          "Delivery",
+          "1200"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P7",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A 130 m by 78 m floor is polished at a uniform rate. Total bill is ₹285220, including a fixed charge ₹1300. Find rate per m².",
+    "options": [
+      28,
+      28.13,
+      1328,
+      56,
+      14
+    ],
+    "answer": 28,
+    "solution": "Variable cost=283920; divide by 10140=28.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Length",
+          "130"
+        ],
+        [
+          "Breadth",
+          "78"
+        ],
+        [
+          "Bill",
+          "285220"
+        ],
+        [
+          "Fixed fee",
+          "1300"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P8",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A circular pond of radius 98 m needs fencing, excluding a 56 m opening. At ₹29/m, find total cost. Use π=22/7.",
+    "options": [
+      17864,
+      16240,
+      560,
+      19488,
+      8120
+    ],
+    "answer": 16240,
+    "solution": "Circumference=616; net=560; cost=16240.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "circular-fence"
+        ],
+        [
+          "Radius",
+          "98"
+        ],
+        [
+          "Opening",
+          "56"
+        ],
+        [
+          "Rate",
+          "29"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P9",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A 150 m by 90 m lawn has an external 15 m wide square-cornered path. Paving costs ₹30/m² and a fixed delivery charge ₹1500. Find total cost.",
+    "options": [
+      243000,
+      241500,
+      244500,
+      406500,
+      9600
+    ],
+    "answer": 244500,
+    "solution": "Path area=8100; total=8100×30+1500=244500.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "outside"
+        ],
+        [
+          "Lawn length",
+          "150"
+        ],
+        [
+          "Lawn breadth",
+          "90"
+        ],
+        [
+          "Width",
+          "15"
+        ],
+        [
+          "Rate",
+          "30"
+        ],
+        [
+          "Delivery",
+          "1500"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA05-16-1-P10",
+    "concept": "QA05-16-1",
+    "type": "Cost, budget and inverse measurements",
+    "difficulty": "Hard",
+    "expected": "Keep monetary units separate from square and cubic units.",
+    "prompt": "A 160 m by 96 m floor is polished at a uniform rate. Total bill is ₹477760, including a fixed charge ₹1600. Find rate per m².",
+    "options": [
+      31.1,
+      1631,
+      62,
+      31,
+      15.5
+    ],
+    "answer": 31,
+    "solution": "Variable cost=476160; divide by 15360=31.",
+    "diagram": {
+      "kind": "mensuration-composite",
+      "cells": [
+        [
+          "tiles"
+        ],
+        [
+          "Length",
+          "160"
+        ],
+        [
+          "Breadth",
+          "96"
+        ],
+        [
+          "Bill",
+          "477760"
+        ],
+        [
+          "Fixed fee",
+          "1600"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]
