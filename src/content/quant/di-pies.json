@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "QA07-16",
+    "title": "Single pie charts",
+    "concepts": [
+      {
+        "id": "QA07-16-1",
+        "title": "Percentage shares and sector angles",
+        "clue": "A pie represents a whole, divided into proportional sectors.",
+        "explanation": "Percentage p corresponds to 3.6p degrees. Sector angle θ represents θ/360 of the total.",
+        "method": "Convert the displayed share to the required unit.",
+        "shortcut": "1% = 3.6°; 25% = 90°; 12.5% = 45°.",
+        "trap": "Do not confuse degrees with percentages.",
+        "seconds": 35,
+        "example": "Budget allocation: a single pie chart shows percentage shares of 300 units. Find the sector angle for A in degrees.",
+        "answer": "72",
+        "solution": "20×3.6=72°.",
+        "variant": {
+          "question": "Sales distribution: a single pie chart shows percentage shares of 400 units. Find the sector angle for B in degrees.",
+          "answer": "57.6",
+          "solution": "16×3.6=57.6°."
+        },
+        "advanced": {
+          "question": "Library collections: a single pie chart shows percentage shares of 500 units. Find the sector angle for A in degrees. Data: Category | Share (%); A | 24; B | 17; C | 23; D | 21; E | 15",
+          "answer": "86.4",
+          "solution": "24×3.6=86.4°."
+        },
+        "check": {
+          "question": "Course enrolment: a single pie chart shows percentage shares of 600 units. Find the sector angle for B in degrees.",
+          "answer": "64.8",
+          "feedback": "18×3.6=64.8°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-pie-single",
+            "cells": [
+              [
+                "Category",
+                "Share (%)"
+              ],
+              [
+                "A",
+                "20"
+              ],
+              [
+                "B",
+                "15"
+              ],
+              [
+                "C",
+                "25"
+              ],
+              [
+                "D",
+                "25"
+              ],
+              [
+                "E",
+                "15"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-pie-single",
+            "cells": [
+              [
+                "Category",
+                "Share (%)"
+              ],
+              [
+                "A",
+                "22"
+              ],
+              [
+                "B",
+                "16"
+              ],
+              [
+                "C",
+                "24"
+              ],
+              [
+                "D",
+                "23"
+              ],
+              [
+                "E",
+                "15"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-pie-single",
+            "cells": [
+              [
+                "Category",
+                "Share (%)"
+              ],
+              [
+                "A",
+                "26"
+              ],
+              [
+                "B",
+                "18"
+              ],
+              [
+                "C",
+                "22"
+              ],
+              [
+                "D",
+                "19"
+              ],
+              [
+                "E",
+                "15"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-16-2",
+        "title": "Recovering counts and comparing sectors",
+        "clue": "A total and percentage distribution are known.",
+        "explanation": "Count = total × share/100. Difference in counts = total × share difference/100.",
+        "method": "Identify the common whole before converting.",
+        "shortcut": "Cancel common factors in the percentage calculation.",
+        "trap": "A percentage-point difference is not a relative difference.",
+        "seconds": 40,
+        "example": "Budget allocation: a single pie chart shows percentage shares of 300 units. Find the actual count for C.",
+        "answer": "75",
+        "solution": "300×25/100=75.",
+        "variant": {
+          "question": "Sales distribution: a single pie chart shows percentage shares of 400 units. Find the signed count difference D minus E.",
+          "answer": "32",
+          "solution": "400×(23−15)/100=32."
+        },
+        "advanced": {
+          "question": "Library collections: a single pie chart shows percentage shares of 500 units. Find the actual count for C. Data: Category | Share (%); A | 24; B | 17; C | 23; D | 21; E | 15",
+          "answer": "115",
+          "solution": "500×23/100=115."
+        },
+        "check": {
+          "question": "Course enrolment: a single pie chart shows percentage shares of 600 units. Find the signed count difference D minus E.",
+          "answer": "24",
+          "feedback": "600×(19−15)/100=24."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-pie-single",
+            "cells": [
+              [
+                "Category",
+                "Share (%)"
+              ],
+              [
+                "A",
+                "20"
+              ],
+              [
+                "B",
+                "15"
+              ],
+              [
+                "C",
+                "25"
+              ],
+              [
+                "D",
+                "25"
+              ],
+              [
+                "E",
+                "15"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-pie-single",
+            "cells": [
+              [
+                "Category",
+                "Share (%)"
+              ],
+              [
+                "A",
+                "22"
+              ],
+              [
+                "B",
+                "16"
+              ],
+              [
+                "C",
+                "24"
+              ],
+              [
+                "D",
+                "23"
+              ],
+              [
+                "E",
+                "15"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-pie-single",
+            "cells": [
+              [
+                "Category",
+                "Share (%)"
+              ],
+              [
+                "A",
+                "26"
+              ],
+              [
+                "B",
+                "18"
+              ],
+              [
+                "C",
+                "22"
+              ],
+              [
+                "D",
+                "19"
+              ],
+              [
+                "E",
+                "15"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-17",
+    "title": "Angle-based distributions",
+    "concepts": [
+      {
+        "id": "QA07-17-1",
+        "title": "Degree-based pie charts",
+        "clue": "The legend states angles rather than percentages.",
+        "explanation": "Count = total × angle/360; missing angle = 360° minus known angles.",
+        "method": "Sum the known angles and convert the requested sector.",
+        "shortcut": "Reduce total/360 before multiplying.",
+        "trap": "An entire pie is 360°, not 100°.",
+        "seconds": 45,
+        "example": "Budget allocation: sectors show angles in degrees. Total is 1080 units. Sector C contains 216 units. Using A through D, find the remaining sector E angle.",
+        "answer": "54",
+        "solution": "360−(60+90+72+84)=54°.",
+        "variant": {
+          "question": "Sales distribution: sectors show angles in degrees. Total is 1440 units. Sector C contains 300 units. Find the combined count of A and C.",
+          "answer": "564",
+          "solution": "1440×(66+75)/360=564."
+        },
+        "advanced": {
+          "question": "Library collections: sectors show angles in degrees. Total is 1800 units. Sector C contains 390 units. Using A through D, find the remaining sector E angle. Data: Category | Angle (°); A | 72; B | 84; C | 78; D | 78; E | 48",
+          "answer": "48",
+          "solution": "360−(72+84+78+78)=48°."
+        },
+        "check": {
+          "question": "Course enrolment: sectors show angles in degrees. Total is 2160 units. Sector C contains 486 units. Find the combined count of A and C.",
+          "answer": "954",
+          "feedback": "2160×(78+81)/360=954."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-pie-degrees",
+            "cells": [
+              [
+                "Category",
+                "Angle (°)"
+              ],
+              [
+                "A",
+                "60"
+              ],
+              [
+                "B",
+                "90"
+              ],
+              [
+                "C",
+                "72"
+              ],
+              [
+                "D",
+                "84"
+              ],
+              [
+                "E",
+                "54"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-pie-degrees",
+            "cells": [
+              [
+                "Category",
+                "Angle (°)"
+              ],
+              [
+                "A",
+                "66"
+              ],
+              [
+                "B",
+                "87"
+              ],
+              [
+                "C",
+                "75"
+              ],
+              [
+                "D",
+                "81"
+              ],
+              [
+                "E",
+                "51"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-pie-degrees",
+            "cells": [
+              [
+                "Category",
+                "Angle (°)"
+              ],
+              [
+                "A",
+                "78"
+              ],
+              [
+                "B",
+                "81"
+              ],
+              [
+                "C",
+                "81"
+              ],
+              [
+                "D",
+                "75"
+              ],
+              [
+                "E",
+                "45"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-17-2",
+        "title": "Ratios and inverse totals",
+        "clue": "An actual sector count and its angle are known.",
+        "explanation": "Total = sector count × 360/angle; sector ratios equal angle ratios within one pie.",
+        "method": "Recover total or simplify angle ratio.",
+        "shortcut": "Avoid converting to percentages when only ratios are needed.",
+        "trap": "The angle ratio gives a count ratio only within the same total.",
+        "seconds": 45,
+        "example": "Budget allocation: sectors show angles in degrees. Total is 1080 units. Sector C contains 216 units. Find the ratio of B to D expressed as a decimal rounded to two places.",
+        "answer": "1.07",
+        "solution": "90/84≈1.07.",
+        "variant": {
+          "question": "Sales distribution: sectors show angles in degrees. Total is 1440 units. Sector C contains 300 units. Recover the whole from sector C's stated count and angle.",
+          "answer": "1440",
+          "solution": "300×360/75=1440."
+        },
+        "advanced": {
+          "question": "Library collections: sectors show angles in degrees. Total is 1800 units. Sector C contains 390 units. Find the ratio of B to D expressed as a decimal rounded to two places. Data: Category | Angle (°); A | 72; B | 84; C | 78; D | 78; E | 48",
+          "answer": "1.08",
+          "solution": "84/78≈1.08."
+        },
+        "check": {
+          "question": "Course enrolment: sectors show angles in degrees. Total is 2160 units. Sector C contains 486 units. Recover the whole from sector C's stated count and angle.",
+          "answer": "2160",
+          "feedback": "486×360/81=2160."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-pie-degrees",
+            "cells": [
+              [
+                "Category",
+                "Angle (°)"
+              ],
+              [
+                "A",
+                "60"
+              ],
+              [
+                "B",
+                "90"
+              ],
+              [
+                "C",
+                "72"
+              ],
+              [
+                "D",
+                "84"
+              ],
+              [
+                "E",
+                "54"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-pie-degrees",
+            "cells": [
+              [
+                "Category",
+                "Angle (°)"
+              ],
+              [
+                "A",
+                "66"
+              ],
+              [
+                "B",
+                "87"
+              ],
+              [
+                "C",
+                "75"
+              ],
+              [
+                "D",
+                "81"
+              ],
+              [
+                "E",
+                "51"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-pie-degrees",
+            "cells": [
+              [
+                "Category",
+                "Angle (°)"
+              ],
+              [
+                "A",
+                "78"
+              ],
+              [
+                "B",
+                "81"
+              ],
+              [
+                "C",
+                "81"
+              ],
+              [
+                "D",
+                "75"
+              ],
+              [
+                "E",
+                "45"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-18",
+    "title": "Multiple pie charts",
+    "concepts": [
+      {
+        "id": "QA07-18-1",
+        "title": "Two pies with unequal totals",
+        "clue": "Two distributions represent different populations or periods.",
+        "explanation": "Compare actual counts using each pie's own total and sector share.",
+        "method": "Convert each corresponding share separately before comparison.",
+        "shortcut": "Cross-multiply share × total when ranking.",
+        "trap": "A larger share need not represent a larger count.",
+        "seconds": 50,
+        "example": "Budget allocation: two pie charts show the 2025 and 2026 distributions. Totals: 300 units in 2025; 500 units in 2026. Find the signed change in A's actual count from 2025 to 2026.",
+        "answer": "65",
+        "solution": "125−60=65.",
+        "variant": {
+          "question": "Sales distribution: two pie charts show the 2025 and 2026 distributions. Totals: 400 units in 2025; 600 units in 2026. Find B's combined count across both years.",
+          "answer": "196",
+          "solution": "64+132=196."
+        },
+        "advanced": {
+          "question": "Library collections: two pie charts show the 2025 and 2026 distributions. Totals: 500 units in 2025; 700 units in 2026. Find the signed change in A's actual count from 2025 to 2026. Data: Category | 2025 (%) | 2026 (%); A | 24 | 23; B | 17 | 24; C | 23 | 17; D | 21 | 18; E | 15 | 18",
+          "answer": "41",
+          "solution": "161−120=41."
+        },
+        "check": {
+          "question": "Course enrolment: two pie charts show the 2025 and 2026 distributions. Totals: 600 units in 2025; 800 units in 2026. Find B's combined count across both years.",
+          "answer": "316",
+          "feedback": "108+208=316."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "2025 (%)",
+                "2026 (%)"
+              ],
+              [
+                "A",
+                "20",
+                "25"
+              ],
+              [
+                "B",
+                "15",
+                "20"
+              ],
+              [
+                "C",
+                "25",
+                "15"
+              ],
+              [
+                "D",
+                "25",
+                "20"
+              ],
+              [
+                "E",
+                "15",
+                "20"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "2025 (%)",
+                "2026 (%)"
+              ],
+              [
+                "A",
+                "22",
+                "24"
+              ],
+              [
+                "B",
+                "16",
+                "22"
+              ],
+              [
+                "C",
+                "24",
+                "16"
+              ],
+              [
+                "D",
+                "23",
+                "19"
+              ],
+              [
+                "E",
+                "15",
+                "19"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "2025 (%)",
+                "2026 (%)"
+              ],
+              [
+                "A",
+                "26",
+                "22"
+              ],
+              [
+                "B",
+                "18",
+                "26"
+              ],
+              [
+                "C",
+                "22",
+                "18"
+              ],
+              [
+                "D",
+                "19",
+                "17"
+              ],
+              [
+                "E",
+                "15",
+                "17"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-18-2",
+        "title": "Growth and combined shares across pies",
+        "clue": "The same category is represented in two pies.",
+        "explanation": "Growth = (new count−old count)/old count ×100; combined share uses combined counts over combined total.",
+        "method": "Recover counts before calculating growth or aggregation.",
+        "shortcut": "Use exact fractions to avoid premature rounding.",
+        "trap": "Do not average percentages of unequal totals.",
+        "seconds": 60,
+        "example": "Budget allocation: two pie charts show the 2025 and 2026 distributions. Totals: 300 units in 2025; 500 units in 2026. Find C's percentage growth in actual count, rounded to two decimals.",
+        "answer": "0",
+        "solution": "(75−75)/75×100≈0%.",
+        "variant": {
+          "question": "Sales distribution: two pie charts show the 2025 and 2026 distributions. Totals: 400 units in 2025; 600 units in 2026. Find D's combined percentage share of both years, rounded to two decimals.",
+          "answer": "20.6",
+          "solution": "(92+114)/(400+600)×100≈20.6%."
+        },
+        "advanced": {
+          "question": "Library collections: two pie charts show the 2025 and 2026 distributions. Totals: 500 units in 2025; 700 units in 2026. Find C's percentage growth in actual count, rounded to two decimals. Data: Category | 2025 (%) | 2026 (%); A | 24 | 23; B | 17 | 24; C | 23 | 17; D | 21 | 18; E | 15 | 18",
+          "answer": "3.48",
+          "solution": "(119−115)/115×100≈3.48%."
+        },
+        "check": {
+          "question": "Course enrolment: two pie charts show the 2025 and 2026 distributions. Totals: 600 units in 2025; 800 units in 2026. Find D's combined percentage share of both years, rounded to two decimals.",
+          "answer": "17.86",
+          "feedback": "(114+136)/(600+800)×100≈17.86%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "2025 (%)",
+                "2026 (%)"
+              ],
+              [
+                "A",
+                "20",
+                "25"
+              ],
+              [
+                "B",
+                "15",
+                "20"
+              ],
+              [
+                "C",
+                "25",
+                "15"
+              ],
+              [
+                "D",
+                "25",
+                "20"
+              ],
+              [
+                "E",
+                "15",
+                "20"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "2025 (%)",
+                "2026 (%)"
+              ],
+              [
+                "A",
+                "22",
+                "24"
+              ],
+              [
+                "B",
+                "16",
+                "22"
+              ],
+              [
+                "C",
+                "24",
+                "16"
+              ],
+              [
+                "D",
+                "23",
+                "19"
+              ],
+              [
+                "E",
+                "15",
+                "19"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "2025 (%)",
+                "2026 (%)"
+              ],
+              [
+                "A",
+                "26",
+                "22"
+              ],
+              [
+                "B",
+                "18",
+                "26"
+              ],
+              [
+                "C",
+                "22",
+                "18"
+              ],
+              [
+                "D",
+                "19",
+                "17"
+              ],
+              [
+                "E",
+                "15",
+                "17"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-19",
+    "title": "Income and expenditure analysis",
+    "concepts": [
+      {
+        "id": "QA07-19-1",
+        "title": "Income and expenditure pies",
+        "clue": "Separate pies describe income and spending distributions.",
+        "explanation": "Net balance per category = income amount−expense amount, using separate totals.",
+        "method": "Convert matching category amounts before subtraction.",
+        "shortcut": "Calculate only requested components, not every sector.",
+        "trap": "Income share minus spending share is not the amount of profit.",
+        "seconds": 55,
+        "example": "A business divides its income of ₹800 and expenses of ₹300 among categories A–E. The two pies show the respective percentage shares. Find the net balance (income minus expense) of A in rupees.",
+        "answer": "85",
+        "solution": "160−75=85.",
+        "variant": {
+          "question": "A business divides its income of ₹900 and expenses of ₹400 among categories A–E. The two pies show the respective percentage shares. Find the net balance of B in rupees.",
+          "answer": "56",
+          "solution": "144−88=56."
+        },
+        "advanced": {
+          "question": "A business divides its income of ₹1000 and expenses of ₹500 among categories A–E. The two pies show the respective percentage shares. Find the net balance (income minus expense) of A in rupees. Data: Category | Income (%) | Expense (%); A | 24 | 23; B | 17 | 24; C | 23 | 17; D | 21 | 18; E | 15 | 18",
+          "answer": "125",
+          "solution": "240−115=125."
+        },
+        "check": {
+          "question": "A business divides its income of ₹1100 and expenses of ₹600 among categories A–E. The two pies show the respective percentage shares. Find the net balance of B in rupees.",
+          "answer": "42",
+          "feedback": "198−156=42."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "Income (%)",
+                "Expense (%)"
+              ],
+              [
+                "A",
+                "20",
+                "25"
+              ],
+              [
+                "B",
+                "15",
+                "20"
+              ],
+              [
+                "C",
+                "25",
+                "15"
+              ],
+              [
+                "D",
+                "25",
+                "20"
+              ],
+              [
+                "E",
+                "15",
+                "20"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "Income (%)",
+                "Expense (%)"
+              ],
+              [
+                "A",
+                "22",
+                "24"
+              ],
+              [
+                "B",
+                "16",
+                "22"
+              ],
+              [
+                "C",
+                "24",
+                "16"
+              ],
+              [
+                "D",
+                "23",
+                "19"
+              ],
+              [
+                "E",
+                "15",
+                "19"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "Income (%)",
+                "Expense (%)"
+              ],
+              [
+                "A",
+                "26",
+                "22"
+              ],
+              [
+                "B",
+                "18",
+                "26"
+              ],
+              [
+                "C",
+                "22",
+                "18"
+              ],
+              [
+                "D",
+                "19",
+                "17"
+              ],
+              [
+                "E",
+                "15",
+                "17"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-19-2",
+        "title": "Profit margins and allocation constraints",
+        "clue": "Compare category balances with their own income.",
+        "explanation": "Margin (%)=100×(income−expense)/income; expense coverage uses the specified base.",
+        "method": "Compute category income and expense, then divide by income.",
+        "shortcut": "Cancel shared factors from totals and shares.",
+        "trap": "Margin and markup use different denominators.",
+        "seconds": 65,
+        "example": "A business divides its income of ₹800 and expenses of ₹300 among categories A–E. The two pies show the respective percentage shares. Find C's profit margin as a percentage of C's income, rounded to two decimals.",
+        "answer": "77.5",
+        "solution": "(200−45)/200×100≈77.5%.",
+        "variant": {
+          "question": "A business divides its income of ₹900 and expenses of ₹400 among categories A–E. The two pies show the respective percentage shares. Find D's expense as a percentage of D's income, rounded to two decimals.",
+          "answer": "36.71",
+          "solution": "76/207×100≈36.71%."
+        },
+        "advanced": {
+          "question": "A business divides its income of ₹1000 and expenses of ₹500 among categories A–E. The two pies show the respective percentage shares. Find C's profit margin as a percentage of C's income, rounded to two decimals. Data: Category | Income (%) | Expense (%); A | 24 | 23; B | 17 | 24; C | 23 | 17; D | 21 | 18; E | 15 | 18",
+          "answer": "63.04",
+          "solution": "(230−85)/230×100≈63.04%."
+        },
+        "check": {
+          "question": "A business divides its income of ₹1100 and expenses of ₹600 among categories A–E. The two pies show the respective percentage shares. Find D's expense as a percentage of D's income, rounded to two decimals.",
+          "answer": "48.8",
+          "feedback": "102/209×100≈48.8%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "Income (%)",
+                "Expense (%)"
+              ],
+              [
+                "A",
+                "20",
+                "25"
+              ],
+              [
+                "B",
+                "15",
+                "20"
+              ],
+              [
+                "C",
+                "25",
+                "15"
+              ],
+              [
+                "D",
+                "25",
+                "20"
+              ],
+              [
+                "E",
+                "15",
+                "20"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "Income (%)",
+                "Expense (%)"
+              ],
+              [
+                "A",
+                "22",
+                "24"
+              ],
+              [
+                "B",
+                "16",
+                "22"
+              ],
+              [
+                "C",
+                "24",
+                "16"
+              ],
+              [
+                "D",
+                "23",
+                "19"
+              ],
+              [
+                "E",
+                "15",
+                "19"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-pie-multiple",
+            "cells": [
+              [
+                "Category",
+                "Income (%)",
+                "Expense (%)"
+              ],
+              [
+                "A",
+                "26",
+                "22"
+              ],
+              [
+                "B",
+                "18",
+                "26"
+              ],
+              [
+                "C",
+                "22",
+                "18"
+              ],
+              [
+                "D",
+                "19",
+                "17"
+              ],
+              [
+                "E",
+                "15",
+                "17"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
