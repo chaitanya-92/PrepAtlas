@@ -1,0 +1,212 @@
+{
+  "QA05-12-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Use ±4w² corner correction instead of multiplying perimeter by width blindly.",
+    "trace": [
+      "Outer dimensions 42×30; subtract 864. Path=396."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Uniform rectangular paths",
+        "396"
+      ]
+    ]
+  },
+  "QA05-12-2": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "For equal widths w, union=w(L+B−w).",
+    "trace": [
+      "Union=135+180−18=297."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Crossing paths and overlap",
+        "297"
+      ]
+    ]
+  },
+  "QA05-13-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Ring area=πw(2r+w) for an external path around radius r.",
+    "trace": [
+      "Outer radius=28; area=π(28²−21²)=1078."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Circular rings and paths",
+        "1078"
+      ]
+    ]
+  },
+  "QA05-13-2": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "For a circle inscribed in a square of side 2r, remaining area=(4−π)r².",
+    "trace": [
+      "Square−circle=1764−1386=378."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Shaded regions with cutouts",
+        "378"
+      ]
+    ]
+  },
+  "QA05-13-3": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "With exact divisibility, multiply row and column counts.",
+    "trace": [
+      "Rows=24, columns=36; total=864."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Flooring, tiles and wastage",
+        "864"
+      ]
+    ]
+  },
+  "QA05-14-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "Calculate net length before multiplying by cost.",
+    "trace": [
+      "Net=2(60+36)−6=186."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Fencing, gates and multiple rounds",
+        "186"
+      ]
+    ]
+  },
+  "QA05-14-2": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "For multiple coats, multiply the net paintable area by the coat count.",
+    "trace": [
+      "Walls=126; subtract 6=120."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Painting and exposed surfaces",
+        "120"
+      ]
+    ]
+  },
+  "QA05-15-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "For cone and cylinder with matching bases, outer area includes the curved surfaces plus the cylinder's bottom only.",
+    "trace": [
+      "Add cylinder and hemisphere volumes: 1571724."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Combined solids and common interfaces",
+        "1571724"
+      ]
+    ]
+  },
+  "QA05-15-2": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "For cylindrical through-holes, area change=2πr(h−r).",
+    "trace": [
+      "Subtract hole volume: 444528−87318=357210."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Holes, grooves and remaining material",
+        "357210"
+      ]
+    ]
+  },
+  "QA05-16-1": {
+    "steps": [
+      "Identify the required region, boundary or exposed surface",
+      "Calculate included and excluded quantities separately",
+      "Combine quantities and apply any stated rate"
+    ],
+    "prevention": "For an area rate with a fixed fee, subtract the fixed fee before dividing.",
+    "trace": [
+      "Path area=324; total=324×18+300=6132."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Cost, budget and inverse measurements",
+        "6132"
+      ]
+    ]
+  }
+}
