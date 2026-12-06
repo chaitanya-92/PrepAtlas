@@ -27,3 +27,7 @@ test('Every primary navigation route renders without page errors',async({page})=
   await expect.poll(()=>page.locator('.workspace').evaluate(e=>e.scrollWidth<=e.clientWidth+1)).toBe(true);
  }expect(errors).toEqual([]);
 });
+
+
+test('All-subject content audit and monochrome settings are reachable',async({page})=>{await navigate(page,'Content quality');await page.getByRole('combobox',{name:'Workspace'}).click();await page.getByRole('option',{name:'All-subject integrity audit'}).click();await expect(page.getByRole('heading',{name:'Live all-subject inventory audit'})).toBeVisible();await expect(page.getByRole('button',{name:'Export all-subject audit'})).toBeEnabled();await navigate(page,'Settings');await expect(page.getByRole('combobox',{name:'Theme'})).toContainText('Minimal Monochrome');});
+test('Invalid profile data is not silently overwritten on launch',async({page})=>{await page.evaluate(()=>localStorage.setItem('prepatlas.v1','{"attempts":null}'));await page.reload();await expect(page.getByRole('alert').filter({hasText:'Local storage could not be read or saved'})).toBeVisible();await expect(page.getByRole('button',{name:'Export stored profile'})).toBeEnabled();expect(await page.evaluate(()=>localStorage.getItem('prepatlas.v1'))).toBe('{"attempts":null}');});

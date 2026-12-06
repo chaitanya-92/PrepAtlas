@@ -1,0 +1,5 @@
+# Release hardening — scope and evidence
+
+Changes: monochrome settings labels, shared text and table readability, paginated practice and mock solution reviews (10 per page), memoized practice bank filtering and CET availability checks, command grouping, guarded profile persistence with original data export, null-answer scoring, all-subject inventory audit and tests.
+
+Validation gates: npm test, npm run build, browser-ui workflow. No direct browser performance measurements are claimed. Verify route and profile flows, practice submit/discard, mock scoring, revision, keyboard focus, narrow viewports and native offline restart. The new audit reports actual structural findings, not verified answers; independent educators must check each source, answer, explanation and difficulty. The project already supports educator review packet export/import. Interrupted in-progress examination recovery, full visual regression, formal accessibility and large-bank runtime benchmarks remain separate gates. Existing exam sessions are intentionally not auto-scored on interruption.

@@ -26,3 +26,11 @@
 @media(max-width:1150px){.sc-has-passage{grid-template-columns:minmax(0,1fr)}.sc-has-passage>.sc-passage{max-height:none}.lesson-course .panel{padding:13px}}
 @container(max-width:520px){.pa-flow-card{min-height:0}}
 @media print{.sc-has-passage{display:block}.sc-has-passage>.sc-passage{max-height:none;overflow:visible}.sc-prompt,.sc-working,.sc-result,.sc-passage,.sc-equation{background:white;color:black;border-color:#999}.sc-reading,.sc-reading p,.sc-step,.sc-prompt-text{font-size:10pt}.sc-prompt,.sc-result{break-inside:avoid}.sc-options .sc-option{color:black;background:white;font-size:10pt}.sc-result small,.sc-result svg{color:black}}
+
+/* Shared lesson and review accessibility refinements. */
+.sc-working,.sc-reading,.sc-prompt-text,.sc-option-text{overflow-wrap:break-word;word-break:normal}
+.sc-equation{white-space:pre-wrap;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.75}
+.sc-passage .sc-reading{letter-spacing:.005em}
+.sc-passage header svg,.sc-result svg{flex-shrink:0}
+.pa-diagram,.pa-quant-svg{max-width:100%;min-width:0}
+.review-pagination{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0;color:var(--muted);font-variant-numeric:tabular-nums}
