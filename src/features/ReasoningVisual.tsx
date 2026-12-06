@@ -1,3 +1,4 @@
+import {DILineChart} from './DILineChart';
 import {DIBarChart} from './DIBarChart';
 import {useState} from 'react';
 import {motion} from 'motion/react';
@@ -8,6 +9,7 @@ export function ReasoningVisual({spec,solution=false}:{spec:DiagramSpec;solution
  const {kind}=spec,labels=spec.labels||[];const label=(x:number,y:number,s:string)=><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fill={ink} fontSize="12">{s}</text>;
  const node=(x:number,y:number,s:string,i:number,r=18)=><g key={i}><circle cx={x} cy={y} r={r} fill={selected===i?accent:surface} stroke={selected===i?accent:border} strokeWidth="1.5"/><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize="12" fill={selected===i?'white':ink}>{s}</text></g>;
  let graphic;let total=0;let explanation='';
+ if(kind.startsWith('di-line-'))return <DILineChart key={JSON.stringify(spec.cells)} cells={spec.cells||[]}/>;
  if(kind.startsWith('di-bar-'))return <DIBarChart key={JSON.stringify(spec.cells)} kind={kind} cells={spec.cells||[]}/>;
  if(kind==='data-table')return <div className="reasoning-grid-wrap" style={{overflowX:'auto'}}><table className="reasoning-grid" aria-label="Data interpretation table"><thead><tr>{(spec.cells?.[0]||[]).map((v,j)=><th scope="col" key={j}>{v}</th>)}</tr></thead><tbody>{(spec.cells||[]).slice(1).map((row,i)=><tr key={i}>{row.map((v,j)=>j===0?<th scope="row" key={j}>{v}</th>:<td key={j}>{v}</td>)}</tr>)}</tbody></table></div>;
  if(kind==='route'){
