@@ -832,3 +832,14 @@ test('VARC final structural audit: all registered banks, 2092 timed items and 15
  }
  assert.equal(total,2092);assert.equal(target,2090);assert.equal(capped,2090);assert.equal(conceptIds.size,154);assert.equal(globalIds.size,total);assert.equal(files,57);assert.equal(prefixes.size,10);assert.equal(audit.timedQuestions,total);assert.equal(audit.plannedTarget,target);assert.equal(audit.chapterCappedCoverage,capped);assert.equal(audit.totalConcepts,conceptIds.size);assert.equal(audit.completedChapters,10);assert.equal(audit.minimumQuestionsPerConcept,min);assert.deepEqual(audit.difficulty,difficulty);assert.deepEqual(audit.sources,sources);assert.equal(audit.checks.uniqueTimedQuestionIds,total);assert.ok(audit.checks.allPlannedChaptersMeetTarget&&audit.checks.allConceptsMeetMinimum);
 });
+
+
+test('Fill in the Blanks editorial review: corrected stems and keyed answers remain aligned',()=>{
+ const review=read('varc/fill-in-the-blanks-editorial-review.json');
+ const bank=['fill-in-the-blanks-practice',...Array.from({length:4},(_,i)=>'fill-in-the-blanks-air1-batch'+(i+1))].flatMap(f=>read('varc/'+f+'.json'));
+ assert.equal(review.scope.timedItemsScreened,200);assert.equal(review.changes.length,12);assert.equal(new Set(review.changes.map(c=>c.id)).size,12);
+ for(const c of review.changes){const q=bank.find(q=>q.id===c.id);assert.ok(q,c.id);assert.equal(q.prompt,c.after.prompt);assert.equal(q.answer,c.after.answer);assert.deepEqual(q.options,c.after.options);assert.equal(q.solution,c.after.solution);assert.equal(q.options.indexOf(q.answer),c.before.options.indexOf(c.before.answer));}
+ const contrast=bank.find(q=>q.id==='fb-air1-b1-029'),stable=bank.find(q=>q.id==='fb-air1-b1-030');
+ assert.equal(contrast.answer,'tenuous');assert.match(contrast.prompt,/empirical evidence/);assert.match(contrast.solution,/weak or insubstantial/);assert.ok(!contrast.prompt.includes('40%'));
+ assert.equal(stable.answer,'unchanged');assert.match(stable.prompt,/40% in both periods/);
+});

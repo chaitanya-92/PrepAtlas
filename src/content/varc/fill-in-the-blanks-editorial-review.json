@@ -1,0 +1,376 @@
+{
+  "subject": "VARC",
+  "chapter": "Fill in the Blanks",
+  "reviewedOn": "2026-12-06",
+  "reviewedBaseCommit": "b20ee620fc35d38cf52fe346814d1dba3f1e2e65",
+  "reviewType": "second-pass-model-editorial-review",
+  "scope": {
+    "timedItemsScreened": 200,
+    "lessonExamplesNotSemanticallyReviewed": 60,
+    "correctedItems": 12,
+    "remainingTimedItemsNotFlagged": 188
+  },
+  "status": "editorial-pass-completed-independent-review-pending",
+  "method": [
+    "Read each timed stem, keyed answer and distractors.",
+    "Correct clear answer-stem mismatch, underspecified context, plausible alternative readings, imprecise collocations and answer-revealing wording.",
+    "Retain IDs, concept mappings, difficulty labels, source labels, option count and keyed answer positions.",
+    "Reconstruct completed text after editing; run uniqueness, coverage and option-position checks."
+  ],
+  "changes": [
+    {
+      "id": "fb-air1-b1-029",
+      "file": "fill-in-the-blanks-air1-batch1.json",
+      "category": "answer-stem-mismatch",
+      "before": {
+        "prompt": "Choose the best word or expression to fill the blank.\nDespite a substantial increase in the number of applications, the proportion meeting the eligibility requirements remained virtually ___, at approximately 40% in both periods.",
+        "answer": "tenuous",
+        "options": [
+          "conclusive",
+          "tenuous",
+          "compelling",
+          "decisive",
+          "robust"
+        ],
+        "solution": "Despite contrasts growth in application numbers with a stable eligible proportion, explicitly confirmed by 40% in both periods. Unchanged fits; unprecedented, universal, indeterminate and ineligible contradict the evidence or describe the wrong property.\n\nCompleted text: Despite a substantial increase in the number of applications, the proportion meeting the eligibility requirements remained virtually tenuous, at approximately 40% in both periods."
+      },
+      "after": {
+        "prompt": "Choose the best word or expression to fill the blank.\nWhile the researcher's argument was logically consistent, the empirical evidence supporting it was ___: the few observations were indirect and provided little support.",
+        "answer": "tenuous",
+        "options": [
+          "conclusive",
+          "tenuous",
+          "compelling",
+          "decisive",
+          "robust"
+        ],
+        "solution": "Tenuous means weak or insubstantial, which matches the explicitly limited indirect evidence. Conclusive, compelling, decisive and robust all imply stronger evidence. Logical consistency alone cannot establish empirical support.\n\nCompleted text: While the researcher's argument was logically consistent, the empirical evidence supporting it was tenuous: the few observations were indirect and provided little support."
+      }
+    },
+    {
+      "id": "fb-air1-b1-030",
+      "file": "fill-in-the-blanks-air1-batch1.json",
+      "category": "insufficient-context",
+      "before": {
+        "prompt": "Choose the best word or expression to fill the blank.\nDespite a substantial increase in the number of applications, the proportion meeting the eligibility requirements remained virtually ___.",
+        "answer": "unchanged",
+        "options": [
+          "unchanged",
+          "indeterminate",
+          "universal",
+          "ineligible",
+          "unprecedented"
+        ],
+        "solution": "Despite contrasts growth in total applications with stability in their eligible proportion. Virtually unchanged fits; the others describe novelty, breadth, uncertainty or qualification status rather than stability.\n\nCompleted text: Despite a substantial increase in the number of applications, the proportion meeting the eligibility requirements remained virtually unchanged."
+      },
+      "after": {
+        "prompt": "Choose the best word or expression to fill the blank.\nDespite a substantial increase in the number of applications, the proportion meeting eligibility requirements remained virtually ___, at approximately 40% in both periods.",
+        "answer": "unchanged",
+        "options": [
+          "unchanged",
+          "indeterminate",
+          "universal",
+          "ineligible",
+          "unprecedented"
+        ],
+        "solution": "The percentage was about 40% in both periods, explicitly establishing stability despite a change in the total count. Unchanged is correct; indeterminate, universal, ineligible and unprecedented do not express that measured stability.\n\nCompleted text: Despite a substantial increase in the number of applications, the proportion meeting eligibility requirements remained virtually unchanged, at approximately 40% in both periods."
+      }
+    },
+    {
+      "id": "fb-2-2-2",
+      "file": "fill-in-the-blanks-practice.json",
+      "category": "ambiguous-contrast",
+      "before": {
+        "prompt": "Choose the pair that completes both blanks in order.\nThe trial revealed a ___ in material costs but an ___ in repair expenses, so both outcomes needed consideration.",
+        "answer": "reduction / increase",
+        "options": [
+          "reduction / decline",
+          "rise / reduction",
+          "increase / elimination",
+          "saving / absence",
+          "reduction / increase"
+        ],
+        "solution": "The contrasting outcomes require lower material costs and higher repair costs; the article an also fits increase.\n\nCompleted text: The trial revealed a reduction in material costs but an increase in repair expenses, so both outcomes needed consideration."
+      },
+      "after": {
+        "prompt": "Choose the pair that completes both blanks in order.\nThe trial revealed a ___ in material costs, which fell by 10%, but an ___ in repair expenses, which rose by 20%.",
+        "answer": "reduction / increase",
+        "options": [
+          "reduction / decline",
+          "rise / reduction",
+          "increase / elimination",
+          "saving / absence",
+          "reduction / increase"
+        ],
+        "solution": "A fall in material costs requires reduction; a rise in repair expenses requires increase. The explicit directional evidence rules out all other pairs, regardless of their grammatical form.\n\nCompleted text: The trial revealed a reduction in material costs, which fell by 10%, but an increase in repair expenses, which rose by 20%."
+      }
+    },
+    {
+      "id": "fb-4-1-2",
+      "file": "fill-in-the-blanks-practice.json",
+      "category": "insufficient-context",
+      "before": {
+        "prompt": "Choose the best word or expression to fill the blank.\nDespite considerable publicity, public interest in the programme remained ___.",
+        "answer": "muted",
+        "options": [
+          "enthusiastic",
+          "intense",
+          "overwhelming",
+          "unprecedented",
+          "muted"
+        ],
+        "solution": "Despite signals that publicity did not produce strong interest; muted means restrained or subdued.\n\nCompleted text: Despite considerable publicity, public interest in the programme remained muted."
+      },
+      "after": {
+        "prompt": "Choose the best word or expression to fill the blank.\nDespite considerable publicity, public interest in the programme remained ___, with very few enquiries and registrations.",
+        "answer": "muted",
+        "options": [
+          "enthusiastic",
+          "intense",
+          "overwhelming",
+          "unprecedented",
+          "muted"
+        ],
+        "solution": "Muted means subdued or restrained. The low number of enquiries and registrations explicitly rules out enthusiastic, intense, overwhelming and unprecedented levels of interest.\n\nCompleted text: Despite considerable publicity, public interest in the programme remained muted, with very few enquiries and registrations."
+      }
+    },
+    {
+      "id": "fb-air1-b1-005",
+      "file": "fill-in-the-blanks-air1-batch1.json",
+      "category": "conditional-time-ambiguity",
+      "before": {
+        "prompt": "Choose the best word or expression to fill the blank.\nHad the supplier disclosed the delay earlier, the distributor ___ sufficient time to arrange an alternative shipment.",
+        "answer": "would have had",
+        "options": [
+          "would have had",
+          "had had",
+          "has had",
+          "would have",
+          "will have"
+        ],
+        "solution": "Had the supplier disclosed is an inverted third conditional describing an unreal past condition. Its result clause needs would have plus past participle; the alternatives give incompatible tense or mood.\n\nCompleted text: Had the supplier disclosed the delay earlier, the distributor would have had sufficient time to arrange an alternative shipment."
+      },
+      "after": {
+        "prompt": "Choose the best word or expression to fill the blank.\nHad the supplier disclosed the delay before last Monday's deadline, the distributor ___ sufficient time to arrange an alternative shipment before that deadline passed.",
+        "answer": "would have had",
+        "options": [
+          "would have had",
+          "had had",
+          "has had",
+          "would have",
+          "will have"
+        ],
+        "solution": "The deadline and lost opportunity are both in the past, so the inverted third conditional takes would have had. A present or future result would not fit this explicit past reference point; the other forms do not supply the past counterfactual.\n\nCompleted text: Had the supplier disclosed the delay before last Monday's deadline, the distributor would have had sufficient time to arrange an alternative shipment before that deadline passed."
+      }
+    },
+    {
+      "id": "fb-air1-b1-014",
+      "file": "fill-in-the-blanks-air1-batch1.json",
+      "category": "ambiguous-intention",
+      "before": {
+        "prompt": "Choose the pair that completes both blanks in order.\nThe policy was intended to ___ competition, but its complex registration requirements inadvertently ___ smaller firms from entering the market.",
+        "answer": "encourage / deterred",
+        "options": [
+          "stimulate / exempted",
+          "restrict / attracted",
+          "encourage / deterred",
+          "promote / protected",
+          "discourage / prevented"
+        ],
+        "solution": "Intention and unintended outcome must contrast: encourage competition versus deter entrants. Restrict and attracted reverse the intended direction; protected and exempted do not describe exclusion; discourage and prevented lack the contrast.\n\nCompleted text: The policy was intended to encourage competition, but its complex registration requirements inadvertently deterred smaller firms from entering the market."
+      },
+      "after": {
+        "prompt": "Choose the pair that completes both blanks in order.\nThe stated goal was to increase the number of competing firms. The policy was intended to ___ competition, but its complex registration requirements inadvertently ___ smaller firms from entering the market.",
+        "answer": "encourage / deterred",
+        "options": [
+          "stimulate / exempted",
+          "restrict / attracted",
+          "encourage / deterred",
+          "promote / protected",
+          "discourage / prevented"
+        ],
+        "solution": "Encourage matches the stated aim of increasing competition; deterred matches an obstacle to entry. Restrict and discourage oppose the explicit aim; attracted, protected and exempted do not express the unintended exclusion.\n\nCompleted text: The stated goal was to increase the number of competing firms. The policy was intended to encourage competition, but its complex registration requirements inadvertently deterred smaller firms from entering the market."
+      }
+    },
+    {
+      "id": "fb-air1-b1-026",
+      "file": "fill-in-the-blanks-air1-batch1.json",
+      "category": "ambiguous-phrasal-verb",
+      "before": {
+        "prompt": "Choose the best word or expression to fill the blank.\nBefore adopting the new proposal, the board asked its advisers to ___ the possibility that the projected savings depended on unusually favourable conditions.",
+        "answer": "look into",
+        "options": [
+          "look down on",
+          "look out for",
+          "look up to",
+          "look back on",
+          "look into"
+        ],
+        "solution": "Look into means investigate a possibility. Look up to is admire, look down on is regard as inferior, look out for is watch for something, and look back on is recall past events.\n\nCompleted text: Before adopting the new proposal, the board asked its advisers to look into the possibility that the projected savings depended on unusually favourable conditions."
+      },
+      "after": {
+        "prompt": "Choose the best word or expression to fill the blank.\nBefore adopting the new proposal, the board asked its advisers to ___ the suspected cause of the discrepancy by examining the original financial records.",
+        "answer": "look into",
+        "options": [
+          "look down on",
+          "look out for",
+          "look up to",
+          "look back on",
+          "look into"
+        ],
+        "solution": "Look into means investigate, and examining records is the method of investigation. Look out for means watch for a possible occurrence, look down on means regard as inferior, look up to means admire, and look back on means recall.\n\nCompleted text: Before adopting the new proposal, the board asked its advisers to look into the suspected cause of the discrepancy by examining the original financial records."
+      }
+    },
+    {
+      "id": "fb-air1-b2-015",
+      "file": "fill-in-the-blanks-air1-batch2.json",
+      "category": "ambiguous-intention",
+      "before": {
+        "prompt": "Choose the pair that completes both blanks in order.\nThe spokesperson sought to ___ public concern without ___ that the difficulties had been completely resolved.",
+        "answer": "allay / implying",
+        "options": [
+          "allay / implying",
+          "intensify / denying",
+          "provoke / suggesting",
+          "dismiss / recognising",
+          "confirm / admitting"
+        ],
+        "solution": "Allay means reduce anxiety; without implying preserves uncertainty about resolution. The other pairs intensify concern, dismiss it, or do not express cautious reassurance.\n\nCompleted text: The spokesperson sought to allay public concern without implying that the difficulties had been completely resolved."
+      },
+      "after": {
+        "prompt": "Choose the pair that completes both blanks in order.\nThe spokesperson sought to ___ public concern by offering reassurance, without ___ that the still-unresolved difficulties had been completely resolved.",
+        "answer": "allay / implying",
+        "options": [
+          "allay / implying",
+          "intensify / denying",
+          "provoke / suggesting",
+          "dismiss / recognising",
+          "confirm / admitting"
+        ],
+        "solution": "Allay means reduce anxiety; without implying avoids a misleading assurance. Intensifying, provoking, dismissing or confirming concern does not express the explicitly stated purpose of reassuring the public while recognising unresolved problems.\n\nCompleted text: The spokesperson sought to allay public concern by offering reassurance, without implying that the still-unresolved difficulties had been completely resolved."
+      }
+    },
+    {
+      "id": "fb-air1-b2-027",
+      "file": "fill-in-the-blanks-air1-batch2.json",
+      "category": "direction-ambiguity",
+      "before": {
+        "prompt": "Choose the best word or expression to fill the blank.\nThe new regulations will ___ gradually over three years so that smaller organisations have time to adapt.",
+        "answer": "be phased in",
+        "options": [
+          "be turned down",
+          "be phased out",
+          "be written off",
+          "be phased in",
+          "be put aside"
+        ],
+        "solution": "Phased in means introduced progressively. Phased out means withdrawn; put aside means set apart, turned down means rejected, and written off means treated as a loss.\n\nCompleted text: The new regulations will be phased in gradually over three years so that smaller organisations have time to adapt."
+      },
+      "after": {
+        "prompt": "Choose the best word or expression to fill the blank.\nThe newly enacted regulations will ___ gradually over three years, beginning with their first application next January, so that smaller organisations have time to adapt.",
+        "answer": "be phased in",
+        "options": [
+          "be turned down",
+          "be phased out",
+          "be written off",
+          "be phased in",
+          "be put aside"
+        ],
+        "solution": "Phased in means introduced progressively. The first application explicitly establishes introduction, not withdrawal. Phased out is the reverse; put aside, turned down and written off do not describe a staged introduction.\n\nCompleted text: The newly enacted regulations will be phased in gradually over three years, beginning with their first application next January, so that smaller organisations have time to adapt."
+      }
+    },
+    {
+      "id": "fb-air1-b3-013",
+      "file": "fill-in-the-blanks-air1-batch3.json",
+      "category": "insufficient-context",
+      "before": {
+        "prompt": "Choose the pair that completes both blanks in order.\nThe equipment was designed to ___ energy use, yet its complicated controls led some users to ___ it more often than necessary.",
+        "answer": "reduce / operate",
+        "options": [
+          "reduce / operate",
+          "minimise / abandon",
+          "maximise / service",
+          "increase / avoid",
+          "limit / disconnect"
+        ],
+        "solution": "The contrast is intended conservation versus unnecessarily frequent operation. The remaining pairs reverse the purpose or describe behaviour that does not explain excess operation.\n\nCompleted text: The equipment was designed to reduce energy use, yet its complicated controls led some users to operate it more often than necessary."
+      },
+      "after": {
+        "prompt": "Choose the pair that completes both blanks in order.\nThe equipment was designed to ___ energy use, but its complicated controls caused unnecessary extra operating cycles and led some users to ___ it more often than necessary.",
+        "answer": "reduce / operate",
+        "options": [
+          "reduce / operate",
+          "minimise / abandon",
+          "maximise / service",
+          "increase / avoid",
+          "limit / disconnect"
+        ],
+        "solution": "Reduce is the energy-saving objective; operate describes the extra operating cycles. Minimise / abandon and limit / disconnect do not explain those cycles, while increase and maximise contradict the stated conservation objective.\n\nCompleted text: The equipment was designed to reduce energy use, but its complicated controls caused unnecessary extra operating cycles and led some users to operate it more often than necessary."
+      }
+    },
+    {
+      "id": "fb-air1-b3-023",
+      "file": "fill-in-the-blanks-air1-batch3.json",
+      "category": "answer-revealing-context",
+      "before": {
+        "prompt": "Choose the best word or expression to fill the blank.\nThe findings were compatible with the proposed mechanism and therefore consistent ___ it, but they did not establish that it was the only possible explanation.",
+        "answer": "with",
+        "options": [
+          "into",
+          "to",
+          "upon",
+          "for",
+          "with"
+        ],
+        "solution": "Consistent with expresses compatibility with evidence or an explanation. None of the other prepositions completes this conventional adjective-complement pattern.\n\nCompleted text: The findings were compatible with the proposed mechanism and therefore consistent with it, but they did not establish that it was the only possible explanation."
+      },
+      "after": {
+        "prompt": "Choose the best word or expression to fill the blank.\nThe findings were consistent ___ the proposed mechanism, although they did not establish that it was the only possible explanation.",
+        "answer": "with",
+        "options": [
+          "into",
+          "to",
+          "upon",
+          "for",
+          "with"
+        ],
+        "solution": "Consistent with is the conventional adjective-preposition combination expressing agreement or compatibility. Into, to, upon and for are not the standard complements in this construction. The second clause limits the inference.\n\nCompleted text: The findings were consistent with the proposed mechanism, although they did not establish that it was the only possible explanation."
+      }
+    },
+    {
+      "id": "fb-air1-b3-038",
+      "file": "fill-in-the-blanks-air1-batch3.json",
+      "category": "imprecise-collocation",
+      "before": {
+        "prompt": "Choose the pair that completes both blanks in order.\nA laboratory introduced a standard reference sample to ___ measurements made on different instruments. Each instrument's readings were ___ against that sample before the results were compared.",
+        "answer": "calibrate / checked",
+        "options": [
+          "distort / checked",
+          "calibrate / checking",
+          "calibrate / checked",
+          "calibrated / check",
+          "calibrating / checked"
+        ],
+        "solution": "The infinitive of purpose requires calibrate; were checked is the passive needed for readings. The alternative verbs or forms contradict the standardisation objective.\n\nCompleted text: A laboratory introduced a standard reference sample to calibrate measurements made on different instruments. Each instrument's readings were checked against that sample before the results were compared."
+      },
+      "after": {
+        "prompt": "Choose the pair that completes both blanks in order.\nA laboratory introduced a standard reference sample to ___ the different instruments used to obtain measurements. Each instrument's readings were ___ against that sample before the results were compared.",
+        "answer": "calibrate / checked",
+        "options": [
+          "distort / checked",
+          "calibrate / checking",
+          "calibrate / checked",
+          "calibrated / check",
+          "calibrating / checked"
+        ],
+        "solution": "Calibrate an instrument means establish or adjust its response against a known reference. The purpose infinitive requires calibrate; were checked requires a passive participle. Distort contradicts the measurement objective; the other pairs fail grammar.\n\nCompleted text: A laboratory introduced a standard reference sample to calibrate the different instruments used to obtain measurements. Each instrument's readings were checked against that sample before the results were compared."
+      }
+    }
+  ],
+  "limitations": [
+    "This is a model-based editorial screen, not independent human or expert certification.",
+    "Unflagged items may still contain errors; explanations for unmodified items were not exhaustively reread.",
+    "Question difficulty and distractor performance remain uncalibrated. No authenticated PYQs added.",
+    "Existing learner attempts use unchanged IDs; historical scores for corrected items may reflect older wording."
+  ]
+}
