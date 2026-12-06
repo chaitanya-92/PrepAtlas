@@ -8,7 +8,7 @@ const number='(?:\\d+(?:\\.\\d+)?|\\.\\d+)';
 const simpleFraction=new RegExp('^([+−-]?'+number+')\\s*/\\s*('+number+')$');
 export function legacyTex(source){
  const s=source.trim();if(!s||s.length>250||/[\\{}$₹]/.test(s))return null;
- const fraction=s.match(simpleFraction);if(fraction&&Number(fraction[2])!==0)return '\\frac{'+unicodeTex(fraction[1])+'}{'+fraction[2]+'}';
+ const fraction=s.match(simpleFraction);if(fraction&&Number(fraction[2])===0)return null;if(fraction)return '\\frac{'+unicodeTex(fraction[1])+'}{'+fraction[2]+'}';
  // Entire expressions must consist of mathematical tokens, not prose. A trailing full stop is not part of the formula.
  const t=s.replace(/\.$/,'');
  if(!/^[0-9A-Za-z\s.+\-−×÷*/^()=≈≡≤≥≠<>±√πΣ∏∞°%→⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿᵉ₀₁₂₃₄₅₆₇₈₉ₙ]+$/.test(t)||/[A-Za-z]{2,}/.test(t)||/[A-Za-z]\s+[A-Za-z]/.test(t)||!/[\d=≤≥≠√^²³]/.test(t)||!/[=≈≡≤≥≠<>×÷*/^±√²³⁴⁵⁶⁷⁸⁹ⁿ₀₁₂₃₄₅₆₇₈₉ₙ]/.test(t))return null;
