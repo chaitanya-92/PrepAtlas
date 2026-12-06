@@ -653,3 +653,18 @@ test('Para Completion final expansion: 180 timed gaps, every concept above minim
   assert.ok(positions.every(n=>n===7||n===8));assert.deepEqual(lessons.map(c=>perConcept[c.id]),lessons.map((c,i)=>batch===3||i<11?3:2));
  }
 });
+
+
+test('Para Summary AIR 1 batch 1: 42 original passages and summary reasoning across 14 concepts',()=>{
+ const bank=read('varc/para-summary-air1-batch1.json'),prior=read('varc/para-summary-practice.json'),lessons=read('varc/para-summary.json').flatMap(m=>m.concepts);
+ const ids=new Set(prior.map(q=>q.id)),keys=new Set(prior.map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))),stems=new Set([...prior.map(q=>q.prompt.split('\n')[1]),...lessons.flatMap(c=>[c.example,c.variant.question,c.advanced.question,c.check.question].map(s=>s.split('\n')[1]))]),slots=[0,0,0,0,0],counts={};
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes("import paraSummaryAir1Batch1 from './varc/para-summary-air1-batch1.json'"));assert.ok(index.includes('questions:[...paraSummaryPractice,...paraSummaryAir1Batch1'));
+ assert.equal(bank.length,42);
+ for(const q of bank){const p=q.prompt.split('\n')[1],key=q.prompt+'\n'+q.options.slice().sort().join('|');assert.ok(p.length>=180);assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));
+  assert.ok(!ids.has(q.id)&&!keys.has(key)&&!stems.has(p));ids.add(q.id);keys.add(key);stems.add(p);
+  assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution.startsWith('Best summary: '+q.answer));assert.ok(q.solution.split('\n\n')[1].length>=100);
+  assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.equal(q.format,'five-option-paragraph-summary');assert.ok(['Medium','Hard'].includes(q.difficulty));assert.ok(q.expected>=45&&q.expected<=65);
+  slots[q.options.indexOf(q.answer)]++;counts[q.concept]=(counts[q.concept]||0)+1;
+ }
+ assert.equal(ids.size,70);assert.equal(keys.size,70);assert.equal(stems.size,126);assert.deepEqual(slots,[8,8,9,9,8]);assert.ok(lessons.every(c=>counts[c.id]===3&&[...prior,...bank].filter(q=>q.concept===c.id).length===5));
+});
