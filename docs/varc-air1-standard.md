@@ -43,3 +43,7 @@ Added 25 original PYQ-pattern MCQs across five 350–550-word passages, business
 ## RC expansion batch 3
 
 20 original CET-pattern items across four 400–550-word passages. Each includes one strengthen and one weaken question, with inference, detail or purpose and a further comprehension question. Close distractors and explicit evidence-based explanations; provisional author difficulty ratings. Seven more reported 2025 Slot 2 Cetking items inspected, six best answers agree with provider keys and one wording issue flagged; no official final keys verified or copyrighted source questions imported. RC bank 82/240; VARC timed bank 364/2090. Existing long-passage selector and Inter typography reused. Further expansion and independent review pending.
+
+## RC expansion batch 4
+
+25 original questions across five 400–550-word academic passages in philosophy, psychology, literature, economics and research methods. Every passage includes contextual vocabulary; advanced inference, author attitude, rhetorical purpose, scope and evidence evaluation receive additional emphasis. Five distinct choices and explanations address all four distractors; difficulty is author-estimated. Eight more reported Cetking 2025 Slot 3 questions inspected against their displayed passages; all provider keys agree with local reading, with Q192 noted as the nearest available rather than exact synonym. Official keys remain unverified; no protected third-party text imported. RC bank 107/240, timed VARC 389/2090. Existing offline components and Inter typography unchanged.
