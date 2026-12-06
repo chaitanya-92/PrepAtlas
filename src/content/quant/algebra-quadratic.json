@@ -35,7 +35,7 @@
         "id": "QA03-15-2",
         "title": "Nonmonic quadratics and rational roots",
         "clue": "Nonmonic quadratics and rational roots",
-        "explanation": "For Ax²+Bx+C=0 with A≠0, split B into terms whose product is AC, then factor by grouping.",
+        "explanation": "For integer coefficients A≠0, splitting B into integer terms with product AC may permit rational factorisation. If no such split exists, use the quadratic formula; irrational or complex roots remain possible.",
         "method": "Factor the integer polynomial; solve each factor as a linear equation.",
         "shortcut": "Use the rational root theorem to restrict possible rational roots.",
         "trap": "Do not assume roots are integers when A≠1.",
@@ -63,7 +63,7 @@
         "id": "QA03-15-3",
         "title": "Quadratic formula and irrational roots",
         "clue": "Quadratic formula and irrational roots",
-        "explanation": "The roots are (−B±√D)/(2A), with D=B²−4AC. For positive nonsquare D, retain an exact radical form.",
+        "explanation": "For A≠0, roots are (−B±√D)/(2A), with D=B²−4AC. Real roots require D≥0. Simplify exact radicals rather than rounding unless requested.",
         "method": "Compute D, simplify its square factor, and divide both terms by 2A.",
         "shortcut": "When B is even, the half-coefficient formula can simplify arithmetic.",
         "trap": "The denominator 2A divides the entire numerator.",
@@ -104,21 +104,21 @@
         "seconds": 30,
         "example": "How many distinct real roots does x² + 6x + 11=0 have?",
         "answer": "0",
-        "solution": "D=6²−4×1×11=-8. Negative discriminant gives 0 distinct real roots.",
+        "solution": "A=1, B=6, C=11. Discriminant D=(6)²−4×1×11=-8. D<0, no real roots.",
         "variant": {
           "question": "How many distinct real roots does 2x² + 8x + 7=0 have?",
           "answer": "2",
-          "solution": "D=8²−4×2×7=8. Positive discriminant gives 2 distinct real roots."
+          "solution": "A=2, B=8, C=7. Discriminant D=(8)²−4×2×7=8. D>0, two distinct real roots."
         },
         "advanced": {
           "question": "How many distinct real roots does x² + 10x + 25=0 have?",
           "answer": "1",
-          "solution": "D=10²−4×1×25=0. Zero discriminant gives 1 distinct real roots."
+          "solution": "A=1, B=10, C=25. Discriminant D=(10)²−4×1×25=0. D=0, one repeated real root."
         },
         "check": {
           "question": "How many distinct real roots does x² + 12x + 38=0 have?",
           "answer": "0",
-          "feedback": "D=12²−4×1×38=-8. Negative discriminant gives 0 distinct real roots."
+          "feedback": "A=1, B=12, C=38. Discriminant D=(12)²−4×1×38=-8. D<0, no real roots."
         }
       },
       {
@@ -156,7 +156,7 @@
         "explanation": "When real roots exist, product C/A and sum −B/A determine signs: negative product gives opposite signs; positive product gives same signs, decided by sum.",
         "method": "Compute discriminant, sum and product. Check conditions together.",
         "shortcut": "For both roots positive, require D≥0, sum>0 and product>0.",
-        "trap": "Positive sum and product alone do not guarantee real roots.",
+        "trap": "Check real-root existence before testing signs. If C=0, one root is zero (possibly repeated); zero is neither strictly positive nor strictly negative.",
         "seconds": 45,
         "example": "How many strictly positive real roots does x² − 5x + 6=0 have? Count distinct roots.",
         "answer": "2",
@@ -187,7 +187,7 @@
         "id": "QA03-17-1",
         "title": "Vieta's formulas and symmetric powers",
         "clue": "Vieta's formulas and symmetric powers",
-        "explanation": "For roots α,β of Ax²+Bx+C, S=−B/A and P=C/A. Then α²+β²=S²−2P; α³+β³=S³−3PS.",
+        "explanation": "For A≠0, Vieta gives S=−B/A and P=C/A for the two roots counted with multiplicity, including complex roots. Symmetric power identities remain valid when roots coincide.",
         "method": "Use root sum and product directly without solving the quadratic.",
         "shortcut": "Use Tₙ=STₙ₋₁−PTₙ₋₂ for higher symmetric powers.",
         "trap": "Normalize by A before using Vieta's formulas.",
@@ -280,7 +280,7 @@
         "explanation": "Ax²+Bx+C=A(x+B/(2A))²+C−B²/(4A). The vertex is at x=−B/(2A). For A>0 it is a minimum; for A<0 a maximum.",
         "method": "Complete the square to identify the vertex and extremum.",
         "shortcut": "For integer center h, write A(x−h)²+k directly.",
-        "trap": "The sign of A determines whether the extremum is minimum or maximum.",
+        "trap": "A≠0 is required. For A>0 the vertex is a minimum; for A<0 it is a maximum. On a restricted domain check whether the vertex is admissible.",
         "seconds": 40,
         "example": "Find the minimum real value of x² − 4x + 7.",
         "answer": "3",
@@ -336,7 +336,7 @@
         "explanation": "For a factored quadratic A(x−r)(x−s), sign changes at distinct simple roots. If A>0, expression is negative between roots and positive outside.",
         "method": "Find ordered roots, draw sign intervals, apply strict or inclusive boundary condition.",
         "shortcut": "For integer counting, use the first and last admissible integers.",
-        "trap": "Do not include roots in strict inequalities.",
+        "trap": "The sign flips at simple roots only. A repeated root has no sign change; if D<0, the quadratic has the sign of A everywhere. Roots are excluded from strict inequalities.",
         "seconds": 50,
         "example": "How many integers x satisfy x² − 1x − 6 < 0?",
         "answer": "4",
@@ -370,7 +370,7 @@
         "explanation": "If perimeter gives length plus width S and area P, the dimensions are roots of t²−St+P=0.",
         "method": "Translate the geometric conditions into sum/product and solve.",
         "shortcut": "Use the positive factor pair of area with the required sum.",
-        "trap": "Reject negative lengths and ensure the requested dimension is identified.",
+        "trap": "Require positive dimensions, positive area, and perimeter P≥4√area. Equality is a square; the larger and smaller sides then coincide.",
         "seconds": 45,
         "example": "A rectangle has perimeter 22 cm and area 24 cm². Find the longer side in cm.",
         "answer": "8",
