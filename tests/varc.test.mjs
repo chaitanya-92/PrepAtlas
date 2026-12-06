@@ -281,7 +281,7 @@ test('RC AIR 1 batch contains five intact longer original passages with checked 
  for(const q of bank){assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.ok(cs.has(q.concept)&&q.solution.length>80&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');assert.equal(q.passageWordCount,q.passage.split(/\s+/).length);for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id))}
  assert.deepEqual(slots,[5,5,5,5,5]);assert.equal(audit.items.length,9);assert.ok(audit.items.every(q=>q.officialKeyStatus==='unverified'&&!q.imported));assert.ok(audit.items.some(q=>q.localJudgment===null));
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8'),ui=readFileSync(new URL('../src/features/Practice.tsx',import.meta.url),'utf8');
- assert.ok(index.includes('[...readingPractice,...readingAir1Practice,...readingAir1Batch2,...readingAir1Batch3,...readingAir1Batch4,...readingAir1Batch5]'));assert.ok(ui.includes("rcCount==='all'?rcGroups.length:Number(rcCount)"));assert.ok(ui.includes('RC PYQ and external benchmark resources'));
+ assert.ok(index.includes('[...readingPractice,...readingAir1Practice,...readingAir1Batch2,...readingAir1Batch3,...readingAir1Batch4,...readingAir1Batch5,...readingAir1Batch6]'));assert.ok(ui.includes("rcCount==='all'?rcGroups.length:Number(rcCount)"));assert.ok(ui.includes('RC PYQ and external benchmark resources'));
 });
 
 test('RC batch 2: short and standalone passages with balanced five-option keys',()=>{
@@ -321,4 +321,13 @@ test('RC batch 5: six speed sets, statement truth keys and contextual antonyms',
  }
  assert.equal(groups.size,6);for(const qs of groups.values()){assert.equal(qs.length,5);assert.equal(qs.reduce((s,q)=>s+q.expected,0),230);}
  assert.deepEqual(slots,[6,6,6,6,6]);assert.deepEqual(Object.fromEntries(formats),{factual:6,'statement-combination':6,'contextual-synonym':3,'negative-stem':6,inference:6,'contextual-antonym':3});assert.equal(audit.items.length,7);assert.ok(audit.items.every(q=>q.providerKey===q.localJudgment&&q.officialKeyStatus==='unverified'&&!q.imported));
+});
+
+test('RC batch 6: narratives, passage fillers and sequence comprehension',()=>{
+ const bank=read('varc/reading-air1-batch6.json'),prior=['reading-practice','reading-air1-practice','reading-air1-batch2','reading-air1-batch3','reading-air1-batch4','reading-air1-batch5'].flatMap(f=>read('varc/'+f+'.json')),audit=read('varc/rc-source-key-audit-batch6.json');
+ const ids=new Set(read('varc/reading-comprehension.json').flatMap(m=>m.concepts).map(c=>c.id)),groups=new Map(),slots=[0,0,0,0,0];
+ assert.equal(bank.length,25);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,162);
+ for(const q of bank){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.equal(q.source,'pyq-pattern-original');assert.equal(q.passageWordCount,q.passage.trim().split(/\s+/).length);assert.ok(q.passageWordCount>=220&&q.passageWordCount<=350&&q.solution.length>80&&q.expected>0);assert.equal((q.passage.match(/\[BLANK\]/g)||[]).length,1);groups.set(q.passage,[...(groups.get(q.passage)||[]),q]);if(q.format==='passage-filler'){assert.ok(q.prompt.includes('[BLANK]'));assert.ok(q.solution.includes('Completed sentence:'));}if(q.format==='sequence'){for(const o of q.options)assert.deepEqual(o.split('–').sort(),['I','II','III','IV']);}}
+ assert.equal(groups.size,5);for(const qs of groups.values()){assert.equal(qs.length,5);assert.equal(qs.filter(q=>q.format==='passage-filler').length,1);assert.equal(qs.filter(q=>q.format==='sequence').length,1);assert.equal(qs.reduce((s,q)=>s+q.expected,0),265);}
+ assert.deepEqual(slots,[5,5,5,5,5]);assert.equal(audit.items.length,3);assert.ok(audit.items.every(q=>q.providerKey===q.localJudgment&&q.officialKeyStatus==='unverified'&&!q.imported));
 });
