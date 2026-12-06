@@ -1,0 +1,2092 @@
+[
+  {
+    "id": "QA02-18-1-P1",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "What is the highest exponent of 11 in the prime factorisation of 63!?",
+    "options": [
+      5,
+      6,
+      4,
+      63,
+      7
+    ],
+    "answer": 5,
+    "solution": "Legendre: floor(63/11)=5. Sum=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P2",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "What is the highest exponent of 5 in the prime factorisation of 75!?",
+    "options": [
+      15,
+      18,
+      19,
+      17,
+      75
+    ],
+    "answer": 18,
+    "solution": "Legendre: floor(75/5)=15; floor(75/25)=3. Sum=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P3",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "What is the highest exponent of 3 in the prime factorisation of 81!?",
+    "options": [
+      27,
+      41,
+      40,
+      39,
+      81
+    ],
+    "answer": 40,
+    "solution": "Legendre: floor(81/3)=27; floor(81/9)=9; floor(81/27)=3; floor(81/81)=1. Sum=40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P4",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "What is the highest exponent of 5 in the prime factorisation of 95!?",
+    "options": [
+      19,
+      23,
+      21,
+      22,
+      95
+    ],
+    "answer": 22,
+    "solution": "Legendre: floor(95/5)=19; floor(95/25)=3. Sum=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P5",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the highest exponent of 2 in the prime factorisation of 104!?",
+    "options": [
+      52,
+      102,
+      100,
+      104,
+      101
+    ],
+    "answer": 101,
+    "solution": "Legendre: floor(104/2)=52; floor(104/4)=26; floor(104/8)=13; floor(104/16)=6; floor(104/32)=3; floor(104/64)=1. Sum=101.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P6",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the highest exponent of 3 in the prime factorisation of 117!?",
+    "options": [
+      57,
+      39,
+      58,
+      56,
+      117
+    ],
+    "answer": 57,
+    "solution": "Legendre: floor(117/3)=39; floor(117/9)=13; floor(117/27)=4; floor(117/81)=1. Sum=57.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P7",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the highest exponent of 7 in the prime factorisation of 132!?",
+    "options": [
+      18,
+      20,
+      21,
+      19,
+      132
+    ],
+    "answer": 20,
+    "solution": "Legendre: floor(132/7)=18; floor(132/49)=2. Sum=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P8",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the highest exponent of 11 in the prime factorisation of 145!?",
+    "options": [
+      13,
+      15,
+      14,
+      145,
+      16
+    ],
+    "answer": 14,
+    "solution": "Legendre: floor(145/11)=13; floor(145/121)=1. Sum=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P9",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the highest exponent of 5 in the prime factorisation of 163!?",
+    "options": [
+      32,
+      40,
+      38,
+      39,
+      163
+    ],
+    "answer": 39,
+    "solution": "Legendre: floor(163/5)=32; floor(163/25)=6; floor(163/125)=1. Sum=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-1-P10",
+    "concept": "QA02-18-1",
+    "type": "Legendre's formula: prime exponent in a factorial",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "What is the highest exponent of 3 in the prime factorisation of 189!?",
+    "options": [
+      63,
+      94,
+      92,
+      189,
+      93
+    ],
+    "answer": 93,
+    "solution": "Legendre: floor(189/3)=63; floor(189/9)=21; floor(189/27)=7; floor(189/81)=2. Sum=93.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P1",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the largest integer t such that 40^t divides 63!.",
+    "options": [
+      14,
+      1,
+      57,
+      13,
+      15
+    ],
+    "answer": 14,
+    "solution": "40=2^3×5^1; available exponents 2: 57 (requires 3 per copy), 5: 14 (requires 1 per copy). Minimum normalized count=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P2",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the largest integer t such that 45^t divides 75!.",
+    "options": [
+      1,
+      17,
+      35,
+      18,
+      16
+    ],
+    "answer": 17,
+    "solution": "45=3^2×5^1; available exponents 3: 35 (requires 2 per copy), 5: 18 (requires 1 per copy). Minimum normalized count=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P3",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the largest integer t such that 60^t divides 81!.",
+    "options": [
+      1,
+      78,
+      19,
+      40,
+      18
+    ],
+    "answer": 19,
+    "solution": "60=2^2×3^1×5^1; available exponents 2: 78 (requires 2 per copy), 3: 40 (requires 1 per copy), 5: 19 (requires 1 per copy). Minimum normalized count=19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P4",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the largest integer t such that 72^t divides 95!.",
+    "options": [
+      1,
+      89,
+      45,
+      22,
+      21
+    ],
+    "answer": 22,
+    "solution": "72=2^3×3^2; available exponents 2: 89 (requires 3 per copy), 3: 45 (requires 2 per copy). Minimum normalized count=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P5",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the largest integer t such that 75^t divides 104!.",
+    "options": [
+      1,
+      49,
+      24,
+      11,
+      12
+    ],
+    "answer": 12,
+    "solution": "75=3^1×5^2; available exponents 3: 49 (requires 1 per copy), 5: 24 (requires 2 per copy). Minimum normalized count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P6",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the largest integer t such that 84^t divides 117!.",
+    "options": [
+      18,
+      1,
+      112,
+      57,
+      17
+    ],
+    "answer": 18,
+    "solution": "84=2^2×3^1×7^1; available exponents 2: 112 (requires 2 per copy), 3: 57 (requires 1 per copy), 7: 18 (requires 1 per copy). Minimum normalized count=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P7",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the largest integer t such that 100^t divides 132!.",
+    "options": [
+      1,
+      16,
+      130,
+      32,
+      15
+    ],
+    "answer": 16,
+    "solution": "100=2^2×5^2; available exponents 2: 130 (requires 2 per copy), 5: 32 (requires 2 per copy). Minimum normalized count=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P8",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the largest integer t such that 108^t divides 145!.",
+    "options": [
+      1,
+      142,
+      23,
+      70,
+      22
+    ],
+    "answer": 23,
+    "solution": "108=2^2×3^3; available exponents 2: 142 (requires 2 per copy), 3: 70 (requires 3 per copy). Minimum normalized count=23.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P9",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the largest integer t such that 120^t divides 163!.",
+    "options": [
+      1,
+      159,
+      80,
+      39,
+      38
+    ],
+    "answer": 39,
+    "solution": "120=2^3×3^1×5^1; available exponents 2: 159 (requires 3 per copy), 3: 80 (requires 1 per copy), 5: 39 (requires 1 per copy). Minimum normalized count=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-18-2-P10",
+    "concept": "QA02-18-2",
+    "type": "Highest power of a composite integer dividing n!",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the largest integer t such that 150^t divides 189!.",
+    "options": [
+      1,
+      183,
+      93,
+      45,
+      22
+    ],
+    "answer": 22,
+    "solution": "150=2^1×3^1×5^2; available exponents 2: 183 (requires 1 per copy), 3: 93 (requires 1 per copy), 5: 45 (requires 2 per copy). Minimum normalized count=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P1",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "How many trailing zeros does 80! have in decimal notation?",
+    "options": [
+      19,
+      8,
+      78,
+      18,
+      20
+    ],
+    "answer": 19,
+    "solution": "10=2^1×5^1; available exponents 2: 78 (requires 1 per copy), 5: 19 (requires 1 per copy). Minimum normalized count=19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P2",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "How many trailing zeros does 92! have in decimal notation?",
+    "options": [
+      9,
+      21,
+      88,
+      20,
+      22
+    ],
+    "answer": 21,
+    "solution": "10=2^1×5^1; available exponents 2: 88 (requires 1 per copy), 5: 21 (requires 1 per copy). Minimum normalized count=21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P3",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "How many trailing zeros does 98! have in decimal notation?",
+    "options": [
+      9,
+      95,
+      22,
+      21,
+      23
+    ],
+    "answer": 22,
+    "solution": "10=2^1×5^1; available exponents 2: 95 (requires 1 per copy), 5: 22 (requires 1 per copy). Minimum normalized count=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P4",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "How many trailing zeros does 112! have in decimal notation?",
+    "options": [
+      11,
+      109,
+      25,
+      26,
+      27
+    ],
+    "answer": 26,
+    "solution": "10=2^1×5^1; available exponents 2: 109 (requires 1 per copy), 5: 26 (requires 1 per copy). Minimum normalized count=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P5",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many trailing zeros does 121! have in decimal notation?",
+    "options": [
+      12,
+      116,
+      27,
+      29,
+      28
+    ],
+    "answer": 28,
+    "solution": "10=2^1×5^1; available exponents 2: 116 (requires 1 per copy), 5: 28 (requires 1 per copy). Minimum normalized count=28.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P6",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many trailing zeros does 134! have in decimal notation?",
+    "options": [
+      32,
+      13,
+      131,
+      31,
+      33
+    ],
+    "answer": 32,
+    "solution": "10=2^1×5^1; available exponents 2: 131 (requires 1 per copy), 5: 32 (requires 1 per copy). Minimum normalized count=32.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P7",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many trailing zeros does 149! have in decimal notation?",
+    "options": [
+      14,
+      35,
+      145,
+      34,
+      36
+    ],
+    "answer": 35,
+    "solution": "10=2^1×5^1; available exponents 2: 145 (requires 1 per copy), 5: 35 (requires 1 per copy). Minimum normalized count=35.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P8",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many trailing zeros does 162! have in decimal notation?",
+    "options": [
+      16,
+      159,
+      39,
+      38,
+      40
+    ],
+    "answer": 39,
+    "solution": "10=2^1×5^1; available exponents 2: 159 (requires 1 per copy), 5: 39 (requires 1 per copy). Minimum normalized count=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P9",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many trailing zeros does 180! have in decimal notation?",
+    "options": [
+      18,
+      176,
+      43,
+      44,
+      45
+    ],
+    "answer": 44,
+    "solution": "10=2^1×5^1; available exponents 2: 176 (requires 1 per copy), 5: 44 (requires 1 per copy). Minimum normalized count=44.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-1-P10",
+    "concept": "QA02-19-1",
+    "type": "Trailing zeros in decimal factorials",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many trailing zeros does 206! have in decimal notation?",
+    "options": [
+      20,
+      201,
+      49,
+      51,
+      50
+    ],
+    "answer": 50,
+    "solution": "10=2^1×5^1; available exponents 2: 201 (requires 1 per copy), 5: 50 (requires 1 per copy). Minimum normalized count=50.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P1",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing zero digits does 71! have when written in base 84?",
+    "options": [
+      11,
+      0,
+      67,
+      32,
+      10
+    ],
+    "answer": 11,
+    "solution": "84=2^2×3^1×7^1; available exponents 2: 67 (requires 2 per copy), 3: 32 (requires 1 per copy), 7: 11 (requires 1 per copy). Minimum normalized count=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P2",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing zero digits does 83! have when written in base 100?",
+    "options": [
+      0,
+      9,
+      79,
+      19,
+      8
+    ],
+    "answer": 9,
+    "solution": "100=2^2×5^2; available exponents 2: 79 (requires 2 per copy), 5: 19 (requires 2 per copy). Minimum normalized count=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P3",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing zero digits does 89! have when written in base 108?",
+    "options": [
+      0,
+      85,
+      14,
+      42,
+      13
+    ],
+    "answer": 14,
+    "solution": "108=2^2×3^3; available exponents 2: 85 (requires 2 per copy), 3: 42 (requires 3 per copy). Minimum normalized count=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P4",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing zero digits does 103! have when written in base 120?",
+    "options": [
+      0,
+      98,
+      49,
+      24,
+      23
+    ],
+    "answer": 24,
+    "solution": "120=2^3×3^1×5^1; available exponents 2: 98 (requires 3 per copy), 3: 49 (requires 1 per copy), 5: 24 (requires 1 per copy). Minimum normalized count=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P5",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing zero digits does 112! have when written in base 150?",
+    "options": [
+      0,
+      109,
+      54,
+      26,
+      13
+    ],
+    "answer": 13,
+    "solution": "150=2^1×3^1×5^2; available exponents 2: 109 (requires 1 per copy), 3: 54 (requires 1 per copy), 5: 26 (requires 2 per copy). Minimum normalized count=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P6",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing zero digits does 125! have when written in base 12?",
+    "options": [
+      59,
+      10,
+      119,
+      58,
+      60
+    ],
+    "answer": 59,
+    "solution": "12=2^2×3^1; available exponents 2: 119 (requires 2 per copy), 3: 59 (requires 1 per copy). Minimum normalized count=59.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P7",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing zero digits does 140! have when written in base 18?",
+    "options": [
+      7,
+      33,
+      137,
+      67,
+      32
+    ],
+    "answer": 33,
+    "solution": "18=2^1×3^2; available exponents 2: 137 (requires 1 per copy), 3: 67 (requires 2 per copy). Minimum normalized count=33.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P8",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing zero digits does 153! have when written in base 24?",
+    "options": [
+      6,
+      149,
+      49,
+      74,
+      48
+    ],
+    "answer": 49,
+    "solution": "24=2^3×3^1; available exponents 2: 149 (requires 3 per copy), 3: 74 (requires 1 per copy). Minimum normalized count=49.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P9",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing zero digits does 171! have when written in base 36?",
+    "options": [
+      4,
+      166,
+      84,
+      42,
+      41
+    ],
+    "answer": 42,
+    "solution": "36=2^2×3^2; available exponents 2: 166 (requires 2 per copy), 3: 84 (requires 2 per copy). Minimum normalized count=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-19-2-P10",
+    "concept": "QA02-19-2",
+    "type": "Trailing zeros in other number bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing zero digits does 197! have when written in base 40?",
+    "options": [
+      4,
+      193,
+      46,
+      48,
+      47
+    ],
+    "answer": 47,
+    "solution": "40=2^3×5^1; available exponents 2: 193 (requires 3 per copy), 5: 47 (requires 1 per copy). Minimum normalized count=47.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P1",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing decimal zeros does the integer 73!/57! have?",
+    "options": [
+      3,
+      17,
+      16,
+      4,
+      2
+    ],
+    "answer": 3,
+    "solution": "Twos: 70−53=17; fives: 16−13=3. Matched pairs=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P2",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing decimal zeros does the integer 85!/73! have?",
+    "options": [
+      11,
+      4,
+      20,
+      5,
+      3
+    ],
+    "answer": 4,
+    "solution": "Twos: 81−70=11; fives: 20−16=4. Matched pairs=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P3",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing decimal zeros does the integer 91!/78! have?",
+    "options": [
+      12,
+      21,
+      3,
+      4,
+      2
+    ],
+    "answer": 3,
+    "solution": "Twos: 86−74=12; fives: 21−18=3. Matched pairs=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P4",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing decimal zeros does the integer 105!/91! have?",
+    "options": [
+      15,
+      25,
+      5,
+      4,
+      3
+    ],
+    "answer": 4,
+    "solution": "Twos: 101−86=15; fives: 25−21=4. Matched pairs=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P5",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer 114!/99! have?",
+    "options": [
+      15,
+      26,
+      5,
+      3,
+      4
+    ],
+    "answer": 4,
+    "solution": "Twos: 110−95=15; fives: 26−22=4. Matched pairs=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P6",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer 127!/111! have?",
+    "options": [
+      5,
+      15,
+      31,
+      6,
+      4
+    ],
+    "answer": 5,
+    "solution": "Twos: 120−105=15; fives: 31−26=5. Matched pairs=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P7",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer 142!/130! have?",
+    "options": [
+      10,
+      2,
+      34,
+      3,
+      1
+    ],
+    "answer": 2,
+    "solution": "Twos: 138−128=10; fives: 34−32=2. Matched pairs=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P8",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer 155!/142! have?",
+    "options": [
+      12,
+      38,
+      4,
+      5,
+      3
+    ],
+    "answer": 4,
+    "solution": "Twos: 150−138=12; fives: 38−34=4. Matched pairs=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P9",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer 173!/159! have?",
+    "options": [
+      15,
+      41,
+      4,
+      3,
+      2
+    ],
+    "answer": 3,
+    "solution": "Twos: 168−153=15; fives: 41−38=3. Matched pairs=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-1-P10",
+    "concept": "QA02-20-1",
+    "type": "Trailing zeros of factorial ratios and interval products",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer 199!/184! have?",
+    "options": [
+      14,
+      47,
+      4,
+      2,
+      3
+    ],
+    "answer": 3,
+    "solution": "Twos: 194−180=14; fives: 47−44=3. Matched pairs=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P1",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing decimal zeros does (63!)^3 × (16!)^1 have?",
+    "options": [
+      45,
+      17,
+      186,
+      42,
+      46
+    ],
+    "answer": 45,
+    "solution": "Combined valuations: 2 → 186, 5 → 45. Minimum=45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P2",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing decimal zeros does (75!)^4 × (17!)^2 have?",
+    "options": [
+      21,
+      78,
+      314,
+      54,
+      79
+    ],
+    "answer": 78,
+    "solution": "Combined valuations: 2 → 314, 5 → 78. Minimum=78.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P3",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing decimal zeros does (81!)^2 × (18!)^3 have?",
+    "options": [
+      22,
+      204,
+      47,
+      57,
+      48
+    ],
+    "answer": 47,
+    "solution": "Combined valuations: 2 → 204, 5 → 47. Minimum=47.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P4",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many trailing decimal zeros does (95!)^3 × (19!)^4 have?",
+    "options": [
+      25,
+      331,
+      66,
+      78,
+      79
+    ],
+    "answer": 78,
+    "solution": "Combined valuations: 2 → 331, 5 → 78. Minimum=78.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P5",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does (104!)^4 × (20!)^1 have?",
+    "options": [
+      28,
+      422,
+      96,
+      101,
+      100
+    ],
+    "answer": 100,
+    "solution": "Combined valuations: 2 → 422, 5 → 100. Minimum=100.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P6",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does (117!)^2 × (21!)^2 have?",
+    "options": [
+      62,
+      31,
+      260,
+      108,
+      63
+    ],
+    "answer": 62,
+    "solution": "Combined valuations: 2 → 260, 5 → 62. Minimum=62.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P7",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does (132!)^3 × (22!)^3 have?",
+    "options": [
+      36,
+      108,
+      447,
+      128,
+      109
+    ],
+    "answer": 108,
+    "solution": "Combined valuations: 2 → 447, 5 → 108. Minimum=108.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P8",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does (145!)^4 × (23!)^4 have?",
+    "options": [
+      39,
+      644,
+      156,
+      140,
+      157
+    ],
+    "answer": 156,
+    "solution": "Combined valuations: 2 → 644, 5 → 156. Minimum=156.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P9",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does (163!)^2 × (24!)^1 have?",
+    "options": [
+      43,
+      340,
+      156,
+      82,
+      83
+    ],
+    "answer": 82,
+    "solution": "Combined valuations: 2 → 340, 5 → 82. Minimum=82.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-20-2-P10",
+    "concept": "QA02-20-2",
+    "type": "Trailing zeros of products and powers of factorials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does (189!)^3 × (25!)^2 have?",
+    "options": [
+      51,
+      593,
+      270,
+      148,
+      147
+    ],
+    "answer": 147,
+    "solution": "Combined valuations: 2 → 593, 5 → 147. Minimum=147.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P1",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 19 decimal zeros.",
+    "options": [
+      80,
+      95,
+      76,
+      79,
+      81
+    ],
+    "answer": 80,
+    "solution": "Z(79)=18 < 19, Z(80)=19 ≥ 19; smallest n=80.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P2",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 23 decimal zeros.",
+    "options": [
+      115,
+      100,
+      92,
+      99,
+      101
+    ],
+    "answer": 100,
+    "solution": "Z(99)=22 < 23, Z(100)=24 ≥ 23; smallest n=100.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P3",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 27 decimal zeros.",
+    "options": [
+      135,
+      108,
+      115,
+      114,
+      116
+    ],
+    "answer": 115,
+    "solution": "Z(114)=26 < 27, Z(115)=27 ≥ 27; smallest n=115.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P4",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 31 decimal zeros.",
+    "options": [
+      155,
+      124,
+      126,
+      125,
+      130
+    ],
+    "answer": 125,
+    "solution": "Z(124)=28 < 31, Z(125)=31 ≥ 31; smallest n=125.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P5",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 35 decimal zeros.",
+    "options": [
+      175,
+      140,
+      144,
+      146,
+      145
+    ],
+    "answer": 145,
+    "solution": "Z(144)=34 < 35, Z(145)=35 ≥ 35; smallest n=145.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P6",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 39 decimal zeros.",
+    "options": [
+      160,
+      195,
+      156,
+      159,
+      161
+    ],
+    "answer": 160,
+    "solution": "Z(159)=38 < 39, Z(160)=39 ≥ 39; smallest n=160.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P7",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 43 decimal zeros.",
+    "options": [
+      215,
+      175,
+      172,
+      174,
+      176
+    ],
+    "answer": 175,
+    "solution": "Z(174)=41 < 43, Z(175)=43 ≥ 43; smallest n=175.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P8",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 47 decimal zeros.",
+    "options": [
+      235,
+      188,
+      195,
+      194,
+      196
+    ],
+    "answer": 195,
+    "solution": "Z(194)=46 < 47, Z(195)=47 ≥ 47; smallest n=195.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P9",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 51 decimal zeros.",
+    "options": [
+      255,
+      204,
+      209,
+      210,
+      211
+    ],
+    "answer": 210,
+    "solution": "Z(209)=50 < 51, Z(210)=51 ≥ 51; smallest n=210.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-1-P10",
+    "concept": "QA02-21-1",
+    "type": "Reverse factorial: minimum n for at least k zeros",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the smallest nonnegative integer n for which n! ends in at least 55 decimal zeros.",
+    "options": [
+      275,
+      220,
+      224,
+      226,
+      225
+    ],
+    "answer": 225,
+    "solution": "Z(224)=53 < 55, Z(225)=55 ≥ 55; smallest n=225.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P1",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the number of nonnegative integers n for which n! has exactly 12 trailing decimal zeros.",
+    "options": [
+      5,
+      0,
+      1,
+      4,
+      6
+    ],
+    "answer": 5,
+    "solution": "First n=50, Z(n)=12. Plateau n=50 through 54. Count=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P2",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the sum (zero if none) of nonnegative integers n for which n! has exactly 17 trailing decimal zeros.",
+    "options": [
+      375,
+      0,
+      380,
+      390,
+      75
+    ],
+    "answer": 0,
+    "solution": "Z jumps from 16 to 18 at n=75; 17 is skipped. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P3",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the number of nonnegative integers n for which n! has exactly 23 trailing decimal zeros.",
+    "options": [
+      1,
+      4,
+      0,
+      5,
+      6
+    ],
+    "answer": 0,
+    "solution": "Z jumps from 22 to 24 at n=100; 23 is skipped. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P4",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the sum (zero if none) of nonnegative integers n for which n! has exactly 24 trailing decimal zeros.",
+    "options": [
+      500,
+      505,
+      515,
+      510,
+      100
+    ],
+    "answer": 510,
+    "solution": "First n=100, Z(n)=24. Plateau n=100 through 104. Sum=510.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P5",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the number of nonnegative integers n for which n! has exactly 25 trailing decimal zeros.",
+    "options": [
+      0,
+      1,
+      4,
+      6,
+      5
+    ],
+    "answer": 5,
+    "solution": "First n=105, Z(n)=25. Plateau n=105 through 109. Count=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P6",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the sum (zero if none) of nonnegative integers n for which n! has exactly 29 trailing decimal zeros.",
+    "options": [
+      0,
+      625,
+      630,
+      640,
+      125
+    ],
+    "answer": 0,
+    "solution": "Z jumps from 28 to 31 at n=125; 29 is skipped. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P7",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the number of nonnegative integers n for which n! has exactly 30 trailing decimal zeros.",
+    "options": [
+      1,
+      0,
+      4,
+      5,
+      6
+    ],
+    "answer": 0,
+    "solution": "Z jumps from 28 to 31 at n=125; 30 is skipped. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P8",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the sum (zero if none) of nonnegative integers n for which n! has exactly 31 trailing decimal zeros.",
+    "options": [
+      625,
+      630,
+      635,
+      640,
+      125
+    ],
+    "answer": 635,
+    "solution": "First n=125, Z(n)=31. Plateau n=125 through 129. Sum=635.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P9",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the number of nonnegative integers n for which n! has exactly 35 trailing decimal zeros.",
+    "options": [
+      0,
+      1,
+      4,
+      5,
+      6
+    ],
+    "answer": 5,
+    "solution": "First n=145, Z(n)=35. Plateau n=145 through 149. Count=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-21-2-P10",
+    "concept": "QA02-21-2",
+    "type": "Reverse factorial: exact count and skipped values",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the sum (zero if none) of nonnegative integers n for which n! has exactly 36 trailing decimal zeros.",
+    "options": [
+      750,
+      755,
+      765,
+      150,
+      0
+    ],
+    "answer": 0,
+    "solution": "Z jumps from 35 to 37 at n=150; 36 is skipped. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P1",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the smallest nonnegative integer m such that 40^2 divides m!.",
+    "options": [
+      10,
+      9,
+      11,
+      80,
+      40
+    ],
+    "answer": 10,
+    "solution": "Required prime exponents: 2: 6, 5: 2. At m=10 all requirements hold; at m=9 at least one fails. Minimum=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P2",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the smallest nonnegative integer m such that 45^3 divides m!.",
+    "options": [
+      14,
+      15,
+      16,
+      135,
+      45
+    ],
+    "answer": 15,
+    "solution": "Required prime exponents: 3: 6, 5: 3. At m=15 all requirements hold; at m=14 at least one fails. Minimum=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P3",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the smallest nonnegative integer m such that 60^4 divides m!.",
+    "options": [
+      19,
+      21,
+      20,
+      240,
+      60
+    ],
+    "answer": 20,
+    "solution": "Required prime exponents: 2: 8, 3: 4, 5: 4. At m=20 all requirements hold; at m=19 at least one fails. Minimum=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P4",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the smallest nonnegative integer m such that 72^5 divides m!.",
+    "options": [
+      23,
+      25,
+      360,
+      24,
+      72
+    ],
+    "answer": 24,
+    "solution": "Required prime exponents: 2: 15, 3: 10. At m=24 all requirements hold; at m=23 at least one fails. Minimum=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P5",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the smallest nonnegative integer m such that 75^2 divides m!.",
+    "options": [
+      19,
+      21,
+      150,
+      75,
+      20
+    ],
+    "answer": 20,
+    "solution": "Required prime exponents: 3: 2, 5: 4. At m=20 all requirements hold; at m=19 at least one fails. Minimum=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P6",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the smallest nonnegative integer m such that 84^3 divides m!.",
+    "options": [
+      21,
+      20,
+      22,
+      252,
+      84
+    ],
+    "answer": 21,
+    "solution": "Required prime exponents: 2: 6, 3: 3, 7: 3. At m=21 all requirements hold; at m=20 at least one fails. Minimum=21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P7",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the smallest nonnegative integer m such that 100^4 divides m!.",
+    "options": [
+      34,
+      35,
+      36,
+      400,
+      100
+    ],
+    "answer": 35,
+    "solution": "Required prime exponents: 2: 8, 5: 8. At m=35 all requirements hold; at m=34 at least one fails. Minimum=35.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P8",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the smallest nonnegative integer m such that 108^5 divides m!.",
+    "options": [
+      32,
+      34,
+      33,
+      540,
+      108
+    ],
+    "answer": 33,
+    "solution": "Required prime exponents: 2: 10, 3: 15. At m=33 all requirements hold; at m=32 at least one fails. Minimum=33.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P9",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the smallest nonnegative integer m such that 120^2 divides m!.",
+    "options": [
+      9,
+      11,
+      240,
+      10,
+      120
+    ],
+    "answer": 10,
+    "solution": "Required prime exponents: 2: 6, 3: 2, 5: 2. At m=10 all requirements hold; at m=9 at least one fails. Minimum=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-1-P10",
+    "concept": "QA02-22-1",
+    "type": "Smallest factorial divisible by a composite power",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the smallest nonnegative integer m such that 150^3 divides m!.",
+    "options": [
+      24,
+      26,
+      450,
+      150,
+      25
+    ],
+    "answer": 25,
+    "solution": "Required prime exponents: 2: 3, 3: 3, 5: 6. At m=25 all requirements hold; at m=24 at least one fails. Minimum=25.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P1",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer C(69,7) = 69!/(7!×62!) have?",
+    "options": [
+      0,
+      5,
+      14,
+      1,
+      2
+    ],
+    "answer": 0,
+    "solution": "Twos: 66−4−57=5. Fives: 15−1−14=0. Minimum=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P2",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer C(81,8) = 81!/(8!×73!) have?",
+    "options": [
+      2,
+      1,
+      18,
+      0,
+      3
+    ],
+    "answer": 1,
+    "solution": "Twos: 78−7−70=1. Fives: 19−1−16=2. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P3",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer C(87,9) = 87!/(9!×78!) have?",
+    "options": [
+      19,
+      2,
+      1,
+      0,
+      3
+    ],
+    "answer": 1,
+    "solution": "Twos: 82−7−74=1. Fives: 20−1−18=1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P4",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many trailing decimal zeros does the integer C(101,10) = 101!/(10!×91!) have?",
+    "options": [
+      3,
+      22,
+      2,
+      1,
+      0
+    ],
+    "answer": 1,
+    "solution": "Twos: 97−8−86=3. Fives: 24−2−21=1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P5",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many trailing decimal zeros does the integer C(110,11) = 110!/(11!×99!) have?",
+    "options": [
+      24,
+      3,
+      1,
+      4,
+      2
+    ],
+    "answer": 2,
+    "solution": "Twos: 105−8−95=2. Fives: 26−2−22=2. Minimum=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P6",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many trailing decimal zeros does the integer C(123,3) = 123!/(3!×120!) have?",
+    "options": [
+      0,
+      28,
+      1,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "Twos: 117−1−116=0. Fives: 28−0−28=0. Minimum=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P7",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many trailing decimal zeros does the integer C(138,4) = 138!/(4!×134!) have?",
+    "options": [
+      33,
+      1,
+      2,
+      0,
+      3
+    ],
+    "answer": 1,
+    "solution": "Twos: 135−3−131=1. Fives: 33−0−32=1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P8",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many trailing decimal zeros does the integer C(151,5) = 151!/(5!×146!) have?",
+    "options": [
+      1,
+      36,
+      0,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "Twos: 146−3−143=0. Fives: 37−1−35=1. Minimum=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P9",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many trailing decimal zeros does the integer C(169,6) = 169!/(6!×163!) have?",
+    "options": [
+      2,
+      39,
+      1,
+      0,
+      3
+    ],
+    "answer": 0,
+    "solution": "Twos: 165−4−159=2. Fives: 40−1−39=0. Minimum=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-22-2-P10",
+    "concept": "QA02-22-2",
+    "type": "Trailing zeros of binomial coefficients",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many trailing decimal zeros does the integer C(195,7) = 195!/(7!×188!) have?",
+    "options": [
+      4,
+      46,
+      2,
+      0,
+      1
+    ],
+    "answer": 1,
+    "solution": "Twos: 191−4−183=4. Fives: 47−1−45=1. Minimum=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P1",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of 20!.",
+    "options": [
+      4,
+      1,
+      0,
+      2,
+      6
+    ],
+    "answer": 4,
+    "solution": "Strip all twos and fives: v₂=18, v₅=4, remaining product residue=1. Restore 14 surplus twos (residue 4); final digit=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P2",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of 23!.",
+    "options": [
+      3,
+      4,
+      8,
+      0,
+      2
+    ],
+    "answer": 4,
+    "solution": "Strip all twos and fives: v₂=19, v₅=4, remaining product residue=3. Restore 15 surplus twos (residue 8); final digit=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P3",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of 26!.",
+    "options": [
+      7,
+      2,
+      4,
+      0,
+      6
+    ],
+    "answer": 4,
+    "solution": "Strip all twos and fives: v₂=23, v₅=6, remaining product residue=7. Restore 17 surplus twos (residue 2); final digit=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P4",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of 29!.",
+    "options": [
+      7,
+      8,
+      0,
+      6,
+      2
+    ],
+    "answer": 6,
+    "solution": "Strip all twos and fives: v₂=25, v₅=6, remaining product residue=7. Restore 19 surplus twos (residue 8); final digit=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P5",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 32!.",
+    "options": [
+      1,
+      0,
+      2,
+      4,
+      6
+    ],
+    "answer": 6,
+    "solution": "Strip all twos and fives: v₂=31, v₅=7, remaining product residue=1. Restore 24 surplus twos (residue 6); final digit=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P6",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 35!.",
+    "options": [
+      2,
+      7,
+      6,
+      0,
+      4
+    ],
+    "answer": 2,
+    "solution": "Strip all twos and fives: v₂=32, v₅=8, remaining product residue=7. Restore 24 surplus twos (residue 6); final digit=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P7",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 38!.",
+    "options": [
+      9,
+      2,
+      8,
+      0,
+      4
+    ],
+    "answer": 2,
+    "solution": "Strip all twos and fives: v₂=35, v₅=8, remaining product residue=9. Restore 27 surplus twos (residue 8); final digit=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P8",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 41!.",
+    "options": [
+      1,
+      0,
+      2,
+      4,
+      6
+    ],
+    "answer": 2,
+    "solution": "Strip all twos and fives: v₂=38, v₅=9, remaining product residue=1. Restore 29 surplus twos (residue 2); final digit=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P9",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 44!.",
+    "options": [
+      3,
+      6,
+      0,
+      8,
+      2
+    ],
+    "answer": 8,
+    "solution": "Strip all twos and fives: v₂=41, v₅=9, remaining product residue=3. Restore 32 surplus twos (residue 6); final digit=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-23-1-P10",
+    "concept": "QA02-23-1",
+    "type": "Last nonzero digit of a factorial",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero decimal digit of 47!.",
+    "options": [
+      7,
+      6,
+      0,
+      4,
+      2
+    ],
+    "answer": 2,
+    "solution": "Strip all twos and fives: v₂=42, v₅=10, remaining product residue=7. Restore 32 surplus twos (residue 6); final digit=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]
