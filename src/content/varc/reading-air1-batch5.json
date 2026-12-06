@@ -1,0 +1,902 @@
+[
+  {
+    "id": "rc-air1-b5-p1-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A cooperative that sells household appliances opened a repair counter in one of its stores. Its managers expected the counter to reduce the number of damaged appliances discarded by customers. At first, they counted every item brought to the counter as a potential saving. After several weeks, a technician pointed out that some items were collected unrepaired because replacement parts were unavailable. Others were repaired but returned with a different fault shortly afterwards.\n\nThe cooperative revised its records to distinguish items received, successful repairs and repairs that remained effective after three months. The new measure was more stringent than the original count. It also required additional follow-up with customers. The managers nevertheless considered the extra work worthwhile because the figures were intended to guide decisions about expanding the counter.\n\nA separate question concerned the financial viability of the service. Repairs that were inexpensive for customers were not necessarily inexpensive for the cooperative to provide. Some required substantial technician time or costly parts. The managers therefore kept environmental outcomes and operating costs as separate measures. They did not assume that a successful repair service had to generate a profit on every transaction, but they wanted to know what resources would be needed to maintain it over time.",
+    "passageTitle": "The repair counter",
+    "prompt": "What prompted the cooperative to revise its records?",
+    "options": [
+      "Customers stopped bringing damaged items to the store.",
+      "The technician found that all repairs were too expensive.",
+      "The cooperative decided to sell only replacement parts.",
+      "The number received did not reliably represent durable successful repairs.",
+      "The managers had already measured operating profit."
+    ],
+    "answer": "The number received did not reliably represent durable successful repairs.",
+    "solution": "P1 distinguishes reception from repair and lasting repair. The other alternatives either reverse the account or introduce decisions and results absent from it.",
+    "expected": 100,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Consumer economics",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 206,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b5-p1-q2",
+    "type": "Statement combination",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A cooperative that sells household appliances opened a repair counter in one of its stores. Its managers expected the counter to reduce the number of damaged appliances discarded by customers. At first, they counted every item brought to the counter as a potential saving. After several weeks, a technician pointed out that some items were collected unrepaired because replacement parts were unavailable. Others were repaired but returned with a different fault shortly afterwards.\n\nThe cooperative revised its records to distinguish items received, successful repairs and repairs that remained effective after three months. The new measure was more stringent than the original count. It also required additional follow-up with customers. The managers nevertheless considered the extra work worthwhile because the figures were intended to guide decisions about expanding the counter.\n\nA separate question concerned the financial viability of the service. Repairs that were inexpensive for customers were not necessarily inexpensive for the cooperative to provide. Some required substantial technician time or costly parts. The managers therefore kept environmental outcomes and operating costs as separate measures. They did not assume that a successful repair service had to generate a profit on every transaction, but they wanted to know what resources would be needed to maintain it over time.",
+    "passageTitle": "The repair counter",
+    "prompt": "Which statements are supported?\nI. Some appliances were collected without being repaired.\nII. The revised measure required less follow-up than the original measure.\nIII. The managers evaluated environmental outcomes separately from operating costs.",
+    "options": [
+      "Only I and III",
+      "Only I",
+      "Only II",
+      "Only II and III",
+      "All I, II and III"
+    ],
+    "answer": "Only I and III",
+    "solution": "I is supported by the unavailable-parts example. II is contradicted by P2, which says follow-up required extra work. III is supported by P3, which separates environmental outcomes from cost.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Consumer economics",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 206,
+    "format": "statement-combination",
+    "statementTruth": [
+      true,
+      false,
+      true
+    ],
+    "statements": [
+      "Some appliances were collected without being repaired.",
+      "The revised measure required less follow-up than the original measure.",
+      "The managers evaluated environmental outcomes separately from operating costs."
+    ]
+  },
+  {
+    "id": "rc-air1-b5-p1-q3",
+    "type": "Contextual synonym",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Easy",
+    "passage": "A cooperative that sells household appliances opened a repair counter in one of its stores. Its managers expected the counter to reduce the number of damaged appliances discarded by customers. At first, they counted every item brought to the counter as a potential saving. After several weeks, a technician pointed out that some items were collected unrepaired because replacement parts were unavailable. Others were repaired but returned with a different fault shortly afterwards.\n\nThe cooperative revised its records to distinguish items received, successful repairs and repairs that remained effective after three months. The new measure was more stringent than the original count. It also required additional follow-up with customers. The managers nevertheless considered the extra work worthwhile because the figures were intended to guide decisions about expanding the counter.\n\nA separate question concerned the financial viability of the service. Repairs that were inexpensive for customers were not necessarily inexpensive for the cooperative to provide. Some required substantial technician time or costly parts. The managers therefore kept environmental outcomes and operating costs as separate measures. They did not assume that a successful repair service had to generate a profit on every transaction, but they wanted to know what resources would be needed to maintain it over time.",
+    "passageTitle": "The repair counter",
+    "prompt": "In context, stringent most nearly means:",
+    "options": [
+      "Financially rewarding.",
+      "Quicker to calculate.",
+      "Less comprehensive.",
+      "Difficult to understand.",
+      "Demanding stricter standards."
+    ],
+    "answer": "Demanding stricter standards.",
+    "solution": "The revised measure counts sustained success rather than mere receipt; it sets a stricter criterion. The text does not equate strictness with profit, speed, coverage or obscurity.",
+    "expected": 20,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Consumer economics",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 206,
+    "format": "contextual-synonym"
+  },
+  {
+    "id": "rc-air1-b5-p1-q4",
+    "type": "NOT, EXCEPT and false-statement questions",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Easy",
+    "passage": "A cooperative that sells household appliances opened a repair counter in one of its stores. Its managers expected the counter to reduce the number of damaged appliances discarded by customers. At first, they counted every item brought to the counter as a potential saving. After several weeks, a technician pointed out that some items were collected unrepaired because replacement parts were unavailable. Others were repaired but returned with a different fault shortly afterwards.\n\nThe cooperative revised its records to distinguish items received, successful repairs and repairs that remained effective after three months. The new measure was more stringent than the original count. It also required additional follow-up with customers. The managers nevertheless considered the extra work worthwhile because the figures were intended to guide decisions about expanding the counter.\n\nA separate question concerned the financial viability of the service. Repairs that were inexpensive for customers were not necessarily inexpensive for the cooperative to provide. Some required substantial technician time or costly parts. The managers therefore kept environmental outcomes and operating costs as separate measures. They did not assume that a successful repair service had to generate a profit on every transaction, but they wanted to know what resources would be needed to maintain it over time.",
+    "passageTitle": "The repair counter",
+    "prompt": "All the following are supported EXCEPT:",
+    "options": [
+      "Some repairs required costly parts.",
+      "Every successful repair generated a profit for the cooperative.",
+      "Some repaired items developed another fault.",
+      "The revised records involved customer follow-up.",
+      "The managers wanted to estimate resources required for continuation."
+    ],
+    "answer": "Every successful repair generated a profit for the cooperative.",
+    "solution": "P3 explicitly rejects the assumption that every repair must be profitable. The remaining four claims appear in P1–P3.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Consumer economics",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 206,
+    "format": "negative-stem"
+  },
+  {
+    "id": "rc-air1-b5-p1-q5",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "A cooperative that sells household appliances opened a repair counter in one of its stores. Its managers expected the counter to reduce the number of damaged appliances discarded by customers. At first, they counted every item brought to the counter as a potential saving. After several weeks, a technician pointed out that some items were collected unrepaired because replacement parts were unavailable. Others were repaired but returned with a different fault shortly afterwards.\n\nThe cooperative revised its records to distinguish items received, successful repairs and repairs that remained effective after three months. The new measure was more stringent than the original count. It also required additional follow-up with customers. The managers nevertheless considered the extra work worthwhile because the figures were intended to guide decisions about expanding the counter.\n\nA separate question concerned the financial viability of the service. Repairs that were inexpensive for customers were not necessarily inexpensive for the cooperative to provide. Some required substantial technician time or costly parts. The managers therefore kept environmental outcomes and operating costs as separate measures. They did not assume that a successful repair service had to generate a profit on every transaction, but they wanted to know what resources would be needed to maintain it over time.",
+    "passageTitle": "The repair counter",
+    "prompt": "Which measure would best assess the original environmental objective?",
+    "options": [
+      "The total number of customer enquiries about repair.",
+      "The value of parts purchased for the counter.",
+      "The number of appliances still in use because of repairs after a defined follow-up period.",
+      "The number of technicians trained to repair appliances.",
+      "Revenue received from repairs in the opening week."
+    ],
+    "answer": "The number of appliances still in use because of repairs after a defined follow-up period.",
+    "solution": "Continued use attributable to repair addresses avoided disposal; enquiries, parts, training and revenue are inputs or proxies rather than the intended outcome.",
+    "expected": 35,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Consumer economics",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 206,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b5-p2-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A local museum replaced several lengthy exhibit labels with short descriptions written in plain language. It hoped that visitors unfamiliar with the subject would find the displays easier to understand. The new labels were tested with two groups: visitors who had previously studied the subject and visitors with little background knowledge. Both groups could locate basic information more quickly, but experienced visitors reported that the labels no longer answered some of their detailed questions.\n\nInstead of restoring the original labels throughout the gallery, the museum introduced a second layer of information. Each short label remained visible beside the exhibit, and a printed guide containing more detailed explanations was available at the entrance. The curator deliberately avoided making the detailed material accessible only through a mobile application, since not every visitor carried a suitable device.\n\nDuring the next trial, the museum examined whether visitors could find the information they wanted, not merely whether they spent more time reading. A visitor who quickly obtained the desired information might spend less time at a label precisely because it was effective. The curator argued that the duration of an interaction should be interpreted in relation to its purpose. The museum retained the two-layer arrangement while continuing to revise explanations that visitors found confusing.",
+    "passageTitle": "An exhibition for different readers",
+    "prompt": "Why was a printed detailed guide made available?",
+    "options": [
+      "Experienced visitors could not read the short labels.",
+      "Not every visitor had a device suitable for accessing digital material.",
+      "The museum stopped offering detailed explanations.",
+      "Visitors preferred applications to printed guides.",
+      "The museum wanted all visitors to read every detail."
+    ],
+    "answer": "Not every visitor had a device suitable for accessing digital material.",
+    "solution": "P2 directly explains the device-access issue. The other options contradict the arrangement or attribute unsupported preferences and objectives.",
+    "expected": 100,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Culture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 209,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b5-p2-q2",
+    "type": "Statement combination",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A local museum replaced several lengthy exhibit labels with short descriptions written in plain language. It hoped that visitors unfamiliar with the subject would find the displays easier to understand. The new labels were tested with two groups: visitors who had previously studied the subject and visitors with little background knowledge. Both groups could locate basic information more quickly, but experienced visitors reported that the labels no longer answered some of their detailed questions.\n\nInstead of restoring the original labels throughout the gallery, the museum introduced a second layer of information. Each short label remained visible beside the exhibit, and a printed guide containing more detailed explanations was available at the entrance. The curator deliberately avoided making the detailed material accessible only through a mobile application, since not every visitor carried a suitable device.\n\nDuring the next trial, the museum examined whether visitors could find the information they wanted, not merely whether they spent more time reading. A visitor who quickly obtained the desired information might spend less time at a label precisely because it was effective. The curator argued that the duration of an interaction should be interpreted in relation to its purpose. The museum retained the two-layer arrangement while continuing to revise explanations that visitors found confusing.",
+    "passageTitle": "An exhibition for different readers",
+    "prompt": "Which statements are supported?\nI. Only inexperienced visitors located basic information faster.\nII. Some experienced visitors wanted detail that the short labels omitted.\nIII. The museum assessed whether visitors obtained the information they wanted.",
+    "options": [
+      "Only I",
+      "Only II",
+      "Only I and III",
+      "All I, II and III",
+      "Only II and III"
+    ],
+    "answer": "Only II and III",
+    "solution": "I is contradicted: both groups located basic information faster. II follows from P1's reported loss of detail. III follows from P3's evaluation criterion.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Culture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 209,
+    "format": "statement-combination",
+    "statementTruth": [
+      false,
+      true,
+      true
+    ],
+    "statements": [
+      "Only inexperienced visitors located basic information faster.",
+      "Some experienced visitors wanted detail that the short labels omitted.",
+      "The museum assessed whether visitors obtained the information they wanted."
+    ]
+  },
+  {
+    "id": "rc-air1-b5-p2-q3",
+    "type": "Contextual antonym",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Easy",
+    "passage": "A local museum replaced several lengthy exhibit labels with short descriptions written in plain language. It hoped that visitors unfamiliar with the subject would find the displays easier to understand. The new labels were tested with two groups: visitors who had previously studied the subject and visitors with little background knowledge. Both groups could locate basic information more quickly, but experienced visitors reported that the labels no longer answered some of their detailed questions.\n\nInstead of restoring the original labels throughout the gallery, the museum introduced a second layer of information. Each short label remained visible beside the exhibit, and a printed guide containing more detailed explanations was available at the entrance. The curator deliberately avoided making the detailed material accessible only through a mobile application, since not every visitor carried a suitable device.\n\nDuring the next trial, the museum examined whether visitors could find the information they wanted, not merely whether they spent more time reading. A visitor who quickly obtained the desired information might spend less time at a label precisely because it was effective. The curator argued that the duration of an interaction should be interpreted in relation to its purpose. The museum retained the two-layer arrangement while continuing to revise explanations that visitors found confusing.",
+    "passageTitle": "An exhibition for different readers",
+    "prompt": "Which word is most nearly opposite to lengthy as used in P1?",
+    "options": [
+      "Precise",
+      "Accessible",
+      "Brief",
+      "Technical",
+      "Detailed"
+    ],
+    "answer": "Brief",
+    "solution": "Lengthy concerns extent of wording; brief is its direct contextual opposite. Precise and accessible describe other properties, while technical and detailed need not be long.",
+    "expected": 20,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Culture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 209,
+    "format": "contextual-antonym"
+  },
+  {
+    "id": "rc-air1-b5-p2-q4",
+    "type": "NOT, EXCEPT and false-statement questions",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A local museum replaced several lengthy exhibit labels with short descriptions written in plain language. It hoped that visitors unfamiliar with the subject would find the displays easier to understand. The new labels were tested with two groups: visitors who had previously studied the subject and visitors with little background knowledge. Both groups could locate basic information more quickly, but experienced visitors reported that the labels no longer answered some of their detailed questions.\n\nInstead of restoring the original labels throughout the gallery, the museum introduced a second layer of information. Each short label remained visible beside the exhibit, and a printed guide containing more detailed explanations was available at the entrance. The curator deliberately avoided making the detailed material accessible only through a mobile application, since not every visitor carried a suitable device.\n\nDuring the next trial, the museum examined whether visitors could find the information they wanted, not merely whether they spent more time reading. A visitor who quickly obtained the desired information might spend less time at a label precisely because it was effective. The curator argued that the duration of an interaction should be interpreted in relation to its purpose. The museum retained the two-layer arrangement while continuing to revise explanations that visitors found confusing.",
+    "passageTitle": "An exhibition for different readers",
+    "prompt": "Which statement is FALSE according to the passage?",
+    "options": [
+      "The museum required a mobile application to access detailed explanations.",
+      "Both groups found basic information more quickly.",
+      "Experienced visitors wanted some additional details.",
+      "Short labels remained beside exhibits.",
+      "A shorter reading time could indicate effective communication."
+    ],
+    "answer": "The museum required a mobile application to access detailed explanations.",
+    "solution": "P2 explicitly says the curator avoided mobile-only detail. All other options are supported by P1–P3.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Culture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 209,
+    "format": "negative-stem"
+  },
+  {
+    "id": "rc-air1-b5-p2-q5",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "A local museum replaced several lengthy exhibit labels with short descriptions written in plain language. It hoped that visitors unfamiliar with the subject would find the displays easier to understand. The new labels were tested with two groups: visitors who had previously studied the subject and visitors with little background knowledge. Both groups could locate basic information more quickly, but experienced visitors reported that the labels no longer answered some of their detailed questions.\n\nInstead of restoring the original labels throughout the gallery, the museum introduced a second layer of information. Each short label remained visible beside the exhibit, and a printed guide containing more detailed explanations was available at the entrance. The curator deliberately avoided making the detailed material accessible only through a mobile application, since not every visitor carried a suitable device.\n\nDuring the next trial, the museum examined whether visitors could find the information they wanted, not merely whether they spent more time reading. A visitor who quickly obtained the desired information might spend less time at a label precisely because it was effective. The curator argued that the duration of an interaction should be interpreted in relation to its purpose. The museum retained the two-layer arrangement while continuing to revise explanations that visitors found confusing.",
+    "passageTitle": "An exhibition for different readers",
+    "prompt": "Which inference is best supported?",
+    "options": [
+      "The museum considers detailed explanations unnecessary for experienced visitors.",
+      "Visitors with devices always prefer reading digitally.",
+      "Shorter labels make every visitor understand every exhibit.",
+      "An increase in reading time is not necessarily evidence of improved information access.",
+      "Printed guides are inherently more accurate than electronic ones."
+    ],
+    "answer": "An increase in reading time is not necessarily evidence of improved information access.",
+    "solution": "P3 says a successful interaction may take less time. The other options overstate the effects of simplification or invent format preferences and accuracy differences.",
+    "expected": 35,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Culture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 209,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b5-p3-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A farming association established a small trial to compare two irrigation schedules. The first schedule delivered water at regular intervals, while the second adjusted delivery according to readings of soil moisture. The association recorded the amount of water supplied and the quantity of produce harvested from each plot. The plots had different areas, so total harvest quantities could not be compared without adjustment.\n\nThe report therefore presented harvest per unit of cultivated area. Under this measure, the two schedules produced similar results, although the moisture-based schedule used less water per unit of area. The researchers described the finding as preliminary because the trial covered only one growing season and a single crop. They also noted that the equipment needed to measure moisture would introduce costs that were not included in the comparison.\n\nThe association considered extending the trial to farms with different soil conditions. Its aim was to discover whether the observed water saving could be sustained without reducing the harvest. It did not propose requiring every farmer to purchase monitoring equipment immediately. The report emphasised that an intervention can be promising in physical terms without being financially viable in every setting. Decisions about adoption would require information about local water availability, the cost of equipment and the reliability of the readings.",
+    "passageTitle": "A different way to count harvests",
+    "prompt": "Why did the report use harvest per unit of area?",
+    "options": [
+      "The plots grew different crops.",
+      "The researchers did not measure the total harvest.",
+      "The plots differed in cultivated area.",
+      "The equipment measured area rather than moisture.",
+      "Both irrigation schedules supplied identical quantities of water."
+    ],
+    "answer": "The plots differed in cultivated area.",
+    "solution": "P1 explicitly states the differing plot sizes; the adjustment avoids comparing totals without a common denominator. Other alternatives contradict the stated design or invent a reason.",
+    "expected": 100,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Agriculture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 212,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b5-p3-q2",
+    "type": "Statement combination",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A farming association established a small trial to compare two irrigation schedules. The first schedule delivered water at regular intervals, while the second adjusted delivery according to readings of soil moisture. The association recorded the amount of water supplied and the quantity of produce harvested from each plot. The plots had different areas, so total harvest quantities could not be compared without adjustment.\n\nThe report therefore presented harvest per unit of cultivated area. Under this measure, the two schedules produced similar results, although the moisture-based schedule used less water per unit of area. The researchers described the finding as preliminary because the trial covered only one growing season and a single crop. They also noted that the equipment needed to measure moisture would introduce costs that were not included in the comparison.\n\nThe association considered extending the trial to farms with different soil conditions. Its aim was to discover whether the observed water saving could be sustained without reducing the harvest. It did not propose requiring every farmer to purchase monitoring equipment immediately. The report emphasised that an intervention can be promising in physical terms without being financially viable in every setting. Decisions about adoption would require information about local water availability, the cost of equipment and the reliability of the readings.",
+    "passageTitle": "A different way to count harvests",
+    "prompt": "Which statements are supported?\nI. The trial compared several crops.\nII. The moisture-based schedule used less water per unit of area.\nIII. The reported comparison included the cost of monitoring equipment.",
+    "options": [
+      "Only I",
+      "Only II",
+      "Only I and II",
+      "Only II and III",
+      "All I, II and III"
+    ],
+    "answer": "Only II",
+    "solution": "I is false: the trial covered one crop. II is true according to P2. III is false: equipment costs were not included.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Agriculture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 212,
+    "format": "statement-combination",
+    "statementTruth": [
+      false,
+      true,
+      false
+    ],
+    "statements": [
+      "The trial compared several crops.",
+      "The moisture-based schedule used less water per unit of area.",
+      "The reported comparison included the cost of monitoring equipment."
+    ]
+  },
+  {
+    "id": "rc-air1-b5-p3-q3",
+    "type": "Contextual synonym",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Easy",
+    "passage": "A farming association established a small trial to compare two irrigation schedules. The first schedule delivered water at regular intervals, while the second adjusted delivery according to readings of soil moisture. The association recorded the amount of water supplied and the quantity of produce harvested from each plot. The plots had different areas, so total harvest quantities could not be compared without adjustment.\n\nThe report therefore presented harvest per unit of cultivated area. Under this measure, the two schedules produced similar results, although the moisture-based schedule used less water per unit of area. The researchers described the finding as preliminary because the trial covered only one growing season and a single crop. They also noted that the equipment needed to measure moisture would introduce costs that were not included in the comparison.\n\nThe association considered extending the trial to farms with different soil conditions. Its aim was to discover whether the observed water saving could be sustained without reducing the harvest. It did not propose requiring every farmer to purchase monitoring equipment immediately. The report emphasised that an intervention can be promising in physical terms without being financially viable in every setting. Decisions about adoption would require information about local water availability, the cost of equipment and the reliability of the readings.",
+    "passageTitle": "A different way to count harvests",
+    "prompt": "Preliminary most nearly means:",
+    "options": [
+      "Conclusive",
+      "Unrelated",
+      "Retrospective",
+      "Provisional",
+      "Exhaustive"
+    ],
+    "answer": "Provisional",
+    "solution": "One season and one crop limit the findings. Preliminary means initial and subject to further investigation; it does not mean conclusive, unrelated, backward-looking or comprehensive.",
+    "expected": 20,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Agriculture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 212,
+    "format": "contextual-synonym"
+  },
+  {
+    "id": "rc-air1-b5-p3-q4",
+    "type": "NOT, EXCEPT and false-statement questions",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A farming association established a small trial to compare two irrigation schedules. The first schedule delivered water at regular intervals, while the second adjusted delivery according to readings of soil moisture. The association recorded the amount of water supplied and the quantity of produce harvested from each plot. The plots had different areas, so total harvest quantities could not be compared without adjustment.\n\nThe report therefore presented harvest per unit of cultivated area. Under this measure, the two schedules produced similar results, although the moisture-based schedule used less water per unit of area. The researchers described the finding as preliminary because the trial covered only one growing season and a single crop. They also noted that the equipment needed to measure moisture would introduce costs that were not included in the comparison.\n\nThe association considered extending the trial to farms with different soil conditions. Its aim was to discover whether the observed water saving could be sustained without reducing the harvest. It did not propose requiring every farmer to purchase monitoring equipment immediately. The report emphasised that an intervention can be promising in physical terms without being financially viable in every setting. Decisions about adoption would require information about local water availability, the cost of equipment and the reliability of the readings.",
+    "passageTitle": "A different way to count harvests",
+    "prompt": "All are mentioned as relevant to adoption EXCEPT:",
+    "options": [
+      "Local water availability.",
+      "Monitoring equipment cost.",
+      "Reliability of readings.",
+      "Whether water savings can be sustained without reducing yield.",
+      "The colour of the harvested produce."
+    ],
+    "answer": "The colour of the harvested produce.",
+    "solution": "P3 identifies the latter four considerations. Produce colour does not appear as an adoption criterion, so it is the exception.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Agriculture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 212,
+    "format": "negative-stem"
+  },
+  {
+    "id": "rc-air1-b5-p3-q5",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "A farming association established a small trial to compare two irrigation schedules. The first schedule delivered water at regular intervals, while the second adjusted delivery according to readings of soil moisture. The association recorded the amount of water supplied and the quantity of produce harvested from each plot. The plots had different areas, so total harvest quantities could not be compared without adjustment.\n\nThe report therefore presented harvest per unit of cultivated area. Under this measure, the two schedules produced similar results, although the moisture-based schedule used less water per unit of area. The researchers described the finding as preliminary because the trial covered only one growing season and a single crop. They also noted that the equipment needed to measure moisture would introduce costs that were not included in the comparison.\n\nThe association considered extending the trial to farms with different soil conditions. Its aim was to discover whether the observed water saving could be sustained without reducing the harvest. It did not propose requiring every farmer to purchase monitoring equipment immediately. The report emphasised that an intervention can be promising in physical terms without being financially viable in every setting. Decisions about adoption would require information about local water availability, the cost of equipment and the reliability of the readings.",
+    "passageTitle": "A different way to count harvests",
+    "prompt": "Which conclusion is justified by the trial alone?",
+    "options": [
+      "The moisture-based schedule showed water-saving potential for the tested crop and conditions.",
+      "The moisture-based schedule is financially superior on every farm.",
+      "The regular schedule reduces yield under all conditions.",
+      "Every farmer should purchase moisture sensors now.",
+      "The new schedule was shown to work equally well across different soil types."
+    ],
+    "answer": "The moisture-based schedule showed water-saving potential for the tested crop and conditions.",
+    "solution": "P2 reports similar area-adjusted yield and lower water use in a limited trial. Financial costs and other conditions remain untested; universal claims exceed the evidence.",
+    "expected": 35,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Agriculture",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 212,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b5-p4-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A training organisation offered a short course on preparing presentations. Participants practised organising an argument, speaking without reading directly from notes and responding to audience questions. At the end of the course, an assessor awarded scores for each of these skills. Participants were also asked how confident they felt about giving presentations.\n\nThe organisation initially combined confidence ratings and assessor scores into a single overall measure. A trainer objected that the two measures described different things. A participant might become more confident without becoming substantially more skilful, or might become more skilful while recognising limitations that had previously gone unnoticed. Combining the scores could conceal these patterns.\n\nThe next course therefore reported the two outcomes separately. Assessors used the same scoring criteria at the beginning and end, while participants completed the confidence questionnaire independently. The organisation did not treat confidence as irrelevant. People who avoid speaking because of anxiety may benefit from greater willingness to participate. Nevertheless, a high confidence rating could not substitute for evidence that a person was able to communicate an argument effectively.\n\nThe trainers planned to evaluate whether the improvements persisted when participants gave presentations in settings different from the workshop. Until then, they described the results as evidence of performance on the assessed tasks rather than proof of competence in every speaking situation.",
+    "passageTitle": "A workshop with two measures of success",
+    "prompt": "How did the organisation initially report outcomes?",
+    "options": [
+      "It assessed only the ability to answer audience questions.",
+      "It used no confidence questionnaire.",
+      "It reported confidence and skill separately from the beginning.",
+      "It assessed presentations only in unfamiliar external settings.",
+      "It combined confidence ratings and assessor scores into one measure."
+    ],
+    "answer": "It combined confidence ratings and assessor scores into one measure.",
+    "solution": "P2 explicitly describes the initial combined measure. The other choices misstate the skills assessed, questionnaire, sequence or assessment setting.",
+    "expected": 100,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Education",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 218,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b5-p4-q2",
+    "type": "Statement combination",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A training organisation offered a short course on preparing presentations. Participants practised organising an argument, speaking without reading directly from notes and responding to audience questions. At the end of the course, an assessor awarded scores for each of these skills. Participants were also asked how confident they felt about giving presentations.\n\nThe organisation initially combined confidence ratings and assessor scores into a single overall measure. A trainer objected that the two measures described different things. A participant might become more confident without becoming substantially more skilful, or might become more skilful while recognising limitations that had previously gone unnoticed. Combining the scores could conceal these patterns.\n\nThe next course therefore reported the two outcomes separately. Assessors used the same scoring criteria at the beginning and end, while participants completed the confidence questionnaire independently. The organisation did not treat confidence as irrelevant. People who avoid speaking because of anxiety may benefit from greater willingness to participate. Nevertheless, a high confidence rating could not substitute for evidence that a person was able to communicate an argument effectively.\n\nThe trainers planned to evaluate whether the improvements persisted when participants gave presentations in settings different from the workshop. Until then, they described the results as evidence of performance on the assessed tasks rather than proof of competence in every speaking situation.",
+    "passageTitle": "A workshop with two measures of success",
+    "prompt": "Which statements are supported?\nI. Confidence and skill may change differently.\nII. Assessors used the same criteria before and after the revised course.\nIII. The results established competence in every speaking situation.",
+    "options": [
+      "Only I",
+      "Only III",
+      "Only I and II",
+      "Only II and III",
+      "All I, II and III"
+    ],
+    "answer": "Only I and II",
+    "solution": "I follows from the trainer's objection in P2. II follows from P3's identical criteria. III is false: the final paragraph explicitly limits evidence to assessed tasks.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Education",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 218,
+    "format": "statement-combination",
+    "statementTruth": [
+      true,
+      true,
+      false
+    ],
+    "statements": [
+      "Confidence and skill may change differently.",
+      "Assessors used the same criteria before and after the revised course.",
+      "The results established competence in every speaking situation."
+    ]
+  },
+  {
+    "id": "rc-air1-b5-p4-q3",
+    "type": "Contextual antonym",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Easy",
+    "passage": "A training organisation offered a short course on preparing presentations. Participants practised organising an argument, speaking without reading directly from notes and responding to audience questions. At the end of the course, an assessor awarded scores for each of these skills. Participants were also asked how confident they felt about giving presentations.\n\nThe organisation initially combined confidence ratings and assessor scores into a single overall measure. A trainer objected that the two measures described different things. A participant might become more confident without becoming substantially more skilful, or might become more skilful while recognising limitations that had previously gone unnoticed. Combining the scores could conceal these patterns.\n\nThe next course therefore reported the two outcomes separately. Assessors used the same scoring criteria at the beginning and end, while participants completed the confidence questionnaire independently. The organisation did not treat confidence as irrelevant. People who avoid speaking because of anxiety may benefit from greater willingness to participate. Nevertheless, a high confidence rating could not substitute for evidence that a person was able to communicate an argument effectively.\n\nThe trainers planned to evaluate whether the improvements persisted when participants gave presentations in settings different from the workshop. Until then, they described the results as evidence of performance on the assessed tasks rather than proof of competence in every speaking situation.",
+    "passageTitle": "A workshop with two measures of success",
+    "prompt": "Which is the closest contextual antonym of substitute in 'could not substitute for evidence'?",
+    "options": [
+      "Supplement",
+      "Replace",
+      "Displace",
+      "Stand in for",
+      "Take the place of"
+    ],
+    "answer": "Supplement",
+    "solution": "Substituting means replacing; supplementing means adding to something without replacing it. The four other expressions are synonyms of replacement in this context.",
+    "expected": 20,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Education",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 218,
+    "format": "contextual-antonym"
+  },
+  {
+    "id": "rc-air1-b5-p4-q4",
+    "type": "NOT, EXCEPT and false-statement questions",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A training organisation offered a short course on preparing presentations. Participants practised organising an argument, speaking without reading directly from notes and responding to audience questions. At the end of the course, an assessor awarded scores for each of these skills. Participants were also asked how confident they felt about giving presentations.\n\nThe organisation initially combined confidence ratings and assessor scores into a single overall measure. A trainer objected that the two measures described different things. A participant might become more confident without becoming substantially more skilful, or might become more skilful while recognising limitations that had previously gone unnoticed. Combining the scores could conceal these patterns.\n\nThe next course therefore reported the two outcomes separately. Assessors used the same scoring criteria at the beginning and end, while participants completed the confidence questionnaire independently. The organisation did not treat confidence as irrelevant. People who avoid speaking because of anxiety may benefit from greater willingness to participate. Nevertheless, a high confidence rating could not substitute for evidence that a person was able to communicate an argument effectively.\n\nThe trainers planned to evaluate whether the improvements persisted when participants gave presentations in settings different from the workshop. Until then, they described the results as evidence of performance on the assessed tasks rather than proof of competence in every speaking situation.",
+    "passageTitle": "A workshop with two measures of success",
+    "prompt": "Which statement is FALSE?",
+    "options": [
+      "Participants practised structuring arguments.",
+      "Some participants might gain skill while becoming aware of limitations.",
+      "Confidence and skill were later reported separately.",
+      "The trainer argued that confidence had no educational value.",
+      "The trainers wanted to assess performance in different settings."
+    ],
+    "answer": "The trainer argued that confidence had no educational value.",
+    "solution": "P3 explicitly preserves the value of confidence and willingness. The other four statements follow from P1–P4.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Education",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 218,
+    "format": "negative-stem"
+  },
+  {
+    "id": "rc-air1-b5-p4-q5",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "A training organisation offered a short course on preparing presentations. Participants practised organising an argument, speaking without reading directly from notes and responding to audience questions. At the end of the course, an assessor awarded scores for each of these skills. Participants were also asked how confident they felt about giving presentations.\n\nThe organisation initially combined confidence ratings and assessor scores into a single overall measure. A trainer objected that the two measures described different things. A participant might become more confident without becoming substantially more skilful, or might become more skilful while recognising limitations that had previously gone unnoticed. Combining the scores could conceal these patterns.\n\nThe next course therefore reported the two outcomes separately. Assessors used the same scoring criteria at the beginning and end, while participants completed the confidence questionnaire independently. The organisation did not treat confidence as irrelevant. People who avoid speaking because of anxiety may benefit from greater willingness to participate. Nevertheless, a high confidence rating could not substitute for evidence that a person was able to communicate an argument effectively.\n\nThe trainers planned to evaluate whether the improvements persisted when participants gave presentations in settings different from the workshop. Until then, they described the results as evidence of performance on the assessed tasks rather than proof of competence in every speaking situation.",
+    "passageTitle": "A workshop with two measures of success",
+    "prompt": "Why does the author distinguish confidence from assessor scores?",
+    "options": [
+      "Confidence scores are necessarily less accurate than all assessments.",
+      "They capture different outcomes whose changes may not coincide.",
+      "Only assessor scores can influence future speaking behaviour.",
+      "Combining two measures is always mathematically invalid.",
+      "Confidence cannot improve without an increase in measured skill."
+    ],
+    "answer": "They capture different outcomes whose changes may not coincide.",
+    "solution": "P2 identifies possible divergence and the risk of obscuring it. No universal ranking, behavioural exclusivity or mathematical prohibition is claimed.",
+    "expected": 35,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Education",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 218,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b5-p5-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A delivery company promised that parcels would arrive within a specified time window. Its dashboard recorded a delivery as successful when a driver marked the parcel as delivered before the window ended. The company reported a high success rate. Customer complaints, however, revealed that some parcels had been left at an incorrect entrance or at a collection point that customers had not agreed to use.\n\nThe operations team introduced a second measure based on whether the intended recipient could actually obtain the parcel at the agreed location. It retained the original timing measure because punctuality remained important, but no longer treated punctuality as sufficient evidence of a completed service. A parcel arriving early at the wrong location might still cause considerable inconvenience.\n\nThe company also distinguished exceptions outside a driver's control from errors in execution. A recipient might provide an incorrect address, or access to a building might be unexpectedly restricted. Such incidents still mattered to the customer's experience, even when it would be unreasonable to attribute them entirely to the driver. The company used this distinction to decide whether to improve routing instructions, customer communication or staff procedures.\n\nThe revised approach made performance reviews more complicated. Managers believed the additional detail was justified because the original measure identified only one part of the service the company had promised.",
+    "passageTitle": "The parcel that arrived on time",
+    "prompt": "What triggered the introduction of a second measure?",
+    "options": [
+      "Some parcels marked delivered on time were left at incorrect or unagreed locations.",
+      "The timing dashboard recorded no completed deliveries.",
+      "The company abolished promised delivery windows.",
+      "Drivers began delivering parcels exclusively to collection points.",
+      "The company stopped receiving customer complaints."
+    ],
+    "answer": "Some parcels marked delivered on time were left at incorrect or unagreed locations.",
+    "solution": "P1 identifies the mismatch between dashboard success and actual collection. The alternatives contradict or add events not described.",
+    "expected": 100,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Business",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 219,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b5-p5-q2",
+    "type": "Statement combination",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A delivery company promised that parcels would arrive within a specified time window. Its dashboard recorded a delivery as successful when a driver marked the parcel as delivered before the window ended. The company reported a high success rate. Customer complaints, however, revealed that some parcels had been left at an incorrect entrance or at a collection point that customers had not agreed to use.\n\nThe operations team introduced a second measure based on whether the intended recipient could actually obtain the parcel at the agreed location. It retained the original timing measure because punctuality remained important, but no longer treated punctuality as sufficient evidence of a completed service. A parcel arriving early at the wrong location might still cause considerable inconvenience.\n\nThe company also distinguished exceptions outside a driver's control from errors in execution. A recipient might provide an incorrect address, or access to a building might be unexpectedly restricted. Such incidents still mattered to the customer's experience, even when it would be unreasonable to attribute them entirely to the driver. The company used this distinction to decide whether to improve routing instructions, customer communication or staff procedures.\n\nThe revised approach made performance reviews more complicated. Managers believed the additional detail was justified because the original measure identified only one part of the service the company had promised.",
+    "passageTitle": "The parcel that arrived on time",
+    "prompt": "Which statements are supported?\nI. The company retained its original timing measure.\nII. An incident can inconvenience a customer without being entirely the driver's fault.\nIII. The revised reviews became more complicated.",
+    "options": [
+      "Only I",
+      "Only II",
+      "Only I and III",
+      "All I, II and III",
+      "Only II and III"
+    ],
+    "answer": "All I, II and III",
+    "solution": "I is supported by P2, which retains punctuality. II follows from P3's distinction between causes and customer effects. III is supported by P4, which describes greater complexity.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Business",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 219,
+    "format": "statement-combination",
+    "statementTruth": [
+      true,
+      true,
+      true
+    ],
+    "statements": [
+      "The company retained its original timing measure.",
+      "An incident can inconvenience a customer without being entirely the driver's fault.",
+      "The revised reviews became more complicated."
+    ]
+  },
+  {
+    "id": "rc-air1-b5-p5-q3",
+    "type": "Contextual synonym",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Easy",
+    "passage": "A delivery company promised that parcels would arrive within a specified time window. Its dashboard recorded a delivery as successful when a driver marked the parcel as delivered before the window ended. The company reported a high success rate. Customer complaints, however, revealed that some parcels had been left at an incorrect entrance or at a collection point that customers had not agreed to use.\n\nThe operations team introduced a second measure based on whether the intended recipient could actually obtain the parcel at the agreed location. It retained the original timing measure because punctuality remained important, but no longer treated punctuality as sufficient evidence of a completed service. A parcel arriving early at the wrong location might still cause considerable inconvenience.\n\nThe company also distinguished exceptions outside a driver's control from errors in execution. A recipient might provide an incorrect address, or access to a building might be unexpectedly restricted. Such incidents still mattered to the customer's experience, even when it would be unreasonable to attribute them entirely to the driver. The company used this distinction to decide whether to improve routing instructions, customer communication or staff procedures.\n\nThe revised approach made performance reviews more complicated. Managers believed the additional detail was justified because the original measure identified only one part of the service the company had promised.",
+    "passageTitle": "The parcel that arrived on time",
+    "prompt": "In P3, execution most nearly means:",
+    "options": [
+      "Designing the company's dashboard.",
+      "Carrying out the delivery procedure.",
+      "Ending a service permanently.",
+      "Calculating customer compensation.",
+      "Determining whether a driver is employed."
+    ],
+    "answer": "Carrying out the delivery procedure.",
+    "solution": "Errors in execution are mistakes in performing delivery. The alternatives concern design, termination, compensation or employment rather than carrying out the operation.",
+    "expected": 20,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Business",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 219,
+    "format": "contextual-synonym"
+  },
+  {
+    "id": "rc-air1-b5-p5-q4",
+    "type": "NOT, EXCEPT and false-statement questions",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A delivery company promised that parcels would arrive within a specified time window. Its dashboard recorded a delivery as successful when a driver marked the parcel as delivered before the window ended. The company reported a high success rate. Customer complaints, however, revealed that some parcels had been left at an incorrect entrance or at a collection point that customers had not agreed to use.\n\nThe operations team introduced a second measure based on whether the intended recipient could actually obtain the parcel at the agreed location. It retained the original timing measure because punctuality remained important, but no longer treated punctuality as sufficient evidence of a completed service. A parcel arriving early at the wrong location might still cause considerable inconvenience.\n\nThe company also distinguished exceptions outside a driver's control from errors in execution. A recipient might provide an incorrect address, or access to a building might be unexpectedly restricted. Such incidents still mattered to the customer's experience, even when it would be unreasonable to attribute them entirely to the driver. The company used this distinction to decide whether to improve routing instructions, customer communication or staff procedures.\n\nThe revised approach made performance reviews more complicated. Managers believed the additional detail was justified because the original measure identified only one part of the service the company had promised.",
+    "passageTitle": "The parcel that arrived on time",
+    "prompt": "Which statement is NOT true according to the passage?",
+    "options": [
+      "Drivers initially marked parcels as delivered.",
+      "The company considered the agreed collection location.",
+      "The company regarded punctuality as irrelevant after revising its measures.",
+      "Restricted building access could affect a delivery.",
+      "Managers justified more detailed reviews."
+    ],
+    "answer": "The company regarded punctuality as irrelevant after revising its measures.",
+    "solution": "P2 specifically retains punctuality as important. The other statements are directly supported by P1–P4.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Business",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 219,
+    "format": "negative-stem"
+  },
+  {
+    "id": "rc-air1-b5-p5-q5",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "A delivery company promised that parcels would arrive within a specified time window. Its dashboard recorded a delivery as successful when a driver marked the parcel as delivered before the window ended. The company reported a high success rate. Customer complaints, however, revealed that some parcels had been left at an incorrect entrance or at a collection point that customers had not agreed to use.\n\nThe operations team introduced a second measure based on whether the intended recipient could actually obtain the parcel at the agreed location. It retained the original timing measure because punctuality remained important, but no longer treated punctuality as sufficient evidence of a completed service. A parcel arriving early at the wrong location might still cause considerable inconvenience.\n\nThe company also distinguished exceptions outside a driver's control from errors in execution. A recipient might provide an incorrect address, or access to a building might be unexpectedly restricted. Such incidents still mattered to the customer's experience, even when it would be unreasonable to attribute them entirely to the driver. The company used this distinction to decide whether to improve routing instructions, customer communication or staff procedures.\n\nThe revised approach made performance reviews more complicated. Managers believed the additional detail was justified because the original measure identified only one part of the service the company had promised.",
+    "passageTitle": "The parcel that arrived on time",
+    "prompt": "Which situation best illustrates the limitation of the original dashboard?",
+    "options": [
+      "A driver delivers a parcel late to the agreed address and the dashboard records a failure.",
+      "A driver delivers a parcel on time to the correct recipient.",
+      "A customer changes the agreed location before dispatch and receives the parcel there on time.",
+      "A driver records a delayed delivery accurately after a road closure.",
+      "A driver records a parcel as delivered before the deadline, but leaves it at an entrance the recipient cannot access."
+    ],
+    "answer": "A driver records a parcel as delivered before the deadline, but leaves it at an entrance the recipient cannot access.",
+    "solution": "Only the first case produces a recorded success despite failure of the agreed service. The others are accurately recorded successes or failures under the timing measure.",
+    "expected": 35,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Business",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 219,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b5-p6-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A college library introduced a quiet reading room after students complained that conversations in the main hall made concentration difficult. The room was open to all students, but it contained fewer seats than the main hall. Library staff initially evaluated the new facility by counting the number of occupied seats during afternoon visits.\n\nThe counts showed that the room was frequently full. Some staff interpreted this as evidence that the facility was adequate because its seats were being used efficiently. Others argued that full occupancy might also indicate unmet demand: students who could not find a seat might simply leave without appearing in the occupancy count. The library therefore began recording unsuccessful attempts to find seats as well as the number of occupied seats.\n\nA later review found that demand varied considerably during the day. The room was often full before examinations but rarely full in the early morning. Rather than immediately convert more space permanently, the library tested temporary quiet zones during the busiest periods. This allowed it to increase available seating without reducing space for group work throughout the entire day.\n\nThe staff described the trial as a flexible response to changing demand. They did not regard temporary zones as a permanent solution to every possible shortage. Their aim was to determine when additional quiet space was necessary and whether the alternative arrangements addressed the needs of students.",
+    "passageTitle": "A change in the reading room",
+    "prompt": "What did the additional record measure?",
+    "options": [
+      "The duration of every conversation in the main hall.",
+      "Unsuccessful attempts to obtain a seat.",
+      "The number of textbooks borrowed in the morning.",
+      "The total number of registered students.",
+      "The number of examination papers completed."
+    ],
+    "answer": "Unsuccessful attempts to obtain a seat.",
+    "solution": "P2 explicitly adds unsuccessful seating attempts to occupancy counts. The remaining measures do not appear in the review.",
+    "expected": 100,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 230,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b5-p6-q2",
+    "type": "Statement combination",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A college library introduced a quiet reading room after students complained that conversations in the main hall made concentration difficult. The room was open to all students, but it contained fewer seats than the main hall. Library staff initially evaluated the new facility by counting the number of occupied seats during afternoon visits.\n\nThe counts showed that the room was frequently full. Some staff interpreted this as evidence that the facility was adequate because its seats were being used efficiently. Others argued that full occupancy might also indicate unmet demand: students who could not find a seat might simply leave without appearing in the occupancy count. The library therefore began recording unsuccessful attempts to find seats as well as the number of occupied seats.\n\nA later review found that demand varied considerably during the day. The room was often full before examinations but rarely full in the early morning. Rather than immediately convert more space permanently, the library tested temporary quiet zones during the busiest periods. This allowed it to increase available seating without reducing space for group work throughout the entire day.\n\nThe staff described the trial as a flexible response to changing demand. They did not regard temporary zones as a permanent solution to every possible shortage. Their aim was to determine when additional quiet space was necessary and whether the alternative arrangements addressed the needs of students.",
+    "passageTitle": "A change in the reading room",
+    "prompt": "Which statements are supported?\nI. Demand for the quiet room remained constant throughout the day.\nII. The quiet room contained more seats than the main hall.\nIII. Temporary zones avoided reducing group-work space throughout the entire day.",
+    "options": [
+      "Only I",
+      "Only I and II",
+      "Only II and III",
+      "Only III",
+      "All I, II and III"
+    ],
+    "answer": "Only III",
+    "solution": "I is false: the review found variation across the day. II is false: the quiet room had fewer seats. III is true: P3 describes preserving group-work space outside busy periods.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 230,
+    "format": "statement-combination",
+    "statementTruth": [
+      false,
+      false,
+      true
+    ],
+    "statements": [
+      "Demand for the quiet room remained constant throughout the day.",
+      "The quiet room contained more seats than the main hall.",
+      "Temporary zones avoided reducing group-work space throughout the entire day."
+    ]
+  },
+  {
+    "id": "rc-air1-b5-p6-q3",
+    "type": "Contextual antonym",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Easy",
+    "passage": "A college library introduced a quiet reading room after students complained that conversations in the main hall made concentration difficult. The room was open to all students, but it contained fewer seats than the main hall. Library staff initially evaluated the new facility by counting the number of occupied seats during afternoon visits.\n\nThe counts showed that the room was frequently full. Some staff interpreted this as evidence that the facility was adequate because its seats were being used efficiently. Others argued that full occupancy might also indicate unmet demand: students who could not find a seat might simply leave without appearing in the occupancy count. The library therefore began recording unsuccessful attempts to find seats as well as the number of occupied seats.\n\nA later review found that demand varied considerably during the day. The room was often full before examinations but rarely full in the early morning. Rather than immediately convert more space permanently, the library tested temporary quiet zones during the busiest periods. This allowed it to increase available seating without reducing space for group work throughout the entire day.\n\nThe staff described the trial as a flexible response to changing demand. They did not regard temporary zones as a permanent solution to every possible shortage. Their aim was to determine when additional quiet space was necessary and whether the alternative arrangements addressed the needs of students.",
+    "passageTitle": "A change in the reading room",
+    "prompt": "Which is the closest antonym of temporary as used in P3?",
+    "options": [
+      "Occasional",
+      "Provisional",
+      "Short-lived",
+      "Intermittent",
+      "Permanent"
+    ],
+    "answer": "Permanent",
+    "solution": "Temporary means limited in duration; permanent expresses the opposite. Occasional, provisional, short-lived and intermittent all indicate nonpermanence or discontinuity.",
+    "expected": 20,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 230,
+    "format": "contextual-antonym"
+  },
+  {
+    "id": "rc-air1-b5-p6-q4",
+    "type": "NOT, EXCEPT and false-statement questions",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "A college library introduced a quiet reading room after students complained that conversations in the main hall made concentration difficult. The room was open to all students, but it contained fewer seats than the main hall. Library staff initially evaluated the new facility by counting the number of occupied seats during afternoon visits.\n\nThe counts showed that the room was frequently full. Some staff interpreted this as evidence that the facility was adequate because its seats were being used efficiently. Others argued that full occupancy might also indicate unmet demand: students who could not find a seat might simply leave without appearing in the occupancy count. The library therefore began recording unsuccessful attempts to find seats as well as the number of occupied seats.\n\nA later review found that demand varied considerably during the day. The room was often full before examinations but rarely full in the early morning. Rather than immediately convert more space permanently, the library tested temporary quiet zones during the busiest periods. This allowed it to increase available seating without reducing space for group work throughout the entire day.\n\nThe staff described the trial as a flexible response to changing demand. They did not regard temporary zones as a permanent solution to every possible shortage. Their aim was to determine when additional quiet space was necessary and whether the alternative arrangements addressed the needs of students.",
+    "passageTitle": "A change in the reading room",
+    "prompt": "All the following are supported EXCEPT:",
+    "options": [
+      "The quiet room was often full before examinations.",
+      "Early morning occupancy was often below capacity.",
+      "The library permanently converted the whole main hall into quiet space.",
+      "Students sometimes left when no seats were available, as a possible explanation for unmet demand.",
+      "Staff tested quiet zones during the busiest periods."
+    ],
+    "answer": "The library permanently converted the whole main hall into quiet space.",
+    "solution": "P3 explicitly contrasts the temporary trial with permanent conversion. The fourth choice is stated as a possibility rather than a verified count, consistent with P2; the remaining choices follow from P3.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 230,
+    "format": "negative-stem"
+  },
+  {
+    "id": "rc-air1-b5-p6-q5",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "A college library introduced a quiet reading room after students complained that conversations in the main hall made concentration difficult. The room was open to all students, but it contained fewer seats than the main hall. Library staff initially evaluated the new facility by counting the number of occupied seats during afternoon visits.\n\nThe counts showed that the room was frequently full. Some staff interpreted this as evidence that the facility was adequate because its seats were being used efficiently. Others argued that full occupancy might also indicate unmet demand: students who could not find a seat might simply leave without appearing in the occupancy count. The library therefore began recording unsuccessful attempts to find seats as well as the number of occupied seats.\n\nA later review found that demand varied considerably during the day. The room was often full before examinations but rarely full in the early morning. Rather than immediately convert more space permanently, the library tested temporary quiet zones during the busiest periods. This allowed it to increase available seating without reducing space for group work throughout the entire day.\n\nThe staff described the trial as a flexible response to changing demand. They did not regard temporary zones as a permanent solution to every possible shortage. Their aim was to determine when additional quiet space was necessary and whether the alternative arrangements addressed the needs of students.",
+    "passageTitle": "A change in the reading room",
+    "prompt": "Which inference best follows from the discussion of occupancy?",
+    "options": [
+      "Full occupancy can reveal high usage without demonstrating that capacity meets demand.",
+      "A room that is full always has sufficient capacity.",
+      "A room with unused seats is necessarily a failed service.",
+      "The number of seats occupied is useless for every library decision.",
+      "Every student who leaves the room wants a group-work space."
+    ],
+    "answer": "Full occupancy can reveal high usage without demonstrating that capacity meets demand.",
+    "solution": "P2 describes the missing unsuccessful users; occupancy is informative but insufficient. Other options make unsupported guarantees, reject useful evidence or invent motives.",
+    "expected": 35,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 230,
+    "format": "inference"
+  }
+]
