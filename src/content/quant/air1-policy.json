@@ -44,7 +44,7 @@
     "Label original and official-source questions separately. Do not claim difficulty calibration, rank readiness or PYQ provenance without evidence."
   ],
   "diReadiness": {
-    "status": "holdout-and-source-linked-benchmarks-added-calibration-pending",
+    "status": "numerical-verification-complete-calibration-workflow-implemented-evidence-pending",
     "targetFreshAccuracyPercent": 95,
     "stretchFreshAccuracyPercent": 98,
     "benchmarkSets": 30,
@@ -62,8 +62,8 @@
       "excludedFromGeneralPractice": true
     },
     "pyq": {
-      "reportedSourceReferences": 6,
-      "referenceAgrees": 5,
+      "reportedSourceReferences": 15,
+      "referenceAgrees": 14,
       "disputed": 1,
       "officialFinalKeyVerified": 0,
       "distribution": "link-only"
@@ -72,6 +72,14 @@
       "latestFreshMocks": 5,
       "targetScore": 150,
       "targetQA": 40
+    },
+    "calibration": {
+      "status": "workflow-implemented-awaiting-external-aggregate-evidence",
+      "minimumIndependentLearners": 20,
+      "acceptedRecords": 0,
+      "personalTierMetrics": true,
+      "packetPreviewOnly": true,
+      "labelsProvisional": true
     }
   },
   "geometryReadiness": {
