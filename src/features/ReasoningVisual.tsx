@@ -1,3 +1,4 @@
+import {SeatingBoard} from './SeatingBoard';
 import {AbstractGeometry} from './AbstractGeometry';
 import {AbstractPanels} from './AbstractPanels';
 import {useState} from 'react';
@@ -9,6 +10,7 @@ export function ReasoningVisual({spec,solution=false}:{spec:DiagramSpec;solution
  const {kind}=spec,labels=spec.labels||[];const label=(x:number,y:number,s:string)=><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fill={ink} fontSize="12">{s}</text>;
  const node=(x:number,y:number,s:string,i:number,r=18)=><g key={i}><circle cx={x} cy={y} r={r} fill={selected===i?accent:surface} stroke={selected===i?accent:border} strokeWidth="1.5"/><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize="12" fill={selected===i?'white':ink}>{s}</text></g>;
  let graphic;let total=0;let explanation='';
+ if(kind==='seating-layout')return <SeatingBoard layout={spec.relations?.[0]||'rows'} labels={labels} solved={solution}/>;
  if(kind==='abstract-geometry')return <AbstractGeometry cells={spec.cells||[]}/>;
  if(kind==='abstract-panels')return <AbstractPanels cells={spec.cells||[]}/>;
  if(kind==='route'){

@@ -1,3 +1,4 @@
+import {SeatingBoard} from './SeatingBoard';
 import {AbstractGeometry} from './AbstractGeometry';
 import {AbstractPanels} from './AbstractPanels';
 import type {LessonDiagram as Diagram} from '../content';
@@ -10,6 +11,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='seating-layout')return <SeatingBoard layout={d.cells[0]?.[0]||'rows'}/>;
  if(d.layout==='abstract-geometry')return <AbstractGeometry cells={d.cells}/>;
  if(d.layout==='abstract-panels')return <AbstractPanels cells={d.cells}/>;
  if(d.layout==='row'||d.layout==='column')return <div className="reasoning-grid-wrap"><table className="reasoning-grid" aria-label={'Missing character '+d.layout+' grid'}><tbody>{d.cells.map((row,i)=><tr key={i}>{row.map((value,j)=><td key={j} className={value==='?'?'missing-cell':''}>{value}</td>)}</tr>)}</tbody></table><small>{d.layout==='row'?'Compare rows from left to right.':'Compare columns from top to bottom.'}</small></div>;

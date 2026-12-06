@@ -32,3 +32,9 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 
 ## Multi-object visual mastery and speed batch
 10 concepts, 200 timed items, 40 lesson exercises. Total 1,183 timed AR questions. Orbit renderer: eight positions, sizes, shading, arrows, nested and overlapping shapes. Independent checks verify keys and option encoding. Five-concept speed drill: 125-second shared timer, 20 non-overlapping five-question drills from untouched pools. Timing and difficulty provisional. Batch 6 restored on current main after PR #6 merged before its commit reached the PR.
+
+## Final AR inventory expansion
+13 concepts, 317 timed questions and 52 lesson exercises. Total 1,500 timed items across 11 internal chapters. Dual-rule matrices, reverse folds, motif location/counts under dihedral transforms, diagonal arrows, invariant exceptions, unknown orientation assembly, overlay transformation and dice adjacency. Independent key/option checks; 150 disjoint sectional inventory test. Prior orbit JSX syntax fixed separately. Original generated practice, not verified official PYQs; empirical difficulty, human review, browser visual validation pending.
+
+## Advanced LR seating batch
+7 concepts, 56 timed shared-stimulus sets, 280 five-option MCQs and 28 separate lesson exercises. Double rows, mixed-facing circle, concentric circles, rectangle/square perimeter, colour attributes, and conditional constraints. Independent occupant-order enumeration verifies every set has a single solution, conditional sets require the conditional clues, and all keys agree. New scratch/solved diagram renderer. Original generated practice; educator review, difficulty and browser layout validation pending.
