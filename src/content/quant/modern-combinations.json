@@ -1,0 +1,914 @@
+[
+  {
+    "id": "QA06-09",
+    "title": "Combination identities and committees",
+    "concepts": [
+      {
+        "id": "QA06-09-1",
+        "title": "Selection and combination identities",
+        "clue": "Order does not matter when choosing an unordered subset.",
+        "explanation": "nCr=n!/[r!(n−r)!]; nC0=nCn=1. Symmetry: nCr=nC(n−r). Pascal: nCr=n−1Cr+n−1C(r−1).",
+        "method": "Choose the smaller of r and n−r to reduce arithmetic.",
+        "shortcut": "Choose the smaller of r and n−r to reduce arithmetic.",
+        "trap": "Distinct roles are ordered selections; a plain committee is not.",
+        "seconds": 35,
+        "example": "How many unordered groups of 2 students can be selected from 8 distinct students?",
+        "answer": "28",
+        "solution": "8C2=28. Order is irrelevant.",
+        "variant": {
+          "question": "Evaluate 9C6.",
+          "answer": "84",
+          "solution": "By symmetry 9C6=9C3=84."
+        },
+        "advanced": {
+          "question": "Evaluate 9C4+9C3.",
+          "answer": "210",
+          "solution": "Pascal's identity gives 10C4=210."
+        },
+        "check": {
+          "question": "How many unordered groups of 2 students can be selected from 11 distinct students?",
+          "answer": "55",
+          "feedback": "11C2=55. Order is irrelevant."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "select"
+              ],
+              [
+                "Available",
+                "8"
+              ],
+              [
+                "Choose",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Expression",
+                "9C6"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Expression",
+                "9C4+9C3"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "select"
+              ],
+              [
+                "Available",
+                "11"
+              ],
+              [
+                "Choose",
+                "2"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-09-2",
+        "title": "Committee formation from categories",
+        "clue": "A committee requires prescribed numbers from disjoint groups.",
+        "explanation": "Choose each category independently and multiply: aCp × bCq. If several category splits are allowed, sum their disjoint products.",
+        "method": "Choose the exact required count from each group before multiplying.",
+        "shortcut": "Choose the exact required count from each group before multiplying.",
+        "trap": "Do not add category counts when both groups must contribute.",
+        "seconds": 45,
+        "example": "A committee must contain exactly 2 of 5 engineers and 1 of 4 designers. How many committees?",
+        "answer": "40",
+        "solution": "Choose independently: 5C2×4C1=10×4=40.",
+        "variant": {
+          "question": "A team requires 2 of 6 senior staff and 2 of 5 junior staff. How many unordered teams?",
+          "answer": "150",
+          "solution": "Choose independently: 6C2×5C2=15×10=150."
+        },
+        "advanced": {
+          "question": "From 7 distinct maths books and 6 distinct English books, choose 2 maths and 1 English books. Count selections.",
+          "answer": "126",
+          "solution": "Choose independently: 7C2×6C1=21×6=126."
+        },
+        "check": {
+          "question": "A committee must contain exactly 2 of 8 engineers and 2 of 7 designers. How many committees?",
+          "answer": "588",
+          "feedback": "Choose independently: 8C2×7C2=28×21=588."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "categories"
+              ],
+              [
+                "Group A",
+                "5"
+              ],
+              [
+                "Choose A",
+                "2"
+              ],
+              [
+                "Group B",
+                "4"
+              ],
+              [
+                "Choose B",
+                "1"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "categories"
+              ],
+              [
+                "Group A",
+                "6"
+              ],
+              [
+                "Choose A",
+                "2"
+              ],
+              [
+                "Group B",
+                "5"
+              ],
+              [
+                "Choose B",
+                "2"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "categories"
+              ],
+              [
+                "Group A",
+                "7"
+              ],
+              [
+                "Choose A",
+                "2"
+              ],
+              [
+                "Group B",
+                "6"
+              ],
+              [
+                "Choose B",
+                "1"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "categories"
+              ],
+              [
+                "Group A",
+                "8"
+              ],
+              [
+                "Choose A",
+                "2"
+              ],
+              [
+                "Group B",
+                "7"
+              ],
+              [
+                "Choose B",
+                "2"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-10",
+    "title": "Compulsory members and selection constraints",
+    "concepts": [
+      {
+        "id": "QA06-10-1",
+        "title": "Compulsory and excluded members",
+        "clue": "Some named candidates must or must not be selected.",
+        "explanation": "If t members are compulsory and e others excluded, choose r−t remaining members from n−t−e available candidates.",
+        "method": "Reserve compulsory seats and remove excluded people first.",
+        "shortcut": "Reserve compulsory seats and remove excluded people first.",
+        "trap": "Do not subtract compulsory people from the pool without also reducing the required seats.",
+        "seconds": 40,
+        "example": "A committee of 3 must be chosen from 8 distinct candidates. One specified candidate must be included. How many committees?",
+        "answer": "21",
+        "solution": "After reserving 1 seats and removing 0 excluded candidates, choose 2 of 7: 21.",
+        "variant": {
+          "question": "A committee of 4 must be chosen from 9 distinct candidates. 2 other specified candidates must be excluded. How many committees?",
+          "answer": "35",
+          "solution": "After reserving 0 seats and removing 2 excluded candidates, choose 4 of 7: 35."
+        },
+        "advanced": {
+          "question": "A committee of 5 must be chosen from 10 distinct candidates. One specified candidate must be included. 1 other specified candidate must be excluded. How many committees?",
+          "answer": "70",
+          "solution": "After reserving 1 seats and removing 1 excluded candidates, choose 4 of 8: 70."
+        },
+        "check": {
+          "question": "A committee of 3 must be chosen from 11 distinct candidates. One specified candidate must be included. How many committees?",
+          "answer": "45",
+          "feedback": "After reserving 1 seats and removing 0 excluded candidates, choose 2 of 10: 45."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "restricted"
+              ],
+              [
+                "Candidates",
+                "8"
+              ],
+              [
+                "Seats",
+                "3"
+              ],
+              [
+                "Compulsory",
+                "1"
+              ],
+              [
+                "Excluded",
+                "0"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "restricted"
+              ],
+              [
+                "Candidates",
+                "9"
+              ],
+              [
+                "Seats",
+                "4"
+              ],
+              [
+                "Compulsory",
+                "0"
+              ],
+              [
+                "Excluded",
+                "2"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "restricted"
+              ],
+              [
+                "Candidates",
+                "10"
+              ],
+              [
+                "Seats",
+                "5"
+              ],
+              [
+                "Compulsory",
+                "1"
+              ],
+              [
+                "Excluded",
+                "1"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "restricted"
+              ],
+              [
+                "Candidates",
+                "11"
+              ],
+              [
+                "Seats",
+                "3"
+              ],
+              [
+                "Compulsory",
+                "1"
+              ],
+              [
+                "Excluded",
+                "0"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-10-2",
+        "title": "At least, at most and complementary selection",
+        "clue": "A selected group must meet a condition on its composition.",
+        "explanation": "Count allowed disjoint splits or subtract forbidden selections. At least one member of category A = total selections − selections solely from category B.",
+        "method": "Choose complement when it has fewer cases.",
+        "shortcut": "Choose complement when it has fewer cases.",
+        "trap": "Exactly one and at least one are different requirements.",
+        "seconds": 50,
+        "example": "Choose a 3-person committee from 3 analysts and 5 developers. How many committees contain at least one analyst?",
+        "answer": "46",
+        "solution": "Total=56; no analysts=10; difference=46.",
+        "variant": {
+          "question": "Choose a 3-person committee from 4 analysts and 6 developers. How many committees contain at most one analyst?",
+          "answer": "80",
+          "solution": "Zero analysts=20; one analyst=60; sum=80."
+        },
+        "advanced": {
+          "question": "Choose a 3-person committee from 5 analysts and 7 developers. How many committees contain exactly one analyst?",
+          "answer": "105",
+          "solution": "Choose one analyst and 2 developers: 5×7C2=105."
+        },
+        "check": {
+          "question": "Choose a 3-person committee from 6 analysts and 8 developers. How many committees contain at least one analyst?",
+          "answer": "308",
+          "feedback": "Total=364; no analysts=56; difference=308."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "categories"
+              ],
+              [
+                "Analysts",
+                "3"
+              ],
+              [
+                "Developers",
+                "5"
+              ],
+              [
+                "Seats",
+                "3"
+              ],
+              [
+                "Analysts required",
+                "At least one"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "categories"
+              ],
+              [
+                "Analysts",
+                "4"
+              ],
+              [
+                "Developers",
+                "6"
+              ],
+              [
+                "Seats",
+                "3"
+              ],
+              [
+                "Analysts required",
+                "At most one"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "categories"
+              ],
+              [
+                "Analysts",
+                "5"
+              ],
+              [
+                "Developers",
+                "7"
+              ],
+              [
+                "Seats",
+                "3"
+              ],
+              [
+                "Analysts required",
+                "Exactly one"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "categories"
+              ],
+              [
+                "Analysts",
+                "6"
+              ],
+              [
+                "Developers",
+                "8"
+              ],
+              [
+                "Seats",
+                "3"
+              ],
+              [
+                "Analysts required",
+                "At least one"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-11",
+    "title": "Group partitions and identical-object distributions",
+    "concepts": [
+      {
+        "id": "QA06-11-1",
+        "title": "Partitioning and labelled groups",
+        "clue": "All distinct objects are split into disjoint groups of specified sizes.",
+        "explanation": "Labelled groups of sizes a,b,c: n!/(a!b!c!). For unlabelled equal-sized groups, divide by factorial of the number of interchangeable groups. Different sizes distinguish the groups.",
+        "method": "Choose the first group, then the next from the remainder; divide for duplicate group labellings.",
+        "shortcut": "Choose the first group, then the next from the remainder; divide for duplicate group labellings.",
+        "trap": "Do not divide by 2 when two unlabelled groups have different sizes.",
+        "seconds": 55,
+        "example": "Divide 6 distinct students into two unlabelled teams of 3 each. How many partitions?",
+        "answer": "10",
+        "solution": "Choose 3 of 6, then divide by 2 for swapping the teams: 10.",
+        "variant": {
+          "question": "Partition 9 distinct objects into two groups of size 4 and a leftover group of size 1. All three groups have distinct labels. How many partitions?",
+          "answer": "630",
+          "solution": "Sequential choices: 9C4×5C4=630."
+        },
+        "advanced": {
+          "question": "Partition 11 distinct objects into two groups of size 5 and a leftover group of size 1. The two size-5 groups are interchangeable; the leftover group is separately designated. How many partitions?",
+          "answer": "1386",
+          "solution": "Sequential choices: 11C5×6C5=2772; divide by 2 for interchangeable groups: 1386."
+        },
+        "check": {
+          "question": "Divide 12 distinct students into two unlabelled teams of 6 each. How many partitions?",
+          "answer": "462",
+          "feedback": "Choose 6 of 12, then divide by 2 for swapping the teams: 462."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Students",
+                "6"
+              ],
+              [
+                "Team sizes",
+                "3, 3"
+              ],
+              [
+                "Teams",
+                "Unlabelled"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Objects",
+                "9"
+              ],
+              [
+                "Group sizes",
+                "4, 4, 1"
+              ],
+              [
+                "Two equal groups",
+                "Labelled"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Objects",
+                "11"
+              ],
+              [
+                "Group sizes",
+                "5, 5, 1"
+              ],
+              [
+                "Two equal groups",
+                "Interchangeable"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Students",
+                "12"
+              ],
+              [
+                "Team sizes",
+                "6, 6"
+              ],
+              [
+                "Teams",
+                "Unlabelled"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-11-2",
+        "title": "Distributing identical objects: stars and bars",
+        "clue": "Identical objects go into distinct recipients.",
+        "explanation": "For nonnegative integer solutions x₁+…+xᵣ=n, count (n+r−1)C(r−1). For positive solutions subtract one per recipient first: (n−1)C(r−1), n≥r. For a stated minimum, allocate that minimum first.",
+        "method": "Treat recipients as distinct and the objects as identical; translate minimum conditions into remaining objects.",
+        "shortcut": "Treat recipients as distinct and the objects as identical; translate minimum conditions into remaining objects.",
+        "trap": "Stars and bars does not directly count distributions of distinct objects or arbitrary upper bounds.",
+        "seconds": 55,
+        "example": "Distribute 8 identical chocolates among 3 distinct children. A child may receive zero. How many distributions?",
+        "answer": "45",
+        "solution": "Allocate 0 to each child, leaving 8. Stars and bars gives 10C2=45.",
+        "variant": {
+          "question": "Distribute 9 identical chocolates among 4 distinct children. Each child must receive at least 1. How many distributions?",
+          "answer": "56",
+          "solution": "Allocate 1 to each child, leaving 5. Stars and bars gives 8C3=56."
+        },
+        "advanced": {
+          "question": "Distribute 10 identical chocolates among 5 distinct children. Each child must receive at least 2. How many distributions?",
+          "answer": "1",
+          "solution": "Allocate 2 to each child, leaving 0. Stars and bars gives 4C4=1."
+        },
+        "check": {
+          "question": "Distribute 11 identical chocolates among 3 distinct children. A child may receive zero. How many distributions?",
+          "answer": "78",
+          "feedback": "Allocate 0 to each child, leaving 11. Stars and bars gives 13C2=78."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "bars"
+              ],
+              [
+                "Objects",
+                "8"
+              ],
+              [
+                "Recipients",
+                "3"
+              ],
+              [
+                "Minimum each",
+                "0"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "bars"
+              ],
+              [
+                "Objects",
+                "9"
+              ],
+              [
+                "Recipients",
+                "4"
+              ],
+              [
+                "Minimum each",
+                "1"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "bars"
+              ],
+              [
+                "Objects",
+                "10"
+              ],
+              [
+                "Recipients",
+                "5"
+              ],
+              [
+                "Minimum each",
+                "2"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "bars"
+              ],
+              [
+                "Objects",
+                "11"
+              ],
+              [
+                "Recipients",
+                "3"
+              ],
+              [
+                "Minimum each",
+                "0"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-12",
+    "title": "Nonconsecutive selections and geometric counting",
+    "concepts": [
+      {
+        "id": "QA06-12-1",
+        "title": "Nonconsecutive and restricted selections",
+        "clue": "Select r positions in a row of n numbered positions without adjacency.",
+        "explanation": "Number of nonadjacent r-subsets is (n−r+1)Cr. Map sorted positions i₁<…<iᵣ to jₖ=iₖ−(k−1).",
+        "method": "Compress one mandatory gap between every consecutive selected pair.",
+        "shortcut": "Compress one mandatory gap between every consecutive selected pair.",
+        "trap": "This formula is for a line, not a circle.",
+        "seconds": 60,
+        "example": "Choose 2 seats from a row of 9 numbered seats, with no two selected seats adjacent. Count selections.",
+        "answer": "28",
+        "solution": "Compress the 1 mandatory gaps: choose 2 from 8, giving 28.",
+        "variant": {
+          "question": "From integers 1 through 10, select 3 distinct integers with no consecutive pair. Count subsets.",
+          "answer": "56",
+          "solution": "Compress the 2 mandatory gaps: choose 3 from 8, giving 56."
+        },
+        "advanced": {
+          "question": "A row of 11 lamp positions must have 4 illuminated, with at least one unlit position between consecutive lit lamps. Count patterns.",
+          "answer": "70",
+          "solution": "Compress the 3 mandatory gaps: choose 4 from 8, giving 70."
+        },
+        "check": {
+          "question": "Choose 5 seats from a row of 12 numbered seats, with no two selected seats adjacent. Count selections.",
+          "answer": "56",
+          "feedback": "Compress the 4 mandatory gaps: choose 5 from 8, giving 56."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "gaps"
+              ],
+              [
+                "Positions",
+                "9"
+              ],
+              [
+                "Select",
+                "2"
+              ],
+              [
+                "Adjacent selections",
+                "Forbidden"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "gaps"
+              ],
+              [
+                "Positions",
+                "10"
+              ],
+              [
+                "Select",
+                "3"
+              ],
+              [
+                "Adjacent selections",
+                "Forbidden"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "gaps"
+              ],
+              [
+                "Positions",
+                "11"
+              ],
+              [
+                "Select",
+                "4"
+              ],
+              [
+                "Adjacent selections",
+                "Forbidden"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "gaps"
+              ],
+              [
+                "Positions",
+                "12"
+              ],
+              [
+                "Select",
+                "5"
+              ],
+              [
+                "Adjacent selections",
+                "Forbidden"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-12-2",
+        "title": "Geometric counting and mixed selection",
+        "clue": "Distinct points or grid lines define geometric figures.",
+        "explanation": "Handshakes among n people: nC2. Triangles from n points with no three collinear: nC3. Axis-aligned grid rectangles from a vertical and b horizontal lines: aC2×bC2.",
+        "method": "Translate a figure to the unique set of defining objects.",
+        "shortcut": "Translate a figure to the unique set of defining objects.",
+        "trap": "If collinear triples exist, subtract them from the triangle count.",
+        "seconds": 50,
+        "example": "At a meeting of 5 people, each pair shakes hands exactly once. How many handshakes?",
+        "answer": "10",
+        "solution": "Each handshake is a unique unordered pair: 5C2=10.",
+        "variant": {
+          "question": "6 distinct points include exactly one collinear triple, with no other collinear triples. How many nondegenerate triangles can be formed?",
+          "answer": "19",
+          "solution": "Choose triples and subtract the one degenerate triple: 6C3−1=19."
+        },
+        "advanced": {
+          "question": "A grid consists of 7 distinct vertical lines and 6 distinct horizontal lines. How many axis-aligned rectangles can be formed?",
+          "answer": "315",
+          "solution": "Choose two vertical and two horizontal lines: 7C2×6C2=315."
+        },
+        "check": {
+          "question": "At a meeting of 8 people, each pair shakes hands exactly once. How many handshakes?",
+          "answer": "28",
+          "feedback": "Each handshake is a unique unordered pair: 8C2=28."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "select"
+              ],
+              [
+                "People",
+                "5"
+              ],
+              [
+                "Pair size",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "points"
+              ],
+              [
+                "Points",
+                "6"
+              ],
+              [
+                "Collinear triples",
+                "1"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "grid"
+              ],
+              [
+                "Vertical lines",
+                "7"
+              ],
+              [
+                "Horizontal lines",
+                "6"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-combinations",
+            "cells": [
+              [
+                "select"
+              ],
+              [
+                "People",
+                "8"
+              ],
+              [
+                "Pair size",
+                "2"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
