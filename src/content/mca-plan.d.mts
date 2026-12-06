@@ -1,9 +1,6 @@
 import type {State} from '../shared/store';
 export const startDate:string;
-export const electives:string[];
-export const university:Record<string,string>;
 export function shift(d:string,n:number):string;
-export function commitments(d:string,elective?:string):{items:string[];conflict:boolean};
 export function dayLimit(d:string):number;
 export function dayGoal(d:string,goal:number,overrides?:Record<string,number>):number;
 export function totalMinutes(from:string,to:string,goal:number,overrides?:Record<string,number>):number;
@@ -13,5 +10,4 @@ export function mockMinutes(d:string,goal:number,overrides?:Record<string,number
 export function phaseLabel(d:string):string;
 export function chapterPriority(subject:string,chapter:string,date:string):number;
 export function dailyChapters(d:string):string[];
-export function mcaPrep(d:string):string;
 export function redistributeBacklog(s:State,from:string,through?:string):{tasks:State['tasks'];moves:{id:string;text:string;from:string;to:string;minutes:number}[];unplaced:string[]};

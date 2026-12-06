@@ -1,17 +1,7 @@
 import {taskRemaining} from './adaptive-plan.mjs';
 import {horizon,preparationBudget,indiaDay} from './readiness.mjs';
 export const startDate='2026-12-07';
-export const electives=['Fundamentals of Cloud Computing','Fundamentals of Data Science','Introduction to Cyber Security','Web Development'];
-export const university={'2026-12-28':'Python Programming','2026-12-29':'Data Structures and Algorithms','2026-12-30':'Advanced DBMS','2026-12-31':'Business Statistics','2027-01-02':'Software Engineering and Project Management','2027-01-04':'Elective'};
 export const shift=(d,n)=>new Date(Date.parse(d+'T00:00:00Z')+n*86400000).toISOString().slice(0,10);
-export function commitments(d,elective=''){
- const items=[];
- if(d==='2026-12-19')items.push('Internal: Mini Project (time unconfirmed)');
- if(d==='2026-12-20')items.push('Internal: Practical (time unconfirmed)');
- if(d>='2026-12-26'&&d<='2026-12-30')items.push('Internal theory window (subject/time unconfirmed)');
- if(university[d])items.push('University: '+(university[d]==='Elective'?(elective||'Elective — select subject'):university[d])+' · 10:00–12:30 · report by 09:30');
- return {items,conflict:d>='2026-12-28'&&d<='2026-12-30'};
-}
 export function dayLimit(d){
  if(d<startDate)return 0;
  if(d<='2026-12-17')return 660;
@@ -20,7 +10,7 @@ export function dayLimit(d){
  if(d<='2026-12-23')return 540;
  if(d<='2026-12-25')return 360;
  if(d<='2026-12-31')return 120;
- if(d<='2027-01-04')return university[d]?180:240;
+ if(d<='2027-01-04')return d==='2027-01-02'||d==='2027-01-04'?180:240;
  if(d==='2027-01-27'||d==='2027-03-31'||d==='2027-01-31')return 240;
  if(d>='2027-01-28'&&d<='2027-01-30')return 0;
  if(d>='2027-04-01'&&d<='2027-04-03')return 0;
@@ -51,7 +41,7 @@ export function mockMinutes(d,goal,overrides={}){
  return candidate&&dayGoal(d,goal,overrides)>=480?240:0;
 }
 export function phaseLabel(d){
- return d<='2026-12-18'?'High-priority coverage':d<='2027-01-04'?'MCA-adjusted revision':d<='2027-01-10'?'First-pass consolidation':d<='2027-01-27'?'Attempt 1 timed practice':d<='2027-01-31'?'Attempt 1 / recovery':d<='2027-02-28'?'Advanced mastery':'Attempt 2 peak practice';
+ return d<='2026-12-18'?'High-priority coverage':d<='2027-01-04'?'Focused revision & timed practice':d<='2027-01-10'?'First-pass consolidation':d<='2027-01-27'?'Attempt 1 timed practice':d<='2027-01-31'?'Attempt 1 / recovery':d<='2027-02-28'?'Advanced mastery':'Attempt 2 peak practice';
 }
 const groups=[
  ['2026-12-07','Quantitative Aptitude',['Arithmetic']],
@@ -78,7 +68,6 @@ export function chapterPriority(subject,chapter,date){
  return entry&&entry[0]<=date?1:0;
 }
 export function dailyChapters(date){return groups.filter(g=>g[0]===date).map(g=>g[1]+': '+g[2].join(', '));}
-export function mcaPrep(d){if(d<'2026-12-18'||d>'2027-01-04')return 'No MCA block assumed; adjust for actual college commitments.';return commitments(d).items.length?'Reserve exam, travel, meals, recovery and next-paper study first.':'Reserve 4–6 hours for the next MCA paper; adjust for actual needs.';}
 
 /** Move whole unfinished overdue tasks to capacity-checked days. Never mutate the input or split records. */
 export function redistributeBacklog(s,from,through=from){
