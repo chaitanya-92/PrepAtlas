@@ -121,7 +121,7 @@
   },
   "practiceInventoryAudit": {
     "sourceCommit": "0dc9367b54799644304d42dc646778f8f51bf199",
-    "status": "target-inventory-complete-full-regression-pending",
+    "status": "batched-structural-audit-passed-full-regression-pending",
     "ordinaryQuestions": 6960,
     "holdoutQuestions": 120,
     "chapterTargetTotal": 6960,
@@ -191,7 +191,7 @@
       "lessonTimings": 10,
       "visualWarnings": 10
     },
-    "note": "Planned ordinary practice inventory target reached: 6,960 questions, 692 lesson concepts, at least ten questions per concept according to the baseline inventory and subsequent expansions. Forty additional Number Systems mixed questions account for the target exceeding 692×10. Separate DI holdout contains 120 questions. Audit script DI-set filter fixed; full registered-content audit execution, regression suite, production build, browser/offline tests, official PYQ integration, qualitative review and empirical calibration remain pending.",
+    "note": "Planned inventory reached. Batched repository inspection at the recorded snapshot found no structural issues or coverage gaps within checked batches. All 175 DI sets have four linked questions. 408 legacy Arithmetic questions lack source metadata; their provenance is unverified, not assumed. Native strict audit, global cross-batch checks, regression suite, build, offline/browser validation, independent mathematical review, official PYQ integration and calibration remain pending.",
     "latestExpansion": {
       "part": "Number Systems foundations and mixed problems",
       "conceptsExpandedToMinimum": 12,
@@ -208,6 +208,26 @@
       "invalidRequiredFieldsOrTimings": 0,
       "withinChapterDuplicateConceptIds": 0,
       "withinChapterDuplicateModuleIds": 0
+    },
+    "latestStructuralReview": {
+      "snapshot": "c8656fd07686921253fd477cff1e57c09e7288c7",
+      "method": "Repository connector batch inspection",
+      "lessonFiles": 59,
+      "ordinaryPracticeFiles": 58,
+      "concepts": 692,
+      "ordinaryQuestions": 6960,
+      "holdoutQuestions": 120,
+      "registeredDISets": 175,
+      "questionsPerDISet": 4,
+      "observedStructuralIssues": 0,
+      "coverageGaps": 0,
+      "duplicateStemsWithinBatches": 0,
+      "sourceMetadataMissing": 408,
+      "sourceMetadataMissingChapter": "Arithmetic",
+      "scopeLimit": "Arithmetic and Algebra split across batches; cross-batch duplicate IDs/stems and full application integration still require native audit. Reference calculations are not equivalent to independent mathematical review.",
+      "nativeAuditRun": false,
+      "regressionRun": false,
+      "productionBuildRun": false
     }
   }
 }
