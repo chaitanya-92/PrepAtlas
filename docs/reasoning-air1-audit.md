@@ -74,3 +74,6 @@ Existing CET test engine now offers strict unseen mixed 60-question sectionals (
 
 ## Live LR integrity audit
 PR #13 merged with production and browser CI passing. Content quality now includes a live LR-only inventory based on actual registered practice banks, not a historical hardcoded count. Checks unique IDs, five distinct choices, exact key, nonempty content, positive time, shared context, primary concept links and exact duplicate signatures. Structural failures block affected full stimuli in LR mastery; advisory findings remain eligible. Current-version educator revise/reject decisions also block full affected stimuli in mastery, while stale decisions do not. Existing regular practice and CET modes unchanged. Audit export and regression tests added. This is structural screening, not official PYQ verification or independent approval.
+
+## Release hardening
+PR #14 merged with frontend and browser CI passing. Added bounded prioritised educator packets, local per-concept calibration with evidence thresholds, lazy review snapshots, source register and cross-platform unsigned installer candidate CI. External reviews, official item-level PYQ verification, actual performance benchmarks and physical-device installer acceptance remain outstanding.
