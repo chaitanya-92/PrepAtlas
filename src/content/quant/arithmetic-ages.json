@@ -1,0 +1,474 @@
+[
+  {
+    "id": "QA01-28",
+    "title": "Age fundamentals and timelines",
+    "concepts": [
+      {
+        "id": "QA01-28-1",
+        "title": "Present age from past or future",
+        "clue": "Present age from past or future",
+        "explanation": "Age increases by one year per elapsed year. Present age = past age + elapsed years; present age = future age − remaining years.",
+        "method": "Draw a past–present–future timeline and move in the correct direction.",
+        "shortcut": "Use signed offsets from today.",
+        "trap": "Do not subtract elapsed years from a known past age.",
+        "seconds": 20,
+        "example": "A person's age 5 years ago was 19. Find present age.",
+        "answer": "24",
+        "solution": "19+5=24 years.",
+        "variant": {
+          "question": "A person's age 7 years ago was 28. Find present age.",
+          "answer": "35",
+          "solution": "28+7=35 years."
+        },
+        "advanced": {
+          "question": "A person's age 12 years ago was 30. Find present age.",
+          "answer": "42",
+          "solution": "30+12=42 years."
+        },
+        "check": {
+          "question": "A person's age 4 years ago was 15. Find present age.",
+          "answer": "19",
+          "feedback": "15+4=19 years."
+        }
+      },
+      {
+        "id": "QA01-28-2",
+        "title": "Constant age difference",
+        "clue": "Constant age difference",
+        "explanation": "For two people alive throughout the period, the absolute age difference remains constant as both age at the same rate.",
+        "method": "Find the difference using ages from the same date, then apply it at the requested date.",
+        "shortcut": "Age difference does not change, even though age ratio changes.",
+        "trap": "Do not compare ages taken at different dates without aligning them.",
+        "seconds": 20,
+        "example": "A is 42 and B is 16 today. Find their age difference after 8 years.",
+        "answer": "26",
+        "solution": "(42+8)−(16+8)=26 years.",
+        "variant": {
+          "question": "A is 35 and B is 15 today. Find their age difference after 12 years.",
+          "answer": "20",
+          "solution": "(35+12)−(15+12)=20 years."
+        },
+        "advanced": {
+          "question": "A is 61 and B is 29 today. Find their age difference after 5 years.",
+          "answer": "32",
+          "solution": "(61+5)−(29+5)=32 years."
+        },
+        "check": {
+          "question": "A is 27 and B is 11 today. Find their age difference after 9 years.",
+          "answer": "16",
+          "feedback": "(27+9)−(11+9)=16 years."
+        }
+      },
+      {
+        "id": "QA01-28-3",
+        "title": "Age sum and difference",
+        "clue": "Age sum and difference",
+        "explanation": "If ages sum to S and differ by D, older age=(S+D)/2 and younger age=(S−D)/2.",
+        "method": "Add sum and difference, then halve for the older person.",
+        "shortcut": "Subtract and halve for the younger person.",
+        "trap": "Both ages must be nonnegative and the sum must be at least the difference.",
+        "seconds": 25,
+        "example": "Two ages sum to 60 years and differ by 24 years. Find the older age.",
+        "answer": "42",
+        "solution": "(60+24)/2=42 years.",
+        "variant": {
+          "question": "Two ages sum to 60 years and differ by 12 years. Find the older age.",
+          "answer": "36",
+          "solution": "(60+12)/2=36 years."
+        },
+        "advanced": {
+          "question": "Two ages sum to 72 years and differ by 38 years. Find the older age.",
+          "answer": "55",
+          "solution": "(72+38)/2=55 years."
+        },
+        "check": {
+          "question": "Two ages sum to 44 years and differ by 18 years. Find the older age.",
+          "answer": "31",
+          "feedback": "(44+18)/2=31 years."
+        }
+      },
+      {
+        "id": "QA01-28-4",
+        "title": "Total age across time",
+        "clue": "Total age across time",
+        "explanation": "For a fixed group of n people, total age changes by nt over t years.",
+        "method": "Multiply years elapsed by number of people, then adjust the total.",
+        "shortcut": "The average age of a fixed group changes by exactly t years.",
+        "trap": "The rule assumes the membership is unchanged.",
+        "seconds": 25,
+        "example": "The present combined age of 3 people is 72. What is their combined age after 5 years?",
+        "answer": "87",
+        "solution": "72+3×5=87 years.",
+        "variant": {
+          "question": "The present combined age of 4 people is 116. What is their combined age after 7 years?",
+          "answer": "144",
+          "solution": "116+4×7=144 years."
+        },
+        "advanced": {
+          "question": "The present combined age of 5 people is 145. What is their combined age after 3 years?",
+          "answer": "160",
+          "solution": "145+5×3=160 years."
+        },
+        "check": {
+          "question": "The present combined age of 2 people is 48. What is their combined age after 9 years?",
+          "answer": "66",
+          "feedback": "48+2×9=66 years."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-29",
+    "title": "Ratios and dated ages",
+    "concepts": [
+      {
+        "id": "QA01-29-1",
+        "title": "Present age ratio and sum",
+        "clue": "Present age ratio and sum",
+        "explanation": "With age ratio a:b and sum S, ages are aS/(a+b) and bS/(a+b).",
+        "method": "Find one ratio unit and multiply by the requested term.",
+        "shortcut": "When the sum is divisible by a+b, mental arithmetic is sufficient.",
+        "trap": "Use the ratio at the date of the given sum.",
+        "seconds": 25,
+        "example": "Two present ages are in the ratio 2:5 and sum to 56. Find the younger age.",
+        "answer": "16",
+        "solution": "One unit=56/7=8; younger=2×8=16.",
+        "variant": {
+          "question": "Two present ages are in the ratio 3:7 and sum to 60. Find the younger age.",
+          "answer": "18",
+          "solution": "One unit=60/10=6; younger=3×6=18."
+        },
+        "advanced": {
+          "question": "Two present ages are in the ratio 4:9 and sum to 65. Find the younger age.",
+          "answer": "20",
+          "solution": "One unit=65/13=5; younger=4×5=20."
+        },
+        "check": {
+          "question": "Two present ages are in the ratio 5:8 and sum to 91. Find the younger age.",
+          "answer": "35",
+          "feedback": "One unit=91/13=7; younger=5×7=35."
+        }
+      },
+      {
+        "id": "QA01-29-2",
+        "title": "Present age ratio and difference",
+        "clue": "Present age ratio and difference",
+        "explanation": "With ratio a:b and difference D, one ratio unit is D/(b−a) for b>a.",
+        "method": "Find the difference in ratio units and divide the actual difference by it.",
+        "shortcut": "An age difference from any common date can be used.",
+        "trap": "Do not divide by the sum of ratio terms.",
+        "seconds": 25,
+        "example": "Two present ages are in ratio 2:7; their difference is 30 years. Find the older age.",
+        "answer": "42",
+        "solution": "One unit=30/5=6; older=42.",
+        "variant": {
+          "question": "Two present ages are in ratio 3:5; their difference is 18 years. Find the older age.",
+          "answer": "45",
+          "solution": "One unit=18/2=9; older=45."
+        },
+        "advanced": {
+          "question": "Two present ages are in ratio 4:9; their difference is 35 years. Find the older age.",
+          "answer": "63",
+          "solution": "One unit=35/5=7; older=63."
+        },
+        "check": {
+          "question": "Two present ages are in ratio 5:11; their difference is 24 years. Find the older age.",
+          "answer": "44",
+          "feedback": "One unit=24/6=4; older=44."
+        }
+      },
+      {
+        "id": "QA01-29-3",
+        "title": "Ratio at a future date",
+        "clue": "Ratio at a future date",
+        "explanation": "Write current ages as ax and bx. After t years, the ratio becomes (ax+t)/(bx+t).",
+        "method": "Cross-multiply using the known future ratio, then solve for x.",
+        "shortcut": "A common age increase brings the ratio closer to 1:1.",
+        "trap": "Do not increase each ratio term by t before converting into actual ages.",
+        "seconds": 35,
+        "example": "Present ages are in ratio 2:5. After 6 years, ratio becomes 1:2. Find the younger present age.",
+        "answer": "12",
+        "solution": "(2x+6)/(5x+6)=1/2; x=6; younger=12.",
+        "variant": {
+          "question": "Present ages are in ratio 3:7. After 8 years, ratio becomes 5:9. Find the younger present age.",
+          "answer": "12",
+          "solution": "(3x+8)/(7x+8)=5/9; x=4; younger=12."
+        },
+        "advanced": {
+          "question": "Present ages are in ratio 4:9. After 10 years, ratio becomes 6:11. Find the younger present age.",
+          "answer": "20",
+          "solution": "(4x+10)/(9x+10)=6/11; x=5; younger=20."
+        },
+        "check": {
+          "question": "Present ages are in ratio 5:8. After 12 years, ratio becomes 7:10. Find the younger present age.",
+          "answer": "30",
+          "feedback": "(5x+12)/(8x+12)=7/10; x=6; younger=30."
+        }
+      },
+      {
+        "id": "QA01-29-4",
+        "title": "Ratio at a past date",
+        "clue": "Ratio at a past date",
+        "explanation": "If current ages are ax and bx, t years ago they were ax−t and bx−t. Both must have been positive for a positive ratio.",
+        "method": "Cross-multiply the past ratio and solve for x.",
+        "shortcut": "Check the resulting younger age was greater than t.",
+        "trap": "Do not use a ratio for a date before a person's birth.",
+        "seconds": 35,
+        "example": "Present ages are in ratio 3:7. 5 years ago, ratio was 1:3. Find the older present age.",
+        "answer": "35",
+        "solution": "(3x−5)/(7x−5)=1/3; x=5; older=35.",
+        "variant": {
+          "question": "Present ages are in ratio 2:5. 6 years ago, ratio was 4:13. Find the older present age.",
+          "answer": "45",
+          "solution": "(2x−6)/(5x−6)=4/13; x=9; older=45."
+        },
+        "advanced": {
+          "question": "Present ages are in ratio 4:9. 12 years ago, ratio was 2:7. Find the older present age.",
+          "answer": "54",
+          "solution": "(4x−12)/(9x−12)=2/7; x=6; older=54."
+        },
+        "check": {
+          "question": "Present ages are in ratio 5:8. 14 years ago, ratio was 1:2. Find the older present age.",
+          "answer": "56",
+          "feedback": "(5x−14)/(8x−14)=1/2; x=7; older=56."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-30",
+    "title": "Multi-date and family equations",
+    "concepts": [
+      {
+        "id": "QA01-30-1",
+        "title": "Finding when an age ratio occurs",
+        "clue": "Finding when an age ratio occurs",
+        "explanation": "For present younger age y and older age o, solve (o+t)=m(y+t) for the signed time t.",
+        "method": "Rearrange to t=(o−my)/(m−1), with m≠1.",
+        "shortcut": "Positive t indicates future; negative t indicates past.",
+        "trap": "The target must occur when both people have valid ages.",
+        "seconds": 35,
+        "example": "A is 28 years old and B is 10. After how many years will A be 2 times B's age?",
+        "answer": "8",
+        "solution": "28+t=2(10+t); t=(28−2×10)/1=8.",
+        "variant": {
+          "question": "A is 44 years old and B is 12. After how many years will A be 3 times B's age?",
+          "answer": "4",
+          "solution": "44+t=3(12+t); t=(44−3×12)/2=4."
+        },
+        "advanced": {
+          "question": "A is 37 years old and B is 15. After how many years will A be 2 times B's age?",
+          "answer": "7",
+          "solution": "37+t=2(15+t); t=(37−2×15)/1=7."
+        },
+        "check": {
+          "question": "A is 41 years old and B is 8. After how many years will A be 4 times B's age?",
+          "answer": "3",
+          "feedback": "41+t=4(8+t); t=(41−4×8)/3=3."
+        }
+      },
+      {
+        "id": "QA01-30-2",
+        "title": "Two dated ratios",
+        "clue": "Two dated ratios",
+        "explanation": "Use a separate equation for each date. With two unknown current ages, two independent ratios determine them.",
+        "method": "Set younger age y and older age o; express each dated ratio in terms of y,o.",
+        "shortcut": "Use the constant age difference to reduce simultaneous equations.",
+        "trap": "Keep both time offsets consistent and require positive ages.",
+        "seconds": 40,
+        "example": "3 years ago younger:older age ratio was 1:3. After 6 years it will be 1:2. Find younger present age.",
+        "answer": "12",
+        "solution": "Let ages y,o. (3)(y−3)=(1)(o−3); (2)(y+6)=(1)(o+6). Solving gives y=12, o=30.",
+        "variant": {
+          "question": "6 years ago younger:older age ratio was 1:3. After 6 years it will be 1:2. Find younger present age.",
+          "answer": "18",
+          "solution": "Let ages y,o. (3)(y−6)=(1)(o−6); (2)(y+6)=(1)(o+6). Solving gives y=18, o=42."
+        },
+        "advanced": {
+          "question": "5 years ago younger:older age ratio was 1:3. After 10 years it will be 1:2. Find younger present age.",
+          "answer": "20",
+          "solution": "Let ages y,o. (3)(y−5)=(1)(o−5); (2)(y+10)=(1)(o+10). Solving gives y=20, o=50."
+        },
+        "check": {
+          "question": "3 years ago younger:older age ratio was 4:11. After 9 years it will be 8:15. Find younger present age.",
+          "answer": "15",
+          "feedback": "Let ages y,o. (11)(y−3)=(4)(o−3); (15)(y+9)=(8)(o+9). Solving gives y=15, o=36."
+        }
+      },
+      {
+        "id": "QA01-30-3",
+        "title": "Parent and child age equation",
+        "clue": "Parent and child age equation",
+        "explanation": "Translate a statement such as parent is m times child's age after t years into P+t=m(C+t).",
+        "method": "Use a known present parent age or a second relationship to isolate the child age.",
+        "shortcut": "The difference P−C remains fixed.",
+        "trap": "Ensure parent age and age at child's birth are consistent with the model.",
+        "seconds": 35,
+        "example": "A parent is currently 40. In 5 years the parent will be 3 times the child's age. Find child's present age.",
+        "answer": "10",
+        "solution": "40+5=3(c+5); c=(40+5)/3−5=10.",
+        "variant": {
+          "question": "A parent is currently 48. In 6 years the parent will be 3 times the child's age. Find child's present age.",
+          "answer": "12",
+          "solution": "48+6=3(c+6); c=(48+6)/3−6=12."
+        },
+        "advanced": {
+          "question": "A parent is currently 44. In 4 years the parent will be 4 times the child's age. Find child's present age.",
+          "answer": "8",
+          "solution": "44+4=4(c+4); c=(44+4)/4−4=8."
+        },
+        "check": {
+          "question": "A parent is currently 45. In 15 years the parent will be 2 times the child's age. Find child's present age.",
+          "answer": "15",
+          "feedback": "45+15=2(c+15); c=(45+15)/2−15=15."
+        }
+      },
+      {
+        "id": "QA01-30-4",
+        "title": "Age at a birth or milestone",
+        "clue": "Age at a birth or milestone",
+        "explanation": "Age at another person's birth is the difference between their current ages, assuming the older person was alive then.",
+        "method": "Subtract younger present age from older present age.",
+        "shortcut": "A birth date is the younger person's zero-age point.",
+        "trap": "Do not use the sum of the ages.",
+        "seconds": 25,
+        "example": "A parent is 44 and their child is 18. How old was the parent when the child was born?",
+        "answer": "26",
+        "solution": "44−18=26 years.",
+        "variant": {
+          "question": "A parent is 38 and their child is 12. How old was the parent when the child was born?",
+          "answer": "26",
+          "solution": "38−12=26 years."
+        },
+        "advanced": {
+          "question": "A parent is 51 and their child is 21. How old was the parent when the child was born?",
+          "answer": "30",
+          "solution": "51−21=30 years."
+        },
+        "check": {
+          "question": "A parent is 35 and their child is 8. How old was the parent when the child was born?",
+          "answer": "27",
+          "feedback": "35−8=27 years."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-31",
+    "title": "Group and multi-person age problems",
+    "concepts": [
+      {
+        "id": "QA01-31-1",
+        "title": "Three-person linked ages",
+        "clue": "Three-person linked ages",
+        "explanation": "When ages have linked differences, express all ages in terms of one variable and use the total.",
+        "method": "Let youngest age be x; write the other ages as x plus their cumulative differences.",
+        "shortcut": "Sum constant offsets before dividing by 3.",
+        "trap": "A difference between oldest and middle is not a difference between oldest and youngest.",
+        "seconds": 35,
+        "example": "A is 4 years older than B; C is 6 years older than A. Combined age is 50. Find B's age.",
+        "answer": "12",
+        "solution": "B=x, A=x+4, C=x+10; 3x+14=50; x=12.",
+        "variant": {
+          "question": "A is 5 years older than B; C is 7 years older than A. Combined age is 65. Find B's age.",
+          "answer": "16",
+          "solution": "B=x, A=x+5, C=x+12; 3x+17=65; x=16."
+        },
+        "advanced": {
+          "question": "A is 8 years older than B; C is 10 years older than A. Combined age is 86. Find B's age.",
+          "answer": "20",
+          "solution": "B=x, A=x+8, C=x+18; 3x+26=86; x=20."
+        },
+        "check": {
+          "question": "A is 3 years older than B; C is 12 years older than A. Combined age is 45. Find B's age.",
+          "answer": "9",
+          "feedback": "B=x, A=x+3, C=x+15; 3x+18=45; x=9."
+        }
+      },
+      {
+        "id": "QA01-31-2",
+        "title": "Three-person pairwise sums",
+        "clue": "Three-person pairwise sums",
+        "explanation": "If A+B, B+C, and C+A are known, total age is half the sum of all three pair sums.",
+        "method": "Find total age, then subtract the pair that excludes the requested person.",
+        "shortcut": "A=((A+B)+(A+C)−(B+C))/2.",
+        "trap": "Each person occurs twice in the three pair sums.",
+        "seconds": 35,
+        "example": "A+B=42, B+C=54, C+A=48. Find A's age.",
+        "answer": "18",
+        "solution": "A=(42+48−54)/2=18.",
+        "variant": {
+          "question": "A+B=32, B+C=48, C+A=40. Find A's age.",
+          "answer": "12",
+          "solution": "A=(32+40−48)/2=12."
+        },
+        "advanced": {
+          "question": "A+B=77, B+C=93, C+A=86. Find A's age.",
+          "answer": "35",
+          "solution": "A=(77+86−93)/2=35."
+        },
+        "check": {
+          "question": "A+B=48, B+C=63, C+A=57. Find A's age.",
+          "answer": "21",
+          "feedback": "A=(48+57−63)/2=21."
+        }
+      },
+      {
+        "id": "QA01-31-3",
+        "title": "Family average and newborn",
+        "clue": "Family average and newborn",
+        "explanation": "If a group has total age S, adding a newborn adds zero to the total but increases the count by one. Age the existing group first if time elapses.",
+        "method": "Compute old total after any stated elapsed time, then divide by new group size.",
+        "shortcut": "Use total ages instead of averaging the old mean and zero.",
+        "trap": "A newborn is age zero in these idealised problems.",
+        "seconds": 35,
+        "example": "A family of 3 has average age 25. After 3 years, a newborn joins. Find new average age.",
+        "answer": "21",
+        "solution": "Existing total=3×(25+3)=84; average=84/4=21.",
+        "variant": {
+          "question": "A family of 4 has average age 28. After 2 years, a newborn joins. Find new average age.",
+          "answer": "24",
+          "solution": "Existing total=4×(28+2)=120; average=120/5=24."
+        },
+        "advanced": {
+          "question": "A family of 5 has average age 27. After 3 years, a newborn joins. Find new average age.",
+          "answer": "25",
+          "solution": "Existing total=5×(27+3)=150; average=150/6=25."
+        },
+        "check": {
+          "question": "A family of 2 has average age 29. After 1 years, a newborn joins. Find new average age.",
+          "answer": "20",
+          "feedback": "Existing total=2×(29+1)=60; average=60/3=20."
+        }
+      },
+      {
+        "id": "QA01-31-4",
+        "title": "Age replacement in a group",
+        "clue": "Age replacement in a group",
+        "explanation": "For fixed count n, replacing an age a with b changes the mean by (b−a)/n.",
+        "method": "Find total-age change from the difference in group means, then recover the replacement age.",
+        "shortcut": "New age=old age+n(new mean−old mean).",
+        "trap": "Do not use this shortcut if membership count changes.",
+        "seconds": 35,
+        "example": "A group of 5 has mean age 24. A person aged 20 leaves and one person joins. New mean is 26. Find the joining person's age.",
+        "answer": "30",
+        "solution": "New age=20+5×(26−24)=30.",
+        "variant": {
+          "question": "A group of 6 has mean age 32. A person aged 40 leaves and one person joins. New mean is 30. Find the joining person's age.",
+          "answer": "28",
+          "solution": "New age=40+6×(30−32)=28."
+        },
+        "advanced": {
+          "question": "A group of 8 has mean age 28. A person aged 24 leaves and one person joins. New mean is 30. Find the joining person's age.",
+          "answer": "40",
+          "solution": "New age=24+8×(30−28)=40."
+        },
+        "check": {
+          "question": "A group of 10 has mean age 35. A person aged 50 leaves and one person joins. New mean is 33. Find the joining person's age.",
+          "answer": "30",
+          "feedback": "New age=50+10×(33−35)=30."
+        }
+      }
+    ]
+  }
+]
