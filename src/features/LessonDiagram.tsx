@@ -1,3 +1,4 @@
+import {SpatialScratch} from './SpatialScratch';
 import {WeightedNetwork} from './WeightedNetwork';
 import {SetRegionBoard} from './SetRegionBoard';
 import {LogicTable} from './LogicTable';
@@ -14,6 +15,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='family-scratch'||d.layout==='route-scratch')return <SpatialScratch key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
  if(d.layout==='weighted-network')return <WeightedNetwork key={JSON.stringify(d.cells)} cells={d.cells}/>;
  if(d.layout==='set-regions')return <SetRegionBoard key={JSON.stringify(d.cells)} cells={d.cells}/>;
  if(d.layout==='logic-table')return <LogicTable key={JSON.stringify(d.cells)} cells={d.cells}/>;

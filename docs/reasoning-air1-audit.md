@@ -56,3 +56,6 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 
 ## Advanced selection, tournaments and networks
 14 concepts, 352 timed MCQs (312 standalone and eight five-question league sets), 56 lesson exercises. Team quotas, conditional selections, labelled room capacities; league fixtures, knockout byes, tie-breaks, missing results and table interpretation; weighted shortest paths, forbidden nodes, directed path counting and bridges. Independent combinations, recursive result search, Floyd–Warshall and topological path counting validate all timed keys. Interactive edge marking with accessible edge list and total marked cost, existing scratch tables. Original generated content; difficulty, educator and browser review pending.
+
+## Advanced family, direction, ranking and binary reasoning
+13 concepts, 312 timed MCQs and 52 separate lesson exercises. Family parent links and coded relations, multiple turns, displacement and idealized shadows, rank exchanges and partial orders, five-person truth assignments and forced types across multiple models. Independent ancestry, coordinate, topological-order and truth enumeration checks. Compass and family-tree convention diagrams with editable scratch tables; not a full interactive family-tree editor. Original generated practice; difficulty, browser and educator review pending.
