@@ -118,5 +118,79 @@
       "Modern Mathematics": 6
     },
     "note": "Completion refers to planned content parts, not official syllabus certification, empirical difficulty calibration or AIR 1 readiness."
+  },
+  "practiceInventoryAudit": {
+    "sourceCommit": "0dc9367b54799644304d42dc646778f8f51bf199",
+    "status": "practice-inventory-checked-full-regression-pending",
+    "ordinaryQuestions": 5216,
+    "holdoutQuestions": 120,
+    "chapterTargetTotal": 6960,
+    "targetGap": 1744,
+    "observedConceptIdsBelowMinimum": 216,
+    "minimumPerObservedConceptGap": 1704,
+    "chapters": [
+      {
+        "chapter": "Arithmetic",
+        "actual": 408,
+        "target": 2040,
+        "observedConceptIds": 204,
+        "belowMinimum": 204,
+        "minimumGap": 1632
+      },
+      {
+        "chapter": "Number Systems",
+        "actual": 888,
+        "target": 1000,
+        "observedConceptIds": 96,
+        "belowMinimum": 12,
+        "minimumGap": 72
+      },
+      {
+        "chapter": "Algebra",
+        "actual": 1500,
+        "target": 1500,
+        "observedConceptIds": 150,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Data Interpretation",
+        "actual": 680,
+        "target": 680,
+        "observedConceptIds": 68,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Geometry",
+        "actual": 800,
+        "target": 800,
+        "observedConceptIds": 80,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Mensuration",
+        "actual": 400,
+        "target": 400,
+        "observedConceptIds": 40,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Modern Mathematics",
+        "actual": 540,
+        "target": 540,
+        "observedConceptIds": 54,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      }
+    ],
+    "repaired": {
+      "questionTimings": 100,
+      "lessonTimings": 10,
+      "visualWarnings": 10
+    },
+    "note": "Counts are from every registered Quant practice JSON file, not independent math verification. Minimum coverage uses observed practice concept IDs; additional lesson-only concepts require the full audit. Full regression, browser/offline tests and external calibration remain pending."
   }
 }
