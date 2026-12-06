@@ -35,3 +35,6 @@ The reproducible bank contains 790 added questions and 46 four-question shared-s
 
 ### Quant Arithmetic parts 1–3
 29 original lessons with 174 numeric answers checked against reference values (116 worked/recall answers and 58 practice answers). Ratio and Proportion has 14 concepts, 42 worked examples, 14 recall checks and 28 distinct MCQs. Tests included. Difficulty and timing are provisional; not official PYQs. Independent review pending.
+
+### Averages
+16 original concepts with 96 numeric answers checked against fixed reference values (64 lesson and recall answers, 32 MCQ answers). Timings and difficulty labels are provisional; independent editorial review remains pending. Total arithmetic parts 1–4: 270 answer checks.

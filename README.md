@@ -41,3 +41,6 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 
 ## Quantitative Aptitude — Arithmetic parts 1–3
 Speed Maths, Percentages, Ratio and Proportion contain 29 original lessons, 87 worked examples, 29 recall checks and 58 timed five-option MCQs. Includes direct/inverse/compound proportion, linked ratios, distribution and partnership. Remaining Arithmetic parts and later chapters are outlines. Editorial, CI and native verification remain pending.
+
+### Arithmetic Part 04 — Averages
+16 additional concepts, 48 worked examples, 16 recall checks and 32 original timed five-option questions; cumulative arithmetic coverage is 45 concepts, 135 worked examples, 45 recalls and 90 MCQs. Average speed, weighted/combined means, missing values and group changes are included. Editorial review and remaining arithmetic parts are pending.
