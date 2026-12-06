@@ -1,0 +1,97 @@
+export function generateSeries(){
+const bank=[],alpha="ABCDEFGHIJKLMNOPQRSTUVWXYZ",L=n=>alpha[(n-1+260)%26],P=x=>alpha.indexOf(x)+1,range=(n,f)=>Array.from({length:n},(_,j)=>f(j)),sum=a=>a.reduce((s,x)=>s+x,0),prod=a=>a.reduce((s,x)=>s*x,1),digits=x=>String(x).split("").map(Number),rev=x=>[...String(x)].reverse().join(""),rot=(x,k=1)=>x.slice(k)+x.slice(0,k),shift=(s,k)=>[...s].map(c=>L(P(c)+k)).join(""),fmt=x=>String(Number.isInteger(x)?x:Math.round(x*1e8)/1e8);
+let v=0;
+const add=(id,prompt,answer,wrong,solution,level="Medium")=>{
+ const opts=[...new Set([answer,...wrong].map(String))];if(opts.length<5)throw Error(id+" "+opts.join("/"));const o=opts.slice(0,5),k=(bank.length*3+2)%5;bank.push({id:`fresh-${id}-${v+1}`,chapter:"Series",concept:id,type:id,difficulty:level,prompt,answer:String(answer),options:o.slice(k).concat(o.slice(0,k)),solution,expected:level==="Easy"?20:35,reviewStatus:"pending-human-review",source:"fresh-concept"});
+};
+const n=(id,q,a,s,extra=[],level)=>add(id,q,fmt(a),[...extra,a+1,a-1,a+2,a-2,a+3,a-3].map(fmt),s,level);
+const letters=(id,q,a,s)=>add(id,q,a,[...range(5,j=>L(P(a)+j+1)),L(P(a)-1)],s);
+const token=(id,q,a,s)=>add(id,q,a,[...range(4,j=>a+"".replaceAll("","")+String(j+1)),rev(a),a.slice(1)+a[0]],s); // not used for token distractors
+const seq=(id,arr,s,extra=[],level)=>n(id,arr.slice(0,-1).map(fmt).join(", ")+", ?",arr.at(-1),s,extra,level);
+const ls=(id,arr,s)=>letters(id,arr.slice(0,-1).join(", ")+", ?",arr.at(-1),s);
+const group=(id,arr,s,wrong)=>add(id,arr.slice(0,-1).join(", ")+", ?",arr.at(-1),wrong,s);
+const fac=x=>prod(range(x,j=>j+1)),primes=[2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53],comp=[4,6,8,9,10,12,14,15,16,18,20,21,22,24,25];
+for(v=0;v<2;v++){
+ const a=7+v*4,d=4+v*3,k=3+v,b=2+v;
+ seq("1A-1",range(6,j=>a+j*d),`Add ${d} each time.`,[],"Easy");
+ seq("1A-2",range(6,j=>99+v*18-j*(d+3)),`Subtract ${d+3} each time.`,[],"Easy");
+ seq("1A-3",range(6,j=>a*k**j),`Multiply by ${k}.`,[],"Easy");
+ seq("1A-4",range(6,j=>k**(7-j)),`Divide each term by ${k}.`,[],"Easy");
+ n("1A-5",`An AP starts at ${a}, with common difference ${d}. Find term ${11+v}.`,a+(10+v)*d,`a+(n−1)d.`,[a+(11+v)*d]);
+ n("1A-6",`A GP begins ${b}, ${b*k}, ${b*k*k}. Find term ${7+v}.`,b*k**(6+v),`a×r^(n−1), r=${k}.`,[b*k**(7+v)]);
+ group("1A-7",range(6,j=>`1/${a+j*d}`),`Reciprocals form an AP with gap ${d}.`,range(5,j=>`1/${a+5*d+j+1}`));
+ seq("1A-8",range(6,j=>-3*d+j*d),`Signed difference +${d}; pass through zero.`,[],"Easy");
+ seq("1A-9",range(6,j=>0.35+v*.2+j*.125),`Add 0.125 (one eighth).`,[1,1.1]);
+ seq("1B-1",range(6,j=>a+j*d+j*(j-1)/2),`Gaps ${d}, ${d+1}, … increase by one.`);
+ seq("1B-2",range(6,j=>a+j*(15+v)-j*(j-1)/2*2),`Gaps start ${15+v} and decrease by 2.`);
+ seq("1B-3",range(6,j=>a+j*d+j*(j-1)/2*(5+v)),`Second difference is ${5+v}.`);
+ seq("1B-4",range(6,j=>a+j*d+j*(j-1)/2*2+j*(j-1)*(j-2)/6*(3+v)),`Third difference ${3+v}; extend the difference table.`);
+ for(const [id,f,label] of [["1B-5",j=>(j+b)**2,"successive squares"],["1B-6",j=>(j+b)**3,"successive cubes"],["1B-7",j=>primes[j+b],"successive primes"],["1B-8",j=>b*k**j,"geometric gaps"],["1B-9",j=>j%2?d+7:d,"alternating gaps"]])seq(id,range(6,j=>a+sum(range(j,f))),`Add ${label}: ${range(5,f).join(", ")}.`);
+ for(const [id,f,label] of [["1C-1",j=>(j+b+4)**2,"consecutive squares"],["1C-2",j=>(j+b+2)**3,"consecutive cubes"],["1C-3",j=>primes[j+b+3],"consecutive primes"],["1C-4",j=>fac(j+b),"factorials"],["1C-6",j=>(j+b)*(j+b+1)/2,"triangular numbers"],["1C-7",j=>(j+b)*(j+b+1),"products n(n+1)"],["1C-8",j=>(j+b)**4,"fourth powers"],["1C-9",j=>(j+b+2)**2+7+v,"squares plus a fixed adjustment"],["1C-10",j=>(b+2*j)**2,"squares of numbers spaced by 2"],["1C-11",j=>comp[j+b],"successive composite numbers"],["1C-12",j=>sum(range(j+b+1,t=>4*t+3)),"cumulative sums of the progression 3,7,11,…"]])seq(id,range(6,f),`Pattern: ${label}. Next = ${f(5)}.`);
+ let fib=[a,d];while(fib.length<7)fib.push(fib.at(-1)+fib.at(-2));seq("1C-5",fib,"Add the previous two terms.");
+ const rec=(id,start,f,rule,count=6)=>{let arr=[start];while(arr.length<count)arr.push(f(arr.at(-1),arr.length-1,arr));seq(id,arr,rule+" Next: "+arr.at(-1)+".")};
+ rec("1D-1",b,x=>x*k+d,`×${k}, then +${d}.`);
+ rec("1D-2",a,x=>x*k-d,`×${k}, then −${d}.`);
+ rec("1D-3",2**(9+v)+2,x=>x/2+1,"Divide by 2 then add 1.");
+ rec("1D-4",b,(x,j)=>x*(j+2+v),"Multiply by successive integers.");
+ rec("1D-5",b,(x,j)=>x*(7+v-j),"Multiply by decreasing integers.");
+ rec("1D-6",b,(x,j)=>x*(j+2)+j+1,"Multipliers 2,3,…; adjustments 1,2,….");
+ rec("1D-7",a,(x,j)=>j%2?x*k:x+d,`Alternate +${d}, ×${k}.`);
+ seq("1D-8",range(8,j=>j%2?100+v+Math.floor(j/2)*9:b+Math.floor(j/2)*d),`Odd positions add ${d}; even positions add 9.`);
+ seq("1D-9",range(9,j=>[b,40+v,90+v][j%3]+Math.floor(j/3)*[d,7,11][j%3]),"Three lanes, with respective gaps "+d+", 7, 11.");
+ let mul=[b,k];while(mul.length<6)mul.push(mul.at(-1)*mul.at(-2));seq("1D-10",mul,"Each new term is the product of the preceding two.");
+ let sub=[50+v,21+v];while(sub.length<7)sub.push(sub.at(-2)-sub.at(-1));seq("1D-11",sub,"Subtract the immediately preceding term from the term before it.");
+ rec("1D-12",b,x=>x*x,"Square the preceding term.",5);
+ rec("1D-13",100+v*100,x=>Number((x*1.2).toFixed(8)),"Increase each term by 20%.");
+ seq("1D-14",range(8,j=>[a,d,k][j%3]),"Repeat the three-number block.");
+ const m=324+v*123,ds=digits(m);
+ rec("1E-1",m,x=>x+sum(digits(x)),"Add the sum of digits of the preceding term.");
+ rec("1E-2",13+v*11,x=>x+prod(digits(x)),"Add the product of the preceding term's digits.");
+ rec("1E-3",17+v,x=>x+Math.abs(digits(x)[0]-digits(x)[1]),"Add the absolute difference of the two digits.",5);
+ n("1E-4",`Reverse ${m}.`,Number(rev(m)),"Reverse digit order.");
+ seq("1E-5",range(5,j=>Number(range(j+1,t=>String(2+v+t)).join(""))),"Append the next consecutive digit on the right.");
+ seq("1E-6",range(5,j=>(2+j)*10+(9-v-j)), "Tens increase by 1; units decrease by 1.");
+ n("1E-7",`Arrange the digits of ${m} in descending order.`,Number(ds.slice().sort((x,y)=>y-x).join("")),"Sort digits largest first.");
+ rec("1E-8",34+v*12,x=>sum(digits(x).map(d=>d*d)),"Replace each term by the sum of its squared digits.");
+ seq("1F-1",range(6,j=>a+(j+b)**2),"Consecutive squares plus constant.");
+ n("1F-2",`${a}, ${a+d}, ?, ${a+3*d}, ${a+4*d}`,a+2*d,`Constant gap ${d}.`);
+ n("1F-3",`?, ${a*k}, ${a*k*k}, ${a*k**3}`,a,`Divide second term by ${k}.`);
+ add("1F-4",`${a}, ?, ${a+2*d}, ?, ${a+4*d}. Fill both blanks.`,`${a+d}, ${a+3*d}`,[`${a+d}, ${a+2*d}`,`${a+2*d}, ${a+3*d}`,`${a-d}, ${a+d}`,`${a+d+1}, ${a+3*d}`],`Gap ${d}; compute both terms.`);
+ let wrong=range(6,j=>a+j*d);wrong[3]+=2;n("1F-5",`Find the wrong term in this intended AP: ${wrong.join(", ")}.`,wrong[3],`Expected fourth term ${a+3*d}; ${wrong[3]} breaks the progression.`,wrong.filter((_,j)=>j!==3));
+ n("1F-6",`Replace the wrong term in the intended AP ${wrong.join(", ")}.`,a+3*d,`Restore constant gap ${d}.`,[wrong[3]]);
+ n("1F-7",`Find term ${15+v} of ${a}, ${a+d}, ${a+2*d}, …`,a+(14+v)*d,"AP nth term.");
+ n("1F-8",`Row A: ${a}, ${a+d}, ${a+2*d}; Row B: ${b}, ${b*k}, ${b*k*k}. Find next term of B.`,b*k**3,`Treat each row independently; B multiplies by ${k}.`);
+ let valid=range(4,j=>a+j*d).join(", ");add("1F-9","Which sequence has a constant nonzero difference?",valid,range(4,j=>range(4,i=>a+i*d+(i===j?1:0)).join(", ")),`All gaps in ${valid} equal ${d}.`);
+ add("1F-10",`The only supplied terms are ${a}, ${a+d}. No rule family is specified. Is the next term uniquely determined?`,"No, multiple rules fit",["Yes, only an AP fits","Yes, only a GP fits","Yes, it must be zero","Yes, the gap must double"],"Finite terms can fit multiple rules; a stated rule family or suitable evidence is needed.");
+ // Alphabet series
+ letters("2A-1",`What letter has ordinary alphabet position ${18+v*2}?`,L(18+v*2),"Use A=1 through Z=26.");
+ letters("2A-2",`Which letter is ${5+v}th from the right?`,L(27-(5+v)),"Subtract reverse rank from 27.");
+ letters("2A-3",`Which letter is opposite ${L(8+v)} in the reversed alphabet?`,L(27-8-v),"Opposite ranks sum to 27.");
+ letters("2A-4",`Using anchor T=20, move ${2+v} positions left. Which letter?`,L(20-2-v),"Subtract the offset from the anchor.");
+ ls("2B-1",range(5,j=>L(b+j*d)),`Advance ${d} positions.`);
+ ls("2B-2",range(5,j=>L(26-v-j*(3+v))),`Move back ${3+v} positions.`);
+ ls("2B-3",range(5,j=>L(b+j*(j+1)/2)), "Gaps +1,+2,+3,+4.");
+ ls("2B-4",range(5,j=>L(b+j*6-j*(j-1)/2)), "Gaps +6,+5,+4,+3.");
+ ls("2B-5",range(5,j=>L(b+j+j*(j-1))),"Gaps 1,3,5,7; constant second difference 2.");
+ ls("2B-6",range(7,j=>L(5+v+Math.floor(j/2)*2+(j%2?5:0))),"Alternate +5, −3.");
+ ls("2C-1",range(8,j=>L(j%2?20+v-Math.floor(j/2)*2:b+Math.floor(j/2)*3)),"Odd and even positions form separate progressions.");
+ ls("2C-2",range(9,j=>L([b,12+v,23-v][j%3]+Math.floor(j/3)*[2,3,-2][j%3])),"Split into three lanes: +2,+3,−2.");
+ for(const [id,len] of [["2C-3",2],["2C-4",3],["2C-5",4]]){let arr=range(5,j=>range(len,t=>L(b+j+t*3)).join(""));group(id,arr,"Each column advances by one.",range(4,j=>shift(arr.at(-1),j+1)));}
+ let independent=range(5,j=>L(b+j)+L(12+v+2*j)+L(25-j));group("2C-6",independent,"Column shifts +1,+2,−1.",range(4,j=>shift(independent.at(-1),j+1)));
+ let gapGroups=range(5,j=>L(b+j)+L(b+j+j+2));group("2C-7",gapGroups,"First letter +1, internal gap increases by 1.",range(4,j=>shift(gapGroups.at(-1),j+1)));
+ let rg=v?"GHT":"KMP";group("2C-8",[rg,rev(rg),shift(rg,1),rev(shift(rg,1)),shift(rg,2),rev(shift(rg,2))],"Alternate forward and reversed groups, shifting base letters by +1 per pair.",[shift(rg,2),rg,rev(rg),rev(shift(rg,3))]);
+ let ro=v?"MNPQ":"BDFH";group("2C-9",[ro,rot(ro),rot(ro,2),rot(ro,3),ro],"Rotate left one position.",[rot(ro),rot(ro,2),rot(ro,3),rev(ro)]);
+ let re=v?"CEG":"BDF";group("2C-10",[re,re[1]+re[0]+re[2],re[1]+re[2]+re[0],re[2]+re[1]+re[0],re[2]+re[0]+re[1]],"Alternate swaps of first two, then last two positions.",[re,rev(re),re[1]+re[2]+re[0],re[0]+re[2]+re[1]]);
+ ls("2D-1",range(6,j=>L(23+v+j*3)),"Advance 3, wrapping Z to A.");
+ ls("2D-2",v?["U","A","E","I","O","U"]:["I","O","U","A","E","I"],"Cycle through A,E,I,O,U.");
+ let consonants=[...alpha].filter(c=>!"AEIOU".includes(c));ls("2D-3",consonants.slice(7+v,13+v),"Consecutive consonants, skipping vowels.");
+ ls("2D-4",primes.slice(2+v,7+v).map(L),"Letters at consecutive prime positions.");
+ if(v)ls("2D-5",[1,4,9,16,25].map(L),"Use consecutive square positions.");else letters("2D-5","Which letter has an alphabet position equal to the cube of 2?",L(8),"2³=8, so the letter is H.");
+ group("2D-6",range(5,j=>L(b+j).repeat(j+1)),"Letters advance one; group lengths increase by one.",range(4,j=>L(b+4+j+1).repeat(5)));
+ letters("2E-1",`${L(b)}, ${L(b+d)}, ?, ${L(b+3*d)}, ${L(b+4*d)}`,L(b+2*d),`Constant forward gap ${d}.`);
+ let wrongLetters=range(5,j=>L(b+j*d));wrongLetters[2]=L(b+2*d+1);letters("2E-2",`Which is the wrong letter in the intended constant-gap series: ${wrongLetters.join(", ")}?`,wrongLetters[2],`Third term should be ${L(b+2*d)}.`);
+ add("2E-3",`${L(b)}, ?, ${L(b+2*d)}, ?, ${L(b+4*d)}. Fill blanks.`,`${L(b+d)}, ${L(b+3*d)}`,[`${L(b+d)}, ${L(b+2*d)}`,`${L(b+2*d)}, ${L(b+3*d)}`,`${L(b+3*d)}, ${L(b+d)}`,`${L(b+d+1)}, ${L(b+3*d)}`],`Apply +${d} to each term.`);
+ let block=v?"KLMN":"RST";letters("2E-4",`The block ${block} repeats indefinitely. Which letter occupies position ${25+v*4}?`,block[(25+v*4-1)%block.length],"Use (position−1) modulo block length.");
+}
+return bank;
+}

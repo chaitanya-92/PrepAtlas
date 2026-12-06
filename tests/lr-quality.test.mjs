@@ -1,6 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {primaryLRConcept} from '../src/content/lr-tags.mjs';
+import {generateSeries} from '../scripts/generate-fresh-series-1.mjs';
+import {generateFoundation} from '../scripts/generate-fresh-foundation.mjs';
+import {generateAnalogy} from '../scripts/generate-fresh-analogy.mjs';
+import {generateClassification} from '../scripts/generate-fresh-classification.mjs';
+import {generateCoding} from '../scripts/generate-fresh-coding.mjs';
 import {makeDrills,conceptCoverage,firstAttemptCalibration,makeReviewItem,importReviewPacket} from '../src/content/quality.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../src/content/'+p,import.meta.url),'utf8'));
 const curriculum=read('curriculum.json')[0].chapters;
@@ -13,7 +19,7 @@ for(const m of index.matchAll(/makePart\((['"])(.*?)\1,\s*(['"])(.*?)\3,\s*\d+,\
  const mods=ident==='numberModules'?read('number-series.json').map(m=>({...m,concepts:m.concepts.map(c=>({...c,...details[c.id]}))})):read(imported.get(ident));
  lr.push(...mods.flatMap(m=>m.concepts.map(c=>({...c,chapter,part}))));
 }
-const verbal=read('lr-verbal-practice.json'),bank=[...read('practice.json'),...read('lr-practice.json'),...read('lr-advanced-practice.json'),...verbal];
+const verbal=read('lr-verbal-practice.json'),freshFiles=["series-1","foundation","analogy","classification","coding","relations","final"],fresh=freshFiles.flatMap(n=>read('lr-fresh-'+n+'.json')),bank=[...read('practice.json'),...read('lr-practice.json'),...read('lr-advanced-practice.json'),...verbal,...fresh].map(q=>({...q,concept:primaryLRConcept(q)}));
 test('Every registered LR concept has at least three exact-source retrieval drills',()=>{
  assert.equal(lr.length,586);
  assert.equal(new Set(lr.map(c=>c.id)).size,586);
@@ -26,7 +32,7 @@ test('Every registered LR concept has at least three exact-source retrieval dril
 });
 test('72 new verbal questions link exactly two original five-option items to each of 36 concepts',()=>{
  const subtopics=lr.filter(c=>/^LR(16|17|18|19|20|21)-/.test(c.id));
- assert.equal(subtopics.length,36);assert.equal(verbal.length,72);assert.equal(bank.length,892);
+ assert.equal(subtopics.length,36);assert.equal(verbal.length,72);assert.equal(bank.length,1649);
  assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
  for(const c of subtopics){const q=verbal.filter(q=>q.concept===c.id);assert.equal(q.length,2,c.id);for(const item of q){assert.equal(item.chapter,c.chapter);assert.equal(item.options.length,5);assert.equal(new Set(item.options).size,5);assert.ok(item.options.includes(item.answer));assert.ok(item.prompt.length>10&&item.solution.length>10);assert.equal(item.reviewStatus,'pending-human-review');}}
  assert.equal(new Set(verbal.map(q=>q.prompt)).size,72);
@@ -49,3 +55,13 @@ test('Educator records require exact source, provenance and explicit decision; c
  assert.deepEqual(importReviewPacket({...packet,items:[{...original,review:{...review,reviewer:''}}]},[original]).rejected,[original.id]);
  assert.equal(Object.keys(importReviewPacket({...packet,items:[{...original,review:{decision:'pending'}}]},[original]).accepted).length,0);
 });
+
+
+test('Every LR concept has fresh timed MCQ coverage and correct primary chapter links',()=>{
+ assert.equal(fresh.length,757);assert.equal(new Set(fresh.map(q=>q.concept)).size,550);assert.equal(new Set([...fresh,...verbal].map(q=>q.concept)).size,586);
+ const byId=new Map(lr.map(c=>[c.id,c]));const signatures=new Set();
+ for(const q of fresh){assert.equal(q.options.length,5,q.id);assert.equal(new Set(q.options).size,5,q.id);assert.ok(q.options.includes(q.answer),q.id);assert.ok(q.prompt.trim()&&q.solution.trim()&&q.expected>0,q.id);assert.equal(q.source,'fresh-concept');assert.equal(q.reviewStatus,'pending-human-review');const signature=q.chapter+'|'+q.prompt+'|'+q.options.slice().sort().join(';');assert.ok(!signatures.has(signature),q.id);signatures.add(signature);}
+ for(const q of bank){assert.ok(q.concept,q.id+' missing primary concept: '+q.type+' '+q.solution);const c=byId.get(q.concept);assert.ok(c,q.id+' invalid concept '+q.concept);if(q.chapter)assert.equal(q.chapter,c.chapter,q.id);}
+ const coverage=conceptCoverage(lr,makeDrills(lr),bank);assert.ok(coverage.every(c=>c.linkedMCQs>0));console.log('Timed LR inventory:',bank.length,'questions;',coverage.length,'of',lr.length,'concepts linked;',fresh.length,'new fresh items');
+});
+test('Generated fresh question datasets reproduce exactly',()=>{const generators=[generateSeries,generateFoundation,generateAnalogy,generateClassification,generateCoding];generators.forEach((fn,i)=>assert.deepEqual(fn(),read('lr-fresh-'+freshFiles[i]+'.json')));});
