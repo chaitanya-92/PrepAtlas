@@ -1,3 +1,4 @@
+import {DIPieChart} from './DIPieChart';
 import {DILineChart} from './DILineChart';
 import {DIBarChart} from './DIBarChart';
 import type {LessonDiagram as Diagram} from '../content';
@@ -10,6 +11,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout.startsWith('di-pie-'))return <DIPieChart key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
  if(d.layout.startsWith('di-line-'))return <DILineChart key={JSON.stringify(d.cells)} cells={d.cells}/>;
  if(d.layout.startsWith('di-bar-'))return <DIBarChart key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
  if(d.layout==='table')return <div className="reasoning-grid-wrap" style={{overflowX:'auto'}}><table className="reasoning-grid" aria-label="Lesson data table"><thead><tr>{(d.cells[0]||[]).map((v,j)=><th scope="col" key={j}>{v}</th>)}</tr></thead><tbody>{d.cells.slice(1).map((row,i)=><tr key={i}>{row.map((v,j)=>j===0?<th scope="row" key={j}>{v}</th>:<td key={j}>{v}</td>)}</tr>)}</tbody></table></div>;
