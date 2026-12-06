@@ -261,3 +261,12 @@ test('All ten planned VARC chapters have unique lessons and registered timed pra
  });
  assert.equal(ids.size,154);assert.equal(worked,462);assert.equal(recall,154);assert.equal(qids.size,294);
 });
+
+test('VARC AIR 1 policy covers every chapter and uses the configured training sectional',()=>{
+ const p=read('varc/air1-policy.json'),pattern=read('cet-pattern.json'),section=pattern.sections.find(s=>s.subject==='VARC');
+ assert.equal(p.rankGoal,1);assert.equal(p.subject,'VARC');assert.equal(p.section.target,section.questions);assert.equal(p.section.questions,section.questions);assert.equal(p.section.trainingMinutes,section.trainingMinutes);
+ assert.deepEqual(Object.keys(p.chapterTargets),read('curriculum.json')[1].chapters);assert.equal(Object.values(p.chapterTargets).reduce((a,b)=>a+b,0),2090);
+ assert.ok(p.mastery.freshAccuracyPercent>=95);assert.equal(p.mastery.sectionalMilestones.at(-1),section.questions);
+ const practice=readFileSync(new URL('../src/features/Practice.tsx',import.meta.url),'utf8'),learning=readFileSync(new URL('../src/features/Learning.tsx',import.meta.url),'utf8');
+ assert.ok(practice.includes("c.subject===(varc?'VARC':'Logical Reasoning')"));assert.ok(practice.includes('varcPolicy.chapterTargets'));assert.ok(learning.includes("c.chapter==='Reading Comprehension'&&c.subject==='VARC'?undefined:c.id"));
+});
