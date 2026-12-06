@@ -7,28 +7,28 @@
         "id": "QA01-5-1",
         "title": "Simplifying ratios",
         "clue": "Simplifying ratios",
-        "explanation": "A ratio a:b compares quantities in the same units; divide both by their greatest common divisor.",
-        "method": "Convert units, find the GCD, then divide both terms.",
+        "explanation": "For positive integer quantities in the same units, simplify a:b by dividing both terms by their greatest common divisor. For fractional quantities, clear denominators first.",
+        "method": "Convert to the same unit. For integers, use Euclid's algorithm until the remainder is zero; the last nonzero divisor is the HCF. Divide both terms by it.",
         "shortcut": "Look for common factors before calculating.",
         "trap": "Do not subtract the same number from both terms.",
         "seconds": 20,
         "example": "If the ratio is 36:60, find the sum of its two terms in simplest form.",
         "answer": "8",
-        "solution": "Divide both by 12: 3:5; sum=8.",
+        "solution": "Euclidean algorithm: 36=0×60+36; 60=1×36+24; 36=1×24+12; 24=2×12+0. HCF=12. Simplified ratio=3:5; sum=8.",
         "variant": {
           "question": "If the ratio is 36:63, find the sum of its two terms in simplest form.",
           "answer": "11",
-          "solution": "Divide both by 9: 4:7; sum=11."
+          "solution": "Euclidean algorithm: 36=0×63+36; 63=1×36+27; 36=1×27+9; 27=3×9+0. HCF=9. Simplified ratio=4:7; sum=11."
         },
         "advanced": {
           "question": "If the ratio is 56:88, find the sum of its two terms in simplest form.",
           "answer": "18",
-          "solution": "Divide both by 8: 7:11; sum=18."
+          "solution": "Euclidean algorithm: 56=0×88+56; 88=1×56+32; 56=1×32+24; 32=1×24+8; 24=3×8+0. HCF=8. Simplified ratio=7:11; sum=18."
         },
         "check": {
           "question": "If the ratio is 70:126, find the sum of its two terms in simplest form.",
           "answer": "14",
-          "feedback": "Divide both by 14: 5:9; sum=14."
+          "feedback": "Euclidean algorithm: 70=0×126+70; 126=1×70+56; 70=1×56+14; 56=4×14+0. HCF=14. Simplified ratio=5:9; sum=14."
         }
       },
       {
@@ -94,25 +94,25 @@
         "explanation": "Compare a/b and c/d using cross products ad and bc when denominators are positive.",
         "method": "Compute the cross products; the larger product identifies the larger ratio.",
         "shortcut": "For common denominators compare numerators directly.",
-        "trap": "Do not compare only numerator or only denominator.",
+        "trap": "Cross-multiply only after making denominators positive. Equal cross-products mean equal ratios; negative denominators reverse the inequality unless normalized.",
         "seconds": 25,
         "example": "Which ratio is greater: 3:7 or 4:9? Enter 1 for first or 2 for second.",
         "answer": "2",
-        "solution": "3×9=27; 4×7=28; ratio 2 is greater.",
+        "solution": "Both denominators are positive. Cross-products: 3×9=27; 4×7=28. Second ratio is greater; answer=2.",
         "variant": {
           "question": "Which ratio is greater: 5:8 or 7:12? Enter 1 for first or 2 for second.",
           "answer": "1",
-          "solution": "5×12=60; 7×8=56; ratio 1 is greater."
+          "solution": "Both denominators are positive. Cross-products: 5×12=60; 7×8=56. First ratio is greater; answer=1."
         },
         "advanced": {
           "question": "Which ratio is greater: 11:17 or 13:20? Enter 1 for first or 2 for second.",
           "answer": "2",
-          "solution": "11×20=220; 13×17=221; ratio 2 is greater."
+          "solution": "Both denominators are positive. Cross-products: 11×20=220; 13×17=221. Second ratio is greater; answer=2."
         },
         "check": {
           "question": "Which ratio is greater: 7:13 or 8:15? Enter 1 for first or 2 for second.",
           "answer": "1",
-          "feedback": "7×15=105; 8×13=104; ratio 1 is greater."
+          "feedback": "Both denominators are positive. Cross-products: 7×15=105; 8×13=104. First ratio is greater; answer=1."
         }
       }
     ]
@@ -181,7 +181,7 @@
         "id": "QA01-6-3",
         "title": "Ratio and difference",
         "clue": "Ratio and difference",
-        "explanation": "When two quantities are a:b and their difference is D, one unit equals D/|a−b|.",
+        "explanation": "For positive quantities in unequal ratio a:b with positive difference D, one unit equals D/|a−b|. Equal ratio terms imply zero difference and do not determine the scale.",
         "method": "Divide the difference by the difference of ratio terms.",
         "shortcut": "Use the resulting unit to recover both values.",
         "trap": "Do not divide the difference by a+b.",
@@ -216,21 +216,21 @@
         "seconds": 35,
         "example": "A:B=2:3 and B:C=4:5. Find the sum of the terms of simplified A:C.",
         "answer": "23",
-        "solution": "A:C=8:15=8:15; sum=23.",
+        "solution": "Match shared B: scale first ratio by 4, second by 3. A:B:C=8:12:15. A:C=8:15; divide by HCF 1 to obtain 8:15. Sum=23.",
         "variant": {
           "question": "A:B=3:5 and B:C=2:7. Find the sum of the terms of simplified A:C.",
           "answer": "41",
-          "solution": "A:C=6:35=6:35; sum=41."
+          "solution": "Match shared B: scale first ratio by 2, second by 5. A:B:C=6:10:35. A:C=6:35; divide by HCF 1 to obtain 6:35. Sum=41."
         },
         "advanced": {
           "question": "A:B=5:8 and B:C=6:7. Find the sum of the terms of simplified A:C.",
           "answer": "43",
-          "solution": "A:C=30:56=15:28; sum=43."
+          "solution": "Match shared B: scale first ratio by 6, second by 8. A:B:C=30:48:56. A:C=30:56; divide by HCF 2 to obtain 15:28. Sum=43."
         },
         "check": {
           "question": "A:B=4:9 and B:C=3:5. Find the sum of the terms of simplified A:C.",
           "answer": "19",
-          "feedback": "A:C=12:45=4:15; sum=19."
+          "feedback": "Match shared B: scale first ratio by 3, second by 9. A:B:C=12:27:45. A:C=12:45; divide by HCF 3 to obtain 4:15. Sum=19."
         }
       }
     ]
@@ -336,25 +336,25 @@
         "explanation": "Let initial values be ak and bk. After adding x to both, (ak+x)/(bk+x)=c/d.",
         "method": "Cross-multiply and solve the linear equation for k.",
         "shortcut": "If only the new ratio is asked, compute the two new amounts directly.",
-        "trap": "Adding the same amount does not preserve a ratio.",
+        "trap": "Check the cross-multiplied coefficient before dividing. If it is zero, the equation is either inconsistent or underdetermined. Require positive original amounts and a nonzero new denominator.",
         "seconds": 40,
         "example": "Two amounts are in ratio 2:5. After adding 10 to each, ratio becomes 1:2. Find the original smaller amount.",
         "answer": "20",
-        "solution": "Let original amounts be 2t and 5t. (2t+10)/(5t+10)=1/2; t=10; smaller=20.",
+        "solution": "Let amounts be 2k and 5k. After addition: (2k+10)/(5k+10)=1/2. Cross-multiply: (4-5)k=-10; k=10. Original smaller amount=2×10=20. Check new ratio: 30:60.",
         "variant": {
           "question": "Two amounts are in ratio 3:7. After adding 12 to each, ratio becomes 9:17. Find the original smaller amount.",
           "answer": "24",
-          "solution": "Let original amounts be 3t and 7t. (3t+12)/(7t+12)=9/17; t=8; smaller=24."
+          "solution": "Let amounts be 3k and 7k. After addition: (3k+12)/(7k+12)=9/17. Cross-multiply: (51-63)k=-96; k=8. Original smaller amount=3×8=24. Check new ratio: 36:68."
         },
         "advanced": {
           "question": "Two amounts are in ratio 4:9. After adding 20 to each, ratio becomes 16:31. Find the original smaller amount.",
           "answer": "60",
-          "solution": "Let original amounts be 4t and 9t. (4t+20)/(9t+20)=16/31; t=15; smaller=60."
+          "solution": "Let amounts be 4k and 9k. After addition: (4k+20)/(9k+20)=16/31. Cross-multiply: (124-144)k=-300; k=15. Original smaller amount=4×15=60. Check new ratio: 80:155."
         },
         "check": {
           "question": "Two amounts are in ratio 5:8. After adding 24 to each, ratio becomes 7:10. Find the original smaller amount.",
           "answer": "60",
-          "feedback": "Let original amounts be 5t and 8t. (5t+24)/(8t+24)=7/10; t=12; smaller=60."
+          "feedback": "Let amounts be 5k and 8k. After addition: (5k+24)/(8k+24)=7/10. Cross-multiply: (50-56)k=-72; k=12. Original smaller amount=5×12=60. Check new ratio: 84:120."
         }
       },
       {
@@ -389,10 +389,10 @@
         "id": "QA01-8-3",
         "title": "Partnership: capital × time",
         "clue": "Partnership: capital × time",
-        "explanation": "Profit shares are proportional to invested capital multiplied by investment duration when other terms are equal.",
+        "explanation": "Profit shares are proportional to the sum of capital×duration contributions when the partnership agreement uses capital-time weighting and there are no other adjustments.",
         "method": "Compute capital-months, add them, and divide profit in that ratio.",
         "shortcut": "Cancel common factors before dividing profits.",
-        "trap": "Do not compare capital alone when durations differ.",
+        "trap": "Do not compare capital alone when durations differ; if capital changes, split the timeline into constant-capital intervals.",
         "seconds": 40,
         "example": "A invests ₹10000 for 12 months; B invests ₹15000 for 8 months. Profit ₹24000. Find A's share.",
         "answer": "12000",

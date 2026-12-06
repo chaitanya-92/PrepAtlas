@@ -1,0 +1,886 @@
+[
+  {
+    "id": "QA04-36",
+    "title": "Mixed angle and area reasoning",
+    "concepts": [
+      {
+        "id": "QA04-36-1",
+        "title": "Multi-step angle chasing and bisectors",
+        "clue": "A triangle combines an exterior angle and an internal angle bisector.",
+        "explanation": "Use exterior angle = sum of remote interior angles; then halve the bisected angle and apply the triangle angle sum in the smaller triangle.",
+        "method": "Find the hidden interior angle before chasing angles in the subtriangle.",
+        "shortcut": "Use supplementary angles at the bisector foot instead of repeating the whole calculation.",
+        "trap": "Never halve the exterior angle when the ray bisects an interior angle.",
+        "seconds": 55,
+        "example": "In triangle ABC, BC is extended beyond C to X. Exterior ∠ACX=84° and ∠B=48°. AD bisects ∠A and D lies on BC. Find ∠ADB in degrees.",
+        "answer": "114",
+        "solution": "A=84−48=36°. BAD=18°. ADB=180−18−48=114°.",
+        "variant": {
+          "question": "Triangle ABC has ∠A=38° and ∠B=49°. AD bisects ∠A at D on BC. Find ∠ADC in degrees.",
+          "answer": "68",
+          "solution": "ADB=180−19−49=112°. ADC=180−112=68°."
+        },
+        "advanced": {
+          "question": "In triangle ABC, AD bisects ∠A at D on BC. ∠ADB=110° and ∠B=50°. Find ∠A in degrees.",
+          "answer": "40",
+          "solution": "BAD=180−110−50=20°. Double it: 40°."
+        },
+        "check": {
+          "question": "In triangle ABC, BC is extended beyond C to X. Exterior ∠ACX=93° and ∠B=51°. AD bisects ∠A and D lies on BC. Find ∠ADB in degrees.",
+          "answer": "108",
+          "feedback": "A=93−51=42°. BAD=21°. ADB=180−21−51=108°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "bisector"
+              ],
+              [
+                "Exterior ACX",
+                "84°"
+              ],
+              [
+                "∠B",
+                "48°"
+              ],
+              [
+                "∠ADB",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "bisector"
+              ],
+              [
+                "∠A",
+                "38°"
+              ],
+              [
+                "∠B",
+                "49°"
+              ],
+              [
+                "∠ADC",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "bisector"
+              ],
+              [
+                "∠ADB",
+                "110°"
+              ],
+              [
+                "∠B",
+                "50°"
+              ],
+              [
+                "∠A",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "bisector"
+              ],
+              [
+                "Exterior ACX",
+                "93°"
+              ],
+              [
+                "∠B",
+                "51°"
+              ],
+              [
+                "∠ADB",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-36-2",
+        "title": "Angle bisector with area and perimeter ratios",
+        "clue": "A bisector creates two triangles sharing the same altitude.",
+        "explanation": "BD/DC=AB/AC and area ABD/ADC=BD/DC. Equal altitude makes area ratios linear, not squared.",
+        "method": "Transfer the side ratio to base segments and area shares.",
+        "shortcut": "Convert part-to-part to part-to-whole before multiplying.",
+        "trap": "The triangles need not be similar.",
+        "seconds": 60,
+        "example": "AD bisects ∠A of triangle ABC and meets BC at D. AB=15, AC=21, and area ABC=108. Find area ABD.",
+        "answer": "45",
+        "solution": "BD:DC=AB:AC=5:7. Equal heights give the same area ratio. ABD=108×5/12=45.",
+        "variant": {
+          "question": "In triangle ABC, AD bisects ∠A. AB=20, AC=28, area ABD=80. Find area ADC.",
+          "answer": "112",
+          "solution": "Areas ABD:ADC=5:7. ADC=80×7/5=112."
+        },
+        "advanced": {
+          "question": "AD bisects ∠A of triangle ABC, with D on BC. AB:AC=5:7 and BD=50. Find BC.",
+          "answer": "120",
+          "solution": "BD:DC=5:7, so BC=BD×12/5=120."
+        },
+        "check": {
+          "question": "AD bisects ∠A of triangle ABC and meets BC at D. AB=30, AC=42, and area ABC=432. Find area ABD.",
+          "answer": "180",
+          "feedback": "BD:DC=AB:AC=5:7. Equal heights give the same area ratio. ABD=432×5/12=180."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "bisector"
+              ],
+              [
+                "AB",
+                "15"
+              ],
+              [
+                "AC",
+                "21"
+              ],
+              [
+                "Area ABC",
+                "108"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "bisector"
+              ],
+              [
+                "AB",
+                "20"
+              ],
+              [
+                "AC",
+                "28"
+              ],
+              [
+                "Area ABD",
+                "80"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "bisector"
+              ],
+              [
+                "AB:AC",
+                "5:7"
+              ],
+              [
+                "BD",
+                "50"
+              ],
+              [
+                "BC",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "bisector"
+              ],
+              [
+                "AB",
+                "30"
+              ],
+              [
+                "AC",
+                "42"
+              ],
+              [
+                "Area ABC",
+                "432"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-37",
+    "title": "Nested regions and circle decomposition",
+    "concepts": [
+      {
+        "id": "QA04-37-1",
+        "title": "Nested triangles and residual regions",
+        "clue": "Parallel segments create scaled triangles inside a larger triangle.",
+        "explanation": "Similar triangles scale lengths by k and areas by k². The residual trapezium area is (1−k²) times the whole.",
+        "method": "Recover the linear factor from the given lengths or areas, then use the correct power.",
+        "shortcut": "When area fractions are simple, subtract using a common denominator.",
+        "trap": "Do not subtract a linear factor from an area.",
+        "seconds": 60,
+        "example": "D and E lie on AB and AC of triangle ABC, DE∥BC, AD:AB=2:4. If area ABC=144, find area DBCE.",
+        "answer": "108",
+        "solution": "ADE/ABC=4/16. DBCE=144−36=108.",
+        "variant": {
+          "question": "D and E lie on AB and AC, DE∥BC. AD:DB=3:2. Area DBCE=256. Find area ABC.",
+          "answer": "400",
+          "solution": "Residual fraction=1−9/25. Whole=256×25/16=400."
+        },
+        "advanced": {
+          "question": "In triangle ABC, DE∥BC with D on AB and E on AC. Area ADE:ABC=4:16, BC=20. Find DE.",
+          "answer": "10",
+          "solution": "Linear ratio=√(4/16)=2/4. DE=20×2/4=10."
+        },
+        "check": {
+          "question": "D and E lie on AB and AC of triangle ABC, DE∥BC, AD:AB=3:5. If area ABC=900, find area DBCE.",
+          "answer": "576",
+          "feedback": "ADE/ABC=9/25. DBCE=900−324=576."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "nested"
+              ],
+              [
+                "AD:AB",
+                "2:4"
+              ],
+              [
+                "Area ABC",
+                "144"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "nested"
+              ],
+              [
+                "AD:DB",
+                "3:2"
+              ],
+              [
+                "Area DBCE",
+                "256"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "nested"
+              ],
+              [
+                "Area ADE:ABC",
+                "4:16"
+              ],
+              [
+                "BC",
+                "20"
+              ],
+              [
+                "DE",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "nested"
+              ],
+              [
+                "AD:AB",
+                "3:5"
+              ],
+              [
+                "Area ABC",
+                "900"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-37-2",
+        "title": "Chord, radius and triangle decomposition",
+        "clue": "The centre and chord endpoints define an isosceles triangle.",
+        "explanation": "A perpendicular centre-to-chord segment halves the chord. Use Pythagoras, then area=chord×distance/2 or the perimeter sum.",
+        "method": "Split the triangle into congruent right triangles.",
+        "shortcut": "Recognise 3–4–5 and 5–12–13 triples.",
+        "trap": "Use the perpendicular distance, not radius, as the height.",
+        "seconds": 55,
+        "example": "Circle O has radius 15 and chord AB=24. Find area of triangle OAB.",
+        "answer": "108",
+        "solution": "Half chord=12; perpendicular height=√(15²−12²)=9. Area=24×9/2=108.",
+        "variant": {
+          "question": "Circle O has radius 20. The perpendicular distance from O to chord AB is 12. Find perimeter of triangle OAB.",
+          "answer": "72",
+          "solution": "AB=2√(20²−12²)=32; perimeter=2×20+32=72."
+        },
+        "advanced": {
+          "question": "Triangle OAB has area 300, chord AB=40, and O is the centre of its circle. Find radius OA.",
+          "answer": "25",
+          "solution": "Height=2×300/40=15. Radius=√(15²+20²)=25."
+        },
+        "check": {
+          "question": "Circle O has radius 30 and chord AB=48. Find area of triangle OAB.",
+          "answer": "432",
+          "feedback": "Half chord=24; perpendicular height=√(30²−24²)=18. Area=48×18/2=432."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "Radius",
+                "15"
+              ],
+              [
+                "AB",
+                "24"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "Radius",
+                "20"
+              ],
+              [
+                "OM",
+                "12"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "Area OAB",
+                "300"
+              ],
+              [
+                "AB",
+                "40"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "Radius",
+                "30"
+              ],
+              [
+                "AB",
+                "48"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-38",
+    "title": "Power of a point and combined theorems",
+    "concepts": [
+      {
+        "id": "QA04-38-1",
+        "title": "Tangent and diameter-secant combination",
+        "clue": "A tangent and a secant passing through a circle's centre share an external point.",
+        "explanation": "If radius r and external distance OP=d, near and far secant lengths are d−r and d+r. PT²=(d−r)(d+r)=d²−r².",
+        "method": "Use the diameter secant relationship and tangent perpendicularity together.",
+        "shortcut": "Recover r=(PB−PA)/2 and OP=(PA+PB)/2.",
+        "trap": "Whole secant is not the internal diameter.",
+        "seconds": 65,
+        "example": "A secant from external point P passes through centre O, meeting the circle first at A then B. PA=24, PB=54. Find length of tangent PT.",
+        "answer": "36",
+        "solution": "PT²=PA×PB=24×54=1296; PT=36.",
+        "variant": {
+          "question": "A tangent PT=48 and a secant PAB through circle centre O share external P. Radius=20, A nearer P. Find PB.",
+          "answer": "72",
+          "solution": "OP=√(48²+20²)=52. PB=OP+r=72."
+        },
+        "advanced": {
+          "question": "From external P, tangent PT=60 and secant PAB passes through centre O, A nearer P. PA=40. Find radius.",
+          "answer": "25",
+          "solution": "PB=60²/40=90. Diameter=PB−PA=50; radius=25."
+        },
+        "check": {
+          "question": "A secant from external point P passes through centre O, meeting the circle first at A then B. PA=48, PB=108. Find length of tangent PT.",
+          "answer": "72",
+          "feedback": "PT²=PA×PB=48×108=5184; PT=72."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "tangent-secant"
+              ],
+              [
+                "PA",
+                "24"
+              ],
+              [
+                "PB",
+                "54"
+              ],
+              [
+                "PT",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "tangent-secant"
+              ],
+              [
+                "PT",
+                "48"
+              ],
+              [
+                "Radius",
+                "20"
+              ],
+              [
+                "PB",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "tangent-secant"
+              ],
+              [
+                "PT",
+                "60"
+              ],
+              [
+                "PA",
+                "40"
+              ],
+              [
+                "Radius",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "tangent-secant"
+              ],
+              [
+                "PA",
+                "48"
+              ],
+              [
+                "PB",
+                "108"
+              ],
+              [
+                "PT",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-38-2",
+        "title": "Intersecting chords and perpendicular quadrilateral area",
+        "clue": "Two perpendicular chords form the diagonals of a cyclic quadrilateral.",
+        "explanation": "PA×PB=PC×PD. With perpendicular chords AB and CD, area of quadrilateral ACBD=AB×CD/2.",
+        "method": "Recover the missing chord piece, then add pieces to obtain full diagonals.",
+        "shortcut": "For a subtriangle at P, use half product of its perpendicular legs.",
+        "trap": "Do not use the half-diagonal formula unless the chords are perpendicular.",
+        "seconds": 65,
+        "example": "Perpendicular chords AB and CD intersect at P inside a circle. PA=9, PB=24, PC=12. Find area of quadrilateral ACBD.",
+        "answer": "495",
+        "solution": "PD=9×24/12=18. Whole diagonals AB=33, CD=30; area=495.",
+        "variant": {
+          "question": "Perpendicular chords AB and CD intersect at P. PA=12, PC=16, PD=24. Find area of triangle BPD.",
+          "answer": "384",
+          "solution": "PB=16×24/12=32. Area BPD=32×24/2=384."
+        },
+        "advanced": {
+          "question": "Perpendicular chords AB and CD intersect at P inside a circle. PA=15, PB=40. Area of triangle CPB is 400. Find PD.",
+          "answer": "30",
+          "solution": "PC=2×400/40=20. PD=15×40/20=30."
+        },
+        "check": {
+          "question": "Perpendicular chords AB and CD intersect at P inside a circle. PA=18, PB=48, PC=24. Find area of quadrilateral ACBD.",
+          "answer": "1980",
+          "feedback": "PD=18×48/24=36. Whole diagonals AB=66, CD=60; area=1980."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "perpendicular-chords"
+              ],
+              [
+                "PA",
+                "9"
+              ],
+              [
+                "PB",
+                "24"
+              ],
+              [
+                "PC",
+                "12"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "perpendicular-chords"
+              ],
+              [
+                "PA",
+                "12"
+              ],
+              [
+                "PC",
+                "16"
+              ],
+              [
+                "PD",
+                "24"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "perpendicular-chords"
+              ],
+              [
+                "PA",
+                "15"
+              ],
+              [
+                "PB",
+                "40"
+              ],
+              [
+                "Area CPB",
+                "400"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "perpendicular-chords"
+              ],
+              [
+                "PA",
+                "18"
+              ],
+              [
+                "PB",
+                "48"
+              ],
+              [
+                "PC",
+                "24"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-39",
+    "title": "Coordinate geometry and indirect measurements",
+    "concepts": [
+      {
+        "id": "QA04-39-1",
+        "title": "Coordinate geometry and nested area ratios",
+        "clue": "Coordinate points describe a triangle and a parallel midpoint segment.",
+        "explanation": "Use equal coordinate differences for midpoint construction, and determinant or base-height for area. A midpoint triangle has one quarter of the whole triangle's area.",
+        "method": "Read exact coordinates, find height and base, then use similarity.",
+        "shortcut": "A midpoint cut removes one quarter and leaves three quarters of area.",
+        "trap": "Do not use diagonal length as the horizontal base.",
+        "seconds": 60,
+        "example": "Triangle ABC has vertices A(0,0), B(24,0), C(6,18). D and E are midpoints of AB and AC. Find area of DBCE.",
+        "answer": "162",
+        "solution": "Full area=24×18/2=216. ADE occupies 1/4; remainder=3/4×216=162.",
+        "variant": {
+          "question": "A(0,0), B(32,0), C(8,24) form a triangle. D,E are midpoints of AB,AC. Find area ADE.",
+          "answer": "96",
+          "solution": "Full area=384. Midpoint triangle area=1/4×384=96."
+        },
+        "advanced": {
+          "question": "A(0,0), B(40,0), C(10,30) form triangle ABC. E is midpoint of AC. A line through E is parallel to AB. Find its y-intercept.",
+          "answer": "15",
+          "solution": "E's y-coordinate=30/2=15. Parallel to horizontal AB, its equation is y=15."
+        },
+        "check": {
+          "question": "Triangle ABC has vertices A(0,0), B(48,0), C(12,36). D and E are midpoints of AB and AC. Find area of DBCE.",
+          "answer": "648",
+          "feedback": "Full area=48×36/2=864. ADE occupies 1/4; remainder=3/4×864=648."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "coordinate"
+              ],
+              [
+                "A",
+                "(0,0)"
+              ],
+              [
+                "B",
+                "(24,0)"
+              ],
+              [
+                "C",
+                "(6,18)"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "coordinate"
+              ],
+              [
+                "A",
+                "(0,0)"
+              ],
+              [
+                "B",
+                "(32,0)"
+              ],
+              [
+                "C",
+                "(8,24)"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "coordinate"
+              ],
+              [
+                "A",
+                "(0,0)"
+              ],
+              [
+                "B",
+                "(40,0)"
+              ],
+              [
+                "C",
+                "(10,30)"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "coordinate"
+              ],
+              [
+                "A",
+                "(0,0)"
+              ],
+              [
+                "B",
+                "(48,0)"
+              ],
+              [
+                "C",
+                "(12,36)"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-39-2",
+        "title": "Two-position elevation and hidden heights",
+        "clue": "Two sight lines share the same object and level ground.",
+        "explanation": "For points on the same side, distance difference = difference of horizontal distances. At 45° distance=h; at 30° distance=h√3. Adjust eye height only after finding vertical difference.",
+        "method": "Write both distances in terms of the vertical difference and eliminate the unknown.",
+        "shortcut": "At 30° and 45°, separation=h(√3−1) on the same side.",
+        "trap": "Do not add distances on the same side of the tower.",
+        "seconds": 70,
+        "example": "Two ground-level observation points on the same side of a vertical tower are aligned with its base. The nearer point is 15 m from the base, elevation 45°. The farther elevation is 30°. Find the separation in metres to two decimals. Use √3≈1.73205.",
+        "answer": "10.98",
+        "solution": "Tower height=15. Far distance=15√3. Separation=15(√3−1)≈10.98.",
+        "variant": {
+          "question": "Two observers' eyes are both 3 m above level ground. On the same side of a tower, their elevations are 45° (near) and 30° (far). Horizontal separation is exactly 20(√3−1) m. Find tower height.",
+          "answer": "23",
+          "solution": "Let vertical difference be H. Far−near=H(√3−1)=20(√3−1). H=20; add 3 to obtain 23 m."
+        },
+        "advanced": {
+          "question": "The top of a tower is 29 m above level ground. Two observers' eyes are 4 m high, on the same side of the tower. Elevations are 45° and 30°. Find the farther observer's horizontal distance to the base to two decimals. Use √3≈1.73205.",
+          "answer": "43.3",
+          "solution": "Vertical difference=29−4=25. At 30°, distance=25√3≈43.3 m."
+        },
+        "check": {
+          "question": "Two ground-level observation points on the same side of a vertical tower are aligned with its base. The nearer point is 30 m from the base, elevation 45°. The farther elevation is 30°. Find the separation in metres to two decimals. Use √3≈1.73205.",
+          "answer": "21.96",
+          "feedback": "Tower height=30. Far distance=30√3. Separation=30(√3−1)≈21.96."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "elevation"
+              ],
+              [
+                "Near distance",
+                "15 m"
+              ],
+              [
+                "Near elevation",
+                "45°"
+              ],
+              [
+                "Far elevation",
+                "30°"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "elevation"
+              ],
+              [
+                "Eye height",
+                "3 m"
+              ],
+              [
+                "Separation",
+                "20(√3−1) m"
+              ],
+              [
+                "Near elevation",
+                "45°"
+              ],
+              [
+                "Far elevation",
+                "30°"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "elevation"
+              ],
+              [
+                "Tower height",
+                "29 m"
+              ],
+              [
+                "Eye height",
+                "4 m"
+              ],
+              [
+                "Far elevation",
+                "30°"
+              ],
+              [
+                "Near elevation",
+                "45°"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-mixed",
+            "cells": [
+              [
+                "elevation"
+              ],
+              [
+                "Near distance",
+                "30 m"
+              ],
+              [
+                "Near elevation",
+                "45°"
+              ],
+              [
+                "Far elevation",
+                "30°"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

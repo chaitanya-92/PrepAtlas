@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "QA06-05-1-P1",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "From 5 candidates, how many ways can 3 distinct officer posts be filled, with no candidate holding two posts?",
+    "options": [
+      60,
+      120,
+      6,
+      20,
+      15
+    ],
+    "answer": 60,
+    "solution": "Order matters: 5P3=60.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "slots"
+        ],
+        [
+          "Objects",
+          "5"
+        ],
+        [
+          "Positions",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P2",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate 5!/4!.",
+    "options": [
+      120,
+      5,
+      24,
+      20,
+      625
+    ],
+    "answer": 5,
+    "solution": "Cancel 4!: 5=5.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "Expression",
+          "5!/4!"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P3",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "How many ways can 6 distinct books be arranged on a shelf?",
+    "options": [
+      30,
+      2,
+      720,
+      360,
+      12
+    ],
+    "answer": 720,
+    "solution": "All 6 objects are distinct. 6!=720.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "slots"
+        ],
+        [
+          "Objects",
+          "6"
+        ],
+        [
+          "Positions",
+          "6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P4",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "From 6 candidates, how many ways can 3 distinct officer posts be filled, with no candidate holding two posts?",
+    "options": [
+      720,
+      6,
+      18,
+      120,
+      216
+    ],
+    "answer": 120,
+    "solution": "Order matters: 6P3=120.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "slots"
+        ],
+        [
+          "Objects",
+          "6"
+        ],
+        [
+          "Positions",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P5",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate 6!/4!.",
+    "options": [
+      720,
+      360,
+      24,
+      1296,
+      30
+    ],
+    "answer": 30,
+    "solution": "Cancel 4!: 5 × 6=30.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "Expression",
+          "6!/4!"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P6",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "How many ways can 7 distinct books be arranged on a shelf?",
+    "options": [
+      5040,
+      42,
+      2,
+      2520,
+      14
+    ],
+    "answer": 5040,
+    "solution": "All 7 objects are distinct. 7!=5040.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "slots"
+        ],
+        [
+          "Objects",
+          "7"
+        ],
+        [
+          "Positions",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P7",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "From 7 candidates, how many ways can 3 distinct officer posts be filled, with no candidate holding two posts?",
+    "options": [
+      5040,
+      210,
+      6,
+      840,
+      21
+    ],
+    "answer": 210,
+    "solution": "Order matters: 7P3=210.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "slots"
+        ],
+        [
+          "Objects",
+          "7"
+        ],
+        [
+          "Positions",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P8",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate 7!/4!.",
+    "options": [
+      5040,
+      840,
+      210,
+      24,
+      28
+    ],
+    "answer": 210,
+    "solution": "Cancel 4!: 5 × 6 × 7=210.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "Expression",
+          "7!/4!"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P9",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "How many ways can 8 distinct books be arranged on a shelf?",
+    "options": [
+      56,
+      2,
+      20160,
+      40320,
+      16
+    ],
+    "answer": 40320,
+    "solution": "All 8 objects are distinct. 8!=40320.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "slots"
+        ],
+        [
+          "Objects",
+          "8"
+        ],
+        [
+          "Positions",
+          "8"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-1-P10",
+    "concept": "QA06-05-1",
+    "type": "Factorials and ordered selections",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "From 8 candidates, how many ways can 3 distinct officer posts be filled, with no candidate holding two posts?",
+    "options": [
+      40320,
+      6,
+      6720,
+      24,
+      336
+    ],
+    "answer": 336,
+    "solution": "Order matters: 8P3=336.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "slots"
+        ],
+        [
+          "Objects",
+          "8"
+        ],
+        [
+          "Positions",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P1",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A row contains 2 identical red balls, 2 identical blue balls and 2 identical green balls. How many distinct colour sequences are possible?",
+    "options": [
+      720,
+      90,
+      360,
+      180,
+      45
+    ],
+    "answer": 90,
+    "solution": "There are 6 objects, with multiplicities 2,2,2. Count=6!/(2!2!2!)=90.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "2"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P2",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A code rearranges every symbol in AAABBCC once. Identical symbols are indistinguishable. How many distinct codes exist?",
+    "options": [
+      5040,
+      840,
+      210,
+      420,
+      105
+    ],
+    "answer": 210,
+    "solution": "There are 7 objects, with multiplicities 3,2,2. Count=7!/(3!2!2!)=210.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "3"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P3",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many distinct linear arrangements of the letters in AABBCCC are possible?",
+    "options": [
+      5040,
+      2520,
+      1260,
+      210,
+      420
+    ],
+    "answer": 210,
+    "solution": "There are 7 objects, with multiplicities 2,2,3. Count=7!/(2!2!3!)=210.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "2"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P4",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A row contains 3 identical red balls, 2 identical blue balls and 3 identical green balls. How many distinct colour sequences are possible?",
+    "options": [
+      40320,
+      6720,
+      3360,
+      2240,
+      560
+    ],
+    "answer": 560,
+    "solution": "There are 8 objects, with multiplicities 3,2,3. Count=8!/(3!2!3!)=560.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "3"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P5",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A code rearranges every symbol in AABBCCC once. Identical symbols are indistinguishable. How many distinct codes exist?",
+    "options": [
+      210,
+      5040,
+      2520,
+      1260,
+      420
+    ],
+    "answer": 210,
+    "solution": "There are 7 objects, with multiplicities 2,2,3. Count=7!/(2!2!3!)=210.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "2"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P6",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many distinct linear arrangements of the letters in AAABBCCCC are possible?",
+    "options": [
+      362880,
+      1260,
+      60480,
+      30240,
+      15120
+    ],
+    "answer": 1260,
+    "solution": "There are 9 objects, with multiplicities 3,2,4. Count=9!/(3!2!4!)=1260.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "3"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P7",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A row contains 2 identical red balls, 2 identical blue balls and 4 identical green balls. How many distinct colour sequences are possible?",
+    "options": [
+      40320,
+      20160,
+      420,
+      10080,
+      2520
+    ],
+    "answer": 420,
+    "solution": "There are 8 objects, with multiplicities 2,2,4. Count=8!/(2!2!4!)=420.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "2"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P8",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A code rearranges every symbol in AAABBCCCC once. Identical symbols are indistinguishable. How many distinct codes exist?",
+    "options": [
+      362880,
+      60480,
+      30240,
+      1260,
+      15120
+    ],
+    "answer": 1260,
+    "solution": "There are 9 objects, with multiplicities 3,2,4. Count=9!/(3!2!4!)=1260.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "3"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P9",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many distinct linear arrangements of the letters in AABBCCCCC are possible?",
+    "options": [
+      362880,
+      181440,
+      90720,
+      18144,
+      756
+    ],
+    "answer": 756,
+    "solution": "There are 9 objects, with multiplicities 2,2,5. Count=9!/(2!2!5!)=756.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "2"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-05-2-P10",
+    "concept": "QA06-05-2",
+    "type": "Repeated objects and multiset arrangements",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A row contains 3 identical red balls, 2 identical blue balls and 5 identical green balls. How many distinct colour sequences are possible?",
+    "options": [
+      2520,
+      3628800,
+      604800,
+      302400,
+      120960
+    ],
+    "answer": 2520,
+    "solution": "There are 10 objects, with multiplicities 3,2,5. Count=10!/(3!2!5!)=2520.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "multiset"
+        ],
+        [
+          "A copies",
+          "3"
+        ],
+        [
+          "B copies",
+          "2"
+        ],
+        [
+          "C copies",
+          "5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P1",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 5 distinct people including A and B, A must occur somewhere before B, not necessarily adjacent. Count arrangements.",
+    "options": [
+      120,
+      24,
+      60,
+      6,
+      20
+    ],
+    "answer": 60,
+    "solution": "Exactly half of all permutations have A before B: 5!/2=60.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "People",
+          "5"
+        ],
+        [
+          "Relative order",
+          "A before B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P2",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 5 distinct people including A,B,C, these three must occur in relative order A before B before C, not necessarily consecutively. Count arrangements.",
+    "options": [
+      120,
+      24,
+      6,
+      20,
+      60
+    ],
+    "answer": 20,
+    "solution": "All 3! relative orders equally frequent. 5!/3!=20.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "People",
+          "5"
+        ],
+        [
+          "Relative order",
+          "A before B before C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P3",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 6 distinct people including A and B, A must be first and B last. How many arrangements?",
+    "options": [
+      720,
+      120,
+      360,
+      240,
+      24
+    ],
+    "answer": 24,
+    "solution": "Fix both ends; 4 remaining people can be arranged in (4)!=24 ways.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "First",
+          "A"
+        ],
+        [
+          "Last",
+          "B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P4",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 6 distinct people including A and B, A must occur somewhere before B, not necessarily adjacent. Count arrangements.",
+    "options": [
+      360,
+      720,
+      120,
+      24,
+      240
+    ],
+    "answer": 360,
+    "solution": "Exactly half of all permutations have A before B: 6!/2=360.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Relative order",
+          "A before B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P5",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 6 distinct people including A,B,C, these three must occur in relative order A before B before C, not necessarily consecutively. Count arrangements.",
+    "options": [
+      720,
+      120,
+      24,
+      360,
+      240
+    ],
+    "answer": 120,
+    "solution": "All 3! relative orders equally frequent. 6!/3!=120.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Relative order",
+          "A before B before C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P6",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 7 distinct people including A and B, A must be first and B last. How many arrangements?",
+    "options": [
+      5040,
+      720,
+      120,
+      2520,
+      840
+    ],
+    "answer": 120,
+    "solution": "Fix both ends; 5 remaining people can be arranged in (5)!=120 ways.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "First",
+          "A"
+        ],
+        [
+          "Last",
+          "B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P7",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 7 distinct people including A and B, A must occur somewhere before B, not necessarily adjacent. Count arrangements.",
+    "options": [
+      5040,
+      720,
+      120,
+      2520,
+      840
+    ],
+    "answer": 2520,
+    "solution": "Exactly half of all permutations have A before B: 7!/2=2520.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Relative order",
+          "A before B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P8",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 7 distinct people including A,B,C, these three must occur in relative order A before B before C, not necessarily consecutively. Count arrangements.",
+    "options": [
+      5040,
+      720,
+      120,
+      2520,
+      840
+    ],
+    "answer": 840,
+    "solution": "All 3! relative orders equally frequent. 7!/3!=840.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Relative order",
+          "A before B before C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P9",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 8 distinct people including A and B, A must be first and B last. How many arrangements?",
+    "options": [
+      720,
+      40320,
+      5040,
+      20160,
+      6720
+    ],
+    "answer": 720,
+    "solution": "Fix both ends; 6 remaining people can be arranged in (6)!=720 ways.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "People",
+          "8"
+        ],
+        [
+          "First",
+          "A"
+        ],
+        [
+          "Last",
+          "B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-1-P10",
+    "concept": "QA06-06-1",
+    "type": "Specified positions and relative order",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 8 distinct people including A and B, A must occur somewhere before B, not necessarily adjacent. Count arrangements.",
+    "options": [
+      40320,
+      20160,
+      5040,
+      720,
+      6720
+    ],
+    "answer": 20160,
+    "solution": "Exactly half of all permutations have A before B: 8!/2=20160.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "People",
+          "8"
+        ],
+        [
+          "Relative order",
+          "A before B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P1",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Among 5 distinct people, A,B,C must sit consecutively in exactly that order in a row. Count arrangements.",
+    "options": [
+      120,
+      24,
+      12,
+      6,
+      36
+    ],
+    "answer": 6,
+    "solution": "One fixed-order block replaces three people. 3 units give (3)!=6.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "5"
+        ],
+        [
+          "Consecutive fixed order",
+          "A,B,C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P2",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 5 distinct people including A,B,C,D, A and B must be consecutive and C and D must be consecutive. Count arrangements.",
+    "options": [
+      120,
+      6,
+      12,
+      36,
+      24
+    ],
+    "answer": 24,
+    "solution": "Two blocks leave 3 units; both blocks have two orders. 4×(3)!=24.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "5"
+        ],
+        [
+          "Required blocks",
+          "AB and CD"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P3",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many linear arrangements of 6 distinct people have A and B next to each other?",
+    "options": [
+      240,
+      720,
+      120,
+      24,
+      48
+    ],
+    "answer": 240,
+    "solution": "Treat A,B as one block: (5)!×2!=240.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Consecutive group",
+          "A, B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P4",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Among 6 distinct people, A,B,C must sit consecutively in exactly that order in a row. Count arrangements.",
+    "options": [
+      720,
+      24,
+      120,
+      48,
+      144
+    ],
+    "answer": 24,
+    "solution": "One fixed-order block replaces three people. 4 units give (4)!=24.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Consecutive fixed order",
+          "A,B,C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P5",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 6 distinct people including A,B,C,D, A and B must be consecutive and C and D must be consecutive. Count arrangements.",
+    "options": [
+      720,
+      120,
+      96,
+      24,
+      48
+    ],
+    "answer": 96,
+    "solution": "Two blocks leave 4 units; both blocks have two orders. 4×(4)!=96.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Required blocks",
+          "AB and CD"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P6",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many linear arrangements of 7 distinct people have A and B next to each other?",
+    "options": [
+      5040,
+      720,
+      120,
+      1440,
+      240
+    ],
+    "answer": 1440,
+    "solution": "Treat A,B as one block: (6)!×2!=1440.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Consecutive group",
+          "A, B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P7",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Among 7 distinct people, A,B,C must sit consecutively in exactly that order in a row. Count arrangements.",
+    "options": [
+      5040,
+      720,
+      240,
+      121,
+      120
+    ],
+    "answer": 120,
+    "solution": "One fixed-order block replaces three people. 5 units give (5)!=120.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Consecutive fixed order",
+          "A,B,C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P8",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "In a row of 7 distinct people including A,B,C,D, A and B must be consecutive and C and D must be consecutive. Count arrangements.",
+    "options": [
+      480,
+      5040,
+      720,
+      120,
+      240
+    ],
+    "answer": 480,
+    "solution": "Two blocks leave 5 units; both blocks have two orders. 4×(5)!=480.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Required blocks",
+          "AB and CD"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P9",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many linear arrangements of 8 distinct people have A and B next to each other?",
+    "options": [
+      40320,
+      10080,
+      5040,
+      720,
+      1440
+    ],
+    "answer": 10080,
+    "solution": "Treat A,B as one block: (7)!×2!=10080.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "8"
+        ],
+        [
+          "Consecutive group",
+          "A, B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-06-2-P10",
+    "concept": "QA06-06-2",
+    "type": "Together arrangements and blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Among 8 distinct people, A,B,C must sit consecutively in exactly that order in a row. Count arrangements.",
+    "options": [
+      40320,
+      5040,
+      720,
+      1440,
+      4320
+    ],
+    "answer": 720,
+    "solution": "One fixed-order block replaces three people. 6 units give (6)!=720.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "block"
+        ],
+        [
+          "People",
+          "8"
+        ],
+        [
+          "Consecutive fixed order",
+          "A,B,C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P1",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Among 6 distinct people, A,B,C must be pairwise nonadjacent in a row. How many arrangements?",
+    "options": [
+      720,
+      240,
+      120,
+      72,
+      144
+    ],
+    "answer": 144,
+    "solution": "Arrange 3 others: (3)!. Place A,B,C in distinct gaps among 4 available: 4P3. Total=144.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Separated",
+          "A, B, C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P2",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many linear arrangements of 6 different books keep two specified books separated by at least one other book?",
+    "options": [
+      480,
+      720,
+      240,
+      120,
+      960
+    ],
+    "answer": 480,
+    "solution": "Subtract adjacent pair arrangements: 6!−2(5)!=480.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "Books",
+          "6"
+        ],
+        [
+          "Separated",
+          "Two specified books"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P3",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "In a row of 7 distinct people, A and B must not be adjacent. Count arrangements.",
+    "options": [
+      5040,
+      3600,
+      1440,
+      720,
+      1800
+    ],
+    "answer": 3600,
+    "solution": "Total−together=7!−2×(6)!=3600.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Separated",
+          "A, B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P4",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Among 7 distinct people, A,B,C must be pairwise nonadjacent in a row. How many arrangements?",
+    "options": [
+      5040,
+      720,
+      1440,
+      2880,
+      1441
+    ],
+    "answer": 1440,
+    "solution": "Arrange 4 others: (4)!. Place A,B,C in distinct gaps among 5 available: 5P3. Total=1440.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Separated",
+          "A, B, C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P5",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many linear arrangements of 7 different books keep two specified books separated by at least one other book?",
+    "options": [
+      5040,
+      1440,
+      720,
+      3600,
+      1800
+    ],
+    "answer": 3600,
+    "solution": "Subtract adjacent pair arrangements: 7!−2(6)!=3600.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "Books",
+          "7"
+        ],
+        [
+          "Separated",
+          "Two specified books"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P6",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "In a row of 8 distinct people, A and B must not be adjacent. Count arrangements.",
+    "options": [
+      40320,
+      10080,
+      5040,
+      15120,
+      30240
+    ],
+    "answer": 30240,
+    "solution": "Total−together=8!−2×(7)!=30240.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "People",
+          "8"
+        ],
+        [
+          "Separated",
+          "A, B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P7",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Among 8 distinct people, A,B,C must be pairwise nonadjacent in a row. How many arrangements?",
+    "options": [
+      14400,
+      40320,
+      10080,
+      5040,
+      7200
+    ],
+    "answer": 14400,
+    "solution": "Arrange 5 others: (5)!. Place A,B,C in distinct gaps among 6 available: 6P3. Total=14400.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "People",
+          "8"
+        ],
+        [
+          "Separated",
+          "A, B, C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P8",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many linear arrangements of 8 different books keep two specified books separated by at least one other book?",
+    "options": [
+      40320,
+      30240,
+      10080,
+      5040,
+      15120
+    ],
+    "answer": 30240,
+    "solution": "Subtract adjacent pair arrangements: 8!−2(7)!=30240.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "Books",
+          "8"
+        ],
+        [
+          "Separated",
+          "Two specified books"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P9",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "In a row of 9 distinct people, A and B must not be adjacent. Count arrangements.",
+    "options": [
+      362880,
+      80640,
+      282240,
+      40320,
+      141120
+    ],
+    "answer": 282240,
+    "solution": "Total−together=9!−2×(8)!=282240.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "People",
+          "9"
+        ],
+        [
+          "Separated",
+          "A, B"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-1-P10",
+    "concept": "QA06-07-1",
+    "type": "Apart arrangements and gaps",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Among 9 distinct people, A,B,C must be pairwise nonadjacent in a row. How many arrangements?",
+    "options": [
+      362880,
+      80640,
+      40320,
+      151200,
+      75600
+    ],
+    "answer": 151200,
+    "solution": "Arrange 6 others: (6)!. Place A,B,C in distinct gaps among 7 available: 7P3. Total=151200.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "gaps"
+        ],
+        [
+          "People",
+          "9"
+        ],
+        [
+          "Separated",
+          "A, B, C"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P1",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "At an unnumbered round table of 5 distinct people, A and B must sit adjacent. Rotations are equivalent, reflections distinct. Count seatings.",
+    "options": [
+      12,
+      120,
+      24,
+      6,
+      13
+    ],
+    "answer": 12,
+    "solution": "Treat A,B as one circular unit: 2×(3)!=12.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "5"
+        ],
+        [
+          "Restriction",
+          "A and B adjacent"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P2",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "At an unnumbered round table of 5 distinct people, A and B must not sit adjacent (including across the wraparound). Rotations equivalent, reflections distinct. Count seatings.",
+    "options": [
+      120,
+      12,
+      24,
+      6,
+      13
+    ],
+    "answer": 12,
+    "solution": "Total−adjacent=(4)!−2×(3)!=12.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "5"
+        ],
+        [
+          "Restriction",
+          "A and B nonadjacent"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P3",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many distinct circular seatings of 6 people are possible around an unnumbered table, identifying rotations but not reflections?",
+    "options": [
+      720,
+      24,
+      120,
+      48,
+      240
+    ],
+    "answer": 120,
+    "solution": "Fix one person: (5)!=120.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Restriction",
+          "None"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P4",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "At an unnumbered round table of 6 distinct people, A and B must sit adjacent. Rotations are equivalent, reflections distinct. Count seatings.",
+    "options": [
+      720,
+      120,
+      24,
+      48,
+      96
+    ],
+    "answer": 48,
+    "solution": "Treat A,B as one circular unit: 2×(4)!=48.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Restriction",
+          "A and B adjacent"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P5",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "At an unnumbered round table of 6 distinct people, A and B must not sit adjacent (including across the wraparound). Rotations equivalent, reflections distinct. Count seatings.",
+    "options": [
+      720,
+      120,
+      24,
+      48,
+      72
+    ],
+    "answer": 72,
+    "solution": "Total−adjacent=(5)!−2×(4)!=72.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "6"
+        ],
+        [
+          "Restriction",
+          "A and B nonadjacent"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P6",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many distinct circular seatings of 7 people are possible around an unnumbered table, identifying rotations but not reflections?",
+    "options": [
+      720,
+      5040,
+      120,
+      240,
+      1440
+    ],
+    "answer": 720,
+    "solution": "Fix one person: (6)!=720.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Restriction",
+          "None"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P7",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "At an unnumbered round table of 7 distinct people, A and B must sit adjacent. Rotations are equivalent, reflections distinct. Count seatings.",
+    "options": [
+      5040,
+      240,
+      720,
+      120,
+      480
+    ],
+    "answer": 240,
+    "solution": "Treat A,B as one circular unit: 2×(5)!=240.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Restriction",
+          "A and B adjacent"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P8",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "At an unnumbered round table of 7 distinct people, A and B must not sit adjacent (including across the wraparound). Rotations equivalent, reflections distinct. Count seatings.",
+    "options": [
+      5040,
+      720,
+      480,
+      120,
+      240
+    ],
+    "answer": 480,
+    "solution": "Total−adjacent=(6)!−2×(5)!=480.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "7"
+        ],
+        [
+          "Restriction",
+          "A and B nonadjacent"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P9",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many distinct circular seatings of 8 people are possible around an unnumbered table, identifying rotations but not reflections?",
+    "options": [
+      40320,
+      720,
+      1440,
+      5040,
+      10080
+    ],
+    "answer": 5040,
+    "solution": "Fix one person: (7)!=5040.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "8"
+        ],
+        [
+          "Restriction",
+          "None"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-07-2-P10",
+    "concept": "QA06-07-2",
+    "type": "Circular permutations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "At an unnumbered round table of 8 distinct people, A and B must sit adjacent. Rotations are equivalent, reflections distinct. Count seatings.",
+    "options": [
+      40320,
+      5040,
+      720,
+      2880,
+      1440
+    ],
+    "answer": 1440,
+    "solution": "Treat A,B as one circular unit: 2×(6)!=1440.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "circle"
+        ],
+        [
+          "People",
+          "8"
+        ],
+        [
+          "Restriction",
+          "A and B adjacent"
+        ],
+        [
+          "Rotations",
+          "Equivalent"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P1",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 3 distinct students from group A and 4 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      288,
+      144,
+      5040,
+      7,
+      1
+    ],
+    "answer": 144,
+    "solution": "Only the larger group may occupy both ends. Arrange each group: 3!×4!=144.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "3"
+        ],
+        [
+          "Group B",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P2",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 3 distinct students from group A and 5 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      720,
+      1440,
+      0,
+      40320,
+      8
+    ],
+    "answer": 0,
+    "solution": "The group sizes differ by two; no perfectly alternating arrangement is possible.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "3"
+        ],
+        [
+          "Group B",
+          "5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P3",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 4 distinct students from group A and 4 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      576,
+      40320,
+      8,
+      1152,
+      1
+    ],
+    "answer": 1152,
+    "solution": "Two alternating patterns; each has 4!×4! arrangements. Total=1152.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "4"
+        ],
+        [
+          "Group B",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P4",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 4 distinct students from group A and 5 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      5760,
+      362880,
+      9,
+      1,
+      2880
+    ],
+    "answer": 2880,
+    "solution": "Only the larger group may occupy both ends. Arrange each group: 4!×5!=2880.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "4"
+        ],
+        [
+          "Group B",
+          "5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P5",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 4 distinct students from group A and 6 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      0,
+      17280,
+      34560,
+      3628800,
+      10
+    ],
+    "answer": 0,
+    "solution": "The group sizes differ by two; no perfectly alternating arrangement is possible.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "4"
+        ],
+        [
+          "Group B",
+          "6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P6",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 5 distinct students from group A and 5 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      14400,
+      28800,
+      3628800,
+      10,
+      1
+    ],
+    "answer": 28800,
+    "solution": "Two alternating patterns; each has 5!×5! arrangements. Total=28800.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "5"
+        ],
+        [
+          "Group B",
+          "5"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P7",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 5 distinct students from group A and 6 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      172800,
+      39916800,
+      86400,
+      11,
+      1
+    ],
+    "answer": 86400,
+    "solution": "Only the larger group may occupy both ends. Arrange each group: 5!×6!=86400.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "5"
+        ],
+        [
+          "Group B",
+          "6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P8",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 5 distinct students from group A and 7 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      604800,
+      1209600,
+      479001600,
+      0,
+      12
+    ],
+    "answer": 0,
+    "solution": "The group sizes differ by two; no perfectly alternating arrangement is possible.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "5"
+        ],
+        [
+          "Group B",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P9",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 6 distinct students from group A and 6 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      518400,
+      479001600,
+      12,
+      1,
+      1036800
+    ],
+    "answer": 1036800,
+    "solution": "Two alternating patterns; each has 6!×6! arrangements. Total=1036800.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "6"
+        ],
+        [
+          "Group B",
+          "6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-1-P10",
+    "concept": "QA06-08-1",
+    "type": "Alternating categories and restricted positions",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "A row must contain 6 distinct students from group A and 7 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+    "options": [
+      3628800,
+      7257600,
+      6227020800,
+      13,
+      1
+    ],
+    "answer": 3628800,
+    "solution": "Only the larger group may occupy both ends. Arrange each group: 6!×7!=3628800.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "alternating"
+        ],
+        [
+          "Group A",
+          "6"
+        ],
+        [
+          "Group B",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P1",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "5 distinct letters are assigned to 5 addressed envelopes, one per envelope. How many assignments put at least one letter into its own envelope?",
+    "options": [
+      120,
+      44,
+      76,
+      45,
+      24
+    ],
+    "answer": 76,
+    "solution": "Total−none correct=5!−D5=120−44=76.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "5"
+        ],
+        [
+          "Correct matches",
+          "At least one"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P2",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "5 distinct letters are assigned to 5 addressed envelopes, one per envelope. How many assignments put exactly one letter into its correct envelope?",
+    "options": [
+      120,
+      44,
+      76,
+      45,
+      24
+    ],
+    "answer": 45,
+    "solution": "Choose the one correct letter in 5 ways and derange the other 4: 5×D4=45.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "5"
+        ],
+        [
+          "Correct matches",
+          "Exactly one"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P3",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "6 distinct letters are placed into their 6 individually addressed envelopes, one per envelope. How many assignments put every letter into the wrong envelope?",
+    "options": [
+      720,
+      455,
+      264,
+      120,
+      265
+    ],
+    "answer": 265,
+    "solution": "Derangement recurrence with D0=1,D1=0 gives D6=265.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "6"
+        ],
+        [
+          "Correct matches",
+          "None"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P4",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "6 distinct letters are assigned to 6 addressed envelopes, one per envelope. How many assignments put at least one letter into its own envelope?",
+    "options": [
+      455,
+      720,
+      265,
+      264,
+      120
+    ],
+    "answer": 455,
+    "solution": "Total−none correct=6!−D6=720−265=455.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "6"
+        ],
+        [
+          "Correct matches",
+          "At least one"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P5",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "6 distinct letters are assigned to 6 addressed envelopes, one per envelope. How many assignments put exactly one letter into its correct envelope?",
+    "options": [
+      720,
+      264,
+      265,
+      455,
+      120
+    ],
+    "answer": 264,
+    "solution": "Choose the one correct letter in 6 ways and derange the other 5: 6×D5=264.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "6"
+        ],
+        [
+          "Correct matches",
+          "Exactly one"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P6",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "7 distinct letters are placed into their 7 individually addressed envelopes, one per envelope. How many assignments put every letter into the wrong envelope?",
+    "options": [
+      5040,
+      3186,
+      1854,
+      1855,
+      720
+    ],
+    "answer": 1854,
+    "solution": "Derangement recurrence with D0=1,D1=0 gives D7=1854.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "7"
+        ],
+        [
+          "Correct matches",
+          "None"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P7",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "7 distinct letters are assigned to 7 addressed envelopes, one per envelope. How many assignments put at least one letter into its own envelope?",
+    "options": [
+      5040,
+      1854,
+      1855,
+      3186,
+      720
+    ],
+    "answer": 3186,
+    "solution": "Total−none correct=7!−D7=5040−1854=3186.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "7"
+        ],
+        [
+          "Correct matches",
+          "At least one"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P8",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "7 distinct letters are assigned to 7 addressed envelopes, one per envelope. How many assignments put exactly one letter into its correct envelope?",
+    "options": [
+      5040,
+      1854,
+      3186,
+      720,
+      1855
+    ],
+    "answer": 1855,
+    "solution": "Choose the one correct letter in 7 ways and derange the other 6: 7×D6=1855.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "7"
+        ],
+        [
+          "Correct matches",
+          "Exactly one"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P9",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "8 distinct letters are placed into their 8 individually addressed envelopes, one per envelope. How many assignments put every letter into the wrong envelope?",
+    "options": [
+      14833,
+      40320,
+      25487,
+      14832,
+      5040
+    ],
+    "answer": 14833,
+    "solution": "Derangement recurrence with D0=1,D1=0 gives D8=14833.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "8"
+        ],
+        [
+          "Correct matches",
+          "None"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-08-2-P10",
+    "concept": "QA06-08-2",
+    "type": "Derangements and mixed restrictions",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "8 distinct letters are assigned to 8 addressed envelopes, one per envelope. How many assignments put at least one letter into its own envelope?",
+    "options": [
+      40320,
+      25487,
+      14833,
+      14832,
+      5040
+    ],
+    "answer": 25487,
+    "solution": "Total−none correct=8!−D8=40320−14833=25487.",
+    "diagram": {
+      "kind": "modern-permutations",
+      "cells": [
+        [
+          "fixed"
+        ],
+        [
+          "Letters",
+          "8"
+        ],
+        [
+          "Correct matches",
+          "At least one"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]

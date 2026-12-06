@@ -1,0 +1,428 @@
+{
+  "QA03-39-1": {
+    "steps": [
+      "Identify input",
+      "Substitute into rule",
+      "Evaluate output"
+    ],
+    "prevention": "f(x) is not f multiplied by x.",
+    "trace": [
+      "Substitute (-2): 2×4−2×(-2)+1=13."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Squared contribution",
+        "8"
+      ],
+      [
+        "Linear contribution",
+        "4"
+      ],
+      [
+        "Answer",
+        "13"
+      ]
+    ]
+  },
+  "QA03-39-2": {
+    "steps": [
+      "Solve radical restriction",
+      "Remove denominator zeros",
+      "Intersect and count"
+    ],
+    "prevention": "Do not cancel a forbidden input.",
+    "trace": [
+      "Radical requires x≥2; denominator excludes x=3. Since 3 lies in the stated interval, 4 integers minus one gives 3."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Interval count",
+        "4"
+      ],
+      [
+        "Forbidden input",
+        "3"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-39-3": {
+    "steps": [
+      "Locate vertex and interval",
+      "Compare endpoint distances",
+      "Compute required range bound"
+    ],
+    "prevention": "Do not assume the vertex belongs to the restricted domain.",
+    "trace": [
+      "Farthest distance from vertex x=3 is 3. Maximum=2×3²+1=19."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Left distance",
+        "1"
+      ],
+      [
+        "Right distance",
+        "3"
+      ],
+      [
+        "Vertex value",
+        "1"
+      ],
+      [
+        "Answer",
+        "19"
+      ]
+    ]
+  },
+  "QA03-40-1": {
+    "steps": [
+      "Evaluate inner rule",
+      "Apply outer rule",
+      "Simplify output"
+    ],
+    "prevention": "f∘g and g∘f are generally different.",
+    "trace": [
+      "g(1)=4; f(4)=2×4+2=10."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Inner output",
+        "4"
+      ],
+      [
+        "Outer output",
+        "10"
+      ],
+      [
+        "Answer",
+        "10"
+      ]
+    ]
+  },
+  "QA03-40-2": {
+    "steps": [
+      "Write y=f(x)",
+      "Isolate original input",
+      "Check inverse composition"
+    ],
+    "prevention": "Inverse function is not the reciprocal 1/f(x).",
+    "trace": [
+      "Solve 2x+3=9\nx=(9−3)/2=3."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Output",
+        "9"
+      ],
+      [
+        "Subtract",
+        "3"
+      ],
+      [
+        "Divide",
+        "2"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-40-3": {
+    "steps": [
+      "Identify restricted branch",
+      "Solve quadratic for input",
+      "Check allowed sign"
+    ],
+    "prevention": "Do not keep both signs for a single-valued inverse.",
+    "trace": [
+      "(x−3)²=9; select right branch x=3+3=6."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Squared distance",
+        "9"
+      ],
+      [
+        "Restricted branch",
+        "Right"
+      ],
+      [
+        "Answer",
+        "6"
+      ]
+    ]
+  },
+  "QA03-41-1": {
+    "steps": [
+      "Compare input to breakpoint",
+      "Choose exactly one rule",
+      "Evaluate selected branch"
+    ],
+    "prevention": "Do not average the branch outputs.",
+    "trace": [
+      "2<3; choose 2x+1.\nValue=5."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Breakpoint",
+        "3"
+      ],
+      [
+        "Input",
+        "2"
+      ],
+      [
+        "Branch",
+        "Linear"
+      ],
+      [
+        "Answer",
+        "5"
+      ]
+    ]
+  },
+  "QA03-41-2": {
+    "steps": [
+      "Locate adjacent integers",
+      "Apply floor or ceiling",
+      "Combine requested values"
+    ],
+    "prevention": "Floor is not truncation toward zero.",
+    "trace": [
+      "-4≤-7/2≤-3. Floor=-4, ceiling=-3; sum=-7."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Floor",
+        "-4"
+      ],
+      [
+        "Ceiling",
+        "-3"
+      ],
+      [
+        "Answer",
+        "-7"
+      ]
+    ]
+  },
+  "QA03-41-3": {
+    "steps": [
+      "Evaluate f(x) and f(−x)",
+      "Take half-sum or half-difference",
+      "Identify symmetric component"
+    ],
+    "prevention": "A function can be neither; zero is both.",
+    "trace": [
+      "Even component=9, odd component=4. Half-difference selects odd part: 4."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "f(x)",
+        "13"
+      ],
+      [
+        "f(−x)",
+        "5"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-42-1": {
+    "steps": [
+      "Read inside and outside shifts",
+      "Transform point coordinates",
+      "Compute requested coordinate"
+    ],
+    "prevention": "Do not shift x by −h when the rule is f(x−h).",
+    "trace": [
+      "The point moves by (2, -1), so new coordinates (4, 2)."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Horizontal shift",
+        "2"
+      ],
+      [
+        "Vertical shift",
+        "-1"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-42-2": {
+    "steps": [
+      "Identify inside/outside factors",
+      "Transform known point",
+      "Check reflected signs"
+    ],
+    "prevention": "Do not multiply x by B.",
+    "trace": [
+      "Set 2x=4\nx=2.\nThe output is 3×3=9."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Input scaling",
+        "2"
+      ],
+      [
+        "Output scaling",
+        "3"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-42-3": {
+    "steps": [
+      "Equate function outputs",
+      "Solve resulting equation",
+      "Identify intersection coordinates"
+    ],
+    "prevention": "Equal y-intercepts do not imply identical graphs.",
+    "trace": [
+      "Equate: x²−4x+3=0; roots 3, 1. Larger=3."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Sum of roots",
+        "4"
+      ],
+      [
+        "Product",
+        "3"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-43-1": {
+    "steps": [
+      "Identify fixed point",
+      "Express displacement from it",
+      "Apply repeated scaling"
+    ],
+    "prevention": "f(f(x)) is not f(x) squared.",
+    "trace": [
+      "Fixed point 2; initial displacement 1. After 2 applications displacement=2^2×1.\nResult=6."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Fixed point",
+        "2"
+      ],
+      [
+        "Initial displacement",
+        "1"
+      ],
+      [
+        "Final displacement",
+        "4"
+      ],
+      [
+        "Answer",
+        "6"
+      ]
+    ]
+  },
+  "QA03-43-2": {
+    "steps": [
+      "Undo outer function",
+      "Solve inner branches",
+      "Filter domain and count"
+    ],
+    "prevention": "A preimage can contain more than one input even though each input has one output.",
+    "trace": [
+      "|x−3|=1; candidates 2,4. Retain x≥1; count=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Left candidate",
+        "2"
+      ],
+      [
+        "Right candidate",
+        "4"
+      ],
+      [
+        "Domain lower bound",
+        "1"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  }
+}

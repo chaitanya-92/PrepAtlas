@@ -910,5 +910,1373 @@
     "solution": "LCM=270; first valid offset multiple=544.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P5",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "How many of −7, 0, √49, 9/4, √11, −3 are integers?",
+    "options": [
+      4,
+      2,
+      3,
+      5,
+      6
+    ],
+    "answer": 4,
+    "solution": "−7, 0, 7, −3 are integers.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P6",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "How many of √25, −8/3, √13, 0.125, π, 0 are rational?",
+    "options": [
+      2,
+      4,
+      3,
+      5,
+      6
+    ],
+    "answer": 4,
+    "solution": "5, −8/3, 1/8 and 0 are rational.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P7",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "How many of −√16, 3/7, √36, 0, √2 are natural numbers (starting at 1)?",
+    "options": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ],
+    "answer": 1,
+    "solution": "Only √36=6 is positive integral.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P8",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "How many of √2×√8, √3+√12, 0.333… (3 repeats), √50/√2, π−π are irrational?",
+    "options": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ],
+    "answer": 1,
+    "solution": "Values are 4, 3√3, 1/3, 5, 0; only 3√3 is irrational.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P9",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "How many of 12/4, −11/5, √121, 0.07, √18/√2 are rational but not integers?",
+    "options": [
+      0,
+      1,
+      3,
+      4,
+      2
+    ],
+    "answer": 2,
+    "solution": "−11/5 and 7/100 are nonintegral rationals; others are 3, 11, 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-1-P10",
+    "concept": "QA02-1-1",
+    "type": "Number classification",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "How many of −5, √64, 0, 3/2, −√9, √7 are whole numbers (including zero)?",
+    "options": [
+      2,
+      1,
+      3,
+      4,
+      5
+    ],
+    "answer": 2,
+    "solution": "Only 8 and 0 are whole numbers.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P5",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "How many prime numbers lie between 61 and 89, inclusive?",
+    "options": [
+      5,
+      7,
+      6,
+      8,
+      9
+    ],
+    "answer": 7,
+    "solution": "Test divisibility by primes up to √89. The primes are 61, 67, 71, 73, 79, 83, 89.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P6",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "How many prime numbers lie between 81 and 109, inclusive?",
+    "options": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "answer": 7,
+    "solution": "Test divisibility by primes up to √109. The primes are 83, 89, 97, 101, 103, 107, 109.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P7",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "How many prime numbers lie between 101 and 129, inclusive?",
+    "options": [
+      4,
+      5,
+      7,
+      6,
+      8
+    ],
+    "answer": 6,
+    "solution": "Test divisibility by primes up to √129. The primes are 101, 103, 107, 109, 113, 127.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P8",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "How many prime numbers lie between 131 and 159, inclusive?",
+    "options": [
+      4,
+      5,
+      7,
+      8,
+      6
+    ],
+    "answer": 6,
+    "solution": "Test divisibility by primes up to √159. The primes are 131, 137, 139, 149, 151, 157.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P9",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "How many prime numbers lie between 151 and 179, inclusive?",
+    "options": [
+      6,
+      4,
+      5,
+      7,
+      8
+    ],
+    "answer": 6,
+    "solution": "Test divisibility by primes up to √179. The primes are 151, 157, 163, 167, 173, 179.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-1-2-P10",
+    "concept": "QA02-1-2",
+    "type": "Prime numbers and parity",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "How many prime numbers lie between 181 and 209, inclusive?",
+    "options": [
+      3,
+      5,
+      4,
+      6,
+      7
+    ],
+    "answer": 5,
+    "solution": "Test divisibility by primes up to √209. The primes are 181, 191, 193, 197, 199.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P5",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Find the sum of all digits x (0–9) for which 2x31 is divisible by 9.",
+    "options": [
+      1,
+      0,
+      3,
+      9,
+      5
+    ],
+    "answer": 3,
+    "solution": "Eligible digits: 3. Sum=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P6",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Find the sum of all digits x (0–9) for which 3x38 is divisible by 3.",
+    "options": [
+      3,
+      0,
+      9,
+      12,
+      5
+    ],
+    "answer": 12,
+    "solution": "Eligible digits: 1, 4, 7. Sum=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P7",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the sum of all digits x (0–9) for which 4x45 is divisible by 9.",
+    "options": [
+      1,
+      0,
+      9,
+      6,
+      5
+    ],
+    "answer": 5,
+    "solution": "Eligible digits: 5. Sum=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P8",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the sum of all digits x (0–9) for which 5x52 is divisible by 3.",
+    "options": [
+      18,
+      4,
+      0,
+      9,
+      5
+    ],
+    "answer": 18,
+    "solution": "Eligible digits: 0, 3, 6, 9. Sum=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P9",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "Find the sum of all digits x (0–9) for which 6x59 is divisible by 9.",
+    "options": [
+      1,
+      7,
+      0,
+      9,
+      5
+    ],
+    "answer": 7,
+    "solution": "Eligible digits: 7. Sum=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-1-P10",
+    "concept": "QA02-2-1",
+    "type": "Divisibility by 3 and 9",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "Find the sum of all digits x (0–9) for which 7x66 is divisible by 3.",
+    "options": [
+      3,
+      0,
+      15,
+      9,
+      5
+    ],
+    "answer": 15,
+    "solution": "Eligible digits: 2, 5, 8. Sum=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P5",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Count all digits x (0–9) for which 2x31 is divisible by 8.",
+    "options": [
+      9,
+      5,
+      1,
+      0,
+      2
+    ],
+    "answer": 0,
+    "solution": "Eligible digits: none. Count=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P6",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Count all digits x (0–9) for which 3x38 is divisible by 4.",
+    "options": [
+      9,
+      5,
+      1,
+      2,
+      0
+    ],
+    "answer": 0,
+    "solution": "Eligible digits: none. Count=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P7",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Count all digits x (0–9) for which 4x45 is divisible by 8.",
+    "options": [
+      0,
+      9,
+      5,
+      1,
+      2
+    ],
+    "answer": 0,
+    "solution": "Eligible digits: none. Count=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P8",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Count all digits x (0–9) for which 5x52 is divisible by 4.",
+    "options": [
+      45,
+      10,
+      0,
+      9,
+      5
+    ],
+    "answer": 10,
+    "solution": "Eligible digits: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Count=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P9",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "Count all digits x (0–9) for which 6x59 is divisible by 8.",
+    "options": [
+      9,
+      5,
+      0,
+      1,
+      2
+    ],
+    "answer": 0,
+    "solution": "Eligible digits: none. Count=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-2-P10",
+    "concept": "QA02-2-2",
+    "type": "Divisibility by 4 and 8",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "Count all digits x (0–9) for which 7x66 is divisible by 4.",
+    "options": [
+      9,
+      5,
+      1,
+      0,
+      2
+    ],
+    "answer": 0,
+    "solution": "Eligible digits: none. Count=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P5",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the sum of all digits x (0–9) for which 2x31 is divisible by 11.",
+    "options": [
+      1,
+      0,
+      9,
+      5,
+      4
+    ],
+    "answer": 4,
+    "solution": "Eligible digits: 4. Sum=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P6",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the sum of all digits x (0–9) for which 3x38 is divisible by 11.",
+    "options": [
+      9,
+      1,
+      0,
+      5,
+      10
+    ],
+    "answer": 9,
+    "solution": "Eligible digits: 9. Sum=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P7",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the sum of all digits x (0–9) for which 4x45 is divisible by 11.",
+    "options": [
+      1,
+      3,
+      0,
+      9,
+      5
+    ],
+    "answer": 3,
+    "solution": "Eligible digits: 3. Sum=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P8",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the sum of all digits x (0–9) for which 5x52 is divisible by 11.",
+    "options": [
+      1,
+      0,
+      8,
+      9,
+      5
+    ],
+    "answer": 8,
+    "solution": "Eligible digits: 8. Sum=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P9",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the sum of all digits x (0–9) for which 6x59 is divisible by 11.",
+    "options": [
+      1,
+      0,
+      9,
+      2,
+      5
+    ],
+    "answer": 2,
+    "solution": "Eligible digits: 2. Sum=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-3-P10",
+    "concept": "QA02-2-3",
+    "type": "Divisibility by 11",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the sum of all digits x (0–9) for which 7x66 is divisible by 11.",
+    "options": [
+      1,
+      0,
+      9,
+      5,
+      7
+    ],
+    "answer": 7,
+    "solution": "Eligible digits: 7. Sum=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P5",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "How many integers in [17, 210] are divisible by both 6 and 9?",
+    "options": [
+      11,
+      33,
+      22,
+      12,
+      10
+    ],
+    "answer": 11,
+    "solution": "LCM=18. Count=floor(210/18)−floor(16/18)=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P6",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "How many integers in [28, 240] are divisible by both 8 and 12?",
+    "options": [
+      10,
+      9,
+      27,
+      18,
+      8
+    ],
+    "answer": 9,
+    "solution": "LCM=24. Count=floor(240/24)−floor(27/24)=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P7",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many integers in [39, 270] are divisible by both 10 and 15?",
+    "options": [
+      9,
+      24,
+      8,
+      16,
+      7
+    ],
+    "answer": 8,
+    "solution": "LCM=30. Count=floor(270/30)−floor(38/30)=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P8",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many integers in [50, 300] are divisible by both 12 and 18?",
+    "options": [
+      8,
+      21,
+      14,
+      7,
+      6
+    ],
+    "answer": 7,
+    "solution": "LCM=36. Count=floor(300/36)−floor(49/36)=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P9",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many integers in [61, 330] are divisible by both 14 and 21?",
+    "options": [
+      7,
+      19,
+      13,
+      5,
+      6
+    ],
+    "answer": 6,
+    "solution": "LCM=42. Count=floor(330/42)−floor(60/42)=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-2-4-P10",
+    "concept": "QA02-2-4",
+    "type": "Combined divisibility and inclusive ranges",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "How many integers in [72, 360] are divisible by both 16 and 24?",
+    "options": [
+      6,
+      7,
+      18,
+      13,
+      5
+    ],
+    "answer": 6,
+    "solution": "LCM=48. Count=floor(360/48)−floor(71/48)=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P5",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "How many positive divisors of 60 are multiples of 1?",
+    "options": [
+      13,
+      12,
+      11,
+      24,
+      14
+    ],
+    "answer": 12,
+    "solution": "60/1=60; each divisor multiple of 1 corresponds to a divisor of 60. Count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P6",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "How many positive divisors of 1800 are multiples of 2?",
+    "options": [
+      36,
+      28,
+      27,
+      26,
+      54
+    ],
+    "answer": 27,
+    "solution": "1800/2=900; each divisor multiple of 2 corresponds to a divisor of 900. Count=27.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P7",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "How many positive divisors of 2160 are multiples of 3?",
+    "options": [
+      40,
+      31,
+      29,
+      30,
+      60
+    ],
+    "answer": 30,
+    "solution": "2160/3=720; each divisor multiple of 3 corresponds to a divisor of 720. Count=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P8",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "How many positive divisors of 300 are multiples of 4?",
+    "options": [
+      18,
+      7,
+      5,
+      12,
+      6
+    ],
+    "answer": 6,
+    "solution": "300/4=75; each divisor multiple of 4 corresponds to a divisor of 75. Count=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P9",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "How many positive divisors of 360 are multiples of 5?",
+    "options": [
+      12,
+      24,
+      13,
+      11,
+      14
+    ],
+    "answer": 12,
+    "solution": "360/5=72; each divisor multiple of 5 corresponds to a divisor of 72. Count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-1-P10",
+    "concept": "QA02-3-1",
+    "type": "Prime factorisation and divisor count",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "How many positive divisors of 10800 are multiples of 6?",
+    "options": [
+      60,
+      36,
+      37,
+      35,
+      72
+    ],
+    "answer": 36,
+    "solution": "10800/6=1800; each divisor multiple of 6 corresponds to a divisor of 1800. Count=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P5",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Find the sum of proper positive divisors of 60.",
+    "options": [
+      168,
+      60,
+      108,
+      11,
+      109
+    ],
+    "answer": 108,
+    "solution": "Eligible divisors: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30. Their sum is 108.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P6",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Find the sum of odd positive divisors of 360.",
+    "options": [
+      1170,
+      1092,
+      360,
+      78,
+      6
+    ],
+    "answer": 78,
+    "solution": "Eligible divisors: 1, 3, 5, 9, 15, 45. Their sum is 78.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P7",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the sum of even positive divisors of 240.",
+    "options": [
+      744,
+      24,
+      240,
+      16,
+      720
+    ],
+    "answer": 720,
+    "solution": "Eligible divisors: 2, 4, 6, 8, 10, 12, 16, 20, 24, 30, 40, 48, 60, 80, 120, 240. Their sum is 720.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P8",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the sum of proper positive divisors of 180.",
+    "options": [
+      366,
+      546,
+      180,
+      17,
+      367
+    ],
+    "answer": 366,
+    "solution": "Eligible divisors: 1, 2, 3, 4, 5, 6, 9, 10, 12, 15, 18, 20, 30, 36, 45, 60, 90. Their sum is 366.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P9",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the sum of odd positive divisors of 120.",
+    "options": [
+      360,
+      24,
+      336,
+      120,
+      4
+    ],
+    "answer": 24,
+    "solution": "Eligible divisors: 1, 3, 5, 15. Their sum is 24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-2-P10",
+    "concept": "QA02-3-2",
+    "type": "Sum of positive divisors",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the sum of even positive divisors of 720.",
+    "options": [
+      2418,
+      78,
+      2340,
+      720,
+      24
+    ],
+    "answer": 2340,
+    "solution": "Eligible divisors: 2, 4, 6, 8, 10, 12, 16, 18, 20, 24, 30, 36, 40, 48, 60, 72, 80, 90, 120, 144, 180, 240, 360, 720. Their sum is 2340.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P5",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the greatest possible length in cm of equal pieces cut without waste from ropes of lengths 28, 35, 63 cm.",
+    "options": [
+      28,
+      35,
+      63,
+      7,
+      14
+    ],
+    "answer": 7,
+    "solution": "HCF(28,35,63)=7; consecutive normalized lengths are coprime.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P6",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the greatest possible length in cm of equal pieces cut without waste from ropes of lengths 45, 54, 99 cm.",
+    "options": [
+      45,
+      54,
+      99,
+      18,
+      9
+    ],
+    "answer": 9,
+    "solution": "HCF(45,54,99)=9; consecutive normalized lengths are coprime.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P7",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the greatest possible length in cm of equal pieces cut without waste from ropes of lengths 66, 77, 143 cm.",
+    "options": [
+      11,
+      66,
+      77,
+      143,
+      22
+    ],
+    "answer": 11,
+    "solution": "HCF(66,77,143)=11; consecutive normalized lengths are coprime.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P8",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the greatest possible length in cm of equal pieces cut without waste from ropes of lengths 91, 104, 195 cm.",
+    "options": [
+      91,
+      13,
+      104,
+      195,
+      26
+    ],
+    "answer": 13,
+    "solution": "HCF(91,104,195)=13; consecutive normalized lengths are coprime.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P9",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the greatest possible length in cm of equal pieces cut without waste from ropes of lengths 120, 135, 255 cm.",
+    "options": [
+      120,
+      135,
+      15,
+      255,
+      30
+    ],
+    "answer": 15,
+    "solution": "HCF(120,135,255)=15; consecutive normalized lengths are coprime.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-3-P10",
+    "concept": "QA02-3-3",
+    "type": "HCF and Euclidean algorithm",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the greatest possible length in cm of equal pieces cut without waste from ropes of lengths 153, 170, 323 cm.",
+    "options": [
+      153,
+      170,
+      323,
+      17,
+      34
+    ],
+    "answer": 17,
+    "solution": "HCF(153,170,323)=17; consecutive normalized lengths are coprime.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P5",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the least positive integer divisible by 12, 18 and 20.",
+    "options": [
+      36,
+      4320,
+      360,
+      181,
+      180
+    ],
+    "answer": 180,
+    "solution": "LCM(12,18)=36; LCM with 20=180.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P6",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the least positive integer divisible by 18, 27 and 30.",
+    "options": [
+      270,
+      54,
+      14580,
+      540,
+      271
+    ],
+    "answer": 270,
+    "solution": "LCM(18,27)=54; LCM with 30=270.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P7",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the least positive integer divisible by 24, 36 and 40.",
+    "options": [
+      72,
+      360,
+      34560,
+      720,
+      361
+    ],
+    "answer": 360,
+    "solution": "LCM(24,36)=72; LCM with 40=360.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P8",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the least positive integer divisible by 30, 45 and 50.",
+    "options": [
+      90,
+      67500,
+      450,
+      900,
+      451
+    ],
+    "answer": 450,
+    "solution": "LCM(30,45)=90; LCM with 50=450.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P9",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the least positive integer divisible by 36, 54 and 60.",
+    "options": [
+      108,
+      116640,
+      1080,
+      540,
+      541
+    ],
+    "answer": 540,
+    "solution": "LCM(36,54)=108; LCM with 60=540.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-3-4-P10",
+    "concept": "QA02-3-4",
+    "type": "LCM and product identity",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the least positive integer divisible by 42, 63 and 70.",
+    "options": [
+      126,
+      185220,
+      1260,
+      631,
+      630
+    ],
+    "answer": 630,
+    "solution": "LCM(42,63)=126; LCM with 70=630.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P5",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "Find the greatest positive divisor that leaves the same remainder when dividing 62, 98 and 122.",
+    "options": [
+      12,
+      36,
+      60,
+      24,
+      2
+    ],
+    "answer": 12,
+    "solution": "Differences=36,60; HCF=12. Equal remainder is 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P6",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "Find the greatest positive divisor that leaves the same remainder when dividing 92, 137 and 167.",
+    "options": [
+      45,
+      15,
+      75,
+      30,
+      2
+    ],
+    "answer": 15,
+    "solution": "Differences=45,75; HCF=15. Equal remainder is 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P7",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the greatest positive divisor that leaves the same remainder when dividing 128, 182 and 218.",
+    "options": [
+      54,
+      90,
+      18,
+      36,
+      2
+    ],
+    "answer": 18,
+    "solution": "Differences=54,90; HCF=18. Equal remainder is 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P8",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the greatest positive divisor that leaves the same remainder when dividing 170, 233 and 275.",
+    "options": [
+      63,
+      105,
+      42,
+      21,
+      2
+    ],
+    "answer": 21,
+    "solution": "Differences=63,105; HCF=21. Equal remainder is 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P9",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the greatest positive divisor that leaves the same remainder when dividing 218, 290 and 338.",
+    "options": [
+      72,
+      120,
+      48,
+      2,
+      24
+    ],
+    "answer": 24,
+    "solution": "Differences=72,120; HCF=24. Equal remainder is 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-1-P10",
+    "concept": "QA02-4-1",
+    "type": "HCF and equal remainders",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the greatest positive divisor that leaves the same remainder when dividing 272, 353 and 407.",
+    "options": [
+      27,
+      81,
+      135,
+      54,
+      2
+    ],
+    "answer": 27,
+    "solution": "Differences=81,135; HCF=27. Equal remainder is 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P5",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "Find the smallest integer strictly greater than 75 that leaves remainder 2 when divided by each of 4, 6, 9.",
+    "options": [
+      74,
+      110,
+      146,
+      108,
+      77
+    ],
+    "answer": 110,
+    "solution": "LCM=36. Required number is 2+k×36; the first above 75 is 110.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P6",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "Find the smallest integer strictly greater than 144 that leaves remainder 3 when divided by each of 5, 7, 10.",
+    "options": [
+      143,
+      283,
+      213,
+      210,
+      147
+    ],
+    "answer": 213,
+    "solution": "LCM=70. Required number is 3+k×70; the first above 144 is 213.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P7",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the smallest integer strictly greater than 533 that leaves remainder 2 when divided by each of 6, 8, 11.",
+    "options": [
+      530,
+      1058,
+      792,
+      794,
+      535
+    ],
+    "answer": 794,
+    "solution": "LCM=264. Required number is 2+k×264; the first above 533 is 794.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P8",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the smallest integer strictly greater than 510 that leaves remainder 3 when divided by each of 7, 9, 12.",
+    "options": [
+      507,
+      1011,
+      756,
+      513,
+      759
+    ],
+    "answer": 759,
+    "solution": "LCM=252. Required number is 3+k×252; the first above 510 is 759.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P9",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the smallest integer strictly greater than 1047 that leaves remainder 2 when divided by each of 8, 10, 13.",
+    "options": [
+      1562,
+      1042,
+      2082,
+      1560,
+      1049
+    ],
+    "answer": 1562,
+    "solution": "LCM=520. Required number is 2+k×520; the first above 1047 is 1562.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-4-2-P10",
+    "concept": "QA02-4-2",
+    "type": "LCM schedules and remainder alignment",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the smallest integer strictly greater than 2780 that leaves remainder 3 when divided by each of 9, 11, 14.",
+    "options": [
+      2775,
+      4161,
+      5547,
+      4158,
+      2783
+    ],
+    "answer": 4161,
+    "solution": "LCM=1386. Required number is 3+k×1386; the first above 2780 is 4161.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
   }
 ]

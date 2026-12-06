@@ -35,7 +35,7 @@
         "id": "QA01-3-2",
         "title": "Part as percentage of base",
         "clue": "Part as percentage of base",
-        "explanation": "Percentage=part/base×100.",
+        "explanation": "Percentage=part/base×100, where the reference base is nonzero.",
         "method": "Identify and simplify the ratio first.",
         "shortcut": "Cancel common factors before multiplying by 100.",
         "trap": "The reference quantity belongs in the denominator.",
@@ -104,21 +104,21 @@
         "seconds": 30,
         "example": "After a 20% increase, a value is 600. Find the original.",
         "answer": "500",
-        "solution": "600÷(120/100)=500.",
+        "solution": "Forward multiplier=1.2. Original×1.2=600; original=600÷1.2=500. Check: 500×1.2=600.",
         "variant": {
           "question": "After a 25% decrease, a value is 600. Find the original.",
           "answer": "800",
-          "solution": "600÷(75/100)=800."
+          "solution": "Forward multiplier=0.75. Original×0.75=600; original=600÷0.75=800. Check: 800×0.75=600."
         },
         "advanced": {
           "question": "After a 12.5% increase, a value is 1620. Find the original.",
           "answer": "1440",
-          "solution": "1620÷(112.5/100)=1440."
+          "solution": "Forward multiplier=1.125. Original×1.125=1620; original=1620÷1.125=1440. Check: 1440×1.125=1620."
         },
         "check": {
           "question": "After a 15% decrease, a value is 1020. Find the original.",
           "answer": "1200",
-          "feedback": "1020÷(85/100)=1200."
+          "feedback": "Forward multiplier=0.85. Original×0.85=1020; original=1020÷0.85=1200. Check: 1200×0.85=1020."
         }
       },
       {
@@ -127,7 +127,7 @@
         "clue": "Successive percentage changes",
         "explanation": "For signed rates a,b, net signed change=a+b+ab/100.",
         "method": "Multiply the two factors or apply the formula.",
-        "shortcut": "Equal rise and fall p gives −p²/100%.",
+        "shortcut": "Equal rise and fall of p% gives a net decrease of p²/100 percent (for a nonzero original value).",
         "trap": "Do not simply add successive rates.",
         "seconds": 35,
         "example": "A price changes by 20% then -20% (negative means decrease). Find signed net percentage change.",
@@ -153,7 +153,7 @@
         "id": "QA01-4-3",
         "title": "Percentage points and relative change",
         "clue": "Percentage points and relative change",
-        "explanation": "Percentage points are the difference of rates. Relative change divides that difference by the original rate.",
+        "explanation": "Percentage points are the difference of rates. Relative percentage change=100×(new rate−original rate)/original rate; undefined when the original rate is zero.",
         "method": "Read whether the question asks for points or relative change.",
         "shortcut": "20% to 25% is +5 points but +25% relative.",
         "trap": "Do not confuse the two measures.",
@@ -181,28 +181,28 @@
         "id": "QA01-4-4",
         "title": "Constant expenditure",
         "clue": "Constant expenditure",
-        "explanation": "Expenditure=price×quantity. For fixed expenditure the quantity multiplier is reciprocal to the price multiplier.",
+        "explanation": "Expenditure=price×quantity. With fixed expenditure and positive old and new prices, the quantity multiplier is reciprocal to the price multiplier.",
         "method": "Set old expenditure equal to new expenditure and solve for new quantity.",
         "shortcut": "After p% price rise multiply old quantity by 100/(100+p).",
-        "trap": "Do not reduce quantity by the same percentage as the price rise.",
+        "trap": "Do not reduce quantity by the same percentage as the price rise. A 100% price fall makes the reciprocal formula undefined.",
         "seconds": 35,
         "example": "Price rises by 20%. Old quantity was 60. Find new quantity for unchanged expenditure.",
         "answer": "50",
-        "solution": "60×100/(120)=50.",
+        "solution": "Let old unit price be 100. Old spending=100×60=6000; new unit price=120. New quantity=6000÷120=50. Spending stays unchanged.",
         "variant": {
           "question": "Price rises by 25%. Old quantity was 100. Find new quantity for unchanged expenditure.",
           "answer": "80",
-          "solution": "100×100/(125)=80."
+          "solution": "Let old unit price be 100. Old spending=100×100=10000; new unit price=125. New quantity=10000÷125=80. Spending stays unchanged."
         },
         "advanced": {
           "question": "Price rises by 40%. Old quantity was 140. Find new quantity for unchanged expenditure.",
           "answer": "100",
-          "solution": "140×100/(140)=100."
+          "solution": "Let old unit price be 100. Old spending=100×140=14000; new unit price=140. New quantity=14000÷140=100. Spending stays unchanged."
         },
         "check": {
           "question": "Price rises by 50%. Old quantity was 150. Find new quantity for unchanged expenditure.",
           "answer": "100",
-          "feedback": "150×100/(150)=100."
+          "feedback": "Let old unit price be 100. Old spending=100×150=15000; new unit price=150. New quantity=15000÷150=100. Spending stays unchanged."
         }
       }
     ]

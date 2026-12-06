@@ -1,0 +1,170 @@
+{
+  "QA06-05-1": {
+    "steps": [
+      "Identify distinct objects and slots",
+      "Check whether order matters",
+      "Multiply descending counts"
+    ],
+    "prevention": "Do not divide by r! unless order is irrelevant.",
+    "trace": [
+      "All 4 objects are distinct. 4!=24."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Factorials and ordered selections",
+        "24"
+      ]
+    ]
+  },
+  "QA06-05-2": {
+    "steps": [
+      "Count all objects",
+      "Identify multiplicities",
+      "Divide factorial by repeat factors"
+    ],
+    "prevention": "Repeated letters must not be treated as distinguishable copies.",
+    "trace": [
+      "There are 5 objects, with multiplicities 2,2,1. Count=5!/(2!2!1!)=30."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Repeated objects and multiset arrangements",
+        "30"
+      ]
+    ]
+  },
+  "QA06-06-1": {
+    "steps": [
+      "Identify fixed slots or relative order",
+      "Remove fixed choices or use symmetry",
+      "Arrange remaining objects"
+    ],
+    "prevention": "Do not use a block for a relative-order-only condition.",
+    "trace": [
+      "Fix both ends; 2 remaining people can be arranged in (2)!=2 ways."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Specified positions and relative order",
+        "2"
+      ]
+    ]
+  },
+  "QA06-06-2": {
+    "steps": [
+      "Create required blocks",
+      "Arrange blocks and free objects",
+      "Multiply internal arrangements"
+    ],
+    "prevention": "Do not count a block's internal order twice.",
+    "trace": [
+      "Treat A,B as one block: (3)!×2!=12."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Together arrangements and blocks",
+        "12"
+      ]
+    ]
+  },
+  "QA06-07-1": {
+    "steps": [
+      "Choose complement or gap method",
+      "Count forbidden or gap arrangements",
+      "Compute valid total"
+    ],
+    "prevention": "A gap can contain at most one separated object.",
+    "trace": [
+      "Total−together=5!−2×(4)!=72."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Apart arrangements and gaps",
+        "72"
+      ]
+    ]
+  },
+  "QA06-07-2": {
+    "steps": [
+      "Identify rotational equivalence",
+      "Anchor a person or block",
+      "Apply circular count"
+    ],
+    "prevention": "A circular row has wraparound adjacency.",
+    "trace": [
+      "Fix one person: (3)!=6."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Circular permutations",
+        "6"
+      ]
+    ]
+  },
+  "QA06-08-1": {
+    "steps": [
+      "Count category patterns",
+      "Check group sizes",
+      "Arrange within each category"
+    ],
+    "prevention": "If group sizes differ by more than one, perfect alternation is impossible.",
+    "trace": [
+      "Two alternating patterns; each has 2!×2! arrangements. Total=8."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Alternating categories and restricted positions",
+        "8"
+      ]
+    ]
+  },
+  "QA06-08-2": {
+    "steps": [
+      "Identify fixed-position condition",
+      "Count derangements or complement",
+      "Multiply by choices of fixed positions"
+    ],
+    "prevention": "Exactly k fixed positions requires no other fixed positions.",
+    "trace": [
+      "Derangement recurrence with D0=1,D1=0 gives D4=9."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Derangements and mixed restrictions",
+        "9"
+      ]
+    ]
+  }
+}

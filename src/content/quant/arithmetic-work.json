@@ -35,28 +35,28 @@
         "id": "QA01-32-2",
         "title": "LCM method for combined work",
         "clue": "LCM method for combined work",
-        "explanation": "Choose total work as LCM of individual completion times. Each daily efficiency is total work divided by individual time.",
+        "explanation": "For positive integer solo completion times in the same units, choose total work as their LCM. Each daily rate is total work divided by individual time. For rational times, convert to common smaller units first.",
         "method": "Find LCM, compute integer rates, add rates, divide total work by combined rate.",
         "shortcut": "Any common multiple works, but LCM usually gives smallest integers.",
         "trap": "Add daily rates, not completion times.",
         "seconds": 25,
         "example": "A and B alone finish in 12 and 24 days. How many days together?",
         "answer": "8",
-        "solution": "Total=24 units; rates=2, 1; time=24/(2+1)=8 days.",
+        "solution": "HCF(12,24)=12, LCM=12×24/12=24 work units. A completes 2/day; B 1/day. Combined rate=3 units/day. Time=24/3=8 days.",
         "variant": {
           "question": "A and B alone finish in 15 and 30 days. How many days together?",
           "answer": "10",
-          "solution": "Total=30 units; rates=2, 1; time=30/(2+1)=10 days."
+          "solution": "HCF(15,30)=15, LCM=15×30/15=30 work units. A completes 2/day; B 1/day. Combined rate=3 units/day. Time=30/3=10 days."
         },
         "advanced": {
           "question": "A and B alone finish in 20 and 30 days. How many days together?",
           "answer": "12",
-          "solution": "Total=60 units; rates=3, 2; time=60/(3+2)=12 days."
+          "solution": "HCF(20,30)=10, LCM=20×30/10=60 work units. A completes 3/day; B 2/day. Combined rate=5 units/day. Time=60/5=12 days."
         },
         "check": {
           "question": "A and B alone finish in 18 and 36 days. How many days together?",
           "answer": "12",
-          "feedback": "Total=36 units; rates=2, 1; time=36/(2+1)=12 days."
+          "feedback": "HCF(18,36)=18, LCM=18×36/18=36 work units. A completes 2/day; B 1/day. Combined rate=3 units/day. Time=36/3=12 days."
         }
       },
       {
@@ -94,7 +94,7 @@
         "explanation": "If efficiency changes by p%, time for the same job is multiplied by 100/(100+p) for signed p>−100.",
         "method": "Convert percentage change into a rate multiplier and invert it.",
         "shortcut": "For +25% productivity, time becomes 4/5 of original.",
-        "trap": "Do not subtract the productivity percentage directly from time.",
+        "trap": "For fixed work and positive original rate, new productivity multiplier must be positive. A 100% reduction makes completion impossible.",
         "seconds": 30,
         "example": "A job takes 20 days at usual efficiency. Productivity increases by 25%. Find new duration.",
         "answer": "16",
@@ -184,32 +184,32 @@
         "explanation": "If AB, BC and CA rates are known, total individual rate=(rAB+rBC+rCA)/2. A rate=(rAB+rCA−rBC)/2.",
         "method": "Convert times into rates before combining; each individual appears in two pairs.",
         "shortcut": "Use common work units for all three pair times.",
-        "trap": "Subtract pair rates, not pair completion times.",
+        "trap": "Subtract pair rates, not completion times. All recovered individual rates must be nonnegative for ordinary productive workers.",
         "seconds": 40,
         "example": "On a 210-unit job, AB completes in 42 days, BC in 30 days and CA in 35 days. Find A's daily work units.",
         "answer": "2",
-        "solution": "A=(5+6−7)/2=2 units/day.",
+        "solution": "AB=5, BC=7, CA=6 units/day. Add AB and CA, subtract BC: 2A=5+6−7=4. A=2 units/day. Check: B=3, C=4; B+C=7.",
         "variant": {
           "question": "On a 504-unit job, AB completes in 72 days, BC in 56 days and CA in 63 days. Find A's daily work units.",
           "answer": "3",
-          "solution": "A=(7+8−9)/2=3 units/day."
+          "solution": "AB=7, BC=9, CA=8 units/day. Add AB and CA, subtract BC: 2A=7+8−9=6. A=3 units/day. Check: B=4, C=5; B+C=9."
         },
         "advanced": {
           "question": "On a 1680-unit job, AB completes in 168 days, BC in 120 days and CA in 140 days. Find A's daily work units.",
           "answer": "4",
-          "solution": "A=(10+12−14)/2=4 units/day."
+          "solution": "AB=10, BC=14, CA=12 units/day. Add AB and CA, subtract BC: 2A=10+12−14=8. A=4 units/day. Check: B=6, C=8; B+C=14."
         },
         "check": {
           "question": "On a 2688-unit job, AB completes in 224 days, BC in 168 days and CA in 192 days. Find A's daily work units.",
           "answer": "5",
-          "feedback": "A=(12+14−16)/2=5 units/day."
+          "feedback": "AB=12, BC=16, CA=14 units/day. Add AB and CA, subtract BC: 2A=12+14−16=10. A=5 units/day. Check: B=7, C=9; B+C=16."
         }
       },
       {
         "id": "QA01-33-4",
         "title": "Work completed in a partial period",
         "clue": "Work completed in a partial period",
-        "explanation": "If a worker's solo time is a days, d days completes d/a of the job. Remaining fraction=1−d/a.",
+        "explanation": "For solo completion time a>0 and elapsed working time d with 0≤d≤a, completed fraction=d/a and remaining fraction=1−d/a. Stop at completion.",
         "method": "Multiply the daily rate by elapsed time; subtract from total work.",
         "shortcut": "With integer work units, compute remaining units directly.",
         "trap": "A worker cannot complete more than the stated job unless extra work is explicitly allowed.",
@@ -246,7 +246,7 @@
         "explanation": "Split the timeline into phases. Subtract work done together, then divide remaining work by the continuing worker's rate.",
         "method": "Use W−d(rA+rB) to find remaining work after d days.",
         "shortcut": "Keep elapsed time separate from remaining time.",
-        "trap": "Do not assume both workers stay until the end.",
+        "trap": "If the combined workers finish before the planned departure, additional time is zero. Otherwise divide remaining positive work by the continuing worker's rate.",
         "seconds": 40,
         "example": "A and B alone take 12 and 24 days. Both work for 4 days, then B leaves. How many additional days does A need?",
         "answer": "6",
@@ -274,7 +274,7 @@
         "explanation": "Work done by A before B joins is d/a. Remaining job is completed at combined rate.",
         "method": "Subtract first phase, divide by combined rate, add first phase if total duration is requested.",
         "shortcut": "Use integer work units to avoid fraction arithmetic.",
-        "trap": "Clarify whether the question asks total time or additional time.",
+        "trap": "If A completes the job before B arrives, no joint work is needed. Otherwise distinguish additional time from total elapsed time.",
         "seconds": 40,
         "example": "A alone takes 12 days; B alone takes 24. A starts and works 3 days alone, then B joins. Find additional days together.",
         "answer": "6",
@@ -301,26 +301,26 @@
         "clue": "Alternate-day work with full cycles",
         "explanation": "For A and B alternating whole days, a full two-day cycle completes rA+rB. Count full cycles, then handle the residual day.",
         "method": "Use integer total work and daily efficiencies; subtract completed cycles before calculating last-day fraction.",
-        "shortcut": "If remaining work is less than next day's capacity, divide residual by that day's rate.",
+        "shortcut": "Count full cycles strictly before completion; if residual work fits in A's day, divide by A's rate. Otherwise add one day and divide the leftover by B's rate.",
         "trap": "Do not average rates blindly; order and partial final days matter.",
         "seconds": 45,
         "example": "A does 6 units/day and B 4 units/day. They alternate days starting with A, on a 25-unit job. Find total days, allowing fractional final day. Round to 2 decimal places.",
         "answer": "4.83",
-        "solution": "Each two-day cycle=10 units. Apply full cycles, then 6 units/day for A and 4 for B in order; completion=4.83 days. Rounded: 4.83.",
+        "solution": "One cycle completes 10 units in 2 days. 2 full cycle(s) take 4 days; 5 units remain. Final shifts take 5/6 days. Total=4+5/6 ≈ 4.83 days.",
         "variant": {
           "question": "A does 8 units/day and B 4 units/day. They alternate days starting with A, on a 32-unit job. Find total days, allowing fractional final day.",
           "answer": "5",
-          "solution": "Each two-day cycle=12 units. Apply full cycles, then 8 units/day for A and 4 for B in order; completion=5 days."
+          "solution": "One cycle completes 12 units in 2 days. 2 full cycle(s) take 4 days; 8 units remain. Final shifts take 8/8 days. Total=4+8/8 = 5 days."
         },
         "advanced": {
           "question": "A does 5 units/day and B 10 units/day. They alternate days starting with A, on a 35-unit job. Find total days, allowing fractional final day.",
           "answer": "5",
-          "solution": "Each two-day cycle=15 units. Apply full cycles, then 5 units/day for A and 10 for B in order; completion=5 days."
+          "solution": "One cycle completes 15 units in 2 days. 2 full cycle(s) take 4 days; 5 units remain. Final shifts take 5/5 days. Total=4+5/5 = 5 days."
         },
         "check": {
           "question": "A does 12 units/day and B 6 units/day. They alternate days starting with A, on a 45-unit job. Find total days, allowing fractional final day.",
           "answer": "4.75",
-          "feedback": "Each two-day cycle=18 units. Apply full cycles, then 12 units/day for A and 6 for B in order; completion=4.75 days."
+          "feedback": "One cycle completes 18 units in 2 days. 2 full cycle(s) take 4 days; 9 units remain. Final shifts take 9/12 days. Total=4+9/12 = 4.75 days."
         }
       },
       {
@@ -334,21 +334,21 @@
         "seconds": 45,
         "example": "A does 4 units/day for 2 consecutive days, then B does 8 units on the next day, repeating. A starts a 24-unit job. Find days to finish.",
         "answer": "5",
-        "solution": "Cycle=3 days, capacity=16. Count cycles and remaining A/B work in sequence; total=5 days.",
+        "solution": "One cycle completes 16 units in 3 days. 1 full cycle(s) take 3 days; 8 units remain. Final shifts take 4/4+4/4 days. Total=3+4/4+4/4 = 5 days.",
         "variant": {
           "question": "A does 6 units/day for 2 consecutive days, then B does 12 units on the next day, repeating. A starts a 42-unit job. Find days to finish.",
           "answer": "5.5",
-          "solution": "Cycle=3 days, capacity=24. Count cycles and remaining A/B work in sequence; total=5.5 days."
+          "solution": "One cycle completes 24 units in 3 days. 1 full cycle(s) take 3 days; 18 units remain. Final shifts take 6/6+6/6+6/12 days. Total=3+6/6+6/6+6/12 = 5.5 days."
         },
         "advanced": {
           "question": "A does 5 units/day for 3 consecutive days, then B does 10 units on the next day, repeating. A starts a 35-unit job. Find days to finish.",
           "answer": "6",
-          "solution": "Cycle=4 days, capacity=25. Count cycles and remaining A/B work in sequence; total=6 days."
+          "solution": "One cycle completes 25 units in 4 days. 1 full cycle(s) take 4 days; 10 units remain. Final shifts take 5/5+5/5 days. Total=4+5/5+5/5 = 6 days."
         },
         "check": {
           "question": "A does 8 units/day for 2 consecutive days, then B does 16 units on the next day, repeating. A starts a 40-unit job. Find days to finish.",
           "answer": "4",
-          "feedback": "Cycle=3 days, capacity=32. Count cycles and remaining A/B work in sequence; total=4 days."
+          "feedback": "One cycle completes 32 units in 3 days. 1 full cycle(s) take 3 days; 8 units remain. Final shifts take 8/8 days. Total=3+8/8 = 4 days."
         }
       }
     ]
@@ -445,7 +445,7 @@
         "id": "QA01-35-4",
         "title": "Workforce changes mid-project",
         "clue": "Workforce changes mid-project",
-        "explanation": "Convert each phase to worker-days for equal daily efficiency. Subtract completed worker-days, divide remaining work by final workforce.",
+        "explanation": "For a fixed job with unchanged positive daily productivity per worker, calculate required worker-days and subtract the worker-days actually completed in each phase.",
         "method": "Compute required total worker-days and completed worker-days separately.",
         "shortcut": "A workforce increase changes future capacity, not past completed work.",
         "trap": "Do not multiply all days by the final workforce.",
@@ -537,7 +537,7 @@
         "clue": "Work and rest schedules",
         "explanation": "For fixed periodic work/rest blocks, cycle output equals work-rate×active time. Count completed cycles and finish on the next active block.",
         "method": "Track elapsed calendar days including rests before completion.",
-        "shortcut": "Do not add rest after the job is already finished.",
+        "shortcut": "For positive job W and active-block capacity C, use ceil(W/C)−1 full work/rest cycles before the final working block. Do not count a rest after completion.",
         "trap": "Assume no work occurs on rest days.",
         "seconds": 45,
         "example": "A works at 5 units/day for 3 days, rests for 1 days, and repeats. Starting with work, how many calendar days to finish 40 units?",

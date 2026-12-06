@@ -1,0 +1,338 @@
+{
+  "QA07-20-1": {
+    "steps": [
+      "Extract total and ratio",
+      "Find one ratio unit",
+      "Recover category counts"
+    ],
+    "prevention": "Do not assign the total to only two categories.",
+    "trace": [
+      "One ratio unit = 400/10=40; B=3×40=120."
+    ],
+    "table": [
+      [
+        "Group",
+        "Initial",
+        "Change",
+        "Final"
+      ],
+      [
+        "A",
+        "80",
+        "8",
+        "88"
+      ],
+      [
+        "B",
+        "120",
+        "0",
+        "120"
+      ],
+      [
+        "C",
+        "200",
+        "-8",
+        "192"
+      ],
+      [
+        "Total",
+        "400",
+        "0",
+        "400"
+      ]
+    ]
+  },
+  "QA07-20-2": {
+    "steps": [
+      "Recover original quantities",
+      "Apply signed changes",
+      "Check conserved total"
+    ],
+    "prevention": "Use the correct starting quantity when a fraction is transferred.",
+    "trace": [
+      "Initial A=80; add transfer 8 to get 88."
+    ],
+    "table": [
+      [
+        "Group",
+        "Initial",
+        "Change",
+        "Final"
+      ],
+      [
+        "A",
+        "80",
+        "8",
+        "88"
+      ],
+      [
+        "B",
+        "120",
+        "0",
+        "120"
+      ],
+      [
+        "C",
+        "200",
+        "-8",
+        "192"
+      ],
+      [
+        "Total",
+        "400",
+        "0",
+        "400"
+      ]
+    ]
+  },
+  "QA07-21-1": {
+    "steps": [
+      "Identify row and column categories",
+      "Recover conditional counts",
+      "Complete complements"
+    ],
+    "prevention": "A conditional percentage uses its subgroup, not the entire population.",
+    "trace": [
+      "400×20/100=80."
+    ],
+    "table": [
+      [
+        "Division",
+        "Users",
+        "Nonusers",
+        "Total"
+      ],
+      [
+        "A",
+        "80",
+        "320",
+        "400"
+      ],
+      [
+        "B",
+        "360",
+        "240",
+        "600"
+      ],
+      [
+        "Total",
+        "440",
+        "560",
+        "1000"
+      ]
+    ]
+  },
+  "QA07-21-2": {
+    "steps": [
+      "Locate joint count",
+      "Identify conditioning group",
+      "Divide by matching total"
+    ],
+    "prevention": "P(A given B) and P(B given A) need not agree.",
+    "trace": [
+      "Joint count=80; all users=80+360=440. Share=18.18%."
+    ],
+    "table": [
+      [
+        "Division",
+        "Users",
+        "Nonusers",
+        "Total"
+      ],
+      [
+        "A",
+        "80",
+        "320",
+        "400"
+      ],
+      [
+        "B",
+        "360",
+        "240",
+        "600"
+      ],
+      [
+        "Total",
+        "440",
+        "560",
+        "1000"
+      ]
+    ]
+  },
+  "QA07-22-1": {
+    "steps": [
+      "Extract group sizes and means",
+      "Calculate weighted totals",
+      "Divide by combined size"
+    ],
+    "prevention": "Do not average means equally unless group sizes are equal.",
+    "trace": [
+      "B total=80×55=4400."
+    ],
+    "table": [
+      [
+        "Batch",
+        "Count",
+        "Mean",
+        "Total score"
+      ],
+      [
+        "A",
+        "40",
+        "40",
+        "1600"
+      ],
+      [
+        "B",
+        "80",
+        "55",
+        "4400"
+      ],
+      [
+        "C",
+        "40",
+        "65",
+        "2600"
+      ],
+      [
+        "Combined",
+        "160",
+        "53.75",
+        "8600"
+      ]
+    ]
+  },
+  "QA07-22-2": {
+    "steps": [
+      "Compute old and new totals",
+      "Subtract known totals",
+      "Recover missing group mean"
+    ],
+    "prevention": "Use the new population size for the new total.",
+    "trace": [
+      "All-batch total=160×53.75=8600. Subtract A+B total 6000, giving 2600."
+    ],
+    "table": [
+      [
+        "Batch",
+        "Count",
+        "Mean",
+        "Total score"
+      ],
+      [
+        "A",
+        "40",
+        "40",
+        "1600"
+      ],
+      [
+        "B",
+        "80",
+        "55",
+        "4400"
+      ],
+      [
+        "C",
+        "40",
+        "65",
+        "2600"
+      ],
+      [
+        "Combined",
+        "160",
+        "53.75",
+        "8600"
+      ]
+    ]
+  },
+  "QA07-23-1": {
+    "steps": [
+      "Write quantity and cost constraints",
+      "Use all-cheaper baseline",
+      "Recover both counts"
+    ],
+    "prevention": "Ensure nonnegative integer counts and correct currency units.",
+    "trace": [
+      "All-A baseline=80×20=1600. Excess=200; each B costs ₹10 extra. B count=20."
+    ],
+    "table": [
+      [
+        "Product",
+        "Quantity",
+        "Cost/unit ₹",
+        "Price/unit ₹",
+        "Total cost ₹",
+        "Revenue ₹"
+      ],
+      [
+        "A",
+        "60",
+        "20",
+        "30",
+        "1200",
+        "1800"
+      ],
+      [
+        "B",
+        "20",
+        "30",
+        "45",
+        "600",
+        "900"
+      ],
+      [
+        "Total",
+        "80",
+        "—",
+        "—",
+        "1800",
+        "2700"
+      ]
+    ]
+  },
+  "QA07-23-2": {
+    "steps": [
+      "Compute initial costs and revenue",
+      "Apply specified scenario",
+      "Calculate profit or margin"
+    ],
+    "prevention": "Do not assume quantity changes when the caselet explicitly fixes it.",
+    "trace": [
+      "Original revenue = ₹2700; original profit = ₹900. Margin = 900/2700 × 100 ≈ 33.33%."
+    ],
+    "table": [
+      [
+        "Product",
+        "Quantity",
+        "Cost/unit ₹",
+        "Price/unit ₹",
+        "Total cost ₹",
+        "Revenue ₹"
+      ],
+      [
+        "A",
+        "60",
+        "20",
+        "30",
+        "1200",
+        "1800"
+      ],
+      [
+        "B",
+        "20",
+        "30",
+        "45",
+        "600",
+        "900"
+      ],
+      [
+        "Total",
+        "80",
+        "—",
+        "—",
+        "1800",
+        "2700"
+      ]
+    ]
+  }
+}

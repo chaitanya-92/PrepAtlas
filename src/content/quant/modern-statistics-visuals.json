@@ -1,0 +1,212 @@
+{
+  "QA06-23-1": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "Do not average means without considering their group sizes.",
+    "trace": [
+      "Sum=55; divide by 5: 11."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Arithmetic mean and missing observations",
+        "11"
+      ]
+    ]
+  },
+  "QA06-23-2": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "The middle of an unsorted list need not be the median.",
+    "trace": [
+      "Sorted: 3, 7, 9, 12, 17. Central value=9."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Median and ordered observations",
+        "9"
+      ]
+    ]
+  },
+  "QA06-24-1": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "The largest observed value need not be the mode.",
+    "trace": [
+      "Maximum frequency 5 occurs at 5."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Mode and frequency distributions",
+        "5"
+      ]
+    ]
+  },
+  "QA06-24-2": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "Equal weighting requires equal group sizes.",
+    "trace": [
+      "Combined sum=285. Divide by 15: 19."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Weighted and combined means",
+        "19"
+      ]
+    ]
+  },
+  "QA06-25-1": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "Do not confuse variance with SD or population with sample variance.",
+    "trace": [
+      "Mean=12. Deviations are ±3; range=6, variance=9, SD=3."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Range, population variance and standard deviation",
+        "6"
+      ]
+    ]
+  },
+  "QA06-25-2": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "Variance does not scale by a alone.",
+    "trace": [
+      "aμ+b=46."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Linear transformations",
+        "46"
+      ]
+    ]
+  },
+  "QA06-25-3": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "A weighted mean of variances omits between-group variation.",
+    "trace": [
+      "Combined mean=15. Combined second moment=261; subtract squared combined mean to get 36."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Pooled population variance",
+        "36"
+      ]
+    ]
+  },
+  "QA06-26-1": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "Do not mix conditional and unconditional denominators.",
+    "trace": [
+      "Allowed subsets=60; total sample space=120; probability=1/2."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Mixed counting and conditional probability",
+        "1/2"
+      ]
+    ]
+  },
+  "QA06-26-2": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "Do not use total memberships as unique population.",
+    "trace": [
+      "Unique count=18; unique total=396+243−63=576. Answer=18."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Mixed sets and statistics",
+        "18"
+      ]
+    ]
+  },
+  "QA06-27-1": {
+    "steps": [
+      "Identify statistic or event",
+      "Write totals, frequencies or admissible outcomes",
+      "Compute and check"
+    ],
+    "prevention": "An expected count need not be an integer.",
+    "trace": [
+      "Linearity: 2×5/12=5/6."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Expectation and mixed sampling",
+        "5/6"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,2662 @@
+[
+  {
+    "id": "QA03-30-1-P1",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Evaluate log base 2 of (1/4).",
+    "options": [
+      -2,
+      2,
+      -1,
+      -3,
+      0
+    ],
+    "answer": -2,
+    "solution": "2^(-2)=1/4. The inverse power gives -2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P2",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Evaluate log base 3 of (1/3).",
+    "options": [
+      1,
+      -1,
+      0,
+      -2,
+      3
+    ],
+    "answer": -1,
+    "solution": "3^(-1)=1/3. The inverse power gives -1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P3",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Evaluate log base 4 of (1).",
+    "options": [
+      1,
+      -1,
+      0,
+      4,
+      2
+    ],
+    "answer": 0,
+    "solution": "4^(0)=1. The inverse power gives 0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P4",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Evaluate log base 5 of (5).",
+    "options": [
+      -1,
+      2,
+      0,
+      1,
+      5
+    ],
+    "answer": 1,
+    "solution": "5^(1)=5. The inverse power gives 1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P5",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Evaluate log base 2 of (4).",
+    "options": [
+      -2,
+      3,
+      1,
+      4,
+      2
+    ],
+    "answer": 2,
+    "solution": "2^(2)=4. The inverse power gives 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P6",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Evaluate log base 3 of (27).",
+    "options": [
+      3,
+      -3,
+      4,
+      2,
+      5
+    ],
+    "answer": 3,
+    "solution": "3^(3)=27. The inverse power gives 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P7",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Evaluate log base 4 of (256).",
+    "options": [
+      -4,
+      4,
+      5,
+      3,
+      6
+    ],
+    "answer": 4,
+    "solution": "4^(4)=256. The inverse power gives 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P8",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Evaluate log base 5 of (3125).",
+    "options": [
+      -5,
+      6,
+      5,
+      4,
+      7
+    ],
+    "answer": 5,
+    "solution": "5^(5)=3125. The inverse power gives 5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P9",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Evaluate log base 2 of (64).",
+    "options": [
+      -6,
+      7,
+      5,
+      6,
+      2
+    ],
+    "answer": 6,
+    "solution": "2^(6)=64. The inverse power gives 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-1-P10",
+    "concept": "QA03-30-1",
+    "type": "Logarithms as inverse powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Evaluate log base 3 of (2187).",
+    "options": [
+      -7,
+      8,
+      6,
+      3,
+      7
+    ],
+    "answer": 7,
+    "solution": "3^(7)=2187. The inverse power gives 7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P1",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate log base 3 of 729 + log base 3 of 9.",
+    "options": [
+      8,
+      4,
+      12,
+      6,
+      2
+    ],
+    "answer": 8,
+    "solution": "The logarithms equal 6 and 2. 6+2=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P2",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate log base 4 of 16384 − log base 4 of 64.",
+    "options": [
+      10,
+      4,
+      21,
+      7,
+      3
+    ],
+    "answer": 4,
+    "solution": "The logarithms equal 7 and 3. 7−3=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P3",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate log base 2 of 256 + log base 2 of 2.",
+    "options": [
+      7,
+      8,
+      9,
+      1,
+      10
+    ],
+    "answer": 9,
+    "solution": "The logarithms equal 8 and 1. 8+1=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P4",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate log base 3 of 19683 − log base 3 of 9.",
+    "options": [
+      11,
+      18,
+      9,
+      7,
+      2
+    ],
+    "answer": 7,
+    "solution": "The logarithms equal 9 and 2. 9−2=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P5",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 4 of 1048576 + log base 4 of 64.",
+    "options": [
+      7,
+      30,
+      10,
+      3,
+      13
+    ],
+    "answer": 13,
+    "solution": "The logarithms equal 10 and 3. 10+3=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P6",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 2 of 2048 − log base 2 of 2.",
+    "options": [
+      10,
+      12,
+      11,
+      1,
+      13
+    ],
+    "answer": 10,
+    "solution": "The logarithms equal 11 and 1. 11−1=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P7",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 3 of 531441 + log base 3 of 9.",
+    "options": [
+      10,
+      14,
+      24,
+      12,
+      2
+    ],
+    "answer": 14,
+    "solution": "The logarithms equal 12 and 2. 12+2=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P8",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 4 of 67108864 − log base 4 of 64.",
+    "options": [
+      16,
+      39,
+      10,
+      13,
+      3
+    ],
+    "answer": 10,
+    "solution": "The logarithms equal 13 and 3. 13−3=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P9",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 2 of 16384 + log base 2 of 2.",
+    "options": [
+      13,
+      14,
+      1,
+      15,
+      16
+    ],
+    "answer": 15,
+    "solution": "The logarithms equal 14 and 1. 14+1=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-2-P10",
+    "concept": "QA03-30-2",
+    "type": "Product and quotient laws",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 3 of 14348907 − log base 3 of 9.",
+    "options": [
+      17,
+      30,
+      15,
+      2,
+      13
+    ],
+    "answer": 13,
+    "solution": "The logarithms equal 15 and 2. 15−2=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P1",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate log base 9 of 243 as a reduced fraction or integer.",
+    "options": [
+      "5/2",
+      "2/5",
+      "10",
+      "5",
+      "3"
+    ],
+    "answer": "5/2",
+    "solution": "The base is 3^2 and argument 3^5; 2x=5, hence x=5/2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P2",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate log base 64 of 4096 as a reduced fraction or integer.",
+    "options": [
+      "1/2",
+      "2",
+      "18",
+      "6",
+      "7/3"
+    ],
+    "answer": "2",
+    "solution": "The base is 4^3 and argument 4^6; 3x=6, hence x=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P3",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate log base 16 of 128 as a reduced fraction or integer.",
+    "options": [
+      "4/7",
+      "28",
+      "7/4",
+      "7",
+      "2"
+    ],
+    "answer": "7/4",
+    "solution": "The base is 2^4 and argument 2^7; 4x=7, hence x=7/4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P4",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate log base 243 of 6561 as a reduced fraction or integer.",
+    "options": [
+      "5/8",
+      "40",
+      "8",
+      "8/5",
+      "9/5"
+    ],
+    "answer": "8/5",
+    "solution": "The base is 3^5 and argument 3^8; 5x=8, hence x=8/5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P5",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 16 of 262144 as a reduced fraction or integer.",
+    "options": [
+      "2/9",
+      "18",
+      "9",
+      "5",
+      "9/2"
+    ],
+    "answer": "9/2",
+    "solution": "The base is 4^2 and argument 4^9; 2x=9, hence x=9/2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P6",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 8 of 1024 as a reduced fraction or integer.",
+    "options": [
+      "10/3",
+      "3/10",
+      "30",
+      "10",
+      "11/3"
+    ],
+    "answer": "10/3",
+    "solution": "The base is 2^3 and argument 2^10; 3x=10, hence x=10/3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P7",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 81 of 177147 as a reduced fraction or integer.",
+    "options": [
+      "4/11",
+      "11/4",
+      "44",
+      "11",
+      "3"
+    ],
+    "answer": "11/4",
+    "solution": "The base is 3^4 and argument 3^11; 4x=11, hence x=11/4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P8",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 1024 of 16777216 as a reduced fraction or integer.",
+    "options": [
+      "5/12",
+      "60",
+      "12/5",
+      "12",
+      "13/5"
+    ],
+    "answer": "12/5",
+    "solution": "The base is 4^5 and argument 4^12; 5x=12, hence x=12/5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P9",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 4 of 8192 as a reduced fraction or integer.",
+    "options": [
+      "2/13",
+      "26",
+      "13",
+      "13/2",
+      "7"
+    ],
+    "answer": "13/2",
+    "solution": "The base is 2^2 and argument 2^13; 2x=13, hence x=13/2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-3-P10",
+    "concept": "QA03-30-3",
+    "type": "Power law and fractional logarithms",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate log base 27 of 4782969 as a reduced fraction or integer.",
+    "options": [
+      "3/14",
+      "42",
+      "14",
+      "5",
+      "14/3"
+    ],
+    "answer": "14/3",
+    "solution": "The base is 3^3 and argument 3^14; 3x=14, hence x=14/3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P1",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Evaluate (log base 9 of 2187) × (log base 2187 of 243) as a reduced fraction or integer.",
+    "options": [
+      "5/2",
+      "2/5",
+      "5/7",
+      "7/2",
+      "6"
+    ],
+    "answer": "5/2",
+    "solution": "Change base to 3: (7/2)×(5/7)=5/2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P2",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Evaluate (log base 64 of 64) × (log base 64 of 4096) as a reduced fraction or integer.",
+    "options": [
+      "1/2",
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": "2",
+    "solution": "Change base to 4: (3/3)×(6/3)=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P3",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Evaluate (log base 16 of 16) × (log base 16 of 128) as a reduced fraction or integer.",
+    "options": [
+      "4/7",
+      "1",
+      "7/4",
+      "11/4",
+      "2"
+    ],
+    "answer": "7/4",
+    "solution": "Change base to 2: (4/4)×(7/4)=7/4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P4",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Evaluate (log base 243 of 243) × (log base 243 of 6561) as a reduced fraction or integer.",
+    "options": [
+      "5/8",
+      "1",
+      "13/5",
+      "8/5",
+      "9/5"
+    ],
+    "answer": "8/5",
+    "solution": "Change base to 3: (5/5)×(8/5)=8/5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P5",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (log base 16 of 4096) × (log base 4096 of 262144) as a reduced fraction or integer.",
+    "options": [
+      "2/9",
+      "3/2",
+      "3",
+      "15/2",
+      "9/2"
+    ],
+    "answer": "9/2",
+    "solution": "Change base to 4: (6/2)×(9/6)=9/2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P6",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (log base 8 of 128) × (log base 128 of 1024) as a reduced fraction or integer.",
+    "options": [
+      "10/3",
+      "3/10",
+      "10/7",
+      "7/3",
+      "17/3"
+    ],
+    "answer": "10/3",
+    "solution": "Change base to 2: (7/3)×(10/7)=10/3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P7",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (log base 81 of 27) × (log base 27 of 177147) as a reduced fraction or integer.",
+    "options": [
+      "4/11",
+      "11/4",
+      "11/3",
+      "3/4",
+      "7/2"
+    ],
+    "answer": "11/4",
+    "solution": "Change base to 3: (3/4)×(11/3)=11/4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P8",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (log base 1024 of 256) × (log base 256 of 16777216) as a reduced fraction or integer.",
+    "options": [
+      "5/12",
+      "3",
+      "12/5",
+      "4/5",
+      "16/5"
+    ],
+    "answer": "12/5",
+    "solution": "Change base to 4: (4/5)×(12/4)=12/5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P9",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (log base 4 of 32) × (log base 32 of 8192) as a reduced fraction or integer.",
+    "options": [
+      "2/13",
+      "13/5",
+      "5/2",
+      "13/2",
+      "9"
+    ],
+    "answer": "13/2",
+    "solution": "Change base to 2: (5/2)×(13/5)=13/2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-30-4-P10",
+    "concept": "QA03-30-4",
+    "type": "Change of base and telescoping logs",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (log base 27 of 729) × (log base 729 of 4782969) as a reduced fraction or integer.",
+    "options": [
+      "3/14",
+      "7/3",
+      "2",
+      "20/3",
+      "14/3"
+    ],
+    "answer": "14/3",
+    "solution": "Change base to 3: (6/3)×(14/6)=14/3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P1",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the valid real base b if log base b of 216=3. Give a reduced fraction or integer.",
+    "options": [
+      "6",
+      "1/6",
+      "-6",
+      "216",
+      "1/216"
+    ],
+    "answer": "6",
+    "solution": "b^(3)=216=6^3; the positive base is 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P2",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the valid real base b if log base b of 2401=-4. Give a reduced fraction or integer.",
+    "options": [
+      "7",
+      "1/7",
+      "-7",
+      "2401",
+      "1/2401"
+    ],
+    "answer": "1/7",
+    "solution": "b^(-4)=2401=7^4; the positive base is 1/7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P3",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the valid real base b if log base b of 64=2. Give a reduced fraction or integer.",
+    "options": [
+      "1/8",
+      "-8",
+      "8",
+      "64",
+      "1/64"
+    ],
+    "answer": "8",
+    "solution": "b^(2)=64=8^2; the positive base is 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P4",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the valid real base b if log base b of 729=-3. Give a reduced fraction or integer.",
+    "options": [
+      "9",
+      "-9",
+      "729",
+      "1/9",
+      "1/729"
+    ],
+    "answer": "1/9",
+    "solution": "b^(-3)=729=9^3; the positive base is 1/9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P5",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the valid real base b if log base b of 10000=4. Give a reduced fraction or integer.",
+    "options": [
+      "1/10",
+      "-10",
+      "10000",
+      "1/10000",
+      "10"
+    ],
+    "answer": "10",
+    "solution": "b^(4)=10000=10^4; the positive base is 10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P6",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the valid real base b if log base b of 121=-2. Give a reduced fraction or integer.",
+    "options": [
+      "1/11",
+      "11",
+      "-11",
+      "121",
+      "1/121"
+    ],
+    "answer": "1/11",
+    "solution": "b^(-2)=121=11^2; the positive base is 1/11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P7",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the valid real base b if log base b of 1728=3. Give a reduced fraction or integer.",
+    "options": [
+      "1/12",
+      "12",
+      "-12",
+      "1728",
+      "1/1728"
+    ],
+    "answer": "12",
+    "solution": "b^(3)=1728=12^3; the positive base is 12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P8",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the valid real base b if log base b of 28561=-4. Give a reduced fraction or integer.",
+    "options": [
+      "13",
+      "-13",
+      "1/13",
+      "28561",
+      "1/28561"
+    ],
+    "answer": "1/13",
+    "solution": "b^(-4)=28561=13^4; the positive base is 1/13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P9",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the valid real base b if log base b of 196=2. Give a reduced fraction or integer.",
+    "options": [
+      "1/14",
+      "-14",
+      "196",
+      "14",
+      "1/196"
+    ],
+    "answer": "14",
+    "solution": "b^(2)=196=14^2; the positive base is 14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-1-P10",
+    "concept": "QA03-31-1",
+    "type": "Unknown logarithmic bases",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the valid real base b if log base b of 3375=-3. Give a reduced fraction or integer.",
+    "options": [
+      "15",
+      "-15",
+      "3375",
+      "1/3375",
+      "1/15"
+    ],
+    "answer": "1/15",
+    "solution": "b^(-3)=3375=15^3; the positive base is 1/15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P1",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers x make both log base 2 of (15−x) and log base (x−6) of 8 defined?",
+    "options": [
+      7,
+      8,
+      9,
+      10,
+      6
+    ],
+    "answer": 7,
+    "solution": "Require 6<x<15, excluding 7 because base 1 is invalid. Count=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P2",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers x make both log base 2 of (12−x) and log base (x−7) of 8 defined?",
+    "options": [
+      4,
+      3,
+      5,
+      6,
+      2
+    ],
+    "answer": 3,
+    "solution": "Require 7<x<12, excluding 8 because base 1 is invalid. Count=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P3",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers x make both log base 2 of (14−x) and log base (x−8) of 8 defined?",
+    "options": [
+      5,
+      6,
+      4,
+      7,
+      3
+    ],
+    "answer": 4,
+    "solution": "Require 8<x<14, excluding 9 because base 1 is invalid. Count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P4",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers x make both log base 2 of (16−x) and log base (x−9) of 8 defined?",
+    "options": [
+      6,
+      7,
+      8,
+      5,
+      4
+    ],
+    "answer": 5,
+    "solution": "Require 9<x<16, excluding 10 because base 1 is invalid. Count=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P5",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x make both log base 2 of (18−x) and log base (x−10) of 8 defined?",
+    "options": [
+      7,
+      8,
+      9,
+      5,
+      6
+    ],
+    "answer": 6,
+    "solution": "Require 10<x<18, excluding 11 because base 1 is invalid. Count=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P6",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x make both log base 2 of (20−x) and log base (x−11) of 8 defined?",
+    "options": [
+      7,
+      8,
+      9,
+      10,
+      6
+    ],
+    "answer": 7,
+    "solution": "Require 11<x<20, excluding 12 because base 1 is invalid. Count=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P7",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x make both log base 2 of (17−x) and log base (x−12) of 8 defined?",
+    "options": [
+      4,
+      3,
+      5,
+      6,
+      2
+    ],
+    "answer": 3,
+    "solution": "Require 12<x<17, excluding 13 because base 1 is invalid. Count=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P8",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x make both log base 2 of (19−x) and log base (x−13) of 8 defined?",
+    "options": [
+      5,
+      6,
+      4,
+      7,
+      3
+    ],
+    "answer": 4,
+    "solution": "Require 13<x<19, excluding 14 because base 1 is invalid. Count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P9",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x make both log base 2 of (21−x) and log base (x−14) of 8 defined?",
+    "options": [
+      6,
+      7,
+      8,
+      5,
+      4
+    ],
+    "answer": 5,
+    "solution": "Require 14<x<21, excluding 15 because base 1 is invalid. Count=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-31-2-P10",
+    "concept": "QA03-31-2",
+    "type": "Logarithmic domains",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x make both log base 2 of (23−x) and log base (x−15) of 8 defined?",
+    "options": [
+      7,
+      8,
+      9,
+      5,
+      6
+    ],
+    "answer": 6,
+    "solution": "Require 15<x<23, excluding 16 because base 1 is invalid. Count=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P1",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Solve log base 2 of (x−6) + log base 2 of (x−8) = log base 2 of 35.",
+    "options": [
+      13,
+      1,
+      8,
+      6,
+      14
+    ],
+    "answer": 13,
+    "solution": "Domain x>8. Product equation has candidates 13 and 1. Only 13 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P2",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Solve log base 2 of (x−7) + log base 2 of (x−10) = log base 2 of 4.",
+    "options": [
+      6,
+      11,
+      10,
+      7,
+      12
+    ],
+    "answer": 11,
+    "solution": "Domain x>10. Product equation has candidates 11 and 6. Only 11 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P3",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Solve log base 2 of (x−8) + log base 2 of (x−12) = log base 2 of 12.",
+    "options": [
+      6,
+      12,
+      14,
+      8,
+      15
+    ],
+    "answer": 14,
+    "solution": "Domain x>12. Product equation has candidates 14 and 6. Only 14 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P4",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Solve log base 2 of (x−9) + log base 2 of (x−14) = log base 2 of 24.",
+    "options": [
+      6,
+      14,
+      9,
+      17,
+      18
+    ],
+    "answer": 17,
+    "solution": "Domain x>14. Product equation has candidates 17 and 6. Only 17 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P5",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve log base 2 of (x−10) + log base 2 of (x−12) = log base 2 of 24.",
+    "options": [
+      6,
+      12,
+      10,
+      17,
+      16
+    ],
+    "answer": 16,
+    "solution": "Domain x>12. Product equation has candidates 16 and 6. Only 16 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P6",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve log base 2 of (x−11) + log base 2 of (x−14) = log base 2 of 40.",
+    "options": [
+      19,
+      6,
+      14,
+      11,
+      20
+    ],
+    "answer": 19,
+    "solution": "Domain x>14. Product equation has candidates 19 and 6. Only 19 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P7",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve log base 2 of (x−12) + log base 2 of (x−16) = log base 2 of 5.",
+    "options": [
+      11,
+      17,
+      16,
+      12,
+      18
+    ],
+    "answer": 17,
+    "solution": "Domain x>16. Product equation has candidates 17 and 11. Only 17 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P8",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve log base 2 of (x−13) + log base 2 of (x−18) = log base 2 of 14.",
+    "options": [
+      11,
+      18,
+      20,
+      13,
+      21
+    ],
+    "answer": 20,
+    "solution": "Domain x>18. Product equation has candidates 20 and 11. Only 20 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P9",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve log base 2 of (x−14) + log base 2 of (x−16) = log base 2 of 15.",
+    "options": [
+      11,
+      16,
+      14,
+      19,
+      20
+    ],
+    "answer": 19,
+    "solution": "Domain x>16. Product equation has candidates 19 and 11. Only 19 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-1-P10",
+    "concept": "QA03-32-1",
+    "type": "Logarithmic product equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve log base 2 of (x−15) + log base 2 of (x−18) = log base 2 of 28.",
+    "options": [
+      11,
+      18,
+      15,
+      23,
+      22
+    ],
+    "answer": 22,
+    "solution": "Domain x>18. Product equation has candidates 22 and 11. Only 22 lies in the domain.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P1",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Solve log base 3 of (x−6) − log base 3 of (x−12) = log base 3 of 2.",
+    "options": [
+      18,
+      6,
+      12,
+      19,
+      20
+    ],
+    "answer": 18,
+    "solution": "Domain x>12. Equate quotient to 2; (2−1)x=18. Valid x=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P2",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Solve log base 3 of (x−7) − log base 3 of (x−11) = log base 3 of 3.",
+    "options": [
+      7,
+      13,
+      11,
+      9,
+      14
+    ],
+    "answer": 13,
+    "solution": "Domain x>11. Equate quotient to 3; (3−1)x=26. Valid x=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P3",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Solve log base 3 of (x−8) − log base 3 of (x−17) = log base 3 of 4.",
+    "options": [
+      8,
+      17,
+      20,
+      11,
+      21
+    ],
+    "answer": 20,
+    "solution": "Domain x>17. Equate quotient to 4; (4−1)x=60. Valid x=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P4",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Solve log base 3 of (x−9) − log base 3 of (x−25) = log base 3 of 5.",
+    "options": [
+      9,
+      25,
+      13,
+      29,
+      30
+    ],
+    "answer": 29,
+    "solution": "Domain x>25. Equate quotient to 5; (5−1)x=116. Valid x=29.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P5",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Solve log base 3 of (x−10) − log base 3 of (x−15) = log base 3 of 2.",
+    "options": [
+      10,
+      15,
+      21,
+      22,
+      20
+    ],
+    "answer": 20,
+    "solution": "Domain x>15. Equate quotient to 2; (2−1)x=20. Valid x=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P6",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Solve log base 3 of (x−11) − log base 3 of (x−23) = log base 3 of 3.",
+    "options": [
+      29,
+      11,
+      23,
+      17,
+      30
+    ],
+    "answer": 29,
+    "solution": "Domain x>23. Equate quotient to 3; (3−1)x=58. Valid x=29.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P7",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Solve log base 3 of (x−12) − log base 3 of (x−18) = log base 3 of 4.",
+    "options": [
+      12,
+      20,
+      18,
+      14,
+      21
+    ],
+    "answer": 20,
+    "solution": "Domain x>18. Equate quotient to 4; (4−1)x=60. Valid x=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P8",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Solve log base 3 of (x−13) − log base 3 of (x−25) = log base 3 of 5.",
+    "options": [
+      13,
+      25,
+      28,
+      16,
+      29
+    ],
+    "answer": 28,
+    "solution": "Domain x>25. Equate quotient to 5; (5−1)x=112. Valid x=28.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P9",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Solve log base 3 of (x−14) − log base 3 of (x−18) = log base 3 of 2.",
+    "options": [
+      14,
+      18,
+      23,
+      22,
+      24
+    ],
+    "answer": 22,
+    "solution": "Domain x>18. Equate quotient to 2; (2−1)x=22. Valid x=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-2-P10",
+    "concept": "QA03-32-2",
+    "type": "Logarithmic quotient equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Solve log base 3 of (x−15) − log base 3 of (x−25) = log base 3 of 3.",
+    "options": [
+      15,
+      25,
+      20,
+      31,
+      30
+    ],
+    "answer": 30,
+    "solution": "Domain x>25. Equate quotient to 3; (3−1)x=60. Valid x=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P1",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Solve 3^(3x + 4) = 9^(x+5).",
+    "options": [
+      6,
+      7,
+      5,
+      10,
+      11
+    ],
+    "answer": 6,
+    "solution": "RHS=3^(2x+10). Equating exponents gives x=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P2",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Solve 4^(4x − 4) = 64^(x+1).",
+    "options": [
+      8,
+      7,
+      6,
+      3,
+      9
+    ],
+    "answer": 7,
+    "solution": "RHS=4^(3x+3). Equating exponents gives x=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P3",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Solve 2^(5x + 0) = 16^(x+2).",
+    "options": [
+      9,
+      7,
+      8,
+      10,
+      11
+    ],
+    "answer": 8,
+    "solution": "RHS=2^(4x+8). Equating exponents gives x=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P4",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Solve 3^(6x + 6) = 243^(x+3).",
+    "options": [
+      10,
+      8,
+      15,
+      9,
+      12
+    ],
+    "answer": 9,
+    "solution": "RHS=3^(5x+15). Equating exponents gives x=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P5",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve 4^(3x − 2) = 16^(x+4).",
+    "options": [
+      11,
+      9,
+      8,
+      14,
+      10
+    ],
+    "answer": 10,
+    "solution": "RHS=4^(2x+8). Equating exponents gives x=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P6",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve 2^(4x + 4) = 8^(x+5).",
+    "options": [
+      11,
+      12,
+      10,
+      15,
+      16
+    ],
+    "answer": 11,
+    "solution": "RHS=2^(3x+15). Equating exponents gives x=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P7",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve 3^(5x − 8) = 81^(x+1).",
+    "options": [
+      13,
+      12,
+      11,
+      4,
+      14
+    ],
+    "answer": 12,
+    "solution": "RHS=3^(4x+4). Equating exponents gives x=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P8",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve 4^(6x − 3) = 1024^(x+2).",
+    "options": [
+      14,
+      12,
+      13,
+      10,
+      15
+    ],
+    "answer": 13,
+    "solution": "RHS=4^(5x+10). Equating exponents gives x=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P9",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve 2^(3x − 8) = 4^(x+3).",
+    "options": [
+      15,
+      13,
+      6,
+      14,
+      17
+    ],
+    "answer": 14,
+    "solution": "RHS=2^(2x+6). Equating exponents gives x=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-3-P10",
+    "concept": "QA03-32-3",
+    "type": "Common-base exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve 3^(4x − 3) = 27^(x+4).",
+    "options": [
+      16,
+      14,
+      12,
+      19,
+      15
+    ],
+    "answer": 15,
+    "solution": "RHS=3^(3x+12). Equating exponents gives x=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P1",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the sum of distinct real x solutions of 3^(2x) − 90×3^x + 729=0.",
+    "options": [
+      6,
+      4,
+      2,
+      9,
+      7
+    ],
+    "answer": 6,
+    "solution": "Set T=3^x>0. T roots 9, 81. Exponents 2,4; sum=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P2",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the sum of distinct real x solutions of 4^(2x) + 48×4^x − 1024=0.",
+    "options": [
+      5,
+      2,
+      3,
+      7,
+      16
+    ],
+    "answer": 2,
+    "solution": "Set T=4^x>0. T roots 16, -64. Reject negative -64; x=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P3",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the sum of distinct real x solutions of 2^(2x) − 136×2^x + 1024=0.",
+    "options": [
+      7,
+      4,
+      10,
+      8,
+      11
+    ],
+    "answer": 10,
+    "solution": "Set T=2^x>0. T roots 8, 128. Exponents 3,7; sum=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P4",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the sum of distinct real x solutions of 3^(2x) + 216×3^x − 6561=0.",
+    "options": [
+      8,
+      5,
+      11,
+      3,
+      27
+    ],
+    "answer": 3,
+    "solution": "Set T=3^x>0. T roots 27, -243. Reject negative -243; x=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P5",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of 4^(2x) − 1088×4^x + 65536=0.",
+    "options": [
+      5,
+      2,
+      64,
+      9,
+      8
+    ],
+    "answer": 8,
+    "solution": "Set T=4^x>0. T roots 64, 1024. Exponents 3,5; sum=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P6",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of 2^(2x) − 8×2^x − 128=0.",
+    "options": [
+      4,
+      7,
+      3,
+      11,
+      16
+    ],
+    "answer": 4,
+    "solution": "Set T=2^x>0. T roots 16, -8. Reject negative -8; x=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P7",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of 3^(2x) − 6642×3^x + 531441=0.",
+    "options": [
+      8,
+      12,
+      4,
+      81,
+      13
+    ],
+    "answer": 12,
+    "solution": "Set T=3^x>0. T roots 81, 6561. Exponents 4,8; sum=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P8",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of 4^(2x) + 768×4^x − 262144=0.",
+    "options": [
+      9,
+      5,
+      4,
+      13,
+      256
+    ],
+    "answer": 4,
+    "solution": "Set T=4^x>0. T roots 256, -1024. Reject negative -1024; x=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P9",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of 2^(2x) − 160×2^x + 4096=0.",
+    "options": [
+      7,
+      2,
+      32,
+      12,
+      13
+    ],
+    "answer": 12,
+    "solution": "Set T=2^x>0. T roots 32, 128. Exponents 5,7; sum=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-32-4-P10",
+    "concept": "QA03-32-4",
+    "type": "Quadratic exponential substitution",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of 3^(2x) − 216×3^x − 6561=0.",
+    "options": [
+      8,
+      3,
+      13,
+      243,
+      5
+    ],
+    "answer": 5,
+    "solution": "Set T=3^x>0. T roots 243, -27. Reject negative -27; x=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P1",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many integers x satisfy log base 3 of (x−6) < 1?",
+    "options": [
+      2,
+      4,
+      3,
+      1,
+      5
+    ],
+    "answer": 2,
+    "solution": "Increasing base preserves the comparison. Require 0<x−6<3. Count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P2",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many integers x satisfy log base 4 of (x−7) ≤ 2?",
+    "options": [
+      17,
+      16,
+      15,
+      14,
+      18
+    ],
+    "answer": 16,
+    "solution": "Increasing base preserves the comparison. Require 0<x−7≤16. Count=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P3",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many integers x satisfy log base 2 of (x−8) < 3?",
+    "options": [
+      9,
+      8,
+      7,
+      6,
+      10
+    ],
+    "answer": 7,
+    "solution": "Increasing base preserves the comparison. Require 0<x−8<8. Count=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P4",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "How many integers x satisfy log base 3 of (x−9) ≤ 4?",
+    "options": [
+      82,
+      80,
+      79,
+      81,
+      83
+    ],
+    "answer": 81,
+    "solution": "Increasing base preserves the comparison. Require 0<x−9≤81. Count=81.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P5",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many integers x satisfy log base 4 of (x−10) < 1?",
+    "options": [
+      5,
+      4,
+      2,
+      6,
+      3
+    ],
+    "answer": 3,
+    "solution": "Increasing base preserves the comparison. Require 0<x−10<4. Count=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P6",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many integers x satisfy log base 2 of (x−11) ≤ 2?",
+    "options": [
+      4,
+      5,
+      3,
+      2,
+      6
+    ],
+    "answer": 4,
+    "solution": "Increasing base preserves the comparison. Require 0<x−11≤4. Count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P7",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many integers x satisfy log base 3 of (x−12) < 3?",
+    "options": [
+      28,
+      26,
+      27,
+      25,
+      29
+    ],
+    "answer": 26,
+    "solution": "Increasing base preserves the comparison. Require 0<x−12<27. Count=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P8",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many integers x satisfy log base 4 of (x−13) ≤ 4?",
+    "options": [
+      257,
+      255,
+      256,
+      254,
+      258
+    ],
+    "answer": 256,
+    "solution": "Increasing base preserves the comparison. Require 0<x−13≤256. Count=256.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P9",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many integers x satisfy log base 2 of (x−14) < 1?",
+    "options": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ],
+    "answer": 1,
+    "solution": "Increasing base preserves the comparison. Require 0<x−14<2. Count=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-1-P10",
+    "concept": "QA03-33-1",
+    "type": "Increasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "How many integers x satisfy log base 3 of (x−15) ≤ 2?",
+    "options": [
+      10,
+      8,
+      7,
+      11,
+      9
+    ],
+    "answer": 9,
+    "solution": "Increasing base preserves the comparison. Require 0<x−15≤9. Count=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P1",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers x satisfy log base (1/3) of (x−6) > −2?",
+    "options": [
+      8,
+      10,
+      9,
+      7,
+      11
+    ],
+    "answer": 8,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−6<9. Count=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P2",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers x satisfy log base (1/4) of (x−7) ≥ −3?",
+    "options": [
+      65,
+      64,
+      63,
+      62,
+      66
+    ],
+    "answer": 64,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−7≤64. Count=64.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P3",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers x satisfy log base (1/2) of (x−8) > −1?",
+    "options": [
+      3,
+      2,
+      1,
+      0,
+      4
+    ],
+    "answer": 1,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−8<2. Count=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P4",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers x satisfy log base (1/3) of (x−9) ≥ −2?",
+    "options": [
+      10,
+      8,
+      7,
+      9,
+      11
+    ],
+    "answer": 9,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−9≤9. Count=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P5",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x satisfy log base (1/4) of (x−10) > −3?",
+    "options": [
+      65,
+      64,
+      62,
+      66,
+      63
+    ],
+    "answer": 63,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−10<64. Count=63.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P6",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x satisfy log base (1/2) of (x−11) ≥ −1?",
+    "options": [
+      2,
+      3,
+      1,
+      0,
+      4
+    ],
+    "answer": 2,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−11≤2. Count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P7",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x satisfy log base (1/3) of (x−12) > −2?",
+    "options": [
+      10,
+      8,
+      9,
+      7,
+      11
+    ],
+    "answer": 8,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−12<9. Count=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P8",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x satisfy log base (1/4) of (x−13) ≥ −3?",
+    "options": [
+      65,
+      63,
+      64,
+      62,
+      66
+    ],
+    "answer": 64,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−13≤64. Count=64.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P9",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x satisfy log base (1/2) of (x−14) > −1?",
+    "options": [
+      3,
+      2,
+      0,
+      1,
+      4
+    ],
+    "answer": 1,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−14<2. Count=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-33-2-P10",
+    "concept": "QA03-33-2",
+    "type": "Decreasing logarithmic inequalities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers x satisfy log base (1/3) of (x−15) ≥ −2?",
+    "options": [
+      10,
+      8,
+      7,
+      11,
+      9
+    ],
+    "answer": 9,
+    "solution": "Decreasing base reverses the comparison. Require 0<x−15≤9. Count=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P1",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−7)²) of 16=2.",
+    "options": [
+      14,
+      7,
+      4,
+      9,
+      5
+    ],
+    "answer": 14,
+    "solution": "Recovered base 4>1. Solve (x−7)²=4: x=5, 9; sum=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P2",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−8)²) of 729=3.",
+    "options": [
+      8,
+      16,
+      6,
+      11,
+      5
+    ],
+    "answer": 16,
+    "solution": "Recovered base 9>1. Solve (x−8)²=9: x=5, 11; sum=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P3",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−9)²) of 16=1.",
+    "options": [
+      9,
+      8,
+      18,
+      13,
+      5
+    ],
+    "answer": 18,
+    "solution": "Recovered base 16>1. Solve (x−9)²=16: x=5, 13; sum=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P4",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−10)²) of 625=2.",
+    "options": [
+      10,
+      15,
+      5,
+      20,
+      21
+    ],
+    "answer": 20,
+    "solution": "Recovered base 25>1. Solve (x−10)²=25: x=5, 15; sum=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P5",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−11)²) of 64=3.",
+    "options": [
+      11,
+      4,
+      13,
+      9,
+      22
+    ],
+    "answer": 22,
+    "solution": "Recovered base 4>1. Solve (x−11)²=4: x=9, 13; sum=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P6",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−12)²) of 9=1.",
+    "options": [
+      24,
+      12,
+      6,
+      15,
+      9
+    ],
+    "answer": 24,
+    "solution": "Recovered base 9>1. Solve (x−12)²=9: x=9, 15; sum=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P7",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−13)²) of 256=2.",
+    "options": [
+      13,
+      26,
+      8,
+      17,
+      9
+    ],
+    "answer": 26,
+    "solution": "Recovered base 16>1. Solve (x−13)²=16: x=9, 17; sum=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P8",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−14)²) of 15625=3.",
+    "options": [
+      14,
+      10,
+      28,
+      19,
+      9
+    ],
+    "answer": 28,
+    "solution": "Recovered base 25>1. Solve (x−14)²=25: x=9, 19; sum=28.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P9",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−15)²) of 4=1.",
+    "options": [
+      15,
+      4,
+      17,
+      30,
+      13
+    ],
+    "answer": 30,
+    "solution": "Recovered base 4>1. Solve (x−15)²=4: x=13, 17; sum=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-1-P10",
+    "concept": "QA03-34-1",
+    "type": "Variable-base equations",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the sum of distinct real x solutions of log base ((x−16)²) of 81=2.",
+    "options": [
+      16,
+      6,
+      19,
+      13,
+      32
+    ],
+    "answer": 32,
+    "solution": "Recovered base 9>1. Solve (x−16)²=9: x=13, 19; sum=32.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P1",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "For x>0, let L=log base 3 of x. If L² − 4L − 12=0, find the product of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "81",
+      "4",
+      "-12",
+      "6561",
+      "729"
+    ],
+    "answer": "81",
+    "solution": "L roots 6, -2. Then x=729, 1/9. Product=81.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P2",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "For x>0, let L=log base 4 of x. If L² − 4L − 21=0, find the sum of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "4",
+      "1048577/64",
+      "-21",
+      "1048576",
+      "16384"
+    ],
+    "answer": "1048577/64",
+    "solution": "L roots 7, -3. Then x=16384, 1/64. Sum=1048577/64.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P3",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "For x>0, let L=log base 2 of x. If L² − 7L − 8=0, find the product of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "7",
+      "-8",
+      "128",
+      "512",
+      "256"
+    ],
+    "answer": "128",
+    "solution": "L roots 8, -1. Then x=256, 1/2. Product=128.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P4",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "For x>0, let L=log base 3 of x. If L² − 7L − 18=0, find the sum of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "7",
+      "-18",
+      "177147",
+      "177148/9",
+      "19683"
+    ],
+    "answer": "177148/9",
+    "solution": "L roots 9, -2. Then x=19683, 1/9. Sum=177148/9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P5",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "For x>0, let L=log base 4 of x. If L² − 7L − 30=0, find the product of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "7",
+      "-30",
+      "67108864",
+      "1048576",
+      "16384"
+    ],
+    "answer": "16384",
+    "solution": "L roots 10, -3. Then x=1048576, 1/64. Product=16384.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P6",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "For x>0, let L=log base 2 of x. If L² − 10L − 11=0, find the sum of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "4097/2",
+      "10",
+      "-11",
+      "4096",
+      "2048"
+    ],
+    "answer": "4097/2",
+    "solution": "L roots 11, -1. Then x=2048, 1/2. Sum=4097/2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P7",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "For x>0, let L=log base 3 of x. If L² − 10L − 24=0, find the product of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "10",
+      "59049",
+      "-24",
+      "4782969",
+      "531441"
+    ],
+    "answer": "59049",
+    "solution": "L roots 12, -2. Then x=531441, 1/9. Product=59049.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P8",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "For x>0, let L=log base 4 of x. If L² − 10L − 39=0, find the sum of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "10",
+      "-39",
+      "4294967297/64",
+      "4294967296",
+      "67108864"
+    ],
+    "answer": "4294967297/64",
+    "solution": "L roots 13, -3. Then x=67108864, 1/64. Sum=4294967297/64.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P9",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "For x>0, let L=log base 2 of x. If L² − 13L − 14=0, find the product of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "13",
+      "-14",
+      "32768",
+      "8192",
+      "16384"
+    ],
+    "answer": "8192",
+    "solution": "L roots 14, -1. Then x=16384, 1/2. Product=8192.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-34-2-P10",
+    "concept": "QA03-34-2",
+    "type": "Quadratic equations in logarithms",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "For x>0, let L=log base 3 of x. If L² − 13L − 30=0, find the sum of distinct x solutions as a reduced fraction or integer.",
+    "options": [
+      "13",
+      "-30",
+      "129140163",
+      "14348907",
+      "129140164/9"
+    ],
+    "answer": "129140164/9",
+    "solution": "L roots 15, -2. Then x=14348907, 1/9. Sum=129140164/9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]

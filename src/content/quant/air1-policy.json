@@ -27,11 +27,11 @@
   "chapterTargets": {
     "Arithmetic": 2040,
     "Number Systems": 1000,
-    "Algebra": 500,
-    "Geometry": 350,
-    "Mensuration": 250,
-    "Modern Mathematics": 400,
-    "Data Interpretation": 400
+    "Algebra": 1500,
+    "Geometry": 800,
+    "Mensuration": 400,
+    "Modern Mathematics": 540,
+    "Data Interpretation": 680
   },
   "quality": [
     "Aim at AIR 1 and full marks; these are training goals, not predicted results.",
@@ -42,5 +42,329 @@
     "Check every numeric answer via independent calculation where possible; distinguish reference checks from educator verification.",
     "Track accuracy, wrong/skipped/slow items and retention; section training time is not an official sectional time.",
     "Label original and official-source questions separately. Do not claim difficulty calibration, rank readiness or PYQ provenance without evidence."
-  ]
+  ],
+  "diReadiness": {
+    "status": "numerical-verification-complete-calibration-workflow-implemented-evidence-pending",
+    "targetFreshAccuracyPercent": 95,
+    "stretchFreshAccuracyPercent": 98,
+    "benchmarkSets": 30,
+    "benchmarkQuestionsPerSet": 4,
+    "standardSetTargetSeconds": 180,
+    "advancedSetTargetSeconds": 240,
+    "fullMockTargetQuestions": 150,
+    "fullMockMinutes": 120,
+    "source": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
+    "note": "Training benchmarks only, not official DI weightage or a rank prediction. Hold out independently authored or lawfully accessible past-paper sets; do not treat same-template variants as independent evidence.",
+    "holdout": {
+      "sets": 30,
+      "questions": 120,
+      "source": "original-holdout",
+      "excludedFromGeneralPractice": true
+    },
+    "pyq": {
+      "reportedSourceReferences": 15,
+      "referenceAgrees": 14,
+      "disputed": 1,
+      "officialFinalKeyVerified": 0,
+      "distribution": "link-only"
+    },
+    "fullValidation": {
+      "latestFreshMocks": 5,
+      "targetScore": 150,
+      "targetQA": 40,
+      "status": "attempt-reconciliation-implemented-real-performance-pending",
+      "freshOnlyLaunch": true,
+      "requiredAttemptEvidence": true,
+      "exactSectionQuotas": true,
+      "syntheticScenariosPassed": 22,
+      "actualLearnerResultsVerified": false
+    },
+    "calibration": {
+      "status": "workflow-implemented-awaiting-external-aggregate-evidence",
+      "minimumIndependentLearners": 20,
+      "acceptedRecords": 0,
+      "personalTierMetrics": true,
+      "packetPreviewOnly": true,
+      "labelsProvisional": true
+    }
+  },
+  "geometryReadiness": {
+    "status": "numerical-answer-verification-complete-external-calibration-pending",
+    "concepts": 80,
+    "practiceQuestions": 800,
+    "targetFreshAccuracyPercent": 95,
+    "stretchFreshAccuracyPercent": 98,
+    "independentHoldoutStatus": "pending",
+    "pyqVerificationStatus": "pending",
+    "note": "All planned original MCQ answers recalculated in batches; regression tests committed. Complete written-solution, diagram, build and external difficulty review remain pending.",
+    "numericalAnswerChecks": 800
+  },
+  "mensurationReadiness": {
+    "status": "numerical-answer-verification-complete-external-calibration-pending",
+    "concepts": 40,
+    "practiceQuestions": 400,
+    "targetFreshAccuracyPercent": 95,
+    "stretchFreshAccuracyPercent": 98,
+    "independentHoldoutStatus": "pending",
+    "pyqVerificationStatus": "pending",
+    "note": "All planned original MCQ answers recalculated in batches; regression tests committed. Complete written-solution, diagram, build and external difficulty review remain pending.",
+    "numericalAnswerChecks": 400
+  },
+  "modernMathematicsReadiness": {
+    "status": "numerical-answer-verification-complete-external-calibration-pending",
+    "concepts": 54,
+    "practiceQuestions": 540,
+    "targetFreshAccuracyPercent": 95,
+    "stretchFreshAccuracyPercent": 98,
+    "independentHoldoutStatus": "pending",
+    "pyqVerificationStatus": "pending",
+    "note": "All planned original MCQ answers recalculated in batches; regression tests committed. Complete written-solution, diagram, build and external difficulty review remain pending.",
+    "numericalAnswerChecks": 540
+  },
+  "curriculumDevelopment": {
+    "status": "planned-content-complete-validation-pending",
+    "completedParts": 59,
+    "plannedParts": 59,
+    "partsByChapter": {
+      "Arithmetic": 13,
+      "Number Systems": 9,
+      "Algebra": 11,
+      "Data Interpretation": 8,
+      "Geometry": 8,
+      "Mensuration": 4,
+      "Modern Mathematics": 6
+    },
+    "note": "Completion refers to planned content parts, not official syllabus certification, empirical difficulty calibration or AIR 1 readiness."
+  },
+  "practiceInventoryAudit": {
+    "sourceCommit": "0dc9367b54799644304d42dc646778f8f51bf199",
+    "status": "batched-structural-audit-passed-full-regression-pending",
+    "ordinaryQuestions": 6960,
+    "holdoutQuestions": 120,
+    "chapterTargetTotal": 6960,
+    "targetGap": 0,
+    "observedConceptIdsBelowMinimum": 0,
+    "minimumPerObservedConceptGap": 0,
+    "chapters": [
+      {
+        "chapter": "Arithmetic",
+        "actual": 2040,
+        "target": 2040,
+        "observedConceptIds": 204,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Number Systems",
+        "actual": 1000,
+        "target": 1000,
+        "observedConceptIds": 96,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Algebra",
+        "actual": 1500,
+        "target": 1500,
+        "observedConceptIds": 150,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Data Interpretation",
+        "actual": 680,
+        "target": 680,
+        "observedConceptIds": 68,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Geometry",
+        "actual": 800,
+        "target": 800,
+        "observedConceptIds": 80,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Mensuration",
+        "actual": 400,
+        "target": 400,
+        "observedConceptIds": 40,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      },
+      {
+        "chapter": "Modern Mathematics",
+        "actual": 540,
+        "target": 540,
+        "observedConceptIds": 54,
+        "belowMinimum": 0,
+        "minimumGap": 0
+      }
+    ],
+    "repaired": {
+      "questionTimings": 100,
+      "lessonTimings": 10,
+      "visualWarnings": 10
+    },
+    "note": "Planned inventory reached. Batched repository inspection at the recorded snapshot found no structural issues or coverage gaps within checked batches. All 175 DI sets have four linked questions. 408 legacy Arithmetic questions lack source metadata; their provenance is unverified, not assumed. Native strict audit, global cross-batch checks, regression suite, build, offline/browser validation, independent mathematical review, official PYQ integration and calibration remain pending.",
+    "latestExpansion": {
+      "part": "Number Systems foundations and mixed problems",
+      "conceptsExpandedToMinimum": 12,
+      "previousQuestions": 888,
+      "currentQuestions": 1000,
+      "newQuestions": 112,
+      "referenceChecks": 112,
+      "foundationCommit": "e6c3047078292f2563bfc16205f0ffde371c1895",
+      "mixedCommit": "b8f1432590d73f26baf7c2fae6a4b3ce81c4c000"
+    },
+    "lessonFieldScan": {
+      "parts": 59,
+      "concepts": 692,
+      "invalidRequiredFieldsOrTimings": 0,
+      "withinChapterDuplicateConceptIds": 0,
+      "withinChapterDuplicateModuleIds": 0
+    },
+    "latestStructuralReview": {
+      "snapshot": "c8656fd07686921253fd477cff1e57c09e7288c7",
+      "method": "Repository connector batch inspection",
+      "lessonFiles": 59,
+      "ordinaryPracticeFiles": 58,
+      "concepts": 692,
+      "ordinaryQuestions": 6960,
+      "holdoutQuestions": 120,
+      "registeredDISets": 175,
+      "questionsPerDISet": 4,
+      "observedStructuralIssues": 0,
+      "coverageGaps": 0,
+      "duplicateStemsWithinBatches": 0,
+      "sourceMetadataMissing": 408,
+      "sourceMetadataMissingChapter": "Arithmetic",
+      "scopeLimit": "Arithmetic and Algebra split across batches; cross-batch duplicate IDs/stems and full application integration still require native audit. Reference calculations are not equivalent to independent mathematical review.",
+      "nativeAuditRun": false,
+      "regressionRun": false,
+      "productionBuildRun": false
+    }
+  },
+  "numericalVerification": {
+    "status": "all-planned-original-mcq-banks-checked",
+    "checkedOn": "2026-12-06",
+    "ordinaryQuestions": 6960,
+    "holdoutQuestions": 120,
+    "total": 7080,
+    "chapters": [
+      {
+        "chapter": "Arithmetic",
+        "checked": 2040
+      },
+      {
+        "chapter": "Number Systems",
+        "checked": 1000
+      },
+      {
+        "chapter": "Algebra",
+        "checked": 1500
+      },
+      {
+        "chapter": "Data Interpretation",
+        "checked": 800,
+        "includesHoldout": 120
+      },
+      {
+        "chapter": "Geometry",
+        "checked": 800
+      },
+      {
+        "chapter": "Mensuration",
+        "checked": 400
+      },
+      {
+        "chapter": "Modern Mathematics",
+        "checked": 540
+      }
+    ],
+    "method": "Separate prompt- or dataset-derived computations executed in batches; unique matching option checked; regression files committed.",
+    "limits": [
+      "Not a complete written-solution or lesson-formula audit.",
+      "No repository-wide test suite, typecheck, native audit, UI or production build run in this verification session.",
+      "Official PYQ import and final keys incomplete; external difficulty calibration and learner performance evidence pending."
+    ],
+    "latestCommits": [
+      "1e4bcd3bfd2e5bb7eaea5467a408cad49cbbbd9d",
+      "9cebff0a1135ccfad2602558a83f94b44701a337",
+      "fb0564ec8c892ef3750e8ae46832cd3c77da1702"
+    ]
+  },
+  "lessonVerification": {
+    "status": "in-progress",
+    "checkedOn": "2026-12-06",
+    "conceptsChecked": 450,
+    "plannedConcepts": 692,
+    "lessonExercisesRecalculated": 1800,
+    "conceptsRevised": 165,
+    "checkedParts": [
+      "Speed Maths",
+      "Percentages",
+      "Ratio and Proportion",
+      "Averages",
+      "Profit, Loss and Discount",
+      "Simple and Compound Interest",
+      "Mixtures and Alligation",
+      "Ages",
+      "Time and Work",
+      "Pipes and Cisterns",
+      "Time, Speed and Distance",
+      "Trains",
+      "Boats and Streams",
+      "Number Systems Foundations",
+      "Advanced Factors",
+      "Remainders",
+      "Cyclicity",
+      "Factorials",
+      "Indices and Surds",
+      "Fractions and Decimals",
+      "Bases and Digit Problems",
+      "Advanced Mixed Number Systems",
+      "Algebra Fundamentals",
+      "Linear Equations",
+      "Simultaneous Equations",
+      "Quadratics",
+      "Polynomials",
+      "Inequalities",
+      "Logarithms",
+      "Sequences and Series",
+      "Functions",
+      "Maxima and Minima",
+      "Advanced Mixed Algebra"
+    ],
+    "note": "Arithmetic, Number Systems and Algebra reviewed in lesson batches: 450 concepts, 1800 distinct exercise answers separately recalculated. Arithmetic follow-up improvements overlap earlier edits, so conceptsRevised excludes the follow-up count. Lesson review includes selected formula and solution improvements; remaining lesson banks, complete MCQ written-solution audit, external educator review, full Node test suite and build validation pending.",
+    "regressionFiles": [
+      "tests/arithmetic-foundation-lessons-math.test.mjs",
+      "tests/arithmetic-commercial-mixtures-ages-lessons-math.test.mjs",
+      "tests/arithmetic-work-flow-motion-lessons-math.test.mjs",
+      "tests/number-systems-lessons-math.test.mjs",
+      "tests/algebra-foundation-linear-simultaneous-lessons-math.test.mjs",
+      "tests/algebra-quadratic-polynomials-inequalities-lessons-math.test.mjs",
+      "tests/algebra-advanced-lessons-math.test.mjs"
+    ],
+    "arithmeticStatus": "all-204-concepts-reviewed-816-exercises-recalculated",
+    "numberSystemsStatus": "all-96-concepts-reviewed-384-exercises-recalculated",
+    "algebraStatus": "all-150-concepts-exercise-answers-recalculated",
+    "arithmeticFollowup": {
+      "additionalConceptsTouched": 28,
+      "workedSolutionsExpanded": 96,
+      "lessonExercisesRechecked": 816,
+      "uniqueRevisedConceptsAcrossArithmeticPassesNotDeduplicated": true,
+      "regressionCommits": [
+        "95cd311f0caeb94c8fce47e899e458ff58d2c7ab",
+        "6cf3472c54dbeaea9b0d82f28262af3f21fe40e0",
+        "f897cd7d84d6fa393772876f68a99fc303f7efff"
+      ]
+    },
+    "algebraReview": {
+      "conceptsRevised": 64,
+      "workedSolutionsExpanded": 44
+    }
+  }
 }

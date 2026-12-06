@@ -1,0 +1,3662 @@
+[
+  {
+    "id": "QA06-23-1-P1",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Five observations have mean 19. Four are 15, 17, 19, 21. Find the fifth.",
+    "options": [
+      "23",
+      "19",
+      "15",
+      "21",
+      "27"
+    ],
+    "answer": "23",
+    "solution": "Total=95; known sum=72; missing=23.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Known values",
+          "15, 17, 19, 21"
+        ],
+        [
+          "Mean",
+          "19"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P2",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A set of 8 observations averages 21. The observation 24 is replaced by 40. Find new mean.",
+    "options": [
+      "21",
+      "23",
+      "37",
+      "19",
+      "22"
+    ],
+    "answer": "23",
+    "solution": "Total increases by 16. Mean increases by 2 to 23.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "Count",
+          "8"
+        ],
+        [
+          "Old mean",
+          "21"
+        ],
+        [
+          "Replacement",
+          "24 → 40"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P3",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the arithmetic mean of 19, 21, 23, 25, 27.",
+    "options": [
+      "21",
+      "25",
+      "23",
+      "115",
+      "27"
+    ],
+    "answer": "23",
+    "solution": "Sum=115; divide by 5: 23.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "19, 21, 23, 25, 27"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P4",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Five observations have mean 25. Four are 21, 23, 25, 27. Find the fifth.",
+    "options": [
+      "25",
+      "21",
+      "27",
+      "29",
+      "33"
+    ],
+    "answer": "29",
+    "solution": "Total=125; known sum=96; missing=29.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Known values",
+          "21, 23, 25, 27"
+        ],
+        [
+          "Mean",
+          "25"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P5",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A set of 11 observations averages 27. The observation 33 is replaced by 55. Find new mean.",
+    "options": [
+      "27",
+      "49",
+      "25",
+      "28",
+      "29"
+    ],
+    "answer": "29",
+    "solution": "Total increases by 22. Mean increases by 2 to 29.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "Count",
+          "11"
+        ],
+        [
+          "Old mean",
+          "27"
+        ],
+        [
+          "Replacement",
+          "33 → 55"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P6",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the arithmetic mean of 25, 27, 29, 31, 33.",
+    "options": [
+      "29",
+      "27",
+      "31",
+      "145",
+      "33"
+    ],
+    "answer": "29",
+    "solution": "Sum=145; divide by 5: 29.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "25, 27, 29, 31, 33"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P7",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Five observations have mean 31. Four are 27, 29, 31, 33. Find the fifth.",
+    "options": [
+      "31",
+      "35",
+      "27",
+      "33",
+      "39"
+    ],
+    "answer": "35",
+    "solution": "Total=155; known sum=120; missing=35.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Known values",
+          "27, 29, 31, 33"
+        ],
+        [
+          "Mean",
+          "31"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P8",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A set of 14 observations averages 33. The observation 42 is replaced by 70. Find new mean.",
+    "options": [
+      "33",
+      "61",
+      "35",
+      "31",
+      "34"
+    ],
+    "answer": "35",
+    "solution": "Total increases by 28. Mean increases by 2 to 35.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "given"
+        ],
+        [
+          "Count",
+          "14"
+        ],
+        [
+          "Old mean",
+          "33"
+        ],
+        [
+          "Replacement",
+          "42 → 70"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P9",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find the arithmetic mean of 31, 33, 35, 37, 39.",
+    "options": [
+      "33",
+      "37",
+      "175",
+      "35",
+      "39"
+    ],
+    "answer": "35",
+    "solution": "Sum=175; divide by 5: 35.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "31, 33, 35, 37, 39"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-1-P10",
+    "concept": "QA06-23-1",
+    "type": "Arithmetic mean and missing observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Five observations have mean 37. Four are 33, 35, 37, 39. Find the fifth.",
+    "options": [
+      "37",
+      "33",
+      "39",
+      "45",
+      "41"
+    ],
+    "answer": "41",
+    "solution": "Total=185; known sum=144; missing=41.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Known values",
+          "33, 35, 37, 39"
+        ],
+        [
+          "Mean",
+          "37"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P1",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 30, 16, 24, 20, 27, 13.",
+    "options": [
+      "13",
+      "22",
+      "30",
+      "24",
+      "20"
+    ],
+    "answer": "22",
+    "solution": "Sorted: 13, 16, 20, 24, 27, 30. Central pair's average=22.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "30, 16, 24, 20, 27, 13"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P2",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 17, 21, 25, 28, 32, 35.",
+    "options": [
+      "17",
+      "35",
+      "26.5",
+      "28",
+      "28.5"
+    ],
+    "answer": "26.5",
+    "solution": "Sorted: 17, 21, 25, 28, 32, 35. Central pair's average=26.5.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "17, 21, 25, 28, 32, 35"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P3",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 35, 21, 27, 30, 25.",
+    "options": [
+      "21",
+      "35",
+      "29",
+      "27",
+      "25"
+    ],
+    "answer": "27",
+    "solution": "Sorted: 21, 25, 27, 30, 35. Central value=27.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "35, 21, 27, 30, 25"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P4",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 39, 25, 33, 29, 36, 22.",
+    "options": [
+      "22",
+      "39",
+      "33",
+      "29",
+      "31"
+    ],
+    "answer": "31",
+    "solution": "Sorted: 22, 25, 29, 33, 36, 39. Central pair's average=31.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "39, 25, 33, 29, 36, 22"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P5",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 26, 30, 34, 37, 41, 44.",
+    "options": [
+      "35.5",
+      "26",
+      "44",
+      "37",
+      "37.5"
+    ],
+    "answer": "35.5",
+    "solution": "Sorted: 26, 30, 34, 37, 41, 44. Central pair's average=35.5.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "26, 30, 34, 37, 41, 44"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P6",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 44, 30, 36, 39, 34.",
+    "options": [
+      "30",
+      "36",
+      "44",
+      "38",
+      "34"
+    ],
+    "answer": "36",
+    "solution": "Sorted: 30, 34, 36, 39, 44. Central value=36.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "44, 30, 36, 39, 34"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P7",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 48, 34, 42, 38, 45, 31.",
+    "options": [
+      "31",
+      "48",
+      "40",
+      "42",
+      "38"
+    ],
+    "answer": "40",
+    "solution": "Sorted: 31, 34, 38, 42, 45, 48. Central pair's average=40.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "48, 34, 42, 38, 45, 31"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P8",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 35, 39, 43, 46, 50, 53.",
+    "options": [
+      "35",
+      "53",
+      "46",
+      "44.5",
+      "46.5"
+    ],
+    "answer": "44.5",
+    "solution": "Sorted: 35, 39, 43, 46, 50, 53. Central pair's average=44.5.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "35, 39, 43, 46, 50, 53"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P9",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 53, 39, 45, 48, 43.",
+    "options": [
+      "39",
+      "53",
+      "47",
+      "43",
+      "45"
+    ],
+    "answer": "45",
+    "solution": "Sorted: 39, 43, 45, 48, 53. Central value=45.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "53, 39, 45, 48, 43"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-23-2-P10",
+    "concept": "QA06-23-2",
+    "type": "Median and ordered observations",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Find median of 57, 43, 51, 47, 54, 40.",
+    "options": [
+      "49",
+      "40",
+      "57",
+      "51",
+      "47"
+    ],
+    "answer": "49",
+    "solution": "Sorted: 40, 43, 47, 51, 54, 57. Central pair's average=49.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "57, 43, 51, 47, 54, 40"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P1",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 7, 9, 11, 13 have respective frequencies 3, 4, 4, 2. Find the number of distinct modal values.",
+    "options": [
+      "7",
+      "11",
+      "2",
+      "13",
+      "127/14"
+    ],
+    "answer": "2",
+    "solution": "Two values share maximum frequency 4.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          7,
+          "3"
+        ],
+        [
+          9,
+          "4"
+        ],
+        [
+          11,
+          "4"
+        ],
+        [
+          13,
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P2",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 8, 10, 12, 14 have respective frequencies 1, 2, 3, 4. Find the arithmetic mean (exact fraction if needed).",
+    "options": [
+      "8",
+      "14",
+      "120/11",
+      "12",
+      "30"
+    ],
+    "answer": "12",
+    "solution": "Σfx=120, Σf=10; mean=12.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          8,
+          "1"
+        ],
+        [
+          10,
+          "2"
+        ],
+        [
+          12,
+          "3"
+        ],
+        [
+          14,
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P3",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 9, 11, 13, 15 have respective frequencies 2, 5, 3, 1. Find the mode.",
+    "options": [
+      "9",
+      "13",
+      "15",
+      "127/12",
+      "11"
+    ],
+    "answer": "11",
+    "solution": "Maximum frequency 5 occurs at 11.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          9,
+          "2"
+        ],
+        [
+          11,
+          "5"
+        ],
+        [
+          13,
+          "3"
+        ],
+        [
+          15,
+          "1"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P4",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 10, 12, 14, 16 have respective frequencies 3, 4, 4, 2. Find the number of distinct modal values.",
+    "options": [
+      "2",
+      "10",
+      "14",
+      "16",
+      "83/7"
+    ],
+    "answer": "2",
+    "solution": "Two values share maximum frequency 4.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          10,
+          "3"
+        ],
+        [
+          12,
+          "4"
+        ],
+        [
+          14,
+          "4"
+        ],
+        [
+          16,
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P5",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 11, 13, 15, 17 have respective frequencies 1, 2, 3, 4. Find the arithmetic mean (exact fraction if needed).",
+    "options": [
+      "11",
+      "15",
+      "17",
+      "150/11",
+      "75/2"
+    ],
+    "answer": "15",
+    "solution": "Σfx=150, Σf=10; mean=15.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          11,
+          "1"
+        ],
+        [
+          13,
+          "2"
+        ],
+        [
+          15,
+          "3"
+        ],
+        [
+          17,
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P6",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 12, 14, 16, 18 have respective frequencies 2, 5, 3, 1. Find the mode.",
+    "options": [
+      "12",
+      "16",
+      "14",
+      "18",
+      "40/3"
+    ],
+    "answer": "14",
+    "solution": "Maximum frequency 5 occurs at 14.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          12,
+          "2"
+        ],
+        [
+          14,
+          "5"
+        ],
+        [
+          16,
+          "3"
+        ],
+        [
+          18,
+          "1"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P7",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 13, 15, 17, 19 have respective frequencies 3, 4, 4, 2. Find the number of distinct modal values.",
+    "options": [
+      "13",
+      "17",
+      "19",
+      "2",
+      "205/14"
+    ],
+    "answer": "2",
+    "solution": "Two values share maximum frequency 4.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          13,
+          "3"
+        ],
+        [
+          15,
+          "4"
+        ],
+        [
+          17,
+          "4"
+        ],
+        [
+          19,
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P8",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 14, 16, 18, 20 have respective frequencies 1, 2, 3, 4. Find the arithmetic mean (exact fraction if needed).",
+    "options": [
+      "14",
+      "20",
+      "180/11",
+      "45",
+      "18"
+    ],
+    "answer": "18",
+    "solution": "Σfx=180, Σf=10; mean=18.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          14,
+          "1"
+        ],
+        [
+          16,
+          "2"
+        ],
+        [
+          18,
+          "3"
+        ],
+        [
+          20,
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P9",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 15, 17, 19, 21 have respective frequencies 2, 5, 3, 1. Find the mode.",
+    "options": [
+      "17",
+      "15",
+      "19",
+      "21",
+      "193/12"
+    ],
+    "answer": "17",
+    "solution": "Maximum frequency 5 occurs at 17.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          15,
+          "2"
+        ],
+        [
+          17,
+          "5"
+        ],
+        [
+          19,
+          "3"
+        ],
+        [
+          21,
+          "1"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-1-P10",
+    "concept": "QA06-24-1",
+    "type": "Mode and frequency distributions",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Values 16, 18, 20, 22 have respective frequencies 3, 4, 4, 2. Find the number of distinct modal values.",
+    "options": [
+      "16",
+      "2",
+      "20",
+      "22",
+      "122/7"
+    ],
+    "answer": "2",
+    "solution": "Two values share maximum frequency 4.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "frequency"
+        ],
+        [
+          16,
+          "3"
+        ],
+        [
+          18,
+          "4"
+        ],
+        [
+          20,
+          "4"
+        ],
+        [
+          22,
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P1",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A group of 35 averages 23. Its 14-member subgroup averages 17. Find mean of remaining members.",
+    "options": [
+      "17",
+      "23",
+      "22",
+      "27",
+      "29"
+    ],
+    "answer": "27",
+    "solution": "Combined sum=805. Subtract 238 and divide by 21: 27.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "14, 21"
+        ],
+        [
+          "Given means",
+          "23, 17"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P2",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A group of 40 averages 24. Its 24-member subgroup averages 28. Find mean of remaining members.",
+    "options": [
+      "28",
+      "24",
+      "23",
+      "30",
+      "18"
+    ],
+    "answer": "18",
+    "solution": "Combined sum=960. Subtract 672 and divide by 16: 18.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "16, 24"
+        ],
+        [
+          "Given means",
+          "24, 28"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P3",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Group A has 18 members averaging 19; group B has 27 averaging 29. Find combined mean.",
+    "options": [
+      "25",
+      "19",
+      "29",
+      "24",
+      "31"
+    ],
+    "answer": "25",
+    "solution": "Combined sum=1125. Divide by 45: 25.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "18, 27"
+        ],
+        [
+          "Given means",
+          "19, 29"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P4",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A group of 50 averages 26. Its 20-member subgroup averages 20. Find mean of remaining members.",
+    "options": [
+      "20",
+      "30",
+      "26",
+      "25",
+      "32"
+    ],
+    "answer": "30",
+    "solution": "Combined sum=1300. Subtract 400 and divide by 30: 30.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "20, 30"
+        ],
+        [
+          "Given means",
+          "26, 20"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P5",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A group of 55 averages 27. Its 33-member subgroup averages 31. Find mean of remaining members.",
+    "options": [
+      "31",
+      "27",
+      "21",
+      "26",
+      "33"
+    ],
+    "answer": "21",
+    "solution": "Combined sum=1485. Subtract 1023 and divide by 22: 21.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "22, 33"
+        ],
+        [
+          "Given means",
+          "27, 31"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P6",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Group A has 24 members averaging 22; group B has 36 averaging 32. Find combined mean.",
+    "options": [
+      "22",
+      "32",
+      "27",
+      "28",
+      "34"
+    ],
+    "answer": "28",
+    "solution": "Combined sum=1680. Divide by 60: 28.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "24, 36"
+        ],
+        [
+          "Given means",
+          "22, 32"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P7",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A group of 65 averages 29. Its 26-member subgroup averages 23. Find mean of remaining members.",
+    "options": [
+      "23",
+      "29",
+      "28",
+      "35",
+      "33"
+    ],
+    "answer": "33",
+    "solution": "Combined sum=1885. Subtract 598 and divide by 39: 33.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "26, 39"
+        ],
+        [
+          "Given means",
+          "29, 23"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P8",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A group of 70 averages 30. Its 42-member subgroup averages 34. Find mean of remaining members.",
+    "options": [
+      "24",
+      "34",
+      "30",
+      "29",
+      "36"
+    ],
+    "answer": "24",
+    "solution": "Combined sum=2100. Subtract 1428 and divide by 28: 24.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "28, 42"
+        ],
+        [
+          "Given means",
+          "30, 34"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P9",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Group A has 30 members averaging 25; group B has 45 averaging 35. Find combined mean.",
+    "options": [
+      "25",
+      "31",
+      "35",
+      "30",
+      "37"
+    ],
+    "answer": "31",
+    "solution": "Combined sum=2325. Divide by 75: 31.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "30, 45"
+        ],
+        [
+          "Given means",
+          "25, 35"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-24-2-P10",
+    "concept": "QA06-24-2",
+    "type": "Weighted and combined means",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A group of 80 averages 32. Its 32-member subgroup averages 26. Find mean of remaining members.",
+    "options": [
+      "26",
+      "32",
+      "36",
+      "31",
+      "38"
+    ],
+    "answer": "36",
+    "solution": "Combined sum=2560. Subtract 832 and divide by 48: 36.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Sizes",
+          "32, 48"
+        ],
+        [
+          "Given means",
+          "32, 26"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P1",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 21, 21, 35, 35, find the population variance.",
+    "options": [
+      "14",
+      "7",
+      "196",
+      "28",
+      "49"
+    ],
+    "answer": "49",
+    "solution": "Mean=28. Deviations are ±7; range=14, variance=49, SD=7.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "21, 21, 35, 35"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P2",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 24, 24, 40, 40, find the population standard deviation.",
+    "options": [
+      "8",
+      "16",
+      "64",
+      "256",
+      "32"
+    ],
+    "answer": "8",
+    "solution": "Mean=32. Deviations are ±8; range=16, variance=64, SD=8.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "24, 24, 40, 40"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P3",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 27, 27, 45, 45, find the range.",
+    "options": [
+      "81",
+      "18",
+      "9",
+      "324",
+      "36"
+    ],
+    "answer": "18",
+    "solution": "Mean=36. Deviations are ±9; range=18, variance=81, SD=9.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "27, 27, 45, 45"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P4",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 30, 30, 50, 50, find the population variance.",
+    "options": [
+      "20",
+      "10",
+      "100",
+      "400",
+      "40"
+    ],
+    "answer": "100",
+    "solution": "Mean=40. Deviations are ±10; range=20, variance=100, SD=10.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "30, 30, 50, 50"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P5",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 33, 33, 55, 55, find the population standard deviation.",
+    "options": [
+      "22",
+      "121",
+      "484",
+      "11",
+      "44"
+    ],
+    "answer": "11",
+    "solution": "Mean=44. Deviations are ±11; range=22, variance=121, SD=11.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "33, 33, 55, 55"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P6",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 36, 36, 60, 60, find the range.",
+    "options": [
+      "144",
+      "12",
+      "576",
+      "48",
+      "24"
+    ],
+    "answer": "24",
+    "solution": "Mean=48. Deviations are ±12; range=24, variance=144, SD=12.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "36, 36, 60, 60"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P7",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 39, 39, 65, 65, find the population variance.",
+    "options": [
+      "169",
+      "26",
+      "13",
+      "676",
+      "52"
+    ],
+    "answer": "169",
+    "solution": "Mean=52. Deviations are ±13; range=26, variance=169, SD=13.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "39, 39, 65, 65"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P8",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 42, 42, 70, 70, find the population standard deviation.",
+    "options": [
+      "28",
+      "14",
+      "196",
+      "784",
+      "56"
+    ],
+    "answer": "14",
+    "solution": "Mean=56. Deviations are ±14; range=28, variance=196, SD=14.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "42, 42, 70, 70"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P9",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 45, 45, 75, 75, find the range.",
+    "options": [
+      "225",
+      "15",
+      "30",
+      "900",
+      "60"
+    ],
+    "answer": "30",
+    "solution": "Mean=60. Deviations are ±15; range=30, variance=225, SD=15.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "45, 45, 75, 75"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-1-P10",
+    "concept": "QA06-25-1",
+    "type": "Range, population variance and standard deviation",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "For the entire population 48, 48, 80, 80, find the population variance.",
+    "options": [
+      "32",
+      "16",
+      "1024",
+      "256",
+      "64"
+    ],
+    "answer": "256",
+    "solution": "Mean=64. Deviations are ±16; range=32, variance=256, SD=16.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "values"
+        ],
+        [
+          "Values",
+          "48, 48, 80, 80"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P1",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 17 and standard deviation 7. Let Y=3X+7. Find population variance of Y.",
+    "options": [
+      "441",
+      "24",
+      "21",
+      "147",
+      "56"
+    ],
+    "answer": "441",
+    "solution": "a²σ²=441.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "17"
+        ],
+        [
+          "SD X",
+          "7"
+        ],
+        [
+          "Transform",
+          "Y=3X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P2",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 18 and standard deviation 8. Let Y=-2X+7. Find standard deviation of Y.",
+    "options": [
+      "25",
+      "16",
+      "128",
+      "71",
+      "23"
+    ],
+    "answer": "16",
+    "solution": "|a|σ=16.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "18"
+        ],
+        [
+          "SD X",
+          "8"
+        ],
+        [
+          "Transform",
+          "Y=-2X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P3",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 19 and standard deviation 9. Let Y=3X+7. Find mean of Y.",
+    "options": [
+      "26",
+      "27",
+      "64",
+      "243",
+      "88"
+    ],
+    "answer": "64",
+    "solution": "aμ+b=64.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "19"
+        ],
+        [
+          "SD X",
+          "9"
+        ],
+        [
+          "Transform",
+          "Y=3X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P4",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 20 and standard deviation 10. Let Y=3X+7. Find population variance of Y.",
+    "options": [
+      "27",
+      "30",
+      "300",
+      "900",
+      "107"
+    ],
+    "answer": "900",
+    "solution": "a²σ²=900.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "20"
+        ],
+        [
+          "SD X",
+          "10"
+        ],
+        [
+          "Transform",
+          "Y=3X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P5",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 21 and standard deviation 11. Let Y=-2X+7. Find standard deviation of Y.",
+    "options": [
+      "28",
+      "242",
+      "128",
+      "29",
+      "22"
+    ],
+    "answer": "22",
+    "solution": "|a|σ=22.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "21"
+        ],
+        [
+          "SD X",
+          "11"
+        ],
+        [
+          "Transform",
+          "Y=-2X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P6",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 22 and standard deviation 12. Let Y=3X+7. Find mean of Y.",
+    "options": [
+      "73",
+      "29",
+      "36",
+      "432",
+      "151"
+    ],
+    "answer": "73",
+    "solution": "aμ+b=73.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "22"
+        ],
+        [
+          "SD X",
+          "12"
+        ],
+        [
+          "Transform",
+          "Y=3X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P7",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 23 and standard deviation 13. Let Y=3X+7. Find population variance of Y.",
+    "options": [
+      "30",
+      "1521",
+      "39",
+      "507",
+      "176"
+    ],
+    "answer": "1521",
+    "solution": "a²σ²=1521.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "23"
+        ],
+        [
+          "SD X",
+          "13"
+        ],
+        [
+          "Transform",
+          "Y=3X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P8",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 24 and standard deviation 14. Let Y=-2X+7. Find standard deviation of Y.",
+    "options": [
+      "31",
+      "392",
+      "28",
+      "203",
+      "35"
+    ],
+    "answer": "28",
+    "solution": "|a|σ=28.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "24"
+        ],
+        [
+          "SD X",
+          "14"
+        ],
+        [
+          "Transform",
+          "Y=-2X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P9",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 25 and standard deviation 15. Let Y=3X+7. Find mean of Y.",
+    "options": [
+      "32",
+      "45",
+      "675",
+      "82",
+      "232"
+    ],
+    "answer": "82",
+    "solution": "aμ+b=82.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "25"
+        ],
+        [
+          "SD X",
+          "15"
+        ],
+        [
+          "Transform",
+          "Y=3X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-2-P10",
+    "concept": "QA06-25-2",
+    "type": "Linear transformations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Population X has mean 26 and standard deviation 16. Let Y=3X+7. Find population variance of Y.",
+    "options": [
+      "33",
+      "48",
+      "768",
+      "263",
+      "2304"
+    ],
+    "answer": "2304",
+    "solution": "a²σ²=2304.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "transform"
+        ],
+        [
+          "Mean X",
+          "26"
+        ],
+        [
+          "SD X",
+          "16"
+        ],
+        [
+          "Transform",
+          "Y=3X+7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P1",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 14 observations, mean 28, population variance 98; group B has 14, mean 42, population variance 196. Find combined mean.",
+    "options": [
+      "147",
+      "35",
+      "294",
+      "49",
+      "490/3"
+    ],
+    "answer": "35",
+    "solution": "Combined mean=35. Use weighted mean.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "14; mean 28; variance 98"
+        ],
+        [
+          "B",
+          "14; mean 42; variance 196"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P2",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 16 observations, mean 32, population variance 128; group B has 32, mean 48, population variance 256. Find combined population variance (exact fraction if needed).",
+    "options": [
+      "192",
+      "384",
+      "2432/9",
+      "64",
+      "640/3"
+    ],
+    "answer": "2432/9",
+    "solution": "Combined mean=128/3. Combined second moment=6272/3; subtract squared combined mean to get 2432/9.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "16; mean 32; variance 128"
+        ],
+        [
+          "B",
+          "32; mean 48; variance 256"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P3",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 18 observations, mean 36, population variance 162; group B has 18, mean 54, population variance 324. Find combined population variance (exact fraction if needed).",
+    "options": [
+      "243",
+      "486",
+      "81",
+      "324",
+      "270"
+    ],
+    "answer": "324",
+    "solution": "Combined mean=45. Combined second moment=2349; subtract squared combined mean to get 324.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "18; mean 36; variance 162"
+        ],
+        [
+          "B",
+          "18; mean 54; variance 324"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P4",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 20 observations, mean 40, population variance 200; group B has 20, mean 60, population variance 400. Find combined mean.",
+    "options": [
+      "300",
+      "600",
+      "100",
+      "1000/3",
+      "50"
+    ],
+    "answer": "50",
+    "solution": "Combined mean=50. Use weighted mean.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "20; mean 40; variance 200"
+        ],
+        [
+          "B",
+          "20; mean 60; variance 400"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P5",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 22 observations, mean 44, population variance 242; group B has 44, mean 66, population variance 484. Find combined population variance (exact fraction if needed).",
+    "options": [
+      "4598/9",
+      "363",
+      "726",
+      "121",
+      "1210/3"
+    ],
+    "answer": "4598/9",
+    "solution": "Combined mean=176/3. Combined second moment=11858/3; subtract squared combined mean to get 4598/9.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "22; mean 44; variance 242"
+        ],
+        [
+          "B",
+          "44; mean 66; variance 484"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P6",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 24 observations, mean 48, population variance 288; group B has 24, mean 72, population variance 576. Find combined population variance (exact fraction if needed).",
+    "options": [
+      "432",
+      "576",
+      "864",
+      "144",
+      "480"
+    ],
+    "answer": "576",
+    "solution": "Combined mean=60. Combined second moment=4176; subtract squared combined mean to get 576.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "24; mean 48; variance 288"
+        ],
+        [
+          "B",
+          "24; mean 72; variance 576"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P7",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 26 observations, mean 52, population variance 338; group B has 26, mean 78, population variance 676. Find combined mean.",
+    "options": [
+      "507",
+      "1014",
+      "65",
+      "169",
+      "1690/3"
+    ],
+    "answer": "65",
+    "solution": "Combined mean=65. Use weighted mean.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "26; mean 52; variance 338"
+        ],
+        [
+          "B",
+          "26; mean 78; variance 676"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P8",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 28 observations, mean 56, population variance 392; group B has 56, mean 84, population variance 784. Find combined population variance (exact fraction if needed).",
+    "options": [
+      "588",
+      "1176",
+      "196",
+      "7448/9",
+      "1960/3"
+    ],
+    "answer": "7448/9",
+    "solution": "Combined mean=224/3. Combined second moment=19208/3; subtract squared combined mean to get 7448/9.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "28; mean 56; variance 392"
+        ],
+        [
+          "B",
+          "56; mean 84; variance 784"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P9",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 30 observations, mean 60, population variance 450; group B has 30, mean 90, population variance 900. Find combined population variance (exact fraction if needed).",
+    "options": [
+      "675",
+      "1350",
+      "225",
+      "750",
+      "900"
+    ],
+    "answer": "900",
+    "solution": "Combined mean=75. Combined second moment=6525; subtract squared combined mean to get 900.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "30; mean 60; variance 450"
+        ],
+        [
+          "B",
+          "30; mean 90; variance 900"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-25-3-P10",
+    "concept": "QA06-25-3",
+    "type": "Pooled population variance",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Group A has 32 observations, mean 64, population variance 512; group B has 32, mean 96, population variance 1024. Find combined mean.",
+    "options": [
+      "80",
+      "768",
+      "1536",
+      "256",
+      "2560/3"
+    ],
+    "answer": "80",
+    "solution": "Combined mean=80. Use weighted mean.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "A",
+          "32; mean 64; variance 512"
+        ],
+        [
+          "B",
+          "32; mean 96; variance 1024"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P1",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 10 engineers and 4 designers. Find probability both professions are represented.",
+    "options": [
+      "30/91",
+      "5/7",
+      "60/91",
+      "45/91",
+      "1/2"
+    ],
+    "answer": "60/91",
+    "solution": "Allowed subsets=240; total sample space=364; probability=60/91.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "10"
+        ],
+        [
+          "Designers",
+          "4"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P2",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 11 engineers and 5 designers. Given at least one engineer is included, find probability all three are engineers.",
+    "options": [
+      "33/112",
+      "11/16",
+      "55/112",
+      "3/10",
+      "1/2"
+    ],
+    "answer": "3/10",
+    "solution": "Allowed subsets=165; restricted sample space=550; probability=3/10.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "11"
+        ],
+        [
+          "Designers",
+          "5"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P3",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 12 engineers and 6 designers. Find probability exactly two are engineers.",
+    "options": [
+      "55/204",
+      "2/3",
+      "1/2",
+      "1/3",
+      "33/68"
+    ],
+    "answer": "33/68",
+    "solution": "Allowed subsets=396; total sample space=816; probability=33/68.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "12"
+        ],
+        [
+          "Designers",
+          "6"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P4",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 13 engineers and 7 designers. Find probability both professions are represented.",
+    "options": [
+      "273/380",
+      "143/570",
+      "13/20",
+      "91/190",
+      "1/2"
+    ],
+    "answer": "273/380",
+    "solution": "Allowed subsets=819; total sample space=1140; probability=273/380.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "13"
+        ],
+        [
+          "Designers",
+          "7"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P5",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 14 engineers and 4 designers. Given at least one engineer is included, find probability all three are engineers.",
+    "options": [
+      "91/204",
+      "13/29",
+      "7/9",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "13/29",
+    "solution": "Allowed subsets=364; restricted sample space=812; probability=13/29.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "14"
+        ],
+        [
+          "Designers",
+          "4"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P6",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 15 engineers and 5 designers. Find probability exactly two are engineers.",
+    "options": [
+      "91/228",
+      "3/4",
+      "35/76",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "35/76",
+    "solution": "Allowed subsets=525; total sample space=1140; probability=35/76.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "15"
+        ],
+        [
+          "Designers",
+          "5"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P7",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 16 engineers and 6 designers. Find probability both professions are represented.",
+    "options": [
+      "4/11",
+      "8/11",
+      "36/77",
+      "48/77",
+      "1/2"
+    ],
+    "answer": "48/77",
+    "solution": "Allowed subsets=960; total sample space=1540; probability=48/77.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "16"
+        ],
+        [
+          "Designers",
+          "6"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P8",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 17 engineers and 7 designers. Given at least one engineer is included, find probability all three are engineers.",
+    "options": [
+      "85/253",
+      "17/24",
+      "119/253",
+      "1/2",
+      "40/117"
+    ],
+    "answer": "40/117",
+    "solution": "Allowed subsets=680; restricted sample space=1989; probability=40/117.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "17"
+        ],
+        [
+          "Designers",
+          "7"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P9",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 18 engineers and 4 designers. Find probability exactly two are engineers.",
+    "options": [
+      "153/385",
+      "204/385",
+      "9/11",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "153/385",
+    "solution": "Allowed subsets=612; total sample space=1540; probability=153/385.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "18"
+        ],
+        [
+          "Designers",
+          "4"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-1-P10",
+    "concept": "QA06-26-1",
+    "type": "Mixed counting and conditional probability",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random three-person committee is selected from 19 engineers and 5 designers. Find probability both professions are represented.",
+    "options": [
+      "969/2024",
+      "95/184",
+      "19/24",
+      "855/2024",
+      "1/2"
+    ],
+    "answer": "95/184",
+    "solution": "Allowed subsets=1045; total sample space=2024; probability=95/184.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Engineers",
+          "19"
+        ],
+        [
+          "Designers",
+          "5"
+        ],
+        [
+          "Committee",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P1",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 28 members averaging 37 points; club B has 21 averaging 31. Their 7 shared members average 25 points, with identical points in both records. Find the total points of distinct members.",
+    "options": [
+      "49",
+      "1687",
+      "241/7",
+      "1512",
+      "216/7"
+    ],
+    "answer": "1512",
+    "solution": "Unique count=42; unique total=1036+651−175=1512. Answer=1512.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "28; mean 37"
+        ],
+        [
+          "B",
+          "21; mean 31"
+        ],
+        [
+          "Both",
+          "7; mean 25"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P2",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 32 members averaging 38 points; club B has 24 averaging 32. Their 8 shared members average 26 points, with identical points in both records. Find the mean points per distinct member (exact fraction if needed).",
+    "options": [
+      "56",
+      "1984",
+      "248/7",
+      "222/7",
+      "37"
+    ],
+    "answer": "37",
+    "solution": "Unique count=48; unique total=1216+768−208=1776. Mean=1776/48=37.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "32; mean 38"
+        ],
+        [
+          "B",
+          "24; mean 32"
+        ],
+        [
+          "Both",
+          "8; mean 26"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P3",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 36 members averaging 39 points; club B has 27 averaging 33. Their 9 shared members average 27 points, with identical points in both records. Find the distinct member count.",
+    "options": [
+      "54",
+      "63",
+      "2295",
+      "255/7",
+      "228/7"
+    ],
+    "answer": "54",
+    "solution": "Unique count=54; unique total=1404+891−243=2052. Answer=54.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "36; mean 39"
+        ],
+        [
+          "B",
+          "27; mean 33"
+        ],
+        [
+          "Both",
+          "9; mean 27"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P4",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 40 members averaging 40 points; club B has 30 averaging 34. Their 10 shared members average 28 points, with identical points in both records. Find the total points of distinct members.",
+    "options": [
+      "70",
+      "2340",
+      "2620",
+      "262/7",
+      "234/7"
+    ],
+    "answer": "2340",
+    "solution": "Unique count=60; unique total=1600+1020−280=2340. Answer=2340.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "40; mean 40"
+        ],
+        [
+          "B",
+          "30; mean 34"
+        ],
+        [
+          "Both",
+          "10; mean 28"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P5",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 44 members averaging 41 points; club B has 33 averaging 35. Their 11 shared members average 29 points, with identical points in both records. Find the mean points per distinct member (exact fraction if needed).",
+    "options": [
+      "77",
+      "2959",
+      "40",
+      "269/7",
+      "240/7"
+    ],
+    "answer": "40",
+    "solution": "Unique count=66; unique total=1804+1155−319=2640. Mean=2640/66=40.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "44; mean 41"
+        ],
+        [
+          "B",
+          "33; mean 35"
+        ],
+        [
+          "Both",
+          "11; mean 29"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P6",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 48 members averaging 42 points; club B has 36 averaging 36. Their 12 shared members average 30 points, with identical points in both records. Find the distinct member count.",
+    "options": [
+      "84",
+      "3312",
+      "276/7",
+      "72",
+      "246/7"
+    ],
+    "answer": "72",
+    "solution": "Unique count=72; unique total=2016+1296−360=2952. Answer=72.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "48; mean 42"
+        ],
+        [
+          "B",
+          "36; mean 36"
+        ],
+        [
+          "Both",
+          "12; mean 30"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P7",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 52 members averaging 43 points; club B has 39 averaging 37. Their 13 shared members average 31 points, with identical points in both records. Find the total points of distinct members.",
+    "options": [
+      "91",
+      "3679",
+      "283/7",
+      "36",
+      "3276"
+    ],
+    "answer": "3276",
+    "solution": "Unique count=78; unique total=2236+1443−403=3276. Answer=3276.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "52; mean 43"
+        ],
+        [
+          "B",
+          "39; mean 37"
+        ],
+        [
+          "Both",
+          "13; mean 31"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P8",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 56 members averaging 44 points; club B has 42 averaging 38. Their 14 shared members average 32 points, with identical points in both records. Find the mean points per distinct member (exact fraction if needed).",
+    "options": [
+      "43",
+      "98",
+      "4060",
+      "290/7",
+      "258/7"
+    ],
+    "answer": "43",
+    "solution": "Unique count=84; unique total=2464+1596−448=3612. Mean=3612/84=43.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "56; mean 44"
+        ],
+        [
+          "B",
+          "42; mean 38"
+        ],
+        [
+          "Both",
+          "14; mean 32"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P9",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 60 members averaging 45 points; club B has 45 averaging 39. Their 15 shared members average 33 points, with identical points in both records. Find the distinct member count.",
+    "options": [
+      "105",
+      "90",
+      "4455",
+      "297/7",
+      "264/7"
+    ],
+    "answer": "90",
+    "solution": "Unique count=90; unique total=2700+1755−495=3960. Answer=90.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "60; mean 45"
+        ],
+        [
+          "B",
+          "45; mean 39"
+        ],
+        [
+          "Both",
+          "15; mean 33"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-26-2-P10",
+    "concept": "QA06-26-2",
+    "type": "Mixed sets and statistics",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Club A has 64 members averaging 46 points; club B has 48 averaging 40. Their 16 shared members average 34 points, with identical points in both records. Find the total points of distinct members.",
+    "options": [
+      "112",
+      "4864",
+      "4320",
+      "304/7",
+      "270/7"
+    ],
+    "answer": "4320",
+    "solution": "Unique count=96; unique total=2944+1920−544=4320. Answer=4320.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "overlap"
+        ],
+        [
+          "A",
+          "64; mean 46"
+        ],
+        [
+          "B",
+          "48; mean 40"
+        ],
+        [
+          "Both",
+          "16; mean 34"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P1",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random 3-person subset is chosen from 9 seniors and 15 juniors. Find expected junior count (exact fraction if needed).",
+    "options": [
+      "3/8",
+      "5/8",
+      "9/8",
+      "3",
+      "15/8"
+    ],
+    "answer": "15/8",
+    "solution": "Linearity: 3×15/24=15/8.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "9"
+        ],
+        [
+          "Group B",
+          "15"
+        ],
+        [
+          "Sample",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P2",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "From 10 red and 17 blue balls, 4 are drawn uniformly in sequence without replacement. Find unconditional probability the last draw is red.",
+    "options": [
+      "10/27",
+      "17/27",
+      "1",
+      "0",
+      "1/2"
+    ],
+    "answer": "10/27",
+    "solution": "Each draw position has the same marginal distribution: 10/27=10/27.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "10"
+        ],
+        [
+          "Group B",
+          "17"
+        ],
+        [
+          "Sample",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P3",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniform sample of 2 balls is taken without replacement from 11 red and 19 blue balls. Find expected red count (exact fraction if needed).",
+    "options": [
+      "11/30",
+      "11/15",
+      "19/30",
+      "19/15",
+      "2"
+    ],
+    "answer": "11/15",
+    "solution": "Linearity: 2×11/30=11/15.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "11"
+        ],
+        [
+          "Group B",
+          "19"
+        ],
+        [
+          "Sample",
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P4",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random 3-person subset is chosen from 12 seniors and 21 juniors. Find expected junior count (exact fraction if needed).",
+    "options": [
+      "4/11",
+      "7/11",
+      "21/11",
+      "12/11",
+      "3"
+    ],
+    "answer": "21/11",
+    "solution": "Linearity: 3×21/33=21/11.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "12"
+        ],
+        [
+          "Group B",
+          "21"
+        ],
+        [
+          "Sample",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P5",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "From 13 red and 23 blue balls, 4 are drawn uniformly in sequence without replacement. Find unconditional probability the last draw is red.",
+    "options": [
+      "23/36",
+      "1",
+      "0",
+      "13/36",
+      "1/2"
+    ],
+    "answer": "13/36",
+    "solution": "Each draw position has the same marginal distribution: 13/36=13/36.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "13"
+        ],
+        [
+          "Group B",
+          "23"
+        ],
+        [
+          "Sample",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P6",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniform sample of 2 balls is taken without replacement from 14 red and 25 blue balls. Find expected red count (exact fraction if needed).",
+    "options": [
+      "14/39",
+      "25/39",
+      "50/39",
+      "2",
+      "28/39"
+    ],
+    "answer": "28/39",
+    "solution": "Linearity: 2×14/39=28/39.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "14"
+        ],
+        [
+          "Group B",
+          "25"
+        ],
+        [
+          "Sample",
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P7",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random 3-person subset is chosen from 15 seniors and 27 juniors. Find expected junior count (exact fraction if needed).",
+    "options": [
+      "27/14",
+      "5/14",
+      "9/14",
+      "15/14",
+      "3"
+    ],
+    "answer": "27/14",
+    "solution": "Linearity: 3×27/42=27/14.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "15"
+        ],
+        [
+          "Group B",
+          "27"
+        ],
+        [
+          "Sample",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P8",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "From 16 red and 29 blue balls, 4 are drawn uniformly in sequence without replacement. Find unconditional probability the last draw is red.",
+    "options": [
+      "29/45",
+      "16/45",
+      "1",
+      "0",
+      "1/2"
+    ],
+    "answer": "16/45",
+    "solution": "Each draw position has the same marginal distribution: 16/45=16/45.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "16"
+        ],
+        [
+          "Group B",
+          "29"
+        ],
+        [
+          "Sample",
+          "4"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P9",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniform sample of 2 balls is taken without replacement from 17 red and 31 blue balls. Find expected red count (exact fraction if needed).",
+    "options": [
+      "17/48",
+      "31/48",
+      "17/24",
+      "31/24",
+      "2"
+    ],
+    "answer": "17/24",
+    "solution": "Linearity: 2×17/48=17/24.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "17"
+        ],
+        [
+          "Group B",
+          "31"
+        ],
+        [
+          "Sample",
+          "2"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-27-1-P10",
+    "concept": "QA06-27-1",
+    "type": "Expectation and mixed sampling",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A uniformly random 3-person subset is chosen from 18 seniors and 33 juniors. Find expected junior count (exact fraction if needed).",
+    "options": [
+      "6/17",
+      "11/17",
+      "18/17",
+      "33/17",
+      "3"
+    ],
+    "answer": "33/17",
+    "solution": "Linearity: 3×33/51=33/17.",
+    "diagram": {
+      "kind": "modern-statistics",
+      "cells": [
+        [
+          "groups"
+        ],
+        [
+          "Group A",
+          "18"
+        ],
+        [
+          "Group B",
+          "33"
+        ],
+        [
+          "Sample",
+          "3"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]

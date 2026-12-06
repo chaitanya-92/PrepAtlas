@@ -1,0 +1,1688 @@
+[
+  {
+    "id": "QA07-28",
+    "title": "Overlapping populations",
+    "concepts": [
+      {
+        "id": "QA07-28-1",
+        "title": "Overlapping groups and hidden intersections",
+        "clue": "Two categories overlap and a total includes people outside both.",
+        "explanation": "Use inclusion–exclusion: both = A+B−(N−neither).",
+        "method": "Recover the overlap before comparing exclusive groups.",
+        "shortcut": "Work with the union first; subtract the overlap once.",
+        "trap": "Never sum overlapping totals as though disjoint.",
+        "seconds": 65,
+        "example": "Training survey: 400 respondents are asked whether they use service A and service B. The categories may overlap. Exactly 80 respondents use neither service. How many use both services?",
+        "answer": "20",
+        "solution": "180+160−(400−80)=20.",
+        "variant": {
+          "question": "Campus survey: 500 respondents are asked whether they use service A and service B. The categories may overlap. Exactly 115 respondents use neither service. How many use exactly one service?",
+          "answer": "295",
+          "solution": "250−90+225−90=295."
+        },
+        "advanced": {
+          "question": "Customer survey: 600 respondents are asked whether they use service A and service B. The categories may overlap. Exactly 156 respondents use neither service. How many use both services? Data: Users of each service (overlap allowed): Service | Users; A | 330; B | 300",
+          "answer": "186",
+          "solution": "330+300−(600−156)=186."
+        },
+        "check": {
+          "question": "Membership survey: 700 respondents are asked whether they use service A and service B. The categories may overlap. Exactly 140 respondents use neither service. How many use exactly one service?",
+          "answer": "420",
+          "feedback": "420−140+280−140=420."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Users of each service (overlap allowed)",
+                "cells": [
+                  [
+                    "Service",
+                    "Users"
+                  ],
+                  [
+                    "A",
+                    "180"
+                  ],
+                  [
+                    "B",
+                    "160"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Users of each service (overlap allowed)",
+                "cells": [
+                  [
+                    "Service",
+                    "Users"
+                  ],
+                  [
+                    "A",
+                    "250"
+                  ],
+                  [
+                    "B",
+                    "225"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Users of each service (overlap allowed)",
+                "cells": [
+                  [
+                    "Service",
+                    "Users"
+                  ],
+                  [
+                    "A",
+                    "420"
+                  ],
+                  [
+                    "B",
+                    "280"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-28-2",
+        "title": "Conditional proportions and denominator selection",
+        "clue": "A question asks for a share within a subgroup of overlapping categories.",
+        "explanation": "Conditional share = intersection / conditioning group ×100.",
+        "method": "Construct the four disjoint groups and identify the denominator.",
+        "shortcut": "When comparing ratios, cross-multiply before division.",
+        "trap": "A share of the whole is different from a share of one group.",
+        "seconds": 70,
+        "example": "Training survey: 400 respondents are asked whether they use service A and service B. The categories may overlap. Exactly 80 respondents use neither service. What percentage of A users also use B? Round to two decimals.",
+        "answer": "11.11",
+        "solution": "20/180×100≈11.11%.",
+        "variant": {
+          "question": "Campus survey: 500 respondents are asked whether they use service A and service B. The categories may overlap. Exactly 115 respondents use neither service. What percentage of all respondents use exactly one service? Round to two decimals.",
+          "answer": "59",
+          "solution": "295/500×100≈59%."
+        },
+        "advanced": {
+          "question": "Customer survey: 600 respondents are asked whether they use service A and service B. The categories may overlap. Exactly 156 respondents use neither service. What percentage of A users also use B? Round to two decimals. Data: Users of each service (overlap allowed): Service | Users; A | 330; B | 300",
+          "answer": "56.36",
+          "solution": "186/330×100≈56.36%."
+        },
+        "check": {
+          "question": "Membership survey: 700 respondents are asked whether they use service A and service B. The categories may overlap. Exactly 140 respondents use neither service. What percentage of all respondents use exactly one service? Round to two decimals.",
+          "answer": "60",
+          "feedback": "420/700×100≈60%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Users of each service (overlap allowed)",
+                "cells": [
+                  [
+                    "Service",
+                    "Users"
+                  ],
+                  [
+                    "A",
+                    "180"
+                  ],
+                  [
+                    "B",
+                    "160"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Users of each service (overlap allowed)",
+                "cells": [
+                  [
+                    "Service",
+                    "Users"
+                  ],
+                  [
+                    "A",
+                    "250"
+                  ],
+                  [
+                    "B",
+                    "225"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Users of each service (overlap allowed)",
+                "cells": [
+                  [
+                    "Service",
+                    "Users"
+                  ],
+                  [
+                    "A",
+                    "420"
+                  ],
+                  [
+                    "B",
+                    "280"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-29",
+    "title": "Multi-stage conversion funnels",
+    "concepts": [
+      {
+        "id": "QA07-29-1",
+        "title": "Sequential conversion funnels",
+        "clue": "Volumes and successive conversion rates are reported across categories.",
+        "explanation": "Multiply each stage rate by its own incoming count; aggregate counts rather than rates.",
+        "method": "Recover intermediate counts then final outcomes.",
+        "shortcut": "Cancel percentage factors early.",
+        "trap": "Do not add conversion percentages or apply both to the original population.",
+        "seconds": 65,
+        "example": "Three channels attract prospects. The bar chart shows incoming prospects; the table gives qualification rates (of incoming prospects) and purchase rates (of qualified prospects). In the proposed scenario B's purchase rate rises by 5 percentage points; everything else stays fixed. Find the total qualified prospects.",
+        "answer": "7100",
+        "solution": "Qualification counts: 1600+4000+1500=7100.",
+        "variant": {
+          "question": "Three channels attract prospects. The bar chart shows incoming prospects; the table gives qualification rates (of incoming prospects) and purchase rates (of qualified prospects). In the proposed scenario B's purchase rate rises by 10 percentage points; everything else stays fixed. How many purchases were made across all channels?",
+          "answer": "4575",
+          "solution": "Purchases: 1125+2250+1200=4575."
+        },
+        "advanced": {
+          "question": "Three channels attract prospects. The bar chart shows incoming prospects; the table gives qualification rates (of incoming prospects) and purchase rates (of qualified prospects). In the proposed scenario B's purchase rate rises by 5 percentage points; everything else stays fixed. Find the total qualified prospects. Data: Incoming prospects: Channel | Prospects; A | 6000; B | 12000; C | 7000. Sequential rates: Channel | Qualified (%) | Purchase of qualified (%); A | 60 | 40; B | 40 | 60; C | 50 | 40",
+          "answer": "11900",
+          "solution": "Qualification counts: 3600+4800+3500=11900."
+        },
+        "check": {
+          "question": "Three channels attract prospects. The bar chart shows incoming prospects; the table gives qualification rates (of incoming prospects) and purchase rates (of qualified prospects). In the proposed scenario B's purchase rate rises by 10 percentage points; everything else stays fixed. How many purchases were made across all channels?",
+          "answer": "6660",
+          "feedback": "Purchases: 980+2800+2880=6660."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Incoming prospects",
+                "cells": [
+                  [
+                    "Channel",
+                    "Prospects"
+                  ],
+                  [
+                    "A",
+                    "4000"
+                  ],
+                  [
+                    "B",
+                    "8000"
+                  ],
+                  [
+                    "C",
+                    "5000"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Sequential rates",
+                "cells": [
+                  [
+                    "Channel",
+                    "Qualified (%)",
+                    "Purchase of qualified (%)"
+                  ],
+                  [
+                    "A",
+                    "40",
+                    "50"
+                  ],
+                  [
+                    "B",
+                    "50",
+                    "40"
+                  ],
+                  [
+                    "C",
+                    "30",
+                    "60"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Incoming prospects",
+                "cells": [
+                  [
+                    "Channel",
+                    "Prospects"
+                  ],
+                  [
+                    "A",
+                    "5000"
+                  ],
+                  [
+                    "B",
+                    "10000"
+                  ],
+                  [
+                    "C",
+                    "6000"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Sequential rates",
+                "cells": [
+                  [
+                    "Channel",
+                    "Qualified (%)",
+                    "Purchase of qualified (%)"
+                  ],
+                  [
+                    "A",
+                    "50",
+                    "45"
+                  ],
+                  [
+                    "B",
+                    "45",
+                    "50"
+                  ],
+                  [
+                    "C",
+                    "40",
+                    "50"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Incoming prospects",
+                "cells": [
+                  [
+                    "Channel",
+                    "Prospects"
+                  ],
+                  [
+                    "A",
+                    "7000"
+                  ],
+                  [
+                    "B",
+                    "14000"
+                  ],
+                  [
+                    "C",
+                    "8000"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Sequential rates",
+                "cells": [
+                  [
+                    "Channel",
+                    "Qualified (%)",
+                    "Purchase of qualified (%)"
+                  ],
+                  [
+                    "A",
+                    "40",
+                    "35"
+                  ],
+                  [
+                    "B",
+                    "50",
+                    "40"
+                  ],
+                  [
+                    "C",
+                    "60",
+                    "60"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-29-2",
+        "title": "Weighted conversion and counterfactual rates",
+        "clue": "A rate changes in one channel while all other conditions stay fixed.",
+        "explanation": "Recompute only the affected contribution; new aggregate = old aggregate + incremental contribution.",
+        "method": "Calculate baseline and incremental changes separately.",
+        "shortcut": "Use delta = incoming count × rate change.",
+        "trap": "Percentage points and percentage growth are distinct.",
+        "seconds": 75,
+        "example": "Three channels attract prospects. The bar chart shows incoming prospects; the table gives qualification rates (of incoming prospects) and purchase rates (of qualified prospects). In the proposed scenario B's purchase rate rises by 5 percentage points; everything else stays fixed. Find the overall purchase rate among incoming prospects, rounded to two decimals.",
+        "answer": "19.41",
+        "solution": "3300/17000×100≈19.41%.",
+        "variant": {
+          "question": "Three channels attract prospects. The bar chart shows incoming prospects; the table gives qualification rates (of incoming prospects) and purchase rates (of qualified prospects). In the proposed scenario B's purchase rate rises by 10 percentage points; everything else stays fixed. After the proposed change, find the overall purchase rate among incoming prospects, rounded to two decimals.",
+          "answer": "23.93",
+          "solution": "Extra purchases B=4500×10/100=450; new rate (4575+450)/21000×100≈23.93%."
+        },
+        "advanced": {
+          "question": "Three channels attract prospects. The bar chart shows incoming prospects; the table gives qualification rates (of incoming prospects) and purchase rates (of qualified prospects). In the proposed scenario B's purchase rate rises by 5 percentage points; everything else stays fixed. Find the overall purchase rate among incoming prospects, rounded to two decimals. Data: Incoming prospects: Channel | Prospects; A | 6000; B | 12000; C | 7000. Sequential rates: Channel | Qualified (%) | Purchase of qualified (%); A | 60 | 40; B | 40 | 60; C | 50 | 40",
+          "answer": "22.88",
+          "solution": "5720/25000×100≈22.88%."
+        },
+        "check": {
+          "question": "Three channels attract prospects. The bar chart shows incoming prospects; the table gives qualification rates (of incoming prospects) and purchase rates (of qualified prospects). In the proposed scenario B's purchase rate rises by 10 percentage points; everything else stays fixed. After the proposed change, find the overall purchase rate among incoming prospects, rounded to two decimals.",
+          "answer": "25.38",
+          "feedback": "Extra purchases B=7000×10/100=700; new rate (6660+700)/29000×100≈25.38%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Incoming prospects",
+                "cells": [
+                  [
+                    "Channel",
+                    "Prospects"
+                  ],
+                  [
+                    "A",
+                    "4000"
+                  ],
+                  [
+                    "B",
+                    "8000"
+                  ],
+                  [
+                    "C",
+                    "5000"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Sequential rates",
+                "cells": [
+                  [
+                    "Channel",
+                    "Qualified (%)",
+                    "Purchase of qualified (%)"
+                  ],
+                  [
+                    "A",
+                    "40",
+                    "50"
+                  ],
+                  [
+                    "B",
+                    "50",
+                    "40"
+                  ],
+                  [
+                    "C",
+                    "30",
+                    "60"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Incoming prospects",
+                "cells": [
+                  [
+                    "Channel",
+                    "Prospects"
+                  ],
+                  [
+                    "A",
+                    "5000"
+                  ],
+                  [
+                    "B",
+                    "10000"
+                  ],
+                  [
+                    "C",
+                    "6000"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Sequential rates",
+                "cells": [
+                  [
+                    "Channel",
+                    "Qualified (%)",
+                    "Purchase of qualified (%)"
+                  ],
+                  [
+                    "A",
+                    "50",
+                    "45"
+                  ],
+                  [
+                    "B",
+                    "45",
+                    "50"
+                  ],
+                  [
+                    "C",
+                    "40",
+                    "50"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Incoming prospects",
+                "cells": [
+                  [
+                    "Channel",
+                    "Prospects"
+                  ],
+                  [
+                    "A",
+                    "7000"
+                  ],
+                  [
+                    "B",
+                    "14000"
+                  ],
+                  [
+                    "C",
+                    "8000"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Sequential rates",
+                "cells": [
+                  [
+                    "Channel",
+                    "Qualified (%)",
+                    "Purchase of qualified (%)"
+                  ],
+                  [
+                    "A",
+                    "40",
+                    "35"
+                  ],
+                  [
+                    "B",
+                    "50",
+                    "40"
+                  ],
+                  [
+                    "C",
+                    "60",
+                    "60"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-30",
+    "title": "Inventory and revenue reconciliation",
+    "concepts": [
+      {
+        "id": "QA07-30-1",
+        "title": "Inventory flow and missing observations",
+        "clue": "Opening, incoming, sold and closing quantities obey a balance.",
+        "explanation": "Closing = opening + receipts − sales; next opening equals previous closing.",
+        "method": "Reconstruct missing entries in chronological order.",
+        "shortcut": "Use telescoping totals across periods.",
+        "trap": "Do not add opening balances as independent receipts.",
+        "seconds": 65,
+        "example": "A store tracks inventory over three periods. No loss or adjustment occurs. Each period starts with the previous period's closing inventory. The question marks indicate missing values. Find missing sales in P2.",
+        "answer": "120",
+        "solution": "P1 closing=100. P2 sales=100+140−120=120.",
+        "variant": {
+          "question": "A store tracks inventory over three periods. No loss or adjustment occurs. Each period starts with the previous period's closing inventory. The question marks indicate missing values. Find closing inventory in P3.",
+          "answer": "125",
+          "solution": "150+250−275=125."
+        },
+        "advanced": {
+          "question": "A store tracks inventory over three periods. No loss or adjustment occurs. Each period starts with the previous period's closing inventory. The question marks indicate missing values. Find missing sales in P2. Data: Inventory records (units): Period | Opening | Receipts | Sales | Closing; P1 | 180 | 240 | 270 | ?; P2 | ? | 210 | ? | 180; P3 | 180 | 300 | 330 | ?. Realised sale price per unit (₹): Period | Price; P1 | 22; P2 | 34; P3 | 27",
+          "answer": "180",
+          "solution": "P1 closing=150. P2 sales=150+210−180=180."
+        },
+        "check": {
+          "question": "A store tracks inventory over three periods. No loss or adjustment occurs. Each period starts with the previous period's closing inventory. The question marks indicate missing values. Find closing inventory in P3.",
+          "answer": "175",
+          "feedback": "210+350−385=175."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "data-table",
+                "title": "Inventory records (units)",
+                "cells": [
+                  [
+                    "Period",
+                    "Opening",
+                    "Receipts",
+                    "Sales",
+                    "Closing"
+                  ],
+                  [
+                    "P1",
+                    "120",
+                    "160",
+                    "180",
+                    "?"
+                  ],
+                  [
+                    "P2",
+                    "?",
+                    "140",
+                    "?",
+                    "120"
+                  ],
+                  [
+                    "P3",
+                    "120",
+                    "200",
+                    "220",
+                    "?"
+                  ]
+                ]
+              },
+              {
+                "kind": "di-line-single",
+                "title": "Realised sale price per unit (₹)",
+                "cells": [
+                  [
+                    "Period",
+                    "Price"
+                  ],
+                  [
+                    "P1",
+                    "20"
+                  ],
+                  [
+                    "P2",
+                    "30"
+                  ],
+                  [
+                    "P3",
+                    "25"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "data-table",
+                "title": "Inventory records (units)",
+                "cells": [
+                  [
+                    "Period",
+                    "Opening",
+                    "Receipts",
+                    "Sales",
+                    "Closing"
+                  ],
+                  [
+                    "P1",
+                    "150",
+                    "200",
+                    "225",
+                    "?"
+                  ],
+                  [
+                    "P2",
+                    "?",
+                    "175",
+                    "?",
+                    "150"
+                  ],
+                  [
+                    "P3",
+                    "150",
+                    "250",
+                    "275",
+                    "?"
+                  ]
+                ]
+              },
+              {
+                "kind": "di-line-single",
+                "title": "Realised sale price per unit (₹)",
+                "cells": [
+                  [
+                    "Period",
+                    "Price"
+                  ],
+                  [
+                    "P1",
+                    "21"
+                  ],
+                  [
+                    "P2",
+                    "32"
+                  ],
+                  [
+                    "P3",
+                    "26"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "data-table",
+                "title": "Inventory records (units)",
+                "cells": [
+                  [
+                    "Period",
+                    "Opening",
+                    "Receipts",
+                    "Sales",
+                    "Closing"
+                  ],
+                  [
+                    "P1",
+                    "210",
+                    "280",
+                    "315",
+                    "?"
+                  ],
+                  [
+                    "P2",
+                    "?",
+                    "245",
+                    "?",
+                    "210"
+                  ],
+                  [
+                    "P3",
+                    "210",
+                    "350",
+                    "385",
+                    "?"
+                  ]
+                ]
+              },
+              {
+                "kind": "di-line-single",
+                "title": "Realised sale price per unit (₹)",
+                "cells": [
+                  [
+                    "Period",
+                    "Price"
+                  ],
+                  [
+                    "P1",
+                    "23"
+                  ],
+                  [
+                    "P2",
+                    "36"
+                  ],
+                  [
+                    "P3",
+                    "28"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-30-2",
+        "title": "Inventory turnover and weighted unit rates",
+        "clue": "Sales volume and selling price change over periods.",
+        "explanation": "Revenue = sum of quantity × price; weighted realised price = total revenue/total sales.",
+        "method": "First reconstruct quantities, then join to price data.",
+        "shortcut": "Use changes in revenue and quantity separately.",
+        "trap": "A simple mean of prices need not equal realised price.",
+        "seconds": 75,
+        "example": "A store tracks inventory over three periods. No loss or adjustment occurs. Each period starts with the previous period's closing inventory. The question marks indicate missing values. Find combined sales revenue in rupees.",
+        "answer": "12700",
+        "solution": "Revenue=3600+3600+5500=12700.",
+        "variant": {
+          "question": "A store tracks inventory over three periods. No loss or adjustment occurs. Each period starts with the previous period's closing inventory. The question marks indicate missing values. Find weighted realised selling price per unit, rounded to two decimals.",
+          "answer": "25.65",
+          "solution": "16675/650≈25.65."
+        },
+        "advanced": {
+          "question": "A store tracks inventory over three periods. No loss or adjustment occurs. Each period starts with the previous period's closing inventory. The question marks indicate missing values. Find combined sales revenue in rupees. Data: Inventory records (units): Period | Opening | Receipts | Sales | Closing; P1 | 180 | 240 | 270 | ?; P2 | ? | 210 | ? | 180; P3 | 180 | 300 | 330 | ?. Realised sale price per unit (₹): Period | Price; P1 | 22; P2 | 34; P3 | 27",
+          "answer": "20970",
+          "solution": "Revenue=5940+6120+8910=20970."
+        },
+        "check": {
+          "question": "A store tracks inventory over three periods. No loss or adjustment occurs. Each period starts with the previous period's closing inventory. The question marks indicate missing values. Find weighted realised selling price per unit, rounded to two decimals.",
+          "answer": "28.12",
+          "feedback": "25585/910≈28.12."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "data-table",
+                "title": "Inventory records (units)",
+                "cells": [
+                  [
+                    "Period",
+                    "Opening",
+                    "Receipts",
+                    "Sales",
+                    "Closing"
+                  ],
+                  [
+                    "P1",
+                    "120",
+                    "160",
+                    "180",
+                    "?"
+                  ],
+                  [
+                    "P2",
+                    "?",
+                    "140",
+                    "?",
+                    "120"
+                  ],
+                  [
+                    "P3",
+                    "120",
+                    "200",
+                    "220",
+                    "?"
+                  ]
+                ]
+              },
+              {
+                "kind": "di-line-single",
+                "title": "Realised sale price per unit (₹)",
+                "cells": [
+                  [
+                    "Period",
+                    "Price"
+                  ],
+                  [
+                    "P1",
+                    "20"
+                  ],
+                  [
+                    "P2",
+                    "30"
+                  ],
+                  [
+                    "P3",
+                    "25"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "data-table",
+                "title": "Inventory records (units)",
+                "cells": [
+                  [
+                    "Period",
+                    "Opening",
+                    "Receipts",
+                    "Sales",
+                    "Closing"
+                  ],
+                  [
+                    "P1",
+                    "150",
+                    "200",
+                    "225",
+                    "?"
+                  ],
+                  [
+                    "P2",
+                    "?",
+                    "175",
+                    "?",
+                    "150"
+                  ],
+                  [
+                    "P3",
+                    "150",
+                    "250",
+                    "275",
+                    "?"
+                  ]
+                ]
+              },
+              {
+                "kind": "di-line-single",
+                "title": "Realised sale price per unit (₹)",
+                "cells": [
+                  [
+                    "Period",
+                    "Price"
+                  ],
+                  [
+                    "P1",
+                    "21"
+                  ],
+                  [
+                    "P2",
+                    "32"
+                  ],
+                  [
+                    "P3",
+                    "26"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "data-table",
+                "title": "Inventory records (units)",
+                "cells": [
+                  [
+                    "Period",
+                    "Opening",
+                    "Receipts",
+                    "Sales",
+                    "Closing"
+                  ],
+                  [
+                    "P1",
+                    "210",
+                    "280",
+                    "315",
+                    "?"
+                  ],
+                  [
+                    "P2",
+                    "?",
+                    "245",
+                    "?",
+                    "210"
+                  ],
+                  [
+                    "P3",
+                    "210",
+                    "350",
+                    "385",
+                    "?"
+                  ]
+                ]
+              },
+              {
+                "kind": "di-line-single",
+                "title": "Realised sale price per unit (₹)",
+                "cells": [
+                  [
+                    "Period",
+                    "Price"
+                  ],
+                  [
+                    "P1",
+                    "23"
+                  ],
+                  [
+                    "P2",
+                    "36"
+                  ],
+                  [
+                    "P3",
+                    "28"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-31",
+    "title": "Profit target and pricing constraints",
+    "concepts": [
+      {
+        "id": "QA07-31-1",
+        "title": "Volume, cost and margin decomposition",
+        "clue": "A business reports quantities, prices and per-unit costs separately.",
+        "explanation": "Compute quantity × price and quantity × cost; profit is the difference.",
+        "method": "Match product codes and calculate contributions.",
+        "shortcut": "Use baseline plus incremental changes for price or cost changes.",
+        "trap": "Profit margin divides by revenue; markup divides by cost.",
+        "seconds": 70,
+        "example": "A business sells all units shown in the volume graph. Unit prices and costs are in the table. Only product B's selling price may change; quantities and costs are fixed. Management targets a total profit of ₹6600. Find original total profit in rupees.",
+        "answer": "6200",
+        "solution": "Revenue 20800−cost 14600=6200.",
+        "variant": {
+          "question": "A business sells all units shown in the volume graph. Unit prices and costs are in the table. Only product B's selling price may change; quantities and costs are fixed. Management targets a total profit of ₹8650. Find original profit margin, rounded to two decimals.",
+          "answer": "30.26",
+          "solution": "8050/26600×100≈30.26%."
+        },
+        "advanced": {
+          "question": "A business sells all units shown in the volume graph. Unit prices and costs are in the table. Only product B's selling price may change; quantities and costs are fixed. Management targets a total profit of ₹10860. Find original total profit in rupees. Data: Sales quantities: Product | Units; A | 60; B | 120; C | 180. Unit economics (₹): Product | Price | Cost; A | 64 | 42; B | 84 | 52; C | 104 | 77",
+          "answer": "10020",
+          "solution": "Revenue 32640−cost 22620=10020."
+        },
+        "check": {
+          "question": "A business sells all units shown in the volume graph. Unit prices and costs are in the table. Only product B's selling price may change; quantities and costs are fixed. Management targets a total profit of ₹13230. Find original profit margin, rounded to two decimals.",
+          "answer": "31.12",
+          "feedback": "12110/38920×100≈31.12%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Sales quantities",
+                "cells": [
+                  [
+                    "Product",
+                    "Units"
+                  ],
+                  [
+                    "A",
+                    "40"
+                  ],
+                  [
+                    "B",
+                    "80"
+                  ],
+                  [
+                    "C",
+                    "120"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Unit economics (₹)",
+                "cells": [
+                  [
+                    "Product",
+                    "Price",
+                    "Cost"
+                  ],
+                  [
+                    "A",
+                    "60",
+                    "40"
+                  ],
+                  [
+                    "B",
+                    "80",
+                    "50"
+                  ],
+                  [
+                    "C",
+                    "100",
+                    "75"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Sales quantities",
+                "cells": [
+                  [
+                    "Product",
+                    "Units"
+                  ],
+                  [
+                    "A",
+                    "50"
+                  ],
+                  [
+                    "B",
+                    "100"
+                  ],
+                  [
+                    "C",
+                    "150"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Unit economics (₹)",
+                "cells": [
+                  [
+                    "Product",
+                    "Price",
+                    "Cost"
+                  ],
+                  [
+                    "A",
+                    "62",
+                    "41"
+                  ],
+                  [
+                    "B",
+                    "82",
+                    "51"
+                  ],
+                  [
+                    "C",
+                    "102",
+                    "76"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Sales quantities",
+                "cells": [
+                  [
+                    "Product",
+                    "Units"
+                  ],
+                  [
+                    "A",
+                    "70"
+                  ],
+                  [
+                    "B",
+                    "140"
+                  ],
+                  [
+                    "C",
+                    "210"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Unit economics (₹)",
+                "cells": [
+                  [
+                    "Product",
+                    "Price",
+                    "Cost"
+                  ],
+                  [
+                    "A",
+                    "66",
+                    "43"
+                  ],
+                  [
+                    "B",
+                    "86",
+                    "53"
+                  ],
+                  [
+                    "C",
+                    "106",
+                    "78"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-31-2",
+        "title": "Profit target and constrained pricing",
+        "clue": "A target aggregate profit or margin determines an unknown price.",
+        "explanation": "Solve the target equation with all other quantities and rates fixed.",
+        "method": "Find required additional profit or revenue, then divide by affected quantity.",
+        "shortcut": "For margin m, required revenue = cost/(1−m).",
+        "trap": "A target margin increase is not a direct price increase.",
+        "seconds": 80,
+        "example": "A business sells all units shown in the volume graph. Unit prices and costs are in the table. Only product B's selling price may change; quantities and costs are fixed. Management targets a total profit of ₹6600. Find the new selling price per unit of B required to reach the stated profit target.",
+        "answer": "85",
+        "solution": "Extra profit required=6600−6200=400; divide by B volume 80 to get ₹5. New price ₹85.",
+        "variant": {
+          "question": "A business sells all units shown in the volume graph. Unit prices and costs are in the table. Only product B's selling price may change; quantities and costs are fixed. Management targets a total profit of ₹8650. Find the overall profit margin at the target, rounded to two decimals.",
+          "answer": "31.8",
+          "solution": "Target revenue=18550+8650=27200; margin≈31.8%."
+        },
+        "advanced": {
+          "question": "A business sells all units shown in the volume graph. Unit prices and costs are in the table. Only product B's selling price may change; quantities and costs are fixed. Management targets a total profit of ₹10860. Find the new selling price per unit of B required to reach the stated profit target. Data: Sales quantities: Product | Units; A | 60; B | 120; C | 180. Unit economics (₹): Product | Price | Cost; A | 64 | 42; B | 84 | 52; C | 104 | 77",
+          "answer": "91",
+          "solution": "Extra profit required=10860−10020=840; divide by B volume 120 to get ₹7. New price ₹91."
+        },
+        "check": {
+          "question": "A business sells all units shown in the volume graph. Unit prices and costs are in the table. Only product B's selling price may change; quantities and costs are fixed. Management targets a total profit of ₹13230. Find the overall profit margin at the target, rounded to two decimals.",
+          "answer": "33.04",
+          "feedback": "Target revenue=26810+13230=40040; margin≈33.04%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Sales quantities",
+                "cells": [
+                  [
+                    "Product",
+                    "Units"
+                  ],
+                  [
+                    "A",
+                    "40"
+                  ],
+                  [
+                    "B",
+                    "80"
+                  ],
+                  [
+                    "C",
+                    "120"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Unit economics (₹)",
+                "cells": [
+                  [
+                    "Product",
+                    "Price",
+                    "Cost"
+                  ],
+                  [
+                    "A",
+                    "60",
+                    "40"
+                  ],
+                  [
+                    "B",
+                    "80",
+                    "50"
+                  ],
+                  [
+                    "C",
+                    "100",
+                    "75"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Sales quantities",
+                "cells": [
+                  [
+                    "Product",
+                    "Units"
+                  ],
+                  [
+                    "A",
+                    "50"
+                  ],
+                  [
+                    "B",
+                    "100"
+                  ],
+                  [
+                    "C",
+                    "150"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Unit economics (₹)",
+                "cells": [
+                  [
+                    "Product",
+                    "Price",
+                    "Cost"
+                  ],
+                  [
+                    "A",
+                    "62",
+                    "41"
+                  ],
+                  [
+                    "B",
+                    "82",
+                    "51"
+                  ],
+                  [
+                    "C",
+                    "102",
+                    "76"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-single",
+                "title": "Sales quantities",
+                "cells": [
+                  [
+                    "Product",
+                    "Units"
+                  ],
+                  [
+                    "A",
+                    "70"
+                  ],
+                  [
+                    "B",
+                    "140"
+                  ],
+                  [
+                    "C",
+                    "210"
+                  ]
+                ]
+              },
+              {
+                "kind": "data-table",
+                "title": "Unit economics (₹)",
+                "cells": [
+                  [
+                    "Product",
+                    "Price",
+                    "Cost"
+                  ],
+                  [
+                    "A",
+                    "66",
+                    "43"
+                  ],
+                  [
+                    "B",
+                    "86",
+                    "53"
+                  ],
+                  [
+                    "C",
+                    "106",
+                    "78"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-32",
+    "title": "Capacity optimisation and allocation",
+    "concepts": [
+      {
+        "id": "QA07-32-1",
+        "title": "Capacity, demand and constrained allocation",
+        "clue": "Capacity and demand are reported in distinct charts.",
+        "explanation": "Served = min(capacity,demand) when each site acts independently.",
+        "method": "Compute shortages and spare capacity separately, then apply transfer constraints.",
+        "shortcut": "Pool spare capacity only if transfer is expressly allowed.",
+        "trap": "A surplus at one site does not automatically eliminate another site's shortage.",
+        "seconds": 65,
+        "example": "Three service centres face fixed demand. Each centre initially serves only its own customers up to capacity. A pooling scheme then allows up to 60 customers from overloaded centres to be redirected to any centre with spare capacity. Redirection neither creates nor removes demand. How many customers are initially unserved?",
+        "answer": "120",
+        "solution": "Sum local shortages=120.",
+        "variant": {
+          "question": "Three service centres face fixed demand. Each centre initially serves only its own customers up to capacity. A pooling scheme then allows up to 100 customers from overloaded centres to be redirected to any centre with spare capacity. Redirection neither creates nor removes demand. What is the initial total spare capacity?",
+          "answer": "250",
+          "solution": "Sum local spare capacity=250."
+        },
+        "advanced": {
+          "question": "Three service centres face fixed demand. Each centre initially serves only its own customers up to capacity. A pooling scheme then allows up to 150 customers from overloaded centres to be redirected to any centre with spare capacity. Redirection neither creates nor removes demand. How many customers are initially unserved? Data: Local capacity and demand: Centre | Capacity | Demand; A | 660 | 480; B | 420 | 720; C | 720 | 540",
+          "answer": "300",
+          "solution": "Sum local shortages=300."
+        },
+        "check": {
+          "question": "Three service centres face fixed demand. Each centre initially serves only its own customers up to capacity. A pooling scheme then allows up to 210 customers from overloaded centres to be redirected to any centre with spare capacity. Redirection neither creates nor removes demand. What is the initial total spare capacity?",
+          "answer": "280",
+          "feedback": "Sum local spare capacity=280."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-grouped",
+                "title": "Local capacity and demand",
+                "cells": [
+                  [
+                    "Centre",
+                    "Capacity",
+                    "Demand"
+                  ],
+                  [
+                    "A",
+                    "360",
+                    "320"
+                  ],
+                  [
+                    "B",
+                    "280",
+                    "400"
+                  ],
+                  [
+                    "C",
+                    "480",
+                    "360"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-grouped",
+                "title": "Local capacity and demand",
+                "cells": [
+                  [
+                    "Centre",
+                    "Capacity",
+                    "Demand"
+                  ],
+                  [
+                    "A",
+                    "500",
+                    "400"
+                  ],
+                  [
+                    "B",
+                    "350",
+                    "550"
+                  ],
+                  [
+                    "C",
+                    "600",
+                    "450"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-grouped",
+                "title": "Local capacity and demand",
+                "cells": [
+                  [
+                    "Centre",
+                    "Capacity",
+                    "Demand"
+                  ],
+                  [
+                    "A",
+                    "630",
+                    "560"
+                  ],
+                  [
+                    "B",
+                    "490",
+                    "910"
+                  ],
+                  [
+                    "C",
+                    "840",
+                    "630"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-32-2",
+        "title": "Optimisation and scenario comparison",
+        "clue": "A transfer or limited expansion can improve overall service.",
+        "explanation": "Maximum additional service is bounded by both spare capacity and shortage.",
+        "method": "Calculate the feasible transfer; compare service rates using total demand.",
+        "shortcut": "Use min(shortage,spare,limit) for a single pooled transfer.",
+        "trap": "Do not count transferred demand as new demand.",
+        "seconds": 75,
+        "example": "Three service centres face fixed demand. Each centre initially serves only its own customers up to capacity. A pooling scheme then allows up to 60 customers from overloaded centres to be redirected to any centre with spare capacity. Redirection neither creates nor removes demand. What is the maximum additional number served under the pooling scheme?",
+        "answer": "60",
+        "solution": "min(160,120,60)=60.",
+        "variant": {
+          "question": "Three service centres face fixed demand. Each centre initially serves only its own customers up to capacity. A pooling scheme then allows up to 100 customers from overloaded centres to be redirected to any centre with spare capacity. Redirection neither creates nor removes demand. What percentage of total demand can be served after pooling? Round to two decimals.",
+          "answer": "92.86",
+          "solution": "(1200+100)/1400×100≈92.86%."
+        },
+        "advanced": {
+          "question": "Three service centres face fixed demand. Each centre initially serves only its own customers up to capacity. A pooling scheme then allows up to 150 customers from overloaded centres to be redirected to any centre with spare capacity. Redirection neither creates nor removes demand. What is the maximum additional number served under the pooling scheme? Data: Local capacity and demand: Centre | Capacity | Demand; A | 660 | 480; B | 420 | 720; C | 720 | 540",
+          "answer": "150",
+          "solution": "min(360,300,150)=150."
+        },
+        "check": {
+          "question": "Three service centres face fixed demand. Each centre initially serves only its own customers up to capacity. A pooling scheme then allows up to 210 customers from overloaded centres to be redirected to any centre with spare capacity. Redirection neither creates nor removes demand. What percentage of total demand can be served after pooling? Round to two decimals.",
+          "answer": "90",
+          "feedback": "(1680+210)/2100×100≈90%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-grouped",
+                "title": "Local capacity and demand",
+                "cells": [
+                  [
+                    "Centre",
+                    "Capacity",
+                    "Demand"
+                  ],
+                  [
+                    "A",
+                    "360",
+                    "320"
+                  ],
+                  [
+                    "B",
+                    "280",
+                    "400"
+                  ],
+                  [
+                    "C",
+                    "480",
+                    "360"
+                  ]
+                ]
+              }
+            ]
+          },
+          "variant": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-grouped",
+                "title": "Local capacity and demand",
+                "cells": [
+                  [
+                    "Centre",
+                    "Capacity",
+                    "Demand"
+                  ],
+                  [
+                    "A",
+                    "500",
+                    "400"
+                  ],
+                  [
+                    "B",
+                    "350",
+                    "550"
+                  ],
+                  [
+                    "C",
+                    "600",
+                    "450"
+                  ]
+                ]
+              }
+            ]
+          },
+          "check": {
+            "layout": "di-mixed",
+            "cells": [],
+            "panels": [
+              {
+                "kind": "di-bar-grouped",
+                "title": "Local capacity and demand",
+                "cells": [
+                  [
+                    "Centre",
+                    "Capacity",
+                    "Demand"
+                  ],
+                  [
+                    "A",
+                    "630",
+                    "560"
+                  ],
+                  [
+                    "B",
+                    "490",
+                    "910"
+                  ],
+                  [
+                    "C",
+                    "840",
+                    "630"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

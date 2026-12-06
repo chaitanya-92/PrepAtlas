@@ -1,0 +1,424 @@
+[
+  {
+    "id": "QA03-25",
+    "title": "Linear and compound inequalities",
+    "concepts": [
+      {
+        "id": "QA03-25-1",
+        "title": "Linear inequalities and reversing signs",
+        "clue": "Linear inequalities and reversing signs",
+        "explanation": "Adding the same value preserves order; multiplying or dividing by a negative reverses the inequality.",
+        "method": "Isolate x, reversing the sign only when dividing or multiplying by a negative.",
+        "shortcut": "For integer solutions, translate strict bounds using floor or ceiling.",
+        "trap": "Multiplication by zero loses information. Reverse the inequality only when multiplying or dividing by a negative nonzero number.",
+        "seconds": 30,
+        "example": "Find the smallest integer x satisfying −2x+2 ≤ -4.",
+        "answer": "3",
+        "solution": "−2x≤−6; divide by −2 and reverse: x≥3. Smallest=3.",
+        "variant": {
+          "question": "Find the smallest integer x satisfying −3x+3 ≤ -9.",
+          "answer": "4",
+          "solution": "−3x≤−12; divide by −3 and reverse: x≥4. Smallest=4."
+        },
+        "advanced": {
+          "question": "Find the smallest integer x satisfying −4x+4 ≤ -16.",
+          "answer": "5",
+          "solution": "−4x≤−20; divide by −4 and reverse: x≥5. Smallest=5."
+        },
+        "check": {
+          "question": "Find the smallest integer x satisfying −5x+5 ≤ -25.",
+          "answer": "6",
+          "feedback": "−5x≤−30; divide by −5 and reverse: x≥6. Smallest=6."
+        }
+      },
+      {
+        "id": "QA03-25-2",
+        "title": "Compound inequalities and interval intersection",
+        "clue": "Compound inequalities and interval intersection",
+        "explanation": "A compound inequality with AND requires both conditions. The valid set is the intersection of intervals.",
+        "method": "Solve each inequality independently; retain common values.",
+        "shortcut": "For bounded integer intervals use first and last admissible integers.",
+        "trap": "Do not confuse intersection with union.",
+        "seconds": 35,
+        "example": "How many integers x satisfy -3 < x < 6?",
+        "answer": "8",
+        "solution": "Exclude both endpoints: count=8.",
+        "variant": {
+          "question": "How many integers x satisfy -4 ≤ x ≤ 8?",
+          "answer": "13",
+          "solution": "Include both endpoints: count=13."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy -5 < x < 10?",
+          "answer": "14",
+          "solution": "Exclude both endpoints: count=14."
+        },
+        "check": {
+          "question": "How many integers x satisfy -6 ≤ x ≤ 9?",
+          "answer": "16",
+          "feedback": "Include both endpoints: count=16."
+        }
+      },
+      {
+        "id": "QA03-25-3",
+        "title": "Fractional linear inequalities",
+        "clue": "Fractional linear inequalities",
+        "explanation": "For constant positive denominators, clearing them preserves inequality direction; negative denominators must be handled with signs.",
+        "method": "Multiply by a positive common denominator and collect terms.",
+        "shortcut": "Use integer arithmetic instead of decimal approximation at strict boundaries.",
+        "trap": "Never multiply by an unknown signed expression without cases.",
+        "seconds": 40,
+        "example": "Find the smallest integer x satisfying (x+3)/2 − (x−3)/3 > 17/6.",
+        "answer": "3",
+        "solution": "Multiply by 6>0: 1x>2. Thus x>2; smallest=3.",
+        "variant": {
+          "question": "Find the smallest integer x satisfying (x+4)/3 − (x−4)/4 > 31/12.",
+          "answer": "4",
+          "solution": "Multiply by 12>0: 1x>3. Thus x>3; smallest=4."
+        },
+        "advanced": {
+          "question": "Find the smallest integer x satisfying (x+5)/4 − (x−5)/5 > 49/20.",
+          "answer": "5",
+          "solution": "Multiply by 20>0: 1x>4. Thus x>4; smallest=5."
+        },
+        "check": {
+          "question": "Find the smallest integer x satisfying (x+6)/2 − (x−6)/6 > 17/3.",
+          "answer": "6",
+          "feedback": "Multiply by 12>0: 4x>20. Thus x>5; smallest=6."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-26",
+    "title": "Polynomial and rational sign charts",
+    "concepts": [
+      {
+        "id": "QA03-26-1",
+        "title": "Quadratic inequalities and negative leading coefficient",
+        "clue": "Quadratic inequalities and negative leading coefficient",
+        "explanation": "A quadratic with two distinct real roots has opposite signs inside and outside the root interval. A negative leading coefficient reverses the pattern.",
+        "method": "Factor; order roots; determine signs on three intervals.",
+        "shortcut": "For a downward quadratic, positive values lie between roots.",
+        "trap": "Do not include roots in a strict inequality.",
+        "seconds": 40,
+        "example": "How many integers x satisfy −(x+2)(x−3) > 0?",
+        "answer": "4",
+        "solution": "Downward quadratic positive inside (-2,3). Count=4.",
+        "variant": {
+          "question": "How many integers x satisfy −(x+3)(x−4) ≥ 0?",
+          "answer": "8",
+          "solution": "Downward quadratic positive inside (-3,4), with zeros allowed. Count=8."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy −(x+4)(x−5) > 0?",
+          "answer": "8",
+          "solution": "Downward quadratic positive inside (-4,5). Count=8."
+        },
+        "check": {
+          "question": "How many integers x satisfy −(x+5)(x−6) ≥ 0?",
+          "answer": "12",
+          "feedback": "Downward quadratic positive inside (-5,6), with zeros allowed. Count=12."
+        }
+      },
+      {
+        "id": "QA03-26-2",
+        "title": "Rational inequalities with poles",
+        "clue": "Rational inequalities with poles",
+        "explanation": "For distinct a,b, the rational function (x−a)/(x−b) is negative strictly between a and b and positive outside. The pole b is always excluded; zero a is included only when equality is allowed.",
+        "method": "Mark numerator zero and denominator zero, test one point in each interval.",
+        "shortcut": "For a<b, the ratio is negative only between a and b.",
+        "trap": "Never cross-multiply by x−b without checking sign.",
+        "seconds": 50,
+        "example": "How many integers x satisfy (x+2)/(x−2) < 0?",
+        "answer": "3",
+        "solution": "Negative between -2 and 2; exclude numerator zero; pole 2 is forbidden. Count=3.",
+        "variant": {
+          "question": "How many integers x satisfy (x+3)/(x−3) ≤ 0?",
+          "answer": "6",
+          "solution": "Negative between -3 and 3; include numerator zero -3; pole 3 is forbidden. Count=6."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy (x+4)/(x−4) < 0?",
+          "answer": "7",
+          "solution": "Negative between -4 and 4; exclude numerator zero; pole 4 is forbidden. Count=7."
+        },
+        "check": {
+          "question": "How many integers x satisfy (x+5)/(x−5) ≤ 0?",
+          "answer": "10",
+          "feedback": "Negative between -5 and 5; include numerator zero -5; pole 5 is forbidden. Count=10."
+        }
+      },
+      {
+        "id": "QA03-26-3",
+        "title": "Rational inequalities with repeated factors",
+        "clue": "Rational inequalities with repeated factors",
+        "explanation": "Even-multiplicity factors preserve sign but zeros or poles still affect endpoint membership.",
+        "method": "Factor completely; identify repeated factors, zeros and poles; test sign intervals.",
+        "shortcut": "A squared nonzero denominator is positive.",
+        "trap": "A cancelled denominator zero remains forbidden.",
+        "seconds": 50,
+        "example": "How many integers x satisfy ((x+2)(x−4))/(x−1)² < 0?",
+        "answer": "4",
+        "solution": "Zeros at x=-2, 4; forbidden denominator zero x=1. The squared denominator is positive wherever defined. Numerator is negative only for -2<x<4. Remove the pole and both strict endpoints. Valid integers: -1, 0, 2, 3. Count=4.",
+        "variant": {
+          "question": "How many integers x satisfy ((x+3)(x−5))/(x−2)² < 0?",
+          "answer": "6",
+          "solution": "Zeros at x=-3, 5; forbidden denominator zero x=2. The squared denominator is positive wherever defined. Numerator is negative only for -3<x<5. Remove the pole and both strict endpoints. Valid integers: -2, -1, 0, 1, 3, 4. Count=6."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy ((x+4)(x−6))/(x−3)² < 0?",
+          "answer": "8",
+          "solution": "Zeros at x=-4, 6; forbidden denominator zero x=3. The squared denominator is positive wherever defined. Numerator is negative only for -4<x<6. Remove the pole and both strict endpoints. Valid integers: -3, -2, -1, 0, 1, 2, 4, 5. Count=8."
+        },
+        "check": {
+          "question": "How many integers x satisfy ((x+5)(x−7))/(x−1)² < 0?",
+          "answer": "10",
+          "feedback": "Zeros at x=-5, 7; forbidden denominator zero x=1. The squared denominator is positive wherever defined. Numerator is negative only for -5<x<7. Remove the pole and both strict endpoints. Valid integers: -4, -3, -2, -1, 0, 2, 3, 4, 5, 6. Count=10."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-27",
+    "title": "Absolute value fundamentals",
+    "concepts": [
+      {
+        "id": "QA03-27-1",
+        "title": "Absolute value as distance",
+        "clue": "Absolute value as distance",
+        "explanation": "|x−a| is distance from a on the real line. |x−a|<r is equivalent to a−r<x<a+r for r>0.",
+        "method": "Translate the distance condition to an interval.",
+        "shortcut": "An inclusive interval with integer center and nonnegative integer radius r has 2r+1 integer points. For fractional endpoints use floor and ceiling.",
+        "trap": "For negative radius no distance can be smaller.",
+        "seconds": 30,
+        "example": "How many integers x satisfy |x−2| < 2?",
+        "answer": "3",
+        "solution": "Distance from 2 at most (strictly) 2; endpoints 0,4. Count=3.",
+        "variant": {
+          "question": "How many integers x satisfy |x−3| ≤ 3?",
+          "answer": "7",
+          "solution": "Distance from 3 at most (inclusive) 3; endpoints 0,6. Count=7."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy |x−4| < 4?",
+          "answer": "7",
+          "solution": "Distance from 4 at most (strictly) 4; endpoints 0,8. Count=7."
+        },
+        "check": {
+          "question": "How many integers x satisfy |x−5| ≤ 5?",
+          "answer": "11",
+          "feedback": "Distance from 5 at most (inclusive) 5; endpoints 0,10. Count=11."
+        }
+      },
+      {
+        "id": "QA03-27-2",
+        "title": "Absolute-value equations with linear arguments",
+        "clue": "Absolute-value equations with linear arguments",
+        "explanation": "For c>0, |ax+b|=c gives ax+b=±c. If c=0 the two branches coincide; if c<0 no solution.",
+        "method": "Split into two equations and solve both.",
+        "shortcut": "The roots are symmetric about −b/a.",
+        "trap": "If a=0, |ax+b|=c becomes a constant equality (all or no solutions). For a≠0, c=0 yields one root, c<0 none.",
+        "seconds": 40,
+        "example": "The equation |2x−4|=2 has two real roots. Find their sum.",
+        "answer": "4",
+        "solution": "Divide by 2>0: |x−2|=1. Roots 1,3; sum=4.",
+        "variant": {
+          "question": "The equation |3x−9|=6 has two real roots. Find their sum.",
+          "answer": "6",
+          "solution": "Divide by 3>0: |x−3|=2. Roots 1,5; sum=6."
+        },
+        "advanced": {
+          "question": "The equation |4x−16|=12 has two real roots. Find their sum.",
+          "answer": "8",
+          "solution": "Divide by 4>0: |x−4|=3. Roots 1,7; sum=8."
+        },
+        "check": {
+          "question": "The equation |5x−25|=20 has two real roots. Find their sum.",
+          "answer": "10",
+          "feedback": "Divide by 5>0: |x−5|=4. Roots 1,9; sum=10."
+        }
+      },
+      {
+        "id": "QA03-27-3",
+        "title": "Outside intervals and absolute inequalities",
+        "clue": "Outside intervals and absolute inequalities",
+        "explanation": "For r>0, |x−a|>r means x<a−r OR x>a+r.",
+        "method": "Find the excluded middle interval, then count remaining integers in the stated domain.",
+        "shortcut": "Use complement counting when a finite domain is given.",
+        "trap": "Do not use AND for the outside branches.",
+        "seconds": 40,
+        "example": "How many integers x in [0, 6] satisfy |x−3|>1?",
+        "answer": "4",
+        "solution": "The excluded closed middle interval has 3 integers; domain contains 7. Difference=4.",
+        "variant": {
+          "question": "How many integers x in [-1, 9] satisfy |x−4|>2?",
+          "answer": "6",
+          "solution": "The excluded closed middle interval has 5 integers; domain contains 11. Difference=6."
+        },
+        "advanced": {
+          "question": "How many integers x in [-2, 12] satisfy |x−5|>3?",
+          "answer": "8",
+          "solution": "The excluded closed middle interval has 7 integers; domain contains 15. Difference=8."
+        },
+        "check": {
+          "question": "How many integers x in [-3, 15] satisfy |x−6|>4?",
+          "answer": "10",
+          "feedback": "The excluded closed middle interval has 9 integers; domain contains 19. Difference=10."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-28",
+    "title": "Piecewise distance expressions",
+    "concepts": [
+      {
+        "id": "QA03-28-1",
+        "title": "Sum of absolute distances",
+        "clue": "Sum of absolute distances",
+        "explanation": "For a<b, |x−a|+|x−b| is at least b−a, with equality on [a,b]. Outside that interval it increases at twice the distance from the nearest endpoint.",
+        "method": "Break at a,b; use the constant middle segment and linear outer expressions.",
+        "shortcut": "For bound b−a+2r, the allowed closed interval is [a−r,b+r].",
+        "trap": "Do not split absolute values without respecting breakpoint order.",
+        "seconds": 50,
+        "example": "How many integers x satisfy |x−2|+|x−4|≤4?",
+        "answer": "5",
+        "solution": "Between breakpoints, sum=2; allowance adds 1 units to each outer boundary. Valid [1,5]; count=5.",
+        "variant": {
+          "question": "How many integers x satisfy |x−3|+|x−6|≤7?",
+          "answer": "8",
+          "solution": "Between breakpoints, sum=3; allowance adds 2 units to each outer boundary. Valid [1,8]; count=8."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy |x−4|+|x−8|≤10?",
+          "answer": "11",
+          "solution": "Between breakpoints, sum=4; allowance adds 3 units to each outer boundary. Valid [1,11]; count=11."
+        },
+        "check": {
+          "question": "How many integers x satisfy |x−5|+|x−10|≤13?",
+          "answer": "14",
+          "feedback": "Between breakpoints, sum=5; allowance adds 4 units to each outer boundary. Valid [1,14]; count=14."
+        }
+      },
+      {
+        "id": "QA03-28-2",
+        "title": "Difference of absolute distances",
+        "clue": "Difference of absolute distances",
+        "explanation": "For a<b, |x−a|−|x−b| equals −(b−a) to the left, 2x−a−b inside, and b−a to the right.",
+        "method": "Use the middle linear branch for target values strictly between the extremes.",
+        "shortcut": "At extreme values, entire half-lines can solve the equation.",
+        "trap": "Check that the candidate belongs to the correct branch.",
+        "seconds": 45,
+        "example": "Solve |x−2|−|x−6|=-2. Find x.",
+        "answer": "3",
+        "solution": "Target strictly between -4 and 4; use middle branch 2x−8=-2. x=3.",
+        "variant": {
+          "question": "Solve |x−3|−|x−8|=-1. Find x.",
+          "answer": "5",
+          "solution": "Target strictly between -5 and 5; use middle branch 2x−11=-1. x=5."
+        },
+        "advanced": {
+          "question": "Solve |x−4|−|x−10|=0. Find x.",
+          "answer": "7",
+          "solution": "Target strictly between -6 and 6; use middle branch 2x−14=0. x=7."
+        },
+        "check": {
+          "question": "Solve |x−5|−|x−12|=-5. Find x.",
+          "answer": "6",
+          "feedback": "Target strictly between -7 and 7; use middle branch 2x−17=-5. x=6."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-29",
+    "title": "AM–GM and parameter applications",
+    "concepts": [
+      {
+        "id": "QA03-29-1",
+        "title": "AM–GM for positive variables",
+        "clue": "AM–GM for positive variables",
+        "explanation": "For positive u,v, u+v≥2√(uv), with equality exactly when u=v.",
+        "method": "For x>0, minimize ax+b/x by equalizing the two positive terms.",
+        "shortcut": "For a,b>0 and x>0, ax+b/x≥2√(ab); equality at x=√(b/a).",
+        "trap": "AM–GM needs nonnegative terms; check equality is feasible.",
+        "seconds": 45,
+        "example": "Find minimum of 4x+4/x for x>0.",
+        "answer": "8",
+        "solution": "AM–GM gives ≥2√(4×4)=8, attained at x=1.",
+        "variant": {
+          "question": "Find minimum of 9x+9/x for x>0.",
+          "answer": "18",
+          "solution": "AM–GM gives ≥2√(9×9)=18, attained at x=1."
+        },
+        "advanced": {
+          "question": "Find minimum of 16x+16/x for x>0.",
+          "answer": "32",
+          "solution": "AM–GM gives ≥2√(16×16)=32, attained at x=1."
+        },
+        "check": {
+          "question": "Find minimum of 25x+25/x for x>0.",
+          "answer": "50",
+          "feedback": "AM–GM gives ≥2√(25×25)=50, attained at x=1."
+        }
+      },
+      {
+        "id": "QA03-29-2",
+        "title": "Parameter inequalities valid for all real x",
+        "clue": "Parameter inequalities valid for all real x",
+        "explanation": "A quadratic with positive leading coefficient is nonnegative for every real x iff its minimum is nonnegative, equivalently D≤0.",
+        "method": "Complete the square and constrain the constant.",
+        "shortcut": "For x²−2hx+k, require k≥h².",
+        "trap": "The discriminant condition assumes strictly positive leading coefficient. If it is zero, classify the resulting linear or constant expression separately.",
+        "seconds": 50,
+        "example": "Find the smallest real k for which 1x²−4x+k≥0 for all real x.",
+        "answer": "4",
+        "solution": "Complete square 1(x−2)²+k−4; minimum must be ≥0. k≥4.",
+        "variant": {
+          "question": "Find the smallest real k for which 2x²−12x+k≥0 for all real x.",
+          "answer": "18",
+          "solution": "Complete square 2(x−3)²+k−18; minimum must be ≥0. k≥18."
+        },
+        "advanced": {
+          "question": "Find the smallest real k for which 3x²−24x+k≥0 for all real x.",
+          "answer": "48",
+          "solution": "Complete square 3(x−4)²+k−48; minimum must be ≥0. k≥48."
+        },
+        "check": {
+          "question": "Find the smallest real k for which 4x²−40x+k≥0 for all real x.",
+          "answer": "100",
+          "feedback": "Complete square 4(x−5)²+k−100; minimum must be ≥0. k≥100."
+        }
+      },
+      {
+        "id": "QA03-29-3",
+        "title": "Mixed inequality and modulus constraints",
+        "clue": "Mixed inequality and modulus constraints",
+        "explanation": "When several restrictions hold simultaneously, solve each separately and intersect the resulting sets.",
+        "method": "Combine interval bounds and polynomial or rational sign restrictions; check forbidden endpoints.",
+        "shortcut": "Use a number-line overlay rather than multiplying inequalities.",
+        "trap": "Do not treat independent constraints as alternatives.",
+        "seconds": 55,
+        "example": "How many integers x satisfy |x−2|≤2 and (x−1)(x−3)<0?",
+        "answer": "1",
+        "solution": "Modulus interval [0,4]; quadratic interval (1,3). First possible integer 2, last 2. Count=1.",
+        "variant": {
+          "question": "How many integers x satisfy |x−3|≤3 and (x−2)(x−5)<0?",
+          "answer": "2",
+          "solution": "Modulus interval [0,6]; quadratic interval (2,5). First possible integer 3, last 4. Count=2."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy |x−4|≤4 and (x−3)(x−7)<0?",
+          "answer": "3",
+          "solution": "Modulus interval [0,8]; quadratic interval (3,7). First possible integer 4, last 6. Count=3."
+        },
+        "check": {
+          "question": "How many integers x satisfy |x−5|≤5 and (x−4)(x−6)<0?",
+          "answer": "1",
+          "feedback": "Modulus interval [0,10]; quadratic interval (4,6). First possible integer 5, last 5. Count=1."
+        }
+      }
+    ]
+  }
+]

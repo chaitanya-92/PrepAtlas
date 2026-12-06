@@ -63,18 +63,18 @@
         "id": "QA02-24-3",
         "title": "Fractional indices and principal roots",
         "clue": "Fractional indices and principal roots",
-        "explanation": "For a>0, a^(m/n)=(ⁿ√a)ᵐ. Negative fractional exponents give reciprocals. Even principal roots are nonnegative.",
+        "explanation": "For a>0, integers m and n>0, a^(m/n)=(ⁿ√a)ᵐ. Negative fractional indices give reciprocals. Even principal roots are nonnegative.",
         "method": "Extract the exact root, then raise to numerator power.",
         "shortcut": "Take roots before raising powers to reduce arithmetic.",
         "trap": "√(x²)=|x|, not always x.",
         "seconds": 35,
         "example": "Evaluate 4^(1/2) as a reduced fraction or integer.",
         "answer": "2",
-        "solution": "2th root=2, then power 1 gives 2. Result=2.",
+        "solution": "Square root=2, then power 1 gives 2. Result=2.",
         "variant": {
           "question": "Evaluate 27^(−2/3) as a reduced fraction or integer.",
           "answer": "1/9",
-          "solution": "3th root=3, then power 2 gives 9. Take reciprocal. Result=1/9."
+          "solution": "Cube root=3, then power 2 gives 9. Take reciprocal. Result=1/9."
         },
         "advanced": {
           "question": "Evaluate 256^(3/4) as a reduced fraction or integer.",
@@ -84,7 +84,7 @@
         "check": {
           "question": "Evaluate 25^(4/2) as a reduced fraction or integer.",
           "answer": "625",
-          "feedback": "2th root=5, then power 4 gives 625. Result=625."
+          "feedback": "Square root=5, then power 4 gives 625. Result=625."
         }
       }
     ]
@@ -252,7 +252,7 @@
         "explanation": "Multiply numerator and denominator by the conjugate a−b√d. Denominator becomes a²−b²d.",
         "method": "Expand, normalize denominator sign and reduce common factors.",
         "shortcut": "Conjugate over itself is one if nonzero.",
-        "trap": "Do not change only the denominator.",
+        "trap": "The original denominator and its conjugate must both be nonzero. For non-square positive integer d and rational a,b not both zero, this holds. If d is a perfect square, simplify first.",
         "seconds": 45,
         "example": "Write 1/(2+1√2) as (A+B√2)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
         "answer": "1",
@@ -314,7 +314,7 @@
         "explanation": "Squaring √(Ax+B)=x−c requires x≥c. Solve the squared quadratic and substitute back into the original equation.",
         "method": "Impose domain, square, factor and check candidate roots.",
         "shortcut": "Negative right-hand side immediately rules out a root.",
-        "trap": "Do not accept every root of the squared equation.",
+        "trap": "Require x−c≥0 and a nonnegative radicand; check each candidate in the original equation. Squaring alone does not establish equivalence.",
         "seconds": 50,
         "example": "Solve √(1x + 0) = x−2 over the reals.",
         "answer": "4",

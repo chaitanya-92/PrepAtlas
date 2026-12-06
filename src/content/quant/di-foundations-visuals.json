@@ -1,0 +1,320 @@
+{
+  "QA07-01-1": {
+    "steps": [
+      "Read heading and units",
+      "Compute in displayed scale",
+      "Convert requested units"
+    ],
+    "prevention": "Do not mix units or multiply a percentage by the display scale.",
+    "trace": [
+      "Compute 13−10=3 in displayed units, then multiply by 100: 300."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "A",
+        "13"
+      ],
+      [
+        "B",
+        "10"
+      ],
+      [
+        "Scale",
+        "100"
+      ],
+      [
+        "Answer",
+        "300"
+      ]
+    ]
+  },
+  "QA07-01-2": {
+    "steps": [
+      "Identify part and whole",
+      "Reduce fraction",
+      "Convert to percentage"
+    ],
+    "prevention": "A percentage share uses the total, not a neighboring category.",
+    "trace": [
+      "Share = 40/320 × 100 = 12.5%. Cancel the common factor 40."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Part",
+        "40"
+      ],
+      [
+        "Whole",
+        "320"
+      ],
+      [
+        "Share (%)",
+        "12.5"
+      ]
+    ]
+  },
+  "QA07-01-3": {
+    "steps": [
+      "Identify baseline",
+      "Choose percentage or points",
+      "Calculate signed change"
+    ],
+    "prevention": "Do not confuse relative percentage change with a percentage-point difference.",
+    "trace": [
+      "Increase 20; divide by original 80 and multiply by 100 = 25%."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Old",
+        "80"
+      ],
+      [
+        "New",
+        "100"
+      ],
+      [
+        "Increase (%)",
+        "25"
+      ]
+    ]
+  },
+  "QA07-01-4": {
+    "steps": [
+      "Read comparison order",
+      "Reduce or sum weights",
+      "Compute requested quantity"
+    ],
+    "prevention": "A ratio of two categories is not their percentage of the whole.",
+    "trace": [
+      "Total ratio units 5; one unit 200/5=40. Multiply by 2: 80."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "First weight",
+        "2"
+      ],
+      [
+        "Second weight",
+        "3"
+      ],
+      [
+        "One ratio unit",
+        "40"
+      ],
+      [
+        "Answer",
+        "80"
+      ]
+    ]
+  },
+  "QA07-02-1": {
+    "steps": [
+      "Select entries",
+      "Sum or use deviations",
+      "Divide by count"
+    ],
+    "prevention": "Never include total rows as additional observations.",
+    "trace": [
+      "Sum = 78+80+84+86=328. Divide by 4 to get 82."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Period 1",
+        "78"
+      ],
+      [
+        "Period 2",
+        "80"
+      ],
+      [
+        "Period 3",
+        "84"
+      ],
+      [
+        "Period 4",
+        "86"
+      ],
+      [
+        "Answer",
+        "82"
+      ]
+    ]
+  },
+  "QA07-02-2": {
+    "steps": [
+      "Identify group sizes",
+      "Weight each rate",
+      "Divide by total weight"
+    ],
+    "prevention": "An unweighted mean of unequal group rates is generally wrong.",
+    "trace": [
+      "Weights 1:3. Combined rate = (20+3×24)/4=23%."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "A",
+        "400 at 20%"
+      ],
+      [
+        "B",
+        "1200 at 24%"
+      ],
+      [
+        "Combined (%)",
+        "23"
+      ]
+    ]
+  },
+  "QA07-02-3": {
+    "steps": [
+      "Convert changes into factors",
+      "Multiply in order",
+      "Interpret result"
+    ],
+    "prevention": "Equal percentage increase and decrease do not cancel.",
+    "trace": [
+      "Multiply factors: 400×110/100×90/100=396. Signed decrease = 100−110×90/100=1%."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Initial",
+        "400"
+      ],
+      [
+        "After rise",
+        "440"
+      ],
+      [
+        "Final",
+        "396"
+      ],
+      [
+        "Answer",
+        "1"
+      ]
+    ]
+  },
+  "QA07-02-4": {
+    "steps": [
+      "Convert summary to total",
+      "Subtract known values",
+      "Reconcile result"
+    ],
+    "prevention": "Check whether total is for all listed categories or a subset.",
+    "trace": [
+      "Total = 4×48=192. Known sum 139; subtract to obtain 53."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Known 1",
+        "45"
+      ],
+      [
+        "Known 2",
+        "50"
+      ],
+      [
+        "Known 3",
+        "44"
+      ],
+      [
+        "Required total",
+        "192"
+      ],
+      [
+        "Missing",
+        "53"
+      ]
+    ]
+  },
+  "QA07-03-1": {
+    "steps": [
+      "Inspect required precision",
+      "Estimate using compatible values",
+      "Confirm nearest option"
+    ],
+    "prevention": "Avoid rounding when choices are close or the question requires an exact value.",
+    "trace": [
+      "Use nearby compatible values 800/4000 ≈ 20%. Actual rate is 19.77%, so nearest 5-point value is 20%."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Successful",
+        "793"
+      ],
+      [
+        "Total",
+        "4011"
+      ],
+      [
+        "Rounded rate (%)",
+        "20"
+      ]
+    ]
+  },
+  "QA07-03-2": {
+    "steps": [
+      "Identify common comparison basis",
+      "Normalise both rates",
+      "Compare requested measure"
+    ],
+    "prevention": "Higher totals do not necessarily imply higher per-unit performance.",
+    "trace": [
+      "First rate 240/40=6; second rate 640/80=8. Difference 8−6=2 per hour."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "A",
+        "240 / 40 h"
+      ],
+      [
+        "B",
+        "640 / 80 h"
+      ],
+      [
+        "Rate difference",
+        "2"
+      ]
+    ]
+  }
+}

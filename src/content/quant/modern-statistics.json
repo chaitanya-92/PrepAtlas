@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "QA06-23",
+    "title": "Central tendency and frequency",
+    "concepts": [
+      {
+        "id": "QA06-23-1",
+        "title": "Arithmetic mean and missing observations",
+        "clue": "Arithmetic mean and missing observations",
+        "explanation": "Mean = sum/n. Missing value = n×mean − known sum. A replacement changes total by new−old.",
+        "method": "Convert the mean into a total before adding or removing observations.",
+        "shortcut": "Convert the mean into a total before adding or removing observations.",
+        "trap": "Do not average means without considering their group sizes.",
+        "seconds": 35,
+        "example": "Find the arithmetic mean of 7, 9, 11, 13, 15.",
+        "answer": "11",
+        "solution": "Sum=55; divide by 5: 11.",
+        "variant": {
+          "question": "Five observations have mean 13. Four are 9, 11, 13, 15. Find the fifth.",
+          "answer": "17",
+          "solution": "Total=65; known sum=48; missing=17."
+        },
+        "advanced": {
+          "question": "A set of 5 observations averages 15. The observation 15 is replaced by 25. Find new mean.",
+          "answer": "17",
+          "solution": "Total increases by 10. Mean increases by 2 to 17."
+        },
+        "check": {
+          "question": "Find the arithmetic mean of 13, 15, 17, 19, 21.",
+          "answer": "17",
+          "feedback": "Sum=85; divide by 5: 17."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "7, 9, 11, 13, 15"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Known values",
+                "9, 11, 13, 15"
+              ],
+              [
+                "Mean",
+                "13"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Count",
+                "5"
+              ],
+              [
+                "Old mean",
+                "15"
+              ],
+              [
+                "Replacement",
+                "15 → 25"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "13, 15, 17, 19, 21"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-23-2",
+        "title": "Median and ordered observations",
+        "clue": "Median and ordered observations",
+        "explanation": "Sort data. For odd n take the middle value; for even n average the two middle values.",
+        "method": "Identify central ranks after sorting.",
+        "shortcut": "Identify central ranks after sorting.",
+        "trap": "The middle of an unsorted list need not be the median.",
+        "seconds": 35,
+        "example": "Find median of 17, 3, 9, 12, 7.",
+        "answer": "9",
+        "solution": "Sorted: 3, 7, 9, 12, 17. Central value=9.",
+        "variant": {
+          "question": "Find median of 21, 7, 15, 11, 18, 4.",
+          "answer": "13",
+          "solution": "Sorted: 4, 7, 11, 15, 18, 21. Central pair's average=13."
+        },
+        "advanced": {
+          "question": "Find median of 8, 12, 16, 19, 23, 26.",
+          "answer": "17.5",
+          "solution": "Sorted: 8, 12, 16, 19, 23, 26. Central pair's average=17.5."
+        },
+        "check": {
+          "question": "Find median of 26, 12, 18, 21, 16.",
+          "answer": "18",
+          "feedback": "Sorted: 12, 16, 18, 21, 26. Central value=18."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "17, 3, 9, 12, 7"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "21, 7, 15, 11, 18, 4"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "8, 12, 16, 19, 23, 26"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "26, 12, 18, 21, 16"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-24",
+    "title": "Weighted means and dispersion",
+    "concepts": [
+      {
+        "id": "QA06-24-1",
+        "title": "Mode and frequency distributions",
+        "clue": "Mode and frequency distributions",
+        "explanation": "Mode is the value with highest frequency; several values can tie. Discrete mean=Σfx/Σf.",
+        "method": "Use frequencies as weights.",
+        "shortcut": "Use frequencies as weights.",
+        "trap": "The largest observed value need not be the mode.",
+        "seconds": 40,
+        "example": "Values 3, 5, 7, 9 have respective frequencies 2, 5, 3, 1. Find the mode.",
+        "answer": "5",
+        "solution": "Maximum frequency 5 occurs at 5.",
+        "variant": {
+          "question": "Values 4, 6, 8, 10 have respective frequencies 3, 4, 4, 2. Find the number of distinct modal values.",
+          "answer": "2",
+          "solution": "Two values share maximum frequency 4."
+        },
+        "advanced": {
+          "question": "Values 5, 7, 9, 11 have respective frequencies 1, 2, 3, 4. Find the arithmetic mean (exact fraction if needed).",
+          "answer": "9",
+          "solution": "Σfx=90, Σf=10; mean=9."
+        },
+        "check": {
+          "question": "Values 6, 8, 10, 12 have respective frequencies 2, 5, 3, 1. Find the mode.",
+          "answer": "8",
+          "feedback": "Maximum frequency 5 occurs at 8."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "frequency"
+              ],
+              [
+                3,
+                "2"
+              ],
+              [
+                5,
+                "5"
+              ],
+              [
+                7,
+                "3"
+              ],
+              [
+                9,
+                "1"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "frequency"
+              ],
+              [
+                4,
+                "3"
+              ],
+              [
+                6,
+                "4"
+              ],
+              [
+                8,
+                "4"
+              ],
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "frequency"
+              ],
+              [
+                5,
+                "1"
+              ],
+              [
+                7,
+                "2"
+              ],
+              [
+                9,
+                "3"
+              ],
+              [
+                11,
+                "4"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "frequency"
+              ],
+              [
+                6,
+                "2"
+              ],
+              [
+                8,
+                "5"
+              ],
+              [
+                10,
+                "3"
+              ],
+              [
+                12,
+                "1"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-24-2",
+        "title": "Weighted and combined means",
+        "clue": "Weighted and combined means",
+        "explanation": "Combined mean=(n₁m₁+n₂m₂)/(n₁+n₂). Recover a missing subgroup total by subtraction.",
+        "method": "Work with totals rather than group means.",
+        "shortcut": "Work with totals rather than group means.",
+        "trap": "Equal weighting requires equal group sizes.",
+        "seconds": 45,
+        "example": "Group A has 6 members averaging 13; group B has 9 averaging 23. Find combined mean.",
+        "answer": "19",
+        "solution": "Combined sum=285. Divide by 15: 19.",
+        "variant": {
+          "question": "A group of 20 averages 20. Its 8-member subgroup averages 14. Find mean of remaining members.",
+          "answer": "24",
+          "solution": "Combined sum=400. Subtract 112 and divide by 12: 24."
+        },
+        "advanced": {
+          "question": "A group of 25 averages 21. Its 15-member subgroup averages 25. Find mean of remaining members.",
+          "answer": "15",
+          "solution": "Combined sum=525. Subtract 375 and divide by 10: 15."
+        },
+        "check": {
+          "question": "Group A has 12 members averaging 16; group B has 18 averaging 26. Find combined mean.",
+          "answer": "22",
+          "feedback": "Combined sum=660. Divide by 30: 22."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Sizes",
+                "6, 9"
+              ],
+              [
+                "Given means",
+                "13, 23"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Sizes",
+                "8, 12"
+              ],
+              [
+                "Given means",
+                "20, 14"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Sizes",
+                "10, 15"
+              ],
+              [
+                "Given means",
+                "21, 25"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Sizes",
+                "12, 18"
+              ],
+              [
+                "Given means",
+                "16, 26"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-25",
+    "title": "Transformations and pooled statistics",
+    "concepts": [
+      {
+        "id": "QA06-25-1",
+        "title": "Range, population variance and standard deviation",
+        "clue": "Range, population variance and standard deviation",
+        "explanation": "Range=max−min. Population variance=Σ(x−μ)²/n=Σx²/n−μ²; SD=√variance. Sample variance instead divides by n−1.",
+        "method": "Exploit symmetric deviations.",
+        "shortcut": "Exploit symmetric deviations.",
+        "trap": "Do not confuse variance with SD or population with sample variance.",
+        "seconds": 50,
+        "example": "For the entire population 9, 9, 15, 15, find the range.",
+        "answer": "6",
+        "solution": "Mean=12. Deviations are ±3; range=6, variance=9, SD=3.",
+        "variant": {
+          "question": "For the entire population 12, 12, 20, 20, find the population variance.",
+          "answer": "16",
+          "solution": "Mean=16. Deviations are ±4; range=8, variance=16, SD=4."
+        },
+        "advanced": {
+          "question": "For the entire population 15, 15, 25, 25, find the population standard deviation.",
+          "answer": "5",
+          "solution": "Mean=20. Deviations are ±5; range=10, variance=25, SD=5."
+        },
+        "check": {
+          "question": "For the entire population 18, 18, 30, 30, find the range.",
+          "answer": "12",
+          "feedback": "Mean=24. Deviations are ±6; range=12, variance=36, SD=6."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "9, 9, 15, 15"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "12, 12, 20, 20"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "15, 15, 25, 25"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "values"
+              ],
+              [
+                "Values",
+                "18, 18, 30, 30"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-25-2",
+        "title": "Linear transformations",
+        "clue": "Linear transformations",
+        "explanation": "For Y=aX+b, mean=aμ+b; variance=a²σ²; SD=|a|σ; range scales by |a|.",
+        "method": "A common shift changes location but not dispersion.",
+        "shortcut": "A common shift changes location but not dispersion.",
+        "trap": "Variance does not scale by a alone.",
+        "seconds": 45,
+        "example": "Population X has mean 13 and standard deviation 3. Let Y=3X+7. Find mean of Y.",
+        "answer": "46",
+        "solution": "aμ+b=46.",
+        "variant": {
+          "question": "Population X has mean 14 and standard deviation 4. Let Y=3X+7. Find population variance of Y.",
+          "answer": "144",
+          "solution": "a²σ²=144."
+        },
+        "advanced": {
+          "question": "Population X has mean 15 and standard deviation 5. Let Y=-2X+7. Find standard deviation of Y.",
+          "answer": "10",
+          "solution": "|a|σ=10."
+        },
+        "check": {
+          "question": "Population X has mean 16 and standard deviation 6. Let Y=3X+7. Find mean of Y.",
+          "answer": "55",
+          "feedback": "aμ+b=55."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "transform"
+              ],
+              [
+                "Mean X",
+                "13"
+              ],
+              [
+                "SD X",
+                "3"
+              ],
+              [
+                "Transform",
+                "Y=3X+7"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "transform"
+              ],
+              [
+                "Mean X",
+                "14"
+              ],
+              [
+                "SD X",
+                "4"
+              ],
+              [
+                "Transform",
+                "Y=3X+7"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "transform"
+              ],
+              [
+                "Mean X",
+                "15"
+              ],
+              [
+                "SD X",
+                "5"
+              ],
+              [
+                "Transform",
+                "Y=-2X+7"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "transform"
+              ],
+              [
+                "Mean X",
+                "16"
+              ],
+              [
+                "SD X",
+                "6"
+              ],
+              [
+                "Transform",
+                "Y=3X+7"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-25-3",
+        "title": "Pooled population variance",
+        "clue": "Pooled population variance",
+        "explanation": "Combine second moments: E[X²]=variance+mean². Weight group second moments by group size, then subtract squared combined mean.",
+        "method": "Equal-sized groups with means m±d have pooled variance=(v₁+v₂)/2+d².",
+        "shortcut": "Equal-sized groups with means m±d have pooled variance=(v₁+v₂)/2+d².",
+        "trap": "A weighted mean of variances omits between-group variation.",
+        "seconds": 65,
+        "example": "Group A has 6 observations, mean 12, population variance 18; group B has 6, mean 18, population variance 36. Find combined population variance (exact fraction if needed).",
+        "answer": "36",
+        "solution": "Combined mean=15. Combined second moment=261; subtract squared combined mean to get 36.",
+        "variant": {
+          "question": "Group A has 8 observations, mean 16, population variance 32; group B has 8, mean 24, population variance 64. Find combined mean.",
+          "answer": "20",
+          "solution": "Combined mean=20. Use weighted mean."
+        },
+        "advanced": {
+          "question": "Group A has 10 observations, mean 20, population variance 50; group B has 20, mean 30, population variance 100. Find combined population variance (exact fraction if needed).",
+          "answer": "950/9",
+          "solution": "Combined mean=80/3. Combined second moment=2450/3; subtract squared combined mean to get 950/9."
+        },
+        "check": {
+          "question": "Group A has 12 observations, mean 24, population variance 72; group B has 12, mean 36, population variance 144. Find combined population variance (exact fraction if needed).",
+          "answer": "144",
+          "feedback": "Combined mean=30. Combined second moment=1044; subtract squared combined mean to get 144."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "A",
+                "6; mean 12; variance 18"
+              ],
+              [
+                "B",
+                "6; mean 18; variance 36"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "A",
+                "8; mean 16; variance 32"
+              ],
+              [
+                "B",
+                "8; mean 24; variance 64"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "A",
+                "10; mean 20; variance 50"
+              ],
+              [
+                "B",
+                "20; mean 30; variance 100"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "A",
+                "12; mean 24; variance 72"
+              ],
+              [
+                "B",
+                "12; mean 36; variance 144"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-26",
+    "title": "Mixed probability and set-statistics",
+    "concepts": [
+      {
+        "id": "QA06-26-1",
+        "title": "Mixed counting and conditional probability",
+        "clue": "Mixed counting and conditional probability",
+        "explanation": "Count valid unordered subsets and divide by total admissible subsets. Under a condition, restrict both numerator and denominator.",
+        "method": "Split compositions or remove forbidden cases.",
+        "shortcut": "Split compositions or remove forbidden cases.",
+        "trap": "Do not mix conditional and unconditional denominators.",
+        "seconds": 60,
+        "example": "A uniformly random three-person committee is selected from 6 engineers and 4 designers. Find probability exactly two are engineers.",
+        "answer": "1/2",
+        "solution": "Allowed subsets=60; total sample space=120; probability=1/2.",
+        "variant": {
+          "question": "A uniformly random three-person committee is selected from 7 engineers and 5 designers. Find probability both professions are represented.",
+          "answer": "35/44",
+          "solution": "Allowed subsets=175; total sample space=220; probability=35/44."
+        },
+        "advanced": {
+          "question": "A uniformly random three-person committee is selected from 8 engineers and 6 designers. Given at least one engineer is included, find probability all three are engineers.",
+          "answer": "7/43",
+          "solution": "Allowed subsets=56; restricted sample space=344; probability=7/43."
+        },
+        "check": {
+          "question": "A uniformly random three-person committee is selected from 9 engineers and 7 designers. Find probability exactly two are engineers.",
+          "answer": "9/20",
+          "feedback": "Allowed subsets=252; total sample space=560; probability=9/20."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Engineers",
+                "6"
+              ],
+              [
+                "Designers",
+                "4"
+              ],
+              [
+                "Committee",
+                "3"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Engineers",
+                "7"
+              ],
+              [
+                "Designers",
+                "5"
+              ],
+              [
+                "Committee",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Engineers",
+                "8"
+              ],
+              [
+                "Designers",
+                "6"
+              ],
+              [
+                "Committee",
+                "3"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Engineers",
+                "9"
+              ],
+              [
+                "Designers",
+                "7"
+              ],
+              [
+                "Committee",
+                "3"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-26-2",
+        "title": "Mixed sets and statistics",
+        "clue": "Mixed sets and statistics",
+        "explanation": "Count distinct members using inclusion-exclusion. Sum of distinct members' values = group totals minus overlap total when shared values are identical.",
+        "method": "Convert averages to totals; subtract the overlap once.",
+        "shortcut": "Convert averages to totals; subtract the overlap once.",
+        "trap": "Do not use total memberships as unique population.",
+        "seconds": 65,
+        "example": "Club A has 12 members averaging 33 points; club B has 9 averaging 27. Their 3 shared members average 21 points, with identical points in both records. Find the distinct member count.",
+        "answer": "18",
+        "solution": "Unique count=18; unique total=396+243−63=576. Answer=18.",
+        "variant": {
+          "question": "Club A has 16 members averaging 34 points; club B has 12 averaging 28. Their 4 shared members average 22 points, with identical points in both records. Find the total points of distinct members.",
+          "answer": "792",
+          "solution": "Unique count=24; unique total=544+336−88=792. Answer=792."
+        },
+        "advanced": {
+          "question": "Club A has 20 members averaging 35 points; club B has 15 averaging 29. Their 5 shared members average 23 points, with identical points in both records. Find the mean points per distinct member (exact fraction if needed).",
+          "answer": "34",
+          "solution": "Unique count=30; unique total=700+435−115=1020. Mean=1020/30=34."
+        },
+        "check": {
+          "question": "Club A has 24 members averaging 36 points; club B has 18 averaging 30. Their 6 shared members average 24 points, with identical points in both records. Find the distinct member count.",
+          "answer": "36",
+          "feedback": "Unique count=36; unique total=864+540−144=1260. Answer=36."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "overlap"
+              ],
+              [
+                "A",
+                "12; mean 33"
+              ],
+              [
+                "B",
+                "9; mean 27"
+              ],
+              [
+                "Both",
+                "3; mean 21"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "overlap"
+              ],
+              [
+                "A",
+                "16; mean 34"
+              ],
+              [
+                "B",
+                "12; mean 28"
+              ],
+              [
+                "Both",
+                "4; mean 22"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "overlap"
+              ],
+              [
+                "A",
+                "20; mean 35"
+              ],
+              [
+                "B",
+                "15; mean 29"
+              ],
+              [
+                "Both",
+                "5; mean 23"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "overlap"
+              ],
+              [
+                "A",
+                "24; mean 36"
+              ],
+              [
+                "B",
+                "18; mean 30"
+              ],
+              [
+                "Both",
+                "6; mean 24"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-27",
+    "title": "Expectation and advanced mixed reasoning",
+    "concepts": [
+      {
+        "id": "QA06-27-1",
+        "title": "Expectation and mixed sampling",
+        "clue": "Expectation and mixed sampling",
+        "explanation": "Linearity of expectation: expected marked count in a uniform k-subset of N with A marked items is kA/N. Each draw position has the same marginal distribution.",
+        "method": "Use indicator expectations or symmetry instead of enumerating all samples.",
+        "shortcut": "Use indicator expectations or symmetry instead of enumerating all samples.",
+        "trap": "An expected count need not be an integer.",
+        "seconds": 60,
+        "example": "A uniform sample of 2 balls is taken without replacement from 5 red and 7 blue balls. Find expected red count (exact fraction if needed).",
+        "answer": "5/6",
+        "solution": "Linearity: 2×5/12=5/6.",
+        "variant": {
+          "question": "A uniformly random 3-person subset is chosen from 6 seniors and 9 juniors. Find expected junior count (exact fraction if needed).",
+          "answer": "9/5",
+          "solution": "Linearity: 3×9/15=9/5."
+        },
+        "advanced": {
+          "question": "From 7 red and 11 blue balls, 4 are drawn uniformly in sequence without replacement. Find unconditional probability the last draw is red.",
+          "answer": "7/18",
+          "solution": "Each draw position has the same marginal distribution: 7/18=7/18."
+        },
+        "check": {
+          "question": "A uniform sample of 2 balls is taken without replacement from 8 red and 13 blue balls. Find expected red count (exact fraction if needed).",
+          "answer": "16/21",
+          "feedback": "Linearity: 2×8/21=16/21."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Group A",
+                "5"
+              ],
+              [
+                "Group B",
+                "7"
+              ],
+              [
+                "Sample",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Group A",
+                "6"
+              ],
+              [
+                "Group B",
+                "9"
+              ],
+              [
+                "Sample",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Group A",
+                "7"
+              ],
+              [
+                "Group B",
+                "11"
+              ],
+              [
+                "Sample",
+                "4"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-statistics",
+            "cells": [
+              [
+                "groups"
+              ],
+              [
+                "Group A",
+                "8"
+              ],
+              [
+                "Group B",
+                "13"
+              ],
+              [
+                "Sample",
+                "2"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

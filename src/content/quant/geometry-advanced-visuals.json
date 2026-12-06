@@ -1,0 +1,170 @@
+{
+  "QA04-36-1": {
+    "steps": [
+      "Recover missing interior angle",
+      "Apply bisector",
+      "Use subtriangle sum"
+    ],
+    "prevention": "Never halve the exterior angle when the ray bisects an interior angle.",
+    "trace": [
+      "A=84−48=36°. BAD=18°. ADB=180−18−48=114°."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Multi-step angle chasing and bisectors",
+        "114"
+      ]
+    ]
+  },
+  "QA04-36-2": {
+    "steps": [
+      "Transfer side ratio to base",
+      "Use common altitude",
+      "Compute requested part"
+    ],
+    "prevention": "The triangles need not be similar.",
+    "trace": [
+      "BD:DC=AB:AC=5:7. Equal heights give the same area ratio. ABD=108×5/12=45."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Angle bisector with area and perimeter ratios",
+        "45"
+      ]
+    ]
+  },
+  "QA04-37-1": {
+    "steps": [
+      "Identify corresponding sides",
+      "Convert to area factor",
+      "Subtract or invert"
+    ],
+    "prevention": "Do not subtract a linear factor from an area.",
+    "trace": [
+      "ADE/ABC=4/16. DBCE=144−36=108."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Nested triangles and residual regions",
+        "108"
+      ]
+    ]
+  },
+  "QA04-37-2": {
+    "steps": [
+      "Construct perpendicular bisector",
+      "Recover missing leg",
+      "Compute area or perimeter"
+    ],
+    "prevention": "Use the perpendicular distance, not radius, as the height.",
+    "trace": [
+      "Half chord=12; perpendicular height=√(15²−12²)=9. Area=24×9/2=108."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Chord, radius and triangle decomposition",
+        "108"
+      ]
+    ]
+  },
+  "QA04-38-1": {
+    "steps": [
+      "Identify near and far endpoints",
+      "Recover radius or centre distance",
+      "Apply tangent theorem"
+    ],
+    "prevention": "Whole secant is not the internal diameter.",
+    "trace": [
+      "PT²=PA×PB=24×54=1296; PT=36."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Tangent and diameter-secant combination",
+        "36"
+      ]
+    ]
+  },
+  "QA04-38-2": {
+    "steps": [
+      "Equate internal products",
+      "Recover whole chords",
+      "Apply perpendicular area formula"
+    ],
+    "prevention": "Do not use the half-diagonal formula unless the chords are perpendicular.",
+    "trace": [
+      "PD=9×24/12=18. Whole diagonals AB=33, CD=30; area=495."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Intersecting chords and perpendicular quadrilateral area",
+        "495"
+      ]
+    ]
+  },
+  "QA04-39-1": {
+    "steps": [
+      "Read coordinate differences",
+      "Compute full area or segment",
+      "Apply midpoint factor"
+    ],
+    "prevention": "Do not use diagonal length as the horizontal base.",
+    "trace": [
+      "Full area=24×18/2=216. ADE occupies 1/4; remainder=3/4×216=162."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Coordinate geometry and nested area ratios",
+        "162"
+      ]
+    ]
+  },
+  "QA04-39-2": {
+    "steps": [
+      "Identify observation positions",
+      "Write distance equations",
+      "Solve and adjust height"
+    ],
+    "prevention": "Do not add distances on the same side of the tower.",
+    "trace": [
+      "Tower height=15. Far distance=15√3. Separation=15(√3−1)≈10.98."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Two-position elevation and hidden heights",
+        "10.98"
+      ]
+    ]
+  }
+}

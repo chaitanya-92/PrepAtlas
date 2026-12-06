@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "QA05-06",
+    "title": "Cubic units and cubes",
+    "concepts": [
+      {
+        "id": "QA05-06-1",
+        "title": "Cubic units and capacity",
+        "clue": "Cubic units and capacity",
+        "explanation": "1 m³=1000 L=1,000,000 cm³; 1 L=1000 cm³; 1 mL=1 cm³.",
+        "method": "Convert all dimensions before calculating volume; use internal measurements.",
+        "shortcut": "Convert all dimensions before calculating volume; use internal measurements.",
+        "trap": "Cube the length conversion factor, not the area factor.",
+        "seconds": 30,
+        "example": "A rectangular tank has internal dimensions 3 m by 2 m by 3 m. Find capacity in litres.",
+        "answer": "18000",
+        "solution": "Volume=18 m³; multiply by 1000.",
+        "variant": {
+          "question": "Convert 4 litres to cm³.",
+          "answer": "4000",
+          "solution": "4×1000=4000."
+        },
+        "advanced": {
+          "question": "Convert 5 m³ to litres.",
+          "answer": "5000",
+          "solution": "5×1000=5000."
+        },
+        "check": {
+          "question": "A rectangular tank has internal dimensions 6 m by 2 m by 3 m. Find capacity in litres.",
+          "answer": "36000",
+          "feedback": "Volume=36 m³; multiply by 1000."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cuboid"
+              ],
+              [
+                "Length",
+                "3 m"
+              ],
+              [
+                "Breadth",
+                "2 m"
+              ],
+              [
+                "Height",
+                "3 m"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Capacity",
+                "4 L"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Volume",
+                "5 m³"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cuboid"
+              ],
+              [
+                "Length",
+                "6 m"
+              ],
+              [
+                "Breadth",
+                "2 m"
+              ],
+              [
+                "Height",
+                "3 m"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-06-2",
+        "title": "Cubes",
+        "clue": "Cubes",
+        "explanation": "Volume=a³; total area=6a²; lateral area=4a²; face diagonal=a√2; body diagonal=a√3.",
+        "method": "Recover edge from volume or area, then use the requested formula.",
+        "shortcut": "Recover edge from volume or area, then use the requested formula.",
+        "trap": "Do not confuse face diagonal and body diagonal.",
+        "seconds": 35,
+        "example": "A cube has edge 6 cm. Find volume in cm³.",
+        "answer": "216",
+        "solution": "V=6³=216.",
+        "variant": {
+          "question": "A cube has volume 512 cm³. Find total surface area in cm².",
+          "answer": "384",
+          "solution": "Edge=∛512=8. TSA=6×8²=384."
+        },
+        "advanced": {
+          "question": "Find the body diagonal of a cube of edge 10 cm to two decimals. Use √3≈1.73205.",
+          "answer": "17.32",
+          "solution": "Diagonal=10√3≈17.32."
+        },
+        "check": {
+          "question": "A cube has edge 12 cm. Find volume in cm³.",
+          "answer": "1728",
+          "feedback": "V=12³=1728."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cube"
+              ],
+              [
+                "Edge",
+                "6"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cube"
+              ],
+              [
+                "Volume",
+                "512"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cube"
+              ],
+              [
+                "Edge",
+                "10"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cube"
+              ],
+              [
+                "Edge",
+                "12"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA05-07",
+    "title": "Cuboids and cylinders",
+    "concepts": [
+      {
+        "id": "QA05-07-1",
+        "title": "Cuboids and open boxes",
+        "clue": "Cuboids and open boxes",
+        "explanation": "Volume=lbh; total area=2(lb+bh+hl); lateral area=2h(l+b); space diagonal=√(l²+b²+h²).",
+        "method": "An open-top box has area lb+2h(l+b).",
+        "shortcut": "An open-top box has area lb+2h(l+b).",
+        "trap": "Count only the faces present.",
+        "seconds": 40,
+        "example": "Find volume of a cuboid with dimensions 15, 9, 6 cm.",
+        "answer": "810",
+        "solution": "V=15×9×6=810.",
+        "variant": {
+          "question": "Find total surface area of a closed cuboid of length 20, breadth 12, height 8 cm.",
+          "answer": "992",
+          "solution": "TSA=2(240+96+160)=992."
+        },
+        "advanced": {
+          "question": "An open-top box has length 25, breadth 15, height 10 cm. Find area of its five faces.",
+          "answer": "1175",
+          "solution": "Base=375, four walls=800. Total=1175."
+        },
+        "check": {
+          "question": "Find volume of a cuboid with dimensions 30, 18, 12 cm.",
+          "answer": "6480",
+          "feedback": "V=30×18×12=6480."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cuboid"
+              ],
+              [
+                "Length",
+                "15"
+              ],
+              [
+                "Breadth",
+                "9"
+              ],
+              [
+                "Height",
+                "6"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cuboid"
+              ],
+              [
+                "Length",
+                "20"
+              ],
+              [
+                "Breadth",
+                "12"
+              ],
+              [
+                "Height",
+                "8"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "open-box"
+              ],
+              [
+                "Length",
+                "25"
+              ],
+              [
+                "Breadth",
+                "15"
+              ],
+              [
+                "Height",
+                "10"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cuboid"
+              ],
+              [
+                "Length",
+                "30"
+              ],
+              [
+                "Breadth",
+                "18"
+              ],
+              [
+                "Height",
+                "12"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-07-2",
+        "title": "Cylinders",
+        "clue": "Cylinders",
+        "explanation": "Volume=πr²h; curved area=2πrh; closed total area=2πr(h+r).",
+        "method": "Open at one end: curved area plus one circular base.",
+        "shortcut": "Open at one end: curved area plus one circular base.",
+        "trap": "Convert diameter to radius before squaring.",
+        "seconds": 40,
+        "example": "A cylinder has diameter 42 cm and height 12 cm. Find volume. Use π=22/7.",
+        "answer": "16632",
+        "solution": "Radius=21; V=πr²h=16632.",
+        "variant": {
+          "question": "A cylinder has radius 28 cm and height 16 cm. Find curved surface area. Use π=22/7.",
+          "answer": "2816",
+          "solution": "CSA=2πrh=2816."
+        },
+        "advanced": {
+          "question": "A thin-walled cylindrical container has radius 35 cm, height 20 cm, a closed base and an open top. Find single-layer surface area. Use π=22/7.",
+          "answer": "8250",
+          "solution": "CSA plus one base=πr(2h+r)=8250."
+        },
+        "check": {
+          "question": "A cylinder has diameter 84 cm and height 24 cm. Find volume. Use π=22/7.",
+          "answer": "133056",
+          "feedback": "Radius=42; V=πr²h=133056."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cylinder"
+              ],
+              [
+                "Diameter",
+                "42"
+              ],
+              [
+                "Height",
+                "12"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cylinder"
+              ],
+              [
+                "Radius",
+                "28"
+              ],
+              [
+                "Height",
+                "16"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "open-cylinder"
+              ],
+              [
+                "Radius",
+                "35"
+              ],
+              [
+                "Height",
+                "20"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cylinder"
+              ],
+              [
+                "Diameter",
+                "84"
+              ],
+              [
+                "Height",
+                "24"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA05-08",
+    "title": "Cones and spherical solids",
+    "concepts": [
+      {
+        "id": "QA05-08-1",
+        "title": "Cones",
+        "clue": "Cones",
+        "explanation": "Volume=πr²h/3; curved area=πrl; total area=πr(l+r); l²=r²+h².",
+        "method": "Use the vertical height for volume and slant height for surface area.",
+        "shortcut": "Use the vertical height for volume and slant height for surface area.",
+        "trap": "A cone has one-third the volume of its matching cylinder.",
+        "seconds": 45,
+        "example": "Find volume of a right cone of radius 63 cm and vertical height 84 cm. Use π=22/7.",
+        "answer": "349272",
+        "solution": "V=πr²h/3=349272.",
+        "variant": {
+          "question": "A right cone has radius 84 cm and height 112 cm. Find curved area. Use π=22/7.",
+          "answer": "36960",
+          "solution": "Slant height=√(84²+112²)=140; CSA=πrl=36960."
+        },
+        "advanced": {
+          "question": "A closed right cone has radius 105 cm and slant height 175 cm. Find total surface area. Use π=22/7.",
+          "answer": "92400",
+          "solution": "TSA=πr(r+l)=92400."
+        },
+        "check": {
+          "question": "Find volume of a right cone of radius 126 cm and vertical height 168 cm. Use π=22/7.",
+          "answer": "2794176",
+          "feedback": "V=πr²h/3=2794176."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cone"
+              ],
+              [
+                "Radius",
+                "63"
+              ],
+              [
+                "Height",
+                "84"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cone"
+              ],
+              [
+                "Radius",
+                "84"
+              ],
+              [
+                "Height",
+                "112"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cone"
+              ],
+              [
+                "Radius",
+                "105"
+              ],
+              [
+                "Slant height",
+                "175"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cone"
+              ],
+              [
+                "Radius",
+                "126"
+              ],
+              [
+                "Height",
+                "168"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-08-2",
+        "title": "Spheres and hemispheres",
+        "clue": "Spheres and hemispheres",
+        "explanation": "Sphere volume=4πr³/3, area=4πr²; hemisphere volume=2πr³/3, curved area=2πr², total area=3πr².",
+        "method": "Include the flat circular face for total hemisphere area.",
+        "shortcut": "Include the flat circular face for total hemisphere area.",
+        "trap": "Half a sphere's surface area gives curved area only.",
+        "seconds": 45,
+        "example": "Find volume of a sphere of radius 63 cm. Use π=22/7.",
+        "answer": "1047816",
+        "solution": "V=4πr³/3=1047816.",
+        "variant": {
+          "question": "Find total surface area of a solid hemisphere of radius 84 cm, including its flat face. Use π=22/7.",
+          "answer": "66528",
+          "solution": "CSA+base=3πr²=66528."
+        },
+        "advanced": {
+          "question": "Find volume of a solid hemisphere of radius 105 cm. Use π=22/7.",
+          "answer": "2425500",
+          "solution": "V=2πr³/3=2425500."
+        },
+        "check": {
+          "question": "Find volume of a sphere of radius 126 cm. Use π=22/7.",
+          "answer": "8382528",
+          "feedback": "V=4πr³/3=8382528."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "sphere"
+              ],
+              [
+                "Radius",
+                "63"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "hemisphere"
+              ],
+              [
+                "Radius",
+                "84"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "hemisphere"
+              ],
+              [
+                "Radius",
+                "105"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "sphere"
+              ],
+              [
+                "Radius",
+                "126"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA05-09",
+    "title": "Prisms, pyramids and frustums",
+    "concepts": [
+      {
+        "id": "QA05-09-1",
+        "title": "Prisms and pyramids",
+        "clue": "Prisms and pyramids",
+        "explanation": "Prism V=Bh; pyramid V=Bh/3. Right prism lateral area=ph. Square pyramid lateral area=2al, where l is face slant height.",
+        "method": "Calculate base area first, then apply the appropriate solid formula.",
+        "shortcut": "Calculate base area first, then apply the appropriate solid formula.",
+        "trap": "Face slant height is not vertical height.",
+        "seconds": 45,
+        "example": "A right prism has square base of side 18 cm and height 12 cm. Find volume.",
+        "answer": "3888",
+        "solution": "Base area=324; V=3888.",
+        "variant": {
+          "question": "A square pyramid has base side 24 cm and perpendicular height 16 cm. Find volume.",
+          "answer": "3072",
+          "solution": "V=base×height/3=3072."
+        },
+        "advanced": {
+          "question": "A regular square pyramid has base side 30 cm and perpendicular height 20 cm. Find lateral area.",
+          "answer": "1500",
+          "solution": "Face slant=√(15²+20²)=25; four faces total 2×30×25=1500."
+        },
+        "check": {
+          "question": "A right prism has square base of side 36 cm and height 24 cm. Find volume.",
+          "answer": "31104",
+          "feedback": "Base area=1296; V=31104."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "prism"
+              ],
+              [
+                "Base side",
+                "18"
+              ],
+              [
+                "Height",
+                "12"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "pyramid"
+              ],
+              [
+                "Base side",
+                "24"
+              ],
+              [
+                "Height",
+                "16"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "pyramid"
+              ],
+              [
+                "Base side",
+                "30"
+              ],
+              [
+                "Height",
+                "20"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "prism"
+              ],
+              [
+                "Base side",
+                "36"
+              ],
+              [
+                "Height",
+                "24"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-09-2",
+        "title": "Conical frustums",
+        "clue": "Conical frustums",
+        "explanation": "V=πh(R²+Rr+r²)/3; curved area=π(R+r)l; l²=h²+(R−r)²; total area adds π(R²+r²).",
+        "method": "Use both radii and distinguish perpendicular height from slant height.",
+        "shortcut": "Use both radii and distinguish perpendicular height from slant height.",
+        "trap": "Do not omit the mixed product Rr.",
+        "seconds": 55,
+        "example": "A conical frustum has radii 126, 63 cm and perpendicular height 84 cm. Find volume. Use π=22/7.",
+        "answer": "2444904",
+        "solution": "V=πh(R²+Rr+r²)/3=2444904.",
+        "variant": {
+          "question": "A conical frustum has base radius 168 cm, top radius 84 cm and height 112 cm. Find curved area. Use π=22/7.",
+          "answer": "110880",
+          "solution": "Slant=√(112²+(168−84)²)=140. CSA=π(R+r)l=110880."
+        },
+        "advanced": {
+          "question": "A closed conical frustum has radii 210, 105 cm and slant height 175 cm. Find total surface area. Use π=22/7.",
+          "answer": "346500",
+          "solution": "CSA plus both circular bases=π[(R+r)l+R²+r²]=346500."
+        },
+        "check": {
+          "question": "A conical frustum has radii 252, 126 cm and perpendicular height 168 cm. Find volume. Use π=22/7.",
+          "answer": "19559232",
+          "feedback": "V=πh(R²+Rr+r²)/3=19559232."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "frustum"
+              ],
+              [
+                "Base radius",
+                "126"
+              ],
+              [
+                "Top radius",
+                "63"
+              ],
+              [
+                "Height",
+                "84"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "frustum"
+              ],
+              [
+                "Base radius",
+                "168"
+              ],
+              [
+                "Top radius",
+                "84"
+              ],
+              [
+                "Height",
+                "112"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "frustum"
+              ],
+              [
+                "Base radius",
+                "210"
+              ],
+              [
+                "Top radius",
+                "105"
+              ],
+              [
+                "Slant height",
+                "175"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "frustum"
+              ],
+              [
+                "Base radius",
+                "252"
+              ],
+              [
+                "Top radius",
+                "126"
+              ],
+              [
+                "Height",
+                "168"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA05-10",
+    "title": "Hollow solids and scaling",
+    "concepts": [
+      {
+        "id": "QA05-10-1",
+        "title": "Hollow solids",
+        "clue": "Hollow solids",
+        "explanation": "Tube material volume=πh(R²−r²); capacity=πr²h; exposed area of open tube=2πh(R+r)+2π(R²−r²).",
+        "method": "Factor R²−r²=(R−r)(R+r).",
+        "shortcut": "Factor R²−r²=(R−r)(R+r).",
+        "trap": "Use inner radius for capacity, not outer radius.",
+        "seconds": 50,
+        "example": "A pipe has outer radius 42, inner radius 21, length 9 cm. Find material volume. Use π=22/7.",
+        "answer": "37422",
+        "solution": "V=πh(R²−r²)=37422.",
+        "variant": {
+          "question": "A hollow cylinder of outer radius 56, inner radius 28, internal height 12 cm has a sealed bottom. Find capacity in cm³. Use π=22/7.",
+          "answer": "29568",
+          "solution": "Capacity=πr²h=29568."
+        },
+        "advanced": {
+          "question": "A pipe open at both ends has outer radius 70, inner radius 35, length 15 cm. Find exposed area including both annular ends. Use π=22/7.",
+          "answer": "33000",
+          "solution": "Inner+outer curved areas and two annuli =2πh(R+r)+2π(R²−r²)=33000."
+        },
+        "check": {
+          "question": "A pipe has outer radius 84, inner radius 42, length 18 cm. Find material volume. Use π=22/7.",
+          "answer": "299376",
+          "feedback": "V=πh(R²−r²)=299376."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "tube"
+              ],
+              [
+                "Outer radius",
+                "42"
+              ],
+              [
+                "Inner radius",
+                "21"
+              ],
+              [
+                "Height",
+                "9"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "tube"
+              ],
+              [
+                "Outer radius",
+                "56"
+              ],
+              [
+                "Inner radius",
+                "28"
+              ],
+              [
+                "Height",
+                "12"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "tube"
+              ],
+              [
+                "Outer radius",
+                "70"
+              ],
+              [
+                "Inner radius",
+                "35"
+              ],
+              [
+                "Height",
+                "15"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "tube"
+              ],
+              [
+                "Outer radius",
+                "84"
+              ],
+              [
+                "Inner radius",
+                "42"
+              ],
+              [
+                "Height",
+                "18"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-10-2",
+        "title": "Scaling and dimensional change",
+        "clue": "Scaling and dimensional change",
+        "explanation": "For common scale k, area factor=k² and volume factor=k³. For different cuboid dimension factors, multiply all three.",
+        "method": "Convert percentages into factors before squaring or cubing.",
+        "shortcut": "Convert percentages into factors before squaring or cubing.",
+        "trap": "Volume does not scale linearly.",
+        "seconds": 45,
+        "example": "All edges of a cube increase by 15%. Find percentage increase in volume to two decimals.",
+        "answer": "52.09",
+        "solution": "Increase=100[(1+15/100)³−1]=52.09%.",
+        "variant": {
+          "question": "A sphere's radius increases by 20%. Find percentage increase in surface area to two decimals.",
+          "answer": "44",
+          "solution": "Increase=100[(1+20/100)²−1]=44%."
+        },
+        "advanced": {
+          "question": "All dimensions of a solid decrease by 25%. Find percentage decrease in volume to two decimals.",
+          "answer": "57.81",
+          "solution": "Decrease=100[1−(1−25/100)³]=57.81%."
+        },
+        "check": {
+          "question": "All edges of a cube increase by 30%. Find percentage increase in volume to two decimals.",
+          "answer": "119.7",
+          "feedback": "Increase=100[(1+30/100)³−1]=119.7%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Linear increase",
+                "15%"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Radius increase",
+                "20%"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Linear decrease",
+                "25%"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Linear increase",
+                "30%"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA05-11",
+    "title": "Recasting, displacement and capacity",
+    "concepts": [
+      {
+        "id": "QA05-11-1",
+        "title": "Melting and recasting",
+        "clue": "Melting and recasting",
+        "explanation": "With no material loss, original volume equals total new volume.",
+        "method": "Divide original volume by individual new volume; cancel shared constants first.",
+        "shortcut": "Divide original volume by individual new volume; cancel shared constants first.",
+        "trap": "Do not conserve surface area.",
+        "seconds": 50,
+        "example": "A sphere of radius 10 cm is melted into identical spheres of radius 5 cm without loss. How many are made?",
+        "answer": "8",
+        "solution": "Count=(10/5)³=8.",
+        "variant": {
+          "question": "A cube of edge 18 cm is melted into cubes of edge 6 cm without loss. How many small cubes are made?",
+          "answer": "27",
+          "solution": "Count=18³/6³=27."
+        },
+        "advanced": {
+          "question": "64 identical spheres of radius 7 cm are melted into one sphere without loss. Find its radius.",
+          "answer": "28",
+          "solution": "Radius=7×∛64=28."
+        },
+        "check": {
+          "question": "A sphere of radius 40 cm is melted into identical spheres of radius 8 cm without loss. How many are made?",
+          "answer": "125",
+          "feedback": "Count=(40/8)³=125."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Original radius",
+                "10"
+              ],
+              [
+                "New radius",
+                "5"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Original edge",
+                "18"
+              ],
+              [
+                "New edge",
+                "6"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Small radius",
+                "7"
+              ],
+              [
+                "Number",
+                "64"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Original radius",
+                "40"
+              ],
+              [
+                "New radius",
+                "8"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA05-11-2",
+        "title": "Displacement and filling",
+        "clue": "Displacement and filling",
+        "explanation": "Fully submerged volume equals displaced liquid volume; rise=volume/base area. Constant-rate filling time=remaining volume/flow rate.",
+        "method": "Check no overflow and sufficient submergence; use consistent units.",
+        "shortcut": "Check no overflow and sufficient submergence; use consistent units.",
+        "trap": "Only submerged volume displaces water.",
+        "seconds": 55,
+        "example": "A cube of edge 5 cm is fully submerged in a rectangular tank with base area 100 cm², without overflow. Find water level rise in cm.",
+        "answer": "1.25",
+        "solution": "Rise=displaced volume/base area=125/100=1.25.",
+        "variant": {
+          "question": "A tank with horizontal cross-sectional area 144 cm² contains water to depth 18 cm. Find water volume in cm³.",
+          "answer": "2592",
+          "solution": "V=144×18=2592."
+        },
+        "advanced": {
+          "question": "A tank of capacity 84 L contains 21 L. Water enters at 3 L/min without leakage. How many minutes until full?",
+          "answer": "21",
+          "solution": "Remaining=63 L; time=63/3=21 min."
+        },
+        "check": {
+          "question": "A cube of edge 8 cm is fully submerged in a rectangular tank with base area 256 cm², without overflow. Find water level rise in cm.",
+          "answer": "2",
+          "feedback": "Rise=displaced volume/base area=512/256=2."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "displacement"
+              ],
+              [
+                "Cube edge",
+                "5"
+              ],
+              [
+                "Tank base area",
+                "100"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "cuboid"
+              ],
+              [
+                "Base area",
+                "144"
+              ],
+              [
+                "Water depth",
+                "18"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Capacity",
+                "84 L"
+              ],
+              [
+                "Current volume",
+                "21 L"
+              ],
+              [
+                "Flow rate",
+                "3 L/min"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "mensuration-3d",
+            "cells": [
+              [
+                "displacement"
+              ],
+              [
+                "Cube edge",
+                "8"
+              ],
+              [
+                "Tank base area",
+                "256"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

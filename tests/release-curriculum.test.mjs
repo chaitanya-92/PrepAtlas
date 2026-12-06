@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('All seven Quant chapters are registered with lessons and ordinary practice banks',()=>{const index=read('src/content/index.ts');const curriculum=JSON.parse(read('src/content/curriculum.json'));const quant=curriculum.find(s=>s.title==='Quantitative Aptitude');for(const chapter of quant.chapters){assert.ok(index.includes("title:'"+chapter+"',parts:"),chapter+' lessons');assert.ok(index.includes("title:'"+chapter+"',subject:'Quantitative Aptitude',questions:"),chapter+' bank');}});

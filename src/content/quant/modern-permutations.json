@@ -1,0 +1,814 @@
+[
+  {
+    "id": "QA06-05",
+    "title": "Factorials and repeated objects",
+    "concepts": [
+      {
+        "id": "QA06-05-1",
+        "title": "Factorials and ordered selections",
+        "clue": "Order matters: swapping two distinct objects creates a different outcome.",
+        "explanation": "n!=n(n−1)…1; 0!=1. Arranging r distinct objects selected from n distinct objects gives nPr=n!/(n−r)!, for 0≤r≤n.",
+        "method": "Cancel factorials before multiplication. For distinct posts, assign one person to each post in order.",
+        "shortcut": "Cancel factorials before multiplication. For distinct posts, assign one person to each post in order.",
+        "trap": "Do not divide by r! unless order is irrelevant.",
+        "seconds": 35,
+        "example": "How many ways can 4 distinct books be arranged on a shelf?",
+        "answer": "24",
+        "solution": "All 4 objects are distinct. 4!=24.",
+        "variant": {
+          "question": "From 4 candidates, how many ways can 3 distinct officer posts be filled, with no candidate holding two posts?",
+          "answer": "24",
+          "solution": "Order matters: 4P3=24."
+        },
+        "advanced": {
+          "question": "Evaluate 4!/4!.",
+          "answer": "1",
+          "solution": "Cancel 4!: 1=1."
+        },
+        "check": {
+          "question": "How many ways can 5 distinct books be arranged on a shelf?",
+          "answer": "120",
+          "feedback": "All 5 objects are distinct. 5!=120."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "slots"
+              ],
+              [
+                "Objects",
+                "4"
+              ],
+              [
+                "Positions",
+                "4"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "slots"
+              ],
+              [
+                "Objects",
+                "4"
+              ],
+              [
+                "Positions",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Expression",
+                "4!/4!"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "slots"
+              ],
+              [
+                "Objects",
+                "5"
+              ],
+              [
+                "Positions",
+                "5"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-05-2",
+        "title": "Repeated objects and multiset arrangements",
+        "clue": "Some objects are indistinguishable.",
+        "explanation": "If n objects contain groups of identical objects of sizes a,b,…, the number of linear arrangements is n!/(a!b!…).",
+        "method": "Divide by the factorial of each repeated group, not by the number of groups.",
+        "shortcut": "Divide by the factorial of each repeated group, not by the number of groups.",
+        "trap": "Repeated letters must not be treated as distinguishable copies.",
+        "seconds": 45,
+        "example": "How many distinct linear arrangements of the letters in AABBC are possible?",
+        "answer": "30",
+        "solution": "There are 5 objects, with multiplicities 2,2,1. Count=5!/(2!2!1!)=30.",
+        "variant": {
+          "question": "A row contains 3 identical red balls, 2 identical blue balls and 1 identical green balls. How many distinct colour sequences are possible?",
+          "answer": "60",
+          "solution": "There are 6 objects, with multiplicities 3,2,1. Count=6!/(3!2!1!)=60."
+        },
+        "advanced": {
+          "question": "A code rearranges every symbol in AABBC once. Identical symbols are indistinguishable. How many distinct codes exist?",
+          "answer": "30",
+          "solution": "There are 5 objects, with multiplicities 2,2,1. Count=5!/(2!2!1!)=30."
+        },
+        "check": {
+          "question": "How many distinct linear arrangements of the letters in AAABBCC are possible?",
+          "answer": "210",
+          "feedback": "There are 7 objects, with multiplicities 3,2,2. Count=7!/(3!2!2!)=210."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "multiset"
+              ],
+              [
+                "A copies",
+                "2"
+              ],
+              [
+                "B copies",
+                "2"
+              ],
+              [
+                "C copies",
+                "1"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "multiset"
+              ],
+              [
+                "A copies",
+                "3"
+              ],
+              [
+                "B copies",
+                "2"
+              ],
+              [
+                "C copies",
+                "1"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "multiset"
+              ],
+              [
+                "A copies",
+                "2"
+              ],
+              [
+                "B copies",
+                "2"
+              ],
+              [
+                "C copies",
+                "1"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "multiset"
+              ],
+              [
+                "A copies",
+                "3"
+              ],
+              [
+                "B copies",
+                "2"
+              ],
+              [
+                "C copies",
+                "2"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-06",
+    "title": "Fixed positions and block arrangements",
+    "concepts": [
+      {
+        "id": "QA06-06-1",
+        "title": "Specified positions and relative order",
+        "clue": "Some positions are fixed, or certain objects must occur in a specified relative order.",
+        "explanation": "Fix assigned objects, then arrange the rest. Among all n! arrangements of distinct objects, one specified relative order of k objects occurs in n!/k! arrangements.",
+        "method": "Relative order does not require adjacency. A before B occurs in exactly half the permutations.",
+        "shortcut": "Relative order does not require adjacency. A before B occurs in exactly half the permutations.",
+        "trap": "Do not use a block for a relative-order-only condition.",
+        "seconds": 45,
+        "example": "In a row of 4 distinct people including A and B, A must be first and B last. How many arrangements?",
+        "answer": "2",
+        "solution": "Fix both ends; 2 remaining people can be arranged in (2)!=2 ways.",
+        "variant": {
+          "question": "In a row of 4 distinct people including A and B, A must occur somewhere before B, not necessarily adjacent. Count arrangements.",
+          "answer": "12",
+          "solution": "Exactly half of all permutations have A before B: 4!/2=12."
+        },
+        "advanced": {
+          "question": "In a row of 4 distinct people including A,B,C, these three must occur in relative order A before B before C, not necessarily consecutively. Count arrangements.",
+          "answer": "4",
+          "solution": "All 3! relative orders equally frequent. 4!/3!=4."
+        },
+        "check": {
+          "question": "In a row of 5 distinct people including A and B, A must be first and B last. How many arrangements?",
+          "answer": "6",
+          "feedback": "Fix both ends; 3 remaining people can be arranged in (3)!=6 ways."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "fixed"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "First",
+                "A"
+              ],
+              [
+                "Last",
+                "B"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "Relative order",
+                "A before B"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "Relative order",
+                "A before B before C"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "fixed"
+              ],
+              [
+                "People",
+                "5"
+              ],
+              [
+                "First",
+                "A"
+              ],
+              [
+                "Last",
+                "B"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-06-2",
+        "title": "Together arrangements and blocks",
+        "clue": "A specified group must occupy consecutive positions.",
+        "explanation": "Treat k distinct objects as one block. Arrange n−k+1 units and multiply by k! for the internal order, giving (n−k+1)!k!. If order inside the block is fixed, omit k!.",
+        "method": "Combine disjoint required blocks separately.",
+        "shortcut": "Combine disjoint required blocks separately.",
+        "trap": "Do not count a block's internal order twice.",
+        "seconds": 45,
+        "example": "How many linear arrangements of 4 distinct people have A and B next to each other?",
+        "answer": "12",
+        "solution": "Treat A,B as one block: (3)!×2!=12.",
+        "variant": {
+          "question": "Among 4 distinct people, A,B,C must sit consecutively in exactly that order in a row. Count arrangements.",
+          "answer": "2",
+          "solution": "One fixed-order block replaces three people. 2 units give (2)!=2."
+        },
+        "advanced": {
+          "question": "In a row of 4 distinct people including A,B,C,D, A and B must be consecutive and C and D must be consecutive. Count arrangements.",
+          "answer": "8",
+          "solution": "Two blocks leave 2 units; both blocks have two orders. 4×(2)!=8."
+        },
+        "check": {
+          "question": "How many linear arrangements of 5 distinct people have A and B next to each other?",
+          "answer": "48",
+          "feedback": "Treat A,B as one block: (4)!×2!=48."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "block"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "Consecutive group",
+                "A, B"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "block"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "Consecutive fixed order",
+                "A,B,C"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "block"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "Required blocks",
+                "AB and CD"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "block"
+              ],
+              [
+                "People",
+                "5"
+              ],
+              [
+                "Consecutive group",
+                "A, B"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-07",
+    "title": "Separated and circular arrangements",
+    "concepts": [
+      {
+        "id": "QA06-07-1",
+        "title": "Apart arrangements and gaps",
+        "clue": "Certain distinct objects may not be adjacent.",
+        "explanation": "For two specified objects not together, subtract together arrangements from total. For k distinct objects all mutually nonadjacent, arrange the n−k others first, choose k of their n−k+1 gaps, and assign the k objects: (n−k)! × (n−k+1)Pk.",
+        "method": "Use complements for one forbidden pair, gaps for several mutually separated objects.",
+        "shortcut": "Use complements for one forbidden pair, gaps for several mutually separated objects.",
+        "trap": "A gap can contain at most one separated object.",
+        "seconds": 55,
+        "example": "In a row of 5 distinct people, A and B must not be adjacent. Count arrangements.",
+        "answer": "72",
+        "solution": "Total−together=5!−2×(4)!=72.",
+        "variant": {
+          "question": "Among 5 distinct people, A,B,C must be pairwise nonadjacent in a row. How many arrangements?",
+          "answer": "12",
+          "solution": "Arrange 2 others: (2)!. Place A,B,C in distinct gaps among 3 available: 3P3. Total=12."
+        },
+        "advanced": {
+          "question": "How many linear arrangements of 5 different books keep two specified books separated by at least one other book?",
+          "answer": "72",
+          "solution": "Subtract adjacent pair arrangements: 5!−2(4)!=72."
+        },
+        "check": {
+          "question": "In a row of 6 distinct people, A and B must not be adjacent. Count arrangements.",
+          "answer": "480",
+          "feedback": "Total−together=6!−2×(5)!=480."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "gaps"
+              ],
+              [
+                "People",
+                "5"
+              ],
+              [
+                "Separated",
+                "A, B"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "gaps"
+              ],
+              [
+                "People",
+                "5"
+              ],
+              [
+                "Separated",
+                "A, B, C"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "gaps"
+              ],
+              [
+                "Books",
+                "5"
+              ],
+              [
+                "Separated",
+                "Two specified books"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "gaps"
+              ],
+              [
+                "People",
+                "6"
+              ],
+              [
+                "Separated",
+                "A, B"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-07-2",
+        "title": "Circular permutations",
+        "clue": "Distinct people sit around an unnumbered round table; rotations count as the same, reflections as different.",
+        "explanation": "Fix one person to remove rotational equivalence: (n−1)!. For a required adjacent pair, treat it as one unit, giving 2(n−2)! for n≥3.",
+        "method": "If seats are numbered, rotations are distinct and the count is n!. For circular seating with reflections distinct, do not divide by two.",
+        "shortcut": "If seats are numbered, rotations are distinct and the count is n!. For circular seating with reflections distinct, do not divide by two.",
+        "trap": "A circular row has wraparound adjacency.",
+        "seconds": 50,
+        "example": "How many distinct circular seatings of 4 people are possible around an unnumbered table, identifying rotations but not reflections?",
+        "answer": "6",
+        "solution": "Fix one person: (3)!=6.",
+        "variant": {
+          "question": "At an unnumbered round table of 4 distinct people, A and B must sit adjacent. Rotations are equivalent, reflections distinct. Count seatings.",
+          "answer": "4",
+          "solution": "Treat A,B as one circular unit: 2×(2)!=4."
+        },
+        "advanced": {
+          "question": "At an unnumbered round table of 4 distinct people, A and B must not sit adjacent (including across the wraparound). Rotations equivalent, reflections distinct. Count seatings.",
+          "answer": "2",
+          "solution": "Total−adjacent=(3)!−2×(2)!=2."
+        },
+        "check": {
+          "question": "How many distinct circular seatings of 5 people are possible around an unnumbered table, identifying rotations but not reflections?",
+          "answer": "24",
+          "feedback": "Fix one person: (4)!=24."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "circle"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "Restriction",
+                "None"
+              ],
+              [
+                "Rotations",
+                "Equivalent"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "circle"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "Restriction",
+                "A and B adjacent"
+              ],
+              [
+                "Rotations",
+                "Equivalent"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "circle"
+              ],
+              [
+                "People",
+                "4"
+              ],
+              [
+                "Restriction",
+                "A and B nonadjacent"
+              ],
+              [
+                "Rotations",
+                "Equivalent"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "circle"
+              ],
+              [
+                "People",
+                "5"
+              ],
+              [
+                "Restriction",
+                "None"
+              ],
+              [
+                "Rotations",
+                "Equivalent"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-08",
+    "title": "Alternation and derangements",
+    "concepts": [
+      {
+        "id": "QA06-08-1",
+        "title": "Alternating categories and restricted positions",
+        "clue": "Two groups of distinct objects alternate in a linear arrangement.",
+        "explanation": "For equal group sizes k,k, there are two category patterns and 2(k!)² arrangements. If sizes are k+1,k, the larger group must occupy both ends; count (k+1)!k!.",
+        "method": "Determine valid category patterns before arranging objects within categories.",
+        "shortcut": "Determine valid category patterns before arranging objects within categories.",
+        "trap": "If group sizes differ by more than one, perfect alternation is impossible.",
+        "seconds": 55,
+        "example": "A row must contain 2 distinct students from group A and 2 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+        "answer": "8",
+        "solution": "Two alternating patterns; each has 2!×2! arrangements. Total=8.",
+        "variant": {
+          "question": "A row must contain 2 distinct students from group A and 3 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+          "answer": "12",
+          "solution": "Only the larger group may occupy both ends. Arrange each group: 2!×3!=12."
+        },
+        "advanced": {
+          "question": "A row must contain 2 distinct students from group A and 4 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+          "answer": "0",
+          "solution": "The group sizes differ by two; no perfectly alternating arrangement is possible."
+        },
+        "check": {
+          "question": "A row must contain 3 distinct students from group A and 3 distinct students from group B, alternating group at every adjacent position. How many arrangements are possible?",
+          "answer": "72",
+          "feedback": "Two alternating patterns; each has 3!×3! arrangements. Total=72."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "alternating"
+              ],
+              [
+                "Group A",
+                "2"
+              ],
+              [
+                "Group B",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "alternating"
+              ],
+              [
+                "Group A",
+                "2"
+              ],
+              [
+                "Group B",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "alternating"
+              ],
+              [
+                "Group A",
+                "2"
+              ],
+              [
+                "Group B",
+                "4"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "alternating"
+              ],
+              [
+                "Group A",
+                "3"
+              ],
+              [
+                "Group B",
+                "3"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-08-2",
+        "title": "Derangements and mixed restrictions",
+        "clue": "A permutation prohibits objects from occupying their original indexed positions.",
+        "explanation": "Derangements Dn=n!∑_{j=0}^n (−1)^j/j!, or Dn=(n−1)(D(n−1)+D(n−2)), with D0=1,D1=0. Exactly k fixed positions: choose k fixed objects, then derange the remaining n−k.",
+        "method": "For small n, memorise D2=1,D3=2,D4=9,D5=44. At least one fixed position=n!−Dn.",
+        "shortcut": "For small n, memorise D2=1,D3=2,D4=9,D5=44. At least one fixed position=n!−Dn.",
+        "trap": "Exactly k fixed positions requires no other fixed positions.",
+        "seconds": 65,
+        "example": "4 distinct letters are placed into their 4 individually addressed envelopes, one per envelope. How many assignments put every letter into the wrong envelope?",
+        "answer": "9",
+        "solution": "Derangement recurrence with D0=1,D1=0 gives D4=9.",
+        "variant": {
+          "question": "4 distinct letters are assigned to 4 addressed envelopes, one per envelope. How many assignments put at least one letter into its own envelope?",
+          "answer": "15",
+          "solution": "Total−none correct=4!−D4=24−9=15."
+        },
+        "advanced": {
+          "question": "4 distinct letters are assigned to 4 addressed envelopes, one per envelope. How many assignments put exactly one letter into its correct envelope?",
+          "answer": "8",
+          "solution": "Choose the one correct letter in 4 ways and derange the other 3: 4×D3=8."
+        },
+        "check": {
+          "question": "5 distinct letters are placed into their 5 individually addressed envelopes, one per envelope. How many assignments put every letter into the wrong envelope?",
+          "answer": "44",
+          "feedback": "Derangement recurrence with D0=1,D1=0 gives D5=44."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "fixed"
+              ],
+              [
+                "Letters",
+                "4"
+              ],
+              [
+                "Correct matches",
+                "None"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "fixed"
+              ],
+              [
+                "Letters",
+                "4"
+              ],
+              [
+                "Correct matches",
+                "At least one"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "fixed"
+              ],
+              [
+                "Letters",
+                "4"
+              ],
+              [
+                "Correct matches",
+                "Exactly one"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-permutations",
+            "cells": [
+              [
+                "fixed"
+              ],
+              [
+                "Letters",
+                "5"
+              ],
+              [
+                "Correct matches",
+                "None"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

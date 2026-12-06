@@ -1,0 +1,362 @@
+[
+  {
+    "id": "QA03-6",
+    "title": "Equation manipulation and fractions",
+    "concepts": [
+      {
+        "id": "QA03-6-1",
+        "title": "One-variable linear equations",
+        "clue": "One-variable linear equations",
+        "explanation": "An equation remains equivalent when the same quantity is added to or subtracted from both sides, or both sides are multiplied or divided by the same nonzero number.",
+        "method": "Collect variable terms on one side and constants on the other; divide by the coefficient.",
+        "shortcut": "Move terms by performing the inverse operation on both sides.",
+        "trap": "Do not change a sign without applying an equivalent operation.",
+        "seconds": 25,
+        "example": "Solve 3x − 2 = 13.",
+        "answer": "5",
+        "solution": "Add 2 to both sides: 3x=15. Divide by 3: x=5.",
+        "variant": {
+          "question": "Solve 4x − 3 = 21.",
+          "answer": "6",
+          "solution": "Add 3 to both sides: 4x=24. Divide by 4: x=6."
+        },
+        "advanced": {
+          "question": "Solve 5x − 4 = 31.",
+          "answer": "7",
+          "solution": "Add 4 to both sides: 5x=35. Divide by 5: x=7."
+        },
+        "check": {
+          "question": "Solve 6x − 5 = 43.",
+          "answer": "8",
+          "feedback": "Add 5 to both sides: 6x=48. Divide by 6: x=8."
+        }
+      },
+      {
+        "id": "QA03-6-2",
+        "title": "Variables on both sides and brackets",
+        "clue": "Variables on both sides and brackets",
+        "explanation": "Expand brackets using the distributive law, then combine variable terms. A linear equation has one solution when the net coefficient is nonzero.",
+        "method": "Expand carefully, simplify, collect terms, divide.",
+        "shortcut": "Subtract the smaller variable coefficient from both sides to reduce sign errors.",
+        "trap": "A negative multiplier applies to every term. After collecting terms, zero net coefficient requires a separate consistency check; do not divide by zero.",
+        "seconds": 35,
+        "example": "Solve 4(x+2) = 1(x−3) + 17.",
+        "answer": "2",
+        "solution": "(4−1)x=6; x=2.",
+        "variant": {
+          "question": "Solve 5(x+3) = 2(x−4) + 32.",
+          "answer": "3",
+          "solution": "(5−2)x=9; x=3."
+        },
+        "advanced": {
+          "question": "Solve 6(x+4) = 3(x−5) + 51.",
+          "answer": "4",
+          "solution": "(6−3)x=12; x=4."
+        },
+        "check": {
+          "question": "Solve 7(x+2) = 1(x−6) + 50.",
+          "answer": "5",
+          "feedback": "(7−1)x=30; x=5."
+        }
+      },
+      {
+        "id": "QA03-6-3",
+        "title": "Fractional coefficients and LCM",
+        "clue": "Fractional coefficients and LCM",
+        "explanation": "Multiply the entire equation by the LCM of constant denominators. This preserves equality and removes fractions.",
+        "method": "Find LCM, multiply every term, then solve the integer equation.",
+        "shortcut": "Cancel denominators before expanding numerators.",
+        "trap": "Multiplying only one term by the LCM changes the equation.",
+        "seconds": 40,
+        "example": "Solve (x+2)/3 + (x−1)/4 = 13/6.",
+        "answer": "3",
+        "solution": "Multiply by 12: 4(x+2)+3(x−1)=26. Thus (7)x=21; x=3.",
+        "variant": {
+          "question": "Solve (x+3)/4 + (x−2)/5 = 43/20.",
+          "answer": "4",
+          "solution": "Multiply by 20: 5(x+3)+4(x−2)=43. Thus (9)x=36; x=4."
+        },
+        "advanced": {
+          "question": "Solve (x+4)/5 + (x−3)/6 = 32/15.",
+          "answer": "5",
+          "solution": "Multiply by 30: 6(x+4)+5(x−3)=64. Thus (11)x=55; x=5."
+        },
+        "check": {
+          "question": "Solve (x+5)/6 + (x−4)/4 = 7/3.",
+          "answer": "6",
+          "feedback": "Multiply by 24: 4(x+5)+6(x−4)=56. Thus (10)x=60; x=6."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-7",
+    "title": "Domain restrictions and parameters",
+    "concepts": [
+      {
+        "id": "QA03-7-1",
+        "title": "Rational linear equations with excluded values",
+        "clue": "Rational linear equations with excluded values",
+        "explanation": "A rational equation may simplify to a linear equation after clearing denominators. Original zero-denominator inputs remain excluded.",
+        "method": "Record exclusions, clear denominators, solve, then test the original equation.",
+        "shortcut": "A common factor can cancel only on the permitted domain.",
+        "trap": "A candidate equal to an excluded value is not a solution.",
+        "seconds": 45,
+        "example": "Solve (x²−4)/(x−2) = 4 over the reals, respecting the original denominator.",
+        "answer": "No solution",
+        "solution": "x≠2. Cancel the common factor to obtain x+2=4; candidate x=2. It is excluded, so no solution.",
+        "variant": {
+          "question": "Solve (x²−9)/(x−3) = 9 over the reals, respecting the original denominator.",
+          "answer": "6",
+          "solution": "x≠3. Cancel the common factor to obtain x+3=9; candidate x=6. It is permitted."
+        },
+        "advanced": {
+          "question": "Solve (x²−16)/(x−4) = 12 over the reals, respecting the original denominator.",
+          "answer": "8",
+          "solution": "x≠4. Cancel the common factor to obtain x+4=12; candidate x=8. It is permitted."
+        },
+        "check": {
+          "question": "Solve (x²−25)/(x−5) = 10 over the reals, respecting the original denominator.",
+          "answer": "No solution",
+          "feedback": "x≠5. Cancel the common factor to obtain x+5=10; candidate x=5. It is excluded, so no solution."
+        }
+      },
+      {
+        "id": "QA03-7-2",
+        "title": "Parameters: unique, none or infinitely many solutions",
+        "clue": "Parameters: unique, none or infinitely many solutions",
+        "explanation": "For Ax=B, A≠0 gives one solution. If A=0, B≠0 gives none; A=B=0 gives infinitely many real solutions.",
+        "method": "Identify net coefficient and constant; inspect when coefficient vanishes.",
+        "shortcut": "For equal variable coefficients, compare the remaining constants.",
+        "trap": "Do not divide by a symbolic coefficient before checking its zero case.",
+        "seconds": 45,
+        "example": "For which real value of k does (k+3)x = 5x+0 have infinitely many solutions?",
+        "answer": "2",
+        "solution": "(k−2)x=0. The coefficient must vanish; k=2. The right side is 0, giving infinitely many solutions.",
+        "variant": {
+          "question": "For which real value of k does (k+4)x = 7x+1 have no solution?",
+          "answer": "3",
+          "solution": "(k−3)x=1. The coefficient must vanish; k=3. The right side is 1, giving no solution."
+        },
+        "advanced": {
+          "question": "For which real value of k does (k+5)x = 9x+0 have infinitely many solutions?",
+          "answer": "4",
+          "solution": "(k−4)x=0. The coefficient must vanish; k=4. The right side is 0, giving infinitely many solutions."
+        },
+        "check": {
+          "question": "For which real value of k does (k+6)x = 11x+1 have no solution?",
+          "answer": "5",
+          "feedback": "(k−5)x=1. The coefficient must vanish; k=5. The right side is 1, giving no solution."
+        }
+      },
+      {
+        "id": "QA03-7-3",
+        "title": "Rearranging formulas and variable isolation",
+        "clue": "Rearranging formulas and variable isolation",
+        "explanation": "A formula can be solved for a selected variable using equivalent operations; symbolic denominators require a nonzero condition.",
+        "method": "Move terms not containing the target variable; factor the target; divide by its coefficient.",
+        "shortcut": "Treat other variables as known constants.",
+        "trap": "Do not divide by a potentially zero coefficient without a condition.",
+        "seconds": 40,
+        "example": "Given 2p+1q=11 and q=3, find p.",
+        "answer": "4",
+        "solution": "Isolate p=(11−1q)/2; substitute q=3: p=4.",
+        "variant": {
+          "question": "Given 3p+2q=23 and q=4, find p.",
+          "answer": "5",
+          "solution": "Isolate p=(23−2q)/3; substitute q=4: p=5."
+        },
+        "advanced": {
+          "question": "Given 4p+3q=39 and q=5, find p.",
+          "answer": "6",
+          "solution": "Isolate p=(39−3q)/4; substitute q=5: p=6."
+        },
+        "check": {
+          "question": "Given 5p+4q=59 and q=6, find p.",
+          "answer": "7",
+          "feedback": "Isolate p=(59−4q)/5; substitute q=6: p=7."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-8",
+    "title": "Linear word problems",
+    "concepts": [
+      {
+        "id": "QA03-8-1",
+        "title": "Consecutive integers and arithmetic constraints",
+        "clue": "Consecutive integers and arithmetic constraints",
+        "explanation": "Consecutive integers differ by 1; consecutive even or odd integers differ by 2. Express all values using one variable.",
+        "method": "Represent terms using the smallest or central value; translate the total or weighted relation.",
+        "shortcut": "For an odd number of evenly spaced terms, mean equals middle term.",
+        "trap": "Check integer and parity constraints after solving.",
+        "seconds": 40,
+        "example": "The sum of 3 consecutive integers is 9. Find the smallest.",
+        "answer": "2",
+        "solution": "Let smallest be x; sum=3x+3=9. x=2.",
+        "variant": {
+          "question": "The sum of 5 consecutive odd integers is 55. Find the smallest.",
+          "answer": "7",
+          "solution": "Let smallest be x; sum=5x+20=55. x=7."
+        },
+        "advanced": {
+          "question": "The sum of 7 consecutive integers is 49. Find the smallest.",
+          "answer": "4",
+          "solution": "Let smallest be x; sum=7x+21=49. x=4."
+        },
+        "check": {
+          "question": "The sum of 3 consecutive odd integers is 39. Find the smallest.",
+          "answer": "11",
+          "feedback": "Let smallest be x; sum=3x+6=39. x=11."
+        }
+      },
+      {
+        "id": "QA03-8-2",
+        "title": "Age and timeline equations",
+        "clue": "Age and timeline equations",
+        "explanation": "All ages change by the same number of years. Write ages at the exact times named and solve the resulting linear relationship.",
+        "method": "Choose current younger age; express older age through the gap; shift both ages by time.",
+        "shortcut": "Age difference is invariant.",
+        "trap": "A ratio of ages changes over time; never carry it unchanged.",
+        "seconds": 45,
+        "example": "An older person is 26 years older than a younger person. In 3 years, the older person's age will be 3 times the younger person's age. Find the younger person's present age.",
+        "answer": "10",
+        "solution": "Let present age x. x+26+3=3(x+3); hence 2(x+3)=26, x=10.",
+        "variant": {
+          "question": "An older person is 45 years older than a younger person. In 4 years, the older person's age will be 4 times the younger person's age. Find the younger person's present age.",
+          "answer": "11",
+          "solution": "Let present age x. x+45+4=4(x+4); hence 3(x+4)=45, x=11."
+        },
+        "advanced": {
+          "question": "An older person is 68 years older than a younger person. In 5 years, the older person's age will be 5 times the younger person's age. Find the younger person's present age.",
+          "answer": "12",
+          "solution": "Let present age x. x+68+5=5(x+5); hence 4(x+5)=68, x=12."
+        },
+        "check": {
+          "question": "An older person is 95 years older than a younger person. In 6 years, the older person's age will be 6 times the younger person's age. Find the younger person's present age.",
+          "answer": "13",
+          "feedback": "Let present age x. x+95+6=6(x+6); hence 5(x+6)=95, x=13."
+        }
+      },
+      {
+        "id": "QA03-8-3",
+        "title": "Money, tariffs and break-even equations",
+        "clue": "Money, tariffs and break-even equations",
+        "explanation": "A linear tariff has a fixed fee plus a constant rate per unit. Equal costs create a one-variable equation.",
+        "method": "Write both cost formulas, equate them, and solve for the number of units.",
+        "shortcut": "Subtract fixed fees and divide by rate difference.",
+        "trap": "If rates match, equal fixed fees give equality for every admissible usage; unequal fees never break even. Check nonnegative usage and any integer restriction.",
+        "seconds": 45,
+        "example": "Plan A costs ₹30 plus ₹6 per unit. Plan B costs ₹40 plus ₹4 per unit. At how many units are their costs equal?",
+        "answer": "5",
+        "solution": "30+6x=40+4x; 2x=10; x=5.",
+        "variant": {
+          "question": "Plan A costs ₹35 plus ₹8 per unit. Plan B costs ₹53 plus ₹5 per unit. At how many units are their costs equal?",
+          "answer": "6",
+          "solution": "35+8x=53+5x; 3x=18; x=6."
+        },
+        "advanced": {
+          "question": "Plan A costs ₹40 plus ₹10 per unit. Plan B costs ₹68 plus ₹6 per unit. At how many units are their costs equal?",
+          "answer": "7",
+          "solution": "40+10x=68+6x; 4x=28; x=7."
+        },
+        "check": {
+          "question": "Plan A costs ₹45 plus ₹9 per unit. Plan B costs ₹85 plus ₹4 per unit. At how many units are their costs equal?",
+          "answer": "8",
+          "feedback": "45+9x=85+4x; 5x=40; x=8."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-9",
+    "title": "Conservation and advanced equations",
+    "concepts": [
+      {
+        "id": "QA03-9-1",
+        "title": "Mixture and concentration as linear equations",
+        "clue": "Mixture and concentration as linear equations",
+        "explanation": "Pure-solute amount equals volume times concentration. When adding water, solute stays unchanged while total volume increases.",
+        "method": "Express initial solute and target total volume; equate solute before and after dilution.",
+        "shortcut": "Use fractions instead of decimals when percentages share a factor.",
+        "trap": "With positive initial concentration, a target of exactly zero cannot be reached by finite dilution; a stronger target cannot be achieved by adding pure water.",
+        "seconds": 45,
+        "example": "A 24-litre solution contains 20% solute. How many litres of pure water must be added to make the concentration 10%?",
+        "answer": "24",
+        "solution": "Conserve solute: 24×20/100=(24+x)×10/100. x=24 litres.",
+        "variant": {
+          "question": "A 45-litre solution contains 45% solute. How many litres of pure water must be added to make the concentration 15%?",
+          "answer": "90",
+          "solution": "Conserve solute: 45×45/100=(45+x)×15/100. x=90 litres."
+        },
+        "advanced": {
+          "question": "A 72-litre solution contains 80% solute. How many litres of pure water must be added to make the concentration 20%?",
+          "answer": "216",
+          "solution": "Conserve solute: 72×80/100=(72+x)×20/100. x=216 litres."
+        },
+        "check": {
+          "question": "A 42-litre solution contains 50% solute. How many litres of pure water must be added to make the concentration 25%?",
+          "answer": "42",
+          "feedback": "Conserve solute: 42×50/100=(42+x)×25/100. x=42 litres."
+        }
+      },
+      {
+        "id": "QA03-9-2",
+        "title": "Reverse operations and unknown numbers",
+        "clue": "Reverse operations and unknown numbers",
+        "explanation": "A chain of reversible arithmetic operations can be undone in reverse order. Alternatively, represent the chain as a linear equation.",
+        "method": "Start with the reported final number and apply inverses from last to first.",
+        "shortcut": "Undo addition/subtraction before undoing an earlier multiplication.",
+        "trap": "Reversing operation order incorrectly gives a different result.",
+        "seconds": 35,
+        "example": "A number is multiplied by 2, then increased by 5, then decreased by 2. The result is 9. Find the original number.",
+        "answer": "3",
+        "solution": "Undo operations: (9+2−5)/2=3.",
+        "variant": {
+          "question": "A number is multiplied by 3, then increased by 6, then decreased by 3. The result is 15. Find the original number.",
+          "answer": "4",
+          "solution": "Undo operations: (15+3−6)/3=4."
+        },
+        "advanced": {
+          "question": "A number is multiplied by 4, then increased by 7, then decreased by 4. The result is 23. Find the original number.",
+          "answer": "5",
+          "solution": "Undo operations: (23+4−7)/4=5."
+        },
+        "check": {
+          "question": "A number is multiplied by 5, then increased by 8, then decreased by 2. The result is 36. Find the original number.",
+          "answer": "6",
+          "feedback": "Undo operations: (36+2−8)/5=6."
+        }
+      },
+      {
+        "id": "QA03-9-3",
+        "title": "Piecewise linear equations and valid domains",
+        "clue": "Piecewise linear equations and valid domains",
+        "explanation": "For a≠0 and c>0, |ax+b|=c has candidates (c−b)/a and (−c−b)/a. For c=0 the two coincide; c<0 has no solutions. If a=0, the equation is constant and either all or no permitted inputs solve it.",
+        "method": "Solve ax+b=c and ax+b=−c, then apply any additional domain restrictions.",
+        "shortcut": "For c>0 and a≠0 the two unrestricted roots are distinct.",
+        "trap": "Do not accept roots outside the stated interval.",
+        "seconds": 50,
+        "example": "How many real solutions of |2x+6|=8 satisfy x ≥ -3?",
+        "answer": "1",
+        "solution": "Two candidates: x=-7, 1. Retain those at least -3: 1. Count=1.",
+        "variant": {
+          "question": "How many real solutions of |3x+12|=15 satisfy x ≥ -10?",
+          "answer": "2",
+          "solution": "Two candidates: x=-9, 1. Retain those at least -10: -9, 1. Count=2."
+        },
+        "advanced": {
+          "question": "How many real solutions of |4x+20|=24 satisfy x ≥ 2?",
+          "answer": "0",
+          "solution": "Two candidates: x=-11, 1. Retain those at least 2: none. Count=0."
+        },
+        "check": {
+          "question": "How many real solutions of |5x+30|=35 satisfy x ≥ -6?",
+          "answer": "1",
+          "feedback": "Two candidates: x=-13, 1. Retain those at least -6: 1. Count=1."
+        }
+      }
+    ]
+  }
+]
