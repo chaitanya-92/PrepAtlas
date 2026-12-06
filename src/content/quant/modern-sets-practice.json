@@ -1,0 +1,4742 @@
+[
+  {
+    "id": "QA06-18-1-P1",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,9} and B={7,8,…,14}. Find the number of elements in A ∩ B.",
+    "options": [
+      3,
+      9,
+      8,
+      17,
+      4
+    ],
+    "answer": 3,
+    "solution": "A contains 9, B contains 8, overlap contains 3. Intersection = common elements = 3.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–9"
+        ],
+        [
+          "B",
+          "7–14"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P2",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,10} and B={8,9,…,16}. Find the number of elements in A \\ B.",
+    "options": [
+      10,
+      7,
+      9,
+      3,
+      19
+    ],
+    "answer": 7,
+    "solution": "A contains 10, B contains 9, overlap contains 3. A only = a−i = 7.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–10"
+        ],
+        [
+          "B",
+          "8–16"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P3",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,11} and B={9,10,…,18}. Find the number of elements in A ∪ B.",
+    "options": [
+      11,
+      10,
+      18,
+      3,
+      21
+    ],
+    "answer": 18,
+    "solution": "A contains 11, B contains 10, overlap contains 3. Union = a+b−i = 18.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–11"
+        ],
+        [
+          "B",
+          "9–18"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P4",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,12} and B={10,11,…,20}. Find the number of elements in A ∩ B.",
+    "options": [
+      12,
+      11,
+      23,
+      3,
+      4
+    ],
+    "answer": 3,
+    "solution": "A contains 12, B contains 11, overlap contains 3. Intersection = common elements = 3.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–12"
+        ],
+        [
+          "B",
+          "10–20"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P5",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,13} and B={11,12,…,22}. Find the number of elements in A \\ B.",
+    "options": [
+      13,
+      12,
+      3,
+      25,
+      10
+    ],
+    "answer": 10,
+    "solution": "A contains 13, B contains 12, overlap contains 3. A only = a−i = 10.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–13"
+        ],
+        [
+          "B",
+          "11–22"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P6",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,14} and B={12,13,…,24}. Find the number of elements in A ∪ B.",
+    "options": [
+      24,
+      14,
+      13,
+      3,
+      27
+    ],
+    "answer": 24,
+    "solution": "A contains 14, B contains 13, overlap contains 3. Union = a+b−i = 24.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–14"
+        ],
+        [
+          "B",
+          "12–24"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P7",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,15} and B={13,14,…,26}. Find the number of elements in A ∩ B.",
+    "options": [
+      15,
+      3,
+      14,
+      29,
+      4
+    ],
+    "answer": 3,
+    "solution": "A contains 15, B contains 14, overlap contains 3. Intersection = common elements = 3.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–15"
+        ],
+        [
+          "B",
+          "13–26"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P8",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,16} and B={14,15,…,28}. Find the number of elements in A \\ B.",
+    "options": [
+      16,
+      15,
+      13,
+      3,
+      31
+    ],
+    "answer": 13,
+    "solution": "A contains 16, B contains 15, overlap contains 3. A only = a−i = 13.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–16"
+        ],
+        [
+          "B",
+          "14–28"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P9",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,17} and B={15,16,…,30}. Find the number of elements in A ∪ B.",
+    "options": [
+      17,
+      16,
+      3,
+      30,
+      33
+    ],
+    "answer": 30,
+    "solution": "A contains 17, B contains 16, overlap contains 3. Union = a+b−i = 30.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–17"
+        ],
+        [
+          "B",
+          "15–30"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-1-P10",
+    "concept": "QA06-18-1",
+    "type": "Set operations and cardinality",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Let A={1,2,…,18} and B={16,17,…,32}. Find the number of elements in A ∩ B.",
+    "options": [
+      18,
+      17,
+      35,
+      4,
+      3
+    ],
+    "answer": 3,
+    "solution": "A contains 18, B contains 17, overlap contains 3. Intersection = common elements = 3.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "A",
+          "1–18"
+        ],
+        [
+          "B",
+          "16–32"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P1",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 84 people, 50 use service A, 37 use service B and 15 use both. How many use only B?",
+    "options": [
+      50,
+      22,
+      37,
+      15,
+      72
+    ],
+    "answer": 22,
+    "solution": "Overlap=15; A only=35, B only=22; union=72, neither=12.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "84"
+        ],
+        [
+          "A total",
+          "50"
+        ],
+        [
+          "B total",
+          "37"
+        ],
+        [
+          "Both",
+          "15"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P2",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 96 people, 57 use service A, 42 use service B and 17 use both. How many use neither?",
+    "options": [
+      57,
+      42,
+      14,
+      17,
+      82
+    ],
+    "answer": 14,
+    "solution": "Overlap=17; A only=40, B only=25; union=82, neither=14.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "96"
+        ],
+        [
+          "A total",
+          "57"
+        ],
+        [
+          "B total",
+          "42"
+        ],
+        [
+          "Both",
+          "17"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P3",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 108 people, 64 use service A, 47 use service B and 19 use both. How many use only A?",
+    "options": [
+      64,
+      47,
+      19,
+      45,
+      92
+    ],
+    "answer": 45,
+    "solution": "Overlap=19; A only=45, B only=28; union=92, neither=16.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "108"
+        ],
+        [
+          "A total",
+          "64"
+        ],
+        [
+          "B total",
+          "47"
+        ],
+        [
+          "Both",
+          "19"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P4",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 120 people, 71 use service A, 52 use service B and 21 use both. How many use only B?",
+    "options": [
+      71,
+      52,
+      21,
+      102,
+      31
+    ],
+    "answer": 31,
+    "solution": "Overlap=21; A only=50, B only=31; union=102, neither=18.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "120"
+        ],
+        [
+          "A total",
+          "71"
+        ],
+        [
+          "B total",
+          "52"
+        ],
+        [
+          "Both",
+          "21"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P5",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 132 people, 78 use service A, 57 use service B and 23 use both. How many use neither?",
+    "options": [
+      20,
+      78,
+      57,
+      23,
+      112
+    ],
+    "answer": 20,
+    "solution": "Overlap=23; A only=55, B only=34; union=112, neither=20.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "132"
+        ],
+        [
+          "A total",
+          "78"
+        ],
+        [
+          "B total",
+          "57"
+        ],
+        [
+          "Both",
+          "23"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P6",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 144 people, 85 use service A, 62 use service B and 25 use both. How many use only A?",
+    "options": [
+      85,
+      60,
+      62,
+      25,
+      122
+    ],
+    "answer": 60,
+    "solution": "Overlap=25; A only=60, B only=37; union=122, neither=22.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "144"
+        ],
+        [
+          "A total",
+          "85"
+        ],
+        [
+          "B total",
+          "62"
+        ],
+        [
+          "Both",
+          "25"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P7",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 156 people, 92 use service A, 67 use service B and 27 use both. How many use only B?",
+    "options": [
+      92,
+      67,
+      40,
+      27,
+      132
+    ],
+    "answer": 40,
+    "solution": "Overlap=27; A only=65, B only=40; union=132, neither=24.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "156"
+        ],
+        [
+          "A total",
+          "92"
+        ],
+        [
+          "B total",
+          "67"
+        ],
+        [
+          "Both",
+          "27"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P8",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 168 people, 99 use service A, 72 use service B and 29 use both. How many use neither?",
+    "options": [
+      99,
+      72,
+      29,
+      26,
+      142
+    ],
+    "answer": 26,
+    "solution": "Overlap=29; A only=70, B only=43; union=142, neither=26.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "168"
+        ],
+        [
+          "A total",
+          "99"
+        ],
+        [
+          "B total",
+          "72"
+        ],
+        [
+          "Both",
+          "29"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P9",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 180 people, 106 use service A, 77 use service B and 31 use both. How many use only A?",
+    "options": [
+      106,
+      77,
+      31,
+      152,
+      75
+    ],
+    "answer": 75,
+    "solution": "Overlap=31; A only=75, B only=46; union=152, neither=28.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "180"
+        ],
+        [
+          "A total",
+          "106"
+        ],
+        [
+          "B total",
+          "77"
+        ],
+        [
+          "Both",
+          "31"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-18-2-P10",
+    "concept": "QA06-18-2",
+    "type": "Two-set survey counts",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "In a survey of 192 people, 113 use service A, 82 use service B and 33 use both. How many use only B?",
+    "options": [
+      49,
+      113,
+      82,
+      33,
+      162
+    ],
+    "answer": 49,
+    "solution": "Overlap=33; A only=80, B only=49; union=162, neither=30.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "192"
+        ],
+        [
+          "A total",
+          "113"
+        ],
+        [
+          "B total",
+          "82"
+        ],
+        [
+          "Both",
+          "33"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P1",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Among 84 participants, 50 study A, 37 study B and 72 study at least one. Find the number studying both.",
+    "options": [
+      72,
+      12,
+      15,
+      87,
+      35
+    ],
+    "answer": 15,
+    "solution": "Union=72; intersection=50+37−72=15.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "84"
+        ],
+        [
+          "A total",
+          "50"
+        ],
+        [
+          "B total",
+          "37"
+        ],
+        [
+          "Union",
+          "72"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P2",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Of 96 members, 57 play cricket, 42 play football and 65 play exactly one of these sports. Find the number playing both.",
+    "options": [
+      82,
+      14,
+      99,
+      17,
+      40
+    ],
+    "answer": 17,
+    "solution": "Exactly one=a+b−2i, so i=(57+42−65)/2=17.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "96"
+        ],
+        [
+          "A total",
+          "57"
+        ],
+        [
+          "B total",
+          "42"
+        ],
+        [
+          "Exactly one",
+          "65"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P3",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A survey has 108 respondents; 64 prefer tea, 47 prefer coffee and 16 prefer neither. How many prefer both?",
+    "options": [
+      92,
+      16,
+      111,
+      45,
+      19
+    ],
+    "answer": 19,
+    "solution": "Union=92; intersection=64+47−92=19.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "108"
+        ],
+        [
+          "A total",
+          "64"
+        ],
+        [
+          "B total",
+          "47"
+        ],
+        [
+          "Neither",
+          "16"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P4",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Among 120 participants, 71 study A, 52 study B and 102 study at least one. Find the number studying both.",
+    "options": [
+      21,
+      102,
+      18,
+      123,
+      50
+    ],
+    "answer": 21,
+    "solution": "Union=102; intersection=71+52−102=21.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "120"
+        ],
+        [
+          "A total",
+          "71"
+        ],
+        [
+          "B total",
+          "52"
+        ],
+        [
+          "Union",
+          "102"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P5",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Of 132 members, 78 play cricket, 57 play football and 89 play exactly one of these sports. Find the number playing both.",
+    "options": [
+      112,
+      23,
+      20,
+      135,
+      55
+    ],
+    "answer": 23,
+    "solution": "Exactly one=a+b−2i, so i=(78+57−89)/2=23.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "132"
+        ],
+        [
+          "A total",
+          "78"
+        ],
+        [
+          "B total",
+          "57"
+        ],
+        [
+          "Exactly one",
+          "89"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P6",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A survey has 144 respondents; 85 prefer tea, 62 prefer coffee and 22 prefer neither. How many prefer both?",
+    "options": [
+      122,
+      22,
+      25,
+      147,
+      60
+    ],
+    "answer": 25,
+    "solution": "Union=122; intersection=85+62−122=25.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "144"
+        ],
+        [
+          "A total",
+          "85"
+        ],
+        [
+          "B total",
+          "62"
+        ],
+        [
+          "Neither",
+          "22"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P7",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Among 156 participants, 92 study A, 67 study B and 132 study at least one. Find the number studying both.",
+    "options": [
+      132,
+      24,
+      159,
+      27,
+      65
+    ],
+    "answer": 27,
+    "solution": "Union=132; intersection=92+67−132=27.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "156"
+        ],
+        [
+          "A total",
+          "92"
+        ],
+        [
+          "B total",
+          "67"
+        ],
+        [
+          "Union",
+          "132"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P8",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Of 168 members, 99 play cricket, 72 play football and 113 play exactly one of these sports. Find the number playing both.",
+    "options": [
+      142,
+      26,
+      171,
+      70,
+      29
+    ],
+    "answer": 29,
+    "solution": "Exactly one=a+b−2i, so i=(99+72−113)/2=29.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "168"
+        ],
+        [
+          "A total",
+          "99"
+        ],
+        [
+          "B total",
+          "72"
+        ],
+        [
+          "Exactly one",
+          "113"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P9",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A survey has 180 respondents; 106 prefer tea, 77 prefer coffee and 28 prefer neither. How many prefer both?",
+    "options": [
+      31,
+      152,
+      28,
+      183,
+      75
+    ],
+    "answer": 31,
+    "solution": "Union=152; intersection=106+77−152=31.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "180"
+        ],
+        [
+          "A total",
+          "106"
+        ],
+        [
+          "B total",
+          "77"
+        ],
+        [
+          "Neither",
+          "28"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-1-P10",
+    "concept": "QA06-19-1",
+    "type": "Reverse two-set problems",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Among 192 participants, 113 study A, 82 study B and 162 study at least one. Find the number studying both.",
+    "options": [
+      162,
+      33,
+      30,
+      195,
+      80
+    ],
+    "answer": 33,
+    "solution": "Union=162; intersection=113+82−162=33.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "192"
+        ],
+        [
+          "A total",
+          "113"
+        ],
+        [
+          "B total",
+          "82"
+        ],
+        [
+          "Union",
+          "162"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P1",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 84 has 50 members in A and 37 in B, with no other overlap information. Find the maximum possible intersection size.",
+    "options": [
+      50,
+      3,
+      84,
+      37,
+      87
+    ],
+    "answer": 37,
+    "solution": "Maximum overlap=min(a,b)=37.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "84"
+        ],
+        [
+          "A total",
+          "50"
+        ],
+        [
+          "B total",
+          "37"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P2",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 96 has 57 members in A and 42 in B, with no other overlap information. Find the maximum possible union size.",
+    "options": [
+      57,
+      42,
+      3,
+      99,
+      96
+    ],
+    "answer": 96,
+    "solution": "Maximum union=min(N,a+b)=96.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "96"
+        ],
+        [
+          "A total",
+          "57"
+        ],
+        [
+          "B total",
+          "42"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P3",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 108 has 64 members in A and 47 in B, with no other overlap information. Find the minimum possible intersection size.",
+    "options": [
+      3,
+      64,
+      47,
+      108,
+      111
+    ],
+    "answer": 3,
+    "solution": "Minimum overlap=max(0,a+b−N)=3.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "108"
+        ],
+        [
+          "A total",
+          "64"
+        ],
+        [
+          "B total",
+          "47"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P4",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 120 has 71 members in A and 52 in B, with no other overlap information. Find the maximum possible intersection size.",
+    "options": [
+      71,
+      52,
+      3,
+      120,
+      123
+    ],
+    "answer": 52,
+    "solution": "Maximum overlap=min(a,b)=52.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "120"
+        ],
+        [
+          "A total",
+          "71"
+        ],
+        [
+          "B total",
+          "52"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P5",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 132 has 78 members in A and 57 in B, with no other overlap information. Find the maximum possible union size.",
+    "options": [
+      78,
+      57,
+      132,
+      3,
+      135
+    ],
+    "answer": 132,
+    "solution": "Maximum union=min(N,a+b)=132.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "132"
+        ],
+        [
+          "A total",
+          "78"
+        ],
+        [
+          "B total",
+          "57"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P6",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 144 has 85 members in A and 62 in B, with no other overlap information. Find the minimum possible intersection size.",
+    "options": [
+      85,
+      62,
+      144,
+      3,
+      147
+    ],
+    "answer": 3,
+    "solution": "Minimum overlap=max(0,a+b−N)=3.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "144"
+        ],
+        [
+          "A total",
+          "85"
+        ],
+        [
+          "B total",
+          "62"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P7",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 156 has 92 members in A and 67 in B, with no other overlap information. Find the maximum possible intersection size.",
+    "options": [
+      92,
+      3,
+      156,
+      159,
+      67
+    ],
+    "answer": 67,
+    "solution": "Maximum overlap=min(a,b)=67.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "156"
+        ],
+        [
+          "A total",
+          "92"
+        ],
+        [
+          "B total",
+          "67"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P8",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 168 has 99 members in A and 72 in B, with no other overlap information. Find the maximum possible union size.",
+    "options": [
+      168,
+      99,
+      72,
+      3,
+      171
+    ],
+    "answer": 168,
+    "solution": "Maximum union=min(N,a+b)=168.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "168"
+        ],
+        [
+          "A total",
+          "99"
+        ],
+        [
+          "B total",
+          "72"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P9",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 180 has 106 members in A and 77 in B, with no other overlap information. Find the minimum possible intersection size.",
+    "options": [
+      106,
+      3,
+      77,
+      180,
+      183
+    ],
+    "answer": 3,
+    "solution": "Minimum overlap=max(0,a+b−N)=3.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "180"
+        ],
+        [
+          "A total",
+          "106"
+        ],
+        [
+          "B total",
+          "77"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-19-2-P10",
+    "concept": "QA06-19-2",
+    "type": "Intersection bounds and feasibility",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "A population of 192 has 113 members in A and 82 in B, with no other overlap information. Find the maximum possible intersection size.",
+    "options": [
+      113,
+      3,
+      82,
+      192,
+      195
+    ],
+    "answer": 82,
+    "solution": "Maximum overlap=min(a,b)=82.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "two"
+        ],
+        [
+          "Population",
+          "192"
+        ],
+        [
+          "A total",
+          "113"
+        ],
+        [
+          "B total",
+          "82"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P1",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 87 people, 45 belong to A, 37 to B and 44 to C. The inclusive pairwise intersections AB, AC, BC are 14, 22, 18, respectively. Exactly 6 belong to all three. Find the number belonging to none.",
+    "options": [
+      126,
+      54,
+      78,
+      72,
+      9
+    ],
+    "answer": 9,
+    "solution": "Union=126−54+6=78. Neither of any set=87−78=9.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "87"
+        ],
+        [
+          "A total",
+          "45"
+        ],
+        [
+          "B total",
+          "37"
+        ],
+        [
+          "C total",
+          "44"
+        ],
+        [
+          "A ∩ B",
+          "14"
+        ],
+        [
+          "A ∩ C",
+          "22"
+        ],
+        [
+          "B ∩ C",
+          "18"
+        ],
+        [
+          "All three",
+          "6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P2",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 97 people, 51 belong to A, 41 to B and 49 to C. The inclusive pairwise intersections AB, AC, BC are 16, 25, 20, respectively. Exactly 7 belong to all three. Find the total number of memberships across the three sets (counting a person once per set).",
+    "options": [
+      141,
+      61,
+      87,
+      10,
+      80
+    ],
+    "answer": 141,
+    "solution": "Memberships=51+41+49=141.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "97"
+        ],
+        [
+          "A total",
+          "51"
+        ],
+        [
+          "B total",
+          "41"
+        ],
+        [
+          "C total",
+          "49"
+        ],
+        [
+          "A ∩ B",
+          "16"
+        ],
+        [
+          "A ∩ C",
+          "25"
+        ],
+        [
+          "B ∩ C",
+          "20"
+        ],
+        [
+          "All three",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P3",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 107 people, 57 belong to A, 45 to B and 54 to C. The inclusive pairwise intersections AB, AC, BC are 18, 28, 22, respectively. Exactly 8 belong to all three. Find the number belonging to at least one set.",
+    "options": [
+      156,
+      96,
+      68,
+      11,
+      88
+    ],
+    "answer": 96,
+    "solution": "Union=156−68+8=96. ",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "107"
+        ],
+        [
+          "A total",
+          "57"
+        ],
+        [
+          "B total",
+          "45"
+        ],
+        [
+          "C total",
+          "54"
+        ],
+        [
+          "A ∩ B",
+          "18"
+        ],
+        [
+          "A ∩ C",
+          "28"
+        ],
+        [
+          "B ∩ C",
+          "22"
+        ],
+        [
+          "All three",
+          "8"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P4",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 117 people, 63 belong to A, 49 to B and 59 to C. The inclusive pairwise intersections AB, AC, BC are 20, 31, 24, respectively. Exactly 9 belong to all three. Find the number belonging to none.",
+    "options": [
+      171,
+      75,
+      12,
+      105,
+      96
+    ],
+    "answer": 12,
+    "solution": "Union=171−75+9=105. Neither of any set=117−105=12.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "117"
+        ],
+        [
+          "A total",
+          "63"
+        ],
+        [
+          "B total",
+          "49"
+        ],
+        [
+          "C total",
+          "59"
+        ],
+        [
+          "A ∩ B",
+          "20"
+        ],
+        [
+          "A ∩ C",
+          "31"
+        ],
+        [
+          "B ∩ C",
+          "24"
+        ],
+        [
+          "All three",
+          "9"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P5",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 127 people, 69 belong to A, 53 to B and 64 to C. The inclusive pairwise intersections AB, AC, BC are 22, 34, 26, respectively. Exactly 10 belong to all three. Find the total number of memberships across the three sets (counting a person once per set).",
+    "options": [
+      82,
+      114,
+      13,
+      186,
+      104
+    ],
+    "answer": 186,
+    "solution": "Memberships=69+53+64=186.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "127"
+        ],
+        [
+          "A total",
+          "69"
+        ],
+        [
+          "B total",
+          "53"
+        ],
+        [
+          "C total",
+          "64"
+        ],
+        [
+          "A ∩ B",
+          "22"
+        ],
+        [
+          "A ∩ C",
+          "34"
+        ],
+        [
+          "B ∩ C",
+          "26"
+        ],
+        [
+          "All three",
+          "10"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P6",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 137 people, 75 belong to A, 57 to B and 69 to C. The inclusive pairwise intersections AB, AC, BC are 24, 37, 28, respectively. Exactly 11 belong to all three. Find the number belonging to at least one set.",
+    "options": [
+      201,
+      89,
+      14,
+      112,
+      123
+    ],
+    "answer": 123,
+    "solution": "Union=201−89+11=123. ",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "137"
+        ],
+        [
+          "A total",
+          "75"
+        ],
+        [
+          "B total",
+          "57"
+        ],
+        [
+          "C total",
+          "69"
+        ],
+        [
+          "A ∩ B",
+          "24"
+        ],
+        [
+          "A ∩ C",
+          "37"
+        ],
+        [
+          "B ∩ C",
+          "28"
+        ],
+        [
+          "All three",
+          "11"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P7",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 147 people, 81 belong to A, 61 to B and 74 to C. The inclusive pairwise intersections AB, AC, BC are 26, 40, 30, respectively. Exactly 12 belong to all three. Find the number belonging to none.",
+    "options": [
+      15,
+      216,
+      96,
+      132,
+      120
+    ],
+    "answer": 15,
+    "solution": "Union=216−96+12=132. Neither of any set=147−132=15.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "147"
+        ],
+        [
+          "A total",
+          "81"
+        ],
+        [
+          "B total",
+          "61"
+        ],
+        [
+          "C total",
+          "74"
+        ],
+        [
+          "A ∩ B",
+          "26"
+        ],
+        [
+          "A ∩ C",
+          "40"
+        ],
+        [
+          "B ∩ C",
+          "30"
+        ],
+        [
+          "All three",
+          "12"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P8",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 157 people, 87 belong to A, 65 to B and 79 to C. The inclusive pairwise intersections AB, AC, BC are 28, 43, 32, respectively. Exactly 13 belong to all three. Find the total number of memberships across the three sets (counting a person once per set).",
+    "options": [
+      103,
+      231,
+      141,
+      16,
+      128
+    ],
+    "answer": 231,
+    "solution": "Memberships=87+65+79=231.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "157"
+        ],
+        [
+          "A total",
+          "87"
+        ],
+        [
+          "B total",
+          "65"
+        ],
+        [
+          "C total",
+          "79"
+        ],
+        [
+          "A ∩ B",
+          "28"
+        ],
+        [
+          "A ∩ C",
+          "43"
+        ],
+        [
+          "B ∩ C",
+          "32"
+        ],
+        [
+          "All three",
+          "13"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P9",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 167 people, 93 belong to A, 69 to B and 84 to C. The inclusive pairwise intersections AB, AC, BC are 30, 46, 34, respectively. Exactly 14 belong to all three. Find the number belonging to at least one set.",
+    "options": [
+      246,
+      110,
+      150,
+      17,
+      136
+    ],
+    "answer": 150,
+    "solution": "Union=246−110+14=150. ",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "167"
+        ],
+        [
+          "A total",
+          "93"
+        ],
+        [
+          "B total",
+          "69"
+        ],
+        [
+          "C total",
+          "84"
+        ],
+        [
+          "A ∩ B",
+          "30"
+        ],
+        [
+          "A ∩ C",
+          "46"
+        ],
+        [
+          "B ∩ C",
+          "34"
+        ],
+        [
+          "All three",
+          "14"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-1-P10",
+    "concept": "QA06-20-1",
+    "type": "Three-set inclusion-exclusion",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "In a survey of 177 people, 99 belong to A, 73 to B and 89 to C. The inclusive pairwise intersections AB, AC, BC are 32, 49, 36, respectively. Exactly 15 belong to all three. Find the number belonging to none.",
+    "options": [
+      261,
+      117,
+      159,
+      18,
+      144
+    ],
+    "answer": 18,
+    "solution": "Union=261−117+15=159. Neither of any set=177−159=18.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "177"
+        ],
+        [
+          "A total",
+          "99"
+        ],
+        [
+          "B total",
+          "73"
+        ],
+        [
+          "C total",
+          "89"
+        ],
+        [
+          "A ∩ B",
+          "32"
+        ],
+        [
+          "A ∩ C",
+          "49"
+        ],
+        [
+          "B ∩ C",
+          "36"
+        ],
+        [
+          "All three",
+          "15"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P1",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 87 people, 45 belong to A, 37 to B and 44 to C. The inclusive pairwise intersections AB, AC, BC are 14, 22, 18, respectively. 6 belong to all three. How many belong to exactly two of the sets?",
+    "options": [
+      36,
+      126,
+      54,
+      48,
+      42
+    ],
+    "answer": 36,
+    "solution": "S₁=126, S₂=54, triple=6. S₂−3t=36.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "87"
+        ],
+        [
+          "A total",
+          "45"
+        ],
+        [
+          "B total",
+          "37"
+        ],
+        [
+          "C total",
+          "44"
+        ],
+        [
+          "A ∩ B",
+          "14"
+        ],
+        [
+          "A ∩ C",
+          "22"
+        ],
+        [
+          "B ∩ C",
+          "18"
+        ],
+        [
+          "All three",
+          "6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P2",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 97 people, 51 belong to A, 41 to B and 49 to C. The inclusive pairwise intersections AB, AC, BC are 16, 25, 20, respectively. 7 belong to all three. How many belong to at least two of the sets?",
+    "options": [
+      141,
+      47,
+      61,
+      54,
+      40
+    ],
+    "answer": 47,
+    "solution": "S₁=141, S₂=61, triple=7. S₂−2t=47.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "97"
+        ],
+        [
+          "A total",
+          "51"
+        ],
+        [
+          "B total",
+          "41"
+        ],
+        [
+          "C total",
+          "49"
+        ],
+        [
+          "A ∩ B",
+          "16"
+        ],
+        [
+          "A ∩ C",
+          "25"
+        ],
+        [
+          "B ∩ C",
+          "20"
+        ],
+        [
+          "All three",
+          "7"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P3",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 107 people, 57 belong to A, 45 to B and 54 to C. The inclusive pairwise intersections AB, AC, BC are 18, 28, 22, respectively. 8 belong to all three. How many belong to exactly one of the sets?",
+    "options": [
+      156,
+      68,
+      44,
+      60,
+      52
+    ],
+    "answer": 44,
+    "solution": "S₁=156, S₂=68, triple=8. S₁−2S₂+3t=44.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "107"
+        ],
+        [
+          "A total",
+          "57"
+        ],
+        [
+          "B total",
+          "45"
+        ],
+        [
+          "C total",
+          "54"
+        ],
+        [
+          "A ∩ B",
+          "18"
+        ],
+        [
+          "A ∩ C",
+          "28"
+        ],
+        [
+          "B ∩ C",
+          "22"
+        ],
+        [
+          "All three",
+          "8"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P4",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 117 people, 63 belong to A, 49 to B and 59 to C. The inclusive pairwise intersections AB, AC, BC are 20, 31, 24, respectively. 9 belong to all three. How many belong to exactly two of the sets?",
+    "options": [
+      171,
+      75,
+      66,
+      48,
+      57
+    ],
+    "answer": 48,
+    "solution": "S₁=171, S₂=75, triple=9. S₂−3t=48.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "117"
+        ],
+        [
+          "A total",
+          "63"
+        ],
+        [
+          "B total",
+          "49"
+        ],
+        [
+          "C total",
+          "59"
+        ],
+        [
+          "A ∩ B",
+          "20"
+        ],
+        [
+          "A ∩ C",
+          "31"
+        ],
+        [
+          "B ∩ C",
+          "24"
+        ],
+        [
+          "All three",
+          "9"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P5",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 127 people, 69 belong to A, 53 to B and 64 to C. The inclusive pairwise intersections AB, AC, BC are 22, 34, 26, respectively. 10 belong to all three. How many belong to at least two of the sets?",
+    "options": [
+      186,
+      82,
+      72,
+      52,
+      62
+    ],
+    "answer": 62,
+    "solution": "S₁=186, S₂=82, triple=10. S₂−2t=62.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "127"
+        ],
+        [
+          "A total",
+          "69"
+        ],
+        [
+          "B total",
+          "53"
+        ],
+        [
+          "C total",
+          "64"
+        ],
+        [
+          "A ∩ B",
+          "22"
+        ],
+        [
+          "A ∩ C",
+          "34"
+        ],
+        [
+          "B ∩ C",
+          "26"
+        ],
+        [
+          "All three",
+          "10"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P6",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 137 people, 75 belong to A, 57 to B and 69 to C. The inclusive pairwise intersections AB, AC, BC are 24, 37, 28, respectively. 11 belong to all three. How many belong to exactly one of the sets?",
+    "options": [
+      56,
+      201,
+      89,
+      78,
+      67
+    ],
+    "answer": 56,
+    "solution": "S₁=201, S₂=89, triple=11. S₁−2S₂+3t=56.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "137"
+        ],
+        [
+          "A total",
+          "75"
+        ],
+        [
+          "B total",
+          "57"
+        ],
+        [
+          "C total",
+          "69"
+        ],
+        [
+          "A ∩ B",
+          "24"
+        ],
+        [
+          "A ∩ C",
+          "37"
+        ],
+        [
+          "B ∩ C",
+          "28"
+        ],
+        [
+          "All three",
+          "11"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P7",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 147 people, 81 belong to A, 61 to B and 74 to C. The inclusive pairwise intersections AB, AC, BC are 26, 40, 30, respectively. 12 belong to all three. How many belong to exactly two of the sets?",
+    "options": [
+      216,
+      60,
+      96,
+      84,
+      72
+    ],
+    "answer": 60,
+    "solution": "S₁=216, S₂=96, triple=12. S₂−3t=60.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "147"
+        ],
+        [
+          "A total",
+          "81"
+        ],
+        [
+          "B total",
+          "61"
+        ],
+        [
+          "C total",
+          "74"
+        ],
+        [
+          "A ∩ B",
+          "26"
+        ],
+        [
+          "A ∩ C",
+          "40"
+        ],
+        [
+          "B ∩ C",
+          "30"
+        ],
+        [
+          "All three",
+          "12"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P8",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 157 people, 87 belong to A, 65 to B and 79 to C. The inclusive pairwise intersections AB, AC, BC are 28, 43, 32, respectively. 13 belong to all three. How many belong to at least two of the sets?",
+    "options": [
+      231,
+      103,
+      77,
+      90,
+      64
+    ],
+    "answer": 77,
+    "solution": "S₁=231, S₂=103, triple=13. S₂−2t=77.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "157"
+        ],
+        [
+          "A total",
+          "87"
+        ],
+        [
+          "B total",
+          "65"
+        ],
+        [
+          "C total",
+          "79"
+        ],
+        [
+          "A ∩ B",
+          "28"
+        ],
+        [
+          "A ∩ C",
+          "43"
+        ],
+        [
+          "B ∩ C",
+          "32"
+        ],
+        [
+          "All three",
+          "13"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P9",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 167 people, 93 belong to A, 69 to B and 84 to C. The inclusive pairwise intersections AB, AC, BC are 30, 46, 34, respectively. 14 belong to all three. How many belong to exactly one of the sets?",
+    "options": [
+      246,
+      110,
+      96,
+      68,
+      82
+    ],
+    "answer": 68,
+    "solution": "S₁=246, S₂=110, triple=14. S₁−2S₂+3t=68.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "167"
+        ],
+        [
+          "A total",
+          "93"
+        ],
+        [
+          "B total",
+          "69"
+        ],
+        [
+          "C total",
+          "84"
+        ],
+        [
+          "A ∩ B",
+          "30"
+        ],
+        [
+          "A ∩ C",
+          "46"
+        ],
+        [
+          "B ∩ C",
+          "34"
+        ],
+        [
+          "All three",
+          "14"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-20-2-P10",
+    "concept": "QA06-20-2",
+    "type": "Exactly one, two or three sets",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "In a survey of 177 people, 99 belong to A, 73 to B and 89 to C. The inclusive pairwise intersections AB, AC, BC are 32, 49, 36, respectively. 15 belong to all three. How many belong to exactly two of the sets?",
+    "options": [
+      261,
+      117,
+      102,
+      87,
+      72
+    ],
+    "answer": 72,
+    "solution": "S₁=261, S₂=117, triple=15. S₂−3t=72.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "177"
+        ],
+        [
+          "A total",
+          "99"
+        ],
+        [
+          "B total",
+          "73"
+        ],
+        [
+          "C total",
+          "89"
+        ],
+        [
+          "A ∩ B",
+          "32"
+        ],
+        [
+          "A ∩ C",
+          "49"
+        ],
+        [
+          "B ∩ C",
+          "36"
+        ],
+        [
+          "All three",
+          "15"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P1",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 87 people, 45 belong to A, 37 to B and 44 to C. The inclusive pairwise intersections AB, AC, BC are 14, 22, 18, respectively. 6 belong to all three. How many belong to A but to neither B nor C?",
+    "options": [
+      6,
+      15,
+      12,
+      14,
+      22
+    ],
+    "answer": 15,
+    "solution": "A only=45−14−22+6=15.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "87"
+        ],
+        [
+          "A total",
+          "45"
+        ],
+        [
+          "B total",
+          "37"
+        ],
+        [
+          "C total",
+          "44"
+        ],
+        [
+          "A ∩ B",
+          "14"
+        ],
+        [
+          "A ∩ C",
+          "22"
+        ],
+        [
+          "B ∩ C",
+          "18"
+        ],
+        [
+          "All three",
+          "6"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P2",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 97 people, 51 belong to A, 41 to B and 49 to C. The inclusive pairwise intersections AB, AC, BC are 16, 25, 20, respectively. 10 belong to none. How many belong to both B and C but not A?",
+    "options": [
+      7,
+      17,
+      13,
+      16,
+      25
+    ],
+    "answer": 13,
+    "solution": "Triple=87−141+61=7; BC only=20−7=13.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "97"
+        ],
+        [
+          "A total",
+          "51"
+        ],
+        [
+          "B total",
+          "41"
+        ],
+        [
+          "C total",
+          "49"
+        ],
+        [
+          "A ∩ B",
+          "16"
+        ],
+        [
+          "A ∩ C",
+          "25"
+        ],
+        [
+          "B ∩ C",
+          "20"
+        ],
+        [
+          "None",
+          "10"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P3",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 107 people, 57 belong to A, 45 to B and 54 to C. The inclusive pairwise intersections AB, AC, BC are 18, 28, 22, respectively. 11 belong to none. How many belong to all three?",
+    "options": [
+      19,
+      14,
+      18,
+      8,
+      28
+    ],
+    "answer": 8,
+    "solution": "Union=107−11=96. Triple=union−S₁+S₂=8.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "107"
+        ],
+        [
+          "A total",
+          "57"
+        ],
+        [
+          "B total",
+          "45"
+        ],
+        [
+          "C total",
+          "54"
+        ],
+        [
+          "A ∩ B",
+          "18"
+        ],
+        [
+          "A ∩ C",
+          "28"
+        ],
+        [
+          "B ∩ C",
+          "22"
+        ],
+        [
+          "None",
+          "11"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P4",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 117 people, 63 belong to A, 49 to B and 59 to C. The inclusive pairwise intersections AB, AC, BC are 20, 31, 24, respectively. 9 belong to all three. How many belong to A but to neither B nor C?",
+    "options": [
+      9,
+      15,
+      20,
+      31,
+      21
+    ],
+    "answer": 21,
+    "solution": "A only=63−20−31+9=21.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "117"
+        ],
+        [
+          "A total",
+          "63"
+        ],
+        [
+          "B total",
+          "49"
+        ],
+        [
+          "C total",
+          "59"
+        ],
+        [
+          "A ∩ B",
+          "20"
+        ],
+        [
+          "A ∩ C",
+          "31"
+        ],
+        [
+          "B ∩ C",
+          "24"
+        ],
+        [
+          "All three",
+          "9"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P5",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 127 people, 69 belong to A, 53 to B and 64 to C. The inclusive pairwise intersections AB, AC, BC are 22, 34, 26, respectively. 13 belong to none. How many belong to both B and C but not A?",
+    "options": [
+      16,
+      10,
+      23,
+      22,
+      34
+    ],
+    "answer": 16,
+    "solution": "Triple=114−186+82=10; BC only=26−10=16.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "127"
+        ],
+        [
+          "A total",
+          "69"
+        ],
+        [
+          "B total",
+          "53"
+        ],
+        [
+          "C total",
+          "64"
+        ],
+        [
+          "A ∩ B",
+          "22"
+        ],
+        [
+          "A ∩ C",
+          "34"
+        ],
+        [
+          "B ∩ C",
+          "26"
+        ],
+        [
+          "None",
+          "13"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P6",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 137 people, 75 belong to A, 57 to B and 69 to C. The inclusive pairwise intersections AB, AC, BC are 24, 37, 28, respectively. 14 belong to none. How many belong to all three?",
+    "options": [
+      25,
+      11,
+      17,
+      24,
+      37
+    ],
+    "answer": 11,
+    "solution": "Union=137−14=123. Triple=union−S₁+S₂=11.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "137"
+        ],
+        [
+          "A total",
+          "75"
+        ],
+        [
+          "B total",
+          "57"
+        ],
+        [
+          "C total",
+          "69"
+        ],
+        [
+          "A ∩ B",
+          "24"
+        ],
+        [
+          "A ∩ C",
+          "37"
+        ],
+        [
+          "B ∩ C",
+          "28"
+        ],
+        [
+          "None",
+          "14"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P7",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 147 people, 81 belong to A, 61 to B and 74 to C. The inclusive pairwise intersections AB, AC, BC are 26, 40, 30, respectively. 12 belong to all three. How many belong to A but to neither B nor C?",
+    "options": [
+      12,
+      18,
+      27,
+      26,
+      40
+    ],
+    "answer": 27,
+    "solution": "A only=81−26−40+12=27.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "147"
+        ],
+        [
+          "A total",
+          "81"
+        ],
+        [
+          "B total",
+          "61"
+        ],
+        [
+          "C total",
+          "74"
+        ],
+        [
+          "A ∩ B",
+          "26"
+        ],
+        [
+          "A ∩ C",
+          "40"
+        ],
+        [
+          "B ∩ C",
+          "30"
+        ],
+        [
+          "All three",
+          "12"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P8",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 157 people, 87 belong to A, 65 to B and 79 to C. The inclusive pairwise intersections AB, AC, BC are 28, 43, 32, respectively. 16 belong to none. How many belong to both B and C but not A?",
+    "options": [
+      13,
+      29,
+      28,
+      19,
+      43
+    ],
+    "answer": 19,
+    "solution": "Triple=141−231+103=13; BC only=32−13=19.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "157"
+        ],
+        [
+          "A total",
+          "87"
+        ],
+        [
+          "B total",
+          "65"
+        ],
+        [
+          "C total",
+          "79"
+        ],
+        [
+          "A ∩ B",
+          "28"
+        ],
+        [
+          "A ∩ C",
+          "43"
+        ],
+        [
+          "B ∩ C",
+          "32"
+        ],
+        [
+          "None",
+          "16"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P9",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 167 people, 93 belong to A, 69 to B and 84 to C. The inclusive pairwise intersections AB, AC, BC are 30, 46, 34, respectively. 17 belong to none. How many belong to all three?",
+    "options": [
+      31,
+      20,
+      30,
+      46,
+      14
+    ],
+    "answer": 14,
+    "solution": "Union=167−17=150. Triple=union−S₁+S₂=14.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "167"
+        ],
+        [
+          "A total",
+          "93"
+        ],
+        [
+          "B total",
+          "69"
+        ],
+        [
+          "C total",
+          "84"
+        ],
+        [
+          "A ∩ B",
+          "30"
+        ],
+        [
+          "A ∩ C",
+          "46"
+        ],
+        [
+          "B ∩ C",
+          "34"
+        ],
+        [
+          "None",
+          "17"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-1-P10",
+    "concept": "QA06-21-1",
+    "type": "Recovering missing Venn regions",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "In a survey of 177 people, 99 belong to A, 73 to B and 89 to C. The inclusive pairwise intersections AB, AC, BC are 32, 49, 36, respectively. 15 belong to all three. How many belong to A but to neither B nor C?",
+    "options": [
+      33,
+      15,
+      21,
+      32,
+      49
+    ],
+    "answer": 33,
+    "solution": "A only=99−32−49+15=33.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "177"
+        ],
+        [
+          "A total",
+          "99"
+        ],
+        [
+          "B total",
+          "73"
+        ],
+        [
+          "C total",
+          "89"
+        ],
+        [
+          "A ∩ B",
+          "32"
+        ],
+        [
+          "A ∩ C",
+          "49"
+        ],
+        [
+          "B ∩ C",
+          "36"
+        ],
+        [
+          "All three",
+          "15"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P1",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set of 6 distinct elements has how many nonempty proper subsets?",
+    "options": [
+      64,
+      63,
+      62,
+      32,
+      61
+    ],
+    "answer": 62,
+    "solution": "Remove empty and full subsets: 2^6−2=62.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "6"
+        ],
+        [
+          "Restriction",
+          "Nonempty proper"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P2",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set of 6 distinct elements has 2 specified required element(s) and one other specified excluded element. How many subsets meet these requirements?",
+    "options": [
+      64,
+      63,
+      62,
+      8,
+      32
+    ],
+    "answer": 8,
+    "solution": "There are 3 optional elements, so 2^3=8.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "6"
+        ],
+        [
+          "Restriction",
+          "2 required, 1 excluded"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P3",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set has 7 distinct elements. How many subsets does it have, including empty and full sets?",
+    "options": [
+      127,
+      126,
+      64,
+      129,
+      128
+    ],
+    "answer": 128,
+    "solution": "Each element is independently included or excluded: 2^7=128.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "7"
+        ],
+        [
+          "Restriction",
+          "All subsets"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P4",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set of 7 distinct elements has how many nonempty proper subsets?",
+    "options": [
+      126,
+      128,
+      127,
+      64,
+      32
+    ],
+    "answer": 126,
+    "solution": "Remove empty and full subsets: 2^7−2=126.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "7"
+        ],
+        [
+          "Restriction",
+          "Nonempty proper"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P5",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set of 7 distinct elements has 1 specified required element(s) and one other specified excluded element. How many subsets meet these requirements?",
+    "options": [
+      128,
+      32,
+      127,
+      126,
+      64
+    ],
+    "answer": 32,
+    "solution": "There are 5 optional elements, so 2^5=32.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "7"
+        ],
+        [
+          "Restriction",
+          "1 required, 1 excluded"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P6",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set has 8 distinct elements. How many subsets does it have, including empty and full sets?",
+    "options": [
+      255,
+      254,
+      256,
+      128,
+      64
+    ],
+    "answer": 256,
+    "solution": "Each element is independently included or excluded: 2^8=256.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "8"
+        ],
+        [
+          "Restriction",
+          "All subsets"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P7",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set of 8 distinct elements has how many nonempty proper subsets?",
+    "options": [
+      256,
+      255,
+      128,
+      254,
+      253
+    ],
+    "answer": 254,
+    "solution": "Remove empty and full subsets: 2^8−2=254.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "8"
+        ],
+        [
+          "Restriction",
+          "Nonempty proper"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P8",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set of 8 distinct elements has 2 specified required element(s) and one other specified excluded element. How many subsets meet these requirements?",
+    "options": [
+      256,
+      255,
+      254,
+      128,
+      32
+    ],
+    "answer": 32,
+    "solution": "There are 5 optional elements, so 2^5=32.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "8"
+        ],
+        [
+          "Restriction",
+          "2 required, 1 excluded"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P9",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set has 9 distinct elements. How many subsets does it have, including empty and full sets?",
+    "options": [
+      512,
+      511,
+      510,
+      256,
+      513
+    ],
+    "answer": 512,
+    "solution": "Each element is independently included or excluded: 2^9=512.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "9"
+        ],
+        [
+          "Restriction",
+          "All subsets"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-21-2-P10",
+    "concept": "QA06-21-2",
+    "type": "Subsets and power sets",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A set of 9 distinct elements has how many nonempty proper subsets?",
+    "options": [
+      512,
+      510,
+      511,
+      256,
+      128
+    ],
+    "answer": 510,
+    "solution": "Remove empty and full subsets: 2^9−2=510.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "subsets"
+        ],
+        [
+          "Elements",
+          "9"
+        ],
+        [
+          "Restriction",
+          "Nonempty proper"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P1",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 70 elements. Set sizes are |A|=57, |B|=49, |C|=44, with no additional overlap constraints. Find the maximum possible size of A ∩ B ∩ C.",
+    "options": [
+      70,
+      57,
+      49,
+      44,
+      80
+    ],
+    "answer": 44,
+    "solution": "Triple upper bound=min(a,b,c)=44.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "70"
+        ],
+        [
+          "A total",
+          "57"
+        ],
+        [
+          "B total",
+          "49"
+        ],
+        [
+          "C total",
+          "44"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P2",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 80 elements. Set sizes are |A|=65, |B|=56, |C|=50, with no additional overlap constraints. Find the minimum possible size of A ∪ B ∪ C.",
+    "options": [
+      80,
+      56,
+      50,
+      91,
+      65
+    ],
+    "answer": 65,
+    "solution": "Union lower bound=max(a,b,c)=65.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "80"
+        ],
+        [
+          "A total",
+          "65"
+        ],
+        [
+          "B total",
+          "56"
+        ],
+        [
+          "C total",
+          "50"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P3",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 90 elements. Set sizes are |A|=73, |B|=63, |C|=56, with no additional overlap constraints. Find the minimum possible size of A ∩ B ∩ C.",
+    "options": [
+      12,
+      90,
+      73,
+      63,
+      56
+    ],
+    "answer": 12,
+    "solution": "Triple lower bound=max(0,a+b+c−2N)=12.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "90"
+        ],
+        [
+          "A total",
+          "73"
+        ],
+        [
+          "B total",
+          "63"
+        ],
+        [
+          "C total",
+          "56"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P4",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 100 elements. Set sizes are |A|=81, |B|=70, |C|=62, with no additional overlap constraints. Find the maximum possible size of A ∩ B ∩ C.",
+    "options": [
+      100,
+      62,
+      81,
+      70,
+      113
+    ],
+    "answer": 62,
+    "solution": "Triple upper bound=min(a,b,c)=62.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "100"
+        ],
+        [
+          "A total",
+          "81"
+        ],
+        [
+          "B total",
+          "70"
+        ],
+        [
+          "C total",
+          "62"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P5",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 110 elements. Set sizes are |A|=89, |B|=77, |C|=68, with no additional overlap constraints. Find the minimum possible size of A ∪ B ∪ C.",
+    "options": [
+      110,
+      77,
+      89,
+      68,
+      124
+    ],
+    "answer": 89,
+    "solution": "Union lower bound=max(a,b,c)=89.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "110"
+        ],
+        [
+          "A total",
+          "89"
+        ],
+        [
+          "B total",
+          "77"
+        ],
+        [
+          "C total",
+          "68"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P6",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 120 elements. Set sizes are |A|=97, |B|=84, |C|=74, with no additional overlap constraints. Find the minimum possible size of A ∩ B ∩ C.",
+    "options": [
+      120,
+      97,
+      84,
+      15,
+      74
+    ],
+    "answer": 15,
+    "solution": "Triple lower bound=max(0,a+b+c−2N)=15.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "120"
+        ],
+        [
+          "A total",
+          "97"
+        ],
+        [
+          "B total",
+          "84"
+        ],
+        [
+          "C total",
+          "74"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P7",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 130 elements. Set sizes are |A|=105, |B|=91, |C|=80, with no additional overlap constraints. Find the maximum possible size of A ∩ B ∩ C.",
+    "options": [
+      130,
+      105,
+      91,
+      146,
+      80
+    ],
+    "answer": 80,
+    "solution": "Triple upper bound=min(a,b,c)=80.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "130"
+        ],
+        [
+          "A total",
+          "105"
+        ],
+        [
+          "B total",
+          "91"
+        ],
+        [
+          "C total",
+          "80"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P8",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 140 elements. Set sizes are |A|=113, |B|=98, |C|=86, with no additional overlap constraints. Find the minimum possible size of A ∪ B ∪ C.",
+    "options": [
+      113,
+      140,
+      98,
+      86,
+      157
+    ],
+    "answer": 113,
+    "solution": "Union lower bound=max(a,b,c)=113.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "140"
+        ],
+        [
+          "A total",
+          "113"
+        ],
+        [
+          "B total",
+          "98"
+        ],
+        [
+          "C total",
+          "86"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P9",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 150 elements. Set sizes are |A|=121, |B|=105, |C|=92, with no additional overlap constraints. Find the minimum possible size of A ∩ B ∩ C.",
+    "options": [
+      150,
+      18,
+      121,
+      105,
+      92
+    ],
+    "answer": 18,
+    "solution": "Triple lower bound=max(0,a+b+c−2N)=18.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "150"
+        ],
+        [
+          "A total",
+          "121"
+        ],
+        [
+          "B total",
+          "105"
+        ],
+        [
+          "C total",
+          "92"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-1-P10",
+    "concept": "QA06-22-1",
+    "type": "Three-set bounds and aggregate information",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "A universe has 160 elements. Set sizes are |A|=129, |B|=112, |C|=98, with no additional overlap constraints. Find the maximum possible size of A ∩ B ∩ C.",
+    "options": [
+      160,
+      129,
+      98,
+      112,
+      179
+    ],
+    "answer": 98,
+    "solution": "Triple upper bound=min(a,b,c)=98.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "three"
+        ],
+        [
+          "Population",
+          "160"
+        ],
+        [
+          "A total",
+          "129"
+        ],
+        [
+          "B total",
+          "112"
+        ],
+        [
+          "C total",
+          "98"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P1",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 15, only B 11, only C 10, only A and B 8, only A and C 16, only B and C 12, all three 6, none 9. Find the number belonging to at least two groups.",
+    "options": [
+      87,
+      78,
+      126,
+      54,
+      42
+    ],
+    "answer": 42,
+    "solution": "Add the three pair-only regions and triple: 42.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "15"
+        ],
+        [
+          "Only B",
+          "11"
+        ],
+        [
+          "Only C",
+          "10"
+        ],
+        [
+          "AB only",
+          "8"
+        ],
+        [
+          "AC only",
+          "16"
+        ],
+        [
+          "BC only",
+          "12"
+        ],
+        [
+          "All three",
+          "6"
+        ],
+        [
+          "None",
+          "9"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P2",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 17, only B 12, only C 11, only A and B 9, only A and C 18, only B and C 13, all three 7, none 10. Find the number belonging to exactly one group.",
+    "options": [
+      40,
+      97,
+      87,
+      141,
+      61
+    ],
+    "answer": 40,
+    "solution": "Add the three single-only regions: 40.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "17"
+        ],
+        [
+          "Only B",
+          "12"
+        ],
+        [
+          "Only C",
+          "11"
+        ],
+        [
+          "AB only",
+          "9"
+        ],
+        [
+          "AC only",
+          "18"
+        ],
+        [
+          "BC only",
+          "13"
+        ],
+        [
+          "All three",
+          "7"
+        ],
+        [
+          "None",
+          "10"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P3",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 19, only B 13, only C 12, only A and B 10, only A and C 20, only B and C 14, all three 8, none 11. Find the total number of memberships across A, B and C.",
+    "options": [
+      107,
+      156,
+      96,
+      68,
+      44
+    ],
+    "answer": 156,
+    "solution": "Single regions=44, double regions=44, triple=8. Memberships=44+2×44+3×8=156.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "19"
+        ],
+        [
+          "Only B",
+          "13"
+        ],
+        [
+          "Only C",
+          "12"
+        ],
+        [
+          "AB only",
+          "10"
+        ],
+        [
+          "AC only",
+          "20"
+        ],
+        [
+          "BC only",
+          "14"
+        ],
+        [
+          "All three",
+          "8"
+        ],
+        [
+          "None",
+          "11"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P4",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 21, only B 14, only C 13, only A and B 11, only A and C 22, only B and C 15, all three 9, none 12. Find the number belonging to at least two groups.",
+    "options": [
+      117,
+      105,
+      57,
+      171,
+      75
+    ],
+    "answer": 57,
+    "solution": "Add the three pair-only regions and triple: 57.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "21"
+        ],
+        [
+          "Only B",
+          "14"
+        ],
+        [
+          "Only C",
+          "13"
+        ],
+        [
+          "AB only",
+          "11"
+        ],
+        [
+          "AC only",
+          "22"
+        ],
+        [
+          "BC only",
+          "15"
+        ],
+        [
+          "All three",
+          "9"
+        ],
+        [
+          "None",
+          "12"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P5",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 23, only B 15, only C 14, only A and B 12, only A and C 24, only B and C 16, all three 10, none 13. Find the number belonging to exactly one group.",
+    "options": [
+      127,
+      114,
+      186,
+      52,
+      82
+    ],
+    "answer": 52,
+    "solution": "Add the three single-only regions: 52.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "23"
+        ],
+        [
+          "Only B",
+          "15"
+        ],
+        [
+          "Only C",
+          "14"
+        ],
+        [
+          "AB only",
+          "12"
+        ],
+        [
+          "AC only",
+          "24"
+        ],
+        [
+          "BC only",
+          "16"
+        ],
+        [
+          "All three",
+          "10"
+        ],
+        [
+          "None",
+          "13"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P6",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 25, only B 16, only C 15, only A and B 13, only A and C 26, only B and C 17, all three 11, none 14. Find the total number of memberships across A, B and C.",
+    "options": [
+      137,
+      123,
+      89,
+      56,
+      201
+    ],
+    "answer": 201,
+    "solution": "Single regions=56, double regions=56, triple=11. Memberships=56+2×56+3×11=201.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "25"
+        ],
+        [
+          "Only B",
+          "16"
+        ],
+        [
+          "Only C",
+          "15"
+        ],
+        [
+          "AB only",
+          "13"
+        ],
+        [
+          "AC only",
+          "26"
+        ],
+        [
+          "BC only",
+          "17"
+        ],
+        [
+          "All three",
+          "11"
+        ],
+        [
+          "None",
+          "14"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P7",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 27, only B 17, only C 16, only A and B 14, only A and C 28, only B and C 18, all three 12, none 15. Find the number belonging to at least two groups.",
+    "options": [
+      72,
+      147,
+      132,
+      216,
+      96
+    ],
+    "answer": 72,
+    "solution": "Add the three pair-only regions and triple: 72.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "27"
+        ],
+        [
+          "Only B",
+          "17"
+        ],
+        [
+          "Only C",
+          "16"
+        ],
+        [
+          "AB only",
+          "14"
+        ],
+        [
+          "AC only",
+          "28"
+        ],
+        [
+          "BC only",
+          "18"
+        ],
+        [
+          "All three",
+          "12"
+        ],
+        [
+          "None",
+          "15"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P8",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 29, only B 18, only C 17, only A and B 15, only A and C 30, only B and C 19, all three 13, none 16. Find the number belonging to exactly one group.",
+    "options": [
+      157,
+      64,
+      141,
+      231,
+      103
+    ],
+    "answer": 64,
+    "solution": "Add the three single-only regions: 64.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "29"
+        ],
+        [
+          "Only B",
+          "18"
+        ],
+        [
+          "Only C",
+          "17"
+        ],
+        [
+          "AB only",
+          "15"
+        ],
+        [
+          "AC only",
+          "30"
+        ],
+        [
+          "BC only",
+          "19"
+        ],
+        [
+          "All three",
+          "13"
+        ],
+        [
+          "None",
+          "16"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P9",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 31, only B 19, only C 18, only A and B 16, only A and C 32, only B and C 20, all three 14, none 17. Find the total number of memberships across A, B and C.",
+    "options": [
+      167,
+      150,
+      246,
+      110,
+      68
+    ],
+    "answer": 246,
+    "solution": "Single regions=68, double regions=68, triple=14. Memberships=68+2×68+3×14=246.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "31"
+        ],
+        [
+          "Only B",
+          "19"
+        ],
+        [
+          "Only C",
+          "18"
+        ],
+        [
+          "AB only",
+          "16"
+        ],
+        [
+          "AC only",
+          "32"
+        ],
+        [
+          "BC only",
+          "20"
+        ],
+        [
+          "All three",
+          "14"
+        ],
+        [
+          "None",
+          "17"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA06-22-2-P10",
+    "concept": "QA06-22-2",
+    "type": "Advanced survey caselets",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "A survey records disjoint groups: only A 33, only B 20, only C 19, only A and B 17, only A and C 34, only B and C 21, all three 15, none 18. Find the number belonging to at least two groups.",
+    "options": [
+      177,
+      159,
+      261,
+      87,
+      117
+    ],
+    "answer": 87,
+    "solution": "Add the three pair-only regions and triple: 87.",
+    "diagram": {
+      "kind": "modern-sets",
+      "cells": [
+        [
+          "survey"
+        ],
+        [
+          "Only A",
+          "33"
+        ],
+        [
+          "Only B",
+          "20"
+        ],
+        [
+          "Only C",
+          "19"
+        ],
+        [
+          "AB only",
+          "17"
+        ],
+        [
+          "AC only",
+          "34"
+        ],
+        [
+          "BC only",
+          "21"
+        ],
+        [
+          "All three",
+          "15"
+        ],
+        [
+          "None",
+          "18"
+        ]
+      ]
+    },
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]
