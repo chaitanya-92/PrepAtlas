@@ -132,21 +132,21 @@
         "seconds": 40,
         "example": "When 2x^3 −3x^2 +2x +1 is divided by x−2, find the coefficient of x in the quotient.",
         "answer": "1",
-        "solution": "Synthetic division at 2: quotient 2x^2 +x +4; remainder 9. Coefficient=1.",
+        "solution": "Synthetic division at x=2: coefficients 2, -3, 2, 1. Bring down 2; multiply by 2 and add the next coefficient to get 1, 4, 9. Quotient coefficients=2, 1, 4; remainder=9. Coefficient of x=1.",
         "variant": {
           "question": "When 3x^3 −4x^2 +3x +2 is divided by x−2, find the coefficient of x in the quotient.",
           "answer": "2",
-          "solution": "Synthetic division at 2: quotient 3x^2 +2x +7; remainder 16. Coefficient=2."
+          "solution": "Synthetic division at x=2: coefficients 3, -4, 3, 2. Bring down 3; multiply by 2 and add the next coefficient to get 2, 7, 16. Quotient coefficients=3, 2, 7; remainder=16. Coefficient of x=2."
         },
         "advanced": {
           "question": "When 4x^3 −5x^2 +4x +3 is divided by x−2, find the coefficient of x in the quotient.",
           "answer": "3",
-          "solution": "Synthetic division at 2: quotient 4x^2 +3x +10; remainder 23. Coefficient=3."
+          "solution": "Synthetic division at x=2: coefficients 4, -5, 4, 3. Bring down 4; multiply by 2 and add the next coefficient to get 3, 10, 23. Quotient coefficients=4, 3, 10; remainder=23. Coefficient of x=3."
         },
         "check": {
           "question": "When 5x^3 −6x^2 +2x +4 is divided by x−2, find the coefficient of x in the quotient.",
           "answer": "4",
-          "feedback": "Synthetic division at 2: quotient 5x^2 +4x +10; remainder 24. Coefficient=4."
+          "feedback": "Synthetic division at x=2: coefficients 5, -6, 2, 4. Bring down 5; multiply by 2 and add the next coefficient to get 4, 10, 24. Quotient coefficients=5, 4, 10; remainder=24. Coefficient of x=4."
         }
       },
       {
@@ -156,7 +156,7 @@
         "explanation": "A quadratic divisor has remainder of degree at most one. For distinct roots r,s, R(r)=P(r), R(s)=P(s).",
         "method": "Use two evaluations to solve the linear remainder.",
         "shortcut": "For constant term alone, compute intercept directly.",
-        "trap": "Do not assume a constant remainder.",
+        "trap": "Two distinct roots give independent remainder equations. A repeated divisor (x−r)² instead requires R(r)=P(r) and R′(r)=P′(r).",
         "seconds": 50,
         "example": "Find the constant term of the remainder when 3x^3 +x^2 −2x +3 is divided by (x−1)(x−2).",
         "answer": "-17",
@@ -218,7 +218,7 @@
         "explanation": "A reduced rational root p/q of an integer polynomial has p dividing the constant and q dividing the leading coefficient (both nonzero).",
         "method": "List signed reduced ratios of divisors.",
         "shortcut": "Deduplicate equivalent fractions.",
-        "trap": "Candidates are not necessarily roots.",
+        "trap": "Reduce p/q and deduplicate. If constant term is zero, factor out powers of x first; the zero root must be checked separately.",
         "seconds": 50,
         "example": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 2x³+2x²+x+3, before testing?",
         "answer": "8",
@@ -246,7 +246,7 @@
         "explanation": "A root has multiplicity m when its linear factor occurs exactly m times. Even multiplicity preserves sign, odd multiplicity changes sign.",
         "method": "Distinguish degree, distinct roots and repeated factors.",
         "shortcut": "In a fully factored polynomial degree is the sum of multiplicities.",
-        "trap": "Do not count repeated roots as distinct.",
+        "trap": "Odd multiplicity changes sign across a real root; even multiplicity preserves it. Multiplicity is not the same as distinct-root count.",
         "seconds": 30,
         "example": "Find the degree of (x−3)^1(x+2)^2(x+1)^1.",
         "answer": "4",
@@ -336,7 +336,7 @@
         "explanation": "Set t=x²≥0 in Ax⁴+Bx²+C=0. Positive t gives two real roots, zero one, negative none.",
         "method": "Solve the quadratic in t then count valid square roots.",
         "shortcut": "Check the sign of each t root first.",
-        "trap": "Negative t gives no real x.",
+        "trap": "Require A≠0 and retain only real t≥0. Repeated t roots must not be counted twice.",
         "seconds": 45,
         "example": "How many distinct real solutions does x^4 +5x^2 −36=0 have?",
         "answer": "2",
