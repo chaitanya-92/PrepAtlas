@@ -181,7 +181,7 @@
         "id": "QA01-14-3",
         "title": "Discount and marked price",
         "clue": "Discount and marked price",
-        "explanation": "Discount%=100(MP−SP)/MP; SP=MP×(1−d/100).",
+        "explanation": "For positive marked price MP, discount%=100(MP−SP)/MP. For a discount d between 0 and 100 percent, SP=MP×(1−d/100).",
         "method": "Use marked price as the discount base.",
         "shortcut": "A 25% discount leaves three quarters of MP.",
         "trap": "Do not use cost price as the discount base.",
@@ -299,7 +299,7 @@
         "id": "QA01-15-3",
         "title": "Required markup for target profit",
         "clue": "Required markup for target profit",
-        "explanation": "For target profit p and planned discount d, MP/CP=(100+p)/(100−d).",
+        "explanation": "For positive CP, target profit p% and planned discount 0≤d<100, MP/CP=(100+p)/(100−d). A 100% discount cannot yield positive selling price.",
         "method": "Use CP=100, target SP=100+p, then divide by remaining price fraction.",
         "shortcut": "Required markup%=100(p+d)/(100−d).",
         "trap": "Do not simply add target profit and planned discount.",
@@ -330,7 +330,7 @@
         "explanation": "At markup m, maximum discount retaining at least profit p is 100(m−p)/(100+m), assuming m≥p.",
         "method": "Use CP=100; MP=100+m and minimum SP=100+p.",
         "shortcut": "Discount percentage is the permitted price drop divided by MP.",
-        "trap": "Do not divide the price drop by CP.",
+        "trap": "Divide the permitted price drop by MP, not CP. If markup is below the desired profit rate, no nonnegative discount meets the target.",
         "seconds": 40,
         "example": "Markup is 25%; minimum desired profit 10%. Find maximum discount percentage.",
         "answer": "12",
@@ -507,9 +507,9 @@
         "id": "QA01-17-2",
         "title": "Profit margin versus markup",
         "clue": "Profit margin versus markup",
-        "explanation": "Profit margin=profit/SP; markup or profit rate on cost=profit/CP. If markup rate is p%, margin=100p/(100+p) percent.",
+        "explanation": "For positive SP, margin%=100×profit/SP. For positive CP, profit rate on cost%=100×profit/CP. If the latter is p% with p>−100, margin%=100p/(100+p).",
         "method": "Identify which denominator the question requests.",
-        "shortcut": "A 25% profit on CP is a 20% margin on SP.",
+        "shortcut": "A 25% profit on CP is a 20% margin on SP. Conversely, a margin of m% gives profit on cost of 100m/(100−m)% when m<100.",
         "trap": "Do not use the two percentage definitions interchangeably.",
         "seconds": 35,
         "example": "Profit is 25% of CP. Find profit as a percentage of SP.",
@@ -518,7 +518,7 @@
         "variant": {
           "question": "Profit is 20% of CP. Find profit as a percentage of SP. Round to 2 decimal places.",
           "answer": "16.67",
-          "solution": "100×20/(120)=16.666666666666668%. Rounded to 2 decimal places: 16.67."
+          "solution": "100×20/120=50/3%=16.666…%; rounded to two decimal places: 16.67%."
         },
         "advanced": {
           "question": "Profit is 60% of CP. Find profit as a percentage of SP.",
