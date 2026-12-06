@@ -7,6 +7,12 @@ on:
       - 'e2e/**'
       - 'playwright.config.ts'
       - '.github/workflows/browser-ui.yml'
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'e2e/**'
+      - 'playwright.config.ts'
+      - '.github/workflows/browser-ui.yml'
   workflow_dispatch:
 permissions:
   contents: read
