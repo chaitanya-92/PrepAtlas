@@ -70,21 +70,21 @@
         "seconds": 45,
         "example": "Solve 2x+3y=13 and 1x+10y=32. Find y.",
         "answer": "3",
-        "solution": "Determinant D=2×10−3×1=17. y=(2×32−1×13)/17=3.",
+        "solution": "Eliminate x: multiply first equation by 1, second by 2; subtract the first from the second. (2×10−1×3)y=2×32−1×13. 17y=51; y=3.",
         "variant": {
           "question": "Solve 3x+4y=25 and 2x+11y=50. Find y.",
           "answer": "4",
-          "solution": "Determinant D=3×11−4×2=25. y=(3×50−2×25)/25=4."
+          "solution": "Eliminate x: multiply first equation by 2, second by 3; subtract the first from the second. (3×11−2×4)y=3×50−2×25. 25y=100; y=4."
         },
         "advanced": {
           "question": "Solve 4x+5y=41 and 1x+12y=64. Find y.",
           "answer": "5",
-          "solution": "Determinant D=4×12−5×1=43. y=(4×64−1×41)/43=5."
+          "solution": "Eliminate x: multiply first equation by 1, second by 4; subtract the first from the second. (4×12−1×5)y=4×64−1×41. 43y=215; y=5."
         },
         "check": {
           "question": "Solve 2x+6y=46 and 2x+10y=70. Find y.",
           "answer": "6",
-          "feedback": "Determinant D=2×10−6×2=8. y=(2×70−2×46)/8=6."
+          "feedback": "Eliminate x: multiply first equation by 2, second by 2; subtract the first from the second. (2×10−2×6)y=2×70−2×46. 8y=48; y=6."
         }
       }
     ]
@@ -128,7 +128,7 @@
         "explanation": "If coefficient rows are proportional, the lines are parallel or coincident. A consistent proportional system has infinitely many solutions; otherwise none. Nonzero determinant gives a unique solution.",
         "method": "Find the parameter making determinant zero, then compare constants under the same scaling.",
         "shortcut": "When coefficient rows match after scaling, only constants decide consistency.",
-        "trap": "A zero determinant alone does not establish infinitely many solutions.",
+        "trap": "A zero determinant alone is insufficient. Compare augmented rows, including constants; a zero coefficient row with nonzero constant is inconsistent.",
         "seconds": 50,
         "example": "For what real k does 2x+2y=3, kx+4y=7 have no solution?",
         "answer": "4",
@@ -153,7 +153,7 @@
         "id": "QA03-11-3",
         "title": "Graphical intersections and intercepts",
         "clue": "Graphical intersections and intercepts",
-        "explanation": "Each linear equation in two variables represents a line. The simultaneous solution is their intersection; parallel distinct lines have no intersection.",
+        "explanation": "A nondegenerate linear equation ax+by=c with (a,b)≠(0,0) represents a line. A simultaneous solution is a common point. Distinct parallel lines have no intersection; coincident lines have infinitely many.",
         "method": "Rewrite as y=mx+c; equate the two expressions or use elimination.",
         "shortcut": "Opposite slopes often make an intersection easy to locate.",
         "trap": "An intercept of one line is not necessarily a simultaneous solution.",
@@ -280,7 +280,7 @@
         "explanation": "For two solutions, total volume is x+y and pure solute is c₁x+c₂y. With different concentrations the quantities are determined by the two constraints.",
         "method": "Use total volume and conserved solute; eliminate one quantity.",
         "shortcut": "Alligation gives x:y=(c₂−c):(c−c₁) when c lies between c₁ and c₂.",
-        "trap": "Do not average concentrations without volume weights.",
+        "trap": "Require distinct concentrations, additive volumes and nonnegative quantities. The target concentration must lie between ingredient concentrations; equal strengths cannot determine the mix.",
         "seconds": 45,
         "example": "A 20-litre mixture is made from 10% and 50% solutions. It contains 6 litres of pure solute. How many litres of the 10% solution were used?",
         "answer": "10",
@@ -395,28 +395,28 @@
         "id": "QA03-14-2",
         "title": "Integer solutions with nonnegative bounds",
         "clue": "Integer solutions with nonnegative bounds",
-        "explanation": "A single linear equation ax+by=N can have several integer solutions. With x,y≥0, restrict x to a finite range and solve a modular condition.",
+        "explanation": "For positive integer a,b and nonnegative integer N, enumerate 0≤x≤floor(N/a) and keep x if (N−ax) is divisible by b. Each gives y=(N−ax)/b.",
         "method": "Enumerate x from 0 to floor(N/a) or use congruences to count valid values; require y integer and nonnegative.",
-        "shortcut": "When a,b are coprime, valid x values repeat every b.",
+        "shortcut": "Solutions for x repeat every b/gcd(a,b) if gcd(a,b) divides N; otherwise none.",
         "trap": "A real-valued solution is not necessarily an integer solution.",
         "seconds": 55,
         "example": "How many ordered pairs of nonnegative integers (x,y) satisfy 3x+5y=45?",
         "answer": "4",
-        "solution": "0≤x≤15; require 45−3x divisible by 5. Valid x: 0, 5, 10, 15. Count=4.",
+        "solution": "Try integer x from 0 through 15. Keep x when 45−3x is a nonnegative multiple of 5; then y=(45−3x)/5. Valid ordered pairs: (0,9), (5,6), (10,3), (15,0). Count=4.",
         "variant": {
           "question": "How many ordered pairs of nonnegative integers (x,y) satisfy 4x+6y=52?",
           "answer": "5",
-          "solution": "0≤x≤13; require 52−4x divisible by 6. Valid x: 1, 4, 7, 10, 13. Count=5."
+          "solution": "Try integer x from 0 through 13. Keep x when 52−4x is a nonnegative multiple of 6; then y=(52−4x)/6. Valid ordered pairs: (1,8), (4,6), (7,4), (10,2), (13,0). Count=5."
         },
         "advanced": {
           "question": "How many ordered pairs of nonnegative integers (x,y) satisfy 5x+7y=59?",
           "answer": "2",
-          "solution": "0≤x≤11; require 59−5x divisible by 7. Valid x: 2, 9. Count=2."
+          "solution": "Try integer x from 0 through 11. Keep x when 59−5x is a nonnegative multiple of 7; then y=(59−5x)/7. Valid ordered pairs: (2,7), (9,2). Count=2."
         },
         "check": {
           "question": "How many ordered pairs of nonnegative integers (x,y) satisfy 6x+8y=66?",
           "answer": "3",
-          "feedback": "0≤x≤11; require 66−6x divisible by 8. Valid x: 3, 7, 11. Count=3."
+          "feedback": "Try integer x from 0 through 11. Keep x when 66−6x is a nonnegative multiple of 8; then y=(66−6x)/8. Valid ordered pairs: (3,6), (7,3), (11,0). Count=3."
         }
       }
     ]
