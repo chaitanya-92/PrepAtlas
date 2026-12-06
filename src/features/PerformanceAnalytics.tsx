@@ -3,14 +3,15 @@ import {Panel,Metric} from '../shared/ui';
 import {MotionChoice,MotionChoiceGroup} from '../shared/selection-motion';
 import {scopedQuestions} from '../shared/readiness';
 import {curriculum} from '../content';
-import {stats,type State,type Attempt} from '../shared/store';
+import {type State,type Attempt} from '../shared/store';
+import {attemptSummary,chapterAttemptGroups} from '../content/bank-performance.mjs';
 import {BarRows,Donut,MockTrend} from './ReadinessCharts';
 const scope=new Map(scopedQuestions.map(q=>[q.id,q]));
 export function PerformanceAnalytics({state,slow,onPractice,onTests}:{state:State;slow:(a:Attempt)=>boolean;onPractice:()=>void;onTests:()=>void}){
  const [subject,setSubject]=useState('All sections'),[query,setQuery]=useState(''),[only,setOnly]=useState(false);
  const selected=useMemo(()=>state.attempts.filter(a=>subject==='All sections'||scope.get(a.questionId)?.subject===subject),[state.attempts,subject]);
- const totals=stats(selected),skips=selected.filter(a=>a.answer===null).length,slowCorrect=selected.filter(a=>a.correct&&slow(a)).length,wrong=selected.filter(a=>a.answer!==null&&!a.correct).length;
- const chapters=useMemo(()=>curriculum.filter(s=>subject==='All sections'||s.title===subject).flatMap(s=>s.chapters.map(ch=>{const a=selected.filter(x=>scope.get(x.questionId)?.subject===s.title&&scope.get(x.questionId)?.chapter===ch);return {subject:s.title,chapter:ch,...stats(a),skipped:a.filter(x=>x.answer===null).length}})),[selected,subject]);
+ const totals=useMemo(()=>attemptSummary(selected,slow),[selected,slow]),skips=totals.skipped,slowCorrect=totals.slowCorrect,wrong=totals.wrong;
+ const chapters=useMemo(()=>{const groups=chapterAttemptGroups(selected,scope);return curriculum.filter(s=>subject==='All sections'||s.title===subject).flatMap(s=>s.chapters.map(ch=>({subject:s.title,chapter:ch,...attemptSummary(groups.get(s.title+'|'+ch)||[])})))},[selected,subject]);
  const visible=chapters.filter(r=>(!only||r.attempted+r.skipped>0)&&[r.subject,r.chapter].join(' ').toLowerCase().includes(query.toLowerCase().trim()));
  const mocks=state.cetHistory.filter(r=>r.mode==='Full mock'&&r.sections.reduce((n,s)=>n+s.total,0)===150).slice(-8).map(r=>({label:r.at.slice(5,10),score:r.sections.reduce((n,s)=>n+s.correct,0)}));
  return <div className="performance-workspace"><header className="workspace-heading"><div><h1>Performance analytics</h1><p>Actual submitted attempts. Repeated attempts count here; distinct coverage is in Exam roadmap.</p></div><button onClick={onPractice}>Open practice</button></header><MotionChoiceGroup className="workspace-filter" label="Analytics section">{['All sections',...curriculum.map(s=>s.title)].map(s=><MotionChoice key={s} active={subject===s} className="secondary" onClick={()=>setSubject(s)}>{s}</MotionChoice>)}</MotionChoiceGroup>

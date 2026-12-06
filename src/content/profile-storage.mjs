@@ -1,3 +1,5 @@
+import {validBenchmarkBook} from './reserved-benchmark.mjs';
+import {validCohortRecords} from './calibration-evidence.mjs';
 import {validAnnotationBook} from './reading-annotations.mjs';
 // Validate known persisted containers before loading or overwriting a profile.
 const arrays=['archivedSessions','cetHistory','completed','attempts','tasks','revisions'];
@@ -9,6 +11,8 @@ export function decodeProfile(raw){
  for(const key of arrays)if(key in data&&!Array.isArray(data[key]))throw Error('Invalid profile field: '+key);
  for(const key of maps)if(key in data&&!object(data[key]))throw Error('Invalid profile field: '+key);
  for(const key of ['attempts','cetHistory','tasks','revisions','archivedSessions'])if(data[key]?.some(x=>!object(x)))throw Error('Invalid profile row: '+key);
+ if('benchmarkPapers' in data&&!validBenchmarkBook(data.benchmarkPapers,{questions:150,minutes:120,sections:[{subject:'Logical Reasoning',questions:60},{subject:'Abstract Reasoning',questions:10},{subject:'Quantitative Aptitude',questions:40},{subject:'VARC',questions:40}]}))throw Error('Invalid benchmark papers');
+ if('cohortEvidence' in data&&!validCohortRecords(data.cohortEvidence))throw Error('Invalid cohort evidence');
  if('readingAnnotations' in data&&!validAnnotationBook(data.readingAnnotations))throw Error('Invalid reading annotations');
  if('theme' in data&&!['light','dark'].includes(data.theme))throw Error('Invalid profile theme');
  return data;
