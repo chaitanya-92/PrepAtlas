@@ -91,3 +91,7 @@ Added 50 original five-option MCQs, ten each on classical roots, prefixes, suffi
 ## Vocabulary expansion batch 6
 
 50 original CET-pattern MCQs: ten idioms, ten phrasal verbs, five synonyms, five antonyms, five context-clue items, five polysemy items, five collocations and five advanced usage questions. Distinct headword metadata compared with earlier batches; balanced answer positions; internal timing 20–30 seconds. Reused documented historical benchmarks, no new authentic PYQ import or key audit. Author-estimated difficulty; independent review pending. Vocabulary 324/400; overall timed VARC 812/2090. Remaining 76 vocabulary items. No other subject or UI changes.
+
+## Vocabulary expansion batch 7
+
+50 original questions: ten one-word substitutions, ten spelling items, five roots, five prefixes, five word-family questions, five connotation/register, five intensity and five advanced distinctions. All 17 vocabulary concepts now have at least 17 timed questions. Balanced answer positions, 15–25-second internal targets, distinct question identities. Some target words are deliberate retrieval reinforcement of earlier lessons; no claim of 50 entirely new lexemes across all content. Existing historical benchmarks reused; no new actual PYQ import or official-key audit. Difficulty author-estimated and independent review pending. Vocabulary 374/400, timed VARC 862/2090. Next: final 26 vocabulary questions and cumulative audit. No other subjects or UI changed.
