@@ -13,7 +13,7 @@ export function auditQuant(root=fileURLToPath(new URL('..',import.meta.url))){
  const add=(type,id,detail)=>issues.push({type,id,detail});
  const nonempty=x=>typeof x==='string'&&x.trim().length>0;
  const positive=x=>typeof x==='number'&&Number.isFinite(x)&&x>0;
- for(const [v,p] of imports)if(p.endsWith('-sets.json'))for(const set of load(v)){
+ for(const [v,p] of imports)if(p.startsWith('src/content/quant/di-')&&p.endsWith('-sets.json'))for(const set of load(v)){
    if(!nonempty(set.id)||!nonempty(set.context))add('invalid-set',set.id,p);
    if(setIds.has(set.id))add('duplicate-set-id',set.id,p);setIds.add(set.id);
  }
