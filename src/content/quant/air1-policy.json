@@ -299,17 +299,24 @@
   "lessonVerification": {
     "status": "in-progress",
     "checkedOn": "2026-12-06",
-    "conceptsChecked": 45,
+    "conceptsChecked": 116,
     "plannedConcepts": 692,
-    "lessonExercisesRecalculated": 180,
-    "conceptsRevised": 13,
+    "lessonExercisesRecalculated": 464,
+    "conceptsRevised": 36,
     "checkedParts": [
       "Speed Maths",
       "Percentages",
       "Ratio and Proportion",
-      "Averages"
+      "Averages",
+      "Profit, Loss and Discount",
+      "Simple and Compound Interest",
+      "Mixtures and Alligation",
+      "Ages"
     ],
-    "regressionFile": "tests/arithmetic-foundation-lessons-math.test.mjs",
-    "note": "Reviewed lesson explanations, shortcut conditions, worked examples, variants, advanced exercises and recall feedback for this batch. All 180 exercise answers recalculated. Full MCQ written-solution audit, remaining lessons, educator review and build validation pending."
+    "note": "Reviewed lesson explanations, shortcut conditions, worked examples, variants, advanced exercises and recall feedback for the first eight Arithmetic parts. All 464 exercise answers recalculated. Full MCQ written-solution audit, remaining lessons, educator review and build validation pending.",
+    "regressionFiles": [
+      "tests/arithmetic-foundation-lessons-math.test.mjs",
+      "tests/arithmetic-commercial-mixtures-ages-lessons-math.test.mjs"
+    ]
   }
 }
