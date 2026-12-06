@@ -9,11 +9,11 @@
     "expected": 40,
     "prompt": "What is the total for East across all three months?",
     "options": [
+      700,
       1400,
       350,
       710,
-      690,
-      700
+      690
     ],
     "answer": 700,
     "solution": "140+210+350=700.",
@@ -30,8 +30,8 @@
     "expected": 40,
     "prompt": "What is the total for February across all categories?",
     "options": [
-      700,
       1400,
+      700,
       350,
       710,
       690
@@ -52,13 +52,13 @@
     "prompt": "What percentage of the grand total is contributed by West? Round to two decimals.",
     "options": [
       66.66,
-      33.33,
       16.67,
+      33.33,
       43.33,
       23.33
     ],
     "answer": 33.33,
-    "solution": "Row total 700; grand total 2100; share = 100/300×100 ≈ 33.33%.",
+    "solution": "Share = 700/2100×100 ≈ 33.33%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -70,16 +70,16 @@
     "type": "Shares and cross-category ratios",
     "difficulty": "Medium",
     "expected": 45,
-    "prompt": "What percentage of March's total comes from East?",
+    "prompt": "What percentage of March's total comes from East? Round to two decimals.",
     "options": [
       100,
       25,
-      50,
       60,
+      50,
       40
     ],
     "answer": 50,
-    "solution": "March total 700; East has 350; share = 50%.",
+    "solution": "March total 700; 350/700×100 ≈ 50%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -93,14 +93,14 @@
     "expected": 40,
     "prompt": "What is the total for Route A across all three months?",
     "options": [
-      800,
-      1600,
-      400,
+      1620,
       810,
-      790
+      405,
+      820,
+      800
     ],
-    "answer": 800,
-    "solution": "160+240+400=800.",
+    "answer": 810,
+    "solution": "160+250+400=810.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -114,14 +114,14 @@
     "expected": 40,
     "prompt": "What is the total for February across all categories?",
     "options": [
-      1600,
-      800,
-      400,
+      1620,
+      405,
       810,
-      790
+      820,
+      800
     ],
-    "answer": 800,
-    "solution": "240+320+240=800.",
+    "answer": 810,
+    "solution": "250+320+240=810.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -135,14 +135,14 @@
     "expected": 45,
     "prompt": "What percentage of the grand total is contributed by Route B? Round to two decimals.",
     "options": [
-      66.66,
-      16.67,
-      33.33,
-      43.33,
-      23.33
+      66.26,
+      16.57,
+      43.13,
+      33.13,
+      23.13
     ],
-    "answer": 33.33,
-    "solution": "Row total 800; grand total 2400; share = 100/300×100 ≈ 33.33%.",
+    "answer": 33.13,
+    "solution": "Share = 805/2430×100 ≈ 33.13%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -154,16 +154,16 @@
     "type": "Shares and cross-category ratios",
     "difficulty": "Medium",
     "expected": 45,
-    "prompt": "What percentage of March's total comes from Route A?",
+    "prompt": "What percentage of March's total comes from Route A? Round to two decimals.",
     "options": [
-      100,
-      25,
-      60,
-      50,
-      40
+      98.16,
+      24.54,
+      59.08,
+      39.08,
+      49.08
     ],
-    "answer": 50,
-    "solution": "March total 800; Route A has 400; share = 50%.",
+    "answer": 49.08,
+    "solution": "March total 815; 400/815×100 ≈ 49.08%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -177,14 +177,14 @@
     "expected": 40,
     "prompt": "What is the total for Desk A across all three months?",
     "options": [
-      1800,
-      900,
-      450,
-      910,
-      890
+      1840,
+      460,
+      920,
+      930,
+      910
     ],
-    "answer": 900,
-    "solution": "180+270+450=900.",
+    "answer": 920,
+    "solution": "180+290+450=920.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -198,14 +198,14 @@
     "expected": 40,
     "prompt": "What is the total for February across all categories?",
     "options": [
-      1800,
-      450,
-      900,
-      910,
-      890
+      1840,
+      460,
+      930,
+      920,
+      910
     ],
-    "answer": 900,
-    "solution": "270+360+270=900.",
+    "answer": 920,
+    "solution": "290+360+270=920.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -219,14 +219,14 @@
     "expected": 45,
     "prompt": "What percentage of the grand total is contributed by Desk B? Round to two decimals.",
     "options": [
-      66.66,
-      16.67,
-      43.33,
-      33.33,
-      23.33
+      65.94,
+      16.49,
+      42.97,
+      22.97,
+      32.97
     ],
-    "answer": 33.33,
-    "solution": "Row total 900; grand total 2700; share = 100/300×100 ≈ 33.33%.",
+    "answer": 32.97,
+    "solution": "Share = 910/2760×100 ≈ 32.97%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -238,16 +238,16 @@
     "type": "Shares and cross-category ratios",
     "difficulty": "Medium",
     "expected": 45,
-    "prompt": "What percentage of March's total comes from Desk A?",
+    "prompt": "What percentage of March's total comes from Desk A? Round to two decimals.",
     "options": [
-      100,
-      25,
-      60,
-      40,
-      50
+      48.39,
+      96.78,
+      24.2,
+      58.39,
+      38.39
     ],
-    "answer": 50,
-    "solution": "March total 900; Desk A has 450; share = 50%.",
+    "answer": 48.39,
+    "solution": "March total 930; 450/930×100 ≈ 48.39%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -261,14 +261,14 @@
     "expected": 40,
     "prompt": "What is the total for Hall A across all three months?",
     "options": [
-      2000,
-      500,
-      1000,
-      1010,
-      990
+      2060,
+      515,
+      1040,
+      1030,
+      1020
     ],
-    "answer": 1000,
-    "solution": "200+300+500=1000.",
+    "answer": 1030,
+    "solution": "200+330+500=1030.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -282,14 +282,14 @@
     "expected": 40,
     "prompt": "What is the total for February across all categories?",
     "options": [
-      2000,
-      500,
-      1010,
-      1000,
-      990
+      2060,
+      515,
+      1040,
+      1020,
+      1030
     ],
-    "answer": 1000,
-    "solution": "300+400+300=1000.",
+    "answer": 1030,
+    "solution": "330+400+300=1030.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -303,14 +303,14 @@
     "expected": 45,
     "prompt": "What percentage of the grand total is contributed by Hall B? Round to two decimals.",
     "options": [
-      66.66,
-      16.67,
-      43.33,
-      23.33,
-      33.33
+      32.85,
+      65.7,
+      16.43,
+      42.85,
+      22.85
     ],
-    "answer": 33.33,
-    "solution": "Row total 1000; grand total 3000; share = 100/300×100 ≈ 33.33%.",
+    "answer": 32.85,
+    "solution": "Share = 1015/3090×100 ≈ 32.85%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -322,16 +322,16 @@
     "type": "Shares and cross-category ratios",
     "difficulty": "Medium",
     "expected": 45,
-    "prompt": "What percentage of March's total comes from Hall A?",
+    "prompt": "What percentage of March's total comes from Hall A? Round to two decimals.",
     "options": [
-      50,
-      100,
-      25,
-      60,
-      40
+      95.7,
+      47.85,
+      23.93,
+      57.85,
+      37.85
     ],
-    "answer": 50,
-    "solution": "March total 1000; Hall A has 500; share = 50%.",
+    "answer": 47.85,
+    "solution": "March total 1045; 500/1045×100 ≈ 47.85%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -345,14 +345,14 @@
     "expected": 40,
     "prompt": "What is the total for Basic across all three months?",
     "options": [
-      2200,
-      550,
-      1110,
-      1100,
-      1090
+      2280,
+      570,
+      1150,
+      1130,
+      1140
     ],
-    "answer": 1100,
-    "solution": "220+330+550=1100.",
+    "answer": 1140,
+    "solution": "220+370+550=1140.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -366,14 +366,14 @@
     "expected": 40,
     "prompt": "What is the total for February across all categories?",
     "options": [
-      2200,
-      550,
-      1110,
-      1090,
-      1100
+      1140,
+      2280,
+      570,
+      1150,
+      1130
     ],
-    "answer": 1100,
-    "solution": "330+440+330=1100.",
+    "answer": 1140,
+    "solution": "370+440+330=1140.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -387,14 +387,14 @@
     "expected": 45,
     "prompt": "What percentage of the grand total is contributed by Plus? Round to two decimals.",
     "options": [
-      33.33,
-      66.66,
-      16.67,
-      43.33,
-      23.33
+      65.5,
+      32.75,
+      16.38,
+      42.75,
+      22.75
     ],
-    "answer": 33.33,
-    "solution": "Row total 1100; grand total 3300; share = 100/300×100 ≈ 33.33%.",
+    "answer": 32.75,
+    "solution": "Share = 1120/3420×100 ≈ 32.75%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -406,16 +406,16 @@
     "type": "Shares and cross-category ratios",
     "difficulty": "Medium",
     "expected": 45,
-    "prompt": "What percentage of March's total comes from Basic?",
+    "prompt": "What percentage of March's total comes from Basic? Round to two decimals.",
     "options": [
-      100,
-      50,
-      25,
-      60,
-      40
+      94.82,
+      23.71,
+      47.41,
+      57.41,
+      37.41
     ],
-    "answer": 50,
-    "solution": "March total 1100; Basic has 550; share = 50%.",
+    "answer": 47.41,
+    "solution": "March total 1160; 550/1160×100 ≈ 47.41%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -478,7 +478,7 @@
       "Cannot be determined"
     ],
     "answer": "East",
-    "solution": "Growth rates: 25%, 20%, 15%. Largest is East.",
+    "solution": "Growth rates are 25%, 20%, 15%. Largest: East.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -490,7 +490,7 @@
     "type": "Comparison across years and categories",
     "difficulty": "Medium",
     "expected": 60,
-    "prompt": "By how many percentage points did the growth rate of East exceed that of South?",
+    "prompt": "Find the signed difference (growth rate of East minus growth rate of South) in percentage points.",
     "options": [
       20,
       5,
@@ -499,7 +499,7 @@
       11
     ],
     "answer": 10,
-    "solution": "Growth rates 25% and 15%; difference = 10 percentage points.",
+    "solution": "Signed growth-rate difference = 25−15=10 percentage points.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -513,14 +513,14 @@
     "expected": 45,
     "prompt": "By how many did Route B increase from 2025 to 2026?",
     "options": [
-      192,
-      96,
-      48,
-      106,
-      86
+      336,
+      168,
+      84,
+      178,
+      158
     ],
-    "answer": 96,
-    "solution": "576−480=96.",
+    "answer": 168,
+    "solution": "648−480=168.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -534,14 +534,14 @@
     "expected": 45,
     "prompt": "What was the percentage increase for Route A?",
     "options": [
-      50,
-      12.5,
-      25,
-      35,
-      15
+      40,
+      10,
+      20,
+      30,
+      21
     ],
-    "answer": 25,
-    "solution": "(400−320)/320×100=25%.",
+    "answer": 20,
+    "solution": "(384−320)/320×100=20%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -555,14 +555,14 @@
     "expected": 60,
     "prompt": "Which category had the greatest percentage increase?",
     "options": [
-      "Route B",
+      "Route A",
       "Route C",
       "All three equally",
-      "Route A",
+      "Route B",
       "Cannot be determined"
     ],
-    "answer": "Route A",
-    "solution": "Growth rates: 25%, 20%, 15%. Largest is Route A.",
+    "answer": "Route B",
+    "solution": "Growth rates are 20%, 35%, 10%. Largest: Route B.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -574,7 +574,7 @@
     "type": "Comparison across years and categories",
     "difficulty": "Medium",
     "expected": 60,
-    "prompt": "By how many percentage points did the growth rate of Route A exceed that of Route C?",
+    "prompt": "Find the signed difference (growth rate of Route A minus growth rate of Route C) in percentage points.",
     "options": [
       20,
       5,
@@ -583,7 +583,7 @@
       10
     ],
     "answer": 10,
-    "solution": "Growth rates 25% and 15%; difference = 10 percentage points.",
+    "solution": "Signed growth-rate difference = 20−10=10 percentage points.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -597,14 +597,14 @@
     "expected": 45,
     "prompt": "By how many did Desk B increase from 2025 to 2026?",
     "options": [
-      216,
-      54,
       108,
-      118,
-      98
+      27,
+      54,
+      64,
+      44
     ],
-    "answer": 108,
-    "solution": "648−540=108.",
+    "answer": 54,
+    "solution": "594−540=54.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -618,14 +618,14 @@
     "expected": 45,
     "prompt": "What was the percentage increase for Desk A?",
     "options": [
-      50,
-      12.5,
-      35,
+      30,
+      7.5,
       25,
-      15
+      15,
+      5
     ],
-    "answer": 25,
-    "solution": "(450−360)/360×100=25%.",
+    "answer": 15,
+    "solution": "(414−360)/360×100=15%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -639,14 +639,14 @@
     "expected": 60,
     "prompt": "Which category had the greatest percentage increase?",
     "options": [
+      "Desk A",
       "Desk B",
-      "Desk C",
       "All three equally",
       "Cannot be determined",
-      "Desk A"
+      "Desk C"
     ],
-    "answer": "Desk A",
-    "solution": "Growth rates: 25%, 20%, 15%. Largest is Desk A.",
+    "answer": "Desk C",
+    "solution": "Growth rates are 15%, 10%, 30%. Largest: Desk C.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -658,16 +658,16 @@
     "type": "Comparison across years and categories",
     "difficulty": "Medium",
     "expected": 60,
-    "prompt": "By how many percentage points did the growth rate of Desk A exceed that of Desk C?",
+    "prompt": "Find the signed difference (growth rate of Desk A minus growth rate of Desk C) in percentage points.",
     "options": [
-      10,
-      20,
-      5,
-      0,
-      11
+      -15,
+      -30,
+      -7.5,
+      -5,
+      -25
     ],
-    "answer": 10,
-    "solution": "Growth rates 25% and 15%; difference = 10 percentage points.",
+    "answer": -15,
+    "solution": "Signed growth-rate difference = 15−30=-15 percentage points.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -702,14 +702,14 @@
     "expected": 45,
     "prompt": "What was the percentage increase for Hall A?",
     "options": [
+      80,
+      20,
       50,
-      12.5,
-      35,
-      15,
-      25
+      30,
+      40
     ],
-    "answer": 25,
-    "solution": "(500−400)/400×100=25%.",
+    "answer": 40,
+    "solution": "(560−400)/400×100=40%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -730,7 +730,7 @@
       "Cannot be determined"
     ],
     "answer": "Hall A",
-    "solution": "Growth rates: 25%, 20%, 15%. Largest is Hall A.",
+    "solution": "Growth rates are 40%, 20%, 25%. Largest: Hall A.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -742,16 +742,16 @@
     "type": "Comparison across years and categories",
     "difficulty": "Medium",
     "expected": 60,
-    "prompt": "By how many percentage points did the growth rate of Hall A exceed that of Hall C?",
+    "prompt": "Find the signed difference (growth rate of Hall A minus growth rate of Hall C) in percentage points.",
     "options": [
-      20,
-      10,
-      5,
-      0,
-      11
+      30,
+      15,
+      7.5,
+      25,
+      5
     ],
-    "answer": 10,
-    "solution": "Growth rates 25% and 15%; difference = 10 percentage points.",
+    "answer": 15,
+    "solution": "Signed growth-rate difference = 40−25=15 percentage points.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -765,14 +765,14 @@
     "expected": 45,
     "prompt": "By how many did Plus increase from 2025 to 2026?",
     "options": [
-      264,
-      66,
-      142,
-      122,
-      132
+      330,
+      82.5,
+      175,
+      155,
+      165
     ],
-    "answer": 132,
-    "solution": "792−660=132.",
+    "answer": 165,
+    "solution": "825−660=165.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -786,14 +786,14 @@
     "expected": 45,
     "prompt": "What was the percentage increase for Basic?",
     "options": [
-      25,
-      50,
-      12.5,
-      35,
-      15
+      10,
+      20,
+      5,
+      0,
+      11
     ],
-    "answer": 25,
-    "solution": "(550−440)/440×100=25%.",
+    "answer": 10,
+    "solution": "(484−440)/440×100=10%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -807,14 +807,14 @@
     "expected": 60,
     "prompt": "Which category had the greatest percentage increase?",
     "options": [
-      "Plus",
       "Basic",
       "Premium",
+      "Plus",
       "All three equally",
       "Cannot be determined"
     ],
-    "answer": "Basic",
-    "solution": "Growth rates: 25%, 20%, 15%. Largest is Basic.",
+    "answer": "Premium",
+    "solution": "Growth rates are 10%, 25%, 35%. Largest: Premium.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -826,16 +826,16 @@
     "type": "Comparison across years and categories",
     "difficulty": "Medium",
     "expected": 60,
-    "prompt": "By how many percentage points did the growth rate of Basic exceed that of Premium?",
+    "prompt": "Find the signed difference (growth rate of Basic minus growth rate of Premium) in percentage points.",
     "options": [
-      20,
-      5,
-      10,
-      0,
-      11
+      -50,
+      -12.5,
+      -25,
+      -15,
+      -35
     ],
-    "answer": 10,
-    "solution": "Growth rates 25% and 15%; difference = 10 percentage points.",
+    "answer": -25,
+    "solution": "Signed growth-rate difference = 10−35=-25 percentage points.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -849,14 +849,14 @@
     "expected": 60,
     "prompt": "What is the revenue from Product B (₹)?",
     "options": [
-      58800,
-      29400,
-      14700,
-      29410,
-      29390
+      5600,
+      11200,
+      2800,
+      5610,
+      5590
     ],
-    "answer": 29400,
-    "solution": "140×210=29400.",
+    "answer": 5600,
+    "solution": "140×40=5600.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -870,14 +870,14 @@
     "expected": 60,
     "prompt": "What is the combined revenue from Products A and C (₹)?",
     "options": [
-      137200,
-      34300,
-      68600,
-      68610,
-      68590
+      23800,
+      11900,
+      5950,
+      11910,
+      11890
     ],
-    "answer": 68600,
-    "solution": "9800+58800=68600.",
+    "answer": 11900,
+    "solution": "Revenue A + C = 1400+10500=11900.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -891,14 +891,14 @@
     "expected": 65,
     "prompt": "What is the total profit across the three products (₹)?",
     "options": [
-      60760,
-      15190,
-      30390,
-      30380,
-      30370
+      11760,
+      2940,
+      5880,
+      5890,
+      5870
     ],
-    "answer": 30380,
-    "solution": "Quantity × (price−cost) for each product: 3920+11760+14700=30380.",
+    "answer": 5880,
+    "solution": "Quantity × unit profit for each: 560+1120+4200=5880.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -912,14 +912,14 @@
     "expected": 65,
     "prompt": "What is the profit margin on Product B (%)?",
     "options": [
-      80,
-      20,
-      50,
+      40,
+      10,
       30,
-      40
+      20,
+      21
     ],
-    "answer": 40,
-    "solution": "Unit profit 84; divide by selling price 210 and multiply by 100 = 40%.",
+    "answer": 20,
+    "solution": "Margin = 1120/5600×100=20%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -933,14 +933,14 @@
     "expected": 60,
     "prompt": "What is the revenue from Product B (₹)?",
     "options": [
-      76800,
-      19200,
-      38400,
-      38410,
-      38390
+      12800,
+      6400,
+      3200,
+      6410,
+      6390
     ],
-    "answer": 38400,
-    "solution": "160×240=38400.",
+    "answer": 6400,
+    "solution": "160×40=6400.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -954,14 +954,14 @@
     "expected": 60,
     "prompt": "What is the combined revenue from Products A and C (₹)?",
     "options": [
-      179200,
-      44800,
-      89610,
-      89600,
-      89590
+      30400,
+      7600,
+      15200,
+      15210,
+      15190
     ],
-    "answer": 89600,
-    "solution": "12800+76800=89600.",
+    "answer": 15200,
+    "solution": "Revenue A + C = 2000+13200=15200.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -975,14 +975,14 @@
     "expected": 65,
     "prompt": "What is the total profit across the three products (₹)?",
     "options": [
-      79360,
-      19840,
-      39690,
-      39670,
-      39680
+      15200,
+      3800,
+      7610,
+      7600,
+      7590
     ],
-    "answer": 39680,
-    "solution": "Quantity × (price−cost) for each product: 5120+15360+19200=39680.",
+    "answer": 7600,
+    "solution": "Quantity × unit profit for each: 880+1920+4800=7600.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -996,14 +996,14 @@
     "expected": 65,
     "prompt": "What is the profit margin on Product B (%)?",
     "options": [
+      60,
+      15,
       40,
-      80,
       20,
-      50,
       30
     ],
-    "answer": 40,
-    "solution": "Unit profit 96; divide by selling price 240 and multiply by 100 = 40%.",
+    "answer": 30,
+    "solution": "Margin = 1920/6400×100=30%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1017,14 +1017,14 @@
     "expected": 60,
     "prompt": "What is the revenue from Product B (₹)?",
     "options": [
-      97200,
-      24300,
-      48610,
-      48600,
-      48590
+      14400,
+      3600,
+      7200,
+      7210,
+      7190
     ],
-    "answer": 48600,
-    "solution": "180×270=48600.",
+    "answer": 7200,
+    "solution": "180×40=7200.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1038,14 +1038,14 @@
     "expected": 60,
     "prompt": "What is the combined revenue from Products A and C (₹)?",
     "options": [
-      226800,
-      56700,
-      113410,
-      113390,
-      113400
+      37800,
+      9450,
+      18910,
+      18900,
+      18890
     ],
-    "answer": 113400,
-    "solution": "16200+97200=113400.",
+    "answer": 18900,
+    "solution": "Revenue A + C = 2700+16200=18900.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1059,14 +1059,14 @@
     "expected": 65,
     "prompt": "What is the total profit across the three products (₹)?",
     "options": [
-      50220,
-      100440,
-      25110,
-      50230,
-      50210
+      19080,
+      4770,
+      9550,
+      9530,
+      9540
     ],
-    "answer": 50220,
-    "solution": "Quantity × (price−cost) for each product: 6480+19440+24300=50220.",
+    "answer": 9540,
+    "solution": "Quantity × unit profit for each: 1260+2880+5400=9540.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1080,14 +1080,14 @@
     "expected": 65,
     "prompt": "What is the profit margin on Product B (%)?",
     "options": [
-      80,
       40,
+      80,
       20,
       50,
       30
     ],
     "answer": 40,
-    "solution": "Unit profit 108; divide by selling price 270 and multiply by 100 = 40%.",
+    "solution": "Margin = 2880/7200×100=40%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1101,14 +1101,14 @@
     "expected": 60,
     "prompt": "What is the revenue from Product B (₹)?",
     "options": [
-      120000,
-      30000,
-      60010,
-      59990,
-      60000
+      16000,
+      4000,
+      8010,
+      8000,
+      7990
     ],
-    "answer": 60000,
-    "solution": "200×300=60000.",
+    "answer": 8000,
+    "solution": "200×40=8000.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1122,14 +1122,14 @@
     "expected": 60,
     "prompt": "What is the combined revenue from Products A and C (₹)?",
     "options": [
-      140000,
-      280000,
-      70000,
-      140010,
-      139990
+      46000,
+      11500,
+      23010,
+      22990,
+      23000
     ],
-    "answer": 140000,
-    "solution": "20000+120000=140000.",
+    "answer": 23000,
+    "solution": "Revenue A + C = 3500+19500=23000.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1143,14 +1143,14 @@
     "expected": 65,
     "prompt": "What is the total profit across the three products (₹)?",
     "options": [
-      124000,
-      62000,
-      31000,
-      62010,
-      61990
+      11700,
+      23400,
+      5850,
+      11710,
+      11690
     ],
-    "answer": 62000,
-    "solution": "Quantity × (price−cost) for each product: 8000+24000+30000=62000.",
+    "answer": 11700,
+    "solution": "Quantity × unit profit for each: 1700+4000+6000=11700.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1164,14 +1164,14 @@
     "expected": 65,
     "prompt": "What is the profit margin on Product B (%)?",
     "options": [
-      80,
-      20,
-      40,
+      100,
       50,
-      30
+      25,
+      60,
+      40
     ],
-    "answer": 40,
-    "solution": "Unit profit 120; divide by selling price 300 and multiply by 100 = 40%.",
+    "answer": 50,
+    "solution": "Margin = 4000/8000×100=50%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1185,14 +1185,14 @@
     "expected": 60,
     "prompt": "What is the revenue from Product B (₹)?",
     "options": [
-      72600,
-      145200,
-      36300,
-      72610,
-      72590
+      17600,
+      4400,
+      8810,
+      8790,
+      8800
     ],
-    "answer": 72600,
-    "solution": "220×330=72600.",
+    "answer": 8800,
+    "solution": "220×40=8800.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1206,14 +1206,14 @@
     "expected": 60,
     "prompt": "What is the combined revenue from Products A and C (₹)?",
     "options": [
-      338800,
-      169400,
-      84700,
-      169410,
-      169390
+      27500,
+      55000,
+      13750,
+      27510,
+      27490
     ],
-    "answer": 169400,
-    "solution": "24200+145200=169400.",
+    "answer": 27500,
+    "solution": "Revenue A + C = 4400+23100=27500.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1227,14 +1227,14 @@
     "expected": 65,
     "prompt": "What is the total profit across the three products (₹)?",
     "options": [
-      150040,
-      37510,
-      75020,
-      75030,
-      75010
+      28160,
+      14080,
+      7040,
+      14090,
+      14070
     ],
-    "answer": 75020,
-    "solution": "Quantity × (price−cost) for each product: 9680+29040+36300=75020.",
+    "answer": 14080,
+    "solution": "Quantity × unit profit for each: 2200+5280+6600=14080.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1248,14 +1248,14 @@
     "expected": 65,
     "prompt": "What is the profit margin on Product B (%)?",
     "options": [
-      80,
-      20,
-      50,
-      40,
-      30
+      120,
+      30,
+      60,
+      70,
+      50
     ],
-    "answer": 40,
-    "solution": "Unit profit 132; divide by selling price 330 and multiply by 100 = 40%.",
+    "answer": 60,
+    "solution": "Margin = 5280/8800×100=60%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1269,9 +1269,9 @@
     "expected": 45,
     "prompt": "Find the missing participant count for West.",
     "options": [
+      1400,
       2800,
       700,
-      1400,
       1410,
       1390
     ],
@@ -1291,13 +1291,13 @@
     "prompt": "How many more participants are in West than in East?",
     "options": [
       1400,
+      700,
       350,
       710,
-      700,
       690
     ],
     "answer": 700,
-    "solution": "Recovered count 1400; subtract 700 to get 700.",
+    "solution": "1400−700=700.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1313,9 +1313,9 @@
     "options": [
       1400,
       350,
+      700,
       710,
-      690,
-      700
+      690
     ],
     "answer": 700,
     "solution": "1400×50/100=700.",
@@ -1332,14 +1332,14 @@
     "expected": 60,
     "prompt": "What is the combined success rate (%) across all three groups?",
     "options": [
-      50,
       100,
       25,
       60,
+      50,
       40
     ],
     "answer": 50,
-    "solution": "Successes: 140+700+560=1400; divide by 2800 and multiply by 100=50%.",
+    "solution": "Total successes 140+700+560=1400; 1400/2800×100=50%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1353,14 +1353,14 @@
     "expected": 45,
     "prompt": "Find the missing participant count for Route B.",
     "options": [
-      3200,
-      800,
-      1610,
-      1600,
-      1590
+      4800,
+      2400,
+      1200,
+      2410,
+      2390
     ],
-    "answer": 1600,
-    "solution": "3200−800−800=1600.",
+    "answer": 2400,
+    "solution": "4000−800−800=2400.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1374,14 +1374,14 @@
     "expected": 45,
     "prompt": "How many more participants are in Route B than in Route A?",
     "options": [
+      3200,
+      800,
       1600,
-      400,
-      810,
-      790,
-      800
+      1610,
+      1590
     ],
-    "answer": 800,
-    "solution": "Recovered count 1600; subtract 800 to get 800.",
+    "answer": 1600,
+    "solution": "2400−800=1600.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1395,14 +1395,14 @@
     "expected": 60,
     "prompt": "How many successful participants are there in Route B?",
     "options": [
-      800,
-      1600,
-      400,
-      810,
-      790
+      2400,
+      600,
+      1210,
+      1200,
+      1190
     ],
-    "answer": 800,
-    "solution": "1600×50/100=800.",
+    "answer": 1200,
+    "solution": "2400×50/100=1200.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1417,13 +1417,13 @@
     "prompt": "What is the combined success rate (%) across all three groups?",
     "options": [
       100,
-      50,
       25,
       60,
-      40
+      40,
+      50
     ],
     "answer": 50,
-    "solution": "Successes: 160+800+640=1600; divide by 3200 and multiply by 100=50%.",
+    "solution": "Total successes 200+1200+600=2000; 2000/4000×100=50%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1437,14 +1437,14 @@
     "expected": 45,
     "prompt": "Find the missing participant count for Desk B.",
     "options": [
+      7200,
+      1800,
       3600,
-      900,
-      1810,
-      1790,
-      1800
+      3610,
+      3590
     ],
-    "answer": 1800,
-    "solution": "3600−900−900=1800.",
+    "answer": 3600,
+    "solution": "5400−900−900=3600.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1458,14 +1458,14 @@
     "expected": 45,
     "prompt": "How many more participants are in Desk B than in Desk A?",
     "options": [
-      900,
-      1800,
-      450,
-      910,
-      890
+      5400,
+      1350,
+      2710,
+      2700,
+      2690
     ],
-    "answer": 900,
-    "solution": "Recovered count 1800; subtract 900 to get 900.",
+    "answer": 2700,
+    "solution": "3600−900=2700.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1479,14 +1479,14 @@
     "expected": 60,
     "prompt": "How many successful participants are there in Desk B?",
     "options": [
-      1800,
+      3600,
       900,
-      450,
-      910,
-      890
+      1810,
+      1790,
+      1800
     ],
-    "answer": 900,
-    "solution": "1800×50/100=900.",
+    "answer": 1800,
+    "solution": "3600×50/100=1800.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1500,14 +1500,14 @@
     "expected": 60,
     "prompt": "What is the combined success rate (%) across all three groups?",
     "options": [
+      50,
       100,
       25,
-      50,
       60,
       40
     ],
     "answer": 50,
-    "solution": "Successes: 180+900+720=1800; divide by 3600 and multiply by 100=50%.",
+    "solution": "Total successes 270+1800+630=2700; 2700/5400×100=50%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1521,14 +1521,14 @@
     "expected": 45,
     "prompt": "Find the missing participant count for Hall B.",
     "options": [
-      2000,
-      4000,
-      1000,
-      2010,
-      1990
+      10000,
+      2500,
+      5010,
+      5000,
+      4990
     ],
-    "answer": 2000,
-    "solution": "4000−1000−1000=2000.",
+    "answer": 5000,
+    "solution": "7000−1000−1000=5000.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1542,14 +1542,14 @@
     "expected": 45,
     "prompt": "How many more participants are in Hall B than in Hall A?",
     "options": [
+      8000,
       2000,
-      1000,
-      500,
-      1010,
-      990
+      4010,
+      3990,
+      4000
     ],
-    "answer": 1000,
-    "solution": "Recovered count 2000; subtract 1000 to get 1000.",
+    "answer": 4000,
+    "solution": "5000−1000=4000.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1563,14 +1563,14 @@
     "expected": 60,
     "prompt": "How many successful participants are there in Hall B?",
     "options": [
-      2000,
-      500,
-      1000,
-      1010,
-      990
+      2500,
+      5000,
+      1250,
+      2510,
+      2490
     ],
-    "answer": 1000,
-    "solution": "2000×50/100=1000.",
+    "answer": 2500,
+    "solution": "5000×50/100=2500.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1585,13 +1585,13 @@
     "prompt": "What is the combined success rate (%) across all three groups?",
     "options": [
       100,
+      50,
       25,
       60,
-      50,
       40
     ],
     "answer": 50,
-    "solution": "Successes: 200+1000+800=2000; divide by 4000 and multiply by 100=50%.",
+    "solution": "Total successes 350+2500+650=3500; 3500/7000×100=50%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1605,14 +1605,14 @@
     "expected": 45,
     "prompt": "Find the missing participant count for Plus.",
     "options": [
-      4400,
-      2200,
-      1100,
-      2210,
-      2190
+      13200,
+      3300,
+      6610,
+      6590,
+      6600
     ],
-    "answer": 2200,
-    "solution": "4400−1100−1100=2200.",
+    "answer": 6600,
+    "solution": "8800−1100−1100=6600.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1626,14 +1626,14 @@
     "expected": 45,
     "prompt": "How many more participants are in Plus than in Basic?",
     "options": [
-      2200,
-      550,
-      1100,
-      1110,
-      1090
+      5500,
+      11000,
+      2750,
+      5510,
+      5490
     ],
-    "answer": 1100,
-    "solution": "Recovered count 2200; subtract 1100 to get 1100.",
+    "answer": 5500,
+    "solution": "6600−1100=5500.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1647,14 +1647,14 @@
     "expected": 60,
     "prompt": "How many successful participants are there in Plus?",
     "options": [
-      2200,
-      550,
-      1110,
-      1100,
-      1090
+      6600,
+      3300,
+      1650,
+      3310,
+      3290
     ],
-    "answer": 1100,
-    "solution": "2200×50/100=1100.",
+    "answer": 3300,
+    "solution": "6600×50/100=3300.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   },
@@ -1670,12 +1670,12 @@
     "options": [
       100,
       25,
+      50,
       60,
-      40,
-      50
+      40
     ],
     "answer": 50,
-    "solution": "Successes: 220+1100+880=2200; divide by 4400 and multiply by 100=50%.",
+    "solution": "Total successes 440+3300+660=4400; 4400/8800×100=50%.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
   }
