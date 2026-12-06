@@ -1,4 +1,5 @@
-import type {ReactNode} from 'react';
+import {useState,type ReactNode} from 'react';
+import {ChoiceHover,useMovingChoiceHover} from './selection-motion';
 import * as Select from '@radix-ui/react-select';
 import * as AlertDialog from '@radix-ui/react-alert-dialog';
 import * as Tooltip from '@radix-ui/react-tooltip';
@@ -12,11 +13,12 @@ export function SelectField({label,value,options,onChange}:{label:string;value:s
     <Select.Trigger className="select-trigger" aria-label={label}><Select.Value/><Select.Icon asChild><ChevronDown size={15}/></Select.Icon></Select.Trigger>
     <Select.Portal><Select.Content className="select-content dropdown-surface" position="popper" sideOffset={6} collisionPadding={10}>
       <Select.ScrollUpButton className="select-scroll"><ChevronUp size={14}/></Select.ScrollUpButton>
-      <Select.Viewport>{options.map(o=><Select.Item key={o.value} value={o.value} className="select-item"><Select.ItemText>{o.label}</Select.ItemText><Select.ItemIndicator><Check size={15}/></Select.ItemIndicator></Select.Item>)}</Select.Viewport>
+      <AnimatedSelectOptions options={options}/>
       <Select.ScrollDownButton className="select-scroll"><ChevronDown size={14}/></Select.ScrollDownButton>
     </Select.Content></Select.Portal>
   </Select.Root></div>
 }
+function AnimatedSelectOptions({options}:{options:Option[]}){const [node,ref]=useState<HTMLDivElement|null>(null),hover=useMovingChoiceHover(node,'radix');return <Select.Viewport ref={ref} className="motion-radix-root"><ChoiceHover target={hover}/>{options.map(o=><Select.Item key={o.value} value={o.value} className="select-item"><Select.ItemText>{o.label}</Select.ItemText><Select.ItemIndicator><Check size={15}/></Select.ItemIndicator></Select.Item>)}</Select.Viewport>}
 export const optionsFrom=(values:string[])=>values.map(value=>({value,label:value}));
 export function ConfirmDialog({open,onOpenChange,title,description,confirmLabel,onConfirm,danger=false}:{open:boolean;onOpenChange:(open:boolean)=>void;title:string;description:string;confirmLabel:string;onConfirm:()=>void;danger?:boolean}){
   return <AlertDialog.Root open={open} onOpenChange={onOpenChange}><AlertDialog.Portal>
@@ -30,4 +32,6 @@ export function ConfirmDialog({open,onOpenChange,title,description,confirmLabel,
 }
 export function Tip({label,children}:{label:string;children:ReactNode}){return <Tooltip.Root><Tooltip.Trigger asChild>{children}</Tooltip.Trigger><Tooltip.Portal><Tooltip.Content className="tooltip-content" sideOffset={7} collisionPadding={10}>{label}<Tooltip.Arrow className="tooltip-arrow"/></Tooltip.Content></Tooltip.Portal></Tooltip.Root>}
 export function CheckField({checked,onChange,label}:{checked:boolean;onChange:(checked:boolean)=>void;label:string}){return <div className="check-field"><Checkbox.Root className="check-control" checked={checked} onCheckedChange={v=>onChange(v===true)} aria-label={label}><Checkbox.Indicator><Check size={13}/></Checkbox.Indicator></Checkbox.Root><span onClick={()=>onChange(!checked)}>{label}</span></div>}
-export function ActionMenu({items,label='More actions'}:{label?:string;items:{label:string;action:()=>void;danger?:boolean}[]}){return <DropdownMenu.Root><DropdownMenu.Trigger asChild><button className="icon-btn" aria-label={label}><MoreHorizontal size={18}/></button></DropdownMenu.Trigger><DropdownMenu.Portal><DropdownMenu.Content className="menu-content dropdown-surface" align="end" sideOffset={6}>{items.map(item=><DropdownMenu.Item key={item.label} className={'menu-item '+(item.danger?'bad':'')} onSelect={item.action}>{item.label}</DropdownMenu.Item>)}</DropdownMenu.Content></DropdownMenu.Portal></DropdownMenu.Root>}
+export function ActionMenu({items,label='More actions'}:{label?:string;items:{label:string;action:()=>void;danger?:boolean}[]}){return <DropdownMenu.Root><DropdownMenu.Trigger asChild><button className="icon-btn" aria-label={label}><MoreHorizontal size={18}/></button></DropdownMenu.Trigger><DropdownMenu.Portal><AnimatedActionItems items={items}/></DropdownMenu.Portal></DropdownMenu.Root>}
+
+function AnimatedActionItems({items}:{items:{label:string;action:()=>void;danger?:boolean}[]}){const [node,ref]=useState<HTMLDivElement|null>(null),hover=useMovingChoiceHover(node,'radix');return <DropdownMenu.Content ref={ref} className="menu-content dropdown-surface motion-radix-root" align="end" sideOffset={6}><ChoiceHover target={hover}/>{items.map(item=><DropdownMenu.Item key={item.label} className={'menu-item '+(item.danger?'bad':'')} onSelect={item.action}>{item.label}</DropdownMenu.Item>)}</DropdownMenu.Content>}

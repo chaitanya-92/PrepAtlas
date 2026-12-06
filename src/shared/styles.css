@@ -141,11 +141,11 @@ label{font-size:12px;margin-bottom:10px;gap:5px}
 .recall-options{display:grid;gap:5px;flex:1;min-width:0}.lesson-course .recall-options .radio-option{min-height:29px;justify-content:flex-start;text-align:left}.check-form:has(.recall-options){align-items:flex-start}.book-fields{padding:8px 10px}.book-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.book-fields label{font-size:11px}.book-fields input,.book-fields textarea{font-size:11.5px}.lesson-main .book-fields .check-field{font-size:11.5px}.lesson-main .concept-number{font-size:10px}
 
 /* Shared dropdown motion and desktop lesson navigation. */
-:root{--dropdown-enter:180ms;--dropdown-exit:140ms}
+:root{--dropdown-enter:220ms;--dropdown-exit:220ms}
 .dropdown-surface{animation:none;--dropdown-origin:var(--radix-select-content-transform-origin,top center);transform-origin:var(--dropdown-origin);will-change:opacity,transform}
 .menu-content.dropdown-surface{--dropdown-origin:var(--radix-dropdown-menu-content-transform-origin,top right)}
 .dropdown-surface[data-state=open]{animation:dropdown-enter var(--dropdown-enter) var(--ease) both}
-.dropdown-surface[data-state=closed]{animation:dropdown-exit var(--dropdown-exit) ease-in both;pointer-events:none}
+.dropdown-surface[data-state=closed]{animation:dropdown-exit var(--dropdown-exit) var(--ease) both;pointer-events:none}
 @keyframes dropdown-enter{from{opacity:0;transform:translateY(-3px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes dropdown-exit{from{opacity:1;transform:translateY(0) scale(1)}to{opacity:0;transform:translateY(-3px) scale(.985)}}
 .select-item,.menu-item{transition:background-color 120ms ease,color 120ms ease}

@@ -1,0 +1,28 @@
+/* Reusable motion surfaces, independent of app theme and route. */
+.motion-choice-group,.motion-radix-root{position:relative;isolation:isolate}
+.choice-moving-hover{position:absolute;top:0;left:0;z-index:0;pointer-events:none;border-radius:7px;background:var(--hover,var(--bg));will-change:transform,opacity}
+.motion-choice-group .motion-choice{position:relative;isolation:isolate;z-index:1;background:transparent!important;box-shadow:none;transition:color .16s ease,border-color .16s ease}
+.motion-choice-group .motion-choice[data-motion-active=true]{color:var(--primary)!important;border-color:transparent!important}
+.motion-choice-group .motion-choice:hover:not(:disabled){color:var(--primary)}
+.choice-moving-selection{position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--selected);border:1px solid var(--primary);pointer-events:none}
+.motion-choice-group .concept-link .choice-moving-selection{border-radius:6px}
+.motion-choice-group .motion-choice:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.motion-radix-root .select-item,.motion-radix-root .menu-item{position:relative;z-index:1;background:transparent;transition:color .16s ease}
+.motion-radix-root .select-item[data-highlighted],.motion-radix-root .menu-item[data-highlighted]{background:transparent}
+.motion-radix-root .select-item[data-state=checked]{background:var(--selected);color:var(--primary)}
+.motion-radix-root .select-item[data-highlighted]:not([data-state=checked]),.motion-radix-root .menu-item[data-highlighted]:not(.bad){color:var(--primary)}
+.motion-radix-root .menu-item.bad[data-highlighted]{color:var(--bad)}
+.motion-radix-root .select-item[data-disabled],.motion-radix-root .menu-item[data-disabled]{opacity:.45}
+.motion-radix-root .select-item[data-highlighted]:focus-visible,.motion-radix-root .menu-item[data-highlighted]:focus-visible{outline:1px solid var(--primary);outline-offset:-1px}
+/* Select viewport is scrollable; the overlay follows content coordinates. */
+.select-content .motion-radix-root{overflow-anchor:none}
+:root{--control-motion-duration:220ms;--control-motion-ease:cubic-bezier(.2,.75,.25,1);--dropdown-enter:var(--control-motion-duration);--dropdown-exit:var(--control-motion-duration)}
+.select-trigger svg{transition:transform var(--control-motion-duration) var(--control-motion-ease)}
+.select-trigger[data-state=open] svg{transform:rotate(180deg)}
+.accordion-chevron{transition:transform var(--control-motion-duration) var(--control-motion-ease)}
+.accordion-content[data-state=open]{animation:accordion-open var(--control-motion-duration) var(--control-motion-ease)}
+.accordion-content[data-state=closed]{animation:accordion-close var(--control-motion-duration) var(--control-motion-ease)}
+.sidebar-group-content[data-state=open]{animation-duration:var(--control-motion-duration);animation-timing-function:var(--control-motion-ease)}
+.sidebar-group-content[data-state=closed]{animation-duration:var(--control-motion-duration);animation-timing-function:var(--control-motion-ease)}
+@media(prefers-reduced-motion:reduce){.motion-choice-group .motion-choice,.motion-radix-root .select-item,.motion-radix-root .menu-item,.select-trigger svg,.accordion-chevron{transition:none!important}.accordion-content[data-state],.sidebar-group-content[data-state]{animation:none!important}}
+@media print{.choice-moving-hover,.choice-moving-selection{display:none!important}}
