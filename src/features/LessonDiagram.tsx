@@ -1,3 +1,4 @@
+import {ModernPermutationDiagram} from './ModernPermutationDiagram';
 import {ModernCountingDiagram} from './ModernCountingDiagram';
 import {MensurationAdvancedDiagram} from './MensurationAdvancedDiagram';
 import {MensurationCompositeDiagram} from './MensurationCompositeDiagram';
@@ -25,6 +26,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='modern-permutations')return <ModernPermutationDiagram cells={d.cells}/>;
  if(d.layout==='modern-counting')return <ModernCountingDiagram cells={d.cells}/>;
  if(d.layout==='mensuration-advanced')return <MensurationAdvancedDiagram cells={d.cells}/>;
  if(d.layout==='mensuration-composite')return <MensurationCompositeDiagram cells={d.cells}/>;
