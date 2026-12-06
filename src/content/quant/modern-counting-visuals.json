@@ -1,0 +1,170 @@
+{
+  "QA06-01-1": {
+    "steps": [
+      "Identify alternatives",
+      "Check disjointness",
+      "Add counts"
+    ],
+    "prevention": "Do not add counts for stages that must both be completed.",
+    "trace": [
+      "Exactly one category: 5+7+7=19."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Addition principle: mutually exclusive cases",
+        "19"
+      ]
+    ]
+  },
+  "QA06-01-2": {
+    "steps": [
+      "Identify stages",
+      "Count valid choices at each stage",
+      "Multiply"
+    ],
+    "prevention": "Do not multiply a fixed count if earlier choices change the available count.",
+    "trace": [
+      "3×3×2=18."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Multiplication principle: successive choices",
+        "18"
+      ]
+    ]
+  },
+  "QA06-02-1": {
+    "steps": [
+      "Split by first choice",
+      "Multiply within branch",
+      "Add branch totals"
+    ],
+    "prevention": "Do not multiply all branch counts together.",
+    "trace": [
+      "Via X=6; via Y=12; total=18."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Decision trees and conditional routes",
+        "18"
+      ]
+    ]
+  },
+  "QA06-02-2": {
+    "steps": [
+      "Identify number versus code",
+      "Handle first digit",
+      "Count remaining positions"
+    ],
+    "prevention": "Do not apply the leading-zero restriction to codes when zero is permitted.",
+    "trace": [
+      "First position has 4 nonzero choices; each remaining position has 5. Count=4×5^1=20."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Digit formation with repetition and leading zero",
+        "20"
+      ]
+    ]
+  },
+  "QA06-03-1": {
+    "steps": [
+      "Handle first digit",
+      "Reduce available choices after each use",
+      "Multiply"
+    ],
+    "prevention": "Do not reuse a digit or remove zero from every position.",
+    "trace": [
+      "First digit has 4 choices, then 4 for the remaining positions. Total=16."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Digit formation without repetition",
+        "16"
+      ]
+    ]
+  },
+  "QA06-03-2": {
+    "steps": [
+      "Fix valid units digits",
+      "Separate zero case",
+      "Count remaining positions"
+    ],
+    "prevention": "A final zero leaves all nonzero digits available for the first position; a nonzero final digit does not.",
+    "trace": [
+      "Allowed last digits: 0, 2, 4. Ending in 0 contributes 4; nonzero endings contribute 2×3×1=6. Total=10."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Parity and divisibility constraints",
+        "10"
+      ]
+    ]
+  },
+  "QA06-04-1": {
+    "steps": [
+      "Count all outcomes",
+      "Count the forbidden outcomes",
+      "Subtract"
+    ],
+    "prevention": "Complement must be taken relative to the same outcome space.",
+    "trace": [
+      "Total=9, no X=4. Subtract: 5."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Complementary counting",
+        "5"
+      ]
+    ]
+  },
+  "QA06-04-2": {
+    "steps": [
+      "Count each condition",
+      "Count intersection",
+      "Add and subtract"
+    ],
+    "prevention": "Do not subtract the intersection when categories are already disjoint.",
+    "trace": [
+      "Multiples: 15 and 7. Common multiples of 4: 7. Union=15+7−7=15."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Overlapping cases and inclusion-exclusion",
+        "15"
+      ]
+    ]
+  }
+}
