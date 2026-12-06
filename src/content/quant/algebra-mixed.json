@@ -66,25 +66,25 @@
         "explanation": "√(x+A)=x−B requires x≥B and x+A≥0. Squaring introduces possible extraneous roots.",
         "method": "Set t=x−B, impose t≥0, solve the quadratic in t and substitute back.",
         "shortcut": "Factor in t rather than expanding x.",
-        "trap": "Never accept a negative right-hand side after squaring.",
+        "trap": "Require x≥B and x+A≥0 before squaring; verify every candidate by substitution into the original radical equation.",
         "seconds": 60,
         "example": "Solve √(x+10)=x−2 over the reals. Find x.",
         "answer": "6",
-        "solution": "Put u=x−2≥0. Then u²−u−12=0, so u=4 or -3. Reject -3; x=6. Requested value 6.",
+        "solution": "Domain: x≥2. Squaring gives x+10=(x+(-2))², or x²+(-5)x+(-6)=0. Candidates -1, 6. Check original: √(6+10)=4=6+(-2); reject other candidate. Answer=6.",
         "variant": {
           "question": "Solve √(x+17)=x−3 over the reals. What is x−3?",
           "answer": "5",
-          "solution": "Put u=x−3≥0. Then u²−u−20=0, so u=5 or -4. Reject -4; x=8. Requested value 5."
+          "solution": "Domain: x≥3. Squaring gives x+17=(x+(-3))², or x²+(-7)x+(-8)=0. Candidates -1, 8. Check original: √(8+17)=5=8+(-3); reject other candidate. Requested difference=8+(-3)=5."
         },
         "advanced": {
           "question": "Solve √(x+26)=x−4 over the reals. Find x.",
           "answer": "10",
-          "solution": "Put u=x−4≥0. Then u²−u−30=0, so u=6 or -5. Reject -5; x=10. Requested value 10."
+          "solution": "Domain: x≥4. Squaring gives x+26=(x+(-4))², or x²+(-9)x+(-10)=0. Candidates -1, 10. Check original: √(10+26)=6=10+(-4); reject other candidate. Answer=10."
         },
         "check": {
           "question": "Solve √(x+37)=x−5 over the reals. What is x−5?",
           "answer": "7",
-          "feedback": "Put u=x−5≥0. Then u²−u−42=0, so u=7 or -6. Reject -6; x=12. Requested value 7."
+          "feedback": "Domain: x≥5. Squaring gives x+37=(x+(-5))², or x²+(-11)x+(-12)=0. Candidates -1, 12. Check original: √(12+37)=7=12+(-5); reject other candidate. Requested difference=12+(-5)=7."
         }
       },
       {
@@ -156,7 +156,7 @@
         "explanation": "For x²−2hx+c=0, the roots differ by 2√(h²−c).",
         "method": "Use the discriminant or symmetric roots h±d.",
         "shortcut": "Root separation squared equals the discriminant for a monic quadratic.",
-        "trap": "Do not confuse half the separation with the whole separation.",
+        "trap": "A real root separation is nonnegative and requires h²−c≥0. A zero separation is a repeated root.",
         "seconds": 55,
         "example": "The roots of x²−10x+c=0 differ by 4. Find c.",
         "answer": "21",
@@ -274,7 +274,7 @@
         "explanation": "Set u=|x−h|≥0, so (x−h)²=u². Solve for u, then recover both x branches.",
         "method": "Solve the lower-degree equation in u; use symmetry for the requested root quantity.",
         "shortcut": "If u=t, the roots are h±t and their product is h²−t².",
-        "trap": "Reject negative u; u=0 yields only one root.",
+        "trap": "Reject negative u. When u=0 there is one distinct root, so the two-root sum/product shortcut must not be applied unchanged.",
         "seconds": 65,
         "example": "Find the product of all real solutions of |x−5|+(x−5)²=6.",
         "answer": "21",
@@ -336,7 +336,7 @@
         "explanation": "If 2x+y=4h, then xy=2h²−2(x−h)². A lower bound x≥h+d shifts the optimum to the boundary.",
         "method": "Eliminate y and check the unconstrained vertex against the feasible interval.",
         "shortcut": "When the vertex is infeasible, compare the nearest feasible boundary for this concave quadratic.",
-        "trap": "Balancing x=y is not the right condition for a weighted budget.",
+        "trap": "With 2x+y=4h and nonnegative x,y, require h≥0 and 0≤x≤2h. If h+d>2h, the additional lower bound is infeasible.",
         "seconds": 75,
         "example": "Nonnegative reals x,y satisfy 2x+y=20 and x≥7. Find the maximum possible xy.",
         "answer": "42",
@@ -391,7 +391,7 @@
         "clue": "A quadratic in 2ˣ disguises an exponential equation.",
         "explanation": "Set t=2ˣ>0, factor the resulting quadratic, then take base-2 logarithms.",
         "method": "Recover each positive t root as a valid exponent.",
-        "shortcut": "Recognise 2²ˣ=(2ˣ)²; exponent sum is log₂ of the positive root product.",
+        "shortcut": "For two distinct positive substituted roots, the sum of their logarithms is the logarithm of their product. For a repeated root, count the recovered x only once.",
         "trap": "A nonpositive substituted root has no real logarithm.",
         "seconds": 70,
         "example": "Find the sum of all real solutions of 2²ˣ−6·2ˣ+8=0.",
