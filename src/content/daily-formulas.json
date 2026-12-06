@@ -24,7 +24,7 @@
     "id": "f4",
     "topic": "percent",
     "title": "Percentage points",
-    "formula": "Difference in rates = final % − initial %; relative change divides by initial rate.",
+    "formula": "Difference in rates = final % − initial % (percentage points); relative change divides by the nonzero initial rate.",
     "example": "20% to 25% = +5 points, +25% relative."
   },
   {
@@ -52,7 +52,7 @@
     "id": "f8",
     "topic": "average",
     "title": "Mean",
-    "formula": "Mean = Σx/n; n is number of observations.",
+    "formula": "Mean = Σx/n; n is the positive number of observations.",
     "example": "12,18,30 → 20."
   },
   {
@@ -60,7 +60,7 @@
     "topic": "average",
     "title": "Weighted mean",
     "formula": "Σ(wx)/Σw; w are nonnegative weights, total weight positive.",
-    "example": "20 at 30, 30 at 40 → 36."
+    "example": "20 observations at 30, 30 observations at 40 → (600+1200)/50 = 36."
   },
   {
     "id": "f10",
@@ -108,7 +108,7 @@
     "id": "f16",
     "topic": "interest",
     "title": "Compounding frequency",
-    "formula": "A=P(1+r/(100m))^(mt); m compounds per year.",
+    "formula": "A=P(1+r/(100m))^(mt); m is a positive integer compounding periods per year, r nominal annual %, t years, mt complete periods.",
     "example": "1000 at 10% for 1 year, half-yearly → 1102.50."
   },
   {
@@ -122,7 +122,7 @@
     "id": "f18",
     "topic": "work",
     "title": "Combined time",
-    "formula": "T=ab/(a+b), a,b individual completion times at constant rates.",
+    "formula": "T=ab/(a+b), for two workers with positive individual completion times and independent constant rates.",
     "example": "12 and 18 days → 7.2 days."
   },
   {
@@ -150,14 +150,14 @@
     "id": "f22",
     "topic": "speed",
     "title": "Relative speed",
-    "formula": "Opposite directions: u+v; same direction: absolute difference.",
+    "formula": "For collinear motion with nonnegative speeds u,v: opposite directions u+v; same direction absolute difference.",
     "example": "Trains 50,70 km/h opposite → 120 km/h."
   },
   {
     "id": "f23",
     "topic": "speed",
     "title": "Train crossing",
-    "formula": "Time=(train length + object length)/relative speed; use metres and seconds.",
+    "formula": "Time=(train length + object length)/relative speed, for complete crossing of collinear objects with positive closing/passing speed; use consistent units.",
     "example": "150m train at 15m/s passes a pole in 10s."
   },
   {
@@ -171,14 +171,14 @@
     "id": "f25",
     "topic": "mixture",
     "title": "Alligation",
-    "formula": "Low:high quantity = (high−mean):(mean−low), mean between concentrations.",
+    "formula": "Low:high quantity = (high−mean):(mean−low), for two additive mixtures, same concentration units, low < mean < high.",
     "example": "20%,50% to make 30% → 2:1."
   },
   {
     "id": "f26",
     "topic": "mixture",
     "title": "Repeated replacement",
-    "formula": "Remaining original=V(1−x/V)^n; fully mixed, V constant, x removed each round.",
+    "formula": "Remaining original=V(1−x/V)^n; fully mixed, V>0 constant, 0≤x≤V removed each round, n nonnegative integer.",
     "example": "20L, replace 5L twice → 11.25L original."
   },
   {
@@ -220,7 +220,7 @@
     "id": "f32",
     "topic": "algebra",
     "title": "Quadratic roots",
-    "formula": "ax²+bx+c=0, a≠0: x=(−b±√(b²−4ac))/(2a).",
+    "formula": "ax²+bx+c=0, a≠0: x=(−b±√(b²−4ac))/(2a); real roots require b²−4ac≥0.",
     "example": "x²−5x+6=0 → 2,3."
   },
   {
@@ -241,14 +241,14 @@
     "id": "f35",
     "topic": "algebra",
     "title": "Arithmetic progression",
-    "formula": "aₙ=a+(n−1)d; Sₙ=n[2a+(n−1)d]/2.",
+    "formula": "aₙ=a+(n−1)d; Sₙ=n[2a+(n−1)d]/2; n positive integer.",
     "example": "a=3,d=4,n=5 → a₅=19,S₅=55."
   },
   {
     "id": "f36",
     "topic": "algebra",
     "title": "Geometric progression",
-    "formula": "aₙ=ar^(n−1); Sₙ=a(1−rⁿ)/(1−r), r≠1; r=1 gives na.",
+    "formula": "aₙ=ar^(n−1); Sₙ=a(1−rⁿ)/(1−r), r≠1; r=1 gives na; n positive integer.",
     "example": "2,6,18,54 → S₄=80."
   },
   {
@@ -283,49 +283,49 @@
     "id": "f41",
     "topic": "geometry",
     "title": "Polygon interior angles",
-    "formula": "Sum=(n−2)×180°; n≥3.",
+    "formula": "Sum=(n−2)×180° for a simple polygon with n≥3 sides.",
     "example": "Hexagon → 720°."
   },
   {
     "id": "f42",
     "topic": "mensuration",
     "title": "Rectangle and cuboid",
-    "formula": "Area=lw; cuboid volume=lwh; surface area=2(lw+lh+wh).",
+    "formula": "Rectangle area=lw; cuboid volume=lwh; cuboid total surface area=2(lw+lh+wh).",
     "example": "2×3×4 cuboid → volume 24, SA 52."
   },
   {
     "id": "f43",
     "topic": "mensuration",
     "title": "Cylinder",
-    "formula": "Volume=πr²h; curved area=2πrh; total=2πr(h+r).",
+    "formula": "Right circular cylinder: volume=πr²h; curved area=2πrh; closed total area=2πr(h+r).",
     "example": "r=3,h=5 → volume 45π."
   },
   {
     "id": "f44",
     "topic": "mensuration",
     "title": "Cone and sphere",
-    "formula": "Cone V=πr²h/3; sphere V=4πr³/3, surface=4πr².",
+    "formula": "Right circular cone V=πr²h/3; sphere V=4πr³/3, surface=4πr².",
     "example": "Cone r=3,h=6 → 18π."
   },
   {
     "id": "f45",
     "topic": "counting",
     "title": "Permutations",
-    "formula": "nPr=n!/(n−r)!; ordered choice of r distinct from n.",
+    "formula": "nPr=n!/(n−r)!; ordered choice of r distinct from n without replacement, integers 0≤r≤n.",
     "example": "5P2=20."
   },
   {
     "id": "f46",
     "topic": "counting",
     "title": "Combinations",
-    "formula": "nCr=n!/[r!(n−r)!]; unordered distinct choice.",
+    "formula": "nCr=n!/[r!(n−r)!]; unordered choice without replacement, integers 0≤r≤n.",
     "example": "5C2=10."
   },
   {
     "id": "f47",
     "topic": "counting",
     "title": "Probability",
-    "formula": "P(E)=favourable/equally likely outcomes; P(not E)=1−P(E).",
+    "formula": "P(E)=number of favourable outcomes / total number of equally likely outcomes, for a finite nonempty sample space; P(not E)=1−P(E).",
     "example": "Fair die, even → 1/2."
   },
   {
@@ -339,7 +339,7 @@
     "id": "f49",
     "topic": "di",
     "title": "Growth and comparison",
-    "formula": "Growth %=(current−previous)/previous×100; share %=part/total×100.",
+    "formula": "Growth %=(current−previous)/previous×100, previous nonzero; share %=part/total×100, total nonzero.",
     "example": "60→75: 25% growth."
   },
   {
@@ -353,7 +353,7 @@
     "id": "f51",
     "topic": "di",
     "title": "Weighted rate",
-    "formula": "Combined rate=Σnumerators/Σdenominators, not average of unequal-size rates.",
+    "formula": "Combined rate=Σnumerators/Σdenominators, for additive compatible totals with positive denominators; not the simple average of unequal-size rates.",
     "example": "20/50 and 30/100 → 50/150=33⅓%."
   }
 ]
