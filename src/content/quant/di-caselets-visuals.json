@@ -259,24 +259,32 @@
       [
         "Product",
         "Quantity",
-        "Cost/unit or total ₹",
-        "Price/unit or revenue ₹"
+        "Cost/unit ₹",
+        "Price/unit ₹",
+        "Total cost ₹",
+        "Revenue ₹"
       ],
       [
         "A",
         "60",
         "20",
-        "30"
+        "30",
+        "1200",
+        "1800"
       ],
       [
         "B",
         "20",
         "30",
-        "45"
+        "45",
+        "600",
+        "900"
       ],
       [
         "Total",
         "80",
+        "—",
+        "—",
         "1800",
         "2700"
       ]
@@ -290,30 +298,38 @@
     ],
     "prevention": "Do not assume quantity changes when the caselet explicitly fixes it.",
     "trace": [
-      "Revenue=60×30+20×45=2700; profit=2700−1800=900."
+      "Original revenue = ₹2700; original profit = ₹900. Margin = 900/2700 × 100 ≈ 33.33%."
     ],
     "table": [
       [
         "Product",
         "Quantity",
-        "Cost/unit or total ₹",
-        "Price/unit or revenue ₹"
+        "Cost/unit ₹",
+        "Price/unit ₹",
+        "Total cost ₹",
+        "Revenue ₹"
       ],
       [
         "A",
         "60",
         "20",
-        "30"
+        "30",
+        "1200",
+        "1800"
       ],
       [
         "B",
         "20",
         "30",
-        "45"
+        "45",
+        "600",
+        "900"
       ],
       [
         "Total",
         "80",
+        "—",
+        "—",
         "1800",
         "2700"
       ]
