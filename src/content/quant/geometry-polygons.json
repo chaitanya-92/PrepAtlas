@@ -446,23 +446,23 @@
         "shortcut": "For fixed apothem, area scales with perimeter.",
         "trap": "Apothem is not the circumradius; dimensions must belong to the same polygon.",
         "seconds": 45,
-        "example": "A regular 5-gon has side 6. Its apothem is 6/(2 tan(180°/5)). Find its area to two decimals.",
-        "answer": "61.94",
-        "solution": "Perimeter=30. Area=(30/2)×[6/(2 tan(180°/5))]≈61.94.",
+        "example": "A regular 4-gon has side 6 and apothem 3. Find its area in square units to two decimals. Use √3≈1.73205 if needed.",
+        "answer": "36",
+        "solution": "Perimeter=24. Area=perimeter×apothem/2=24×(3)/2≈36.",
         "variant": {
           "question": "A regular 6-gon has side 8. Find its perimeter.",
           "answer": "48",
           "solution": "6×8=48."
         },
         "advanced": {
-          "question": "A regular 8-gon has side 10. Find the apothem to two decimals, using apothem=side/[2 tan(180°/n)].",
-          "answer": "12.07",
-          "solution": "10/[2 tan(180°/8)]≈12.07."
+          "question": "A regular 4-gon has side 10. Find its apothem to two decimals. Use √3≈1.73205 if needed.",
+          "answer": "5",
+          "solution": "Square apothem=side/2=5."
         },
         "check": {
-          "question": "A regular 10-gon has side 12. Its apothem is 12/(2 tan(180°/10)). Find its area to two decimals.",
-          "answer": "1107.97",
-          "feedback": "Perimeter=120. Area=(120/2)×[12/(2 tan(180°/10))]≈1107.97."
+          "question": "A regular 6-gon has side 12 and apothem 6√3. Find its area in square units to two decimals. Use √3≈1.73205 if needed.",
+          "answer": "374.12",
+          "feedback": "Perimeter=72. Area=perimeter×apothem/2=72×(6√3)/2≈374.12."
         },
         "diagrams": {
           "example": {
@@ -473,7 +473,7 @@
               ],
               [
                 "n",
-                "5"
+                "4"
               ],
               [
                 "side",
@@ -481,7 +481,7 @@
               ],
               [
                 "Apothem",
-                "given by formula"
+                "3"
               ]
             ]
           },
@@ -513,7 +513,7 @@
               ],
               [
                 "n",
-                "8"
+                "4"
               ],
               [
                 "side",
@@ -533,7 +533,7 @@
               ],
               [
                 "n",
-                "10"
+                "6"
               ],
               [
                 "side",
@@ -541,7 +541,7 @@
               ],
               [
                 "Apothem",
-                "given by formula"
+                "6√3"
               ]
             ]
           }
@@ -742,21 +742,21 @@
         "seconds": 50,
         "example": "Two vertices of a regular 6-gon are 1 edge steps apart along one arc. Find the smaller central angle in degrees to two decimals.",
         "answer": "60",
-        "solution": "Shorter arc has 1 steps. Angle=1×360/6≈60°.",
+        "solution": "Shorter arc has 1 steps. Angle=60°.",
         "variant": {
-          "question": "A regular 8-gon has circumradius 8. Two vertices are 2 edge steps apart along one arc. Find their chord length to two decimals using 2R sin(θ/2), where θ is the smaller central angle.",
+          "question": "A regular 8-gon has circumradius 8. Two vertices are 2 edge steps apart along one arc. Find their chord length to two decimals. Use √2≈1.41421.",
           "answer": "11.31",
-          "solution": "θ=90°. Chord=2×8×sin(45°)≈11.31."
+          "solution": "Central angle=90°. The two radii form perpendicular equal legs, so chord=R√2=8√2≈11.31."
         },
         "advanced": {
-          "question": "In a regular 10-gon, a chord joins vertices with 2 intervening vertices on one arc. Find the smaller angle at the centre in degrees to two decimals.",
-          "answer": "108",
-          "solution": "There are 3 steps on that arc and 7 on the other. Use the shorter arc: 108°."
+          "question": "In a regular 12-gon, a chord joins vertices with 2 intervening vertices along one arc. Find the smaller central angle in degrees to two decimals.",
+          "answer": "90",
+          "solution": "Use min(3,9)×360/12=90°."
         },
         "check": {
-          "question": "Two vertices of a regular 12-gon are 4 edge steps apart along one arc. Find the smaller central angle in degrees to two decimals.",
-          "answer": "120",
-          "feedback": "Shorter arc has 4 steps. Angle=4×360/12≈120°."
+          "question": "Two vertices of a regular 16-gon are 4 edge steps apart along one arc. Find the smaller central angle in degrees to two decimals.",
+          "answer": "90",
+          "feedback": "Shorter arc has 4 steps. Angle=90°."
         },
         "diagrams": {
           "example": {
@@ -803,7 +803,7 @@
               ],
               [
                 "n",
-                "10"
+                "12"
               ],
               [
                 "steps",
@@ -819,7 +819,7 @@
               ],
               [
                 "n",
-                "12"
+                "16"
               ],
               [
                 "steps",
