@@ -1,0 +1,912 @@
+[
+  {
+    "id": "QA04-20",
+    "title": "Polygon fundamentals and triangulation",
+    "concepts": [
+      {
+        "id": "QA04-20-1",
+        "title": "Polygon classification and triangulation",
+        "clue": "A simple polygon has n straight sides; convex means every interior angle is less than 180°.",
+        "explanation": "A simple n-gon can be triangulated into n−2 triangles. From a vertex of a convex n-gon, n−3 diagonals make that fan.",
+        "method": "Count vertices, then subtract two for the triangles or three for the fan diagonals.",
+        "shortcut": "Triangles = sides minus 2.",
+        "trap": "A regular polygon has equal sides and equal angles; an equilateral polygon alone need not be regular.",
+        "seconds": 30,
+        "example": "A convex polygon has 5 sides. How many triangles are formed by drawing all possible diagonals from one vertex?",
+        "answer": "3",
+        "solution": "n−2=5−2=3.",
+        "variant": {
+          "question": "A convex polygon has 6 sides. How many diagonals originate at one vertex?",
+          "answer": "3",
+          "solution": "Exclude the vertex itself and its two neighbours: 6−3=3."
+        },
+        "advanced": {
+          "question": "Triangulating a simple convex polygon from one vertex gives 5 triangles. How many sides does it have?",
+          "answer": "7",
+          "solution": "n−2=5, so n=7."
+        },
+        "check": {
+          "question": "A convex polygon has 8 sides. How many triangles are formed by drawing all possible diagonals from one vertex?",
+          "answer": "6",
+          "feedback": "n−2=8−2=6."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "fan"
+              ],
+              [
+                "n",
+                "5"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "outline"
+              ],
+              [
+                "n",
+                "6"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "generic"
+              ],
+              [
+                "n",
+                "?"
+              ],
+              [
+                "triangles",
+                "5"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "fan"
+              ],
+              [
+                "n",
+                "8"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-20-2",
+        "title": "Interior angle sum and inverse side count",
+        "clue": "The interior angles of a simple non-self-intersecting polygon are considered.",
+        "explanation": "Sum=(n−2)×180°. Conversely, n=S/180+2.",
+        "method": "Use the sum formula or invert it.",
+        "shortcut": "Each extra side adds 180° to the total.",
+        "trap": "The formula applies to concave simple polygons too, including reflex interior angles.",
+        "seconds": 35,
+        "example": "Find the interior angle sum, in degrees, of a simple 6-sided polygon.",
+        "answer": "720",
+        "solution": "(6−2)×180=720°.",
+        "variant": {
+          "question": "The interior angle sum of a simple polygon is 900°. Find its number of sides.",
+          "answer": "7",
+          "solution": "n=900/180+2=7."
+        },
+        "advanced": {
+          "question": "A simple polygon has 8 sides. Another simple polygon has one more side. Find the interior angle sum of the second polygon in degrees.",
+          "answer": "1260",
+          "solution": "Second polygon has 9 sides; (9−2)×180=1260°."
+        },
+        "check": {
+          "question": "Find the interior angle sum, in degrees, of a simple 9-sided polygon.",
+          "answer": "1260",
+          "feedback": "(9−2)×180=1260°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "outline"
+              ],
+              [
+                "n",
+                "6"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "generic"
+              ],
+              [
+                "Interior sum",
+                "900°"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "outline"
+              ],
+              [
+                "n",
+                "9"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "outline"
+              ],
+              [
+                "n",
+                "9"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-21",
+    "title": "Interior and exterior angle relationships",
+    "concepts": [
+      {
+        "id": "QA04-21-1",
+        "title": "Regular polygon interior and exterior angles",
+        "clue": "A convex regular polygon has equal interior angles.",
+        "explanation": "Each exterior turning angle=360°/n; each interior angle=180°−360°/n.",
+        "method": "Use the exterior angle first, then subtract from 180° if needed.",
+        "shortcut": "Exterior angle divides 360° for a regular polygon.",
+        "trap": "Do not divide 360° by n to obtain an interior angle.",
+        "seconds": 35,
+        "example": "Find each interior angle of a regular 5-gon in degrees.",
+        "answer": "108",
+        "solution": "Exterior=360/5=72°. Interior=180−72=108°.",
+        "variant": {
+          "question": "Find each exterior turning angle of a regular 6-gon in degrees.",
+          "answer": "60",
+          "solution": "360/6=60°."
+        },
+        "advanced": {
+          "question": "Each interior angle of a regular polygon is 135°. Find its number of sides.",
+          "answer": "8",
+          "solution": "Exterior=180−135=45°. n=360/45=8."
+        },
+        "check": {
+          "question": "Find each interior angle of a regular 9-gon in degrees.",
+          "answer": "140",
+          "feedback": "Exterior=360/9=40°. Interior=180−40=140°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "angles"
+              ],
+              [
+                "n",
+                "5"
+              ],
+              [
+                "Interior",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "angles"
+              ],
+              [
+                "n",
+                "6"
+              ],
+              [
+                "Exterior",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "generic"
+              ],
+              [
+                "Interior",
+                "135°"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "angles"
+              ],
+              [
+                "n",
+                "9"
+              ],
+              [
+                "Interior",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-21-2",
+        "title": "Exterior angle sum and missing angles",
+        "clue": "A convex polygon is traversed once in a consistent direction.",
+        "explanation": "One exterior turning angle at every vertex sums to 360°, even when the convex polygon is irregular.",
+        "method": "Subtract the sum of known turns from 360°.",
+        "shortcut": "Convert between interior and exterior angle with 180°−θ.",
+        "trap": "For a concave polygon, signed turns are required; these questions specify convex polygons.",
+        "seconds": 40,
+        "example": "A convex pentagon has four exterior turning angles 40°, 55°, 65°, 70°. Find the fifth exterior angle in degrees.",
+        "answer": "130",
+        "solution": "360−(40+55+65+70)=130°.",
+        "variant": {
+          "question": "Four exterior turning angles of a convex pentagon are 41°, 57°, 64°, 71°. Find the interior angle at the remaining vertex in degrees.",
+          "answer": "53",
+          "solution": "Fifth exterior=127°. Interior=180−127=53°."
+        },
+        "advanced": {
+          "question": "A convex pentagon has three exterior turning angles 63°, 72°, 124°. Find the sum of the two remaining exterior angles in degrees.",
+          "answer": "101",
+          "solution": "360−(63+72+124)=101°."
+        },
+        "check": {
+          "question": "A convex pentagon has four exterior turning angles 43°, 61°, 62°, 73°. Find the fifth exterior angle in degrees.",
+          "answer": "121",
+          "feedback": "360−(43+61+62+73)=121°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "outline"
+              ],
+              [
+                "n",
+                "5"
+              ],
+              [
+                "Given exterior turns",
+                "40°, 55°, 65°, 70°"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "outline"
+              ],
+              [
+                "n",
+                "5"
+              ],
+              [
+                "Given exterior turns",
+                "41°, 57°, 64°, 71°"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "outline"
+              ],
+              [
+                "n",
+                "5"
+              ],
+              [
+                "Given exterior turns",
+                "63°, 72°, 124°"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "outline"
+              ],
+              [
+                "n",
+                "5"
+              ],
+              [
+                "Given exterior turns",
+                "43°, 61°, 62°, 73°"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-22",
+    "title": "Diagonals and regular polygon areas",
+    "concepts": [
+      {
+        "id": "QA04-22-1",
+        "title": "Total diagonals and inverse counting",
+        "clue": "Diagonals join nonadjacent vertices of a simple polygon.",
+        "explanation": "From one vertex n−3; total n(n−3)/2. Equivalently, choose two vertices and subtract n edges.",
+        "method": "Multiply by n and halve to avoid double counting.",
+        "shortcut": "Given D, solve n²−3n−2D=0 for its positive integer root.",
+        "trap": "n(n−1)/2 counts both diagonals and sides.",
+        "seconds": 40,
+        "example": "How many distinct diagonals does a convex 7-gon have?",
+        "answer": "14",
+        "solution": "7(7−3)/2=14.",
+        "variant": {
+          "question": "A convex polygon has 20 distinct diagonals. How many sides does it have?",
+          "answer": "8",
+          "solution": "n(n−3)=2×20. Positive integer solution n=8."
+        },
+        "advanced": {
+          "question": "A convex 9-gon has all sides and diagonals drawn as straight segments between pairs of vertices. How many distinct segments are there?",
+          "answer": "36",
+          "solution": "Diagonals plus sides=27+9=36."
+        },
+        "check": {
+          "question": "How many distinct diagonals does a convex 10-gon have?",
+          "answer": "35",
+          "feedback": "10(10−3)/2=35."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "diagonals"
+              ],
+              [
+                "n",
+                "7"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "generic"
+              ],
+              [
+                "Diagonals",
+                "20"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "diagonals"
+              ],
+              [
+                "n",
+                "9"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "diagonals"
+              ],
+              [
+                "n",
+                "10"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-22-2",
+        "title": "Regular polygons: apothem, perimeter and area",
+        "clue": "The apothem is perpendicular from centre to a side.",
+        "explanation": "Area=perimeter×apothem/2. A regular n-gon can be split into n congruent central triangles.",
+        "method": "Find perimeter from n and side, then multiply by apothem and halve.",
+        "shortcut": "For fixed apothem, area scales with perimeter.",
+        "trap": "Apothem is not the circumradius; dimensions must belong to the same polygon.",
+        "seconds": 45,
+        "example": "A regular 5-gon has side 6. Its apothem is 6/(2 tan(180°/5)). Find its area to two decimals.",
+        "answer": "61.94",
+        "solution": "Perimeter=30. Area=(30/2)×[6/(2 tan(180°/5))]≈61.94.",
+        "variant": {
+          "question": "A regular 6-gon has side 8. Find its perimeter.",
+          "answer": "48",
+          "solution": "6×8=48."
+        },
+        "advanced": {
+          "question": "A regular 8-gon has side 10. Find the apothem to two decimals, using apothem=side/[2 tan(180°/n)].",
+          "answer": "12.07",
+          "solution": "10/[2 tan(180°/8)]≈12.07."
+        },
+        "check": {
+          "question": "A regular 10-gon has side 12. Its apothem is 12/(2 tan(180°/10)). Find its area to two decimals.",
+          "answer": "1107.97",
+          "feedback": "Perimeter=120. Area=(120/2)×[12/(2 tan(180°/10))]≈1107.97."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "apothem"
+              ],
+              [
+                "n",
+                "5"
+              ],
+              [
+                "side",
+                "6"
+              ],
+              [
+                "Apothem",
+                "given by formula"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "apothem"
+              ],
+              [
+                "n",
+                "6"
+              ],
+              [
+                "side",
+                "8"
+              ],
+              [
+                "Apothem",
+                ""
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "apothem"
+              ],
+              [
+                "n",
+                "8"
+              ],
+              [
+                "side",
+                "10"
+              ],
+              [
+                "Apothem",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "apothem"
+              ],
+              [
+                "n",
+                "10"
+              ],
+              [
+                "side",
+                "12"
+              ],
+              [
+                "Apothem",
+                "given by formula"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-23",
+    "title": "Hexagons and symmetry",
+    "concepts": [
+      {
+        "id": "QA04-23-1",
+        "title": "Regular hexagon and equilateral decomposition",
+        "clue": "Joining the centre to all vertices of a regular hexagon forms six equilateral triangles.",
+        "explanation": "For side a, circumradius=a, apothem=a√3/2, area=3√3 a²/2. Long diagonal through centre=2a; short diagonal=√3a.",
+        "method": "Use the six-triangle decomposition or standard diagonal relationship.",
+        "shortcut": "A regular hexagon fits exactly inside its circumcircle with radius equal to side.",
+        "trap": "Not all hexagon diagonals are equal.",
+        "seconds": 45,
+        "example": "A regular hexagon has side 3. Find the longest diagonal.",
+        "answer": "6",
+        "solution": "Longest diagonal is the diameter: 2×3=6.",
+        "variant": {
+          "question": "Find the area of a regular hexagon of side 4, rounded to two decimals.",
+          "answer": "41.57",
+          "solution": "6×(√3/4)×4²≈41.57."
+        },
+        "advanced": {
+          "question": "A regular hexagon has side 5. Find the diagonal joining vertices separated by one intervening vertex, rounded to two decimals.",
+          "answer": "8.66",
+          "solution": "Short diagonal=5√3≈8.66."
+        },
+        "check": {
+          "question": "A regular hexagon has side 6. Find the longest diagonal.",
+          "answer": "12",
+          "feedback": "Longest diagonal is the diameter: 2×6=12."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "hexagon"
+              ],
+              [
+                "n",
+                "6"
+              ],
+              [
+                "side",
+                "3"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "hexagon"
+              ],
+              [
+                "n",
+                "6"
+              ],
+              [
+                "side",
+                "4"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "hexagon"
+              ],
+              [
+                "n",
+                "6"
+              ],
+              [
+                "side",
+                "5"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "hexagon"
+              ],
+              [
+                "n",
+                "6"
+              ],
+              [
+                "side",
+                "6"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-23-2",
+        "title": "Reflection and rotational symmetry",
+        "clue": "A regular n-gon is symmetric under n rotations including identity, and n reflection axes.",
+        "explanation": "Smallest positive rotation=360°/n. Even n has n/2 axes through opposite vertices and n/2 through opposite side midpoints; odd n has each axis through a vertex and opposite midpoint.",
+        "method": "Distinguish the order of rotation from its smallest angle.",
+        "shortcut": "Number of axes of a regular polygon equals its number of sides.",
+        "trap": "The 0° and 360° rotations describe the same orientation.",
+        "seconds": 35,
+        "example": "How many reflection axes does a regular 5-gon have?",
+        "answer": "5",
+        "solution": "A regular n-gon has n axes, so 5.",
+        "variant": {
+          "question": "Find the smallest positive rotation, in degrees, that maps a regular 6-gon onto itself. Round to two decimals.",
+          "answer": "60",
+          "solution": "360/6≈60°."
+        },
+        "advanced": {
+          "question": "Find the order of rotational symmetry of a regular 7-gon, including the identity orientation.",
+          "answer": "7",
+          "solution": "Exactly 7 orientations, including identity."
+        },
+        "check": {
+          "question": "How many reflection axes does a regular 8-gon have?",
+          "answer": "8",
+          "feedback": "A regular n-gon has n axes, so 8."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "symmetry"
+              ],
+              [
+                "n",
+                "5"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "symmetry"
+              ],
+              [
+                "n",
+                "6"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "symmetry"
+              ],
+              [
+                "n",
+                "7"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "symmetry"
+              ],
+              [
+                "n",
+                "8"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-24",
+    "title": "Central angles and mixed constraints",
+    "concepts": [
+      {
+        "id": "QA04-24-1",
+        "title": "Regular polygons: central angle and chord geometry",
+        "clue": "Adjacent radii form isosceles central triangles.",
+        "explanation": "Central angle=360°/n. A chord joining vertices k steps apart subtends the smaller central angle min(k,n−k)×360°/n. For radius R, chord=2R sin(θ/2).",
+        "method": "Count steps along the shorter arc before multiplying by the central angle.",
+        "shortcut": "Opposite vertices in even n give a diameter; quarter-turn chord=R√2.",
+        "trap": "A central angle is not generally the interior angle.",
+        "seconds": 50,
+        "example": "Two vertices of a regular 6-gon are 1 edge steps apart along one arc. Find the smaller central angle in degrees to two decimals.",
+        "answer": "60",
+        "solution": "Shorter arc has 1 steps. Angle=1×360/6≈60°.",
+        "variant": {
+          "question": "A regular 8-gon has circumradius 8. Two vertices are 2 edge steps apart along one arc. Find their chord length to two decimals using 2R sin(θ/2), where θ is the smaller central angle.",
+          "answer": "11.31",
+          "solution": "θ=90°. Chord=2×8×sin(45°)≈11.31."
+        },
+        "advanced": {
+          "question": "In a regular 10-gon, a chord joins vertices with 2 intervening vertices on one arc. Find the smaller angle at the centre in degrees to two decimals.",
+          "answer": "108",
+          "solution": "There are 3 steps on that arc and 7 on the other. Use the shorter arc: 108°."
+        },
+        "check": {
+          "question": "Two vertices of a regular 12-gon are 4 edge steps apart along one arc. Find the smaller central angle in degrees to two decimals.",
+          "answer": "120",
+          "feedback": "Shorter arc has 4 steps. Angle=4×360/12≈120°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "n",
+                "6"
+              ],
+              [
+                "steps",
+                "1"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "n",
+                "8"
+              ],
+              [
+                "steps",
+                "2"
+              ],
+              [
+                "Radius",
+                "8"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "n",
+                "10"
+              ],
+              [
+                "steps",
+                "3"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "chord"
+              ],
+              [
+                "n",
+                "12"
+              ],
+              [
+                "steps",
+                "4"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-24-2",
+        "title": "Advanced polygon angle and diagonal constraints",
+        "clue": "A regular polygon may be specified by a relationship among angles, sides or diagonals.",
+        "explanation": "Combine e=360°/n, I=180°−e and D=n(n−3)/2. Recover n before applying a second property.",
+        "method": "Reduce the given relation to an equation in n or e.",
+        "shortcut": "If I:e=m:1, then e=180°/(m+1) and n=2(m+1).",
+        "trap": "Check n is an integer at least 3; do not assume the requested quantity is n.",
+        "seconds": 55,
+        "example": "In a regular polygon, each interior angle is 2 times its exterior angle. Find the total number of diagonals.",
+        "answer": "9",
+        "solution": "Interior+exterior=180°, so exterior=180/3°. n=2(2+1)=6; D=6(6−3)/2=9.",
+        "variant": {
+          "question": "A regular polygon's interior angle is 3 times its exterior angle. Find its interior angle sum in degrees.",
+          "answer": "1080",
+          "solution": "n=2(3+1)=8. Sum=(8−2)×180=1080°."
+        },
+        "advanced": {
+          "question": "A regular polygon has 35 distinct diagonals. Find each exterior turning angle in degrees, rounded to two decimals.",
+          "answer": "36",
+          "solution": "n(n−3)/2=35 gives n=10; exterior=360/10≈36°."
+        },
+        "check": {
+          "question": "In a regular polygon, each interior angle is 5 times its exterior angle. Find the total number of diagonals.",
+          "answer": "54",
+          "feedback": "Interior+exterior=180°, so exterior=180/6°. n=2(5+1)=12; D=12(12−3)/2=54."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "generic"
+              ],
+              [
+                "Interior : Exterior",
+                "2:1"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "generic"
+              ],
+              [
+                "Interior : Exterior",
+                "3:1"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "generic"
+              ],
+              [
+                "Diagonals",
+                "35"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-polygon",
+            "cells": [
+              [
+                "generic"
+              ],
+              [
+                "Interior : Exterior",
+                "5:1"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
