@@ -98,21 +98,21 @@
         "seconds": 25,
         "example": "Find the mean of 96, 102, 108 using reference 100.",
         "answer": "102",
-        "solution": "Deviations=-4, 2, 8; mean=100+(6)/3=102.",
+        "solution": "Assumed mean=100. Signed deviations=-4, 2, 8; sum=6. Actual mean=100+(6)/3=102.",
         "variant": {
           "question": "Find the mean of 188, 203, 215 using reference 200.",
           "answer": "202",
-          "solution": "Deviations=-12, 3, 15; mean=200+(6)/3=202."
+          "solution": "Assumed mean=200. Signed deviations=-12, 3, 15; sum=6. Actual mean=200+(6)/3=202."
         },
         "advanced": {
           "question": "Find the mean of 479, 509, 524 using reference 500.",
           "answer": "504",
-          "solution": "Deviations=-21, 9, 24; mean=500+(12)/3=504."
+          "solution": "Assumed mean=500. Signed deviations=-21, 9, 24; sum=12. Actual mean=500+(12)/3=504."
         },
         "check": {
           "question": "Find the mean of 73, 82, 91 using reference 80.",
           "answer": "82",
-          "feedback": "Deviations=-7, 2, 11; mean=80+(6)/3=82."
+          "feedback": "Assumed mean=80. Signed deviations=-7, 2, 11; sum=6. Actual mean=80+(6)/3=82."
         }
       }
     ]
@@ -156,7 +156,7 @@
         "explanation": "If x is removed from n observations of mean m, new mean=(nm−x)/(n−1), with n>1.",
         "method": "Subtract the removed value from the original total.",
         "shortcut": "Change in mean=(m−x)/(n−1).",
-        "trap": "Removing an above-average value decreases the mean.",
+        "trap": "The original count must exceed one. Removing an above-average value decreases the mean; removing the only observation leaves an undefined mean.",
         "seconds": 25,
         "example": "The mean of 5 observations is 28. After removing 40, find the new mean.",
         "answer": "25",
@@ -278,21 +278,21 @@
         "seconds": 35,
         "example": "Group A has 20 people with average 60; group B has 30 with average 70. Find the combined average.",
         "answer": "66",
-        "solution": "(20×60+30×70)/(20+30)=66.",
+        "solution": "Group totals: 20×60=1200, 30×70=2100. Combined count=50; total=3300; combined average=3300/50=66.",
         "variant": {
           "question": "Group A has 15 people with average 40; group B has 25 with average 56. Find the combined average.",
           "answer": "50",
-          "solution": "(15×40+25×56)/(15+25)=50."
+          "solution": "Group totals: 15×40=600, 25×56=1400. Combined count=40; total=2000; combined average=2000/40=50."
         },
         "advanced": {
           "question": "Group A has 24 people with average 65; group B has 16 with average 85. Find the combined average.",
           "answer": "73",
-          "solution": "(24×65+16×85)/(24+16)=73."
+          "solution": "Group totals: 24×65=1560, 16×85=1360. Combined count=40; total=2920; combined average=2920/40=73."
         },
         "check": {
           "question": "Group A has 12 people with average 72; group B has 18 with average 82. Find the combined average.",
           "answer": "78",
-          "feedback": "(12×72+18×82)/(12+18)=78."
+          "feedback": "Group totals: 12×72=864, 18×82=1476. Combined count=30; total=2340; combined average=2340/30=78."
         }
       },
       {
@@ -396,21 +396,21 @@
         "seconds": 40,
         "example": "A vehicle travels 60 km at 30 km/h, then 120 km at 60 km/h. Find average speed in km/h.",
         "answer": "45",
-        "solution": "Total distance=180 km; time=2+2=4 h; average speed=180/4=45 km/h.",
+        "solution": "Leg times: 60/30=2 h; 120/60=2 h. Total distance=180 km; total time=4 h. Average=180/4=45 km/h.",
         "variant": {
           "question": "A vehicle travels 90 km at 45 km/h, then 225 km at 75 km/h. Find average speed in km/h.",
           "answer": "63",
-          "solution": "Total distance=315; time=2+3=5 h; speed=63."
+          "solution": "Leg times: 90/45=2 h; 225/75=3 h. Total distance=315 km; total time=5 h. Average=315/5=63 km/h."
         },
         "advanced": {
           "question": "A vehicle travels 120 km at 40 km/h, then 140 km at 70 km/h. Find average speed in km/h.",
           "answer": "52",
-          "solution": "Total distance=260; time=3+2=5 h; speed=52."
+          "solution": "Leg times: 120/40=3 h; 140/70=2 h. Total distance=260 km; total time=5 h. Average=260/5=52 km/h."
         },
         "check": {
           "question": "A vehicle travels 50 km at 50 km/h, then 320 km at 80 km/h. Find average speed in km/h.",
           "answer": "74",
-          "feedback": "Total distance=370; time=1+4=5 h; speed=74."
+          "feedback": "Leg times: 50/50=1 h; 320/80=4 h. Total distance=370 km; total time=5 h. Average=370/5=74 km/h."
         }
       },
       {
