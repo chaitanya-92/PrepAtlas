@@ -38,7 +38,7 @@
         "explanation": "For real √g(x), require g(x)≥0; for 1/h(x), require h(x)≠0. All restrictions must hold together.",
         "method": "Solve radical inequality, remove denominator zeros, intersect stated bounds.",
         "shortcut": "Square-root endpoints are allowed unless the denominator is zero there.",
-        "trap": "Do not cancel a forbidden input.",
+        "trap": "If a square root itself is a denominator, its radicand must be strictly positive. Otherwise a zero radicand is allowed unless another restriction excludes it.",
         "seconds": 40,
         "example": "How many integers x in [2, 5] belong to the real domain of f(x)=√(x−2)/(x−3)?",
         "answer": "3",
@@ -100,7 +100,7 @@
         "explanation": "(f∘g)(x)=f(g(x)). First apply g, then apply f. Composition need not commute.",
         "method": "Compute inner output first; substitute that entire output into the outer rule.",
         "shortcut": "For affine functions, expand only the target coefficient or value.",
-        "trap": "f∘g and g∘f are generally different.",
+        "trap": "For f∘g, x must be in the domain of g and g(x) must be in the domain of f. Composition order matters.",
         "seconds": 35,
         "example": "If f(x)=2x+2 and g(x)=x²+3, find (f∘g)(1).",
         "answer": "10",
@@ -128,7 +128,7 @@
         "explanation": "For f(x)=ax+b, a≠0, f⁻¹(y)=(y−b)/a. An inverse reverses the input-output mapping.",
         "method": "Set y=f(x), solve for x, and verify f(f⁻¹(y))=y.",
         "shortcut": "Undo operations in reverse order.",
-        "trap": "Inverse function is not the reciprocal 1/f(x).",
+        "trap": "The affine inverse requires a≠0. If the original domain is restricted, the inverse is defined only on the corresponding original range.",
         "seconds": 35,
         "example": "If f(x)=2x+3, find f⁻¹(9).",
         "answer": "3",
@@ -156,7 +156,7 @@
         "explanation": "A quadratic is not one-to-one over all reals. On x≥h, f(x)=(x−h)²+k has inverse h+√(y−k); on x≤h use the minus branch.",
         "method": "Identify the original domain and select the corresponding square-root branch.",
         "shortcut": "The inverse domain is the original range.",
-        "trap": "Do not keep both signs for a single-valued inverse.",
+        "trap": "Require y≥k and use only the root branch selected by the original domain. A further restriction on x can shrink the inverse domain.",
         "seconds": 45,
         "example": "For f(x)=(x−3)²+2 restricted to x≥3, find f⁻¹(11).",
         "answer": "6",
@@ -305,7 +305,7 @@
         "id": "QA03-42-2",
         "title": "Reflections and scaling of graphs",
         "clue": "Reflections and scaling of graphs",
-        "explanation": "For y=A f(Bx), A scales output and B scales input; a point (p,q) maps to (p/B,Aq) if B≠0. Negative multipliers reflect across the corresponding axis.",
+        "explanation": "For y=A f(Bx) with B≠0, a point (p,q) maps to (p/B,Aq). A<0 reflects across the x-axis; B<0 reflects across the y-axis. B=0 needs separate analysis.",
         "method": "Transform coordinates rather than re-derive the whole function.",
         "shortcut": "Inside scaling divides x coordinates; outside scaling multiplies y.",
         "trap": "Do not multiply x by B.",
@@ -370,25 +370,25 @@
         "explanation": "A fixed point satisfies f(x)=x. Iteration repeatedly applies the same function. For f(x)=ax+b, a≠1, the fixed point is b/(1−a).",
         "method": "Solve f(x)=x; for iteration compute each next value from the previous output.",
         "shortcut": "If f(x)=ax+(1−a)c, then c is fixed and fⁿ(x)−c=aⁿ(x−c).",
-        "trap": "f(f(x)) is not f(x) squared.",
+        "trap": "For a=1, f(x)=x+b: all inputs are fixed if b=0, otherwise none are. Iteration is repeated composition, not exponentiation of outputs.",
         "seconds": 50,
         "example": "Let f(x)=2x−2. Starting at x₀=3, apply f exactly 2 times. Find x2.",
         "answer": "6",
-        "solution": "Fixed point 2; initial displacement 1. After 2 applications displacement=2^2×1.\nResult=6.",
+        "solution": "Start at x₀=3. Apply the function sequentially: x1=2×3+(-2)=4; x2=2×4+(-2)=6. Answer=6.",
         "variant": {
           "question": "Let f(x)=3x−6. Starting at x₀=5, apply f exactly 3 times. Find x3.",
           "answer": "57",
-          "solution": "Fixed point 3; initial displacement 2. After 3 applications displacement=3^3×2.\nResult=57."
+          "solution": "Start at x₀=5. Apply the function sequentially: x1=3×5+(-6)=9; x2=3×9+(-6)=21; x3=3×21+(-6)=57. Answer=57."
         },
         "advanced": {
           "question": "Let f(x)=4x−12. Starting at x₀=7, apply f exactly 4 times. Find x4.",
           "answer": "772",
-          "solution": "Fixed point 4; initial displacement 3. After 4 applications displacement=4^4×3.\nResult=772."
+          "solution": "Start at x₀=7. Apply the function sequentially: x1=4×7+(-12)=16; x2=4×16+(-12)=52; x3=4×52+(-12)=196; x4=4×196+(-12)=772. Answer=772."
         },
         "check": {
           "question": "Let f(x)=2x−5. Starting at x₀=9, apply f exactly 5 times. Find x5.",
           "answer": "133",
-          "feedback": "Fixed point 5; initial displacement 4. After 5 applications displacement=2^5×4.\nResult=133."
+          "feedback": "Start at x₀=9. Apply the function sequentially: x1=2×9+(-5)=13; x2=2×13+(-5)=21; x3=2×21+(-5)=37; x4=2×37+(-5)=69; x5=2×69+(-5)=133. Answer=133."
         }
       },
       {
