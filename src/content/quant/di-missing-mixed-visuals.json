@@ -1,0 +1,294 @@
+{
+  "QA07-24-1": {
+    "steps": [
+      "Locate a single unknown",
+      "Subtract known entries",
+      "Cross-check totals"
+    ],
+    "prevention": "Do not treat a blank cell as zero.",
+    "trace": [
+      "120−72=48."
+    ],
+    "table": [
+      [
+        "Region",
+        "P1",
+        "P2",
+        "Total"
+      ],
+      [
+        "A",
+        "48",
+        "72",
+        "120"
+      ],
+      [
+        "B",
+        "96",
+        "60",
+        "156"
+      ],
+      [
+        "Total",
+        "144",
+        "132",
+        "276"
+      ]
+    ]
+  },
+  "QA07-24-2": {
+    "steps": [
+      "Recover first missing cell",
+      "Propagate to next constraint",
+      "Check all totals"
+    ],
+    "prevention": "Avoid counting the total column as another observation.",
+    "trace": [
+      "Recovered entries: 48−60=-12."
+    ],
+    "table": [
+      [
+        "Region",
+        "P1",
+        "P2",
+        "Total"
+      ],
+      [
+        "A",
+        "48",
+        "72",
+        "120"
+      ],
+      [
+        "B",
+        "96",
+        "60",
+        "156"
+      ],
+      [
+        "Total",
+        "144",
+        "132",
+        "276"
+      ]
+    ]
+  },
+  "QA07-25-1": {
+    "steps": [
+      "Identify direction and base",
+      "Invert the multiplier",
+      "Verify by forward calculation"
+    ],
+    "prevention": "The percentage change is based on the original value.",
+    "trace": [
+      "88/(1+10/100)=80."
+    ],
+    "table": [
+      [
+        "Category",
+        "2025",
+        "2026"
+      ],
+      [
+        "A",
+        "80",
+        "88"
+      ],
+      [
+        "B",
+        "120",
+        "108"
+      ]
+    ]
+  },
+  "QA07-25-2": {
+    "steps": [
+      "Extract constraints",
+      "Recover missing observations",
+      "Compare reconstructed values"
+    ],
+    "prevention": "Never read a missing value as a zero-height bar.",
+    "trace": [
+      "80+120=200."
+    ],
+    "table": [
+      [
+        "Category",
+        "2025",
+        "2026"
+      ],
+      [
+        "A",
+        "80",
+        "88"
+      ],
+      [
+        "B",
+        "120",
+        "108"
+      ]
+    ]
+  },
+  "QA07-26-1": {
+    "steps": [
+      "Match categories across charts",
+      "Convert shares to counts",
+      "Aggregate or compare"
+    ],
+    "prevention": "Do not compare percentage shares alone when category totals differ.",
+    "trace": [
+      "400+800+1200=2400."
+    ],
+    "table": [
+      [
+        "Zone",
+        "Share (%)",
+        "Count"
+      ],
+      [
+        "Zone A",
+        "20",
+        "480"
+      ],
+      [
+        "Zone B",
+        "35",
+        "840"
+      ],
+      [
+        "Zone C",
+        "45",
+        "1080"
+      ],
+      [
+        "Total",
+        "100",
+        "2400"
+      ]
+    ]
+  },
+  "QA07-26-2": {
+    "steps": [
+      "Find whole population",
+      "Recover pie component count",
+      "Use correct comparison base"
+    ],
+    "prevention": "Do not confuse the denominator of each graph.",
+    "trace": [
+      "840−800=40."
+    ],
+    "table": [
+      [
+        "Zone",
+        "Share (%)",
+        "Count"
+      ],
+      [
+        "Zone A",
+        "20",
+        "480"
+      ],
+      [
+        "Zone B",
+        "35",
+        "840"
+      ],
+      [
+        "Zone C",
+        "45",
+        "1080"
+      ],
+      [
+        "Total",
+        "100",
+        "2400"
+      ]
+    ]
+  },
+  "QA07-27-1": {
+    "steps": [
+      "Match periods",
+      "Multiply quantity by rate",
+      "Compare outcomes"
+    ],
+    "prevention": "Do not pair a rate with the wrong period.",
+    "trace": [
+      "400×20/100=80."
+    ],
+    "table": [
+      [
+        "Period",
+        "Records",
+        "Rate (%)",
+        "Successes"
+      ],
+      [
+        "P1",
+        "400",
+        "20",
+        "80"
+      ],
+      [
+        "P2",
+        "600",
+        "35",
+        "210"
+      ],
+      [
+        "P3",
+        "500",
+        "60",
+        "300"
+      ],
+      [
+        "Total",
+        "1500",
+        "—",
+        "590"
+      ]
+    ]
+  },
+  "QA07-27-2": {
+    "steps": [
+      "Build derived totals",
+      "Select appropriate baseline",
+      "Calculate change or weighted rate"
+    ],
+    "prevention": "A rise in rate does not guarantee a rise in count.",
+    "trace": [
+      "(300−80)/80×100=275%."
+    ],
+    "table": [
+      [
+        "Period",
+        "Records",
+        "Rate (%)",
+        "Successes"
+      ],
+      [
+        "P1",
+        "400",
+        "20",
+        "80"
+      ],
+      [
+        "P2",
+        "600",
+        "35",
+        "210"
+      ],
+      [
+        "P3",
+        "500",
+        "60",
+        "300"
+      ],
+      [
+        "Total",
+        "1500",
+        "—",
+        "590"
+      ]
+    ]
+  }
+}
