@@ -1,0 +1,170 @@
+{
+  "QA06-09-1": {
+    "steps": [
+      "Identify population and selection size",
+      "Check that order is irrelevant",
+      "Use symmetry and cancel factors"
+    ],
+    "prevention": "Distinct roles are ordered selections; a plain committee is not.",
+    "trace": [
+      "8C2=28. Order is irrelevant."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Selection and combination identities",
+        "28"
+      ]
+    ]
+  },
+  "QA06-09-2": {
+    "steps": [
+      "Split by categories",
+      "Count selections within each group",
+      "Multiply category counts"
+    ],
+    "prevention": "Do not add category counts when both groups must contribute.",
+    "trace": [
+      "Choose independently: 5C2×4C1=10×4=40."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Committee formation from categories",
+        "40"
+      ]
+    ]
+  },
+  "QA06-10-1": {
+    "steps": [
+      "Reserve compulsory seats",
+      "Remove excluded candidates",
+      "Choose remaining members"
+    ],
+    "prevention": "Do not subtract compulsory people from the pool without also reducing the required seats.",
+    "trace": [
+      "After reserving 1 seats and removing 0 excluded candidates, choose 2 of 7: 21."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Compulsory and excluded members",
+        "21"
+      ]
+    ]
+  },
+  "QA06-10-2": {
+    "steps": [
+      "Determine allowed splits",
+      "Compare direct and complementary counts",
+      "Sum or subtract"
+    ],
+    "prevention": "Exactly one and at least one are different requirements.",
+    "trace": [
+      "Total=56; no analysts=10; difference=46."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "At least, at most and complementary selection",
+        "46"
+      ]
+    ]
+  },
+  "QA06-11-1": {
+    "steps": [
+      "Identify group sizes",
+      "Determine whether groups are labelled",
+      "Count selections and remove duplicates"
+    ],
+    "prevention": "Do not divide by 2 when two unlabelled groups have different sizes.",
+    "trace": [
+      "Choose 3 of 6, then divide by 2 for swapping the teams: 10."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Partitioning and labelled groups",
+        "10"
+      ]
+    ]
+  },
+  "QA06-11-2": {
+    "steps": [
+      "Allocate required minimums",
+      "Count leftover objects",
+      "Place r−1 separators"
+    ],
+    "prevention": "Stars and bars does not directly count distributions of distinct objects or arbitrary upper bounds.",
+    "trace": [
+      "Allocate 0 to each child, leaving 8. Stars and bars gives 10C2=45."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Distributing identical objects: stars and bars",
+        "45"
+      ]
+    ]
+  },
+  "QA06-12-1": {
+    "steps": [
+      "Check linear positions",
+      "Reserve mandatory gaps",
+      "Choose compressed positions"
+    ],
+    "prevention": "This formula is for a line, not a circle.",
+    "trace": [
+      "Compress the 1 mandatory gaps: choose 2 from 8, giving 28."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Nonconsecutive and restricted selections",
+        "28"
+      ]
+    ]
+  },
+  "QA06-12-2": {
+    "steps": [
+      "Identify defining objects",
+      "Check degeneracy and order",
+      "Apply combination counts"
+    ],
+    "prevention": "If collinear triples exist, subtract them from the triangle count.",
+    "trace": [
+      "Each handshake is a unique unordered pair: 5C2=10."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Geometric counting and mixed selection",
+        "10"
+      ]
+    ]
+  }
+}
