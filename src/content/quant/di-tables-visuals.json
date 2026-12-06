@@ -1,0 +1,292 @@
+{
+  "QA07-04-1": {
+    "steps": [
+      "Identify row or column",
+      "Select cells",
+      "Sum once"
+    ],
+    "prevention": "Do not mix row totals with column totals.",
+    "trace": [
+      "60+90+150=300."
+    ],
+    "table": [
+      [
+        "Category",
+        "Jan",
+        "Feb",
+        "Mar"
+      ],
+      [
+        "Fiction",
+        "60",
+        "90",
+        "150"
+      ],
+      [
+        "Science",
+        "90",
+        "120",
+        "90"
+      ],
+      [
+        "History",
+        "150",
+        "90",
+        "60"
+      ]
+    ]
+  },
+  "QA07-04-2": {
+    "steps": [
+      "Identify reference total",
+      "Calculate numerator",
+      "Divide by correct base"
+    ],
+    "prevention": "The grand total is not always the denominator.",
+    "trace": [
+      "Row total 300; grand total 900; share = 100/300×100 ≈ 33.33%."
+    ],
+    "table": [
+      [
+        "Category",
+        "Jan",
+        "Feb",
+        "Mar"
+      ],
+      [
+        "Fiction",
+        "60",
+        "90",
+        "150"
+      ],
+      [
+        "Science",
+        "90",
+        "120",
+        "90"
+      ],
+      [
+        "History",
+        "150",
+        "90",
+        "60"
+      ]
+    ]
+  },
+  "QA07-05-1": {
+    "steps": [
+      "Find earlier and later cells",
+      "Calculate difference",
+      "Use required denominator"
+    ],
+    "prevention": "Do not use the latest period as the baseline.",
+    "trace": [
+      "216−180=36."
+    ],
+    "table": [
+      [
+        "Category",
+        "2025",
+        "2026"
+      ],
+      [
+        "Fiction",
+        "120",
+        "150"
+      ],
+      [
+        "Science",
+        "180",
+        "216"
+      ],
+      [
+        "History",
+        "240",
+        "276"
+      ]
+    ]
+  },
+  "QA07-05-2": {
+    "steps": [
+      "Compute comparable changes",
+      "Compare candidates",
+      "Select requested category"
+    ],
+    "prevention": "Greatest absolute increase need not have greatest percentage increase.",
+    "trace": [
+      "Growth rates: 25%, 20%, 15%. Largest is Fiction."
+    ],
+    "table": [
+      [
+        "Category",
+        "2025",
+        "2026"
+      ],
+      [
+        "Fiction",
+        "120",
+        "150"
+      ],
+      [
+        "Science",
+        "180",
+        "216"
+      ],
+      [
+        "History",
+        "240",
+        "276"
+      ]
+    ]
+  },
+  "QA07-06-1": {
+    "steps": [
+      "Match row and period",
+      "Multiply quantity by rate",
+      "Aggregate requested values"
+    ],
+    "prevention": "Never multiply totals of quantities and rates indiscriminately.",
+    "trace": [
+      "60×90=5400."
+    ],
+    "table": [
+      [
+        "Product",
+        "Units sold",
+        "Price/unit (₹)",
+        "Cost/unit (₹)"
+      ],
+      [
+        "Product A",
+        "30",
+        "60",
+        "36"
+      ],
+      [
+        "Product B",
+        "60",
+        "90",
+        "54"
+      ],
+      [
+        "Product C",
+        "90",
+        "120",
+        "90"
+      ]
+    ]
+  },
+  "QA07-06-2": {
+    "steps": [
+      "Compute unit contribution",
+      "Weight by quantities",
+      "Divide by revenue if needed"
+    ],
+    "prevention": "Profit margin divides by revenue, not cost.",
+    "trace": [
+      "Quantity × (price−cost) for each product: 720+2160+2700=5580."
+    ],
+    "table": [
+      [
+        "Product",
+        "Units sold",
+        "Price/unit (₹)",
+        "Cost/unit (₹)"
+      ],
+      [
+        "Product A",
+        "30",
+        "60",
+        "36"
+      ],
+      [
+        "Product B",
+        "60",
+        "90",
+        "54"
+      ],
+      [
+        "Product C",
+        "90",
+        "120",
+        "90"
+      ]
+    ]
+  },
+  "QA07-07-1": {
+    "steps": [
+      "Find relevant total",
+      "Subtract known entries",
+      "Check reconciliation"
+    ],
+    "prevention": "Do not treat a missing value as zero.",
+    "trace": [
+      "1200−300−300=600."
+    ],
+    "table": [
+      [
+        "Group",
+        "Participants",
+        "Success rate (%)"
+      ],
+      [
+        "Fiction",
+        "300",
+        "20"
+      ],
+      [
+        "Science",
+        "?",
+        "50"
+      ],
+      [
+        "History",
+        "300",
+        "80"
+      ],
+      [
+        "Total",
+        "1200",
+        "—"
+      ]
+    ]
+  },
+  "QA07-07-2": {
+    "steps": [
+      "Recover missing data if required",
+      "Compute weighted outcomes",
+      "Divide by total group size"
+    ],
+    "prevention": "Simple averages are valid only with equal weights.",
+    "trace": [
+      "600×50/100=300."
+    ],
+    "table": [
+      [
+        "Group",
+        "Participants",
+        "Success rate (%)"
+      ],
+      [
+        "Fiction",
+        "300",
+        "20"
+      ],
+      [
+        "Science",
+        "?",
+        "50"
+      ],
+      [
+        "History",
+        "300",
+        "80"
+      ],
+      [
+        "Total",
+        "1200",
+        "—"
+      ]
+    ]
+  }
+}
