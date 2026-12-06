@@ -542,5 +542,2437 @@
     ],
     "answer": 12,
     "solution": "Return relative time=1.5 h; drift distance=4×2×1.5=12 km."
+  },
+  {
+    "id": "QA01-50-1-P3",
+    "concept": "QA01-50-1",
+    "type": "Downstream speed",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A boat has still-water speed 12 km/h and a following current of 2 km/h. Find its downstream speed in km/h (round to two decimal places if needed).",
+    "options": [
+      14,
+      12,
+      2,
+      10,
+      16
+    ],
+    "answer": 14,
+    "solution": "Downstream=12+2=14 km/h; still-water speed=14−2=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-1-P4",
+    "concept": "QA01-50-1",
+    "type": "Downstream speed",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A boat's downstream speed is 17 km/h in a current of 3 km/h. Find its speed in still water in km/h (round to two decimal places if needed).",
+    "options": [
+      3,
+      14,
+      17,
+      11,
+      20
+    ],
+    "answer": 14,
+    "solution": "Downstream=14+3=17 km/h; still-water speed=17−3=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-1-P5",
+    "concept": "QA01-50-1",
+    "type": "Downstream speed",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A boat has still-water speed 16 km/h and a following current of 4 km/h. Find its downstream speed in km/h (round to two decimal places if needed).",
+    "options": [
+      16,
+      4,
+      20,
+      12,
+      24
+    ],
+    "answer": 20,
+    "solution": "Downstream=16+4=20 km/h; still-water speed=20−4=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-1-P6",
+    "concept": "QA01-50-1",
+    "type": "Downstream speed",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A boat's downstream speed is 23 km/h in a current of 5 km/h. Find its speed in still water in km/h (round to two decimal places if needed).",
+    "options": [
+      5,
+      23,
+      13,
+      18,
+      28
+    ],
+    "answer": 18,
+    "solution": "Downstream=18+5=23 km/h; still-water speed=23−5=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-1-P7",
+    "concept": "QA01-50-1",
+    "type": "Downstream speed",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A boat has still-water speed 20 km/h and a following current of 2 km/h. Find its downstream speed in km/h (round to two decimal places if needed).",
+    "options": [
+      20,
+      2,
+      18,
+      24,
+      22
+    ],
+    "answer": 22,
+    "solution": "Downstream=20+2=22 km/h; still-water speed=22−2=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-1-P8",
+    "concept": "QA01-50-1",
+    "type": "Downstream speed",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "A boat's downstream speed is 25 km/h in a current of 3 km/h. Find its speed in still water in km/h (round to two decimal places if needed).",
+    "options": [
+      22,
+      3,
+      25,
+      19,
+      28
+    ],
+    "answer": 22,
+    "solution": "Downstream=22+3=25 km/h; still-water speed=25−3=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-1-P9",
+    "concept": "QA01-50-1",
+    "type": "Downstream speed",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "A boat has still-water speed 24 km/h and a following current of 4 km/h. Find its downstream speed in km/h (round to two decimal places if needed).",
+    "options": [
+      24,
+      28,
+      4,
+      20,
+      32
+    ],
+    "answer": 28,
+    "solution": "Downstream=24+4=28 km/h; still-water speed=28−4=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-1-P10",
+    "concept": "QA01-50-1",
+    "type": "Downstream speed",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "A boat's downstream speed is 31 km/h in a current of 5 km/h. Find its speed in still water in km/h (round to two decimal places if needed).",
+    "options": [
+      5,
+      31,
+      26,
+      21,
+      36
+    ],
+    "answer": 26,
+    "solution": "Downstream=26+5=31 km/h; still-water speed=31−5=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-2-P3",
+    "concept": "QA01-50-2",
+    "type": "Upstream speed",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A boat's speed in still water is 12 km/h. It travels against a 2 km/h current. Find its ground speed in km/h (round to two decimal places if needed).",
+    "options": [
+      12,
+      2,
+      14,
+      10,
+      8
+    ],
+    "answer": 10,
+    "solution": "Upstream=12−2=10 km/h; still-water speed=10+2=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-2-P4",
+    "concept": "QA01-50-2",
+    "type": "Upstream speed",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A boat travels upstream at 11 km/h in a current of 3 km/h. Find its still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      3,
+      17,
+      11,
+      8,
+      14
+    ],
+    "answer": 14,
+    "solution": "Upstream=14−3=11 km/h; still-water speed=11+3=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-2-P5",
+    "concept": "QA01-50-2",
+    "type": "Upstream speed",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A boat's speed in still water is 16 km/h. It travels against a 4 km/h current. Find its ground speed in km/h (round to two decimal places if needed).",
+    "options": [
+      12,
+      16,
+      4,
+      20,
+      8
+    ],
+    "answer": 12,
+    "solution": "Upstream=16−4=12 km/h; still-water speed=12+4=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-2-P6",
+    "concept": "QA01-50-2",
+    "type": "Upstream speed",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A boat travels upstream at 13 km/h in a current of 5 km/h. Find its still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      5,
+      18,
+      23,
+      13,
+      8
+    ],
+    "answer": 18,
+    "solution": "Upstream=18−5=13 km/h; still-water speed=13+5=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-2-P7",
+    "concept": "QA01-50-2",
+    "type": "Upstream speed",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A boat's speed in still water is 20 km/h. It travels against a 2 km/h current. Find its ground speed in km/h (round to two decimal places if needed).",
+    "options": [
+      20,
+      2,
+      18,
+      22,
+      16
+    ],
+    "answer": 18,
+    "solution": "Upstream=20−2=18 km/h; still-water speed=18+2=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-2-P8",
+    "concept": "QA01-50-2",
+    "type": "Upstream speed",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "A boat travels upstream at 19 km/h in a current of 3 km/h. Find its still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      3,
+      25,
+      19,
+      22,
+      16
+    ],
+    "answer": 22,
+    "solution": "Upstream=22−3=19 km/h; still-water speed=19+3=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-2-P9",
+    "concept": "QA01-50-2",
+    "type": "Upstream speed",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "A boat's speed in still water is 24 km/h. It travels against a 4 km/h current. Find its ground speed in km/h (round to two decimal places if needed).",
+    "options": [
+      24,
+      4,
+      28,
+      16,
+      20
+    ],
+    "answer": 20,
+    "solution": "Upstream=24−4=20 km/h; still-water speed=20+4=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-2-P10",
+    "concept": "QA01-50-2",
+    "type": "Upstream speed",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "A boat travels upstream at 21 km/h in a current of 5 km/h. Find its still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      26,
+      5,
+      31,
+      21,
+      16
+    ],
+    "answer": 26,
+    "solution": "Upstream=26−5=21 km/h; still-water speed=21+5=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-3-P3",
+    "concept": "QA01-50-3",
+    "type": "Recovering still-water and stream speeds",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A boat's downstream and upstream speeds are 14 and 10 km/h respectively. Find its still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      2,
+      12,
+      14,
+      10,
+      4
+    ],
+    "answer": 12,
+    "solution": "Still-water speed=(14+10)/2=12; current=(14−10)/2=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-3-P4",
+    "concept": "QA01-50-3",
+    "type": "Recovering still-water and stream speeds",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A boat's downstream and upstream speeds are 17 and 11 km/h respectively. Find the stream speed in km/h (round to two decimal places if needed).",
+    "options": [
+      14,
+      17,
+      3,
+      11,
+      6
+    ],
+    "answer": 3,
+    "solution": "Still-water speed=(17+11)/2=14; current=(17−11)/2=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-3-P5",
+    "concept": "QA01-50-3",
+    "type": "Recovering still-water and stream speeds",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A boat's downstream and upstream speeds are 20 and 12 km/h respectively. Find its still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      4,
+      20,
+      12,
+      16,
+      8
+    ],
+    "answer": 16,
+    "solution": "Still-water speed=(20+12)/2=16; current=(20−12)/2=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-3-P6",
+    "concept": "QA01-50-3",
+    "type": "Recovering still-water and stream speeds",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A boat's downstream and upstream speeds are 23 and 13 km/h respectively. Find the stream speed in km/h (round to two decimal places if needed).",
+    "options": [
+      18,
+      23,
+      13,
+      10,
+      5
+    ],
+    "answer": 5,
+    "solution": "Still-water speed=(23+13)/2=18; current=(23−13)/2=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-3-P7",
+    "concept": "QA01-50-3",
+    "type": "Recovering still-water and stream speeds",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A boat's downstream and upstream speeds are 22 and 18 km/h respectively. Find its still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      20,
+      2,
+      22,
+      18,
+      4
+    ],
+    "answer": 20,
+    "solution": "Still-water speed=(22+18)/2=20; current=(22−18)/2=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-3-P8",
+    "concept": "QA01-50-3",
+    "type": "Recovering still-water and stream speeds",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "A boat's downstream and upstream speeds are 25 and 19 km/h respectively. Find the stream speed in km/h (round to two decimal places if needed).",
+    "options": [
+      22,
+      3,
+      25,
+      19,
+      6
+    ],
+    "answer": 3,
+    "solution": "Still-water speed=(25+19)/2=22; current=(25−19)/2=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-3-P9",
+    "concept": "QA01-50-3",
+    "type": "Recovering still-water and stream speeds",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "A boat's downstream and upstream speeds are 28 and 20 km/h respectively. Find its still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      4,
+      28,
+      24,
+      20,
+      8
+    ],
+    "answer": 24,
+    "solution": "Still-water speed=(28+20)/2=24; current=(28−20)/2=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-3-P10",
+    "concept": "QA01-50-3",
+    "type": "Recovering still-water and stream speeds",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "A boat's downstream and upstream speeds are 31 and 21 km/h respectively. Find the stream speed in km/h (round to two decimal places if needed).",
+    "options": [
+      26,
+      31,
+      21,
+      5,
+      10
+    ],
+    "answer": 5,
+    "solution": "Still-water speed=(31+21)/2=26; current=(31−21)/2=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-4-P3",
+    "concept": "QA01-50-4",
+    "type": "Distance and time in a current",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A boat covers 28 km downstream at still-water speed 12 km/h in a current of 2 km/h. Find travel time in hours (round to two decimal places if needed).",
+    "options": [
+      28,
+      14,
+      2.33,
+      2.8,
+      2
+    ],
+    "answer": 2,
+    "solution": "Ground speed=14 km/h. Distance=14×2=28 km; time=2 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-4-P4",
+    "concept": "QA01-50-4",
+    "type": "Distance and time in a current",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A boat travels downstream for 3 hours with still-water speed 14 km/h and stream speed 3 km/h. Find distance in km (round to two decimal places if needed).",
+    "options": [
+      51,
+      3,
+      17,
+      3.64,
+      4.64
+    ],
+    "answer": 51,
+    "solution": "Ground speed=17 km/h. Distance=17×3=51 km; time=3 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-4-P5",
+    "concept": "QA01-50-4",
+    "type": "Distance and time in a current",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A boat covers 48 km upstream at still-water speed 16 km/h in a current of 4 km/h. Find travel time in hours (round to two decimal places if needed).",
+    "options": [
+      48,
+      4,
+      12,
+      3,
+      2.4
+    ],
+    "answer": 4,
+    "solution": "Ground speed=12 km/h. Distance=12×4=48 km; time=4 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-4-P6",
+    "concept": "QA01-50-4",
+    "type": "Distance and time in a current",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A boat travels upstream for 2 hours with still-water speed 18 km/h and stream speed 5 km/h. Find distance in km (round to two decimal places if needed).",
+    "options": [
+      2,
+      13,
+      26,
+      1.44,
+      1.13
+    ],
+    "answer": 26,
+    "solution": "Ground speed=13 km/h. Distance=13×2=26 km; time=2 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-4-P7",
+    "concept": "QA01-50-4",
+    "type": "Distance and time in a current",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A boat covers 66 km downstream at still-water speed 20 km/h in a current of 2 km/h. Find travel time in hours (round to two decimal places if needed).",
+    "options": [
+      66,
+      22,
+      3.3,
+      3,
+      3.67
+    ],
+    "answer": 3,
+    "solution": "Ground speed=22 km/h. Distance=22×3=66 km; time=3 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-4-P8",
+    "concept": "QA01-50-4",
+    "type": "Distance and time in a current",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "A boat travels downstream for 4 hours with still-water speed 22 km/h and stream speed 3 km/h. Find distance in km (round to two decimal places if needed).",
+    "options": [
+      4,
+      25,
+      4.55,
+      5.26,
+      100
+    ],
+    "answer": 100,
+    "solution": "Ground speed=25 km/h. Distance=25×4=100 km; time=4 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-4-P9",
+    "concept": "QA01-50-4",
+    "type": "Distance and time in a current",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "A boat covers 40 km upstream at still-water speed 24 km/h in a current of 4 km/h. Find travel time in hours (round to two decimal places if needed).",
+    "options": [
+      2,
+      40,
+      20,
+      1.67,
+      1.43
+    ],
+    "answer": 2,
+    "solution": "Ground speed=20 km/h. Distance=20×2=40 km; time=2 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-50-4-P10",
+    "concept": "QA01-50-4",
+    "type": "Distance and time in a current",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "A boat travels upstream for 3 hours with still-water speed 26 km/h and stream speed 5 km/h. Find distance in km (round to two decimal places if needed).",
+    "options": [
+      3,
+      63,
+      21,
+      2.42,
+      2.03
+    ],
+    "answer": 63,
+    "solution": "Ground speed=21 km/h. Distance=21×3=63 km; time=3 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-1-P3",
+    "concept": "QA01-51-1",
+    "type": "Round-trip time over equal distances",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A boat travels 280 km downstream and returns the same distance upstream without stopping. Its still-water speed is 12 km/h and current is 2 km/h. Find total travel time in hours (round to two decimal places if needed).",
+    "options": [
+      28,
+      20,
+      48,
+      46.67,
+      24
+    ],
+    "answer": 48,
+    "solution": "Downstream time=20 h; upstream time=28 h. Total=48 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-1-P4",
+    "concept": "QA01-51-1",
+    "type": "Round-trip time over equal distances",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A boat travels 374 km downstream and returns the same distance upstream without stopping. Its still-water speed is 14 km/h and current is 3 km/h. Find upstream travel time in hours (round to two decimal places if needed).",
+    "options": [
+      56,
+      22,
+      53.43,
+      34,
+      28
+    ],
+    "answer": 34,
+    "solution": "Downstream time=22 h; upstream time=34 h. Total=56 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-1-P5",
+    "concept": "QA01-51-1",
+    "type": "Round-trip time over equal distances",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A boat travels 480 km downstream and returns the same distance upstream without stopping. Its still-water speed is 16 km/h and current is 4 km/h. Find total travel time in hours (round to two decimal places if needed).",
+    "options": [
+      40,
+      24,
+      60,
+      32,
+      64
+    ],
+    "answer": 64,
+    "solution": "Downstream time=24 h; upstream time=40 h. Total=64 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-1-P6",
+    "concept": "QA01-51-1",
+    "type": "Round-trip time over equal distances",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A boat travels 598 km downstream and returns the same distance upstream without stopping. Its still-water speed is 18 km/h and current is 5 km/h. Find upstream travel time in hours (round to two decimal places if needed).",
+    "options": [
+      46,
+      72,
+      26,
+      66.44,
+      36
+    ],
+    "answer": 46,
+    "solution": "Downstream time=26 h; upstream time=46 h. Total=72 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-1-P7",
+    "concept": "QA01-51-1",
+    "type": "Round-trip time over equal distances",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A boat travels 792 km downstream and returns the same distance upstream without stopping. Its still-water speed is 20 km/h and current is 2 km/h. Find total travel time in hours (round to two decimal places if needed).",
+    "options": [
+      44,
+      80,
+      36,
+      79.2,
+      40
+    ],
+    "answer": 80,
+    "solution": "Downstream time=36 h; upstream time=44 h. Total=80 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-1-P8",
+    "concept": "QA01-51-1",
+    "type": "Round-trip time over equal distances",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "A boat travels 950 km downstream and returns the same distance upstream without stopping. Its still-water speed is 22 km/h and current is 3 km/h. Find upstream travel time in hours (round to two decimal places if needed).",
+    "options": [
+      88,
+      38,
+      50,
+      86.36,
+      44
+    ],
+    "answer": 50,
+    "solution": "Downstream time=38 h; upstream time=50 h. Total=88 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-1-P9",
+    "concept": "QA01-51-1",
+    "type": "Round-trip time over equal distances",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "A boat travels 1120 km downstream and returns the same distance upstream without stopping. Its still-water speed is 24 km/h and current is 4 km/h. Find total travel time in hours (round to two decimal places if needed).",
+    "options": [
+      56,
+      40,
+      93.33,
+      96,
+      48
+    ],
+    "answer": 96,
+    "solution": "Downstream time=40 h; upstream time=56 h. Total=96 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-1-P10",
+    "concept": "QA01-51-1",
+    "type": "Round-trip time over equal distances",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "A boat travels 1302 km downstream and returns the same distance upstream without stopping. Its still-water speed is 26 km/h and current is 5 km/h. Find upstream travel time in hours (round to two decimal places if needed).",
+    "options": [
+      104,
+      42,
+      100.15,
+      52,
+      62
+    ],
+    "answer": 62,
+    "solution": "Downstream time=42 h; upstream time=62 h. Total=104 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-2-P3",
+    "concept": "QA01-51-2",
+    "type": "Equal-distance average speed",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A boat with still-water speed 12 km/h and current 2 km/h makes an equal-distance round trip without stops. Find average speed in km/h (round to two decimal places if needed).",
+    "options": [
+      11.67,
+      12,
+      14,
+      10,
+      4
+    ],
+    "answer": 11.67,
+    "solution": "Equal-distance average=2×14×10/(14+10)=11.67 km/h, not the arithmetic mean.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-2-P4",
+    "concept": "QA01-51-2",
+    "type": "Equal-distance average speed",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A boat travels 561 km downstream and 561 km upstream without stops, with ground speeds 17 and 11 km/h. Find overall average speed in km/h (round to two decimal places if needed).",
+    "options": [
+      14,
+      13.36,
+      17,
+      11,
+      6
+    ],
+    "answer": 13.36,
+    "solution": "Equal-distance average=2×17×11/(17+11)=13.36 km/h, not the arithmetic mean.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-2-P5",
+    "concept": "QA01-51-2",
+    "type": "Equal-distance average speed",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat with still-water speed 16 km/h and current 4 km/h makes an equal-distance round trip without stops. Find average speed in km/h (round to two decimal places if needed).",
+    "options": [
+      16,
+      20,
+      15,
+      12,
+      8
+    ],
+    "answer": 15,
+    "solution": "Equal-distance average=2×20×12/(20+12)=15 km/h, not the arithmetic mean.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-2-P6",
+    "concept": "QA01-51-2",
+    "type": "Equal-distance average speed",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat travels 897 km downstream and 897 km upstream without stops, with ground speeds 23 and 13 km/h. Find overall average speed in km/h (round to two decimal places if needed).",
+    "options": [
+      18,
+      23,
+      13,
+      16.61,
+      10
+    ],
+    "answer": 16.61,
+    "solution": "Equal-distance average=2×23×13/(23+13)=16.61 km/h, not the arithmetic mean.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-2-P7",
+    "concept": "QA01-51-2",
+    "type": "Equal-distance average speed",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat with still-water speed 20 km/h and current 2 km/h makes an equal-distance round trip without stops. Find average speed in km/h (round to two decimal places if needed).",
+    "options": [
+      20,
+      22,
+      18,
+      4,
+      19.8
+    ],
+    "answer": 19.8,
+    "solution": "Equal-distance average=2×22×18/(22+18)=19.8 km/h, not the arithmetic mean.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-2-P8",
+    "concept": "QA01-51-2",
+    "type": "Equal-distance average speed",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat travels 1425 km downstream and 1425 km upstream without stops, with ground speeds 25 and 19 km/h. Find overall average speed in km/h (round to two decimal places if needed).",
+    "options": [
+      21.59,
+      22,
+      25,
+      19,
+      6
+    ],
+    "answer": 21.59,
+    "solution": "Equal-distance average=2×25×19/(25+19)=21.59 km/h, not the arithmetic mean.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-2-P9",
+    "concept": "QA01-51-2",
+    "type": "Equal-distance average speed",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat with still-water speed 24 km/h and current 4 km/h makes an equal-distance round trip without stops. Find average speed in km/h (round to two decimal places if needed).",
+    "options": [
+      24,
+      23.33,
+      28,
+      20,
+      8
+    ],
+    "answer": 23.33,
+    "solution": "Equal-distance average=2×28×20/(28+20)=23.33 km/h, not the arithmetic mean.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-2-P10",
+    "concept": "QA01-51-2",
+    "type": "Equal-distance average speed",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat travels 1953 km downstream and 1953 km upstream without stops, with ground speeds 31 and 21 km/h. Find overall average speed in km/h (round to two decimal places if needed).",
+    "options": [
+      26,
+      31,
+      25.04,
+      21,
+      10
+    ],
+    "answer": 25.04,
+    "solution": "Equal-distance average=2×31×21/(31+21)=25.04 km/h, not the arithmetic mean.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-3-P3",
+    "concept": "QA01-51-3",
+    "type": "Distance from round-trip time",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A boat travels downstream and returns to its starting point without stops in 72 hours. Still-water speed is 12 km/h and current 2 km/h. Find one-way distance in km (round to two decimal places if needed).",
+    "options": [
+      840,
+      864,
+      720,
+      420,
+      1008
+    ],
+    "answer": 420,
+    "solution": "One-way distance x satisfies x/14+x/10=72. Solving x=420 km; round trip=840 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-3-P4",
+    "concept": "QA01-51-3",
+    "type": "Distance from round-trip time",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A boat travels downstream and returns to its starting point without stops in 84 hours. Still-water speed is 14 km/h and current 3 km/h. Find total distance in km (round to two decimal places if needed).",
+    "options": [
+      561,
+      1176,
+      924,
+      1428,
+      1122
+    ],
+    "answer": 1122,
+    "solution": "One-way distance x satisfies x/17+x/11=84. Solving x=561 km; round trip=1122 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-3-P5",
+    "concept": "QA01-51-3",
+    "type": "Distance from round-trip time",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat travels downstream and returns to its starting point without stops in 96 hours. Still-water speed is 16 km/h and current 4 km/h. Find one-way distance in km (round to two decimal places if needed).",
+    "options": [
+      720,
+      1440,
+      1536,
+      1152,
+      1920
+    ],
+    "answer": 720,
+    "solution": "One-way distance x satisfies x/20+x/12=96. Solving x=720 km; round trip=1440 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-3-P6",
+    "concept": "QA01-51-3",
+    "type": "Distance from round-trip time",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat travels downstream and returns to its starting point without stops in 108 hours. Still-water speed is 18 km/h and current 5 km/h. Find total distance in km (round to two decimal places if needed).",
+    "options": [
+      897,
+      1794,
+      1944,
+      1404,
+      2484
+    ],
+    "answer": 1794,
+    "solution": "One-way distance x satisfies x/23+x/13=108. Solving x=897 km; round trip=1794 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-3-P7",
+    "concept": "QA01-51-3",
+    "type": "Distance from round-trip time",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat travels downstream and returns to its starting point without stops in 120 hours. Still-water speed is 20 km/h and current 2 km/h. Find one-way distance in km (round to two decimal places if needed).",
+    "options": [
+      2376,
+      2400,
+      1188,
+      2160,
+      2640
+    ],
+    "answer": 1188,
+    "solution": "One-way distance x satisfies x/22+x/18=120. Solving x=1188 km; round trip=2376 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-3-P8",
+    "concept": "QA01-51-3",
+    "type": "Distance from round-trip time",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat travels downstream and returns to its starting point without stops in 132 hours. Still-water speed is 22 km/h and current 3 km/h. Find total distance in km (round to two decimal places if needed).",
+    "options": [
+      1425,
+      2904,
+      2508,
+      2850,
+      3300
+    ],
+    "answer": 2850,
+    "solution": "One-way distance x satisfies x/25+x/19=132. Solving x=1425 km; round trip=2850 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-3-P9",
+    "concept": "QA01-51-3",
+    "type": "Distance from round-trip time",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat travels downstream and returns to its starting point without stops in 144 hours. Still-water speed is 24 km/h and current 4 km/h. Find one-way distance in km (round to two decimal places if needed).",
+    "options": [
+      3360,
+      3456,
+      2880,
+      4032,
+      1680
+    ],
+    "answer": 1680,
+    "solution": "One-way distance x satisfies x/28+x/20=144. Solving x=1680 km; round trip=3360 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-3-P10",
+    "concept": "QA01-51-3",
+    "type": "Distance from round-trip time",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat travels downstream and returns to its starting point without stops in 156 hours. Still-water speed is 26 km/h and current 5 km/h. Find total distance in km (round to two decimal places if needed).",
+    "options": [
+      3906,
+      1953,
+      4056,
+      3276,
+      4836
+    ],
+    "answer": 3906,
+    "solution": "One-way distance x satisfies x/31+x/21=156. Solving x=1953 km; round trip=3906 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-4-P3",
+    "concept": "QA01-51-4",
+    "type": "Time difference on equal-distance legs",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A boat covers 140 km in each direction with still-water speed 12 km/h and current 2 km/h. Find the upstream-minus-downstream time difference in hours (round to two decimal places if needed).",
+    "options": [
+      140,
+      4,
+      14,
+      10,
+      24
+    ],
+    "answer": 4,
+    "solution": "Time difference=D(1/10−1/14). For D=140, difference=4 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-4-P4",
+    "concept": "QA01-51-4",
+    "type": "Time difference on equal-distance legs",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "On equal-distance legs, a boat's upstream journey takes 12 hours longer than its downstream journey. Still-water speed=14 km/h; current=3 km/h. Find one-way distance in km (round to two decimal places if needed).",
+    "options": [
+      12,
+      34,
+      374,
+      22,
+      56
+    ],
+    "answer": 374,
+    "solution": "Time difference=D(1/11−1/17). For D=374, difference=12 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-4-P5",
+    "concept": "QA01-51-4",
+    "type": "Time difference on equal-distance legs",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat covers 720 km in each direction with still-water speed 16 km/h and current 4 km/h. Find the upstream-minus-downstream time difference in hours (round to two decimal places if needed).",
+    "options": [
+      720,
+      60,
+      36,
+      24,
+      96
+    ],
+    "answer": 24,
+    "solution": "Time difference=D(1/12−1/20). For D=720, difference=24 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-4-P6",
+    "concept": "QA01-51-4",
+    "type": "Time difference on equal-distance legs",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "On equal-distance legs, a boat's upstream journey takes 10 hours longer than its downstream journey. Still-water speed=18 km/h; current=5 km/h. Find one-way distance in km (round to two decimal places if needed).",
+    "options": [
+      10,
+      23,
+      13,
+      36,
+      299
+    ],
+    "answer": 299,
+    "solution": "Time difference=D(1/13−1/23). For D=299, difference=10 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-4-P7",
+    "concept": "QA01-51-4",
+    "type": "Time difference on equal-distance legs",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat covers 792 km in each direction with still-water speed 20 km/h and current 2 km/h. Find the upstream-minus-downstream time difference in hours (round to two decimal places if needed).",
+    "options": [
+      8,
+      792,
+      44,
+      36,
+      80
+    ],
+    "answer": 8,
+    "solution": "Time difference=D(1/18−1/22). For D=792, difference=8 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-4-P8",
+    "concept": "QA01-51-4",
+    "type": "Time difference on equal-distance legs",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "On equal-distance legs, a boat's upstream journey takes 18 hours longer than its downstream journey. Still-water speed=22 km/h; current=3 km/h. Find one-way distance in km (round to two decimal places if needed).",
+    "options": [
+      18,
+      1425,
+      75,
+      57,
+      132
+    ],
+    "answer": 1425,
+    "solution": "Time difference=D(1/19−1/25). For D=1425, difference=18 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-4-P9",
+    "concept": "QA01-51-4",
+    "type": "Time difference on equal-distance legs",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat covers 560 km in each direction with still-water speed 24 km/h and current 4 km/h. Find the upstream-minus-downstream time difference in hours (round to two decimal places if needed).",
+    "options": [
+      560,
+      28,
+      8,
+      20,
+      48
+    ],
+    "answer": 8,
+    "solution": "Time difference=D(1/20−1/28). For D=560, difference=8 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-51-4-P10",
+    "concept": "QA01-51-4",
+    "type": "Time difference on equal-distance legs",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "On equal-distance legs, a boat's upstream journey takes 20 hours longer than its downstream journey. Still-water speed=26 km/h; current=5 km/h. Find one-way distance in km (round to two decimal places if needed).",
+    "options": [
+      20,
+      62,
+      42,
+      1302,
+      104
+    ],
+    "answer": 1302,
+    "solution": "Time difference=D(1/21−1/31). For D=1302, difference=20 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-1-P3",
+    "concept": "QA01-52-1",
+    "type": "Speeds from two known journeys",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A boat travels 28 km downstream in 2 hours and 30 km upstream in 3 hours. Find the current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      12,
+      14,
+      10,
+      4,
+      2
+    ],
+    "answer": 2,
+    "solution": "Ground speeds=28/2=14 and 30/3=10. Still-water speed=12; current=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-1-P4",
+    "concept": "QA01-52-1",
+    "type": "Speeds from two known journeys",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A boat travels 51 km downstream in 3 hours and 44 km upstream in 4 hours. Find its speed in still water in km/h (round to two decimal places if needed).",
+    "options": [
+      14,
+      3,
+      17,
+      11,
+      6
+    ],
+    "answer": 14,
+    "solution": "Ground speeds=51/3=17 and 44/4=11. Still-water speed=14; current=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-1-P5",
+    "concept": "QA01-52-1",
+    "type": "Speeds from two known journeys",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat travels 80 km downstream in 4 hours and 60 km upstream in 5 hours. Find the current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      16,
+      4,
+      20,
+      12,
+      8
+    ],
+    "answer": 4,
+    "solution": "Ground speeds=80/4=20 and 60/5=12. Still-water speed=16; current=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-1-P6",
+    "concept": "QA01-52-1",
+    "type": "Speeds from two known journeys",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat travels 46 km downstream in 2 hours and 78 km upstream in 6 hours. Find its speed in still water in km/h (round to two decimal places if needed).",
+    "options": [
+      5,
+      23,
+      18,
+      13,
+      10
+    ],
+    "answer": 18,
+    "solution": "Ground speeds=46/2=23 and 78/6=13. Still-water speed=18; current=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-1-P7",
+    "concept": "QA01-52-1",
+    "type": "Speeds from two known journeys",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A boat travels 66 km downstream in 3 hours and 54 km upstream in 3 hours. Find the current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      20,
+      22,
+      18,
+      2,
+      4
+    ],
+    "answer": 2,
+    "solution": "Ground speeds=66/3=22 and 54/3=18. Still-water speed=20; current=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-1-P8",
+    "concept": "QA01-52-1",
+    "type": "Speeds from two known journeys",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat travels 100 km downstream in 4 hours and 76 km upstream in 4 hours. Find its speed in still water in km/h (round to two decimal places if needed).",
+    "options": [
+      3,
+      25,
+      19,
+      6,
+      22
+    ],
+    "answer": 22,
+    "solution": "Ground speeds=100/4=25 and 76/4=19. Still-water speed=22; current=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-1-P9",
+    "concept": "QA01-52-1",
+    "type": "Speeds from two known journeys",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat travels 56 km downstream in 2 hours and 100 km upstream in 5 hours. Find the current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      4,
+      24,
+      28,
+      20,
+      8
+    ],
+    "answer": 4,
+    "solution": "Ground speeds=56/2=28 and 100/5=20. Still-water speed=24; current=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-1-P10",
+    "concept": "QA01-52-1",
+    "type": "Speeds from two known journeys",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A boat travels 93 km downstream in 3 hours and 126 km upstream in 6 hours. Find its speed in still water in km/h (round to two decimal places if needed).",
+    "options": [
+      5,
+      26,
+      31,
+      21,
+      10
+    ],
+    "answer": 26,
+    "solution": "Ground speeds=93/3=31 and 126/6=21. Still-water speed=26; current=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-2-P3",
+    "concept": "QA01-52-2",
+    "type": "Equal-distance time ratio",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "For equal distances, upstream time:downstream time=7:5. The boat's still-water speed is 12 km/h. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      12,
+      14,
+      2,
+      10,
+      6
+    ],
+    "answer": 2,
+    "solution": "(12+2):(12−2)=7:5. Ratio gives current/still-water speed=(7−5)/(7+5).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-2-P4",
+    "concept": "QA01-52-2",
+    "type": "Equal-distance time ratio",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "For equal distances, upstream time:downstream time=17:11. Current speed is 3 km/h. Find the boat's still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      3,
+      17,
+      11,
+      14,
+      7
+    ],
+    "answer": 14,
+    "solution": "(14+3):(14−3)=17:11. Ratio gives current/still-water speed=(17−11)/(17+11).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-2-P5",
+    "concept": "QA01-52-2",
+    "type": "Equal-distance time ratio",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "For equal distances, upstream time:downstream time=5:3. The boat's still-water speed is 16 km/h. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      16,
+      20,
+      12,
+      8,
+      4
+    ],
+    "answer": 4,
+    "solution": "(16+4):(16−4)=5:3. Ratio gives current/still-water speed=(5−3)/(5+3).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-2-P6",
+    "concept": "QA01-52-2",
+    "type": "Equal-distance time ratio",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "For equal distances, upstream time:downstream time=23:13. Current speed is 5 km/h. Find the boat's still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      18,
+      5,
+      23,
+      13,
+      9
+    ],
+    "answer": 18,
+    "solution": "(18+5):(18−5)=23:13. Ratio gives current/still-water speed=(23−13)/(23+13).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-2-P7",
+    "concept": "QA01-52-2",
+    "type": "Equal-distance time ratio",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "For equal distances, upstream time:downstream time=11:9. The boat's still-water speed is 20 km/h. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      20,
+      2,
+      22,
+      18,
+      10
+    ],
+    "answer": 2,
+    "solution": "(20+2):(20−2)=11:9. Ratio gives current/still-water speed=(11−9)/(11+9).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-2-P8",
+    "concept": "QA01-52-2",
+    "type": "Equal-distance time ratio",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "For equal distances, upstream time:downstream time=25:19. Current speed is 3 km/h. Find the boat's still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      3,
+      25,
+      22,
+      19,
+      11
+    ],
+    "answer": 22,
+    "solution": "(22+3):(22−3)=25:19. Ratio gives current/still-water speed=(25−19)/(25+19).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-2-P9",
+    "concept": "QA01-52-2",
+    "type": "Equal-distance time ratio",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "For equal distances, upstream time:downstream time=7:5. The boat's still-water speed is 24 km/h. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      24,
+      28,
+      20,
+      4,
+      12
+    ],
+    "answer": 4,
+    "solution": "(24+4):(24−4)=7:5. Ratio gives current/still-water speed=(7−5)/(7+5).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-2-P10",
+    "concept": "QA01-52-2",
+    "type": "Equal-distance time ratio",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "For equal distances, upstream time:downstream time=31:21. Current speed is 5 km/h. Find the boat's still-water speed in km/h (round to two decimal places if needed).",
+    "options": [
+      5,
+      31,
+      21,
+      13,
+      26
+    ],
+    "answer": 26,
+    "solution": "(26+5):(26−5)=31:21. Ratio gives current/still-water speed=(31−21)/(31+21).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-3-P3",
+    "concept": "QA01-52-3",
+    "type": "Current from a known still-water speed and journey",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A boat with still-water speed 12 km/h covers 28 km downstream in 2 hours. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      2,
+      12,
+      14,
+      26,
+      4
+    ],
+    "answer": 2,
+    "solution": "Ground speed=28/2=14. Current=14−12=2 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-3-P4",
+    "concept": "QA01-52-3",
+    "type": "Current from a known still-water speed and journey",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A boat with still-water speed 14 km/h covers 33 km upstream in 3 hours. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      14,
+      3,
+      11,
+      25,
+      6
+    ],
+    "answer": 3,
+    "solution": "Ground speed=33/3=11. Current=14−11=3 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-3-P5",
+    "concept": "QA01-52-3",
+    "type": "Current from a known still-water speed and journey",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A boat with still-water speed 16 km/h covers 80 km downstream in 4 hours. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      16,
+      20,
+      4,
+      36,
+      8
+    ],
+    "answer": 4,
+    "solution": "Ground speed=80/4=20. Current=20−16=4 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-3-P6",
+    "concept": "QA01-52-3",
+    "type": "Current from a known still-water speed and journey",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A boat with still-water speed 18 km/h covers 26 km upstream in 2 hours. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      18,
+      13,
+      31,
+      5,
+      10
+    ],
+    "answer": 5,
+    "solution": "Ground speed=26/2=13. Current=18−13=5 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-3-P7",
+    "concept": "QA01-52-3",
+    "type": "Current from a known still-water speed and journey",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A boat with still-water speed 20 km/h covers 66 km downstream in 3 hours. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      20,
+      22,
+      42,
+      4,
+      2
+    ],
+    "answer": 2,
+    "solution": "Ground speed=66/3=22. Current=22−20=2 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-3-P8",
+    "concept": "QA01-52-3",
+    "type": "Current from a known still-water speed and journey",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "A boat with still-water speed 22 km/h covers 76 km upstream in 4 hours. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      3,
+      22,
+      19,
+      41,
+      6
+    ],
+    "answer": 3,
+    "solution": "Ground speed=76/4=19. Current=22−19=3 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-3-P9",
+    "concept": "QA01-52-3",
+    "type": "Current from a known still-water speed and journey",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "A boat with still-water speed 24 km/h covers 56 km downstream in 2 hours. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      24,
+      4,
+      28,
+      52,
+      8
+    ],
+    "answer": 4,
+    "solution": "Ground speed=56/2=28. Current=28−24=4 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-3-P10",
+    "concept": "QA01-52-3",
+    "type": "Current from a known still-water speed and journey",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "A boat with still-water speed 26 km/h covers 63 km upstream in 3 hours. Find current speed in km/h (round to two decimal places if needed).",
+    "options": [
+      26,
+      21,
+      5,
+      47,
+      10
+    ],
+    "answer": 5,
+    "solution": "Ground speed=63/3=21. Current=26−21=5 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-4-P3",
+    "concept": "QA01-52-4",
+    "type": "Raft and floating-object drift",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "An unpowered raft drifts 4 km in 2 hours. A motorboat has still-water speed 12 km/h. Find hours needed to cover 20 km upstream in the same uniform current (round to two decimal places if needed).",
+    "options": [
+      1.67,
+      1.43,
+      2.5,
+      2,
+      1.5
+    ],
+    "answer": 2,
+    "solution": "Current=4/2=2 km/h. Boat ground speed=10; time=20/10=2 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-4-P4",
+    "concept": "QA01-52-4",
+    "type": "Raft and floating-object drift",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "An unpowered raft drifts 9 km in 3 hours. A motorboat has still-water speed 14 km/h. Find hours needed to cover 51 km downstream in the same uniform current (round to two decimal places if needed).",
+    "options": [
+      3.64,
+      4.64,
+      3.5,
+      2.5,
+      3
+    ],
+    "answer": 3,
+    "solution": "Current=9/3=3 km/h. Boat ground speed=17; time=51/17=3 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-4-P5",
+    "concept": "QA01-52-4",
+    "type": "Raft and floating-object drift",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "An unpowered raft drifts 16 km in 4 hours. A motorboat has still-water speed 16 km/h. Find hours needed to cover 48 km upstream in the same uniform current (round to two decimal places if needed).",
+    "options": [
+      4,
+      3,
+      2.4,
+      4.5,
+      3.5
+    ],
+    "answer": 4,
+    "solution": "Current=16/4=4 km/h. Boat ground speed=12; time=48/12=4 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-4-P6",
+    "concept": "QA01-52-4",
+    "type": "Raft and floating-object drift",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "An unpowered raft drifts 25 km in 5 hours. A motorboat has still-water speed 18 km/h. Find hours needed to cover 46 km downstream in the same uniform current (round to two decimal places if needed).",
+    "options": [
+      2.56,
+      2,
+      3.54,
+      5,
+      2.5
+    ],
+    "answer": 2,
+    "solution": "Current=25/5=5 km/h. Boat ground speed=23; time=46/23=2 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-4-P7",
+    "concept": "QA01-52-4",
+    "type": "Raft and floating-object drift",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "An unpowered raft drifts 4 km in 2 hours. A motorboat has still-water speed 20 km/h. Find hours needed to cover 54 km upstream in the same uniform current (round to two decimal places if needed).",
+    "options": [
+      2.7,
+      2.45,
+      3,
+      2,
+      3.5
+    ],
+    "answer": 3,
+    "solution": "Current=4/2=2 km/h. Boat ground speed=18; time=54/18=3 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-4-P8",
+    "concept": "QA01-52-4",
+    "type": "Raft and floating-object drift",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "An unpowered raft drifts 9 km in 3 hours. A motorboat has still-water speed 22 km/h. Find hours needed to cover 100 km downstream in the same uniform current (round to two decimal places if needed).",
+    "options": [
+      4.55,
+      5.26,
+      3,
+      4,
+      4.5
+    ],
+    "answer": 4,
+    "solution": "Current=9/3=3 km/h. Boat ground speed=25; time=100/25=4 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-4-P9",
+    "concept": "QA01-52-4",
+    "type": "Raft and floating-object drift",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "An unpowered raft drifts 16 km in 4 hours. A motorboat has still-water speed 24 km/h. Find hours needed to cover 40 km upstream in the same uniform current (round to two decimal places if needed).",
+    "options": [
+      1.67,
+      1.43,
+      4,
+      2.5,
+      2
+    ],
+    "answer": 2,
+    "solution": "Current=16/4=4 km/h. Boat ground speed=20; time=40/20=2 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-52-4-P10",
+    "concept": "QA01-52-4",
+    "type": "Raft and floating-object drift",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "An unpowered raft drifts 25 km in 5 hours. A motorboat has still-water speed 26 km/h. Find hours needed to cover 93 km downstream in the same uniform current (round to two decimal places if needed).",
+    "options": [
+      3,
+      3.58,
+      4.43,
+      5,
+      3.5
+    ],
+    "answer": 3,
+    "solution": "Current=25/5=5 km/h. Boat ground speed=31; time=93/31=3 h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-1-P3",
+    "concept": "QA01-53-1",
+    "type": "Meeting boats in the same current",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Boat A starts upstream of boat B, 56 km apart. They travel toward each other simultaneously in a uniform current of 2 km/h. Still-water speeds of A and B are 12 and 16 km/h. Find meeting time in hours (round to two decimal places if needed).",
+    "options": [
+      28,
+      2,
+      56,
+      1.75,
+      2.5
+    ],
+    "answer": 2,
+    "solution": "A moves downstream at 14; B upstream at 14. Closing speed=28. Time=2 h; A covers 28 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-1-P4",
+    "concept": "QA01-53-1",
+    "type": "Meeting boats in the same current",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Boat A starts upstream of boat B, 99 km apart. They travel toward each other simultaneously in a uniform current of 3 km/h. Still-water speeds of A and B are 14 and 19 km/h. Find distance A travels before meeting in km (round to two decimal places if needed).",
+    "options": [
+      3,
+      48,
+      51,
+      99,
+      2.54
+    ],
+    "answer": 51,
+    "solution": "A moves downstream at 17; B upstream at 16. Closing speed=33. Time=3 h; A covers 51 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-1-P5",
+    "concept": "QA01-53-1",
+    "type": "Meeting boats in the same current",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Boat A starts upstream of boat B, 152 km apart. They travel toward each other simultaneously in a uniform current of 4 km/h. Still-water speeds of A and B are 16 and 22 km/h. Find meeting time in hours (round to two decimal places if needed).",
+    "options": [
+      80,
+      72,
+      152,
+      4,
+      3.3
+    ],
+    "answer": 4,
+    "solution": "A moves downstream at 20; B upstream at 18. Closing speed=38. Time=4 h; A covers 80 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-1-P6",
+    "concept": "QA01-53-1",
+    "type": "Meeting boats in the same current",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Boat A starts upstream of boat B, 200 km apart. They travel toward each other simultaneously in a uniform current of 5 km/h. Still-water speeds of A and B are 18 and 22 km/h. Find distance A travels before meeting in km (round to two decimal places if needed).",
+    "options": [
+      5,
+      85,
+      200,
+      4,
+      115
+    ],
+    "answer": 115,
+    "solution": "A moves downstream at 23; B upstream at 17. Closing speed=40. Time=5 h; A covers 115 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-1-P7",
+    "concept": "QA01-53-1",
+    "type": "Meeting boats in the same current",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Boat A starts upstream of boat B, 90 km apart. They travel toward each other simultaneously in a uniform current of 2 km/h. Still-water speeds of A and B are 20 and 25 km/h. Find meeting time in hours (round to two decimal places if needed).",
+    "options": [
+      2,
+      44,
+      46,
+      90,
+      1.84
+    ],
+    "answer": 2,
+    "solution": "A moves downstream at 22; B upstream at 23. Closing speed=45. Time=2 h; A covers 44 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-1-P8",
+    "concept": "QA01-53-1",
+    "type": "Meeting boats in the same current",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Boat A starts upstream of boat B, 150 km apart. They travel toward each other simultaneously in a uniform current of 3 km/h. Still-water speeds of A and B are 22 and 28 km/h. Find distance A travels before meeting in km (round to two decimal places if needed).",
+    "options": [
+      3,
+      75,
+      150,
+      2.68,
+      78.75
+    ],
+    "answer": 75,
+    "solution": "A moves downstream at 25; B upstream at 25. Closing speed=50. Time=3 h; A covers 75 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-1-P9",
+    "concept": "QA01-53-1",
+    "type": "Meeting boats in the same current",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Boat A starts upstream of boat B, 208 km apart. They travel toward each other simultaneously in a uniform current of 4 km/h. Still-water speeds of A and B are 24 and 28 km/h. Find meeting time in hours (round to two decimal places if needed).",
+    "options": [
+      112,
+      96,
+      4,
+      208,
+      3.47
+    ],
+    "answer": 4,
+    "solution": "A moves downstream at 28; B upstream at 24. Closing speed=52. Time=4 h; A covers 112 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-1-P10",
+    "concept": "QA01-53-1",
+    "type": "Meeting boats in the same current",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Boat A starts upstream of boat B, 285 km apart. They travel toward each other simultaneously in a uniform current of 5 km/h. Still-water speeds of A and B are 26 and 31 km/h. Find distance A travels before meeting in km (round to two decimal places if needed).",
+    "options": [
+      5,
+      130,
+      285,
+      155,
+      4.25
+    ],
+    "answer": 155,
+    "solution": "A moves downstream at 31; B upstream at 26. Closing speed=57. Time=5 h; A covers 155 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-2-P3",
+    "concept": "QA01-53-2",
+    "type": "Overtaking a drifting object",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A raft drifts at 2 km/h, starting 24 km ahead of a motorboat heading downstream at still-water speed 12 km/h. Find catch-up time in hours (round to two decimal places if needed).",
+    "options": [
+      4,
+      1.71,
+      12,
+      28,
+      2
+    ],
+    "answer": 2,
+    "solution": "Relative speed=(12+2)−2=12 km/h. Catch-up time=24/12=2 h; raft travels 4 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-2-P4",
+    "concept": "QA01-53-2",
+    "type": "Overtaking a drifting object",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A raft drifts at 3 km/h, starting 42 km ahead of a motorboat heading downstream at still-water speed 14 km/h. Find distance the raft travels before being caught in km (round to two decimal places if needed).",
+    "options": [
+      9,
+      3,
+      2.47,
+      14,
+      51
+    ],
+    "answer": 9,
+    "solution": "Relative speed=(14+3)−3=14 km/h. Catch-up time=42/14=3 h; raft travels 9 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-2-P5",
+    "concept": "QA01-53-2",
+    "type": "Overtaking a drifting object",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A raft drifts at 4 km/h, starting 64 km ahead of a motorboat heading downstream at still-water speed 16 km/h. Find catch-up time in hours (round to two decimal places if needed).",
+    "options": [
+      16,
+      4,
+      3.2,
+      80,
+      4.5
+    ],
+    "answer": 4,
+    "solution": "Relative speed=(16+4)−4=16 km/h. Catch-up time=64/16=4 h; raft travels 16 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-2-P6",
+    "concept": "QA01-53-2",
+    "type": "Overtaking a drifting object",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A raft drifts at 5 km/h, starting 36 km ahead of a motorboat heading downstream at still-water speed 18 km/h. Find distance the raft travels before being caught in km (round to two decimal places if needed).",
+    "options": [
+      2,
+      1.57,
+      10,
+      7.2,
+      46
+    ],
+    "answer": 10,
+    "solution": "Relative speed=(18+5)−5=18 km/h. Catch-up time=36/18=2 h; raft travels 10 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-2-P7",
+    "concept": "QA01-53-2",
+    "type": "Overtaking a drifting object",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A raft drifts at 2 km/h, starting 60 km ahead of a motorboat heading downstream at still-water speed 20 km/h. Find catch-up time in hours (round to two decimal places if needed).",
+    "options": [
+      6,
+      2.73,
+      30,
+      3,
+      66
+    ],
+    "answer": 3,
+    "solution": "Relative speed=(20+2)−2=20 km/h. Catch-up time=60/20=3 h; raft travels 6 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-2-P8",
+    "concept": "QA01-53-2",
+    "type": "Overtaking a drifting object",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A raft drifts at 3 km/h, starting 88 km ahead of a motorboat heading downstream at still-water speed 22 km/h. Find distance the raft travels before being caught in km (round to two decimal places if needed).",
+    "options": [
+      4,
+      3.52,
+      29.33,
+      100,
+      12
+    ],
+    "answer": 12,
+    "solution": "Relative speed=(22+3)−3=22 km/h. Catch-up time=88/22=4 h; raft travels 12 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-2-P9",
+    "concept": "QA01-53-2",
+    "type": "Overtaking a drifting object",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A raft drifts at 4 km/h, starting 48 km ahead of a motorboat heading downstream at still-water speed 24 km/h. Find catch-up time in hours (round to two decimal places if needed).",
+    "options": [
+      2,
+      8,
+      1.71,
+      12,
+      56
+    ],
+    "answer": 2,
+    "solution": "Relative speed=(24+4)−4=24 km/h. Catch-up time=48/24=2 h; raft travels 8 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-2-P10",
+    "concept": "QA01-53-2",
+    "type": "Overtaking a drifting object",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A raft drifts at 5 km/h, starting 78 km ahead of a motorboat heading downstream at still-water speed 26 km/h. Find distance the raft travels before being caught in km (round to two decimal places if needed).",
+    "options": [
+      3,
+      15,
+      2.52,
+      15.6,
+      93
+    ],
+    "answer": 15,
+    "solution": "Relative speed=(26+5)−5=26 km/h. Catch-up time=78/26=3 h; raft travels 15 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-3-P3",
+    "concept": "QA01-53-3",
+    "type": "Changing current over successive legs",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A boat has still-water speed 12 km/h. It travels 28 km downstream in a current of 2 km/h, then 27 km upstream in a current of 3 km/h. Find total travel time in hours (no stops) (round to two decimal places if needed).",
+    "options": [
+      11,
+      4.58,
+      5,
+      2,
+      3
+    ],
+    "answer": 5,
+    "solution": "First speed=14, time=2 h; second speed=9, time=3 h. Total=5 h; average=11 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-3-P4",
+    "concept": "QA01-53-3",
+    "type": "Changing current over successive legs",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A boat has still-water speed 14 km/h. It travels 51 km downstream in a current of 3 km/h, then 40 km upstream in a current of 4 km/h. Find average speed over both legs in km/h (no stops) (round to two decimal places if needed).",
+    "options": [
+      7,
+      6.5,
+      3,
+      13,
+      4
+    ],
+    "answer": 13,
+    "solution": "First speed=17, time=3 h; second speed=10, time=4 h. Total=7 h; average=13 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-3-P5",
+    "concept": "QA01-53-3",
+    "type": "Changing current over successive legs",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A boat has still-water speed 16 km/h. It travels 80 km downstream in a current of 4 km/h, then 55 km upstream in a current of 5 km/h. Find total travel time in hours (no stops) (round to two decimal places if needed).",
+    "options": [
+      15,
+      8.44,
+      4,
+      5,
+      9
+    ],
+    "answer": 9,
+    "solution": "First speed=20, time=4 h; second speed=11, time=5 h. Total=9 h; average=15 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-3-P6",
+    "concept": "QA01-53-3",
+    "type": "Changing current over successive legs",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A boat has still-water speed 18 km/h. It travels 46 km downstream in a current of 5 km/h, then 36 km upstream in a current of 6 km/h. Find average speed over both legs in km/h (no stops) (round to two decimal places if needed).",
+    "options": [
+      16.4,
+      5,
+      4.56,
+      2,
+      3
+    ],
+    "answer": 16.4,
+    "solution": "First speed=23, time=2 h; second speed=12, time=3 h. Total=5 h; average=16.4 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-3-P7",
+    "concept": "QA01-53-3",
+    "type": "Changing current over successive legs",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A boat has still-water speed 20 km/h. It travels 66 km downstream in a current of 2 km/h, then 68 km upstream in a current of 3 km/h. Find total travel time in hours (no stops) (round to two decimal places if needed).",
+    "options": [
+      19.14,
+      7,
+      6.7,
+      3,
+      4
+    ],
+    "answer": 7,
+    "solution": "First speed=22, time=3 h; second speed=17, time=4 h. Total=7 h; average=19.14 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-3-P8",
+    "concept": "QA01-53-3",
+    "type": "Changing current over successive legs",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A boat has still-water speed 22 km/h. It travels 100 km downstream in a current of 3 km/h, then 90 km upstream in a current of 4 km/h. Find average speed over both legs in km/h (no stops) (round to two decimal places if needed).",
+    "options": [
+      9,
+      8.64,
+      21.11,
+      4,
+      5
+    ],
+    "answer": 21.11,
+    "solution": "First speed=25, time=4 h; second speed=18, time=5 h. Total=9 h; average=21.11 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-3-P9",
+    "concept": "QA01-53-3",
+    "type": "Changing current over successive legs",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A boat has still-water speed 24 km/h. It travels 56 km downstream in a current of 4 km/h, then 57 km upstream in a current of 5 km/h. Find total travel time in hours (no stops) (round to two decimal places if needed).",
+    "options": [
+      22.6,
+      4.71,
+      2,
+      5,
+      3
+    ],
+    "answer": 5,
+    "solution": "First speed=28, time=2 h; second speed=19, time=3 h. Total=5 h; average=22.6 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-3-P10",
+    "concept": "QA01-53-3",
+    "type": "Changing current over successive legs",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A boat has still-water speed 26 km/h. It travels 93 km downstream in a current of 5 km/h, then 80 km upstream in a current of 6 km/h. Find average speed over both legs in km/h (no stops) (round to two decimal places if needed).",
+    "options": [
+      7,
+      6.65,
+      3,
+      4,
+      24.71
+    ],
+    "answer": 24.71,
+    "solution": "First speed=31, time=3 h; second speed=20, time=4 h. Total=7 h; average=24.71 km/h.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-4-P3",
+    "concept": "QA01-53-4",
+    "type": "Dropped object and turning boat",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "A boat moving downstream drops a floating object in a uniform 2 km/h current. Its still-water speed is 12 km/h. It turns around after 15 minutes and returns at the same still-water speed. Find distance from the drop point at retrieval in km (round to two decimal places if needed).",
+    "options": [
+      1,
+      30,
+      0.5,
+      15,
+      3.5
+    ],
+    "answer": 1,
+    "solution": "In the water frame the boat goes away and returns at equal speeds, taking 15 minutes each way. Total drift time=30 min; drift distance=1 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-4-P4",
+    "concept": "QA01-53-4",
+    "type": "Dropped object and turning boat",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "A boat moving downstream drops a floating object in a uniform 3 km/h current. Its still-water speed is 14 km/h. It turns around after 20 minutes and returns at the same still-water speed. Find total minutes from dropping to retrieval (round to two decimal places if needed).",
+    "options": [
+      2,
+      40,
+      1,
+      20,
+      5.67
+    ],
+    "answer": 40,
+    "solution": "In the water frame the boat goes away and returns at equal speeds, taking 20 minutes each way. Total drift time=40 min; drift distance=2 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-4-P5",
+    "concept": "QA01-53-4",
+    "type": "Dropped object and turning boat",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A boat moving downstream drops a floating object in a uniform 4 km/h current. Its still-water speed is 16 km/h. It turns around after 25 minutes and returns at the same still-water speed. Find distance from the drop point at retrieval in km (round to two decimal places if needed).",
+    "options": [
+      50,
+      1.67,
+      3.33,
+      25,
+      8.33
+    ],
+    "answer": 3.33,
+    "solution": "In the water frame the boat goes away and returns at equal speeds, taking 25 minutes each way. Total drift time=50 min; drift distance=3.33 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-4-P6",
+    "concept": "QA01-53-4",
+    "type": "Dropped object and turning boat",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A boat moving downstream drops a floating object in a uniform 5 km/h current. Its still-water speed is 18 km/h. It turns around after 30 minutes and returns at the same still-water speed. Find total minutes from dropping to retrieval (round to two decimal places if needed).",
+    "options": [
+      5,
+      2.5,
+      30,
+      60,
+      11.5
+    ],
+    "answer": 60,
+    "solution": "In the water frame the boat goes away and returns at equal speeds, taking 30 minutes each way. Total drift time=60 min; drift distance=5 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-4-P7",
+    "concept": "QA01-53-4",
+    "type": "Dropped object and turning boat",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A boat moving downstream drops a floating object in a uniform 2 km/h current. Its still-water speed is 20 km/h. It turns around after 35 minutes and returns at the same still-water speed. Find distance from the drop point at retrieval in km (round to two decimal places if needed).",
+    "options": [
+      70,
+      1.17,
+      35,
+      12.83,
+      2.33
+    ],
+    "answer": 2.33,
+    "solution": "In the water frame the boat goes away and returns at equal speeds, taking 35 minutes each way. Total drift time=70 min; drift distance=2.33 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-4-P8",
+    "concept": "QA01-53-4",
+    "type": "Dropped object and turning boat",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A boat moving downstream drops a floating object in a uniform 3 km/h current. Its still-water speed is 22 km/h. It turns around after 40 minutes and returns at the same still-water speed. Find total minutes from dropping to retrieval (round to two decimal places if needed).",
+    "options": [
+      80,
+      4,
+      2,
+      40,
+      16.67
+    ],
+    "answer": 80,
+    "solution": "In the water frame the boat goes away and returns at equal speeds, taking 40 minutes each way. Total drift time=80 min; drift distance=4 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-4-P9",
+    "concept": "QA01-53-4",
+    "type": "Dropped object and turning boat",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A boat moving downstream drops a floating object in a uniform 4 km/h current. Its still-water speed is 24 km/h. It turns around after 45 minutes and returns at the same still-water speed. Find distance from the drop point at retrieval in km (round to two decimal places if needed).",
+    "options": [
+      90,
+      6,
+      3,
+      45,
+      21
+    ],
+    "answer": 6,
+    "solution": "In the water frame the boat goes away and returns at equal speeds, taking 45 minutes each way. Total drift time=90 min; drift distance=6 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-53-4-P10",
+    "concept": "QA01-53-4",
+    "type": "Dropped object and turning boat",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "A boat moving downstream drops a floating object in a uniform 5 km/h current. Its still-water speed is 26 km/h. It turns around after 50 minutes and returns at the same still-water speed. Find total minutes from dropping to retrieval (round to two decimal places if needed).",
+    "options": [
+      8.33,
+      4.17,
+      100,
+      50,
+      25.83
+    ],
+    "answer": 100,
+    "solution": "In the water frame the boat goes away and returns at equal speeds, taking 50 minutes each way. Total drift time=100 min; drift distance=8.33 km.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
   }
 ]
