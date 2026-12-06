@@ -32,3 +32,6 @@ Added 64 original timed MCQs to the eight Speed Maths and Simplification concept
 
 ## Percentages expansion
 Added 56 original MCQs across seven concepts, retaining 14 existing questions. Each concept now has ten timed questions. All 56 generation-time numerical checks passed. Includes reverse percentages, successive changes, percentage points, relative change, and expenditure with changing budgets. Ordinary Quant inventory 5,336/6,960; Arithmetic 528/2,040. Remaining gap 1,624. Regression test committed, not executed. Difficulty labels provisional. Next: Ratio and Proportion, 14 concepts, 112 new questions.
+
+## Ratio and Proportion expansion
+Added 112 original timed MCQs across 14 concepts, retaining 28 existing items. Each concept now has ten timed questions. All 112 generation-time reference calculations passed; question IDs and exact stems unique within this part including lesson examples. Includes unit conversion, equivalent ratios, cross-products, division, linked ratios, direct/inverse/compound proportion, equal additions, savings and capital-time partnership. Many items share generated structures; labels and distractors need qualitative review. Regression test committed but not run. Ordinary inventory 5,448/6,960; Arithmetic 640/2,040; remaining overall gap 1,512. Next: Averages, 16 concepts, 128 new questions.
