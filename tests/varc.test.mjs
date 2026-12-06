@@ -201,3 +201,28 @@ test('Odd Sentence Out: 12 lessons, 72 distinct paragraphs and correct exclusion
  }
  assert.equal(unique.size,72);assert.equal(answerCounts.size,5);assert.ok(Math.max(...answerCounts.values())-Math.min(...answerCounts.values())<=1);
 });
+
+test('Fill in the Blanks: 15 lessons, 90 distinct exercises and verified blank reconstruction',()=>{
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes('makePart("Fill in the Blanks","Fill in the Blanks",1,fillBlanks,"VARC")'));
+ assert.equal(read('curriculum.json')[1].chapters[8],'Fill in the Blanks');
+ const modules=read('varc/fill-in-the-blanks.json'),entries=modules.flatMap(m=>m.concepts),bank=read('varc/fill-in-the-blanks-practice.json');
+ assert.deepEqual(modules.map(m=>m.concepts.length),[3,3,3,3,3]);assert.equal(entries.length,15);assert.equal(bank.length,30);assert.equal(new Set(bank.map(q=>q.id)).size,30);
+ const previous=['reading-comprehension','vocabulary','grammar','sentence-correction','para-jumbles','para-completion','para-summary','odd-sentence-out'].flatMap(f=>read('varc/'+f+'.json').flatMap(m=>m.concepts));
+ assert.equal(new Set([...previous,...entries].map(c=>c.id)).size,139);
+ const unique=new Set();let single=0,double=0;
+ function verify(stem,answer,options,solution){
+  const p=stem.split('\n')[1],parts=answer.split(' / '),n=p.split('___').length-1;
+  assert.ok(n===1||n===2);assert.equal(parts.length,n);if(n===1)single++;else double++;
+  assert.equal(options.length,5);assert.equal(new Set(options).size,5);assert.ok(options.includes(answer));assert.ok(options.every(o=>o.split(' / ').length===n));
+  let k=0;assert.ok(solution.includes('Completed text: '+p.replace(/___/g,()=>parts[k++])));assert.ok(!unique.has(p));unique.add(p);
+ }
+ for(const c of entries){
+  assert.ok(c.explanation.length>100&&c.method&&c.trap&&c.shortcut&&c.seconds>0);
+  for(const x of [{question:c.example,answer:c.answer,solution:c.solution},c.variant,c.advanced])verify(x.question,x.answer,x.question.split('\n\n')[1].split('\n').map(s=>s.slice(3)),x.solution);
+  verify(c.check.question,c.check.answer,c.check.options,c.check.feedback);
+  const qs=bank.filter(q=>q.concept===c.id);assert.equal(qs.length,2);assert.deepEqual(qs.map(q=>q.difficulty),['Medium','Hard']);
+  for(const q of qs)verify(q.prompt,q.answer,q.options,q.solution);
+ }
+ assert.equal(unique.size,90);assert.ok(single>0&&double>0);
+});
