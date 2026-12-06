@@ -41,3 +41,6 @@ Twelve concepts with ten distinct timed items each: equivalent operations, brack
 
 ### Simultaneous equations
 Fourteen concepts with ten distinct timed questions each: substitution, direct/scaled elimination, determinants, fractional systems, parameter classification, graph intersections, three variables, linear combinations, count/value and mixture equations, boat speed, digit reversal, reciprocal transformations, and integer constraints. Add specific visual maps and tables, line intersection and classification diagrams, and regression checks. Some exercises remain parameter variants; difficulty calibration remains pending.
+
+### Quadratic equations
+Fourteen concepts with ten distinct timed practice items per concept. Include monic and nonmonic factorisation, formula, discriminant, repeated roots, root signs, Vieta, transformed roots, reciprocal expressions, completing the square, tangent lines, integer inequality intervals, rectangle applications and domain exclusions. Provide three graphical explanations and direct-calculation regression checks. Some stems are parameter variants; labels remain provisional, and bank size is not a mastery measure.
