@@ -1,0 +1,474 @@
+[
+  {
+    "id": "QA01-50",
+    "title": "Upstream and downstream foundations",
+    "concepts": [
+      {
+        "id": "QA01-50-1",
+        "title": "Downstream speed",
+        "clue": "Downstream speed",
+        "explanation": "Downstream speed d=u+v, where u is boat speed in still water and v is current speed.",
+        "method": "Add still-water speed and current speed.",
+        "shortcut": "All speeds must be in the same units.",
+        "trap": "Do not subtract the current when travelling downstream.",
+        "seconds": 20,
+        "example": "A boat moves at 12 km/h in still water and the current is 3 km/h. Find downstream speed.",
+        "answer": "15",
+        "solution": "12+3=15 km/h.",
+        "variant": {
+          "question": "A boat moves at 15 km/h in still water and the current is 4 km/h. Find downstream speed.",
+          "answer": "19",
+          "solution": "15+4=19 km/h."
+        },
+        "advanced": {
+          "question": "A boat moves at 18 km/h in still water and the current is 5 km/h. Find downstream speed.",
+          "answer": "23",
+          "solution": "18+5=23 km/h."
+        },
+        "check": {
+          "question": "A boat moves at 20 km/h in still water and the current is 6 km/h. Find downstream speed.",
+          "answer": "26",
+          "feedback": "20+6=26 km/h."
+        }
+      },
+      {
+        "id": "QA01-50-2",
+        "title": "Upstream speed",
+        "clue": "Upstream speed",
+        "explanation": "Upstream speed s=u−v for u>v. The current opposes upstream travel.",
+        "method": "Subtract current speed from still-water speed.",
+        "shortcut": "If u≤v, positive upstream progress is impossible.",
+        "trap": "Check that the result is positive before calculating travel time.",
+        "seconds": 20,
+        "example": "Still-water boat speed is 12 km/h and current speed is 3 km/h. Find upstream speed.",
+        "answer": "9",
+        "solution": "12−3=9 km/h.",
+        "variant": {
+          "question": "Still-water boat speed is 15 km/h and current speed is 4 km/h. Find upstream speed.",
+          "answer": "11",
+          "solution": "15−4=11 km/h."
+        },
+        "advanced": {
+          "question": "Still-water boat speed is 18 km/h and current speed is 5 km/h. Find upstream speed.",
+          "answer": "13",
+          "solution": "18−5=13 km/h."
+        },
+        "check": {
+          "question": "Still-water boat speed is 20 km/h and current speed is 6 km/h. Find upstream speed.",
+          "answer": "14",
+          "feedback": "20−6=14 km/h."
+        }
+      },
+      {
+        "id": "QA01-50-3",
+        "title": "Recovering still-water and stream speeds",
+        "clue": "Recovering still-water and stream speeds",
+        "explanation": "Given downstream d and upstream s, u=(d+s)/2 and v=(d−s)/2.",
+        "method": "Add and halve for boat speed; subtract and halve for current.",
+        "shortcut": "The boat speed is midway between upstream and downstream speeds.",
+        "trap": "Do not confuse the half-difference with the still-water speed.",
+        "seconds": 25,
+        "example": "Downstream speed is 18 km/h and upstream speed is 12 km/h. Find still-water boat speed.",
+        "answer": "15",
+        "solution": "(18+12)/2=15 km/h.",
+        "variant": {
+          "question": "Downstream speed is 20 km/h and upstream speed is 12 km/h. Find current speed.",
+          "answer": "4",
+          "solution": "(20−12)/2=4 km/h."
+        },
+        "advanced": {
+          "question": "Downstream speed is 27 km/h and upstream speed is 15 km/h. Find still-water boat speed.",
+          "answer": "21",
+          "solution": "(27+15)/2=21 km/h."
+        },
+        "check": {
+          "question": "Downstream speed is 30 km/h and upstream speed is 18 km/h. Find current speed.",
+          "answer": "6",
+          "feedback": "(30−18)/2=6 km/h."
+        }
+      },
+      {
+        "id": "QA01-50-4",
+        "title": "Distance and time in a current",
+        "clue": "Distance and time in a current",
+        "explanation": "Travel time is distance divided by the appropriate ground speed: u+v downstream, u−v upstream.",
+        "method": "Determine direction, calculate effective speed, then use t=D/speed.",
+        "shortcut": "Use direct distance-speed-time equations, not the still-water speed alone.",
+        "trap": "Opposite journeys of equal distance generally take unequal times.",
+        "seconds": 25,
+        "example": "A boat has still-water speed 12 km/h and current 3 km/h. Find hours to travel 45 km downstream.",
+        "answer": "3",
+        "solution": "Effective speed=15; time=45/15=3 hours.",
+        "variant": {
+          "question": "A boat has still-water speed 15 km/h and current 5 km/h. Find hours to travel 40 km upstream.",
+          "answer": "4",
+          "solution": "Effective speed=10; time=40/10=4 hours."
+        },
+        "advanced": {
+          "question": "A boat has still-water speed 18 km/h and current 6 km/h. Find hours to travel 72 km downstream.",
+          "answer": "3",
+          "solution": "Effective speed=24; time=72/24=3 hours."
+        },
+        "check": {
+          "question": "A boat has still-water speed 20 km/h and current 4 km/h. Find hours to travel 64 km upstream.",
+          "answer": "4",
+          "feedback": "Effective speed=16; time=64/16=4 hours."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-51",
+    "title": "Round trips and average speed",
+    "concepts": [
+      {
+        "id": "QA01-51-1",
+        "title": "Round-trip time over equal distances",
+        "clue": "Round-trip time over equal distances",
+        "explanation": "A round trip of one-way distance D takes D/(u+v)+D/(u−v).",
+        "method": "Calculate each leg separately, then add the times.",
+        "shortcut": "Choose convenient common multiples of the two speeds for mental arithmetic.",
+        "trap": "Do not divide total distance by u alone.",
+        "seconds": 30,
+        "example": "A boat travels 48 km downstream and returns to its start. Boat speed in still water is 12 km/h and current is 4 km/h. Find total hours.",
+        "answer": "9",
+        "solution": "48/16+48/8=3+6=9 h.",
+        "variant": {
+          "question": "A boat travels 60 km downstream and returns to its start. Boat speed in still water is 15 km/h and current is 5 km/h. Find total hours.",
+          "answer": "9",
+          "solution": "60/20+60/10=3+6=9 h."
+        },
+        "advanced": {
+          "question": "A boat travels 72 km downstream and returns to its start. Boat speed in still water is 18 km/h and current is 6 km/h. Find total hours.",
+          "answer": "9",
+          "solution": "72/24+72/12=3+6=9 h."
+        },
+        "check": {
+          "question": "A boat travels 75 km downstream and returns to its start. Boat speed in still water is 20 km/h and current is 5 km/h. Find total hours.",
+          "answer": "8",
+          "feedback": "75/25+75/15=3+5=8 h."
+        }
+      },
+      {
+        "id": "QA01-51-2",
+        "title": "Equal-distance average speed",
+        "clue": "Equal-distance average speed",
+        "explanation": "For an equal-distance upstream/downstream round trip, average speed=2ds/(d+s)=(u²−v²)/u.",
+        "method": "Use total distance divided by total time or the harmonic mean.",
+        "shortcut": "Current always reduces the round-trip average below u when v>0.",
+        "trap": "Do not average d and s arithmetically.",
+        "seconds": 35,
+        "example": "A boat with still-water speed 12 km/h and current 6 km/h makes an equal-distance return trip. Find average speed in km/h.",
+        "answer": "9",
+        "solution": "(12²−6²)/12=9 km/h.",
+        "variant": {
+          "question": "A boat with still-water speed 16 km/h and current 8 km/h makes an equal-distance return trip. Find average speed in km/h.",
+          "answer": "12",
+          "solution": "(16²−8²)/16=12 km/h."
+        },
+        "advanced": {
+          "question": "A boat with still-water speed 20 km/h and current 10 km/h makes an equal-distance return trip. Find average speed in km/h.",
+          "answer": "15",
+          "solution": "(20²−10²)/20=15 km/h."
+        },
+        "check": {
+          "question": "A boat with still-water speed 25 km/h and current 5 km/h makes an equal-distance return trip. Find average speed in km/h.",
+          "answer": "24",
+          "feedback": "(25²−5²)/25=24 km/h."
+        }
+      },
+      {
+        "id": "QA01-51-3",
+        "title": "Distance from round-trip time",
+        "clue": "Distance from round-trip time",
+        "explanation": "For equal outward and return distances, D=T(u²−v²)/(2u), where T is total travel time.",
+        "method": "Find the round-trip average speed and multiply by T, then halve.",
+        "shortcut": "The formula gives one-way distance, not total travel distance.",
+        "trap": "Exclude any stop time before using the formula.",
+        "seconds": 35,
+        "example": "Still-water speed 12 km/h, current 4 km/h. A downstream-and-return trip takes 9 hours without stops. Find one-way distance.",
+        "answer": "48",
+        "solution": "D=9×(12²−4²)/(2×12)=48 km.",
+        "variant": {
+          "question": "Still-water speed 15 km/h, current 5 km/h. A downstream-and-return trip takes 9 hours without stops. Find one-way distance.",
+          "answer": "60",
+          "solution": "D=9×(15²−5²)/(2×15)=60 km."
+        },
+        "advanced": {
+          "question": "Still-water speed 18 km/h, current 6 km/h. A downstream-and-return trip takes 9 hours without stops. Find one-way distance.",
+          "answer": "72",
+          "solution": "D=9×(18²−6²)/(2×18)=72 km."
+        },
+        "check": {
+          "question": "Still-water speed 20 km/h, current 5 km/h. A downstream-and-return trip takes 8 hours without stops. Find one-way distance.",
+          "answer": "75",
+          "feedback": "D=8×(20²−5²)/(2×20)=75 km."
+        }
+      },
+      {
+        "id": "QA01-51-4",
+        "title": "Time difference on equal-distance legs",
+        "clue": "Time difference on equal-distance legs",
+        "explanation": "Upstream time minus downstream time equals D[1/(u−v)−1/(u+v)]=2Dv/(u²−v²).",
+        "method": "Compute both leg times and subtract, or use the combined expression.",
+        "shortcut": "The slower upstream leg takes longer whenever current is positive.",
+        "trap": "Use the same distance for both legs in this shortcut.",
+        "seconds": 35,
+        "example": "A boat covers 48 km in each direction. Still-water speed is 12 km/h and current 4 km/h. How many more hours does upstream travel take?",
+        "answer": "3",
+        "solution": "48/8−48/16=3 h.",
+        "variant": {
+          "question": "A boat covers 60 km in each direction. Still-water speed is 15 km/h and current 5 km/h. How many more hours does upstream travel take?",
+          "answer": "3",
+          "solution": "60/10−60/20=3 h."
+        },
+        "advanced": {
+          "question": "A boat covers 72 km in each direction. Still-water speed is 18 km/h and current 6 km/h. How many more hours does upstream travel take?",
+          "answer": "3",
+          "solution": "72/12−72/24=3 h."
+        },
+        "check": {
+          "question": "A boat covers 75 km in each direction. Still-water speed is 20 km/h and current 5 km/h. How many more hours does upstream travel take?",
+          "answer": "2",
+          "feedback": "75/15−75/25=2 h."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-52",
+    "title": "Reverse calculations and floating objects",
+    "concepts": [
+      {
+        "id": "QA01-52-1",
+        "title": "Speeds from two known journeys",
+        "clue": "Speeds from two known journeys",
+        "explanation": "Given downstream distance and time and upstream distance and time, first obtain d and s; then recover u and v.",
+        "method": "Use D/t on each leg separately; take half-sum or half-difference.",
+        "shortcut": "Distances need not match.",
+        "trap": "Do not average the two journey times to find current.",
+        "seconds": 35,
+        "example": "A boat travels 54 km downstream in 3 h and 48 km upstream in 4 h. Find current speed.",
+        "answer": "3",
+        "solution": "d=54/3=18; s=48/4=12; (18−12)/2=3 km/h.",
+        "variant": {
+          "question": "A boat travels 80 km downstream in 4 h and 50 km upstream in 5 h. Find still-water boat speed.",
+          "answer": "15",
+          "solution": "d=80/4=20; s=50/5=10; (20+10)/2=15 km/h."
+        },
+        "advanced": {
+          "question": "A boat travels 48 km downstream in 2 h and 72 km upstream in 6 h. Find current speed.",
+          "answer": "6",
+          "solution": "d=48/2=24; s=72/6=12; (24−12)/2=6 km/h."
+        },
+        "check": {
+          "question": "A boat travels 90 km downstream in 3 h and 36 km upstream in 2 h. Find still-water boat speed.",
+          "answer": "24",
+          "feedback": "d=90/3=30; s=36/2=18; (30+18)/2=24 km/h."
+        }
+      },
+      {
+        "id": "QA01-52-2",
+        "title": "Equal-distance time ratio",
+        "clue": "Equal-distance time ratio",
+        "explanation": "For a fixed distance, tUp:tDown=d:s=(u+v):(u−v).",
+        "method": "Invert the speed ratio to obtain the time ratio; solve for missing speed when needed.",
+        "shortcut": "If times are in ratio a:b, v/u=(a−b)/(a+b).",
+        "trap": "Upstream time is the larger term for positive current.",
+        "seconds": 35,
+        "example": "For equal distances, upstream time:downstream time=2:1. Boat speed in still water is 15 km/h. Find current speed.",
+        "answer": "5",
+        "solution": "v/u=(2−1)/(2+1); v=15×1/3=5 km/h.",
+        "variant": {
+          "question": "For equal distances, upstream time:downstream time=3:2. Boat speed in still water is 20 km/h. Find current speed.",
+          "answer": "4",
+          "solution": "v/u=(3−2)/(3+2); v=20×1/5=4 km/h."
+        },
+        "advanced": {
+          "question": "For equal distances, upstream time:downstream time=5:3. Boat speed in still water is 24 km/h. Find current speed.",
+          "answer": "6",
+          "solution": "v/u=(5−3)/(5+3); v=24×2/8=6 km/h."
+        },
+        "check": {
+          "question": "For equal distances, upstream time:downstream time=4:3. Boat speed in still water is 28 km/h. Find current speed.",
+          "answer": "4",
+          "feedback": "v/u=(4−3)/(4+3); v=28×1/7=4 km/h."
+        }
+      },
+      {
+        "id": "QA01-52-3",
+        "title": "Current from a known still-water speed and journey",
+        "clue": "Current from a known still-water speed and journey",
+        "explanation": "When u and a ground speed are known, v=d−u downstream or v=u−s upstream.",
+        "method": "Convert the stated journey distance and time into its ground speed before subtracting.",
+        "shortcut": "Use a positive difference for the stated direction.",
+        "trap": "A downstream speed below u is inconsistent with a positive aiding current.",
+        "seconds": 30,
+        "example": "A boat's still-water speed is 12 km/h. It travels 60 km downstream in 4 hours. Find current speed.",
+        "answer": "3",
+        "solution": "Ground speed=60/4=15; current=15−12=3 km/h.",
+        "variant": {
+          "question": "A boat's still-water speed is 15 km/h. It travels 30 km upstream in 3 hours. Find current speed.",
+          "answer": "5",
+          "solution": "Ground speed=30/3=10; current=15−10=5 km/h."
+        },
+        "advanced": {
+          "question": "A boat's still-water speed is 18 km/h. It travels 120 km downstream in 5 hours. Find current speed.",
+          "answer": "6",
+          "solution": "Ground speed=120/5=24; current=24−18=6 km/h."
+        },
+        "check": {
+          "question": "A boat's still-water speed is 20 km/h. It travels 32 km upstream in 2 hours. Find current speed.",
+          "answer": "4",
+          "feedback": "Ground speed=32/2=16; current=20−16=4 km/h."
+        }
+      },
+      {
+        "id": "QA01-52-4",
+        "title": "Raft and floating-object drift",
+        "clue": "Raft and floating-object drift",
+        "explanation": "An unpowered raft or floating object drifting with the current has ground speed v in the idealised model.",
+        "method": "Use distance=v×time for drift, or use drift speed as the current in boat equations.",
+        "shortcut": "A floating object provides a direct measurement of current speed.",
+        "trap": "Do not use the boat's still-water speed for an unpowered raft.",
+        "seconds": 30,
+        "example": "A raft drifts 6 km in 2 hours. A motorboat has still-water speed 12 km/h. Find hours for the motorboat to travel 45 km upstream.",
+        "answer": "5",
+        "solution": "Current=6/2=3; upstream speed=9; time=45/9=5 h.",
+        "variant": {
+          "question": "A raft drifts 20 km in 4 hours. A motorboat has still-water speed 15 km/h. Find hours for the motorboat to travel 40 km upstream.",
+          "answer": "4",
+          "solution": "Current=20/4=5; upstream speed=10; time=40/10=4 h."
+        },
+        "advanced": {
+          "question": "A raft drifts 18 km in 3 hours. A motorboat has still-water speed 18 km/h. Find hours for the motorboat to travel 72 km upstream.",
+          "answer": "6",
+          "solution": "Current=18/3=6; upstream speed=12; time=72/12=6 h."
+        },
+        "check": {
+          "question": "A raft drifts 20 km in 5 hours. A motorboat has still-water speed 20 km/h. Find hours for the motorboat to travel 64 km upstream.",
+          "answer": "4",
+          "feedback": "Current=20/5=4; upstream speed=16; time=64/16=4 h."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-53",
+    "title": "Advanced relative motion and changing currents",
+    "concepts": [
+      {
+        "id": "QA01-53-1",
+        "title": "Meeting boats in the same current",
+        "clue": "Meeting boats in the same current",
+        "explanation": "For two boats heading towards one another in the same uniform stream, ground closing speed=(uA+v)+(uB−v)=uA+uB, provided upstream progress is possible.",
+        "method": "Write each ground speed and add for approaching motion.",
+        "shortcut": "The uniform current cancels in relative speed.",
+        "trap": "The cancellation requires the same current for both boats.",
+        "seconds": 35,
+        "example": "Two boats start 90 km apart on the same river, moving toward each other. Their still-water speeds are 12 and 18 km/h; the current is 3 km/h. Find meeting time.",
+        "answer": "3",
+        "solution": "Closing speed=(12+3)+(18−3)=30; time=90/30=3 h.",
+        "variant": {
+          "question": "Two boats start 120 km apart on the same river, moving toward each other. Their still-water speeds are 15 and 25 km/h; the current is 5 km/h. Find meeting time.",
+          "answer": "3",
+          "solution": "Closing speed=(15+5)+(25−5)=40; time=120/40=3 h."
+        },
+        "advanced": {
+          "question": "Two boats start 100 km apart on the same river, moving toward each other. Their still-water speeds are 18 and 22 km/h; the current is 4 km/h. Find meeting time.",
+          "answer": "2.5",
+          "solution": "Closing speed=(18+4)+(22−4)=40; time=100/40=2.5 h."
+        },
+        "check": {
+          "question": "Two boats start 150 km apart on the same river, moving toward each other. Their still-water speeds are 20 and 30 km/h; the current is 6 km/h. Find meeting time.",
+          "answer": "3",
+          "feedback": "Closing speed=(20+6)+(30−6)=50; time=150/50=3 h."
+        }
+      },
+      {
+        "id": "QA01-53-2",
+        "title": "Overtaking a drifting object",
+        "clue": "Overtaking a drifting object",
+        "explanation": "A motorboat moving downstream at u+v overtakes a drifting object at v. Relative speed is u.",
+        "method": "Divide the initial separation by still-water boat speed.",
+        "shortcut": "Current cancels because it carries both objects equally.",
+        "trap": "Assume both follow the same line and current.",
+        "seconds": 35,
+        "example": "A downstream motorboat has still-water speed 12 km/h. A raft drifting at 3 km/h starts 24 km ahead. Find catch-up time in hours.",
+        "answer": "2",
+        "solution": "Relative speed=(12+3)−3=12; time=24/12=2 h.",
+        "variant": {
+          "question": "A downstream motorboat has still-water speed 15 km/h. A raft drifting at 5 km/h starts 45 km ahead. Find catch-up time in hours.",
+          "answer": "3",
+          "solution": "Relative speed=(15+5)−5=15; time=45/15=3 h."
+        },
+        "advanced": {
+          "question": "A downstream motorboat has still-water speed 18 km/h. A raft drifting at 6 km/h starts 27 km ahead. Find catch-up time in hours.",
+          "answer": "1.5",
+          "solution": "Relative speed=(18+6)−6=18; time=27/18=1.5 h."
+        },
+        "check": {
+          "question": "A downstream motorboat has still-water speed 20 km/h. A raft drifting at 4 km/h starts 50 km ahead. Find catch-up time in hours.",
+          "answer": "2.5",
+          "feedback": "Relative speed=(20+4)−4=20; time=50/20=2.5 h."
+        }
+      },
+      {
+        "id": "QA01-53-3",
+        "title": "Changing current over successive legs",
+        "clue": "Changing current over successive legs",
+        "explanation": "For piecewise constant current, use u±vᵢ for each segment and sum distances divided by corresponding ground speeds.",
+        "method": "Compute every segment separately and add its travel time.",
+        "shortcut": "Use the current value for the specific segment and travel direction.",
+        "trap": "An unweighted average current is generally not valid.",
+        "seconds": 40,
+        "example": "A boat with still-water speed 12 km/h travels 45 km downstream in a current of 3 km/h, then 32 km upstream in a current of 4 km/h. Find total hours.",
+        "answer": "7",
+        "solution": "45/15+32/8=3+4=7 h.",
+        "variant": {
+          "question": "A boat with still-water speed 15 km/h travels 60 km downstream in a current of 5 km/h, then 48 km upstream in a current of 3 km/h. Find total hours.",
+          "answer": "7",
+          "solution": "60/20+48/12=3+4=7 h."
+        },
+        "advanced": {
+          "question": "A boat with still-water speed 18 km/h travels 72 km downstream in a current of 6 km/h, then 56 km upstream in a current of 4 km/h. Find total hours.",
+          "answer": "7",
+          "solution": "72/24+56/14=3+4=7 h."
+        },
+        "check": {
+          "question": "A boat with still-water speed 20 km/h travels 96 km downstream in a current of 4 km/h, then 45 km upstream in a current of 5 km/h. Find total hours.",
+          "answer": "7",
+          "feedback": "96/24+45/15=4+3=7 h."
+        }
+      },
+      {
+        "id": "QA01-53-4",
+        "title": "Dropped object and turning boat",
+        "clue": "Dropped object and turning boat",
+        "explanation": "A drifting object and a boat share the same uniform current. In the water frame the object is stationary, so equal-speed outbound and return legs take equal times.",
+        "method": "Use the time before turning as the time needed to return to the object; drift distance=v×total elapsed time.",
+        "shortcut": "The current cancels in the boat's motion relative to the object.",
+        "trap": "Assume immediate turn, unchanged still-water speed and uniform current.",
+        "seconds": 45,
+        "example": "A boat moving downstream at 12 km/h in still water drops a floating object. After 30 minutes it immediately turns and returns at the same still-water speed. Current is 3 km/h. How far from the drop point in km does it retrieve the object?",
+        "answer": "3",
+        "solution": "Return relative time=0.5 h; drift distance=3×2×0.5=3 km.",
+        "variant": {
+          "question": "A boat moving downstream at 15 km/h in still water drops a floating object. After 36 minutes it immediately turns and returns at the same still-water speed. Current is 5 km/h. How far from the drop point in km does it retrieve the object?",
+          "answer": "6",
+          "solution": "Return relative time=0.6 h; drift distance=5×2×0.6=6 km."
+        },
+        "advanced": {
+          "question": "A boat moving downstream at 18 km/h in still water drops a floating object. After 45 minutes it immediately turns and returns at the same still-water speed. Current is 4 km/h. How far from the drop point in km does it retrieve the object?",
+          "answer": "6",
+          "solution": "Return relative time=0.75 h; drift distance=4×2×0.75=6 km."
+        },
+        "check": {
+          "question": "A boat moving downstream at 20 km/h in still water drops a floating object. After 30 minutes it immediately turns and returns at the same still-water speed. Current is 6 km/h. How far from the drop point in km does it retrieve the object?",
+          "answer": "6",
+          "feedback": "Return relative time=0.5 h; drift distance=6×2×0.5=6 km."
+        }
+      }
+    ]
+  }
+]
