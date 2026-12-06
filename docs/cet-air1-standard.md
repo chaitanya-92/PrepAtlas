@@ -71,3 +71,6 @@ Ten concepts with ten timed original MCQs each: data scale and units, fraction-t
 
 ### Data Interpretation — tabular data
 Eight concepts, 20 complete shared datasets with four timed original MCQs each, and 32 lesson examples/checks. Cover totals, shares, cross-category growth, linked sales and unit rates, profit margins, missing values and weighted success rates. Register shared-set practice for DI without mixing its sets into All LR chapters. Render accessible row/column headers and preserve tables in practice and CET reviews. Datasets are generated numerical variants; difficulty calibration and browser/CI verification remain outstanding.
+
+### Data Interpretation — bar graphs
+Eight concepts, 20 complete datasets with four timed original MCQs per set and 32 lesson examples/checks. Cover single, grouped, stacked and 100% stacked bars, scales, totals, growth comparisons, segment lengths, proportions, actual counts and weighted shares. A shared responsive SVG renderer provides zero baselines, legends, axis ticks, optional value labels, per-bar descriptions and an accessible data table. Charts remain available in practice and CET review. Numerical calculations were independently checked; generated variants and difficulty labels require external calibration, and full build/browser verification is pending.
