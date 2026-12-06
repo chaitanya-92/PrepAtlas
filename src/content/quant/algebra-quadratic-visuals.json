@@ -1,0 +1,456 @@
+{
+  "QA03-15-1": {
+    "steps": [
+      "Find root sum and product",
+      "Match signed factor pair",
+      "Check roots in original equation"
+    ],
+    "prevention": "Factor constants are negatives of the roots.",
+    "trace": [
+      "Root sum=2, product=-8. Factor (x−4)(x+2)=0. Larger root=4."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Root sum",
+        "2"
+      ],
+      [
+        "Root product",
+        "-8"
+      ],
+      [
+        "Roots",
+        "-2, 4"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-15-2": {
+    "steps": [
+      "Calculate AC",
+      "Split the middle coefficient",
+      "Factor and solve"
+    ],
+    "prevention": "Do not assume roots are integers when A≠1.",
+    "trace": [
+      "AC=-12. Split B=4−3. Factor (2x−3)(x+2)=0. Positive root=3/2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "AC",
+        "-12"
+      ],
+      [
+        "Middle terms",
+        "4, −3"
+      ],
+      [
+        "Factors",
+        "(2x−3)(x+2)"
+      ],
+      [
+        "Answer",
+        "3/2"
+      ]
+    ]
+  },
+  "QA03-15-3": {
+    "steps": [
+      "Calculate discriminant",
+      "Simplify radical",
+      "Apply both signs"
+    ],
+    "prevention": "The denominator 2A divides the entire numerator.",
+    "trace": [
+      "D=8=4×2. Quadratic formula gives x=2±√2, so k=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Discriminant",
+        "8"
+      ],
+      [
+        "Roots",
+        "2 ± √2"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-16-1": {
+    "steps": [
+      "Verify quadratic coefficient is nonzero",
+      "Calculate D",
+      "Classify real roots"
+    ],
+    "prevention": "A repeated root counts as one distinct solution.",
+    "trace": [
+      "D=6²−4×1×11=-8. Negative discriminant gives 0 distinct real roots."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "B²",
+        "36"
+      ],
+      [
+        "4AC",
+        "44"
+      ],
+      [
+        "D",
+        "-8"
+      ],
+      [
+        "Answer",
+        "0"
+      ]
+    ]
+  },
+  "QA03-16-2": {
+    "steps": [
+      "Write the discriminant in the parameter",
+      "Set discriminant to zero",
+      "Verify quadratic degree"
+    ],
+    "prevention": "If the parameter changes A, exclude cases reducing the degree.",
+    "trace": [
+      "D=4²−4×1k=0; k=4. The equation is 1(x−2)²=0."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "B²",
+        "16"
+      ],
+      [
+        "4A",
+        "4"
+      ],
+      [
+        "Repeated root",
+        "2"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-16-3": {
+    "steps": [
+      "Check real-root condition",
+      "Check root sum and product",
+      "Apply required sign condition"
+    ],
+    "prevention": "Positive sum and product alone do not guarantee real roots.",
+    "trace": [
+      "D=1≥0; sum=5, product=6>0. Both roots positive. Count=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Discriminant",
+        "1"
+      ],
+      [
+        "Sum",
+        "5"
+      ],
+      [
+        "Product",
+        "6"
+      ],
+      [
+        "Answer",
+        "2"
+      ]
+    ]
+  },
+  "QA03-17-1": {
+    "steps": [
+      "Compute S and P",
+      "Select symmetric identity",
+      "Evaluate without individual roots"
+    ],
+    "prevention": "Normalize by A before using Vieta's formulas.",
+    "trace": [
+      "S=6, P=8. S²−2P=36−16=20."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Root sum",
+        "6"
+      ],
+      [
+        "Root product",
+        "8"
+      ],
+      [
+        "Answer",
+        "20"
+      ]
+    ]
+  },
+  "QA03-17-2": {
+    "steps": [
+      "Find original root sum and product",
+      "Transform both",
+      "Form the new quadratic"
+    ],
+    "prevention": "Do not shift only one root when both are transformed.",
+    "trace": [
+      "New product=P+1S+1²=6+5+1=12. New sum=7."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Original sum",
+        "5"
+      ],
+      [
+        "Original product",
+        "6"
+      ],
+      [
+        "New sum",
+        "7"
+      ],
+      [
+        "Answer",
+        "12"
+      ]
+    ]
+  },
+  "QA03-17-3": {
+    "steps": [
+      "Read root sum and product",
+      "Convert target expression",
+      "Check nonzero denominators"
+    ],
+    "prevention": "Do not infer the signed difference without specifying root order.",
+    "trace": [
+      "(α²+β²)/(αβ)=(S²−2P)/P=20/8=5/2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Sum",
+        "6"
+      ],
+      [
+        "Product",
+        "8"
+      ],
+      [
+        "Sum of squares",
+        "20"
+      ],
+      [
+        "Answer",
+        "5/2"
+      ]
+    ]
+  },
+  "QA03-18-1": {
+    "steps": [
+      "Complete the square",
+      "Identify vertex coordinates",
+      "Determine opening direction"
+    ],
+    "prevention": "The sign of A determines whether the extremum is minimum or maximum.",
+    "trace": [
+      "Complete the square: 1(x−2)² + 3. Extremum=3 at x=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Vertex x",
+        "2"
+      ],
+      [
+        "Opening",
+        "Up"
+      ],
+      [
+        "Vertex y",
+        "3"
+      ],
+      [
+        "Answer",
+        "3"
+      ]
+    ]
+  },
+  "QA03-18-2": {
+    "steps": [
+      "Equate the two functions",
+      "Use the difference quadratic",
+      "Recover intersection or tangent condition"
+    ],
+    "prevention": "Use the discriminant of the difference, not the parabola alone.",
+    "trace": [
+      "Difference 1x²−4x−c=0. Discriminant=16+4c=0, so c=-4; tangency at x=2."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Slope",
+        "4"
+      ],
+      [
+        "Discriminant constant",
+        "16"
+      ],
+      [
+        "Tangency x",
+        "2"
+      ],
+      [
+        "Answer",
+        "-4"
+      ]
+    ]
+  },
+  "QA03-18-3": {
+    "steps": [
+      "Factor and order roots",
+      "Draw sign regions",
+      "Count or select allowed values"
+    ],
+    "prevention": "Do not include roots in strict inequalities.",
+    "trace": [
+      "Roots -2,3. Upward parabola is negative between roots; endpoints excluded. Count=4."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Left root",
+        "-2"
+      ],
+      [
+        "Right root",
+        "3"
+      ],
+      [
+        "Endpoints",
+        "Excluded"
+      ],
+      [
+        "Answer",
+        "4"
+      ]
+    ]
+  },
+  "QA03-19-1": {
+    "steps": [
+      "Translate perimeter into sum",
+      "Use area as product",
+      "Choose valid positive dimension"
+    ],
+    "prevention": "Reject negative lengths and ensure the requested dimension is identified.",
+    "trace": [
+      "Length+width=11, product=24. Solve t²−11t+24=0; dimensions 8,3. Longer=8."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Half perimeter",
+        "11"
+      ],
+      [
+        "Area",
+        "24"
+      ],
+      [
+        "Sides",
+        "8, 3"
+      ],
+      [
+        "Answer",
+        "8"
+      ]
+    ]
+  },
+  "QA03-19-2": {
+    "steps": [
+      "Record original denominator restrictions",
+      "Solve the resulting quadratic",
+      "Reject invalid candidates"
+    ],
+    "prevention": "Never count a root solely because it solves the transformed equation.",
+    "trace": [
+      "Original domain x≠4. Numerator=(x−4)(x−1); candidates 4,1. Reject 4; valid root=1."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Forbidden value",
+        "4"
+      ],
+      [
+        "Numerator roots",
+        "4, 1"
+      ],
+      [
+        "Valid root",
+        "1"
+      ],
+      [
+        "Answer",
+        "1"
+      ]
+    ]
+  }
+}
