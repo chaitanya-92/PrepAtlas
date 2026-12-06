@@ -89,34 +89,37 @@
     }
   },
   "geometryReadiness": {
-    "status": "planned-curriculum-complete-not-calibrated",
+    "status": "numerical-answer-verification-complete-external-calibration-pending",
     "concepts": 80,
     "practiceQuestions": 800,
     "targetFreshAccuracyPercent": 95,
     "stretchFreshAccuracyPercent": 98,
     "independentHoldoutStatus": "pending",
     "pyqVerificationStatus": "pending",
-    "note": "800 original training items across eight parts; generated numeric variants are not independent mastery evidence. Full build and external difficulty verification remain pending."
+    "note": "All planned original MCQ answers recalculated in batches; regression tests committed. Complete written-solution, diagram, build and external difficulty review remain pending.",
+    "numericalAnswerChecks": 800
   },
   "mensurationReadiness": {
-    "status": "planned-curriculum-complete-not-calibrated",
+    "status": "numerical-answer-verification-complete-external-calibration-pending",
     "concepts": 40,
     "practiceQuestions": 400,
     "targetFreshAccuracyPercent": 95,
     "stretchFreshAccuracyPercent": 98,
     "independentHoldoutStatus": "pending",
     "pyqVerificationStatus": "pending",
-    "note": "400 original training questions across four parts; generated numeric variants are not independent mastery evidence. Build, browser tests and external calibration remain pending."
+    "note": "All planned original MCQ answers recalculated in batches; regression tests committed. Complete written-solution, diagram, build and external difficulty review remain pending.",
+    "numericalAnswerChecks": 400
   },
   "modernMathematicsReadiness": {
-    "status": "planned-curriculum-complete-not-calibrated",
+    "status": "numerical-answer-verification-complete-external-calibration-pending",
     "concepts": 54,
     "practiceQuestions": 540,
     "targetFreshAccuracyPercent": 95,
     "stretchFreshAccuracyPercent": 98,
     "independentHoldoutStatus": "pending",
     "pyqVerificationStatus": "pending",
-    "note": "540 original training questions across six parts; generated variants are not independent mastery evidence. External review, build and browser validation pending."
+    "note": "All planned original MCQ answers recalculated in batches; regression tests committed. Complete written-solution, diagram, build and external difficulty review remain pending.",
+    "numericalAnswerChecks": 540
   },
   "curriculumDevelopment": {
     "status": "planned-content-complete-validation-pending",
@@ -243,5 +246,54 @@
       "regressionRun": false,
       "productionBuildRun": false
     }
+  },
+  "numericalVerification": {
+    "status": "all-planned-original-mcq-banks-checked",
+    "checkedOn": "2026-12-06",
+    "ordinaryQuestions": 6960,
+    "holdoutQuestions": 120,
+    "total": 7080,
+    "chapters": [
+      {
+        "chapter": "Arithmetic",
+        "checked": 2040
+      },
+      {
+        "chapter": "Number Systems",
+        "checked": 1000
+      },
+      {
+        "chapter": "Algebra",
+        "checked": 1500
+      },
+      {
+        "chapter": "Data Interpretation",
+        "checked": 800,
+        "includesHoldout": 120
+      },
+      {
+        "chapter": "Geometry",
+        "checked": 800
+      },
+      {
+        "chapter": "Mensuration",
+        "checked": 400
+      },
+      {
+        "chapter": "Modern Mathematics",
+        "checked": 540
+      }
+    ],
+    "method": "Separate prompt- or dataset-derived computations executed in batches; unique matching option checked; regression files committed.",
+    "limits": [
+      "Not a complete written-solution or lesson-formula audit.",
+      "No repository-wide test suite, typecheck, native audit, UI or production build run in this verification session.",
+      "Official PYQ import and final keys incomplete; external difficulty calibration and learner performance evidence pending."
+    ],
+    "latestCommits": [
+      "1e4bcd3bfd2e5bb7eaea5467a408cad49cbbbd9d",
+      "9cebff0a1135ccfad2602558a83f94b44701a337",
+      "fb0564ec8c892ef3750e8ae46832cd3c77da1702"
+    ]
   }
 }
