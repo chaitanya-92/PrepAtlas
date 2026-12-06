@@ -1,11 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {dayGoal,totalMinutes,commitments,mockMinutes,startDate,shift,chapterPriority,calendarBudget,calendarHorizon,redistributeBacklog} from '../src/content/mca-plan.mjs';
+import {dayGoal,totalMinutes,mockMinutes,startDate,shift,chapterPriority,calendarBudget,calendarHorizon,redistributeBacklog} from '../src/content/mca-plan.mjs';
 import {buildPlan,taskRemaining} from '../src/content/adaptive-plan.mjs';
 import fs from 'node:fs';
-test('MCA dates, collisions and protected preparation limits',()=>{
- assert.equal(commitments('2026-12-28').conflict,true);assert.equal(commitments('2026-12-30').items.length,2);assert.equal(commitments('2026-12-31').conflict,false);
- assert.match(commitments('2027-01-04','Web Development').items[0],/Web Development.*09:30/);
+test('Date-specific CET budgets preserve reduced availability and examination windows',()=>{
+ assert.equal(dayGoal('2026-12-19',840),180);assert.equal(dayGoal('2026-12-20',840),180);assert.equal(dayGoal('2026-12-26',840),120);assert.equal(dayGoal('2026-12-31',840),120);assert.equal(dayGoal('2027-01-01',840),240);assert.equal(dayGoal('2027-01-02',840),180);assert.equal(dayGoal('2027-01-03',840),240);assert.equal(dayGoal('2027-01-04',840),180);
  assert.equal(dayGoal('2026-12-28',840),120);assert.equal(dayGoal('2027-01-28',840),0);assert.equal(dayGoal('2026-12-07',840),660);
  assert.equal(dayGoal('2026-12-07',600,{'2026-12-07':0}),0);
  assert.equal(totalMinutes(startDate,shift(startDate,1),600),600);
