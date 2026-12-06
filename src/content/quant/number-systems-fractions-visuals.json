@@ -1,0 +1,316 @@
+{
+  "QA02-29-1": {
+    "steps": [
+      "Check denominator signs",
+      "Cross multiply",
+      "Use the sign of the difference"
+    ],
+    "prevention": "Cross multiplication must preserve inequality direction.",
+    "trace": [
+      "5×12−7×9=-3. Its sign tells which fraction is larger."
+    ],
+    "table": [
+      [
+        "Cross product",
+        "Value"
+      ],
+      [
+        "First × second denominator",
+        "60"
+      ],
+      [
+        "Second × first denominator",
+        "63"
+      ],
+      [
+        "Difference",
+        "-3"
+      ]
+    ]
+  },
+  "QA02-29-2": {
+    "steps": [
+      "Multiply and cancel first",
+      "Find common denominator",
+      "Combine and reduce"
+    ],
+    "prevention": "Check operation precedence.",
+    "trace": [
+      "Product=2/21. Add using denominator 315: 156/315=52/105."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Fraction"
+      ],
+      [
+        "Product",
+        "2/21"
+      ],
+      [
+        "Common numerator",
+        "156"
+      ],
+      [
+        "Reduced result",
+        "52/105"
+      ]
+    ]
+  },
+  "QA02-29-3": {
+    "steps": [
+      "Simplify top expression",
+      "Simplify bottom expression",
+      "Multiply by reciprocal"
+    ],
+    "prevention": "Do not invert the entire expression by mistake.",
+    "trace": [
+      "Sum=26/35. Multiply by reciprocal 9/2; result=117/35."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Fraction"
+      ],
+      [
+        "Sum",
+        "26/35"
+      ],
+      [
+        "Reciprocal",
+        "9/2"
+      ],
+      [
+        "Reduced result",
+        "117/35"
+      ]
+    ]
+  },
+  "QA02-30-1": {
+    "steps": [
+      "Count fractional places",
+      "Write integer over power of ten",
+      "Reduce by HCF"
+    ],
+    "prevention": "Keep leading fractional zeros in the place count.",
+    "trace": [
+      "There are 2 fractional digits; 137/100=137/100."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Fractional digits",
+        "2"
+      ],
+      [
+        "Raw fraction",
+        "137/100"
+      ],
+      [
+        "Reduced",
+        "137/100"
+      ]
+    ]
+  },
+  "QA02-30-2": {
+    "steps": [
+      "Identify repeating block length",
+      "Multiply and subtract to remove tail",
+      "Reduce fraction"
+    ],
+    "prevention": "A block such as 03 has two digits.",
+    "trace": [
+      "Let x be the decimal. Subtract 10^0x from 10^2x: 99x=3. Thus x=1/33."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Prefix length",
+        "0"
+      ],
+      [
+        "Repeating length",
+        "2"
+      ],
+      [
+        "Numerator",
+        "3"
+      ],
+      [
+        "Denominator",
+        "99"
+      ],
+      [
+        "Reduced",
+        "1/33"
+      ]
+    ]
+  },
+  "QA02-30-3": {
+    "steps": [
+      "Separate prefix and repeat block",
+      "Subtract shifted equations",
+      "Reduce over nines then zeros"
+    ],
+    "prevention": "Only subtract the nonrepeating prefix from the concatenation.",
+    "trace": [
+      "Let x be the decimal. Subtract 10^1x from 10^2x: 90x=15. Thus x=1/6."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Prefix length",
+        "1"
+      ],
+      [
+        "Repeating length",
+        "1"
+      ],
+      [
+        "Numerator",
+        "15"
+      ],
+      [
+        "Denominator",
+        "90"
+      ],
+      [
+        "Reduced",
+        "1/6"
+      ]
+    ]
+  },
+  "QA02-31-1": {
+    "steps": [
+      "Reduce fraction",
+      "Count powers of 2 and 5",
+      "Check other factors and maximal exponent"
+    ],
+    "prevention": "If other primes remain, the decimal does not terminate.",
+    "trace": [
+      "Reduced fraction 1/2; denominator has 1 factors of 2 and 0 factors of 5, with remaining factor 1. Minimum=max(1,0)=1."
+    ],
+    "table": [
+      [
+        "Check",
+        "Value"
+      ],
+      [
+        "Reduced denominator",
+        "2"
+      ],
+      [
+        "Power of 2",
+        "1"
+      ],
+      [
+        "Power of 5",
+        "0"
+      ],
+      [
+        "Remaining factor",
+        "1"
+      ],
+      [
+        "Answer",
+        "1"
+      ]
+    ]
+  },
+  "QA02-31-2": {
+    "steps": [
+      "Reduce and remove 2/5 factors",
+      "Track residues modulo remaining denominator",
+      "Stop at first return to 1"
+    ],
+    "prevention": "A terminating decimal has no repeating period in the usual finite representation.",
+    "trace": [
+      "Reduced denominator 3; remove factors of 2 and 5 to get 3. First return of 10^t modulo 3 to 1 occurs at t=1."
+    ],
+    "table": [
+      [
+        "Check",
+        "Value"
+      ],
+      [
+        "Reduced denominator",
+        "3"
+      ],
+      [
+        "Coprime part",
+        "3"
+      ],
+      [
+        "First return exponent",
+        "1"
+      ]
+    ]
+  },
+  "QA02-32-1": {
+    "steps": [
+      "Scale interval to target denominator",
+      "Find strict integer bounds",
+      "Count valid numerators"
+    ],
+    "prevention": "Check exact integer endpoints.",
+    "trace": [
+      "Strict bounds give 6≤k≤14; count=9."
+    ],
+    "table": [
+      [
+        "Bound",
+        "Value"
+      ],
+      [
+        "First numerator",
+        "6"
+      ],
+      [
+        "Last numerator",
+        "14"
+      ],
+      [
+        "Count",
+        "9"
+      ]
+    ]
+  },
+  "QA02-32-2": {
+    "steps": [
+      "Convert to exact integer ratios",
+      "Cancel powers of ten",
+      "Reduce final fraction"
+    ],
+    "prevention": "Keep units and place value consistent.",
+    "trace": [
+      "(125/10^2) ÷ (25/10^1) × 10^1 = 12500/2500=5."
+    ],
+    "table": [
+      [
+        "Stage",
+        "Value"
+      ],
+      [
+        "Numerator",
+        "12500"
+      ],
+      [
+        "Denominator",
+        "2500"
+      ],
+      [
+        "Reduced",
+        "5"
+      ]
+    ]
+  }
+}
