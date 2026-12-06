@@ -613,3 +613,21 @@ test('Para Completion AIR 1 batch 1: 39 contextual gaps across all 13 concepts',
  assert.equal(ids.size,65);assert.equal(keys.size,65);assert.equal(stems.size,117);assert.ok(slots.every(n=>n===7||n===8));assert.ok(lessons.every(c=>counts[c.id]===3));
  assert.deepEqual(formats,{"opening-sentence-completion":3,"middle-sentence-completion":30,"closing-sentence-completion":6});assert.ok(lessons.every(c=>[...prior,...bank].filter(q=>q.concept===c.id).length===5));
 });
+
+
+test('Para Completion AIR 1 batch 2: 39 contextual gaps and qualified endings',()=>{
+ const bank=read('varc/para-completion-air1-batch2.json'),prior=['para-completion-practice','para-completion-air1-batch1'].flatMap(f=>read('varc/'+f+'.json')),lessons=read('varc/para-completion.json').flatMap(m=>m.concepts);
+ const ids=new Set(prior.map(q=>q.id)),keys=new Set(prior.map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))),stems=new Set([...prior.map(q=>q.prompt.split('\n')[1]),...lessons.flatMap(c=>[c.example,c.variant.question,c.advanced.question,c.check.question].map(s=>s.split('\n')[1]))]),slots=[0,0,0,0,0],counts={},formats={};
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes("import paraCompletionAir1Batch2 from './varc/para-completion-air1-batch2.json'"));assert.ok(index.includes('questions:[...paraCompletionPractice,...paraCompletionAir1Batch1,...paraCompletionAir1Batch2'));
+ assert.equal(bank.length,39);
+ for(const q of bank){const p=q.prompt.split('\n')[1],key=q.prompt+'\n'+q.options.slice().sort().join('|');assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));
+  assert.ok(!ids.has(q.id)&&!keys.has(key)&&!stems.has(p));ids.add(q.id);keys.add(key);stems.add(p);
+  assert.equal(p.split('___').length,2);assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution.includes('Completed paragraph: '+p.replace('___',q.answer)));assert.ok(q.solution.split('\n\n')[0].length>=100);
+  assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(['Medium','Hard'].includes(q.difficulty));assert.ok(q.expected>=45&&q.expected<=60);
+  assert.equal(q.format,(p.startsWith('___')?'opening':p.endsWith('___')?'closing':'middle')+'-sentence-completion');
+  slots[q.options.indexOf(q.answer)]++;counts[q.concept]=(counts[q.concept]||0)+1;formats[q.format]=(formats[q.format]||0)+1;
+ }
+ assert.equal(ids.size,104);assert.equal(keys.size,104);assert.equal(stems.size,156);assert.deepEqual(slots,[7,8,8,8,8]);assert.ok(lessons.every(c=>counts[c.id]===3));
+ assert.deepEqual(formats,{"opening-sentence-completion":3,"middle-sentence-completion":25,"closing-sentence-completion":11});assert.ok(lessons.every(c=>[...prior,...bank].filter(q=>q.concept===c.id).length===8));
+});
