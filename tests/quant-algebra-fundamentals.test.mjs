@@ -30,5 +30,5 @@ test('Algebra fundamentals: 168 checked exercises and 120 timed MCQs',()=>{
  for(const q of bank){assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.equal(q.source,'original-training');slots[q.options.indexOf(q.answer)]++}
  }
  assert.equal(prompts.size,168);assert.deepEqual(slots,[24,24,24,24,24]);
- const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes("makePart('Algebra','Algebraic Fundamentals and Identities',1,quantAlgebra"));assert.ok(index.includes('questions:quantAlgebraPractice as Question[]'));
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes("makePart('Algebra','Algebraic Fundamentals and Identities',1,quantAlgebra"));assert.match(index,/questions:\[\.\.\.quantAlgebraPractice(?:,|\])/);
 });

@@ -68,3 +68,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Algebra Part 01 — Algebraic Fundamentals and Identities
 12 concepts, 36 worked examples, 12 recall checks, 120 timed five-option MCQs, 12 approach maps and worked tables, plus square-area and telescoping SVG explanations. 168 exercise values checked; independent regression included. Quant total: 312 concepts, 936 worked examples, 312 recall assessments and 1416 timed MCQs. Algebra initial bank: 120/500. Original training items, provisional difficulty; independent educator review and further diverse questions pending.
+
+### Algebra Part 02 — Linear Equations
+12 concepts, 36 worked examples, 12 recall assessments, 120 timed MCQs, 12 approach maps and calculation tables, and two responsive balance and parameter diagrams. 168 exercise values checked; substitution and enumeration regression included. Algebra total: 24 concepts, 240 timed MCQs. Quant total: 324 concepts, 972 worked examples, 324 recalls, 1536 timed MCQs. Original training items; independent educator review, difficulty calibration and broader question diversity pending.

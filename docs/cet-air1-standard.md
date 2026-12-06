@@ -35,3 +35,6 @@ Fourteen lessons combine remainder restrictions, HCF/LCM optimization, terminati
 
 ### Algebra fundamentals
 Teach signed substitution, coefficients, square/cube identities, factorisation, domain-safe cancellation, reciprocal and symmetric power recurrences, telescoping and mixed expressions. Each of 12 concepts has ten timed questions; verify 168 exercises using direct substitution, exact rational sums or alternative calculations. Include area and cancellation visuals. Difficulty remains provisional; some questions are parameter variants.
+
+### Linear equations
+Twelve concepts with ten distinct timed items each: equivalent operations, brackets, fractions, exclusions, parameter cases, rearrangement, consecutive integers, ages, tariffs, mixtures, reverse operations and restricted absolute-value equations. Use substitution checks and responsive balance and parameter visuals. Some stems are parameter variants; difficulty is provisional.

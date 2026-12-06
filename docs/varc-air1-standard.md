@@ -79,3 +79,7 @@ Added 25 original PYQ-pattern MCQs across five 350–550-word passages, business
 ## Vocabulary expansion batch 3
 
 50 original CET-pattern questions: 10 collocations, 10 confusables, 10 polysemy, five connotation/register, five intensity and 10 advanced contextual discrimination. British parliamentary sense of table explicitly identified; disinterested's impartial sense specified. All question identities and option sets checked, balanced answer slots, 20–30-second internal targets. Existing provider benchmarks reused, no new PYQ audit/import or official key verification. Difficulty provisional and independent educational review pending. Vocabulary 174/400; timed VARC 662/2090. Next: roots, prefixes, suffixes, word families, one-word substitutions and spelling. No other subject or UI changes.
+
+## Vocabulary expansion batch 4
+
+Added 50 original five-option MCQs, ten each on classical roots, prefixes, suffixes/word families, one-word substitutions and spelling. Internal timing 20–25 seconds; author-estimated difficulty. Reused the documented 2025 Slot 1 format benchmark, no additional actual PYQ import or official key verification. Corrected six malformed distractor sets in batch 3 without changing question IDs or correct answer positions, and made historical vocabulary registration tests append-safe after CI failure on the obsolete batch-2 registration assertion. Vocabulary 224/400; timed VARC 712/2090. Independent review and calibration pending. Next: contextual fillers and targeted coverage gaps. No other subject or UI changes.
