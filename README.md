@@ -41,3 +41,6 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 
 ## Quantitative Aptitude — Arithmetic parts 1–9
 136 original concepts, 408 worked examples, 136 recall checks and 272 timed five-option MCQs. Covers Speed Maths, Percentages, Ratios, Averages, Profit/Loss, Interest, Mixtures, Ages and Time/Work. Part 09 adds 20 concepts including LCM, combined rates, alternate schedules, workforce changes and wages. Remaining arithmetic parts and other Quant chapters are outlines. Editorial and native verification pending.
+
+### Arithmetic Part 10 — Pipes and Cisterns
+16 original concepts, 48 worked examples, 16 recall checks and 32 timed five-option MCQs. Covers net flow, leakage, partially filled tanks, alternating pipes, changing rates and unit conversions. Cumulative: 152 concepts, 456 worked examples, 152 recalls and 304 timed MCQs. Remaining parts and editorial verification pending.

@@ -50,3 +50,6 @@ The reproducible bank contains 790 added questions and 46 four-question shared-s
 
 ### Quant Arithmetic parts 1–9
 136 original concepts with 816 numeric reference-value checks (544 lesson/recall and 272 practice answers). Time and Work adds 20 concepts, 60 worked examples, 20 recalls and 40 timed MCQs. Fixed-value regression tests included. Fractional final working days are allowed in schedule problems. Timing and difficulty are provisional, not official PYQs; independent educational review pending.
+
+### Pipes and Cisterns
+16 original concepts with 96 numeric reference-value checks (64 lesson/recall answers and 32 practice answers). Fixed-value regression tests included. Constant flow and fractional final shifts are assumed where stated. Cumulative arithmetic parts 1–10: 912 answer checks. Independent educational review remains pending.
