@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "QA06-13",
+    "title": "Probability foundations and event algebra",
+    "concepts": [
+      {
+        "id": "QA06-13-1",
+        "title": "Sample spaces",
+        "clue": "Sample spaces",
+        "explanation": "For equally likely elementary outcomes, P(E)=favourable/total. Probability lies between 0 and 1.",
+        "method": "Count actual elementary outcomes, not unequal-probability categories.",
+        "shortcut": "Count actual elementary outcomes, not unequal-probability categories.",
+        "trap": "A sum of two dice is not an equally likely category.",
+        "seconds": 30,
+        "example": "An integer is selected uniformly from 1 through 20. Find the probability that it is divisible by 2.",
+        "answer": "1/2",
+        "solution": "Count favourable integers: 10 of 20. P=10/20=1/2.",
+        "variant": {
+          "question": "An integer is selected uniformly from 1 through 23. Find the probability that it is not divisible by 3.",
+          "answer": "16/23",
+          "solution": "Count favourable integers: 16 of 23. P=16/23=16/23."
+        },
+        "advanced": {
+          "question": "An integer is selected uniformly from 1 through 26. Find the probability that it is at most 4.",
+          "answer": "2/13",
+          "solution": "Count favourable integers: 4 of 26. P=4/26=2/13."
+        },
+        "check": {
+          "question": "An integer is selected uniformly from 1 through 29. Find the probability that it is divisible by 5.",
+          "answer": "5/29",
+          "feedback": "Count favourable integers: 5 of 29. P=5/29=5/29."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Range",
+                "1–20"
+              ],
+              [
+                "Condition",
+                "Multiple of 2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Range",
+                "1–23"
+              ],
+              [
+                "Condition",
+                "Not a multiple of 3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Range",
+                "1–26"
+              ],
+              [
+                "Condition",
+                "At most 4"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "given"
+              ],
+              [
+                "Range",
+                "1–29"
+              ],
+              [
+                "Condition",
+                "Multiple of 5"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-13-2",
+        "title": "Complements and unions",
+        "clue": "Complements and unions",
+        "explanation": "P(Aᶜ)=1−P(A); P(A∪B)=P(A)+P(B)−P(A∩B).",
+        "method": "For at least one event, subtract neither; subtract intersection once for a union.",
+        "shortcut": "For at least one event, subtract neither; subtract intersection once for a union.",
+        "trap": "Mutual exclusion does not imply independence.",
+        "seconds": 40,
+        "example": "Of 50 students, 15 study French, 10 German and 4 both. Find the probability a uniformly chosen student studies at least one language.",
+        "answer": "21/50",
+        "solution": "Union count=15+10−4=21; requested count=21. P=21/50=21/50.",
+        "variant": {
+          "question": "Of 55 students, 16 study French, 12 German and 5 both. Find the probability a uniformly chosen student studies neither language.",
+          "answer": "32/55",
+          "solution": "Union count=16+12−5=23; requested count=32. P=32/55=32/55."
+        },
+        "advanced": {
+          "question": "Of 60 students, 17 study French, 14 German and 6 both. Find the probability a uniformly chosen student studies exactly one language.",
+          "answer": "19/60",
+          "solution": "Union count=17+14−6=25; requested count=19. P=19/60=19/60."
+        },
+        "check": {
+          "question": "Of 65 students, 18 study French, 16 German and 4 both. Find the probability a uniformly chosen student studies at least one language.",
+          "answer": "6/13",
+          "feedback": "Union count=18+16−4=30; requested count=30. P=30/65=6/13."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "venn"
+              ],
+              [
+                "Total",
+                "50"
+              ],
+              [
+                "French",
+                "15"
+              ],
+              [
+                "German",
+                "10"
+              ],
+              [
+                "Both",
+                "4"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "venn"
+              ],
+              [
+                "Total",
+                "55"
+              ],
+              [
+                "French",
+                "16"
+              ],
+              [
+                "German",
+                "12"
+              ],
+              [
+                "Both",
+                "5"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "venn"
+              ],
+              [
+                "Total",
+                "60"
+              ],
+              [
+                "French",
+                "17"
+              ],
+              [
+                "German",
+                "14"
+              ],
+              [
+                "Both",
+                "6"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "venn"
+              ],
+              [
+                "Total",
+                "65"
+              ],
+              [
+                "French",
+                "18"
+              ],
+              [
+                "German",
+                "16"
+              ],
+              [
+                "Both",
+                "4"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-14",
+    "title": "Independent and dependent trials",
+    "concepts": [
+      {
+        "id": "QA06-14-1",
+        "title": "Independent repeated trials",
+        "clue": "Independent repeated trials",
+        "explanation": "For independent trials multiply probabilities. With common success probability p, P(X=k)=nCk p^k(1−p)^(n−k).",
+        "method": "Count success positions and use the complement for at least one.",
+        "shortcut": "Count success positions and use the complement for at least one.",
+        "trap": "Do not apply the binomial model to dependent trials.",
+        "seconds": 45,
+        "example": "A fair 3-sided die numbered 1 to 3 is rolled independently 2 times. Find probability of never rolling 1.",
+        "answer": "4/9",
+        "solution": "Total strings=9; no 1: (3-1)^2=4. P=4/9=4/9.",
+        "variant": {
+          "question": "A fair 4-sided die numbered 1 to 4 is rolled independently 2 times. Find probability of rolling 1 at least once.",
+          "answer": "7/16",
+          "solution": "Total strings=16; at least one: 16−9=7. P=7/16=7/16."
+        },
+        "advanced": {
+          "question": "A fair 5-sided die numbered 1 to 5 is rolled independently 2 times. Find probability of rolling 1 exactly 1 time(s).",
+          "answer": "8/25",
+          "solution": "Total strings=25; exactly 1: 2C1×4^1=8. P=8/25=8/25."
+        },
+        "check": {
+          "question": "A fair 6-sided die numbered 1 to 6 is rolled independently 3 times. Find probability of never rolling 1.",
+          "answer": "125/216",
+          "feedback": "Total strings=216; no 1: (6-1)^3=125. P=125/216=125/216."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Faces",
+                "3"
+              ],
+              [
+                "Trials",
+                "2"
+              ],
+              [
+                "Target",
+                "1"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Faces",
+                "4"
+              ],
+              [
+                "Trials",
+                "2"
+              ],
+              [
+                "Target",
+                "1"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Faces",
+                "5"
+              ],
+              [
+                "Trials",
+                "2"
+              ],
+              [
+                "Target",
+                "1"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Faces",
+                "6"
+              ],
+              [
+                "Trials",
+                "3"
+              ],
+              [
+                "Target",
+                "1"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-14-2",
+        "title": "Dependent draws",
+        "clue": "Dependent draws",
+        "explanation": "P(A∩B)=P(A)P(B|A). Without replacement, update the population after each draw.",
+        "method": "For one of each colour, count both possible orders.",
+        "shortcut": "For one of each colour, count both possible orders.",
+        "trap": "Never keep the denominator fixed for nonreplacement draws.",
+        "seconds": 45,
+        "example": "A bag contains 3 red and 5 blue balls. Two are drawn uniformly without replacement. Find probability both are red.",
+        "answer": "3/28",
+        "solution": "Ordered outcomes=8×7; favourable=3×2=6. P=6/56=3/28.",
+        "variant": {
+          "question": "A bag contains 4 red and 6 blue balls. Two are drawn uniformly without replacement. Find probability one is red and one blue.",
+          "answer": "8/15",
+          "solution": "Ordered outcomes=10×9; favourable=2×4×6=48. P=48/90=8/15."
+        },
+        "advanced": {
+          "question": "A bag contains 5 red and 7 blue balls. Two are drawn uniformly without replacement. Find probability both are blue.",
+          "answer": "7/22",
+          "solution": "Ordered outcomes=12×11; favourable=7×6=42. P=42/132=7/22."
+        },
+        "check": {
+          "question": "A bag contains 6 red and 8 blue balls. Two are drawn uniformly without replacement. Find probability both are red.",
+          "answer": "15/91",
+          "feedback": "Ordered outcomes=14×13; favourable=6×5=30. P=30/182=15/91."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "urn"
+              ],
+              [
+                "Red",
+                "3"
+              ],
+              [
+                "Blue",
+                "5"
+              ],
+              [
+                "Draws",
+                "2"
+              ],
+              [
+                "Replacement",
+                "No"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "urn"
+              ],
+              [
+                "Red",
+                "4"
+              ],
+              [
+                "Blue",
+                "6"
+              ],
+              [
+                "Draws",
+                "2"
+              ],
+              [
+                "Replacement",
+                "No"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "urn"
+              ],
+              [
+                "Red",
+                "5"
+              ],
+              [
+                "Blue",
+                "7"
+              ],
+              [
+                "Draws",
+                "2"
+              ],
+              [
+                "Replacement",
+                "No"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "urn"
+              ],
+              [
+                "Red",
+                "6"
+              ],
+              [
+                "Blue",
+                "8"
+              ],
+              [
+                "Draws",
+                "2"
+              ],
+              [
+                "Replacement",
+                "No"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-15",
+    "title": "Conditional probability and dice",
+    "concepts": [
+      {
+        "id": "QA06-15-1",
+        "title": "Conditional probability",
+        "clue": "Conditional probability",
+        "explanation": "P(A|B)=P(A∩B)/P(B), when P(B)>0.",
+        "method": "Restrict the sample space to the known condition.",
+        "shortcut": "Restrict the sample space to the known condition.",
+        "trap": "P(A|B) and P(B|A) may differ.",
+        "seconds": 50,
+        "example": "Of 30 people, 10 know Python, 8 know Java and 2 know both. A uniformly chosen person is known to know Java. Find probability they know Python.",
+        "answer": "1/4",
+        "solution": "Restricted sample space=8; favourable=2. P=2/8=1/4.",
+        "variant": {
+          "question": "Of 33 people, 11 know Python, 9 know Java and 3 know both. A uniformly chosen person is known to know Python. Find probability they know Java.",
+          "answer": "3/11",
+          "solution": "Restricted sample space=11; favourable=3. P=3/11=3/11."
+        },
+        "advanced": {
+          "question": "Of 36 people, 12 know Python, 10 know Java and 4 know both. A uniformly chosen person is known not to know Java. Find probability they know Python.",
+          "answer": "4/13",
+          "solution": "Restricted sample space=26; favourable=8. P=8/26=4/13."
+        },
+        "check": {
+          "question": "Of 39 people, 13 know Python, 11 know Java and 5 know both. A uniformly chosen person is known to know Java. Find probability they know Python.",
+          "answer": "5/11",
+          "feedback": "Restricted sample space=11; favourable=5. P=5/11=5/11."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "venn"
+              ],
+              [
+                "Total",
+                "30"
+              ],
+              [
+                "Python",
+                "10"
+              ],
+              [
+                "Java",
+                "8"
+              ],
+              [
+                "Both",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "venn"
+              ],
+              [
+                "Total",
+                "33"
+              ],
+              [
+                "Python",
+                "11"
+              ],
+              [
+                "Java",
+                "9"
+              ],
+              [
+                "Both",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "venn"
+              ],
+              [
+                "Total",
+                "36"
+              ],
+              [
+                "Python",
+                "12"
+              ],
+              [
+                "Java",
+                "10"
+              ],
+              [
+                "Both",
+                "4"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "venn"
+              ],
+              [
+                "Total",
+                "39"
+              ],
+              [
+                "Python",
+                "13"
+              ],
+              [
+                "Java",
+                "11"
+              ],
+              [
+                "Both",
+                "5"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-15-2",
+        "title": "Coins and dice",
+        "clue": "Coins and dice",
+        "explanation": "For n independent fair coin tosses there are 2^n strings. Two independent fair six-sided dice have 36 ordered outcomes; sum counts from 2 to 12 are 1,2,3,4,5,6,5,4,3,2,1.",
+        "method": "Use symmetry or count ordered pairs; for exactly k heads use nCk.",
+        "shortcut": "Use symmetry or count ordered pairs; for exactly k heads use nCk.",
+        "trap": "Different dice sums are not equally probable.",
+        "seconds": 45,
+        "example": "Two independent fair six-sided dice are rolled. Find probability their sum is 2.",
+        "answer": "1/36",
+        "solution": "1 ordered pairs give that sum. P=1/36=1/36.",
+        "variant": {
+          "question": "A fair coin is tossed 3 independent times. Find probability of exactly two heads.",
+          "answer": "3/8",
+          "solution": "Choose two head positions: 3C2=3. P=3/8=3/8."
+        },
+        "advanced": {
+          "question": "Two independent fair six-sided dice are rolled. Find probability their sum is at least 6.",
+          "answer": "13/18",
+          "solution": "Count all ordered pairs with sum ≥6: 26. P=26/36=13/18."
+        },
+        "check": {
+          "question": "Two independent fair six-sided dice are rolled. Find probability their sum is 3.",
+          "answer": "1/18",
+          "feedback": "2 ordered pairs give that sum. P=2/36=1/18."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "dice"
+              ],
+              [
+                "Dice",
+                "2"
+              ],
+              [
+                "Sum",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Tosses",
+                "3"
+              ],
+              [
+                "Target",
+                "Exactly two heads"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "dice"
+              ],
+              [
+                "Dice",
+                "2"
+              ],
+              [
+                "Target",
+                "Sum ≥ 6"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "dice"
+              ],
+              [
+                "Dice",
+                "2"
+              ],
+              [
+                "Sum",
+                "3"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-16",
+    "title": "Cards and selection probability",
+    "concepts": [
+      {
+        "id": "QA06-16-1",
+        "title": "Cards",
+        "clue": "Cards",
+        "explanation": "A standard deck has 52 cards, four suits of 13, four cards per rank, 26 red cards, and 12 face cards (J,Q,K).",
+        "method": "Track replacement and subtract overlapping rank/suit counts.",
+        "shortcut": "Track replacement and subtract overlapping rank/suit counts.",
+        "trap": "Aces are not face cards; exclude jokers unless specified.",
+        "seconds": 45,
+        "example": "Draw one card uniformly from a standard 52-card deck. Find probability it has rank ace or belongs to hearts.",
+        "answer": "4/13",
+        "solution": "undefined P=16/52=4/13.",
+        "variant": {
+          "question": "Draw two cards uniformly without replacement from a standard 52-card deck. Find probability both have rank 2.",
+          "answer": "1/221",
+          "solution": "undefined P=12/2652=1/221."
+        },
+        "advanced": {
+          "question": "Draw two cards uniformly without replacement from a standard 52-card deck. Find probability first is from clubs and second from spades.",
+          "answer": "13/204",
+          "solution": "undefined P=169/2652=13/204."
+        },
+        "check": {
+          "question": "Draw one card uniformly from a standard 52-card deck. Find probability it has rank 4 or belongs to spades.",
+          "answer": "4/13",
+          "feedback": "undefined P=16/52=4/13."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "cards"
+              ],
+              [
+                "Rank",
+                "ace"
+              ],
+              [
+                "Suit",
+                "undefined"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "cards"
+              ],
+              [
+                "Rank",
+                "2"
+              ],
+              [
+                "Replacement",
+                "No"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "cards"
+              ],
+              [
+                "First suit",
+                "undefined"
+              ],
+              [
+                "Second suit",
+                "spades"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "cards"
+              ],
+              [
+                "Rank",
+                "4"
+              ],
+              [
+                "Suit",
+                "undefined"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-16-2",
+        "title": "Selection-based probability",
+        "clue": "Selection-based probability",
+        "explanation": "For a uniformly random k-subset, P(exactly j from group A)=aCj × bC(k−j)/(a+b)Ck.",
+        "method": "Choose unordered subsets consistently in numerator and denominator.",
+        "shortcut": "Choose unordered subsets consistently in numerator and denominator.",
+        "trap": "Do not mix ordered counts with unordered counts.",
+        "seconds": 55,
+        "example": "A uniformly random unordered team of 3 is selected from 4 engineers and 5 designers. Find probability exactly two are engineers.",
+        "answer": "5/14",
+        "solution": "Total=9C3=84; favourable=4C2×5=30. P=30/84=5/14.",
+        "variant": {
+          "question": "A uniformly random unordered team of 3 is selected from 5 engineers and 6 designers. Find probability at least one is an engineer.",
+          "answer": "29/33",
+          "solution": "Total=11C3=165; favourable=165−6C3=145. P=145/165=29/33."
+        },
+        "advanced": {
+          "question": "A uniformly random unordered team of 3 is selected from 6 engineers and 7 designers. Find probability all are from the same profession.",
+          "answer": "5/26",
+          "solution": "Total=13C3=286; favourable=6C3+7C3=55. P=55/286=5/26."
+        },
+        "check": {
+          "question": "A uniformly random unordered team of 3 is selected from 7 engineers and 5 designers. Find probability exactly two are engineers.",
+          "answer": "21/44",
+          "feedback": "Total=12C3=220; favourable=7C2×5=105. P=105/220=21/44."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "selection"
+              ],
+              [
+                "Engineers",
+                "4"
+              ],
+              [
+                "Designers",
+                "5"
+              ],
+              [
+                "Team size",
+                "3"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "selection"
+              ],
+              [
+                "Engineers",
+                "5"
+              ],
+              [
+                "Designers",
+                "6"
+              ],
+              [
+                "Team size",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "selection"
+              ],
+              [
+                "Engineers",
+                "6"
+              ],
+              [
+                "Designers",
+                "7"
+              ],
+              [
+                "Team size",
+                "3"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "selection"
+              ],
+              [
+                "Engineers",
+                "7"
+              ],
+              [
+                "Designers",
+                "5"
+              ],
+              [
+                "Team size",
+                "3"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-17",
+    "title": "Total probability, Bayes and mixed events",
+    "concepts": [
+      {
+        "id": "QA06-17-1",
+        "title": "Total probability and Bayes",
+        "clue": "Total probability and Bayes",
+        "explanation": "P(E)=ΣP(Bᵢ)P(E|Bᵢ) for disjoint exhaustive sources. P(Bᵢ|E)=P(Bᵢ)P(E|Bᵢ)/P(E).",
+        "method": "Use a frequency table of 100 or 10,000 items when percentages are supplied.",
+        "shortcut": "Use a frequency table of 100 or 10,000 items when percentages are supplied.",
+        "trap": "A likelihood is not the posterior probability.",
+        "seconds": 60,
+        "example": "Factory A makes 20% of items, B the rest. Their respective defect rates are 2% and 5%. Find the probability a randomly chosen item is defective.",
+        "answer": "11/250",
+        "solution": "In 10,000 items, defective A=40, defective B=400, total defects=440. Relevant favourable count=440, condition count=10000. P=440/10000=11/250.",
+        "variant": {
+          "question": "Factory A makes 23% of items, B the rest. Their respective defect rates are 3% and 6%. Given a randomly chosen item is defective, find probability it came from A.",
+          "answer": "23/177",
+          "solution": "In 10,000 items, defective A=69, defective B=462, total defects=531. Relevant favourable count=69, condition count=531. P=69/531=23/177."
+        },
+        "advanced": {
+          "question": "Factory A makes 26% of items, B the rest. Their respective defect rates are 4% and 7%. Given a randomly chosen item is nondefective, find probability it came from B.",
+          "answer": "1147/1563",
+          "solution": "In 10,000 items, defective A=104, defective B=518, total defects=622. Relevant favourable count=6882, condition count=9378. P=6882/9378=1147/1563."
+        },
+        "check": {
+          "question": "Factory A makes 29% of items, B the rest. Their respective defect rates are 5% and 8%. Find the probability a randomly chosen item is defective.",
+          "answer": "713/10000",
+          "feedback": "In 10,000 items, defective A=145, defective B=568, total defects=713. Relevant favourable count=713, condition count=10000. P=713/10000=713/10000."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "bayes"
+              ],
+              [
+                "A share",
+                "20%"
+              ],
+              [
+                "B share",
+                "80%"
+              ],
+              [
+                "A defect rate",
+                "2%"
+              ],
+              [
+                "B defect rate",
+                "5%"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "bayes"
+              ],
+              [
+                "A share",
+                "23%"
+              ],
+              [
+                "B share",
+                "77%"
+              ],
+              [
+                "A defect rate",
+                "3%"
+              ],
+              [
+                "B defect rate",
+                "6%"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "bayes"
+              ],
+              [
+                "A share",
+                "26%"
+              ],
+              [
+                "B share",
+                "74%"
+              ],
+              [
+                "A defect rate",
+                "4%"
+              ],
+              [
+                "B defect rate",
+                "7%"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "bayes"
+              ],
+              [
+                "A share",
+                "29%"
+              ],
+              [
+                "B share",
+                "71%"
+              ],
+              [
+                "A defect rate",
+                "5%"
+              ],
+              [
+                "B defect rate",
+                "8%"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-17-2",
+        "title": "Mixed events and unequal chances",
+        "clue": "Mixed events and unequal chances",
+        "explanation": "For independent attempts with chances p,q, P(at least one)=1−(1−p)(1−q); P(exactly one)=p(1−q)+(1−p)q.",
+        "method": "Use complementary failure probabilities and disjoint case splits.",
+        "shortcut": "Use complementary failure probabilities and disjoint case splits.",
+        "trap": "Unequal success probabilities are not identical binomial trials.",
+        "seconds": 60,
+        "example": "Two independent attempts have success probabilities 2/10 and 3/10. Find probability at least one succeeds.",
+        "answer": "11/25",
+        "solution": "Complement: 100−8×7=44 out of 100 equally likely model outcomes. P=44/100=11/25.",
+        "variant": {
+          "question": "Two independent attempts have success probabilities 3/10 and 3/10. Find probability exactly one succeeds.",
+          "answer": "21/50",
+          "solution": "3×7+7×3=42 out of 100 equally likely model outcomes. P=42/100=21/50."
+        },
+        "advanced": {
+          "question": "Two independent attempts have success probabilities 4/10 and 3/10. Find probability both fail.",
+          "answer": "21/50",
+          "solution": "6×7=42 out of 100 equally likely model outcomes. P=42/100=21/50."
+        },
+        "check": {
+          "question": "Two independent attempts have success probabilities 5/10 and 4/10. Find probability at least one succeeds.",
+          "answer": "7/10",
+          "feedback": "Complement: 100−5×6=70 out of 100 equally likely model outcomes. P=70/100=7/10."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Attempt 1 success",
+                "2/10"
+              ],
+              [
+                "Attempt 2 success",
+                "3/10"
+              ],
+              [
+                "Independent",
+                "Yes"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Attempt 1 success",
+                "3/10"
+              ],
+              [
+                "Attempt 2 success",
+                "3/10"
+              ],
+              [
+                "Independent",
+                "Yes"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Attempt 1 success",
+                "4/10"
+              ],
+              [
+                "Attempt 2 success",
+                "3/10"
+              ],
+              [
+                "Independent",
+                "Yes"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-probability",
+            "cells": [
+              [
+                "trials"
+              ],
+              [
+                "Attempt 1 success",
+                "5/10"
+              ],
+              [
+                "Attempt 2 success",
+                "4/10"
+              ],
+              [
+                "Independent",
+                "Yes"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
