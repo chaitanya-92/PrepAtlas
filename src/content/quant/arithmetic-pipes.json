@@ -94,7 +94,7 @@
         "explanation": "If inlet fills in a hours and outlet empties in b hours, net rate=1/a−1/b. Filling requires b>a.",
         "method": "Subtract outlet rate from inlet rate and invert.",
         "shortcut": "Filling time=ab/(b−a).",
-        "trap": "Do not add the outlet rate as if it were an inlet.",
+        "trap": "For a positive remaining capacity, fill time ab/(b−a) requires positive solo times b>a. If b≤a, net inflow is nonpositive and an empty tank cannot fill.",
         "seconds": 30,
         "example": "An inlet fills a tank in 6 hours; an outlet empties it in 12 hours. Both open in an empty tank. Find filling time.",
         "answer": "12",
@@ -368,21 +368,21 @@
         "seconds": 45,
         "example": "An inlet supplies 100 L/hour for one hour, then an outlet drains 40 L/hour for one hour; repeat. Starting empty, find hours until a 220 L tank first becomes full.",
         "answer": "5",
-        "solution": "Volume after complete cycles: 60; 120; final fill 100 L at 100 L/hour. Total=5 hours.",
+        "solution": "Each completed cycle adds 60 L (starting from empty, with positive net gain). 60 L after 2 h; 120 L after 4 h. Remaining capacity=220−120=100 L; last inlet takes (100)/100=1 h. Total=5 h; stop before next drain.",
         "variant": {
           "question": "An inlet supplies 80 L/hour for one hour, then an outlet drains 40 L/hour for one hour; repeat. Starting empty, find hours until a 200 L tank first becomes full.",
           "answer": "7",
-          "solution": "Volume after complete cycles: 40; 80; 120; final fill 80 L at 80 L/hour. Total=7 hours."
+          "solution": "Each completed cycle adds 40 L (starting from empty, with positive net gain). 40 L after 2 h; 80 L after 4 h; 120 L after 6 h. Remaining capacity=200−120=80 L; last inlet takes (80)/80=1 h. Total=7 h; stop before next drain."
         },
         "advanced": {
           "question": "An inlet supplies 120 L/hour for one hour, then an outlet drains 60 L/hour for one hour; repeat. Starting empty, find hours until a 240 L tank first becomes full.",
           "answer": "5",
-          "solution": "Volume after complete cycles: 60; 120; final fill 120 L at 120 L/hour. Total=5 hours."
+          "solution": "Each completed cycle adds 60 L (starting from empty, with positive net gain). 60 L after 2 h; 120 L after 4 h. Remaining capacity=240−120=120 L; last inlet takes (120)/120=1 h. Total=5 h; stop before next drain."
         },
         "check": {
           "question": "An inlet supplies 60 L/hour for one hour, then an outlet drains 20 L/hour for one hour; repeat. Starting empty, find hours until a 180 L tank first becomes full.",
           "answer": "7",
-          "feedback": "Volume after complete cycles: 40; 80; 120; final fill 60 L at 60 L/hour. Total=7 hours."
+          "feedback": "Each completed cycle adds 40 L (starting from empty, with positive net gain). 40 L after 2 h; 80 L after 4 h; 120 L after 6 h. Remaining capacity=180−120=60 L; last inlet takes (60)/60=1 h. Total=7 h; stop before next drain."
         }
       },
       {
