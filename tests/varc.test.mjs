@@ -691,3 +691,18 @@ test('Para Summary final expansion: 140 timed summaries, ten per concept and cum
   assert.ok(positions.every(n=>batch===2?(n===8||n===9):(n===5||n===6)));assert.ok(lessons.every(c=>perConcept[c.id]===(batch===2?3:2)));
  }
 });
+
+
+test('Odd Sentence Out AIR 1 batch 1: 36 original exclusions across 12 concepts',()=>{
+ const bank=read('varc/odd-sentence-out-air1-batch1.json'),prior=read('varc/odd-sentence-out-practice.json'),lessons=read('varc/odd-sentence-out.json').flatMap(m=>m.concepts);
+ const ids=new Set(prior.map(q=>q.id)),prompts=new Set(prior.map(q=>q.prompt)),paragraphs=new Set([...prior.map(q=>q.verification.main.join(' ')),...lessons.flatMap(c=>c.verification.map(v=>v.main.join(' ')))]),slots=[0,0,0,0,0],counts={};
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes("import oddSentenceAir1Batch1 from './varc/odd-sentence-out-air1-batch1.json'"));assert.ok(index.includes('questions:[...oddSentencePractice,...oddSentenceAir1Batch1'));
+ assert.equal(bank.length,36);
+ for(const q of bank){const v=q.verification,original=[...v.main,v.odd],paragraph=v.main.join(' ');assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));assert.ok(!ids.has(q.id)&&!prompts.has(q.prompt)&&!paragraphs.has(paragraph));ids.add(q.id);prompts.add(q.prompt);paragraphs.add(paragraph);
+  assert.equal(v.main.length,4);assert.equal(new Set(original).size,5);assert.equal(v.display.slice().sort().join(''),'01234');assert.notEqual(v.display.filter(x=>x!==4).join(''),'0123');assert.equal(q.answer,String(v.display.indexOf(4)+1));assert.deepEqual(q.options,['1','2','3','4','5']);
+  assert.ok(v.display.every((k,i)=>q.prompt.includes((i+1)+'. '+original[k])));assert.ok(q.solution.includes('Coherent order: '+v.main.map((_,i)=>v.display.indexOf(i)+1).join(' → ')+'.'));assert.ok(q.solution.includes(paragraph)&&q.solution.includes(v.why));assert.ok(v.why.length>=100);
+  assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.equal(q.format,'five-sentence-exclusion');assert.ok(['Medium','Hard'].includes(q.difficulty));assert.ok(q.expected>=45&&q.expected<=65);
+  slots[Number(q.answer)-1]++;counts[q.concept]=(counts[q.concept]||0)+1;
+ }
+ assert.equal(ids.size,60);assert.equal(paragraphs.size,108);assert.deepEqual(slots,[8,7,7,7,7]);assert.ok(lessons.every(c=>counts[c.id]===3&&[...prior,...bank].filter(q=>q.concept===c.id).length===5));
+});
