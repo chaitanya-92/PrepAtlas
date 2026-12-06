@@ -1,0 +1,1 @@
+export type MathSegment={kind:'text';source:string}|{kind:'math';source:string;tex:string;display:boolean};export function legacyTex(source:string):string|null;export function mathSegments(source:string,legacy?:boolean):MathSegment[];

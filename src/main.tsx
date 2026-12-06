@@ -5,6 +5,7 @@ import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
 import '@fontsource/inter/700.css';
 import {App} from './app/App';
+import 'katex/dist/katex.min.css';
 import './shared/styles.css';
 import './shared/workspace-polish.css';
 import './shared/study-content.css';
