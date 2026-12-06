@@ -38,7 +38,7 @@
         "explanation": "For positive M,N, log_b(MN)=log_b M+log_b N and log_b(M/N)=log_b M−log_b N.",
         "method": "Evaluate component logs and add or subtract.",
         "shortcut": "Use exponents to avoid multiplying large integers.",
-        "trap": "There is no log addition law for M+N.",
+        "trap": "Require a common base b>0, b≠1 and individually positive arguments M,N. There is no log addition law for M+N.",
         "seconds": 35,
         "example": "Evaluate log base 2 of 4 + log base 2 of 2.",
         "answer": "3",
@@ -66,7 +66,7 @@
         "explanation": "log_b(M^r)=r log_b M for M>0. In particular log_{b^m}(b^n)=n/m.",
         "method": "Rewrite both numbers using a common base.",
         "shortcut": "Roots correspond to fractional powers.",
-        "trap": "Do not invert the exponent ratio.",
+        "trap": "All bases must be positive and not 1; in log_(b^m)(b^n), require m≠0. The ratio is n/m, not m/n.",
         "seconds": 35,
         "example": "Evaluate log base 4 of 2 as a reduced fraction or integer.",
         "answer": "1/2",
@@ -128,7 +128,7 @@
         "explanation": "log_b N=k becomes b^k=N, with b>0 and b≠1.",
         "method": "Solve the power equation for the positive base.",
         "shortcut": "Negative exponent and N>1 imply b<1.",
-        "trap": "Reject zero, negative and unit bases.",
+        "trap": "If k=0 and N=1, every valid base solves the equation. If k=0 and N≠1, none do. For k≠0, retain only a positive nonunit base.",
         "seconds": 40,
         "example": "Find the valid real base b if log base b of 4=2. Give a reduced fraction or integer.",
         "answer": "2",
@@ -194,21 +194,21 @@
         "seconds": 50,
         "example": "Solve log base 2 of (x−2) + log base 2 of (x−4) = log base 2 of 3.",
         "answer": "5",
-        "solution": "Domain x>4. Product equation has candidates 5 and 1. Only 5 lies in the domain.",
+        "solution": "Domain: x>4. Combine logs: (x+(-2))(x+(-4))=3. Expand: x²+(-6)x+(5)=0. Candidates 1, 5. Only 5 satisfies the original log domains. Answer=5.",
         "variant": {
           "question": "Solve log base 2 of (x−3) + log base 2 of (x−6) = log base 2 of 10.",
           "answer": "8",
-          "solution": "Domain x>6. Product equation has candidates 8 and 1. Only 8 lies in the domain."
+          "solution": "Domain: x>6. Combine logs: (x+(-3))(x+(-6))=10. Expand: x²+(-9)x+(8)=0. Candidates 1, 8. Only 8 satisfies the original log domains. Answer=8."
         },
         "advanced": {
           "question": "Solve log base 2 of (x−4) + log base 2 of (x−8) = log base 2 of 21.",
           "answer": "11",
-          "solution": "Domain x>8. Product equation has candidates 11 and 1. Only 11 lies in the domain."
+          "solution": "Domain: x>8. Combine logs: (x+(-4))(x+(-8))=21. Expand: x²+(-12)x+(11)=0. Candidates 1, 11. Only 11 satisfies the original log domains. Answer=11."
         },
         "check": {
           "question": "Solve log base 2 of (x−5) + log base 2 of (x−10) = log base 2 of 36.",
           "answer": "14",
-          "feedback": "Domain x>10. Product equation has candidates 14 and 1. Only 14 lies in the domain."
+          "feedback": "Domain: x>10. Combine logs: (x+(-5))(x+(-10))=36. Expand: x²+(-15)x+(14)=0. Candidates 1, 14. Only 14 satisfies the original log domains. Answer=14."
         }
       },
       {
@@ -246,7 +246,7 @@
         "explanation": "For b>0 and b≠1, equal powers of b have equal exponents.",
         "method": "Rewrite composite bases as powers of one base and solve exponents.",
         "shortcut": "Avoid evaluating huge exponential expressions.",
-        "trap": "Equal exponents cannot be inferred until bases match.",
+        "trap": "Convert to a common valid base first. If net exponent coefficient is zero, compare constants to classify all or no solutions.",
         "seconds": 40,
         "example": "Solve 2^(3x + 0) = 4^(x+1).",
         "answer": "2",
@@ -271,7 +271,7 @@
         "id": "QA03-32-4",
         "title": "Quadratic exponential substitution",
         "clue": "Quadratic exponential substitution",
-        "explanation": "Substitute T=b^x>0, solve the quadratic in T, and recover x only from positive roots.",
+        "explanation": "For b>0, b≠1, substitute T=b^x>0 and solve the quadratic in T. Retain distinct positive roots only, then recover x=log_b T.",
         "method": "Factor the quadratic and filter its roots before taking logarithms.",
         "shortcut": "Exact base powers give integer exponents.",
         "trap": "Negative T cannot equal a positive-base exponential.",
@@ -336,7 +336,7 @@
         "explanation": "For 0<b<1, log_b decreases. Exponentiation reverses order, with the argument still positive.",
         "method": "Convert reciprocal base thresholds to integer powers and reverse the comparison.",
         "shortcut": "For b=1/c, b^(−k)=c^k.",
-        "trap": "Do not reverse twice.",
+        "trap": "For 0<b<1, the log reverses ordering. Impose the positive-argument condition separately; do not reverse twice.",
         "seconds": 45,
         "example": "How many integers x satisfy log base (1/2) of (x−2) > −1?",
         "answer": "1",
@@ -397,7 +397,7 @@
         "clue": "Quadratic equations in logarithms",
         "explanation": "Set T=log_b x, x>0. Solve the quadratic in T and recover x=b^T. Negative T is allowed.",
         "method": "Factor and map both log roots to x.",
-        "shortcut": "Product of x roots is b raised to the sum of log roots.",
+        "shortcut": "For two distinct log roots, product of recovered x values is b raised to their sum. If the log root is repeated, recover and count its x value only once.",
         "trap": "Do not reject negative logarithms.",
         "seconds": 55,
         "example": "For x>0, let L=log base 2 of x. If L² − 1L − 2=0, find the product of distinct x solutions as a reduced fraction or integer.",
