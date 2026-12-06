@@ -1,3 +1,4 @@
+import {ModernPermutationDiagram} from './ModernPermutationDiagram';
 import {ModernCountingDiagram} from './ModernCountingDiagram';
 import {MensurationAdvancedDiagram} from './MensurationAdvancedDiagram';
 import {MensurationCompositeDiagram} from './MensurationCompositeDiagram';
@@ -24,6 +25,7 @@ export function ReasoningVisual({spec,solution=false}:{spec:DiagramSpec;solution
  const {kind}=spec,labels=spec.labels||[];const label=(x:number,y:number,s:string)=><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fill={ink} fontSize="12">{s}</text>;
  const node=(x:number,y:number,s:string,i:number,r=18)=><g key={i}><circle cx={x} cy={y} r={r} fill={selected===i?accent:surface} stroke={selected===i?accent:border} strokeWidth="1.5"/><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize="12" fill={selected===i?'white':ink}>{s}</text></g>;
  let graphic;let total=0;let explanation='';
+ if(kind==='modern-permutations')return <ModernPermutationDiagram cells={spec.cells||[]}/>;
  if(kind==='modern-counting')return <ModernCountingDiagram cells={spec.cells||[]}/>;
  if(kind==='mensuration-advanced')return <MensurationAdvancedDiagram cells={spec.cells||[]}/>;
  if(kind==='mensuration-composite')return <MensurationCompositeDiagram cells={spec.cells||[]}/>;
