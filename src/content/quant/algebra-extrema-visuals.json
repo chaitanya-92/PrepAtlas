@@ -1,0 +1,376 @@
+{
+  "QA03-44-1": {
+    "steps": [
+      "Check a>0",
+      "Complete square",
+      "Set square to zero"
+    ],
+    "prevention": "A negative leading coefficient gives a maximum, not a minimum.",
+    "trace": [
+      "Complete the square: 2(x−2)²+7. Since the square is nonnegative, minimum 7 occurs at x=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Vertex x",
+        "2"
+      ],
+      [
+        "Minimum",
+        "7"
+      ]
+    ]
+  },
+  "QA03-44-2": {
+    "steps": [
+      "Check downward parabola",
+      "Complete square",
+      "Read maximum"
+    ],
+    "prevention": "Distinguish the maximum value from its attaining input.",
+    "trace": [
+      "Rewrite as 7−2(x−2)². The maximum is 7 at x=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Vertex x",
+        "2"
+      ],
+      [
+        "Maximum",
+        "7"
+      ]
+    ]
+  },
+  "QA03-44-3": {
+    "steps": [
+      "Locate vertex",
+      "Clamp to interval",
+      "Evaluate feasible point"
+    ],
+    "prevention": "An unconstrained vertex may not be feasible.",
+    "trace": [
+      "Vertex 2 is outside the interval. Nearest endpoint 3 is 1 units away; value 2×1²+7=9."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Feasible interval",
+        "[3, 6]"
+      ],
+      [
+        "Nearest endpoint",
+        "3"
+      ],
+      [
+        "Minimum",
+        "9"
+      ]
+    ]
+  },
+  "QA03-44-4": {
+    "steps": [
+      "Find real vertex",
+      "Check neighboring integers",
+      "Compare values"
+    ],
+    "prevention": "Do not round the optimal value instead of the input.",
+    "trace": [
+      "The real vertex is 2+1/2. Integers 2 and 3 make the squared term 1, so minimum 2+7=9."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Real vertex",
+        "2.5"
+      ],
+      [
+        "Integer candidates",
+        "2, 3"
+      ],
+      [
+        "Minimum",
+        "9"
+      ]
+    ]
+  },
+  "QA03-45-1": {
+    "steps": [
+      "Identify fixed sum",
+      "Balance the variables",
+      "Multiply"
+    ],
+    "prevention": "AM–GM requires nonnegative terms.",
+    "trace": [
+      "By AM–GM, xy≤((4)/2)²=4, attained at x=y=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Balanced pair",
+        "2, 2"
+      ],
+      [
+        "Product",
+        "4"
+      ]
+    ]
+  },
+  "QA03-45-2": {
+    "steps": [
+      "Check positivity",
+      "Apply AM–GM",
+      "Verify equality"
+    ],
+    "prevention": "If negatives are allowed, this lower bound is invalid.",
+    "trace": [
+      "AM–GM gives x+y≥2√4=4, attained at x=y=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Equality pair",
+        "2, 2"
+      ],
+      [
+        "Minimum sum",
+        "4"
+      ]
+    ]
+  },
+  "QA03-45-3": {
+    "steps": [
+      "Check positive terms",
+      "Balance weighted terms",
+      "Evaluate bound"
+    ],
+    "prevention": "The candidate must be in the original domain.",
+    "trace": [
+      "AM–GM gives at least 2√(2×8)=8. Equality requires 2x=8/x, hence x=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Equality input",
+        "2"
+      ],
+      [
+        "Each term",
+        "4"
+      ],
+      [
+        "Minimum",
+        "8"
+      ]
+    ]
+  },
+  "QA03-45-4": {
+    "steps": [
+      "Use fixed sum",
+      "Apply squared-difference identity",
+      "Test equality"
+    ],
+    "prevention": "An extra inequality may prevent the equality case.",
+    "trace": [
+      "2(x²+y²)=(x+y)²+(x−y)²≥16. Equality at x=y=2; minimum 8."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Equality pair",
+        "2, 2"
+      ],
+      [
+        "Minimum",
+        "8"
+      ]
+    ]
+  },
+  "QA03-45-5": {
+    "steps": [
+      "Check nonnegative variables",
+      "Apply three-term AM–GM",
+      "Confirm equality"
+    ],
+    "prevention": "Integer or distinctness restrictions may invalidate equal allocation.",
+    "trace": [
+      "AM–GM: xyz≤((6)/3)³=8; equality when all three equal 2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Equal allocation",
+        "2, 2, 2"
+      ],
+      [
+        "Product",
+        "8"
+      ]
+    ]
+  },
+  "QA03-46-1": {
+    "steps": [
+      "Derive feasible interval",
+      "Check balanced point",
+      "Use feasible boundary"
+    ],
+    "prevention": "Do not use the unconstrained equal pair.",
+    "trace": [
+      "Balanced x=4 is infeasible. On [5, 8], x(8−x) decreases, so maximum is 5×3=15."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Feasible x",
+        "[5, 8]"
+      ],
+      [
+        "Optimum pair",
+        "5, 3"
+      ],
+      [
+        "Maximum",
+        "15"
+      ]
+    ]
+  },
+  "QA03-46-2": {
+    "steps": [
+      "Check integer restriction",
+      "Choose adjacent integers",
+      "Multiply"
+    ],
+    "prevention": "The real-number maximum S²/4 is not attainable.",
+    "trace": [
+      "Closest integer pair is 2, 3. Any move away from balance reduces product, so maximum 6."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Integer pair",
+        "2, 3"
+      ],
+      [
+        "Product",
+        "6"
+      ]
+    ]
+  },
+  "QA03-47-1": {
+    "steps": [
+      "Draw three fenced sides",
+      "Build area equation",
+      "Maximize quadratic"
+    ],
+    "prevention": "Do not use the four-side perimeter equation.",
+    "trace": [
+      "Let width w be perpendicular to the wall. A=w(8−2w)=8−2(w−2)². Maximum at w=2, length=4, area=8."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Width",
+        "2"
+      ],
+      [
+        "Wall-parallel length",
+        "4"
+      ],
+      [
+        "Area",
+        "8"
+      ]
+    ]
+  },
+  "QA03-47-2": {
+    "steps": [
+      "Define price and demand",
+      "Form revenue product",
+      "Check vertex and feasibility"
+    ],
+    "prevention": "Revenue and profit are not interchangeable.",
+    "trace": [
+      "For increase t, R=(2+t)(4−t). Their sum is 6; equality at t=1, a feasible integer. Maximum revenue 9."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Price increase",
+        "1"
+      ],
+      [
+        "Price and quantity",
+        "3"
+      ],
+      [
+        "Revenue",
+        "9"
+      ]
+    ]
+  },
+  "QA03-47-3": {
+    "steps": [
+      "Verify positive denominator",
+      "Use square inequality",
+      "Check equality at x=a"
+    ],
+    "prevention": "Multiplication by the denominator is safe only after checking positivity.",
+    "trace": [
+      "(x−2)²≥0 implies x²+4≥4x. Since denominator is positive, the ratio is at most 7, attained at x=2."
+    ],
+    "table": [
+      [
+        "Quantity",
+        "Value"
+      ],
+      [
+        "Equality input",
+        "2"
+      ],
+      [
+        "Maximum",
+        "7"
+      ]
+    ]
+  }
+}
