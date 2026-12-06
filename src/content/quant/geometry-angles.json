@@ -1,0 +1,606 @@
+[
+  {
+    "id": "QA04-01",
+    "title": "Angle basics and supplementary relationships",
+    "concepts": [
+      {
+        "id": "QA04-01-1",
+        "title": "Angle types and complementary angles",
+        "clue": "Two adjacent angles together form a right angle.",
+        "explanation": "Acute: less than 90°; right: 90°; obtuse: between 90° and 180°; straight: 180°; reflex: between 180° and 360°. Complementary angles sum to 90°.",
+        "method": "Identify the complete right angle, then subtract the known part.",
+        "shortcut": "Complement of θ is 90°−θ.",
+        "trap": "Do not assume every pair of adjacent angles is complementary.",
+        "seconds": 25,
+        "example": "OA and OB are perpendicular rays. OC lies inside ∠AOB. If ∠AOC=12°, find ∠COB in degrees.",
+        "answer": "78",
+        "solution": "∠AOC+∠COB=90°. Thus 90−12=78°.",
+        "variant": {
+          "question": "OA and OB are perpendicular rays. OC lies inside ∠AOB. If ∠AOC=15°, find ∠COB in degrees.",
+          "answer": "75",
+          "solution": "∠AOC+∠COB=90°. Thus 90−15=75°."
+        },
+        "advanced": {
+          "question": "OA and OB are perpendicular rays. OC lies inside ∠AOB. If ∠AOC=18°, find ∠COB in degrees.",
+          "answer": "72",
+          "solution": "∠AOC+∠COB=90°. Thus 90−18=72°."
+        },
+        "check": {
+          "question": "OA and OB are perpendicular rays. OC lies inside ∠AOB. If ∠AOC=21°, find ∠COB in degrees.",
+          "answer": "69",
+          "feedback": "∠AOC+∠COB=90°. Thus 90−21=69°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "right",
+                "12°",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "right",
+                "15°",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "right",
+                "21°",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "right",
+                "18°",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-01-2",
+        "title": "Linear pairs and supplementary angles",
+        "clue": "Two adjacent angles share a side and their outer rays form a straight line.",
+        "explanation": "A linear pair sums to 180°. Supplementary angles sum to 180° but need not be adjacent.",
+        "method": "Subtract the given angle from 180° or divide 180° in the stated ratio.",
+        "shortcut": "For ratio a:b, one ratio unit is 180°/(a+b).",
+        "trap": "Adjacency alone does not imply a linear pair.",
+        "seconds": 30,
+        "example": "A, O and B are collinear, with O between A and B. Ray OC forms ∠AOC=38°. Find ∠COB in degrees.",
+        "answer": "142",
+        "solution": "Linear pair: 38+∠COB=180. Therefore 142°.",
+        "variant": {
+          "question": "A, O and B are collinear, with O between A and B. Ray OC forms ∠AOC=43°. Find ∠COB in degrees.",
+          "answer": "137",
+          "solution": "Linear pair: 43+∠COB=180. Therefore 137°."
+        },
+        "advanced": {
+          "question": "A, O and B are collinear, with O between A and B. Ray OC forms ∠AOC=48°. Find ∠COB in degrees.",
+          "answer": "132",
+          "solution": "Linear pair: 48+∠COB=180. Therefore 132°."
+        },
+        "check": {
+          "question": "A, O and B are collinear, with O between A and B. Ray OC forms ∠AOC=53°. Find ∠COB in degrees.",
+          "answer": "127",
+          "feedback": "Linear pair: 53+∠COB=180. Therefore 127°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "linear",
+                "38°",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "linear",
+                "43°",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "linear",
+                "53°",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "linear",
+                "48°",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-02",
+    "title": "Full turns and intersecting lines",
+    "concepts": [
+      {
+        "id": "QA04-02-1",
+        "title": "Angles around a point and reflex angles",
+        "clue": "A full turn contains several angles sharing a vertex.",
+        "explanation": "Non-overlapping angles around a point sum to 360°. Reflex angle = 360°−smaller angle.",
+        "method": "Add known sectors and subtract from 360°.",
+        "shortcut": "Use complete-turn conservation.",
+        "trap": "Do not use 180° for angles covering a full turn.",
+        "seconds": 35,
+        "example": "Four consecutive non-overlapping angles around O measure 40°, 80°, 60° and an unknown angle. Find the unknown angle in degrees.",
+        "answer": "180",
+        "solution": "Full turn: 360−(40+80+60)=180°.",
+        "variant": {
+          "question": "Four consecutive non-overlapping angles around O measure 43°, 82°, 62° and an unknown angle. Find the unknown angle in degrees.",
+          "answer": "173",
+          "solution": "Full turn: 360−(43+82+62)=173°."
+        },
+        "advanced": {
+          "question": "Four consecutive non-overlapping angles around O measure 46°, 84°, 64° and an unknown angle. Find the unknown angle in degrees.",
+          "answer": "166",
+          "solution": "Full turn: 360−(46+84+64)=166°."
+        },
+        "check": {
+          "question": "Four consecutive non-overlapping angles around O measure 49°, 86°, 66° and an unknown angle. Find the unknown angle in degrees.",
+          "answer": "159",
+          "feedback": "Full turn: 360−(49+86+66)=159°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "point",
+                "40°",
+                "80°",
+                "60°",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "point",
+                "43°",
+                "82°",
+                "62°",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "point",
+                "49°",
+                "86°",
+                "66°",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "point",
+                "46°",
+                "84°",
+                "64°",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-02-2",
+        "title": "Vertically opposite angles",
+        "clue": "Two distinct straight lines intersect at a point.",
+        "explanation": "Vertically opposite angles are equal; neighboring angles are supplementary.",
+        "method": "Identify opposite rays, then transfer equality to the unknown angle.",
+        "shortcut": "One known intersection angle determines all four angles.",
+        "trap": "Adjacent angles are not vertically opposite.",
+        "seconds": 35,
+        "example": "Straight lines AB and CD intersect at O, with A opposite B and C opposite D. If ∠AOC=32°, find ∠BOD in degrees.",
+        "answer": "32",
+        "solution": "∠AOC and ∠BOD are vertically opposite, hence 32°.",
+        "variant": {
+          "question": "Straight lines AB and CD intersect at O, with A opposite B and C opposite D. If ∠AOC=36°, find ∠COB in degrees.",
+          "answer": "144",
+          "solution": "∠AOC and ∠COB form a linear pair: 180−36=144°."
+        },
+        "advanced": {
+          "question": "Straight lines AB and CD intersect at O, with A opposite B and C opposite D. If ∠AOC=40°, find ∠BOD in degrees.",
+          "answer": "40",
+          "solution": "∠AOC and ∠BOD are vertically opposite, hence 40°."
+        },
+        "check": {
+          "question": "Straight lines AB and CD intersect at O, with A opposite B and C opposite D. If ∠AOC=44°, find ∠COB in degrees.",
+          "answer": "136",
+          "feedback": "∠AOC and ∠COB form a linear pair: 180−44=136°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "vertical",
+                "32°",
+                "",
+                "?",
+                ""
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "vertical",
+                "36°",
+                "?",
+                "",
+                ""
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "vertical",
+                "44°",
+                "?",
+                "",
+                ""
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "vertical",
+                "40°",
+                "",
+                "?",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-03",
+    "title": "Parallel lines and transversal properties",
+    "concepts": [
+      {
+        "id": "QA04-03-1",
+        "title": "Parallel lines: corresponding and alternate angles",
+        "clue": "A transversal crosses two parallel lines.",
+        "explanation": "Corresponding angles and alternate interior angles are equal when the lines are parallel.",
+        "method": "Match positions relative to both lines and the transversal.",
+        "shortcut": "Transfer a known angle to its corresponding or alternate interior position.",
+        "trap": "The equality requires parallel lines; do not infer parallelism from appearance.",
+        "seconds": 35,
+        "example": "Two parallel horizontal lines are crossed by a transversal rising from left to right. At the upper intersection, the angle below the upper line and left of the transversal is 35°. Find the corresponding angle at the lower intersection (below the lower line, left of the transversal) in degrees.",
+        "answer": "35",
+        "solution": "The lines are parallel, so the corresponding angles are equal: 35°.",
+        "variant": {
+          "question": "Two parallel horizontal lines are crossed by a transversal rising from left to right. At the upper intersection, the angle below the upper line and left of the transversal is 39°. Find the alternate interior angle at the lower intersection (above the lower line, right of the transversal) in degrees.",
+          "answer": "39",
+          "solution": "The lines are parallel, so the alternate interior angles are equal: 39°."
+        },
+        "advanced": {
+          "question": "Two parallel horizontal lines are crossed by a transversal rising from left to right. At the upper intersection, the angle below the upper line and left of the transversal is 43°. Find the corresponding angle at the lower intersection (below the lower line, left of the transversal) in degrees.",
+          "answer": "43",
+          "solution": "The lines are parallel, so the corresponding angles are equal: 43°."
+        },
+        "check": {
+          "question": "Two parallel horizontal lines are crossed by a transversal rising from left to right. At the upper intersection, the angle below the upper line and left of the transversal is 47°. Find the alternate interior angle at the lower intersection (above the lower line, right of the transversal) in degrees.",
+          "answer": "47",
+          "feedback": "The lines are parallel, so the alternate interior angles are equal: 47°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "parallel-cor",
+                "35°",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "parallel-alt",
+                "39°",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "parallel-alt",
+                "47°",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "parallel-cor",
+                "43°",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-03-2",
+        "title": "Parallel lines: co-interior angles",
+        "clue": "Interior angles on the same side of a transversal.",
+        "explanation": "Co-interior angles of parallel lines sum to 180°.",
+        "method": "Locate the same-side interior pair and subtract the known angle.",
+        "shortcut": "Use the supplementary relation directly instead of multiple transfers.",
+        "trap": "Alternate interior angles are equal, not supplementary in general.",
+        "seconds": 40,
+        "example": "Two parallel horizontal lines are cut by a transversal rising from left to right. The interior angle at the upper intersection on the left of the transversal is 45°. Find the interior angle at the lower intersection on the same side in degrees.",
+        "answer": "135",
+        "solution": "Co-interior angles sum to 180°. Thus 180−45=135°.",
+        "variant": {
+          "question": "Two parallel horizontal lines are cut by a transversal rising from left to right. The interior angle at the upper intersection on the left of the transversal is 49°. Find the interior angle at the lower intersection on the same side in degrees.",
+          "answer": "131",
+          "solution": "Co-interior angles sum to 180°. Thus 180−49=131°."
+        },
+        "advanced": {
+          "question": "Two parallel horizontal lines are cut by a transversal rising from left to right. The interior angle at the upper intersection on the left of the transversal is 53°. Find the interior angle at the lower intersection on the same side in degrees.",
+          "answer": "127",
+          "solution": "Co-interior angles sum to 180°. Thus 180−53=127°."
+        },
+        "check": {
+          "question": "Two parallel horizontal lines are cut by a transversal rising from left to right. The interior angle at the upper intersection on the left of the transversal is 57°. Find the interior angle at the lower intersection on the same side in degrees.",
+          "answer": "123",
+          "feedback": "Co-interior angles sum to 180°. Thus 180−57=123°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "parallel-co",
+                "45°",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "parallel-co",
+                "49°",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "parallel-co",
+                "57°",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "parallel-co",
+                "53°",
+                "?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-04",
+    "title": "Bisectors and algebraic angle chasing",
+    "concepts": [
+      {
+        "id": "QA04-04-1",
+        "title": "Angle bisectors and ratios",
+        "clue": "A ray divides an angle into two equal parts.",
+        "explanation": "An angle bisector splits its parent angle into two equal angles. For bisectors of a linear pair, the angle between them is 90°.",
+        "method": "Find the parent angle first, then halve; or double a given half.",
+        "shortcut": "Bisector of the supplement gives (180°−θ)/2.",
+        "trap": "A bisector halves the angle, not necessarily a line segment.",
+        "seconds": 40,
+        "example": "A, O, B form a straight line. OC bisects ∠AOD and ∠AOC=24°. OE bisects the remaining ∠DOB. Find ∠DOE in degrees.",
+        "answer": "66",
+        "solution": "∠AOD=2×24=48°. ∠DOB=180−48=132°. Half is 66°.",
+        "variant": {
+          "question": "OC bisects ∠AOB. If ∠AOC=28°, find ∠AOB in degrees.",
+          "answer": "56",
+          "solution": "Bisector halves are equal; ∠AOB=2×28=56°."
+        },
+        "advanced": {
+          "question": "A, O, B form a straight line. OC bisects ∠AOD and ∠AOC=32°. OE bisects the remaining ∠DOB. Find ∠DOE in degrees.",
+          "answer": "58",
+          "solution": "∠AOD=2×32=64°. ∠DOB=180−64=116°. Half is 58°."
+        },
+        "check": {
+          "question": "OC bisects ∠AOB. If ∠AOC=36°, find ∠AOB in degrees.",
+          "answer": "72",
+          "feedback": "Bisector halves are equal; ∠AOB=2×36=72°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "bisector-linear",
+                "24°",
+                "equal half",
+                "?",
+                "equal half"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "bisector",
+                "28°",
+                "equal half"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "bisector",
+                "36°",
+                "equal half"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "bisector-linear",
+                "32°",
+                "equal half",
+                "?",
+                "equal half"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-04-2",
+        "title": "Algebraic angle chasing",
+        "clue": "Angle expressions occur in a known geometric relationship.",
+        "explanation": "Convert equality, a right angle, linear pair or full turn into an equation; solve the variable before finding the requested angle.",
+        "method": "Write the geometry relationship first, solve the equation, substitute.",
+        "shortcut": "For (ax+b)+(cx+d)=180, x=(180−b−d)/(a+c).",
+        "trap": "The variable x need not equal the requested angle measure.",
+        "seconds": 55,
+        "example": "Two angles form a linear pair. Their measures are (2x+10)° and (2x+138)°. Find the measure of the first angle in degrees.",
+        "answer": "26",
+        "solution": "(2x+10)+(2x+138)=180. (4)x=32; x=8. First angle=2×8+10=26°.",
+        "variant": {
+          "question": "Two angles form a linear pair. Their measures are (3x+12)° and (2x+123)°. Find the measure of the first angle in degrees.",
+          "answer": "39",
+          "solution": "(3x+12)+(2x+123)=180. (5)x=45; x=9. First angle=3×9+12=39°."
+        },
+        "advanced": {
+          "question": "Two angles form a linear pair. Their measures are (2x+14)° and (2x+126)°. Find the measure of the first angle in degrees.",
+          "answer": "34",
+          "solution": "(2x+14)+(2x+126)=180. (4)x=40; x=10. First angle=2×10+14=34°."
+        },
+        "check": {
+          "question": "Two angles form a linear pair. Their measures are (3x+10)° and (2x+115)°. Find the measure of the first angle in degrees.",
+          "answer": "43",
+          "feedback": "(3x+10)+(2x+115)=180. (5)x=55; x=11. First angle=3×11+10=43°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "linear",
+                "2x+10",
+                "2x+138"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "linear",
+                "3x+12",
+                "2x+123"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "linear",
+                "3x+10",
+                "2x+115"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-angle",
+            "cells": [
+              [
+                "linear",
+                "2x+14",
+                "2x+126"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
