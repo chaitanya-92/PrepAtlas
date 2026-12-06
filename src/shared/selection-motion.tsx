@@ -23,7 +23,7 @@ export function useMovingChoiceHover(root:HTMLDivElement|null,mode:Mode){
    const a=root.getBoundingClientRect(),b=node.getBoundingClientRect();
    // Radix entrance transforms scale the bounding rectangle, so normalize to local CSS units.
    const sx=root.offsetWidth?a.width/root.offsetWidth:1,sy=root.offsetHeight?a.height/root.offsetHeight:1;
-   if(!sx||!sy)return;
+   if(!sx||!sy||!Number.isFinite(sx)||!Number.isFinite(sy)){hide();return;}
    const next={x:(b.left-a.left)/sx-root.clientLeft+root.scrollLeft,y:(b.top-a.top)/sy-root.clientTop+root.scrollTop,width:b.width/sx,height:b.height/sy,visible:!isSelected(node)};
    setTarget(old=>old&&Object.keys(next).every(k=>old[k as keyof HoverTarget]===next[k as keyof HoverTarget])?old:next);
   };
@@ -35,11 +35,11 @@ export function useMovingChoiceHover(root:HTMLDivElement|null,mode:Mode){
   const observer=new MutationObserver(schedule);
   observer.observe(root,{subtree:true,childList:true,attributes:true,attributeFilter:['data-highlighted','data-state','aria-pressed','aria-current','disabled','data-disabled']});
   const resize=typeof ResizeObserver==='function'?new ResizeObserver(schedule):null;resize?.observe(root);
-  root.addEventListener('pointermove',move);root.addEventListener('pointerleave',leave);
+  window.addEventListener('blur',leave);root.addEventListener('pointermove',move);root.addEventListener('pointerleave',leave);
   root.addEventListener('focusin',focus);root.addEventListener('focusout',blur);
   root.addEventListener('scroll',schedule,{passive:true});root.addEventListener('animationend',schedule);root.addEventListener('transitionend',schedule);
   schedule();
-  return()=>{observer.disconnect();resize?.disconnect();cancelAnimationFrame(frame);clearDelay();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);root.removeEventListener('focusin',focus);root.removeEventListener('focusout',blur);root.removeEventListener('scroll',schedule);root.removeEventListener('animationend',schedule);root.removeEventListener('transitionend',schedule)};
+  return()=>{observer.disconnect();resize?.disconnect();window.removeEventListener('blur',leave);cancelAnimationFrame(frame);clearDelay();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);root.removeEventListener('focusin',focus);root.removeEventListener('focusout',blur);root.removeEventListener('scroll',schedule);root.removeEventListener('animationend',schedule);root.removeEventListener('transitionend',schedule)};
  },[root,mode]);
  return target;
 }

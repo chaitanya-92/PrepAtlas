@@ -50,3 +50,6 @@ Fourteen concepts with ten distinct timed questions each: degree and cancellatio
 
 ### Inequalities and modulus
 Fourteen concepts with ten timed questions each: sign reversal, compound and fractional inequalities, downward quadratics, rational poles, repeated factors, distance interpretation, absolute equations and outside intervals, sums and differences of distances, AM–GM, global parameter inequalities and mixed interval intersections. Check domains and endpoint inclusion. Include worked diagrams and regression checks. Original practice; difficulty and rank readiness remain uncalibrated.
+
+### Logarithms and exponential equations
+Fourteen concepts with ten distinct timed questions each: inverse powers, product and quotient laws, fractional logs, change of base, unknown bases, argument and base restrictions, logarithmic products and quotients, common-base equations, exponential and logarithmic quadratic substitutions, increasing and decreasing inequalities and variable-base squares. Include explicit original-domain checks and three visual explanations. Algebra expansion target 1500 is an internal planning figure, not official exam weight or rank readiness. Some stems are parameter variants; difficulty remains provisional.
