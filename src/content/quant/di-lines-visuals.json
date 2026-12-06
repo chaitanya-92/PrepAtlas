@@ -1,0 +1,310 @@
+{
+  "QA07-12-1": {
+    "steps": [
+      "Read scale and periods",
+      "Select observations",
+      "Compare or aggregate"
+    ],
+    "prevention": "Do not assume intermediate observations exist between labelled periods.",
+    "trace": [
+      "Read the marked point at Apr: 120."
+    ],
+    "table": [
+      [
+        "Period",
+        "Count"
+      ],
+      [
+        "Jan",
+        "60"
+      ],
+      [
+        "Feb",
+        "90"
+      ],
+      [
+        "Mar",
+        "75"
+      ],
+      [
+        "Apr",
+        "120"
+      ],
+      [
+        "May",
+        "105"
+      ]
+    ]
+  },
+  "QA07-12-2": {
+    "steps": [
+      "Read scale and periods",
+      "Select observations",
+      "Compare or aggregate"
+    ],
+    "prevention": "Total movement is not net change.",
+    "trace": [
+      "105−60=45."
+    ],
+    "table": [
+      [
+        "Period",
+        "Count"
+      ],
+      [
+        "Jan",
+        "60"
+      ],
+      [
+        "Feb",
+        "90"
+      ],
+      [
+        "Mar",
+        "75"
+      ],
+      [
+        "Apr",
+        "120"
+      ],
+      [
+        "May",
+        "105"
+      ]
+    ]
+  },
+  "QA07-13-1": {
+    "steps": [
+      "Match series",
+      "Read aligned periods",
+      "Calculate relative change"
+    ],
+    "prevention": "A crossing between marked observations is not proof of an observed equality.",
+    "trace": [
+      "120−90=30."
+    ],
+    "table": [
+      [
+        "Period",
+        "Series A",
+        "Series B"
+      ],
+      [
+        "Jan",
+        "60",
+        "105"
+      ],
+      [
+        "Feb",
+        "90",
+        "90"
+      ],
+      [
+        "Mar",
+        "120",
+        "90"
+      ],
+      [
+        "Apr",
+        "135",
+        "120"
+      ],
+      [
+        "May",
+        "150",
+        "180"
+      ]
+    ]
+  },
+  "QA07-13-2": {
+    "steps": [
+      "Match series",
+      "Read aligned periods",
+      "Calculate relative change"
+    ],
+    "prevention": "Do not divide by the later observation.",
+    "trace": [
+      "(150−60)/60×100≈150%."
+    ],
+    "table": [
+      [
+        "Period",
+        "Series A",
+        "Series B"
+      ],
+      [
+        "Jan",
+        "60",
+        "105"
+      ],
+      [
+        "Feb",
+        "90",
+        "90"
+      ],
+      [
+        "Mar",
+        "120",
+        "90"
+      ],
+      [
+        "Apr",
+        "135",
+        "120"
+      ],
+      [
+        "May",
+        "150",
+        "180"
+      ]
+    ]
+  },
+  "QA07-14-1": {
+    "steps": [
+      "Identify interval",
+      "Subtract cumulative boundaries",
+      "Divide if needed"
+    ],
+    "prevention": "Do not add cumulative observations.",
+    "trace": [
+      "135−81=54."
+    ],
+    "table": [
+      [
+        "Period",
+        "Cumulative count"
+      ],
+      [
+        "Jan",
+        "36"
+      ],
+      [
+        "Feb",
+        "81"
+      ],
+      [
+        "Mar",
+        "135"
+      ],
+      [
+        "Apr",
+        "207"
+      ],
+      [
+        "May",
+        "270"
+      ]
+    ]
+  },
+  "QA07-14-2": {
+    "steps": [
+      "Identify interval",
+      "Subtract cumulative boundaries",
+      "Divide if needed"
+    ],
+    "prevention": "Distinguish the number of periods from the number of gaps.",
+    "trace": [
+      "(270−81)/3=63."
+    ],
+    "table": [
+      [
+        "Period",
+        "Cumulative count"
+      ],
+      [
+        "Jan",
+        "36"
+      ],
+      [
+        "Feb",
+        "81"
+      ],
+      [
+        "Mar",
+        "135"
+      ],
+      [
+        "Apr",
+        "207"
+      ],
+      [
+        "May",
+        "270"
+      ]
+    ]
+  },
+  "QA07-15-1": {
+    "steps": [
+      "Count years or identify base",
+      "Form ratio or convert",
+      "Evaluate"
+    ],
+    "prevention": "Three annual observations span two years, not three.",
+    "trace": [
+      "Two intervals: [( 121/100 )^(1/2)−1]×100≈10%."
+    ],
+    "table": [
+      [
+        "Period",
+        "Index (2022=100)"
+      ],
+      [
+        "2022",
+        "100"
+      ],
+      [
+        "2023",
+        "110"
+      ],
+      [
+        "2024",
+        "121"
+      ],
+      [
+        "2025",
+        "145.2"
+      ],
+      [
+        "2026",
+        "174.24"
+      ]
+    ]
+  },
+  "QA07-15-2": {
+    "steps": [
+      "Count years or identify base",
+      "Form ratio or convert",
+      "Evaluate"
+    ],
+    "prevention": "An index-point difference is not necessarily a percentage change.",
+    "trace": [
+      "Actual=10000×145.2/100=14520."
+    ],
+    "table": [
+      [
+        "Period",
+        "Index (2022=100)"
+      ],
+      [
+        "2022",
+        "100"
+      ],
+      [
+        "2023",
+        "110"
+      ],
+      [
+        "2024",
+        "121"
+      ],
+      [
+        "2025",
+        "145.2"
+      ],
+      [
+        "2026",
+        "174.24"
+      ]
+    ]
+  }
+}
