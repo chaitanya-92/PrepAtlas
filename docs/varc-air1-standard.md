@@ -35,3 +35,11 @@ Historical calibration: IMS April 6 2026 slot analyses report 20 RC and 30 VA ou
 Added eleven source references including all five requested providers, RC archives, official brochure samples and community/topper advice. Provider RC difficulty labels are not independent calibration. Nine source items inspected in rc-source-key-audit.json: eight local judgments agree with provider keys, one flagged for ambiguity; none verified against an official final answer key or imported. No protected question/option text reproduced.
 
 Added 25 original PYQ-pattern MCQs across five 350–550-word passages, business, geography, science, architecture and social history, with evidence and distractor rationales. Author-reviewed only, difficulty provisional. Added complete-passage selection and shuffling and external RC reference links. RC bank 37/240; timed VARC 319/2090. Further RC expansion, authorized imports, official-key and independent review, and the other nine chapters remain pending.
+
+## RC expansion batch 2
+
+25 original questions: four four-question short passages and nine standalone passages. Added format selection without breaking shared passages. Five further Cetking 2026 Slot 1 provider keys cross-checked; all agree with local reading, no official final-key confirmation or protected question import. RC 62/240, timed VARC 344/2090. Author-reviewed, difficulty provisional.
+
+## RC expansion batch 3
+
+20 original CET-pattern items across four 400–550-word passages. Each includes one strengthen and one weaken question, with inference, detail or purpose and a further comprehension question. Close distractors and explicit evidence-based explanations; provisional author difficulty ratings. Seven more reported 2025 Slot 2 Cetking items inspected, six best answers agree with provider keys and one wording issue flagged; no official final keys verified or copyrighted source questions imported. RC bank 82/240; VARC timed bank 364/2090. Existing long-passage selector and Inter typography reused. Further expansion and independent review pending.

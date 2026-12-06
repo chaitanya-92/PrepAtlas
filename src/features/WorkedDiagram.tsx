@@ -1,5 +1,6 @@
 import {ArrowDown,ArrowRight} from 'lucide-react';
 import type {Concept} from '../content';
+import {QuantWorkedDiagram} from './QuantWorkedDiagram';
 import {ReasoningVisual} from './ReasoningVisual';
 import './diagram-layout.css';
 type Row={label:string;cells:string[]};
@@ -60,6 +61,7 @@ const rows:Record<string,Row[]>={
  'LR29-2-4':[{label:'Euler test',cells:['Connected graph','Degrees 2,2,2,2','All even','Euler circuit exists']}]
 };
 export function WorkedDiagram({concept:c}:{concept:Concept}){
+ if(c.subject==='Quantitative Aptitude')return <QuantWorkedDiagram concept={c}/>;
  const row=rows[c.id];
  if(c.id==='LR09-1-5')return <ReasoningVisual spec={{kind:'route',points:[[0,0],[0,5],[5,5],[5,0],[0,0]]}} solution/>;
  if(c.id==='LR09-2-1')return <ReasoningVisual spec={{kind:'route',points:[[0,0],[0,4],[3,4]]}} solution/>;

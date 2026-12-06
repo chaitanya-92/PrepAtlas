@@ -1,2 +1,34 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
-fn main() { tauri::Builder::default().run(tauri::generate_context!()).expect("error running PrepAtlas"); }
+use std::sync::atomic::{AtomicBool, Ordering};
+use tauri::{Manager, RunEvent, WindowEvent};
+static READY: AtomicBool = AtomicBool::new(false);
+static EXITING: AtomicBool = AtomicBool::new(false);
+#[tauri::command]
+fn frontend_ready() { READY.store(true, Ordering::SeqCst); }
+#[tauri::command]
+fn confirm_exit(app: tauri::AppHandle) {
+    EXITING.store(true, Ordering::SeqCst);
+    app.exit(0);
+}
+fn request_review(app: &tauri::AppHandle) -> bool {
+    if EXITING.load(Ordering::SeqCst) || !READY.load(Ordering::SeqCst) { return false; }
+    if let Some(window) = app.get_webview_window("main") {
+        return window.eval("window.dispatchEvent(new Event('prepatlas-close-request'))").is_ok();
+    }
+    false
+}
+fn main() {
+    tauri::Builder::default()
+        .invoke_handler(tauri::generate_handler![frontend_ready, confirm_exit])
+        .on_window_event(|window,event| {
+            if let WindowEvent::CloseRequested { api, .. } = event {
+                if request_review(window.app_handle()) { api.prevent_close(); }
+            }
+        })
+        .build(tauri::generate_context!()).expect("error building PrepAtlas")
+        .run(|app,event| {
+            if let RunEvent::ExitRequested { api, .. } = event {
+                if request_review(app) { api.prevent_exit(); }
+            }
+        });
+}
