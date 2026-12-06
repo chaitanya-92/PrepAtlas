@@ -47,3 +47,6 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 
 ## Advanced syllogism and inequality mastery
 10 concepts, 300 original timed MCQs and 40 lesson exercises. Categorical logic uses universal restrictions and existential witnesses without existential import. Independent region checks and ordered partitions verify all timed keys. Reverse and missing relationships require unique consistent choices. Renamed seating mastery IDs LR11-4-* and machine mastery IDs LR13-3-* to resolve collisions with existing foundation concepts; question IDs unchanged. Difficulty and educator review provisional.
+
+## Advanced critical and verbal reasoning
+11 concepts across six chapters, 66 individually authored original timed MCQs and 44 separate lesson exercises (110 distinct scenarios). Bounded inference, necessary assumptions, strong arguments, proportionate action, causal confounding, strengthen/weaken, sufficient premises, paradoxes, evaluation, logical flaws. Five distinct options and item-specific rationale. Structural tests verify uniqueness and coverage, not independently adjudicated natural-language correctness. Difficulty and distractor calibration provisional; educator review pending. Foundational verbal coverage test limited to original foundation IDs.
