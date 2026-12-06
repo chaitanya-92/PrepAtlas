@@ -1,3 +1,4 @@
+import {DIMixedChart} from './DIMixedChart';
 import {DIPieChart} from './DIPieChart';
 import {DILineChart} from './DILineChart';
 import {DIBarChart} from './DIBarChart';
@@ -11,6 +12,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='di-mixed')return <DIMixedChart key={JSON.stringify(d.panels)} panels={d.panels||[]}/>;
  if(d.layout.startsWith('di-pie-'))return <DIPieChart key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
  if(d.layout.startsWith('di-line-'))return <DILineChart key={JSON.stringify(d.cells)} cells={d.cells}/>;
  if(d.layout.startsWith('di-bar-'))return <DIBarChart key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
