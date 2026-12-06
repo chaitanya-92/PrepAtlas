@@ -1,0 +1,12 @@
+import type {Concept,LessonDiagram,Question} from './index';
+import type {Attempt} from '../shared/store';
+export type Drill={id:string;conceptId:string;chapter:string;part:string;title:string;kind:string;prompt:string;answer:string;solution:string;diagram?:LessonDiagram;options?:string[]};
+export type Coverage={id:string;chapter:string;part:string;title:string;drills:number;linkedMCQs:number};
+export type ReviewItem={id:string;kind:string;chapter:string;version:string;content:unknown};
+export type ReviewRecord={version:string;decision:'approve'|'revise'|'reject';reviewer:string;qualification:string;reviewedAt:string;note:string};
+export type Calibration={level:string;bank:number;answered:number;skipped:number;timed:number;accuracy:number|null;medianSeconds:number|null;ratio:number|null;band:string};
+export function makeDrills(concepts:Concept[]):Drill[];
+export function conceptCoverage(concepts:Concept[],drills:Drill[],questions:Question[]):Coverage[];
+export function firstAttemptCalibration(questions:Question[],attempts:Attempt[]):Calibration[];
+export function makeReviewItem(id:string,kind:string,chapter:string,content:unknown):ReviewItem;
+export function importReviewPacket(packet:unknown,items:ReviewItem[]):{accepted:Record<string,ReviewRecord>;rejected:string[]};
