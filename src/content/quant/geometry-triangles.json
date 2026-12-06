@@ -1,0 +1,930 @@
+[
+  {
+    "id": "QA04-05",
+    "title": "Triangle angles and exterior properties",
+    "concepts": [
+      {
+        "id": "QA04-05-1",
+        "title": "Triangle classification and angle sum",
+        "clue": "Three interior angles of a nondegenerate triangle.",
+        "explanation": "Angles sum to 180°. Acute triangles have three acute angles; right triangles have one 90° angle; obtuse triangles have one angle greater than 90°. Side classes: scalene, isosceles, equilateral.",
+        "method": "Subtract the known angles from 180°; classify using the largest angle.",
+        "shortcut": "For angle ratio a:b:c, each unit is 180°/(a+b+c).",
+        "trap": "All interior angles must be positive; a triangle cannot have two right or obtuse angles.",
+        "seconds": 30,
+        "example": "In triangle ABC, ∠A=30° and ∠B=55°. Find ∠C in degrees.",
+        "answer": "95",
+        "solution": "180−30−55=95°.",
+        "variant": {
+          "question": "In triangle ABC, ∠A=32° and ∠B=56°. Find ∠C in degrees.",
+          "answer": "92",
+          "solution": "180−32−56=92°."
+        },
+        "advanced": {
+          "question": "In triangle ABC, ∠A=34° and ∠B=57°. Find ∠C in degrees.",
+          "answer": "89",
+          "solution": "180−34−57=89°."
+        },
+        "check": {
+          "question": "In triangle ABC, ∠A=36° and ∠B=58°. Find ∠C in degrees.",
+          "answer": "86",
+          "feedback": "180−36−58=86°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "angles",
+                "30°",
+                "55°",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "angles",
+                "32°",
+                "56°",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "angles",
+                "34°",
+                "57°",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "angles",
+                "36°",
+                "58°",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-05-2",
+        "title": "Exterior angle theorem",
+        "clue": "A side of a triangle is extended beyond a vertex.",
+        "explanation": "An exterior angle equals the sum of the two remote interior angles; it is supplementary to the adjacent interior angle.",
+        "method": "Choose the remote pair, or subtract the exterior angle from 180°.",
+        "shortcut": "Use the exterior angle directly to avoid finding all three angles.",
+        "trap": "Do not add the adjacent interior angle to the remote angle.",
+        "seconds": 35,
+        "example": "In triangle ABC, side BC is extended beyond C to D. ∠A=35° and ∠B=45°. Find exterior ∠ACD in degrees.",
+        "answer": "80",
+        "solution": "Exterior ∠ACD=35+45=80°.",
+        "variant": {
+          "question": "In triangle ABC, side BC is extended beyond C to D. ∠A=37° and exterior ∠ACD=83°. Find ∠B in degrees.",
+          "answer": "46",
+          "solution": "83−37=46° by the exterior angle theorem."
+        },
+        "advanced": {
+          "question": "In triangle ABC, side BC is extended beyond C to D. ∠A=39° and ∠B=47°. Find exterior ∠ACD in degrees.",
+          "answer": "86",
+          "solution": "Exterior ∠ACD=39+47=86°."
+        },
+        "check": {
+          "question": "In triangle ABC, side BC is extended beyond C to D. ∠A=41° and exterior ∠ACD=89°. Find ∠B in degrees.",
+          "answer": "48",
+          "feedback": "89−41=48° by the exterior angle theorem."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "exterior",
+                "35°",
+                "45°",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "exterior",
+                "37°",
+                "?",
+                "83°"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "exterior",
+                "39°",
+                "47°",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "exterior",
+                "41°",
+                "?",
+                "89°"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-05-3",
+        "title": "Isosceles and equilateral triangles",
+        "clue": "Two equal sides or all three equal sides.",
+        "explanation": "Equal sides have equal opposite angles. In an equilateral triangle all angles are 60°.",
+        "method": "Find the unequal apex or equal base angle using the sum rule.",
+        "shortcut": "Base angle=(180°−apex)/2.",
+        "trap": "The apex is between equal sides, not opposite one of them.",
+        "seconds": 35,
+        "example": "AB=AC in triangle ABC. Apex ∠A=34°. Find base ∠B in degrees.",
+        "answer": "73",
+        "solution": "Equal base angles: (180−34)/2=73°.",
+        "variant": {
+          "question": "AB=AC in triangle ABC. Each base angle is 71°. Find apex ∠A in degrees.",
+          "answer": "38",
+          "solution": "180−2×71=38°."
+        },
+        "advanced": {
+          "question": "AB=AC in triangle ABC. Apex ∠A=42°. Find base ∠B in degrees.",
+          "answer": "69",
+          "solution": "Equal base angles: (180−42)/2=69°."
+        },
+        "check": {
+          "question": "AB=AC in triangle ABC. Each base angle is 67°. Find apex ∠A in degrees.",
+          "answer": "46",
+          "feedback": "180−2×67=46°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "iso",
+                "34°",
+                "?",
+                "equal"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "iso",
+                "?",
+                "71°",
+                "71°"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "iso",
+                "42°",
+                "?",
+                "equal"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "iso",
+                "?",
+                "67°",
+                "67°"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-06",
+    "title": "Side constraints and right triangles",
+    "concepts": [
+      {
+        "id": "QA04-06-1",
+        "title": "Triangle inequality and side feasibility",
+        "clue": "Three positive lengths must form a nondegenerate triangle.",
+        "explanation": "For sides a,b,c, |a−b|<c<a+b. Integer possibilities are counted strictly between the bounds.",
+        "method": "Use difference and sum as open bounds.",
+        "shortcut": "For positive integer a,b, the number of possible positive integer third sides is 2min(a,b)−1.",
+        "trap": "Equality creates a degenerate triangle; exclude endpoints.",
+        "seconds": 40,
+        "example": "Two triangle sides have lengths 5 and 12. How many positive integer lengths of the third side form a nondegenerate triangle?",
+        "answer": "9",
+        "solution": "7<c<17. Count=16−8+1=9.",
+        "variant": {
+          "question": "Two triangle sides have integer lengths 6 and 14. Find the largest possible integer length of the third side.",
+          "answer": "19",
+          "solution": "8<c<20. Largest integer=19."
+        },
+        "advanced": {
+          "question": "Two triangle sides have lengths 7 and 16. How many positive integer lengths of the third side form a nondegenerate triangle?",
+          "answer": "13",
+          "solution": "9<c<23. Count=22−10+1=13."
+        },
+        "check": {
+          "question": "Two triangle sides have integer lengths 8 and 18. Find the largest possible integer length of the third side.",
+          "answer": "25",
+          "feedback": "10<c<26. Largest integer=25."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "sides",
+                "5",
+                "12",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "sides",
+                "6",
+                "14",
+                "?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "sides",
+                "7",
+                "16",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "sides",
+                "8",
+                "18",
+                "?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-06-2",
+        "title": "Pythagoras theorem and its converse",
+        "clue": "A right triangle with perpendicular legs and a hypotenuse.",
+        "explanation": "For a right triangle, c²=a²+b². Conversely, this equality for positive sides implies a right triangle. If c is the largest side, c²>a²+b² implies obtuse; c²<a²+b² implies acute.",
+        "method": "Identify the hypotenuse, then add or subtract squares.",
+        "shortcut": "Memorise triples 3-4-5, 5-12-13, 8-15-17, 7-24-25.",
+        "trap": "Do not add side lengths instead of squares.",
+        "seconds": 40,
+        "example": "Triangle ABC is right-angled at B. AB=3 and BC=4. Find AC.",
+        "answer": "5",
+        "solution": "AC=√(3²+4²)=√25=5.",
+        "variant": {
+          "question": "Triangle ABC is right-angled at B. AB=5 and AC=13. Find BC.",
+          "answer": "12",
+          "solution": "BC=√(13²−5²)=√144=12."
+        },
+        "advanced": {
+          "question": "Triangle ABC is right-angled at B. AB=8 and BC=15. Find AC.",
+          "answer": "17",
+          "solution": "AC=√(8²+15²)=√289=17."
+        },
+        "check": {
+          "question": "Triangle ABC is right-angled at B. AB=7 and AC=25. Find BC.",
+          "answer": "24",
+          "feedback": "BC=√(25²−7²)=√576=24."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "right",
+                "3",
+                "4",
+                "?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "right",
+                "5",
+                "?",
+                "13"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "right",
+                "8",
+                "15",
+                "?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "right",
+                "7",
+                "?",
+                "25"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-07",
+    "title": "Special triangles and area",
+    "concepts": [
+      {
+        "id": "QA04-07-1",
+        "title": "Special right triangles",
+        "clue": "A right triangle with a 30° or 45° angle.",
+        "explanation": "30°–60°–90° side ratios are 1:√3:2 (opposite 30°, 60°, 90°). 45°–45°–90° side ratios are 1:1:√2.",
+        "method": "Identify the side opposite the given angle, then scale the ratio.",
+        "shortcut": "If hypotenuse is known, the short leg of a 30° triangle is half.",
+        "trap": "In a 30° triangle the short leg is opposite 30°, not 60°.",
+        "seconds": 45,
+        "example": "Triangle ABC is right-angled at B and ∠A=30°. AC=4. Find BC.",
+        "answer": "2",
+        "solution": "BC is opposite 30°; BC=4/2=2.",
+        "variant": {
+          "question": "Triangle ABC is right-angled at B and ∠A=45°. AC=6. Find AB, rounded to two decimals.",
+          "answer": "4.24",
+          "solution": "AB=AC/√2=6/√2≈4.24."
+        },
+        "advanced": {
+          "question": "Triangle ABC is right-angled at B and ∠A=30°. AC=8. Find BC.",
+          "answer": "4",
+          "solution": "BC is opposite 30°; BC=8/2=4."
+        },
+        "check": {
+          "question": "Triangle ABC is right-angled at B and ∠A=45°. AC=10. Find AB, rounded to two decimals.",
+          "answer": "7.07",
+          "feedback": "AB=AC/√2=10/√2≈7.07."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "right30",
+                "",
+                "?",
+                "4"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "right45",
+                "?",
+                "",
+                "6"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "right30",
+                "",
+                "?",
+                "8"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "right45",
+                "?",
+                "",
+                "10"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-07-2",
+        "title": "Area, altitude and Heron's formula",
+        "clue": "Base and perpendicular height, or three side lengths.",
+        "explanation": "Area=bh/2. If only a,b,c are known, s=(a+b+c)/2 and area=√[s(s−a)(s−b)(s−c)].",
+        "method": "Choose base-height when available; otherwise use Heron or a known right-triangle triple.",
+        "shortcut": "With a fixed base, areas are proportional to perpendicular heights.",
+        "trap": "Height must be perpendicular to the base; it may lie outside an obtuse triangle.",
+        "seconds": 45,
+        "example": "In triangle ABC, base BC=12 and perpendicular altitude AD=8. Find its area in square units.",
+        "answer": "48",
+        "solution": "Area=12×8/2=48.",
+        "variant": {
+          "question": "A triangle has sides 9, 12, 15. Find its area in square units.",
+          "answer": "54",
+          "solution": "s=18. Heron: √(18×9×6×3)=54."
+        },
+        "advanced": {
+          "question": "In triangle ABC, base BC=24 and perpendicular altitude AD=16. Find its area in square units.",
+          "answer": "192",
+          "solution": "Area=24×16/2=192."
+        },
+        "check": {
+          "question": "A triangle has sides 15, 20, 25. Find its area in square units.",
+          "answer": "150",
+          "feedback": "s=30. Heron: √(30×15×10×5)=150."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "altitude",
+                "12",
+                "8"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "sides",
+                "9",
+                "12",
+                "15"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "altitude",
+                "24",
+                "16"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "sides",
+                "15",
+                "20",
+                "25"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-08",
+    "title": "Medians, incentre and circumcentre",
+    "concepts": [
+      {
+        "id": "QA04-08-1",
+        "title": "Medians and centroid",
+        "clue": "A median joins a vertex to the midpoint of its opposite side.",
+        "explanation": "The three medians meet at centroid G. AG:GM=2:1, where M is midpoint of BC. Each median divides a triangle into equal areas.",
+        "method": "Split the median into three equal units.",
+        "shortcut": "Vertex-to-centroid=2/3 median; centroid-to-side midpoint=1/3.",
+        "trap": "The centroid is not necessarily on an altitude or angle bisector.",
+        "seconds": 40,
+        "example": "AM is a median of triangle ABC and G is its centroid. AM=6. Find AG.",
+        "answer": "4",
+        "solution": "AG:GM=2:1. AG=6×2/3=4.",
+        "variant": {
+          "question": "AM is a median of triangle ABC and G is its centroid. AM=9. Find GM.",
+          "answer": "3",
+          "solution": "AG:GM=2:1. GM=9×1/3=3."
+        },
+        "advanced": {
+          "question": "AM is a median of triangle ABC and G is its centroid. AM=12. Find AG.",
+          "answer": "8",
+          "solution": "AG:GM=2:1. AG=12×2/3=8."
+        },
+        "check": {
+          "question": "AM is a median of triangle ABC and G is its centroid. AM=15. Find GM.",
+          "answer": "5",
+          "feedback": "AG:GM=2:1. GM=15×1/3=5."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "centroid",
+                "AM=6",
+                "AG=?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "centroid",
+                "AM=9",
+                "GM=?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "centroid",
+                "AM=12",
+                "AG=?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "centroid",
+                "AM=15",
+                "GM=?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-08-2",
+        "title": "Incentre and angle-bisector theorem",
+        "clue": "Internal angle bisectors meet at the incentre I.",
+        "explanation": "I is equidistant from the three sides; area=rs for inradius r and semiperimeter s. A bisector from A to D on BC gives BD:DC=AB:AC.",
+        "method": "Use area/semiperimeter for inradius, or divide opposite side in the stated ratio.",
+        "shortcut": "In a right triangle r=(a+b−c)/2.",
+        "trap": "Equal distance from sides is not equal distance from vertices.",
+        "seconds": 50,
+        "example": "Triangle ABC is right-angled at B with AB=6, BC=8, AC=10. Find its inradius.",
+        "answer": "2",
+        "solution": "r=(6+8−10)/2=2.",
+        "variant": {
+          "question": "AD internally bisects ∠A of triangle ABC, with D on BC. AB=6, AC=9, BC=10. Find BD.",
+          "answer": "4",
+          "solution": "BD:DC=6:9. BD=10×6/(6+9)=4."
+        },
+        "advanced": {
+          "question": "Triangle ABC is right-angled at B with AB=12, BC=16, AC=20. Find its inradius.",
+          "answer": "4",
+          "solution": "r=(12+16−20)/2=4."
+        },
+        "check": {
+          "question": "AD internally bisects ∠A of triangle ABC, with D on BC. AB=10, AC=15, BC=20. Find BD.",
+          "answer": "8",
+          "feedback": "BD:DC=10:15. BD=20×10/(10+15)=8."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "inright",
+                "6",
+                "8",
+                "10",
+                "r=?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "bisector",
+                "6",
+                "9",
+                "BC=10",
+                "BD=?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "inright",
+                "12",
+                "16",
+                "20",
+                "r=?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "bisector",
+                "10",
+                "15",
+                "BC=20",
+                "BD=?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-08-3",
+        "title": "Circumcentre and circumradius",
+        "clue": "Perpendicular bisectors meet at circumcentre O.",
+        "explanation": "OA=OB=OC=R. R=abc/(4Δ); in a right triangle O is the hypotenuse midpoint and R=c/2.",
+        "method": "Use the right-triangle shortcut or general formula.",
+        "shortcut": "Circumcentre is inside an acute triangle, on the hypotenuse for a right triangle, and outside an obtuse triangle.",
+        "trap": "Do not confuse circumradius with inradius.",
+        "seconds": 45,
+        "example": "Triangle ABC is right-angled at B, with hypotenuse AC=10. Find the circumradius.",
+        "answer": "5",
+        "solution": "Circumcentre is hypotenuse midpoint. R=10/2=5.",
+        "variant": {
+          "question": "A triangle has side lengths 9, 12, 15. Its area is 54. Find the circumradius.",
+          "answer": "7.5",
+          "solution": "R=abc/(4Δ)=9×12×15/(4×54)=7.5."
+        },
+        "advanced": {
+          "question": "Triangle ABC is right-angled at B, with hypotenuse AC=20. Find the circumradius.",
+          "answer": "10",
+          "solution": "Circumcentre is hypotenuse midpoint. R=20/2=10."
+        },
+        "check": {
+          "question": "A triangle has side lengths 15, 20, 25. Its area is 150. Find the circumradius.",
+          "answer": "12.5",
+          "feedback": "R=abc/(4Δ)=15×20×25/(4×150)=12.5."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "circumright",
+                "",
+                "",
+                "10",
+                "R=?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "circumright",
+                "9",
+                "12",
+                "15",
+                "R=?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "circumright",
+                "",
+                "",
+                "20",
+                "R=?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "circumright",
+                "15",
+                "20",
+                "25",
+                "R=?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA04-09",
+    "title": "Orthocentre and advanced median relations",
+    "concepts": [
+      {
+        "id": "QA04-09-1",
+        "title": "Altitudes and orthocentre",
+        "clue": "Three perpendiculars from vertices to opposite side lines concur at H.",
+        "explanation": "H is inside an acute triangle, at the right-angle vertex in a right triangle, and outside an obtuse triangle. For an acute triangle, ∠BHC=180°−∠A.",
+        "method": "Identify the altitude directions and their perpendicular intersections.",
+        "shortcut": "In an acute triangle use supplementary angle rule at H.",
+        "trap": "The formula for ∠BHC here assumes an acute triangle.",
+        "seconds": 50,
+        "example": "Acute triangle ABC has ∠A=40°, ∠B=65° and ∠C=75°. H is its orthocentre. Find ∠BHC in degrees.",
+        "answer": "140",
+        "solution": "BH⊥AC and CH⊥AB. ∠BHC=180−∠A=140°.",
+        "variant": {
+          "question": "Acute triangle ABC has ∠A=42°, ∠B=64° and ∠C=74°. H is its orthocentre. Find ∠BHC in degrees.",
+          "answer": "138",
+          "solution": "BH⊥AC and CH⊥AB. ∠BHC=180−∠A=138°."
+        },
+        "advanced": {
+          "question": "Acute triangle ABC has ∠A=44°, ∠B=63° and ∠C=73°. H is its orthocentre. Find ∠BHC in degrees.",
+          "answer": "136",
+          "solution": "BH⊥AC and CH⊥AB. ∠BHC=180−∠A=136°."
+        },
+        "check": {
+          "question": "Acute triangle ABC has ∠A=46°, ∠B=62° and ∠C=72°. H is its orthocentre. Find ∠BHC in degrees.",
+          "answer": "134",
+          "feedback": "BH⊥AC and CH⊥AB. ∠BHC=180−∠A=134°."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "ortho",
+                "40°",
+                "65°",
+                "75°",
+                "∠BHC=?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "ortho",
+                "42°",
+                "64°",
+                "74°",
+                "∠BHC=?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "ortho",
+                "44°",
+                "63°",
+                "73°",
+                "∠BHC=?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "ortho",
+                "46°",
+                "62°",
+                "72°",
+                "∠BHC=?"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA04-09-2",
+        "title": "Median length and Apollonius theorem",
+        "clue": "Median AM to side BC, with sides AB and AC known.",
+        "explanation": "AB²+AC²=2(AM²+BM²), with BM=BC/2. Thus AM²=(2AB²+2AC²−BC²)/4.",
+        "method": "Square sides, substitute, take the positive root.",
+        "shortcut": "For an isosceles triangle the median from the apex is also the altitude.",
+        "trap": "A median in a general triangle need not be perpendicular.",
+        "seconds": 55,
+        "example": "In triangle ABC, AB=10, AC=10, BC=12. M is the midpoint of BC. Find median AM.",
+        "answer": "8",
+        "solution": "AM²=(2×10²+2×10²−12²)/4=64. Thus AM=8.",
+        "variant": {
+          "question": "In triangle ABC, AB=15, AC=15, BC=18. M is the midpoint of BC. Find median AM.",
+          "answer": "12",
+          "solution": "AM²=(2×15²+2×15²−18²)/4=144. Thus AM=12."
+        },
+        "advanced": {
+          "question": "In triangle ABC, AB=20, AC=20, BC=24. M is the midpoint of BC. Find median AM.",
+          "answer": "16",
+          "solution": "AM²=(2×20²+2×20²−24²)/4=256. Thus AM=16."
+        },
+        "check": {
+          "question": "In triangle ABC, AB=25, AC=25, BC=30. M is the midpoint of BC. Find median AM.",
+          "answer": "20",
+          "feedback": "AM²=(2×25²+2×25²−30²)/4=400. Thus AM=20."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "median",
+                "10",
+                "10",
+                "12",
+                "AM=?"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "median",
+                "15",
+                "15",
+                "18",
+                "AM=?"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "median",
+                "20",
+                "20",
+                "24",
+                "AM=?"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "geometry-triangle",
+            "cells": [
+              [
+                "median",
+                "25",
+                "25",
+                "30",
+                "AM=?"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
