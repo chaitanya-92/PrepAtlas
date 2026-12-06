@@ -15,6 +15,7 @@ export function availableToday(goal,studied,stopTime,now=Date.now()){
  const target=Math.max(0,Math.floor(goal-studied/60));if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(stopTime||''))return target;
  const stop=Date.parse(indiaDay(now)+'T'+stopTime+':00+05:30');return Math.min(target,Math.max(0,Math.floor((stop-now)/60000)));
 }
+export function preparationBudget(date,goal,studied,stopTime,now=Date.now()){const c=countdown(date,'',now);return c&&c.days===0?0:availableToday(goal,studied,stopTime,now);}
 export function horizon(date,now,goal,studied,stopTime=''){
  const c=countdown(date,'',now);if(!c)return null;
  const days=c.days,remainingToday=days>0?availableToday(goal,studied,stopTime,now):0;
@@ -49,3 +50,6 @@ export function subjectSummary(rows,sections,curriculum,questions){
 export function ranked(rows,subject){return rows.filter(r=>!r.good&&(!subject||r.subject===subject)).sort((a,b)=>b.score-a.score||a.number.localeCompare(b.number)||a.id.localeCompare(b.id));}
 export function questionGoal(minutes,phase){return Math.max(0,Math.floor(minutes*(phase==='Final consolidation'?.7:phase==='Timed practice and consolidation'?.6:.5)/policy.practiceMinutes));}
 export function dailyTargets(rows,minutes,phase){let budget=questionGoal(minutes,phase);const result=[];for(const row of rows){if(!budget)break;const count=Math.min(budget,row.remaining,Math.max(0,row.seen<policy.foundation?policy.foundation-row.seen:10));if(!count)continue;const offline=Math.min(count,row.unseen);result.push({id:row.id,count,offline,external:count-offline});budget-=count;}return result;}
+
+// Keep a shared stimulus intact. Fresh mode excludes the entire group if any member was exposed.
+export function freshGroups(groups,attempts){const seen=new Set(attempts.map(a=>a.questionId));return groups.filter(g=>g.length>0&&g.every(q=>!seen.has(q.id)));}

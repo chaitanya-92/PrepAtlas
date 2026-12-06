@@ -23,3 +23,6 @@ Eleven concepts each have ten distinct timed MCQs. Verify all 154 answers using 
 
 ### Indices, surds and roots batch
 Eleven concepts each have ten distinct timed MCQs. Verify 154 answers by exact power identities, rational identities, candidate substitution and numerical radical checks. Explicitly teach base and root restrictions, conjugates, principal roots, nested-radical sum/product conditions and extraneous solutions. Add solved visual tables and a conjugate rationalisation flow. Some stems are parameter variants; difficulty and rank readiness remain uncalibrated.
+
+### Fractions and decimals batch
+Ten concepts each have ten distinct timed MCQs. Use reduced fractions, exact integer arithmetic, leading-zero-aware repeating blocks, denominator factor conditions, long-division remainder cycles and strict interval bounds. Include solved conversion diagram and tables. The Number Systems timed-bank expansion target is now 1000; this remains an internal goal, not rank readiness. Some items are parameter variants; difficulty calibration remains pending.

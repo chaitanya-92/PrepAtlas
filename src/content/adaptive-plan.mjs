@@ -1,7 +1,7 @@
 export const subjects=[['Logical Reasoning',60],['Quantitative Aptitude',40],['VARC',40],['Abstract Reasoning',10]];
 export const clock=s=>{s=Math.max(0,Math.floor(s||0));return [Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(n=>String(n).padStart(2,'0')).join(':')};
-export const remainingMinutes=(goal,seconds)=>Math.max(0,Math.floor(goal-(seconds||0)/60));
-export const taskRemaining=t=>t.done?0:Math.max(0,Math.ceil((t.minutes??30)-(t.spentSeconds||0)/60));
+export const remainingMinutes=(goal,seconds)=>Math.max(0,Math.floor(goal-(seconds||0)/60+1e-9));
+export const taskRemaining=t=>t.done?0:Math.max(0,Math.ceil((t.minutes??30)-(t.spentSeconds||0)/60-1e-9));
 export function allocate(total,weights){total=Math.max(0,Math.floor(total));const sum=weights.reduce((a,b)=>a+b,0);if(!sum)return weights.map(()=>0);const exact=weights.map(w=>total*w/sum),out=exact.map(Math.floor);let left=total-out.reduce((a,b)=>a+b,0);const order=exact.map((x,i)=>({i,r:x-out[i]})).sort((a,b)=>b.r-a.r||a.i-b.i);for(let i=0;i<left;i++)out[order[i].i]++;return out;}
 export function buildPlan({date,goal,study,tasks,revisionMinutes,revisionDone,focus}){
  const budget=remainingMinutes(goal,study),today=tasks.filter(t=>t.day===date),existing=today.filter(t=>!t.done);

@@ -56,3 +56,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Number Systems Part 06 — Indices, Surds and Roots
 11 concepts, 33 worked examples, 11 recall checks, 110 timed MCQs, eleven approach maps and calculation tables, and a responsive rationalisation diagram. 154 exercises checked using exact power identities, rational identities, root substitution and numerical surd checks. Number Systems total: 62 concepts and 548 timed MCQs. Quant total: 266 concepts, 798 worked examples, 266 recalls and 956 timed MCQs. Original practice, provisional difficulty; independent educational review pending.
+
+### Number Systems Part 07 — Fractions and Decimal Numbers
+10 concepts, 30 worked examples, 10 recalls, 100 timed MCQs, ten approach maps and tables, and a recurring-decimal conversion diagram. 140 exercise answers checked; exact-rational and long-division regression included. Number Systems total: 72 concepts and 648 timed MCQs. Quant total: 276 concepts, 828 worked examples, 276 recalls and 1056 timed MCQs. Number Systems expansion target raised to 1000 to reflect the larger planned curriculum, not official weight. Adaptive planner and unseen-question filtering preserved. Original practice and provisional difficulty; independent educator review pending.
