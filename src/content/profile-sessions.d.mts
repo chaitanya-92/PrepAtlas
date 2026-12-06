@@ -1,0 +1,10 @@
+import type {Attempt,CETResult,Revision,State} from '../shared/store';
+export type SessionGroup={id:string;at:string;attempts:Attempt[];results:CETResult[];legacy:boolean};
+export const profiles:readonly {id:string;name:string}[];
+export function profileKey(id:string):string;
+export function validProfile(id:unknown):string;
+export function hasAnswers(answers:Record<string,string|number|null|undefined>):boolean;
+export function sessions(attempts:Attempt[],history:CETResult[]):SessionGroup[];
+export function rebuildAffected(revisions:Revision[],attempts:Attempt[],affected:string[],slow:(a:Attempt)=>boolean):Revision[];
+export function archiveSession(s:State,id:string,slow:(a:Attempt)=>boolean):State;
+export function restoreSession(s:State,id:string,slow:(a:Attempt)=>boolean):State;

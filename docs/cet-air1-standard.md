@@ -38,3 +38,6 @@ Teach signed substitution, coefficients, square/cube identities, factorisation, 
 
 ### Linear equations
 Twelve concepts with ten distinct timed items each: equivalent operations, brackets, fractions, exclusions, parameter cases, rearrangement, consecutive integers, ages, tariffs, mixtures, reverse operations and restricted absolute-value equations. Use substitution checks and responsive balance and parameter visuals. Some stems are parameter variants; difficulty is provisional.
+
+### Simultaneous equations
+Fourteen concepts with ten distinct timed questions each: substitution, direct/scaled elimination, determinants, fractional systems, parameter classification, graph intersections, three variables, linear combinations, count/value and mixture equations, boat speed, digit reversal, reciprocal transformations, and integer constraints. Add specific visual maps and tables, line intersection and classification diagrams, and regression checks. Some exercises remain parameter variants; difficulty calibration remains pending.

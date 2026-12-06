@@ -83,3 +83,11 @@ Added 25 original PYQ-pattern MCQs across five 350–550-word passages, business
 ## Vocabulary expansion batch 4
 
 Added 50 original five-option MCQs, ten each on classical roots, prefixes, suffixes/word families, one-word substitutions and spelling. Internal timing 20–25 seconds; author-estimated difficulty. Reused the documented 2025 Slot 1 format benchmark, no additional actual PYQ import or official key verification. Corrected six malformed distractor sets in batch 3 without changing question IDs or correct answer positions, and made historical vocabulary registration tests append-safe after CI failure on the obsolete batch-2 registration assertion. Vocabulary 224/400; timed VARC 712/2090. Independent review and calibration pending. Next: contextual fillers and targeted coverage gaps. No other subject or UI changes.
+
+## Vocabulary expansion batch 5
+
+50 original CET-pattern MCQs: 15 single fillers, 10 double vocabulary fillers (mapped to advanced discrimination), five connotation/register, five intensity, five confusables, five synonyms and five antonyms. Minimum timed coverage now at least ten for each of 17 vocabulary concepts. Balanced answer positions and internal 20–35-second targets; double fillers require both words jointly correct. Existing historical benchmarks reused; no new authentic PYQ audit/import or official key confirmation. Difficulty author-estimated; independent review pending. Vocabulary 274/400, timed VARC 762/2090. Next: mixed vocabulary, idioms, phrasal verbs and vocabulary-in-context. No other subject or UI changes.
+
+## Vocabulary expansion batch 6
+
+50 original CET-pattern MCQs: ten idioms, ten phrasal verbs, five synonyms, five antonyms, five context-clue items, five polysemy items, five collocations and five advanced usage questions. Distinct headword metadata compared with earlier batches; balanced answer positions; internal timing 20–30 seconds. Reused documented historical benchmarks, no new authentic PYQ import or key audit. Author-estimated difficulty; independent review pending. Vocabulary 324/400; overall timed VARC 812/2090. Remaining 76 vocabulary items. No other subject or UI changes.
