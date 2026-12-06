@@ -366,6 +366,14 @@ test('Vocabulary AIR 1 batch 1: 40 distinct contextual and paired lexical questi
  assert.equal(bank.length,40);assert.equal(new Set([...base,...bank].map(q=>q.id)).size,74);assert.equal(new Set([...base,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,74);assert.equal(new Set(bank.map(q=>q.headword)).size,40);
  for(const q of bank){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=85&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id));formats[q.format]=(formats[q.format]||0)+1;}
  assert.deepEqual(slots,[8,8,8,8,8]);assert.deepEqual(formats,{synonym:10,antonym:10,'context-clue':10,'synonym-pair':5,'antonym-pair':5});
- const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes('[...vocabularyPractice,...vocabularyAir1Batch1]'));
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes('[...vocabularyPractice,...vocabularyAir1Batch1,...vocabularyAir1Batch2]'));
  const audit=read('varc/vocabulary-source-key-audit-batch1.json');assert.equal(audit.items.length,2);assert.ok(audit.items.every(q=>q.officialKeyStatus==='unverified'&&!q.imported));assert.ok(audit.items.some(q=>q.localJudgment===null));
+});
+
+test('Vocabulary AIR 1 batch 2: 50 idioms and phrasal verbs with usage and grammar',()=>{
+ const bank=read('varc/vocabulary-air1-batch2.json'),prior=[...read('varc/vocabulary-practice.json'),...read('varc/vocabulary-air1-batch1.json')],registry=read('varc/pyq-sources.json'),ids=new Set(read('varc/vocabulary.json').flatMap(m=>m.concepts).map(c=>c.id)),slots=[0,0,0,0,0],formats={};
+ assert.equal(bank.length,50);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,124);assert.equal(new Set([...prior,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,124);assert.equal(new Set(bank.map(q=>q.headword)).size,50);
+ for(const q of bank){assert.ok(ids.has(q.concept));assert.equal(q.concept,q.format.startsWith('idiom')?'VARC-VOC-4-1':'VARC-VOC-4-2');assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=70&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id));formats[q.format]=(formats[q.format]||0)+1;}
+ assert.deepEqual(slots,[10,10,10,10,10]);assert.deepEqual(formats,{'idiom-meaning':20,'idiom-usage':5,'phrasal-meaning':20,'phrasal-usage':5});
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes('[...vocabularyPractice,...vocabularyAir1Batch1,...vocabularyAir1Batch2]'));
 });
