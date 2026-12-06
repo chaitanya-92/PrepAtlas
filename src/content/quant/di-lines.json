@@ -1,0 +1,998 @@
+[
+  {
+    "id": "QA07-12",
+    "title": "Single lines and fluctuations",
+    "concepts": [
+      {
+        "id": "QA07-12-1",
+        "title": "Single-line reading and extrema",
+        "clue": "Read a time-series point, scale and unit.",
+        "explanation": "The line connects observations; exact values are at the marked periods. Compare heights to locate extrema.",
+        "method": "Read the requested points and compare values.",
+        "shortcut": "Scan endpoints and turning points first.",
+        "trap": "Do not assume intermediate observations exist between labelled periods.",
+        "seconds": 35,
+        "example": "Monthly sales: the line graph shows counts for five successive periods. Read the value for Apr.",
+        "answer": "120",
+        "solution": "Read the marked point at Apr: 120.",
+        "variant": {
+          "question": "Weekly registrations: the line graph shows counts for five successive periods. Which period has the highest observed count?",
+          "answer": "W2",
+          "solution": "The largest plotted value is 160, at W2."
+        },
+        "advanced": {
+          "question": "Monthly production: the line graph shows counts for five successive periods. Read the value for Apr. Data: Period | Count; Jan | 100; Feb | 160; Mar | 200; Apr | 125; May | 179",
+          "answer": "125",
+          "solution": "Read the marked point at Apr: 125."
+        },
+        "check": {
+          "question": "Quarterly orders: the line graph shows counts for five successive periods. Which period has the highest observed count?",
+          "answer": "Q4",
+          "feedback": "The largest plotted value is 240, at Q4."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-line-single",
+            "cells": [
+              [
+                "Period",
+                "Count"
+              ],
+              [
+                "Jan",
+                "60"
+              ],
+              [
+                "Feb",
+                "90"
+              ],
+              [
+                "Mar",
+                "75"
+              ],
+              [
+                "Apr",
+                "120"
+              ],
+              [
+                "May",
+                "105"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-line-single",
+            "cells": [
+              [
+                "Period",
+                "Count"
+              ],
+              [
+                "W1",
+                "80"
+              ],
+              [
+                "W2",
+                "160"
+              ],
+              [
+                "W3",
+                "100"
+              ],
+              [
+                "W4",
+                "125"
+              ],
+              [
+                "W5",
+                "142"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-line-single",
+            "cells": [
+              [
+                "Period",
+                "Count"
+              ],
+              [
+                "Q1",
+                "120"
+              ],
+              [
+                "Q2",
+                "195"
+              ],
+              [
+                "Q3",
+                "150"
+              ],
+              [
+                "Q4",
+                "240"
+              ],
+              [
+                "Q5",
+                "216"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-12-2",
+        "title": "Trend, net change and fluctuations",
+        "clue": "Compare successive intervals or first and last observations.",
+        "explanation": "Net change=last−first; total fluctuation is the sum of absolute successive changes.",
+        "method": "Separate rises from falls and use the requested measure.",
+        "shortcut": "For net change, intermediate observations cancel.",
+        "trap": "Total movement is not net change.",
+        "seconds": 45,
+        "example": "Monthly sales: the line graph shows counts for five successive periods. Find the net change from Jan to May.",
+        "answer": "45",
+        "solution": "105−60=45.",
+        "variant": {
+          "question": "Weekly registrations: the line graph shows counts for five successive periods. Find the total absolute fluctuation across all four consecutive intervals.",
+          "answer": "182",
+          "solution": "Absolute consecutive changes: 80+60+25+17=182."
+        },
+        "advanced": {
+          "question": "Monthly production: the line graph shows counts for five successive periods. Find the net change from Jan to May. Data: Period | Count; Jan | 100; Feb | 160; Mar | 200; Apr | 125; May | 179",
+          "answer": "79",
+          "solution": "179−100=79."
+        },
+        "check": {
+          "question": "Quarterly orders: the line graph shows counts for five successive periods. Find the total absolute fluctuation across all four consecutive intervals.",
+          "answer": "234",
+          "feedback": "Absolute consecutive changes: 75+45+90+24=234."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-line-single",
+            "cells": [
+              [
+                "Period",
+                "Count"
+              ],
+              [
+                "Jan",
+                "60"
+              ],
+              [
+                "Feb",
+                "90"
+              ],
+              [
+                "Mar",
+                "75"
+              ],
+              [
+                "Apr",
+                "120"
+              ],
+              [
+                "May",
+                "105"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-line-single",
+            "cells": [
+              [
+                "Period",
+                "Count"
+              ],
+              [
+                "W1",
+                "80"
+              ],
+              [
+                "W2",
+                "160"
+              ],
+              [
+                "W3",
+                "100"
+              ],
+              [
+                "W4",
+                "125"
+              ],
+              [
+                "W5",
+                "142"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-line-single",
+            "cells": [
+              [
+                "Period",
+                "Count"
+              ],
+              [
+                "Q1",
+                "120"
+              ],
+              [
+                "Q2",
+                "195"
+              ],
+              [
+                "Q3",
+                "150"
+              ],
+              [
+                "Q4",
+                "240"
+              ],
+              [
+                "Q5",
+                "216"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-13",
+    "title": "Multiple lines and growth",
+    "concepts": [
+      {
+        "id": "QA07-13-1",
+        "title": "Multiple lines and crossover",
+        "clue": "Read two series sharing a time axis.",
+        "explanation": "At a given period, the gap is one series minus the other; equality means the lines coincide at that observation.",
+        "method": "Match series to the legend, then compare corresponding points.",
+        "shortcut": "Compute differences once to identify shifts in lead.",
+        "trap": "A crossing between marked observations is not proof of an observed equality.",
+        "seconds": 45,
+        "example": "Monthly sales: two categories are shown on the same count axis. Find the signed gap (A minus B) at Mar.",
+        "answer": "30",
+        "solution": "120−90=30.",
+        "variant": {
+          "question": "Weekly registrations: two categories are shown on the same count axis. At which marked period are A and B equal?",
+          "answer": "W3",
+          "solution": "Only at W3 do both observations equal 160."
+        },
+        "advanced": {
+          "question": "Monthly production: two categories are shown on the same count axis. Find the signed gap (A minus B) at Mar. Data: Period | Series A | Series B; Jan | 100 | 175; Feb | 150 | 175; Mar | 200 | 150; Apr | 225 | 225; May | 260 | 310",
+          "answer": "50",
+          "solution": "200−150=50."
+        },
+        "check": {
+          "question": "Quarterly orders: two categories are shown on the same count axis. At which marked period are A and B equal?",
+          "answer": "Q5",
+          "feedback": "Only at Q5 do both observations equal 315."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-line-multiple",
+            "cells": [
+              [
+                "Period",
+                "Series A",
+                "Series B"
+              ],
+              [
+                "Jan",
+                "60",
+                "105"
+              ],
+              [
+                "Feb",
+                "90",
+                "90"
+              ],
+              [
+                "Mar",
+                "120",
+                "90"
+              ],
+              [
+                "Apr",
+                "135",
+                "120"
+              ],
+              [
+                "May",
+                "150",
+                "180"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-line-multiple",
+            "cells": [
+              [
+                "Period",
+                "Series A",
+                "Series B"
+              ],
+              [
+                "W1",
+                "80",
+                "140"
+              ],
+              [
+                "W2",
+                "120",
+                "140"
+              ],
+              [
+                "W3",
+                "160",
+                "160"
+              ],
+              [
+                "W4",
+                "180",
+                "160"
+              ],
+              [
+                "W5",
+                "205",
+                "245"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-line-multiple",
+            "cells": [
+              [
+                "Period",
+                "Series A",
+                "Series B"
+              ],
+              [
+                "Q1",
+                "120",
+                "210"
+              ],
+              [
+                "Q2",
+                "180",
+                "210"
+              ],
+              [
+                "Q3",
+                "240",
+                "180"
+              ],
+              [
+                "Q4",
+                "270",
+                "240"
+              ],
+              [
+                "Q5",
+                "315",
+                "315"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-13-2",
+        "title": "Growth and relative comparison",
+        "clue": "Compare time-series change relative to its baseline.",
+        "explanation": "Growth (%)=100×(later−earlier)/earlier.",
+        "method": "Select starting and ending values for each series.",
+        "shortcut": "Compare ratios by cross multiplication for ranking.",
+        "trap": "Do not divide by the later observation.",
+        "seconds": 55,
+        "example": "Monthly sales: two categories are shown on the same count axis. Find A's percentage growth from Jan to May (round to two decimals).",
+        "answer": "150",
+        "solution": "(150−60)/60×100≈150%.",
+        "variant": {
+          "question": "Weekly registrations: two categories are shown on the same count axis. Find B's percentage growth from W1 to W5 (round to two decimals).",
+          "answer": "75",
+          "solution": "(245−140)/140×100≈75%."
+        },
+        "advanced": {
+          "question": "Monthly production: two categories are shown on the same count axis. Find A's percentage growth from Jan to May (round to two decimals). Data: Period | Series A | Series B; Jan | 100 | 175; Feb | 150 | 175; Mar | 200 | 150; Apr | 225 | 225; May | 260 | 310",
+          "answer": "160",
+          "solution": "(260−100)/100×100≈160%."
+        },
+        "check": {
+          "question": "Quarterly orders: two categories are shown on the same count axis. Find B's percentage growth from Q1 to Q5 (round to two decimals).",
+          "answer": "50",
+          "feedback": "(315−210)/210×100≈50%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-line-multiple",
+            "cells": [
+              [
+                "Period",
+                "Series A",
+                "Series B"
+              ],
+              [
+                "Jan",
+                "60",
+                "105"
+              ],
+              [
+                "Feb",
+                "90",
+                "90"
+              ],
+              [
+                "Mar",
+                "120",
+                "90"
+              ],
+              [
+                "Apr",
+                "135",
+                "120"
+              ],
+              [
+                "May",
+                "150",
+                "180"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-line-multiple",
+            "cells": [
+              [
+                "Period",
+                "Series A",
+                "Series B"
+              ],
+              [
+                "W1",
+                "80",
+                "140"
+              ],
+              [
+                "W2",
+                "120",
+                "140"
+              ],
+              [
+                "W3",
+                "160",
+                "160"
+              ],
+              [
+                "W4",
+                "180",
+                "160"
+              ],
+              [
+                "W5",
+                "205",
+                "245"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-line-multiple",
+            "cells": [
+              [
+                "Period",
+                "Series A",
+                "Series B"
+              ],
+              [
+                "Q1",
+                "120",
+                "210"
+              ],
+              [
+                "Q2",
+                "180",
+                "210"
+              ],
+              [
+                "Q3",
+                "240",
+                "180"
+              ],
+              [
+                "Q4",
+                "270",
+                "240"
+              ],
+              [
+                "Q5",
+                "315",
+                "315"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-14",
+    "title": "Cumulative graphs",
+    "concepts": [
+      {
+        "id": "QA07-14-1",
+        "title": "Cumulative series: period increments",
+        "clue": "A plotted series gives totals up to each period.",
+        "explanation": "Increment in period t equals cumulative total at t minus cumulative total at t−1; first increment assumes starting total zero.",
+        "method": "Difference adjacent cumulative points.",
+        "shortcut": "For a range of periods subtract the cumulative value before that range.",
+        "trap": "Do not add cumulative observations.",
+        "seconds": 45,
+        "example": "Monthly sales: cumulative count at each period end; cumulative count before the first period is zero. How many new records were added during Mar alone?",
+        "answer": "54",
+        "solution": "135−81=54.",
+        "variant": {
+          "question": "Weekly registrations: cumulative count at each period end; cumulative count before the first period is zero. Which period had the highest new count?",
+          "answer": "W2",
+          "solution": "Period increments are 48, 96, 75, 60, 84; greatest is 96 in W2."
+        },
+        "advanced": {
+          "question": "Monthly production: cumulative count at each period end; cumulative count before the first period is zero. How many new records were added during Mar alone? Data: Period | Cumulative count; Jan | 60; Feb | 135; Mar | 255; Apr | 351; May | 456",
+          "answer": "120",
+          "solution": "255−135=120."
+        },
+        "check": {
+          "question": "Quarterly orders: cumulative count at each period end; cumulative count before the first period is zero. Which period had the highest new count?",
+          "answer": "Q4",
+          "feedback": "Period increments are 72, 90, 117, 144, 126; greatest is 144 in Q4."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-line-cumulative",
+            "cells": [
+              [
+                "Period",
+                "Cumulative count"
+              ],
+              [
+                "Jan",
+                "36"
+              ],
+              [
+                "Feb",
+                "81"
+              ],
+              [
+                "Mar",
+                "135"
+              ],
+              [
+                "Apr",
+                "207"
+              ],
+              [
+                "May",
+                "270"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-line-cumulative",
+            "cells": [
+              [
+                "Period",
+                "Cumulative count"
+              ],
+              [
+                "W1",
+                "48"
+              ],
+              [
+                "W2",
+                "144"
+              ],
+              [
+                "W3",
+                "219"
+              ],
+              [
+                "W4",
+                "279"
+              ],
+              [
+                "W5",
+                "363"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-line-cumulative",
+            "cells": [
+              [
+                "Period",
+                "Cumulative count"
+              ],
+              [
+                "Q1",
+                "72"
+              ],
+              [
+                "Q2",
+                "162"
+              ],
+              [
+                "Q3",
+                "279"
+              ],
+              [
+                "Q4",
+                "423"
+              ],
+              [
+                "Q5",
+                "549"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-14-2",
+        "title": "Cumulative series: interval averages",
+        "clue": "Calculate average increments across a selected range.",
+        "explanation": "Average per period=(end cumulative−prior cumulative)/number of periods.",
+        "method": "Identify the inclusive period count and the prior boundary.",
+        "shortcut": "Use telescoping subtraction instead of adding separate increments.",
+        "trap": "Distinguish the number of periods from the number of gaps.",
+        "seconds": 55,
+        "example": "Monthly sales: cumulative count at each period end; cumulative count before the first period is zero. Find the average new count per period from Mar through May, inclusive.",
+        "answer": "63",
+        "solution": "(270−81)/3=63.",
+        "variant": {
+          "question": "Weekly registrations: cumulative count at each period end; cumulative count before the first period is zero. Find the average new count per period from W2 through W4, inclusive.",
+          "answer": "77",
+          "solution": "(279−48)/3=77."
+        },
+        "advanced": {
+          "question": "Monthly production: cumulative count at each period end; cumulative count before the first period is zero. Find the average new count per period from Mar through May, inclusive. Data: Period | Cumulative count; Jan | 60; Feb | 135; Mar | 255; Apr | 351; May | 456",
+          "answer": "107",
+          "solution": "(456−135)/3=107."
+        },
+        "check": {
+          "question": "Quarterly orders: cumulative count at each period end; cumulative count before the first period is zero. Find the average new count per period from Q2 through Q4, inclusive.",
+          "answer": "117",
+          "feedback": "(423−72)/3=117."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-line-cumulative",
+            "cells": [
+              [
+                "Period",
+                "Cumulative count"
+              ],
+              [
+                "Jan",
+                "36"
+              ],
+              [
+                "Feb",
+                "81"
+              ],
+              [
+                "Mar",
+                "135"
+              ],
+              [
+                "Apr",
+                "207"
+              ],
+              [
+                "May",
+                "270"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-line-cumulative",
+            "cells": [
+              [
+                "Period",
+                "Cumulative count"
+              ],
+              [
+                "W1",
+                "48"
+              ],
+              [
+                "W2",
+                "144"
+              ],
+              [
+                "W3",
+                "219"
+              ],
+              [
+                "W4",
+                "279"
+              ],
+              [
+                "W5",
+                "363"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-line-cumulative",
+            "cells": [
+              [
+                "Period",
+                "Cumulative count"
+              ],
+              [
+                "Q1",
+                "72"
+              ],
+              [
+                "Q2",
+                "162"
+              ],
+              [
+                "Q3",
+                "279"
+              ],
+              [
+                "Q4",
+                "423"
+              ],
+              [
+                "Q5",
+                "549"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-15",
+    "title": "CAGR and indexed data",
+    "concepts": [
+      {
+        "id": "QA07-15-1",
+        "title": "Compound annual growth rate",
+        "clue": "Initial and final annual observations with elapsed years.",
+        "explanation": "CAGR (%)=100×[(final/initial)^(1/n)−1], for positive starting value and n annual intervals.",
+        "method": "Count intervals, then find the growth factor or use options.",
+        "shortcut": "Recognise familiar perfect powers, such as 1.21=1.1².",
+        "trap": "Three annual observations span two years, not three.",
+        "seconds": 65,
+        "example": "Annual output index, base year 2022=100, actual base-year output 10000 units. Index values are exact as plotted (rounded to two decimal places where needed). Calculate CAGR from 2022 to 2024, rounded to two decimals.",
+        "answer": "10",
+        "solution": "Two intervals: [( 121/100 )^(1/2)−1]×100≈10%.",
+        "variant": {
+          "question": "Annual output index, base year 2022=100, actual base-year output 20000 units. Index values are exact as plotted (rounded to two decimal places where needed). Calculate CAGR from 2024 to 2026, rounded to two decimals.",
+          "answer": "10",
+          "solution": "Two intervals: [(174.24/144)^(1/2)−1]×100≈10%."
+        },
+        "advanced": {
+          "question": "Annual output index, base year 2022=100, actual base-year output 30000 units. Index values are exact as plotted (rounded to two decimal places where needed). Calculate CAGR from 2022 to 2024, rounded to two decimals. Data: Period | Index (2022=100); 2022 | 100; 2023 | 130; 2024 | 169; 2025 | 236.6; 2026 | 331.24",
+          "answer": "30",
+          "solution": "Two intervals: [( 169/100 )^(1/2)−1]×100≈30%."
+        },
+        "check": {
+          "question": "Annual output index, base year 2022=100, actual base-year output 40000 units. Index values are exact as plotted (rounded to two decimal places where needed). Calculate CAGR from 2024 to 2026, rounded to two decimals.",
+          "answer": "20",
+          "feedback": "Two intervals: [(174.24/121)^(1/2)−1]×100≈20%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-line-index",
+            "cells": [
+              [
+                "Period",
+                "Index (2022=100)"
+              ],
+              [
+                "2022",
+                "100"
+              ],
+              [
+                "2023",
+                "110"
+              ],
+              [
+                "2024",
+                "121"
+              ],
+              [
+                "2025",
+                "145.2"
+              ],
+              [
+                "2026",
+                "174.24"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-line-index",
+            "cells": [
+              [
+                "Period",
+                "Index (2022=100)"
+              ],
+              [
+                "2022",
+                "100"
+              ],
+              [
+                "2023",
+                "120"
+              ],
+              [
+                "2024",
+                "144"
+              ],
+              [
+                "2025",
+                "158.4"
+              ],
+              [
+                "2026",
+                "174.24"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-line-index",
+            "cells": [
+              [
+                "Period",
+                "Index (2022=100)"
+              ],
+              [
+                "2022",
+                "100"
+              ],
+              [
+                "2023",
+                "110"
+              ],
+              [
+                "2024",
+                "121"
+              ],
+              [
+                "2025",
+                "145.2"
+              ],
+              [
+                "2026",
+                "174.24"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-15-2",
+        "title": "Base-year index and multi-step comparisons",
+        "clue": "A time series is expressed relative to a base value of 100.",
+        "explanation": "Index=100×actual/base; actual=base×index/100. Change between two indexes uses earlier index as denominator.",
+        "method": "Convert the relevant indexed observations to actual quantities or compare ratios directly.",
+        "shortcut": "For equal base, relative changes can be computed from index values alone.",
+        "trap": "An index-point difference is not necessarily a percentage change.",
+        "seconds": 65,
+        "example": "Annual output index, base year 2022=100, actual base-year output 10000 units. Index values are exact as plotted (rounded to two decimal places where needed). Find actual output in 2025, using the plotted index.",
+        "answer": "14520",
+        "solution": "Actual=10000×145.2/100=14520.",
+        "variant": {
+          "question": "Annual output index, base year 2022=100, actual base-year output 20000 units. Index values are exact as plotted (rounded to two decimal places where needed). Find total percentage growth from 2024 to 2026, rounded to two decimals.",
+          "answer": "21",
+          "solution": "(174.24−144)/144×100≈21%."
+        },
+        "advanced": {
+          "question": "Annual output index, base year 2022=100, actual base-year output 30000 units. Index values are exact as plotted (rounded to two decimal places where needed). Find actual output in 2025, using the plotted index. Data: Period | Index (2022=100); 2022 | 100; 2023 | 130; 2024 | 169; 2025 | 236.6; 2026 | 331.24",
+          "answer": "70980",
+          "solution": "Actual=30000×236.6/100=70980."
+        },
+        "check": {
+          "question": "Annual output index, base year 2022=100, actual base-year output 40000 units. Index values are exact as plotted (rounded to two decimal places where needed). Find total percentage growth from 2024 to 2026, rounded to two decimals.",
+          "answer": "44",
+          "feedback": "(174.24−121)/121×100≈44%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-line-index",
+            "cells": [
+              [
+                "Period",
+                "Index (2022=100)"
+              ],
+              [
+                "2022",
+                "100"
+              ],
+              [
+                "2023",
+                "110"
+              ],
+              [
+                "2024",
+                "121"
+              ],
+              [
+                "2025",
+                "145.2"
+              ],
+              [
+                "2026",
+                "174.24"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-line-index",
+            "cells": [
+              [
+                "Period",
+                "Index (2022=100)"
+              ],
+              [
+                "2022",
+                "100"
+              ],
+              [
+                "2023",
+                "120"
+              ],
+              [
+                "2024",
+                "144"
+              ],
+              [
+                "2025",
+                "158.4"
+              ],
+              [
+                "2026",
+                "174.24"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-line-index",
+            "cells": [
+              [
+                "Period",
+                "Index (2022=100)"
+              ],
+              [
+                "2022",
+                "100"
+              ],
+              [
+                "2023",
+                "110"
+              ],
+              [
+                "2024",
+                "121"
+              ],
+              [
+                "2025",
+                "145.2"
+              ],
+              [
+                "2026",
+                "174.24"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
