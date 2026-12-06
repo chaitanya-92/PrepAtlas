@@ -42,21 +42,21 @@
         "seconds": 25,
         "example": "A and B alone finish in 12 and 24 days. How many days together?",
         "answer": "8",
-        "solution": "Total=24 units; rates=2, 1; time=24/(2+1)=8 days.",
+        "solution": "HCF(12,24)=12, LCM=12×24/12=24 work units. A completes 2/day; B 1/day. Combined rate=3 units/day. Time=24/3=8 days.",
         "variant": {
           "question": "A and B alone finish in 15 and 30 days. How many days together?",
           "answer": "10",
-          "solution": "Total=30 units; rates=2, 1; time=30/(2+1)=10 days."
+          "solution": "HCF(15,30)=15, LCM=15×30/15=30 work units. A completes 2/day; B 1/day. Combined rate=3 units/day. Time=30/3=10 days."
         },
         "advanced": {
           "question": "A and B alone finish in 20 and 30 days. How many days together?",
           "answer": "12",
-          "solution": "Total=60 units; rates=3, 2; time=60/(3+2)=12 days."
+          "solution": "HCF(20,30)=10, LCM=20×30/10=60 work units. A completes 3/day; B 2/day. Combined rate=5 units/day. Time=60/5=12 days."
         },
         "check": {
           "question": "A and B alone finish in 18 and 36 days. How many days together?",
           "answer": "12",
-          "feedback": "Total=36 units; rates=2, 1; time=36/(2+1)=12 days."
+          "feedback": "HCF(18,36)=18, LCM=18×36/18=36 work units. A completes 2/day; B 1/day. Combined rate=3 units/day. Time=36/3=12 days."
         }
       },
       {
@@ -94,7 +94,7 @@
         "explanation": "If efficiency changes by p%, time for the same job is multiplied by 100/(100+p) for signed p>−100.",
         "method": "Convert percentage change into a rate multiplier and invert it.",
         "shortcut": "For +25% productivity, time becomes 4/5 of original.",
-        "trap": "Do not subtract the productivity percentage directly from time.",
+        "trap": "For fixed work and positive original rate, new productivity multiplier must be positive. A 100% reduction makes completion impossible.",
         "seconds": 30,
         "example": "A job takes 20 days at usual efficiency. Productivity increases by 25%. Find new duration.",
         "answer": "16",
@@ -188,21 +188,21 @@
         "seconds": 40,
         "example": "On a 210-unit job, AB completes in 42 days, BC in 30 days and CA in 35 days. Find A's daily work units.",
         "answer": "2",
-        "solution": "A=(5+6−7)/2=2 units/day.",
+        "solution": "AB=5, BC=7, CA=6 units/day. Add AB and CA, subtract BC: 2A=5+6−7=4. A=2 units/day. Check: B=3, C=4; B+C=7.",
         "variant": {
           "question": "On a 504-unit job, AB completes in 72 days, BC in 56 days and CA in 63 days. Find A's daily work units.",
           "answer": "3",
-          "solution": "A=(7+8−9)/2=3 units/day."
+          "solution": "AB=7, BC=9, CA=8 units/day. Add AB and CA, subtract BC: 2A=7+8−9=6. A=3 units/day. Check: B=4, C=5; B+C=9."
         },
         "advanced": {
           "question": "On a 1680-unit job, AB completes in 168 days, BC in 120 days and CA in 140 days. Find A's daily work units.",
           "answer": "4",
-          "solution": "A=(10+12−14)/2=4 units/day."
+          "solution": "AB=10, BC=14, CA=12 units/day. Add AB and CA, subtract BC: 2A=10+12−14=8. A=4 units/day. Check: B=6, C=8; B+C=14."
         },
         "check": {
           "question": "On a 2688-unit job, AB completes in 224 days, BC in 168 days and CA in 192 days. Find A's daily work units.",
           "answer": "5",
-          "feedback": "A=(12+14−16)/2=5 units/day."
+          "feedback": "AB=12, BC=16, CA=14 units/day. Add AB and CA, subtract BC: 2A=12+14−16=10. A=5 units/day. Check: B=7, C=9; B+C=16."
         }
       },
       {
