@@ -1,0 +1,51 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {makeDrills,conceptCoverage,firstAttemptCalibration,makeReviewItem,importReviewPacket} from '../src/content/quality.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../src/content/'+p,import.meta.url),'utf8'));
+const curriculum=read('curriculum.json')[0].chapters;
+const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+const imported=new Map([...index.matchAll(/import (\w+) from '\.\/([^']+\.json)';/g)].map(m=>[m[1],m[2]]));
+const details=read('number-series-lessons.json');
+const lr=[];
+for(const m of index.matchAll(/makePart\((['"])(.*?)\1,\s*(['"])(.*?)\3,\s*\d+,\s*(\w+)(?:,\s*(['"])(.*?)\6)?\)/g)){
+ const [, ,chapter,,part,ident,,subject]=m;if(subject&&subject!=='Logical Reasoning')continue;if(!curriculum.includes(chapter))continue;
+ const mods=ident==='numberModules'?read('number-series.json').map(m=>({...m,concepts:m.concepts.map(c=>({...c,...details[c.id]}))})):read(imported.get(ident));
+ lr.push(...mods.flatMap(m=>m.concepts.map(c=>({...c,chapter,part}))));
+}
+const verbal=read('lr-verbal-practice.json'),bank=[...read('practice.json'),...read('lr-practice.json'),...read('lr-advanced-practice.json'),...verbal];
+test('Every registered LR concept has at least three exact-source retrieval drills',()=>{
+ assert.equal(lr.length,586);
+ assert.equal(new Set(lr.map(c=>c.id)).size,586);
+ const drills=makeDrills(lr),coverage=conceptCoverage(lr,drills,bank);
+ assert.equal(new Set(drills.map(d=>d.id)).size,drills.length);
+ assert.ok(coverage.every(c=>c.drills>=3),JSON.stringify(coverage.filter(c=>c.drills<3)));
+ assert.equal(coverage.reduce((s,c)=>s+c.drills,0),drills.length);
+ for(const d of drills){const c=lr.find(c=>c.id===d.conceptId);assert.ok(c);const source=d.kind==='foundation'?{question:c.example,answer:c.answer,solution:c.solution}:d.kind==='recall'?{question:c.check.question,answer:c.check.answer,solution:c.check.feedback}:c[d.kind];assert.equal(d.prompt,source.question);assert.equal(d.answer,source.answer);assert.equal(d.solution,source.solution);if(c.diagrams&&d.kind!=='advanced')assert.deepEqual(d.diagram,c.diagrams[d.kind==='foundation'?'example':d.kind==='recall'?'check':'variant']);}
+ console.log('LR coverage:',coverage.length,'concepts;',drills.length,'reused drills;',coverage.filter(c=>c.linkedMCQs>0).length,'explicit MCQ-linked concepts;',bank.length,'timed LR questions');
+});
+test('72 new verbal questions link exactly two original five-option items to each of 36 concepts',()=>{
+ const subtopics=lr.filter(c=>/^LR(16|17|18|19|20|21)-/.test(c.id));
+ assert.equal(subtopics.length,36);assert.equal(verbal.length,72);assert.equal(bank.length,892);
+ assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
+ for(const c of subtopics){const q=verbal.filter(q=>q.concept===c.id);assert.equal(q.length,2,c.id);for(const item of q){assert.equal(item.chapter,c.chapter);assert.equal(item.options.length,5);assert.equal(new Set(item.options).size,5);assert.ok(item.options.includes(item.answer));assert.ok(item.prompt.length>10&&item.solution.length>10);assert.equal(item.reviewStatus,'pending-human-review');}}
+ assert.equal(new Set(verbal.map(q=>q.prompt)).size,72);
+});
+test('Personal calibration excludes repeat and revision attempts, separates skips and requires positive timings',()=>{
+ const qs=Array.from({length:13},(_,i)=>({id:'q'+i,difficulty:'Medium',expected:30}));
+ const at='2026-01-01T00:00:00Z',later='2026-01-02T00:00:00Z';
+ const attempts=qs.slice(0,12).map((q,i)=>({questionId:q.id,answer:i===11?null:'A',correct:i!==10&&i!==11,seconds:i===10?0:20,at}));
+ attempts.push({questionId:'q0',answer:'B',correct:false,seconds:100,at:later},{questionId:'q12',answer:'A',correct:true,seconds:10,at,revision:true});
+ const r=firstAttemptCalibration(qs,attempts)[1];assert.equal(r.answered,11);assert.equal(r.skipped,1);assert.equal(r.timed,10);assert.equal(r.accuracy,91);assert.equal(r.medianSeconds,20);assert.equal(r.band,'Currently comfortable');
+ assert.equal(firstAttemptCalibration(qs,attempts.slice(0,5))[1].band,'Insufficient personal evidence');
+});
+test('Educator records require exact source, provenance and explicit decision; changed content is rejected',()=>{
+ const original=makeReviewItem('question:q','question','Series',{prompt:'2+2?',key:'4'}),changed=makeReviewItem('question:q','question','Series',{prompt:'2+3?',key:'5'});
+ const review={reviewer:'Example reviewer (test only)',qualification:'Test credential',reviewedAt:'2026-01-01',decision:'approve',note:'Test record; not actual approval.'};
+ const packet={schema:'prepatlas.educator-review.v1',items:[{...original,review}]};
+ assert.equal(importReviewPacket(packet,[original]).accepted[original.id].decision,'approve');
+ assert.deepEqual(importReviewPacket(packet,[changed]).rejected,[original.id]);
+ assert.deepEqual(importReviewPacket({...packet,items:[{...original,content:changed.content,review}]},[original]).rejected,[original.id]);
+ assert.deepEqual(importReviewPacket({...packet,items:[{...original,review:{...review,reviewer:''}}]},[original]).rejected,[original.id]);
+ assert.equal(Object.keys(importReviewPacket({...packet,items:[{...original,review:{decision:'pending'}}]},[original]).accepted).length,0);
+});

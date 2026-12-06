@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "pj-1-1-1",
+    "type": "Opening sentence identification",
+    "concept": "VARC-PJ-1-1",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The discount was available only during the final hour.\nB. A local bakery began selling unsold bread at a discount.\nC. Their purchases reduced the bakery's evening waste.\nD. Customers who arrived then could buy the remaining loaves.",
+    "options": [
+      "ABDC",
+      "BDAC",
+      "BACD",
+      "BADC",
+      "CDAB"
+    ],
+    "answer": "BADC",
+    "solution": "Correct order: BADC. The discount is introduced before its timing; then refers to the final hour and their to customers. Paragraph: A local bakery began selling unsold bread at a discount. The discount was available only during the final hour. Customers who arrived then could buy the remaining loaves. Their purchases reduced the bakery's evening waste.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A local bakery began selling unsold bread at a discount.",
+        "The discount was available only during the final hour.",
+        "Customers who arrived then could buy the remaining loaves.",
+        "Their purchases reduced the bakery's evening waste."
+      ],
+      "display": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "why": "The discount is introduced before its timing; then refers to the final hour and their to customers."
+    }
+  },
+  {
+    "id": "pj-1-1-2",
+    "type": "Opening sentence identification",
+    "concept": "VARC-PJ-1-1",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The second cartridge treated the remaining water.\nB. Together, the two stages produced the filtered supply.\nC. The design used two replaceable cartridges.\nD. The first cartridge removed larger particles.\nE. An engineer designed a compact water filter.",
+    "options": [
+      "CEDAB",
+      "ECDAB",
+      "EDCAB",
+      "ECADB",
+      "ECDBA"
+    ],
+    "answer": "ECDAB",
+    "solution": "Correct order: ECDAB. Design precedes the cartridges; the first and second stages follow in order, and together closes the combined process. Paragraph: An engineer designed a compact water filter. The design used two replaceable cartridges. The first cartridge removed larger particles. The second cartridge treated the remaining water. Together, the two stages produced the filtered supply.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "An engineer designed a compact water filter.",
+        "The design used two replaceable cartridges.",
+        "The first cartridge removed larger particles.",
+        "The second cartridge treated the remaining water.",
+        "Together, the two stages produced the filtered supply."
+      ],
+      "display": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ],
+      "why": "Design precedes the cartridges; the first and second stages follow in order, and together closes the combined process."
+    }
+  },
+  {
+    "id": "pj-1-2-1",
+    "type": "Closing sentence identification",
+    "concept": "VARC-PJ-1-2",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The second team examined accessibility.\nB. The first team examined speed.\nC. It recommended changes to address both issues.\nD. The final report combined the two assessments.\nE. Two teams evaluated the same software.",
+    "options": [
+      "BEADC",
+      "EBADC",
+      "EABDC",
+      "EBDAC",
+      "EBACD"
+    ],
+    "answer": "EBADC",
+    "solution": "Correct order: EBADC. First and second establish the assessments; the final report combines them and it refers to that report. Paragraph: Two teams evaluated the same software. The first team examined speed. The second team examined accessibility. The final report combined the two assessments. It recommended changes to address both issues.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "Two teams evaluated the same software.",
+        "The first team examined speed.",
+        "The second team examined accessibility.",
+        "The final report combined the two assessments.",
+        "It recommended changes to address both issues."
+      ],
+      "display": [
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "why": "First and second establish the assessments; the final report combines them and it refers to that report."
+    }
+  },
+  {
+    "id": "pj-1-2-2",
+    "type": "Closing sentence identification",
+    "concept": "VARC-PJ-1-2",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. Neither schedule dominated on both measures.\nB. A farmer compared two irrigation schedules.\nC. The choice therefore depended on whether water saving or crop size was more important.\nD. One schedule used less water.\nE. The other produced a slightly larger crop.",
+    "options": [
+      "DBEAC",
+      "BEDAC",
+      "BDAEC",
+      "BDECA",
+      "BDEAC"
+    ],
+    "answer": "BDEAC",
+    "solution": "Correct order: BDEAC. One and other introduce competing results, neither synthesizes them, and therefore gives the decision criterion. Paragraph: A farmer compared two irrigation schedules. One schedule used less water. The other produced a slightly larger crop. Neither schedule dominated on both measures. The choice therefore depended on whether water saving or crop size was more important.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A farmer compared two irrigation schedules.",
+        "One schedule used less water.",
+        "The other produced a slightly larger crop.",
+        "Neither schedule dominated on both measures.",
+        "The choice therefore depended on whether water saving or crop size was more important."
+      ],
+      "display": [
+        3,
+        0,
+        4,
+        1,
+        2
+      ],
+      "why": "One and other introduce competing results, neither synthesizes them, and therefore gives the decision criterion."
+    }
+  },
+  {
+    "id": "pj-1-3-1",
+    "type": "Topic continuity and paragraph unity",
+    "concept": "VARC-PJ-1-3",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The prototype used a thin membrane.\nB. The signal was then processed by a computer.\nC. A scientist built a prototype sensor.\nD. The membrane responded to pressure changes.\nE. Those changes produced a measurable electrical signal.",
+    "options": [
+      "ACDEB",
+      "CDAEB",
+      "CAEDB",
+      "CADBE",
+      "CADEB"
+    ],
+    "answer": "CADEB",
+    "solution": "Correct order: CADEB. Each sentence develops the immediately introduced element; the signal must be produced before processing. Paragraph: A scientist built a prototype sensor. The prototype used a thin membrane. The membrane responded to pressure changes. Those changes produced a measurable electrical signal. The signal was then processed by a computer.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A scientist built a prototype sensor.",
+        "The prototype used a thin membrane.",
+        "The membrane responded to pressure changes.",
+        "Those changes produced a measurable electrical signal.",
+        "The signal was then processed by a computer."
+      ],
+      "display": [
+        1,
+        4,
+        0,
+        2,
+        3
+      ],
+      "why": "Each sentence develops the immediately introduced element; the signal must be produced before processing."
+    }
+  },
+  {
+    "id": "pj-1-3-2",
+    "type": "Topic continuity and paragraph unity",
+    "concept": "VARC-PJ-1-3",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. These tags included the senders' names.\nB. The digital copies were assigned searchable tags.\nC. The resulting groups made correspondence patterns easier to study.\nD. The names allowed researchers to group letters by author.\nE. An archive digitised a collection of letters.",
+    "options": [
+      "BEADC",
+      "EABDC",
+      "EBADC",
+      "EBDAC",
+      "EBACD"
+    ],
+    "answer": "EBADC",
+    "solution": "Correct order: EBADC. Copies → tags → names → groups → patterns preserves the information chain. Paragraph: An archive digitised a collection of letters. The digital copies were assigned searchable tags. These tags included the senders' names. The names allowed researchers to group letters by author. The resulting groups made correspondence patterns easier to study.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "An archive digitised a collection of letters.",
+        "The digital copies were assigned searchable tags.",
+        "These tags included the senders' names.",
+        "The names allowed researchers to group letters by author.",
+        "The resulting groups made correspondence patterns easier to study."
+      ],
+      "display": [
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "why": "Copies → tags → names → groups → patterns preserves the information chain."
+    }
+  },
+  {
+    "id": "pj-2-1-1",
+    "type": "Pronoun and demonstrative reference",
+    "concept": "VARC-PJ-2-1",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The labels were entered into a database.\nB. These samples were labelled by location.\nC. A research group collected soil samples.\nD. It was later used to identify the source of each sample.",
+    "options": [
+      "BCAD",
+      "CABD",
+      "CBAD",
+      "CBDA",
+      "DABC"
+    ],
+    "answer": "CBAD",
+    "solution": "Correct order: CBAD. Samples precede labels, labels precede the database, and it refers to the database. Paragraph: A research group collected soil samples. These samples were labelled by location. The labels were entered into a database. It was later used to identify the source of each sample.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A research group collected soil samples.",
+        "These samples were labelled by location.",
+        "The labels were entered into a database.",
+        "It was later used to identify the source of each sample."
+      ],
+      "display": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "why": "Samples precede labels, labels precede the database, and it refers to the database."
+    }
+  },
+  {
+    "id": "pj-2-1-2",
+    "type": "Pronoun and demonstrative reference",
+    "concept": "VARC-PJ-2-1",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. Her suggestion was accepted by the owners.\nB. This revision was approved at the next meeting.\nC. An architect suggested a courtyard.\nD. They asked for a revised drawing.\nE. It included a larger courtyard than the initial sketch.",
+    "options": [
+      "CADEB",
+      "ACDEB",
+      "CDAEB",
+      "CAEDB",
+      "CADBE"
+    ],
+    "answer": "CADEB",
+    "solution": "Correct order: CADEB. Her refers to architect, they to owners, it to the drawing and this revision to the revised design. Paragraph: An architect suggested a courtyard. Her suggestion was accepted by the owners. They asked for a revised drawing. It included a larger courtyard than the initial sketch. This revision was approved at the next meeting.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "An architect suggested a courtyard.",
+        "Her suggestion was accepted by the owners.",
+        "They asked for a revised drawing.",
+        "It included a larger courtyard than the initial sketch.",
+        "This revision was approved at the next meeting."
+      ],
+      "display": [
+        1,
+        4,
+        0,
+        2,
+        3
+      ],
+      "why": "Her refers to architect, they to owners, it to the drawing and this revision to the revised design."
+    }
+  },
+  {
+    "id": "pj-2-2-1",
+    "type": "Articles and definite references",
+    "concept": "VARC-PJ-2-2",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. A company issued a draft policy.\nB. The policy introduced a new approval procedure.\nC. The signature requirement was removed after feedback.\nD. The procedure required an additional signature.",
+    "options": [
+      "ABDC",
+      "BADC",
+      "ADBC",
+      "ABCD",
+      "CDBA"
+    ],
+    "answer": "ABDC",
+    "solution": "Correct order: ABDC. Draft policy introduces procedure; procedure introduces signature; feedback removes the requirement. Paragraph: A company issued a draft policy. The policy introduced a new approval procedure. The procedure required an additional signature. The signature requirement was removed after feedback.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A company issued a draft policy.",
+        "The policy introduced a new approval procedure.",
+        "The procedure required an additional signature.",
+        "The signature requirement was removed after feedback."
+      ],
+      "display": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "why": "Draft policy introduces procedure; procedure introduces signature; feedback removes the requirement."
+    }
+  },
+  {
+    "id": "pj-2-2-2",
+    "type": "Articles and definite references",
+    "concept": "VARC-PJ-2-2",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The manuscript was assessed by a specialist.\nB. A librarian discovered a damaged manuscript.\nC. The specialist recommended a conservation treatment.\nD. The approved treatment was then carried out.\nE. The treatment was approved by the archive.",
+    "options": [
+      "ABCED",
+      "BCAED",
+      "BAECD",
+      "BACED",
+      "BACDE"
+    ],
+    "answer": "BACED",
+    "solution": "Correct order: BACED. Manuscript → specialist → treatment → approval → execution establishes definite-reference and action order. Paragraph: A librarian discovered a damaged manuscript. The manuscript was assessed by a specialist. The specialist recommended a conservation treatment. The treatment was approved by the archive. The approved treatment was then carried out.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A librarian discovered a damaged manuscript.",
+        "The manuscript was assessed by a specialist.",
+        "The specialist recommended a conservation treatment.",
+        "The treatment was approved by the archive.",
+        "The approved treatment was then carried out."
+      ],
+      "display": [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      "why": "Manuscript → specialist → treatment → approval → execution establishes definite-reference and action order."
+    }
+  },
+  {
+    "id": "pj-2-3-1",
+    "type": "Repeated concepts, synonyms and lexical chains",
+    "concept": "VARC-PJ-2-3",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The updated version included new exercises.\nB. The resulting sections helped learners select appropriate challenges.\nC. These practice tasks were grouped by difficulty.\nD. An author published a revised edition of a textbook.",
+    "options": [
+      "ADCB",
+      "DCAB",
+      "DABC",
+      "DACB",
+      "BCAD"
+    ],
+    "answer": "DACB",
+    "solution": "Correct order: DACB. Updated version retrieves revised edition; practice tasks refers to exercises; sections result from grouping. Paragraph: An author published a revised edition of a textbook. The updated version included new exercises. These practice tasks were grouped by difficulty. The resulting sections helped learners select appropriate challenges.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "An author published a revised edition of a textbook.",
+        "The updated version included new exercises.",
+        "These practice tasks were grouped by difficulty.",
+        "The resulting sections helped learners select appropriate challenges."
+      ],
+      "display": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "why": "Updated version retrieves revised edition; practice tasks refers to exercises; sections result from grouping."
+    }
+  },
+  {
+    "id": "pj-2-3-2",
+    "type": "Repeated concepts, synonyms and lexical chains",
+    "concept": "VARC-PJ-2-3",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. A manufacturer faced a sudden rise in input costs.\nB. The reduced earnings led to a review of production methods.\nC. This assessment identified avoidable waste.\nD. The increase squeezed its profit margins.\nE. Eliminating that waste became the firm's first priority.",
+    "options": [
+      "DABCE",
+      "ADBCE",
+      "ABDCE",
+      "ADCBE",
+      "ADBEC"
+    ],
+    "answer": "ADBCE",
+    "solution": "Correct order: ADBCE. Rise → increase → reduced earnings → assessment → waste → priority gives a continuous lexical chain. Paragraph: A manufacturer faced a sudden rise in input costs. The increase squeezed its profit margins. The reduced earnings led to a review of production methods. This assessment identified avoidable waste. Eliminating that waste became the firm's first priority.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A manufacturer faced a sudden rise in input costs.",
+        "The increase squeezed its profit margins.",
+        "The reduced earnings led to a review of production methods.",
+        "This assessment identified avoidable waste.",
+        "Eliminating that waste became the firm's first priority."
+      ],
+      "display": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "why": "Rise → increase → reduced earnings → assessment → waste → priority gives a continuous lexical chain."
+    }
+  },
+  {
+    "id": "pj-3-1-1",
+    "type": "Chronology and process order",
+    "concept": "VARC-PJ-3-1",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. After scanning, each file was checked for legibility.\nB. Only verified files were uploaded to the catalogue.\nC. Staff first sorted the documents by date.\nD. The sorted documents were then scanned.\nE. The archive received a box of documents.",
+    "options": [
+      "CEDAB",
+      "ECDAB",
+      "EDCAB",
+      "ECADB",
+      "ECDBA"
+    ],
+    "answer": "ECDAB",
+    "solution": "Correct order: ECDAB. Receipt, sorting, scanning, checking and upload follow explicit dependencies. Paragraph: The archive received a box of documents. Staff first sorted the documents by date. The sorted documents were then scanned. After scanning, each file was checked for legibility. Only verified files were uploaded to the catalogue.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "The archive received a box of documents.",
+        "Staff first sorted the documents by date.",
+        "The sorted documents were then scanned.",
+        "After scanning, each file was checked for legibility.",
+        "Only verified files were uploaded to the catalogue."
+      ],
+      "display": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ],
+      "why": "Receipt, sorting, scanning, checking and upload follow explicit dependencies."
+    }
+  },
+  {
+    "id": "pj-3-1-2",
+    "type": "Chronology and process order",
+    "concept": "VARC-PJ-3-1",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The winners received their awards at an April ceremony.\nB. Shortlisted teams presented their ideas in March.\nC. Applications closed in February.\nD. The committee announced a competition in January.\nE. The judges announced the winners after the presentations.",
+    "options": [
+      "CDBEA",
+      "DBCEA",
+      "DCEBA",
+      "DCBAE",
+      "DCBEA"
+    ],
+    "answer": "DCBEA",
+    "solution": "Correct order: DCBEA. The dated events and after-clause establish January to April chronology. Paragraph: The committee announced a competition in January. Applications closed in February. Shortlisted teams presented their ideas in March. The judges announced the winners after the presentations. The winners received their awards at an April ceremony.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "The committee announced a competition in January.",
+        "Applications closed in February.",
+        "Shortlisted teams presented their ideas in March.",
+        "The judges announced the winners after the presentations.",
+        "The winners received their awards at an April ceremony."
+      ],
+      "display": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "why": "The dated events and after-clause establish January to April chronology."
+    }
+  },
+  {
+    "id": "pj-3-2-1",
+    "type": "Cause, consequence and response",
+    "concept": "VARC-PJ-3-2",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. To accommodate them, another room was opened.\nB. A library's heating system failed during winter.\nC. That temporary arrangement remained until heating was restored.\nD. As a result, the reading room became too cold to use.\nE. The closure displaced students who normally studied there.",
+    "options": [
+      "DBEAC",
+      "BEDAC",
+      "BDAEC",
+      "BDECA",
+      "BDEAC"
+    ],
+    "answer": "BDEAC",
+    "solution": "Correct order: BDEAC. Failure causes cold, closure displaces students, response accommodates them, and final sentence defines its duration. Paragraph: A library's heating system failed during winter. As a result, the reading room became too cold to use. The closure displaced students who normally studied there. To accommodate them, another room was opened. That temporary arrangement remained until heating was restored.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A library's heating system failed during winter.",
+        "As a result, the reading room became too cold to use.",
+        "The closure displaced students who normally studied there.",
+        "To accommodate them, another room was opened.",
+        "That temporary arrangement remained until heating was restored."
+      ],
+      "display": [
+        3,
+        0,
+        4,
+        1,
+        2
+      ],
+      "why": "Failure causes cold, closure displaces students, response accommodates them, and final sentence defines its duration."
+    }
+  },
+  {
+    "id": "pj-3-2-2",
+    "type": "Cause, consequence and response",
+    "concept": "VARC-PJ-3-2",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The supervisor therefore requested a calibration check.\nB. The check revealed and corrected the original setting.\nC. The inaccurate readings triggered unnecessary alarms.\nD. Repeated false alarms disrupted the operators' work.\nE. An incorrect setting caused a sensor to report inflated values.",
+    "options": [
+      "CEDAB",
+      "EDCAB",
+      "ECDAB",
+      "ECADB",
+      "ECDBA"
+    ],
+    "answer": "ECDAB",
+    "solution": "Correct order: ECDAB. Setting → readings → alarms → disruption → calibration; the final check resolves the original cause. Paragraph: An incorrect setting caused a sensor to report inflated values. The inaccurate readings triggered unnecessary alarms. Repeated false alarms disrupted the operators' work. The supervisor therefore requested a calibration check. The check revealed and corrected the original setting.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "An incorrect setting caused a sensor to report inflated values.",
+        "The inaccurate readings triggered unnecessary alarms.",
+        "Repeated false alarms disrupted the operators' work.",
+        "The supervisor therefore requested a calibration check.",
+        "The check revealed and corrected the original setting."
+      ],
+      "display": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ],
+      "why": "Setting → readings → alarms → disruption → calibration; the final check resolves the original cause."
+    }
+  },
+  {
+    "id": "pj-3-3-1",
+    "type": "Contrast, concession and argument direction",
+    "concept": "VARC-PJ-3-3",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The authors suggested regular team meetings to reduce this risk.\nB. Nevertheless, it noted a risk of poor coordination.\nC. Together, these measures addressed the coordination problem without removing flexibility.\nD. They also recommended clear written responsibilities.\nE. A report praised the flexibility of remote work.",
+    "options": [
+      "BEADC",
+      "EABDC",
+      "EBADC",
+      "EBDAC",
+      "EBACD"
+    ],
+    "answer": "EBADC",
+    "solution": "Correct order: EBADC. Nevertheless qualifies praise; this risk precedes measures; also adds the second, together summarizes. Paragraph: A report praised the flexibility of remote work. Nevertheless, it noted a risk of poor coordination. The authors suggested regular team meetings to reduce this risk. They also recommended clear written responsibilities. Together, these measures addressed the coordination problem without removing flexibility.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A report praised the flexibility of remote work.",
+        "Nevertheless, it noted a risk of poor coordination.",
+        "The authors suggested regular team meetings to reduce this risk.",
+        "They also recommended clear written responsibilities.",
+        "Together, these measures addressed the coordination problem without removing flexibility."
+      ],
+      "display": [
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "why": "Nevertheless qualifies praise; this risk precedes measures; also adds the second, together summarizes."
+    }
+  },
+  {
+    "id": "pj-3-3-2",
+    "type": "Contrast, concession and argument direction",
+    "concept": "VARC-PJ-3-3",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The council therefore proposed retaining printed notices for essential information.\nB. A town considered replacing all printed notices with digital messages.\nC. This compromise addressed the critics' concern while reducing some printing.\nD. Supporters cited lower printing costs.\nE. Critics, however, pointed to residents without internet access.",
+    "options": [
+      "BDEAC",
+      "DBEAC",
+      "BEDAC",
+      "BDAEC",
+      "BDECA"
+    ],
+    "answer": "BDEAC",
+    "solution": "Correct order: BDEAC. Proposal precedes supporters and critics, therefore follows objections, and compromise retrieves the resulting policy. Paragraph: A town considered replacing all printed notices with digital messages. Supporters cited lower printing costs. Critics, however, pointed to residents without internet access. The council therefore proposed retaining printed notices for essential information. This compromise addressed the critics' concern while reducing some printing.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A town considered replacing all printed notices with digital messages.",
+        "Supporters cited lower printing costs.",
+        "Critics, however, pointed to residents without internet access.",
+        "The council therefore proposed retaining printed notices for essential information.",
+        "This compromise addressed the critics' concern while reducing some printing."
+      ],
+      "display": [
+        3,
+        0,
+        4,
+        1,
+        2
+      ],
+      "why": "Proposal precedes supporters and critics, therefore follows objections, and compromise retrieves the resulting policy."
+    }
+  },
+  {
+    "id": "pj-4-1-1",
+    "type": "General-to-specific and example development",
+    "concept": "VARC-PJ-4-1",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. For example, a workshop collects offcuts from its production line.\nB. The process therefore replaces some newly purchased material.\nC. Reusing materials can reduce manufacturing waste.\nD. The collected pieces are sorted by size.\nE. Suitable pieces are then used to make smaller components.",
+    "options": [
+      "CADEB",
+      "ACDEB",
+      "CDAEB",
+      "CAEDB",
+      "CADBE"
+    ],
+    "answer": "CADEB",
+    "solution": "Correct order: CADEB. Claim, specific example, collection, sorting, reuse and implication follow. Paragraph: Reusing materials can reduce manufacturing waste. For example, a workshop collects offcuts from its production line. The collected pieces are sorted by size. Suitable pieces are then used to make smaller components. The process therefore replaces some newly purchased material.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "Reusing materials can reduce manufacturing waste.",
+        "For example, a workshop collects offcuts from its production line.",
+        "The collected pieces are sorted by size.",
+        "Suitable pieces are then used to make smaller components.",
+        "The process therefore replaces some newly purchased material."
+      ],
+      "display": [
+        1,
+        4,
+        0,
+        2,
+        3
+      ],
+      "why": "Claim, specific example, collection, sorting, reuse and implication follow."
+    }
+  },
+  {
+    "id": "pj-4-1-2",
+    "type": "General-to-specific and example development",
+    "concept": "VARC-PJ-4-1",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The annotations point to individual reasoning errors.\nB. A writing course illustrates this principle through annotated essays.\nC. This targeted revision is more informative than a score alone.\nD. Students use those comments to revise their arguments.\nE. Clear feedback helps learners identify specific weaknesses.",
+    "options": [
+      "BEADC",
+      "EABDC",
+      "EBDAC",
+      "EBADC",
+      "EBACD"
+    ],
+    "answer": "EBADC",
+    "solution": "Correct order: EBADC. Principle precedes illustration, comments precede revision, and targeted revision is evaluated last. Paragraph: Clear feedback helps learners identify specific weaknesses. A writing course illustrates this principle through annotated essays. The annotations point to individual reasoning errors. Students use those comments to revise their arguments. This targeted revision is more informative than a score alone.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "Clear feedback helps learners identify specific weaknesses.",
+        "A writing course illustrates this principle through annotated essays.",
+        "The annotations point to individual reasoning errors.",
+        "Students use those comments to revise their arguments.",
+        "This targeted revision is more informative than a score alone."
+      ],
+      "display": [
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "why": "Principle precedes illustration, comments precede revision, and targeted revision is evaluated last."
+    }
+  },
+  {
+    "id": "pj-4-2-1",
+    "type": "Four-sentence arrangements",
+    "concept": "VARC-PJ-4-2",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. Those identifications helped establish the photographs' approximate dates.\nB. A historian identified the buildings shown in them.\nC. The dates were added to the museum's records.\nD. A museum discovered several unlabelled photographs.",
+    "options": [
+      "BDAC",
+      "DABC",
+      "DBCA",
+      "DBAC",
+      "CABD"
+    ],
+    "answer": "DBAC",
+    "solution": "Correct order: DBAC. Photographs → identified buildings → dates → catalogue update. Paragraph: A museum discovered several unlabelled photographs. A historian identified the buildings shown in them. Those identifications helped establish the photographs' approximate dates. The dates were added to the museum's records.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A museum discovered several unlabelled photographs.",
+        "A historian identified the buildings shown in them.",
+        "Those identifications helped establish the photographs' approximate dates.",
+        "The dates were added to the museum's records."
+      ],
+      "display": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "why": "Photographs → identified buildings → dates → catalogue update."
+    }
+  },
+  {
+    "id": "pj-4-2-2",
+    "type": "Four-sentence arrangements",
+    "concept": "VARC-PJ-4-2",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The students collected information for the project.\nB. They organised the collected information into themes.\nC. The themes formed the outline of their final reports.\nD. A teacher assigned a short research project.",
+    "options": [
+      "ADBC",
+      "DABC",
+      "DBAC",
+      "DACB",
+      "CBAD"
+    ],
+    "answer": "DABC",
+    "solution": "Correct order: DABC. Project precedes collection; they refers to students; themes precede reports. Paragraph: A teacher assigned a short research project. The students collected information for the project. They organised the collected information into themes. The themes formed the outline of their final reports.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A teacher assigned a short research project.",
+        "The students collected information for the project.",
+        "They organised the collected information into themes.",
+        "The themes formed the outline of their final reports."
+      ],
+      "display": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "why": "Project precedes collection; they refers to students; themes precede reports."
+    }
+  },
+  {
+    "id": "pj-4-3-1",
+    "type": "Five-sentence arrangements and multi-link chains",
+    "concept": "VARC-PJ-4-3",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. An organisation introduced an online expense form.\nB. The support team investigated those reports.\nC. Its investigation identified a file-size restriction.\nD. Employees initially reported difficulty uploading receipts.\nE. The restriction was adjusted to resolve the problem.",
+    "options": [
+      "DABCE",
+      "ADBCE",
+      "ABDCE",
+      "ADCBE",
+      "ADBEC"
+    ],
+    "answer": "ADBCE",
+    "solution": "Correct order: ADBCE. Form precedes user reports, investigation follows reports, restriction is found then adjusted. Paragraph: An organisation introduced an online expense form. Employees initially reported difficulty uploading receipts. The support team investigated those reports. Its investigation identified a file-size restriction. The restriction was adjusted to resolve the problem.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "An organisation introduced an online expense form.",
+        "Employees initially reported difficulty uploading receipts.",
+        "The support team investigated those reports.",
+        "Its investigation identified a file-size restriction.",
+        "The restriction was adjusted to resolve the problem."
+      ],
+      "display": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "why": "Form precedes user reports, investigation follows reports, restriction is found then adjusted."
+    }
+  },
+  {
+    "id": "pj-4-3-2",
+    "type": "Five-sentence arrangements and multi-link chains",
+    "concept": "VARC-PJ-4-3",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The programme paired graduates with first-year students.\nB. A college launched a mentoring programme.\nC. The pairs were asked to meet twice each month.\nD. The college used that feedback to design additional support sessions.\nE. Their meetings generated feedback about academic difficulties.",
+    "options": [
+      "ABCED",
+      "BCAED",
+      "BAECD",
+      "BACDE",
+      "BACED"
+    ],
+    "answer": "BACED",
+    "solution": "Correct order: BACED. Programme → pairs → meetings → feedback → response. Paragraph: A college launched a mentoring programme. The programme paired graduates with first-year students. The pairs were asked to meet twice each month. Their meetings generated feedback about academic difficulties. The college used that feedback to design additional support sessions.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A college launched a mentoring programme.",
+        "The programme paired graduates with first-year students.",
+        "The pairs were asked to meet twice each month.",
+        "Their meetings generated feedback about academic difficulties.",
+        "The college used that feedback to design additional support sessions."
+      ],
+      "display": [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      "why": "Programme → pairs → meetings → feedback → response."
+    }
+  },
+  {
+    "id": "pj-5-1-1",
+    "type": "Mandatory precedence and option elimination",
+    "concept": "VARC-PJ-5-1",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The revised schedule retained flexibility but clarified core hours.\nB. The logs showed that most work still occurred before noon.\nC. During the trial, staff logged their working hours.\nD. A firm trialled a flexible schedule.\nE. That finding informed a revised schedule.",
+    "options": [
+      "CDBEA",
+      "DBCEA",
+      "DCEBA",
+      "DCBAE",
+      "DCBEA"
+    ],
+    "answer": "DCBEA",
+    "solution": "Correct order: DCBEA. Trial → logs → finding → revised schedule → its content. Paragraph: A firm trialled a flexible schedule. During the trial, staff logged their working hours. The logs showed that most work still occurred before noon. That finding informed a revised schedule. The revised schedule retained flexibility but clarified core hours.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A firm trialled a flexible schedule.",
+        "During the trial, staff logged their working hours.",
+        "The logs showed that most work still occurred before noon.",
+        "That finding informed a revised schedule.",
+        "The revised schedule retained flexibility but clarified core hours."
+      ],
+      "display": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "why": "Trial → logs → finding → revised schedule → its content."
+    }
+  },
+  {
+    "id": "pj-5-1-2",
+    "type": "Mandatory precedence and option elimination",
+    "concept": "VARC-PJ-5-1",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. A team created a prototype packaging design.\nB. The test exposed a weakness at one corner.\nC. The corner was reinforced with additional material.\nD. The design was subjected to a drop test.\nE. The modified package passed the next test.",
+    "options": [
+      "DABCE",
+      "ABDCE",
+      "ADBCE",
+      "ADCBE",
+      "ADBEC"
+    ],
+    "answer": "ADBCE",
+    "solution": "Correct order: ADBCE. Prototype before test, weakness before reinforcement, modification before retest. Paragraph: A team created a prototype packaging design. The design was subjected to a drop test. The test exposed a weakness at one corner. The corner was reinforced with additional material. The modified package passed the next test.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A team created a prototype packaging design.",
+        "The design was subjected to a drop test.",
+        "The test exposed a weakness at one corner.",
+        "The corner was reinforced with additional material.",
+        "The modified package passed the next test."
+      ],
+      "display": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "why": "Prototype before test, weakness before reinforcement, modification before retest."
+    }
+  },
+  {
+    "id": "pj-5-2-1",
+    "type": "Independent ordering without options",
+    "concept": "VARC-PJ-5-2",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. After incorporating the supervisor's suggestions, she conducted the interviews.\nB. The interview recordings were then transcribed.\nC. She first prepared a list of questions.\nD. The questions were reviewed by her supervisor.\nE. A student planned to conduct interviews for a dissertation.",
+    "options": [
+      "CEDAB",
+      "EDCAB",
+      "ECDAB",
+      "ECADB",
+      "ECDBA"
+    ],
+    "answer": "ECDAB",
+    "solution": "Correct order: ECDAB. Plan → questions → review → revised questions and interviews → transcription. Paragraph: A student planned to conduct interviews for a dissertation. She first prepared a list of questions. The questions were reviewed by her supervisor. After incorporating the supervisor's suggestions, she conducted the interviews. The interview recordings were then transcribed.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A student planned to conduct interviews for a dissertation.",
+        "She first prepared a list of questions.",
+        "The questions were reviewed by her supervisor.",
+        "After incorporating the supervisor's suggestions, she conducted the interviews.",
+        "The interview recordings were then transcribed."
+      ],
+      "display": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ],
+      "why": "Plan → questions → review → revised questions and interviews → transcription."
+    }
+  },
+  {
+    "id": "pj-5-2-2",
+    "type": "Independent ordering without options",
+    "concept": "VARC-PJ-5-2",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The investigation determined whether the batch should be released.\nB. Each sampled batch was given a score.\nC. Under the procedure, inspectors sampled every production batch.\nD. A factory introduced a new quality-control procedure.\nE. Scores below the threshold triggered a detailed investigation.",
+    "options": [
+      "DCBEA",
+      "CDBEA",
+      "DBCEA",
+      "DCEBA",
+      "DCBAE"
+    ],
+    "answer": "DCBEA",
+    "solution": "Correct order: DCBEA. Procedure → sampling → score → investigation → release decision. Paragraph: A factory introduced a new quality-control procedure. Under the procedure, inspectors sampled every production batch. Each sampled batch was given a score. Scores below the threshold triggered a detailed investigation. The investigation determined whether the batch should be released.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A factory introduced a new quality-control procedure.",
+        "Under the procedure, inspectors sampled every production batch.",
+        "Each sampled batch was given a score.",
+        "Scores below the threshold triggered a detailed investigation.",
+        "The investigation determined whether the batch should be released."
+      ],
+      "display": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "why": "Procedure → sampling → score → investigation → release decision."
+    }
+  },
+  {
+    "id": "pj-5-3-1",
+    "type": "Speed, verification and error diagnosis",
+    "concept": "VARC-PJ-5-3",
+    "difficulty": "Medium",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. However, the study did not include the school holidays.\nB. A city installed a protected crossing near a school.\nC. Further monitoring was therefore scheduled for that period.\nD. The crossing was monitored for a month.\nE. The monitoring showed that drivers stopped more consistently.",
+    "options": [
+      "BDEAC",
+      "DBEAC",
+      "BEDAC",
+      "BDAEC",
+      "BDECA"
+    ],
+    "answer": "BDEAC",
+    "solution": "Correct order: BDEAC. Installation before monitoring, findings before limitation, further monitoring follows the limitation. Paragraph: A city installed a protected crossing near a school. The crossing was monitored for a month. The monitoring showed that drivers stopped more consistently. However, the study did not include the school holidays. Further monitoring was therefore scheduled for that period.",
+    "expected": 45,
+    "verification": {
+      "ordered": [
+        "A city installed a protected crossing near a school.",
+        "The crossing was monitored for a month.",
+        "The monitoring showed that drivers stopped more consistently.",
+        "However, the study did not include the school holidays.",
+        "Further monitoring was therefore scheduled for that period."
+      ],
+      "display": [
+        3,
+        0,
+        4,
+        1,
+        2
+      ],
+      "why": "Installation before monitoring, findings before limitation, further monitoring follows the limitation."
+    }
+  },
+  {
+    "id": "pj-5-3-2",
+    "type": "Speed, verification and error diagnosis",
+    "concept": "VARC-PJ-5-3",
+    "difficulty": "Hard",
+    "prompt": "Arrange the sentences into the most coherent paragraph.\nA. The team compared these two effects before recommending expansion.\nB. Its recommendation included a plan to manage the additional cleaning.\nC. A small trial showed lower packaging waste.\nD. The trial also revealed a need for extra cleaning.\nE. A company proposed switching to reusable containers.",
+    "options": [
+      "CEDAB",
+      "EDCAB",
+      "ECADB",
+      "ECDAB",
+      "ECDBA"
+    ],
+    "answer": "ECDAB",
+    "solution": "Correct order: ECDAB. Proposal → first effect → additional effect → comparison → recommendation; both effects precede these two. Paragraph: A company proposed switching to reusable containers. A small trial showed lower packaging waste. The trial also revealed a need for extra cleaning. The team compared these two effects before recommending expansion. Its recommendation included a plan to manage the additional cleaning.",
+    "expected": 65,
+    "verification": {
+      "ordered": [
+        "A company proposed switching to reusable containers.",
+        "A small trial showed lower packaging waste.",
+        "The trial also revealed a need for extra cleaning.",
+        "The team compared these two effects before recommending expansion.",
+        "Its recommendation included a plan to manage the additional cleaning."
+      ],
+      "display": [
+        3,
+        4,
+        1,
+        2,
+        0
+      ],
+      "why": "Proposal → first effect → additional effect → comparison → recommendation; both effects precede these two."
+    }
+  }
+]

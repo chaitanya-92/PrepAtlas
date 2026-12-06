@@ -1,0 +1,1978 @@
+[
+  {
+    "id": "VARC-PJ-1",
+    "title": "Paragraph foundations",
+    "concepts": [
+      {
+        "id": "VARC-PJ-1-1",
+        "title": "Opening sentence identification",
+        "clue": "Find a self-contained introduction before references, examples or conclusions.",
+        "explanation": "A strong opening establishes the topic or the situation without relying on information not yet supplied. Definite references, pronouns, contrast markers and phrases such as this approach often depend on an earlier sentence. An opening can nevertheless begin with a question or a contrast if the contrast is established within that sentence. Use dependency and discourse purpose together.",
+        "method": "Mark independent introductions, then trace references and transitions. Build the sequence from the strongest opener and validate the rest.",
+        "shortcut": "Prefer a sentence introducing the main entity over one referring to it as already known.",
+        "trap": "Assuming every sentence containing a name is an opener, or rejecting all questions and pronouns automatically.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. The scheme provided bicycles at three public stations.\nB. These stations recorded their usage for a month.\nC. A small town introduced a community bicycle scheme.\nD. The resulting figures helped the town decide where to add stations.\n\nA) ACBD  B) CABD  C) CBAD  D) CADB  E) DBAC",
+        "answer": "CABD",
+        "solution": "Correct order: CABD. The scheme requires its introduction; these stations refer to the three stations, and resulting figures follow usage records. Paragraph: A small town introduced a community bicycle scheme. The scheme provided bicycles at three public stations. These stations recorded their usage for a month. The resulting figures helped the town decide where to add stations.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. A library started a repair workshop.\nB. They repaired the items that could be fixed safely.\nC. At the workshop, volunteers examined broken household items.\nD. The repaired items were returned to their owners.\n\nA) CABD  B) ABCD  C) ACDB  D) DBCA  E) ACBD",
+          "answer": "ACBD",
+          "solution": "Correct order: ACBD. The workshop introduces the setting, volunteers supply the antecedent of they, and repaired items must exist before return. Paragraph: A library started a repair workshop. At the workshop, volunteers examined broken household items. They repaired the items that could be fixed safely. The repaired items were returned to their owners."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. Those readings were used to compare daytime and nighttime noise.\nB. A researcher proposed a new way to measure noise.\nC. The sensors then collected readings over a week.\nD. Her proposal involved placing sensors along a street.\n\nA) DBCA  B) BCDA  C) BDCA  D) BDAC  E) ACDB",
+          "answer": "BDCA",
+          "solution": "Correct order: BDCA. The researcher and proposal establish the reference of her; sensors are introduced before collection, and readings before comparison. Paragraph: A researcher proposed a new way to measure noise. Her proposal involved placing sensors along a street. The sensors then collected readings over a week. Those readings were used to compare daytime and nighttime noise."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. Each mentor answered questions during the first week.\nB. A school created a programme for new students.\nC. This support helped the newcomers settle in.\nD. The programme paired each student with a senior mentor.",
+          "answer": "BDAC",
+          "feedback": "Correct order: BDAC. The programme must be introduced before the mentor pairing, mentors before their actions, and support before its effect. Paragraph: A school created a programme for new students. The programme paired each student with a senior mentor. Each mentor answered questions during the first week. This support helped the newcomers settle in.",
+          "options": [
+            "BDAC",
+            "DBAC",
+            "BADC",
+            "BDCA",
+            "CADB"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A small town introduced a community bicycle scheme.",
+              "The scheme provided bicycles at three public stations.",
+              "These stations recorded their usage for a month.",
+              "The resulting figures helped the town decide where to add stations."
+            ],
+            "display": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "why": "The scheme requires its introduction; these stations refer to the three stations, and resulting figures follow usage records.",
+            "options": [
+              "ACBD",
+              "CABD",
+              "CBAD",
+              "CADB",
+              "DBAC"
+            ],
+            "answer": "CABD"
+          },
+          {
+            "ordered": [
+              "A library started a repair workshop.",
+              "At the workshop, volunteers examined broken household items.",
+              "They repaired the items that could be fixed safely.",
+              "The repaired items were returned to their owners."
+            ],
+            "display": [
+              0,
+              2,
+              1,
+              3
+            ],
+            "why": "The workshop introduces the setting, volunteers supply the antecedent of they, and repaired items must exist before return.",
+            "options": [
+              "CABD",
+              "ABCD",
+              "ACDB",
+              "DBCA",
+              "ACBD"
+            ],
+            "answer": "ACBD"
+          },
+          {
+            "ordered": [
+              "A researcher proposed a new way to measure noise.",
+              "Her proposal involved placing sensors along a street.",
+              "The sensors then collected readings over a week.",
+              "Those readings were used to compare daytime and nighttime noise."
+            ],
+            "display": [
+              3,
+              0,
+              2,
+              1
+            ],
+            "why": "The researcher and proposal establish the reference of her; sensors are introduced before collection, and readings before comparison.",
+            "options": [
+              "DBCA",
+              "BCDA",
+              "BDCA",
+              "BDAC",
+              "ACDB"
+            ],
+            "answer": "BDCA"
+          },
+          {
+            "ordered": [
+              "A school created a programme for new students.",
+              "The programme paired each student with a senior mentor.",
+              "Each mentor answered questions during the first week.",
+              "This support helped the newcomers settle in."
+            ],
+            "display": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "why": "The programme must be introduced before the mentor pairing, mentors before their actions, and support before its effect.",
+            "options": [
+              "BDAC",
+              "DBAC",
+              "BADC",
+              "BDCA",
+              "CADB"
+            ],
+            "answer": "BDAC"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-1-2",
+        "title": "Closing sentence identification",
+        "clue": "A closing sentence resolves, summarises or draws an implication from preceding material.",
+        "explanation": "Closers commonly synthesize an argument, report a result or return to the opening question. Therefore, overall and in short may signal closure, but a conclusion can also lead to an example. Determine whether a sentence requires the whole preceding chain or merely a local claim. A closure should not leave an essential reference or unresolved step.",
+        "method": "Locate the outcome or synthesis. Check that each premise or process step appears before it, then validate the penultimate-to-final transition.",
+        "shortcut": "Look for phrases such as both findings, this result, taken together and consequently that require accumulated evidence.",
+        "trap": "Automatically placing every therefore sentence last even when a later sentence explains its consequence.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. Taken together, the findings showed a trade-off between material and labour.\nB. The team compared two packing methods.\nC. The first method used less material.\nD. The second method required less labour.\n\nA) CBDA  B) BDCA  C) BCAD  D) ADCB  E) BCDA",
+        "answer": "BCDA",
+        "solution": "Correct order: BCDA. Both findings must precede their synthesis; first precedes second. Paragraph: The team compared two packing methods. The first method used less material. The second method required less labour. Taken together, the findings showed a trade-off between material and labour.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The records showed fewer late buses.\nB. The bus company tested a revised timetable.\nC. During the trial it collected arrival records.\nD. The company therefore decided to retain the timetable.\n\nA) CBAD  B) BACD  C) BCAD  D) BCDA  E) DACB",
+          "answer": "BCAD",
+          "solution": "Correct order: BCAD. The trial supplies records, records supply the finding, and therefore draws a decision from the finding. Paragraph: The bus company tested a revised timetable. During the trial it collected arrival records. The records showed fewer late buses. The company therefore decided to retain the timetable."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. Its survey identified a lack of shade.\nB. A council asked why park use was low.\nC. A follow-up inspection confirmed that benches were exposed to direct sun.\nD. The council consequently prioritised shaded seating.\n\nA) BACD  B) ABCD  C) BCAD  D) BADC  E) DCAB",
+          "answer": "BACD",
+          "solution": "Correct order: BACD. The question precedes the survey, follow-up inspection confirms its finding, and the decision follows both. Paragraph: A council asked why park use was low. Its survey identified a lack of shade. A follow-up inspection confirmed that benches were exposed to direct sun. The council consequently prioritised shaded seating."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The comparison showed an improvement over her initial score.\nB. After two weeks she took the same type of test again.\nC. She recorded her initial score before the trial.\nD. A student tried a new revision method.",
+          "answer": "DCBA",
+          "feedback": "Correct order: DCBA. The method introduces the trial; before and after establish the comparison; the last sentence reports its result. Paragraph: A student tried a new revision method. She recorded her initial score before the trial. After two weeks she took the same type of test again. The comparison showed an improvement over her initial score.",
+          "options": [
+            "CDBA",
+            "DBCA",
+            "DCAB",
+            "DCBA",
+            "ABCD"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "The team compared two packing methods.",
+              "The first method used less material.",
+              "The second method required less labour.",
+              "Taken together, the findings showed a trade-off between material and labour."
+            ],
+            "display": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "why": "Both findings must precede their synthesis; first precedes second.",
+            "options": [
+              "CBDA",
+              "BDCA",
+              "BCAD",
+              "ADCB",
+              "BCDA"
+            ],
+            "answer": "BCDA"
+          },
+          {
+            "ordered": [
+              "The bus company tested a revised timetable.",
+              "During the trial it collected arrival records.",
+              "The records showed fewer late buses.",
+              "The company therefore decided to retain the timetable."
+            ],
+            "display": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "why": "The trial supplies records, records supply the finding, and therefore draws a decision from the finding.",
+            "options": [
+              "CBAD",
+              "BACD",
+              "BCAD",
+              "BCDA",
+              "DACB"
+            ],
+            "answer": "BCAD"
+          },
+          {
+            "ordered": [
+              "A council asked why park use was low.",
+              "Its survey identified a lack of shade.",
+              "A follow-up inspection confirmed that benches were exposed to direct sun.",
+              "The council consequently prioritised shaded seating."
+            ],
+            "display": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "why": "The question precedes the survey, follow-up inspection confirms its finding, and the decision follows both.",
+            "options": [
+              "BACD",
+              "ABCD",
+              "BCAD",
+              "BADC",
+              "DCAB"
+            ],
+            "answer": "BACD"
+          },
+          {
+            "ordered": [
+              "A student tried a new revision method.",
+              "She recorded her initial score before the trial.",
+              "After two weeks she took the same type of test again.",
+              "The comparison showed an improvement over her initial score."
+            ],
+            "display": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "why": "The method introduces the trial; before and after establish the comparison; the last sentence reports its result.",
+            "options": [
+              "CDBA",
+              "DBCA",
+              "DCAB",
+              "DCBA",
+              "ABCD"
+            ],
+            "answer": "DCBA"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-1-3",
+        "title": "Topic continuity and paragraph unity",
+        "clue": "Track the central entity and avoid abrupt topic shifts.",
+        "explanation": "Coherent paragraphs maintain a topic while introducing related new information. A sentence often takes something already given and adds something new; the next sentence may then develop that new element. This given-to-new progression is more useful than matching repeated words alone. A repeated term may refer to a different aspect of the topic.",
+        "method": "Map each sentence as old information → new information. Link the new element of one sentence to the old element of the next. Check global purpose.",
+        "shortcut": "Trace a chain of topic nouns and their refinements instead of relying on identical vocabulary alone.",
+        "trap": "Joining two sentences solely because both contain the same word, even when their logical roles conflict.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. A museum introduced a digital catalogue.\nB. These details became the basis of a new educational exhibit.\nC. The photographs revealed details that were difficult to see in display cases.\nD. The catalogue included photographs of its manuscripts.\n\nA) DACB  B) ACDB  C) ADCB  D) ADBC  E) BCDA",
+        "answer": "ADCB",
+        "solution": "Correct order: ADCB. Catalogue → photographs → details → exhibit is the given-to-new chain. Paragraph: A museum introduced a digital catalogue. The catalogue included photographs of its manuscripts. The photographs revealed details that were difficult to see in display cases. These details became the basis of a new educational exhibit.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. That number allowed technicians to locate the affected machine quickly.\nB. Each alert included the machine's identification number.\nC. A factory installed a monitoring system.\nD. The system generated alerts when a machine overheated.\n\nA) CDBA  B) DCBA  C) CBDA  D) CDAB  E) ABDC",
+          "answer": "CDBA",
+          "solution": "Correct order: CDBA. System introduces alerts, alerts introduce the number, and that number supports location. Paragraph: A factory installed a monitoring system. The system generated alerts when a machine overheated. Each alert included the machine's identification number. That number allowed technicians to locate the affected machine quickly."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. Each exchanged essay received written comments.\nB. Those comments guided the next revision.\nC. A course introduced a peer-feedback activity.\nD. The activity required students to exchange essays.\n\nA) DCAB  B) CADB  C) CDBA  D) CDAB  E) BADC",
+          "answer": "CDAB",
+          "solution": "Correct order: CDAB. Activity → essays → comments → revision; each reference depends on the prior step. Paragraph: A course introduced a peer-feedback activity. The activity required students to exchange essays. Each exchanged essay received written comments. Those comments guided the next revision."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The route connected two previously distant neighbourhoods.\nB. The shorter trip encouraged some residents to use buses.\nC. A city added a bus route to its transport network.\nD. That connection shortened the trip between the neighbourhoods.",
+          "answer": "CADB",
+          "feedback": "Correct order: CADB. Route → connection → shorter trip → usage gives continuous development. Paragraph: A city added a bus route to its transport network. The route connected two previously distant neighbourhoods. That connection shortened the trip between the neighbourhoods. The shorter trip encouraged some residents to use buses.",
+          "options": [
+            "ACDB",
+            "CADB",
+            "CDAB",
+            "CABD",
+            "BDAC"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A museum introduced a digital catalogue.",
+              "The catalogue included photographs of its manuscripts.",
+              "The photographs revealed details that were difficult to see in display cases.",
+              "These details became the basis of a new educational exhibit."
+            ],
+            "display": [
+              0,
+              3,
+              2,
+              1
+            ],
+            "why": "Catalogue → photographs → details → exhibit is the given-to-new chain.",
+            "options": [
+              "DACB",
+              "ACDB",
+              "ADCB",
+              "ADBC",
+              "BCDA"
+            ],
+            "answer": "ADCB"
+          },
+          {
+            "ordered": [
+              "A factory installed a monitoring system.",
+              "The system generated alerts when a machine overheated.",
+              "Each alert included the machine's identification number.",
+              "That number allowed technicians to locate the affected machine quickly."
+            ],
+            "display": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "why": "System introduces alerts, alerts introduce the number, and that number supports location.",
+            "options": [
+              "CDBA",
+              "DCBA",
+              "CBDA",
+              "CDAB",
+              "ABDC"
+            ],
+            "answer": "CDBA"
+          },
+          {
+            "ordered": [
+              "A course introduced a peer-feedback activity.",
+              "The activity required students to exchange essays.",
+              "Each exchanged essay received written comments.",
+              "Those comments guided the next revision."
+            ],
+            "display": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "why": "Activity → essays → comments → revision; each reference depends on the prior step.",
+            "options": [
+              "DCAB",
+              "CADB",
+              "CDBA",
+              "CDAB",
+              "BADC"
+            ],
+            "answer": "CDAB"
+          },
+          {
+            "ordered": [
+              "A city added a bus route to its transport network.",
+              "The route connected two previously distant neighbourhoods.",
+              "That connection shortened the trip between the neighbourhoods.",
+              "The shorter trip encouraged some residents to use buses."
+            ],
+            "display": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "why": "Route → connection → shorter trip → usage gives continuous development.",
+            "options": [
+              "ACDB",
+              "CADB",
+              "CDAB",
+              "CABD",
+              "BDAC"
+            ],
+            "answer": "CADB"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VARC-PJ-2",
+    "title": "Mandatory pairs and reference chains",
+    "concepts": [
+      {
+        "id": "VARC-PJ-2-1",
+        "title": "Pronoun and demonstrative reference",
+        "clue": "Identify antecedents of it, they, this, these and those.",
+        "explanation": "Pronouns and demonstratives often require an earlier noun or proposition. A demonstrative such as this can refer to an entire event, not just the closest noun. Number and semantic compatibility help identify the intended antecedent. A reference establishes precedence, but does not always establish immediate adjacency; another sentence may legitimately intervene.",
+        "method": "Mark referential words and list compatible antecedents. Establish required precedence, test plausible adjacent links, and verify the entire paragraph.",
+        "shortcut": "Pair these + plural noun with its introduced set; trace this result to the action or finding that produced it.",
+        "trap": "Assuming every pronoun refers to the nearest noun, or treating all reference links as mandatory adjacency.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. She showed them how to inspect a circuit.\nB. They were assigned to a senior engineer.\nC. This demonstration was followed by a supervised exercise.\nD. A company hired two apprentices.\n\nA) DBAC  B) BDAC  C) DABC  D) DBCA  E) CABD",
+        "answer": "DBAC",
+        "solution": "Correct order: DBAC. They refers to apprentices, she to the engineer and this demonstration to her instruction. Paragraph: A company hired two apprentices. They were assigned to a senior engineer. She showed them how to inspect a circuit. This demonstration was followed by a supervised exercise.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. These instruments recorded daily rainfall.\nB. The recorded values were sent to a weather office.\nC. There, analysts compared them with historical averages.\nD. A village installed rain gauges.\n\nA) ADBC  B) DBAC  C) DACB  D) DABC  E) CBAD",
+          "answer": "DABC",
+          "solution": "Correct order: DABC. These instruments refers to gauges; values must be recorded before sending; there refers to the office. Paragraph: A village installed rain gauges. These instruments recorded daily rainfall. The recorded values were sent to a weather office. There, analysts compared them with historical averages."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. A teacher distributed three sample essays.\nB. The arguments were then discussed in class.\nC. This discussion helped students recognise weak reasoning.\nD. Each of them contained a different argument.\n\nA) DABC  B) ADBC  C) ABDC  D) ADCB  E) CBDA",
+          "answer": "ADBC",
+          "solution": "Correct order: ADBC. Them refers to essays, arguments to their content, and discussion to the class activity. Paragraph: A teacher distributed three sample essays. Each of them contained a different argument. The arguments were then discussed in class. This discussion helped students recognise weak reasoning."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The change increased his delivery costs.\nB. He described a recent supply shortage.\nC. A journalist interviewed a shopkeeper.\nD. This shortage had forced him to change suppliers.",
+          "answer": "CBDA",
+          "feedback": "Correct order: CBDA. He refers to shopkeeper; this shortage follows its mention; the change refers to changing suppliers. Paragraph: A journalist interviewed a shopkeeper. He described a recent supply shortage. This shortage had forced him to change suppliers. The change increased his delivery costs.",
+          "options": [
+            "BCDA",
+            "CDBA",
+            "CBAD",
+            "ADBC",
+            "CBDA"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A company hired two apprentices.",
+              "They were assigned to a senior engineer.",
+              "She showed them how to inspect a circuit.",
+              "This demonstration was followed by a supervised exercise."
+            ],
+            "display": [
+              2,
+              1,
+              3,
+              0
+            ],
+            "why": "They refers to apprentices, she to the engineer and this demonstration to her instruction.",
+            "options": [
+              "DBAC",
+              "BDAC",
+              "DABC",
+              "DBCA",
+              "CABD"
+            ],
+            "answer": "DBAC"
+          },
+          {
+            "ordered": [
+              "A village installed rain gauges.",
+              "These instruments recorded daily rainfall.",
+              "The recorded values were sent to a weather office.",
+              "There, analysts compared them with historical averages."
+            ],
+            "display": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "why": "These instruments refers to gauges; values must be recorded before sending; there refers to the office.",
+            "options": [
+              "ADBC",
+              "DBAC",
+              "DACB",
+              "DABC",
+              "CBAD"
+            ],
+            "answer": "DABC"
+          },
+          {
+            "ordered": [
+              "A teacher distributed three sample essays.",
+              "Each of them contained a different argument.",
+              "The arguments were then discussed in class.",
+              "This discussion helped students recognise weak reasoning."
+            ],
+            "display": [
+              0,
+              2,
+              3,
+              1
+            ],
+            "why": "Them refers to essays, arguments to their content, and discussion to the class activity.",
+            "options": [
+              "DABC",
+              "ADBC",
+              "ABDC",
+              "ADCB",
+              "CBDA"
+            ],
+            "answer": "ADBC"
+          },
+          {
+            "ordered": [
+              "A journalist interviewed a shopkeeper.",
+              "He described a recent supply shortage.",
+              "This shortage had forced him to change suppliers.",
+              "The change increased his delivery costs."
+            ],
+            "display": [
+              3,
+              1,
+              0,
+              2
+            ],
+            "why": "He refers to shopkeeper; this shortage follows its mention; the change refers to changing suppliers.",
+            "options": [
+              "BCDA",
+              "CDBA",
+              "CBAD",
+              "ADBC",
+              "CBDA"
+            ],
+            "answer": "CBDA"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-2-2",
+        "title": "Articles and definite references",
+        "clue": "A/an often introduces an entity; the often retrieves a known entity.",
+        "explanation": "Indefinite noun phrases commonly introduce new discourse entities, while definite phrases retrieve entities identifiable from prior context or shared knowledge. An article is a clue, not an absolute rule: the sun can open a paragraph, and a definite noun can be introduced by a qualifying phrase. Specific lexical reference chains provide stronger evidence than article choice in isolation.",
+        "method": "Find newly introduced entities and later definite references to them. Link each reference to a plausible antecedent and confirm the action sequence.",
+        "shortcut": "A proposal → the proposal → its revised version is a typical reference chain.",
+        "trap": "Treating every the as proof that a sentence cannot open, or assuming a always signals a new main topic.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. A developer created a testing tool.\nB. A report summarised the recorded failures.\nC. The tool recorded every failed check.\nD. The report was sent to the development team.\n\nA) CABD  B) ABCD  C) ACDB  D) ACBD  E) DBCA",
+        "answer": "ACBD",
+        "solution": "Correct order: ACBD. Tool is introduced before the tool; failed checks before the report; the report follows its introduction. Paragraph: A developer created a testing tool. The tool recorded every failed check. A report summarised the recorded failures. The report was sent to the development team.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The cover was replaced the following day.\nB. A resident submitted a complaint about road noise.\nC. The inspection identified a loose metal cover.\nD. The complaint prompted an inspection.\n\nA) DBCA  B) BDCA  C) BCDA  D) BDAC  E) ACDB",
+          "answer": "BDCA",
+          "solution": "Correct order: BDCA. Each definite phrase retrieves the entity introduced in the preceding sentence. Paragraph: A resident submitted a complaint about road noise. The complaint prompted an inspection. The inspection identified a loose metal cover. The cover was replaced the following day."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The battery was purchased before filming began.\nB. A student borrowed a camera for a project.\nC. The completed footage was later submitted.\nD. The camera needed a replacement battery.\n\nA) DBAC  B) BADC  C) BDCA  D) CADB  E) BDAC",
+          "answer": "BDAC",
+          "solution": "Correct order: BDAC. The camera and battery must be introduced before their definite references; footage follows filming. Paragraph: A student borrowed a camera for a project. The camera needed a replacement battery. The battery was purchased before filming began. The completed footage was later submitted."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The hypothesis predicted a change under low light.\nB. A scientist published a hypothesis about plant growth.\nC. The experiment's results supported it only partially.\nD. A subsequent experiment tested that prediction.",
+          "answer": "BADC",
+          "feedback": "Correct order: BADC. Hypothesis precedes prediction, prediction precedes test, and the experiment precedes its results. Paragraph: A scientist published a hypothesis about plant growth. The hypothesis predicted a change under low light. A subsequent experiment tested that prediction. The experiment's results supported it only partially.",
+          "options": [
+            "ABDC",
+            "BDAC",
+            "BADC",
+            "BACD",
+            "CDAB"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A developer created a testing tool.",
+              "The tool recorded every failed check.",
+              "A report summarised the recorded failures.",
+              "The report was sent to the development team."
+            ],
+            "display": [
+              0,
+              2,
+              1,
+              3
+            ],
+            "why": "Tool is introduced before the tool; failed checks before the report; the report follows its introduction.",
+            "options": [
+              "CABD",
+              "ABCD",
+              "ACDB",
+              "ACBD",
+              "DBCA"
+            ],
+            "answer": "ACBD"
+          },
+          {
+            "ordered": [
+              "A resident submitted a complaint about road noise.",
+              "The complaint prompted an inspection.",
+              "The inspection identified a loose metal cover.",
+              "The cover was replaced the following day."
+            ],
+            "display": [
+              3,
+              0,
+              2,
+              1
+            ],
+            "why": "Each definite phrase retrieves the entity introduced in the preceding sentence.",
+            "options": [
+              "DBCA",
+              "BDCA",
+              "BCDA",
+              "BDAC",
+              "ACDB"
+            ],
+            "answer": "BDCA"
+          },
+          {
+            "ordered": [
+              "A student borrowed a camera for a project.",
+              "The camera needed a replacement battery.",
+              "The battery was purchased before filming began.",
+              "The completed footage was later submitted."
+            ],
+            "display": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "why": "The camera and battery must be introduced before their definite references; footage follows filming.",
+            "options": [
+              "DBAC",
+              "BADC",
+              "BDCA",
+              "CADB",
+              "BDAC"
+            ],
+            "answer": "BDAC"
+          },
+          {
+            "ordered": [
+              "A scientist published a hypothesis about plant growth.",
+              "The hypothesis predicted a change under low light.",
+              "A subsequent experiment tested that prediction.",
+              "The experiment's results supported it only partially."
+            ],
+            "display": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "why": "Hypothesis precedes prediction, prediction precedes test, and the experiment precedes its results.",
+            "options": [
+              "ABDC",
+              "BDAC",
+              "BADC",
+              "BACD",
+              "CDAB"
+            ],
+            "answer": "BADC"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-2-3",
+        "title": "Repeated concepts, synonyms and lexical chains",
+        "clue": "Link related expressions, not just identical words.",
+        "explanation": "Lexical cohesion includes repetition, synonyms, paraphrases, superordinate categories and domain-specific associations. For example, a shortage may later be called a supply gap. Such chains preserve the referent while varying vocabulary. Check whether the later phrase actually denotes the same object or claim; related concepts can still refer to different events.",
+        "method": "Underline terms that introduce entities and paraphrases that retrieve them. Distinguish exact reference from general association. Verify semantic direction.",
+        "shortcut": "Look for a definition followed by a shorter label or a problem followed by its restatement.",
+        "trap": "Matching a shared keyword while ignoring a contradictory meaning or treating every synonym as interchangeable.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. The limits were reviewed after rainfall increased.\nB. A coastal town experienced a shortage of drinking water.\nC. This scarcity prompted restrictions on household use.\nD. They were lifted once reservoirs recovered.\n\nA) CBAD  B) BCAD  C) BACD  D) BCDA  E) DACB",
+        "answer": "BCAD",
+        "solution": "Correct order: BCAD. Scarcity paraphrases shortage; limits refers to restrictions, and they to those limits. Paragraph: A coastal town experienced a shortage of drinking water. This scarcity prompted restrictions on household use. The limits were reviewed after rainfall increased. They were lifted once reservoirs recovered.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The defect caused some transactions to fail.\nB. A team identified a fault in the payment software.\nC. Those unsuccessful payments were automatically retried.\nD. The repeated attempts were logged for investigation.\n\nA) ABCD  B) BCAD  C) BADC  D) DCAB  E) BACD",
+          "answer": "BACD",
+          "solution": "Correct order: BACD. Fault → defect → unsuccessful payments → repeated attempts forms a reference chain. Paragraph: A team identified a fault in the payment software. The defect caused some transactions to fail. Those unsuccessful payments were automatically retried. The repeated attempts were logged for investigation."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. That extra capacity was used to answer complex patient questions.\nB. The decline in telephone enquiries freed staff time.\nC. The digital scheduling service reduced calls to reception.\nD. A hospital created a system for booking appointments online.\n\nA) CDBA  B) DBCA  C) DCBA  D) DCAB  E) ABCD",
+          "answer": "DCBA",
+          "solution": "Correct order: DCBA. Scheduling service paraphrases the booking system; calls correspond to telephone enquiries; freed time becomes extra capacity. Paragraph: A hospital created a system for booking appointments online. The digital scheduling service reduced calls to reception. The decline in telephone enquiries freed staff time. That extra capacity was used to answer complex patient questions."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. These exposed roots were more vulnerable to drying.\nB. The increased risk led the farmer to plant ground cover.\nC. The loss of topsoil exposed plant roots.\nD. A farmer noticed erosion on a steep field.",
+          "answer": "DCAB",
+          "feedback": "Correct order: DCAB. Loss of topsoil restates erosion; roots precede vulnerability and risk precedes response. Paragraph: A farmer noticed erosion on a steep field. The loss of topsoil exposed plant roots. These exposed roots were more vulnerable to drying. The increased risk led the farmer to plant ground cover.",
+          "options": [
+            "DCAB",
+            "CDAB",
+            "DACB",
+            "DCBA",
+            "BACD"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A coastal town experienced a shortage of drinking water.",
+              "This scarcity prompted restrictions on household use.",
+              "The limits were reviewed after rainfall increased.",
+              "They were lifted once reservoirs recovered."
+            ],
+            "display": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "why": "Scarcity paraphrases shortage; limits refers to restrictions, and they to those limits.",
+            "options": [
+              "CBAD",
+              "BCAD",
+              "BACD",
+              "BCDA",
+              "DACB"
+            ],
+            "answer": "BCAD"
+          },
+          {
+            "ordered": [
+              "A team identified a fault in the payment software.",
+              "The defect caused some transactions to fail.",
+              "Those unsuccessful payments were automatically retried.",
+              "The repeated attempts were logged for investigation."
+            ],
+            "display": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "why": "Fault → defect → unsuccessful payments → repeated attempts forms a reference chain.",
+            "options": [
+              "ABCD",
+              "BCAD",
+              "BADC",
+              "DCAB",
+              "BACD"
+            ],
+            "answer": "BACD"
+          },
+          {
+            "ordered": [
+              "A hospital created a system for booking appointments online.",
+              "The digital scheduling service reduced calls to reception.",
+              "The decline in telephone enquiries freed staff time.",
+              "That extra capacity was used to answer complex patient questions."
+            ],
+            "display": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "why": "Scheduling service paraphrases the booking system; calls correspond to telephone enquiries; freed time becomes extra capacity.",
+            "options": [
+              "CDBA",
+              "DBCA",
+              "DCBA",
+              "DCAB",
+              "ABCD"
+            ],
+            "answer": "DCBA"
+          },
+          {
+            "ordered": [
+              "A farmer noticed erosion on a steep field.",
+              "The loss of topsoil exposed plant roots.",
+              "These exposed roots were more vulnerable to drying.",
+              "The increased risk led the farmer to plant ground cover."
+            ],
+            "display": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "why": "Loss of topsoil restates erosion; roots precede vulnerability and risk precedes response.",
+            "options": [
+              "DCAB",
+              "CDAB",
+              "DACB",
+              "DCBA",
+              "BACD"
+            ],
+            "answer": "DCAB"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VARC-PJ-3",
+    "title": "Logical relationships and ordering",
+    "concepts": [
+      {
+        "id": "VARC-PJ-3-1",
+        "title": "Chronology and process order",
+        "clue": "Order explicit time markers and prerequisite actions.",
+        "explanation": "Chronological paragraphs arrange events by their temporal relation; process paragraphs arrange stages by prerequisites. Before, after, subsequently, initially and finally are strong clues, but past perfect can refer back to earlier events. Do not simply sort verb tenses: determine the actual timeline. Some narratives intentionally use flashbacks, so check the discourse cues.",
+        "method": "List stages or events in a timeline. Identify actions that must be completed before another can occur. Confirm references between adjacent stages.",
+        "shortcut": "For instructions, ask what must already exist before the next operation can happen.",
+        "trap": "Assuming every past-perfect sentence must be first, or ignoring a later retrospective explanation.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. Finally, she refitted the panel and restored power.\nB. Once the panel was removed, she replaced the damaged cable.\nC. The technician switched off the power supply.\nD. She then removed the outer panel.\n\nA) DCBA  B) CBDA  C) CDAB  D) ABDC  E) CDBA",
+        "answer": "CDBA",
+        "solution": "Correct order: CDBA. Switching off precedes opening, cable replacement requires access, and finally closes the process. Paragraph: The technician switched off the power supply. She then removed the outer panel. Once the panel was removed, she replaced the damaged cable. Finally, she refitted the panel and restored power.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. After reviewing their feedback, the team revised the questions.\nB. The revised questionnaire was distributed to the full sample.\nC. The survey team first prepared a questionnaire.\nD. It then tested the questionnaire with ten volunteers.\n\nA) DCAB  B) CADB  C) CDAB  D) CDBA  E) BADC",
+          "answer": "CDAB",
+          "solution": "Correct order: CDAB. First and then establish order; feedback follows the test and the revised questionnaire follows revision. Paragraph: The survey team first prepared a questionnaire. It then tested the questionnaire with ten volunteers. After reviewing their feedback, the team revised the questions. The revised questionnaire was distributed to the full sample."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. After verifying the account, she completed the application form.\nB. The portal issued a receipt after she submitted the completed application.\nC. The applicant created an account on the portal.\nD. She then uploaded the required documents.\n\nA) CADB  B) ACDB  C) CDAB  D) CABD  E) BDAC",
+          "answer": "CADB",
+          "solution": "Correct order: CADB. Account precedes verification and form; documents precede submission; receipt follows submission. Paragraph: The applicant created an account on the portal. After verifying the account, she completed the application form. She then uploaded the required documents. The portal issued a receipt after she submitted the completed application."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. Seeds were placed in trays filled with soil.\nB. The young plants were later transferred to the garden.\nC. The trays were watered and kept warm.\nD. Once seedlings emerged, they were moved to larger pots.",
+          "answer": "ACDB",
+          "feedback": "Correct order: ACDB. Planting and watering precede emergence; larger pots precede later transfer. Paragraph: Seeds were placed in trays filled with soil. The trays were watered and kept warm. Once seedlings emerged, they were moved to larger pots. The young plants were later transferred to the garden.",
+          "options": [
+            "CADB",
+            "ADCB",
+            "ACBD",
+            "ACDB",
+            "BDCA"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "The technician switched off the power supply.",
+              "She then removed the outer panel.",
+              "Once the panel was removed, she replaced the damaged cable.",
+              "Finally, she refitted the panel and restored power."
+            ],
+            "display": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "why": "Switching off precedes opening, cable replacement requires access, and finally closes the process.",
+            "options": [
+              "DCBA",
+              "CBDA",
+              "CDAB",
+              "ABDC",
+              "CDBA"
+            ],
+            "answer": "CDBA"
+          },
+          {
+            "ordered": [
+              "The survey team first prepared a questionnaire.",
+              "It then tested the questionnaire with ten volunteers.",
+              "After reviewing their feedback, the team revised the questions.",
+              "The revised questionnaire was distributed to the full sample."
+            ],
+            "display": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "why": "First and then establish order; feedback follows the test and the revised questionnaire follows revision.",
+            "options": [
+              "DCAB",
+              "CADB",
+              "CDAB",
+              "CDBA",
+              "BADC"
+            ],
+            "answer": "CDAB"
+          },
+          {
+            "ordered": [
+              "The applicant created an account on the portal.",
+              "After verifying the account, she completed the application form.",
+              "She then uploaded the required documents.",
+              "The portal issued a receipt after she submitted the completed application."
+            ],
+            "display": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "why": "Account precedes verification and form; documents precede submission; receipt follows submission.",
+            "options": [
+              "CADB",
+              "ACDB",
+              "CDAB",
+              "CABD",
+              "BDAC"
+            ],
+            "answer": "CADB"
+          },
+          {
+            "ordered": [
+              "Seeds were placed in trays filled with soil.",
+              "The trays were watered and kept warm.",
+              "Once seedlings emerged, they were moved to larger pots.",
+              "The young plants were later transferred to the garden."
+            ],
+            "display": [
+              0,
+              3,
+              1,
+              2
+            ],
+            "why": "Planting and watering precede emergence; larger pots precede later transfer.",
+            "options": [
+              "CADB",
+              "ADCB",
+              "ACBD",
+              "ACDB",
+              "BDCA"
+            ],
+            "answer": "ACDB"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-3-2",
+        "title": "Cause, consequence and response",
+        "clue": "Distinguish reason, effect and corrective action.",
+        "explanation": "Causal paragraphs may present a problem, its cause, its consequences and a response. Cause-effect order is not mandatory: authors may state an outcome first and explain it later. Connectors such as because, therefore, as a result and consequently establish direction. A response requires the problem or consequence to which it responds.",
+        "method": "Identify the causal chain, mark explicit direction and locate the action that responds to the problem. Check whether each result has its stated basis.",
+        "shortcut": "Convert links into because or therefore and check which direction preserves meaning.",
+        "trap": "Confusing chronological succession with causation or assuming every causal claim is proven.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. As a result, delivery trucks could not reach the warehouse.\nB. The missed deliveries reduced the stock available to shops.\nC. To address this shortage, the distributor arranged an alternative route.\nD. Heavy rain blocked the main access road.\n\nA) ADBC  B) DBAC  C) DABC  D) DACB  E) CBAD",
+        "answer": "DABC",
+        "solution": "Correct order: DABC. Rain causes blocked access, deliveries fail, stock falls, and the alternative route addresses shortage. Paragraph: Heavy rain blocked the main access road. As a result, delivery trucks could not reach the warehouse. The missed deliveries reduced the stock available to shops. To address this shortage, the distributor arranged an alternative route.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. A software update introduced an unexpected error.\nB. Consequently, the support team received more requests.\nC. In response, engineers rolled back the update.\nD. The error prevented users from signing in.\n\nA) ADBC  B) DABC  C) ABDC  D) ADCB  E) CBDA",
+          "answer": "ADBC",
+          "solution": "Correct order: ADBC. The update causes the error, login failures cause requests, and rollback responds to them. Paragraph: A software update introduced an unexpected error. The error prevented users from signing in. Consequently, the support team received more requests. In response, engineers rolled back the update."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The owner therefore arranged both pipe repairs and panel replacement.\nB. The leak caused a rise in moisture levels.\nC. A damaged pipe leaked water into a building.\nD. The excess moisture damaged several wooden panels.\n\nA) BCDA  B) CDBA  C) CBAD  D) CBDA  E) ADBC",
+          "answer": "CBDA",
+          "solution": "Correct order: CBDA. Leak → moisture → damage → response; therefore depends on the preceding problems. Paragraph: A damaged pipe leaked water into a building. The leak caused a rise in moisture levels. The excess moisture damaged several wooden panels. The owner therefore arranged both pipe repairs and panel replacement."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. These additional costs reduced the firm's profit per unit.\nB. The higher prices increased production costs.\nC. A supplier unexpectedly raised its prices.\nD. To restore its margin, the firm redesigned its packaging.",
+          "answer": "CBAD",
+          "feedback": "Correct order: CBAD. Prices cause costs, costs reduce margin, and redesign responds to that reduction. Paragraph: A supplier unexpectedly raised its prices. The higher prices increased production costs. These additional costs reduced the firm's profit per unit. To restore its margin, the firm redesigned its packaging.",
+          "options": [
+            "BCAD",
+            "CBAD",
+            "CABD",
+            "CBDA",
+            "DABC"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "Heavy rain blocked the main access road.",
+              "As a result, delivery trucks could not reach the warehouse.",
+              "The missed deliveries reduced the stock available to shops.",
+              "To address this shortage, the distributor arranged an alternative route."
+            ],
+            "display": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "why": "Rain causes blocked access, deliveries fail, stock falls, and the alternative route addresses shortage.",
+            "options": [
+              "ADBC",
+              "DBAC",
+              "DABC",
+              "DACB",
+              "CBAD"
+            ],
+            "answer": "DABC"
+          },
+          {
+            "ordered": [
+              "A software update introduced an unexpected error.",
+              "The error prevented users from signing in.",
+              "Consequently, the support team received more requests.",
+              "In response, engineers rolled back the update."
+            ],
+            "display": [
+              0,
+              2,
+              3,
+              1
+            ],
+            "why": "The update causes the error, login failures cause requests, and rollback responds to them.",
+            "options": [
+              "ADBC",
+              "DABC",
+              "ABDC",
+              "ADCB",
+              "CBDA"
+            ],
+            "answer": "ADBC"
+          },
+          {
+            "ordered": [
+              "A damaged pipe leaked water into a building.",
+              "The leak caused a rise in moisture levels.",
+              "The excess moisture damaged several wooden panels.",
+              "The owner therefore arranged both pipe repairs and panel replacement."
+            ],
+            "display": [
+              3,
+              1,
+              0,
+              2
+            ],
+            "why": "Leak → moisture → damage → response; therefore depends on the preceding problems.",
+            "options": [
+              "BCDA",
+              "CDBA",
+              "CBAD",
+              "CBDA",
+              "ADBC"
+            ],
+            "answer": "CBDA"
+          },
+          {
+            "ordered": [
+              "A supplier unexpectedly raised its prices.",
+              "The higher prices increased production costs.",
+              "These additional costs reduced the firm's profit per unit.",
+              "To restore its margin, the firm redesigned its packaging."
+            ],
+            "display": [
+              2,
+              1,
+              0,
+              3
+            ],
+            "why": "Prices cause costs, costs reduce margin, and redesign responds to that reduction.",
+            "options": [
+              "BCAD",
+              "CBAD",
+              "CABD",
+              "CBDA",
+              "DABC"
+            ],
+            "answer": "CBAD"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-3-3",
+        "title": "Contrast, concession and argument direction",
+        "clue": "Find the claim that however, although, yet or nevertheless qualifies.",
+        "explanation": "Contrast requires two propositions in tension. Concession acknowledges a limitation without necessarily rejecting the main claim. A sentence beginning however typically needs an established comparison or expectation, while although can introduce both sides within one sentence. Map the author's stance before deciding the order of counterclaim and reply.",
+        "method": "Identify the initial claim and its counterpoint. Locate the qualification, rebuttal or synthesis and check that it answers the correct claim.",
+        "shortcut": "Read however as a request for the preceding expectation; read nevertheless as retaining a conclusion despite a stated limitation.",
+        "trap": "Treating contrast as total contradiction or putting the author's final stance before the counterargument that motivates it.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. The revised system retained its speed while becoming easier to use.\nB. A new booking system reduced the time needed to reserve a room.\nC. To address that drawback, the team added a guided tutorial.\nD. However, it was difficult for first-time users to navigate.\n\nA) BDCA  B) DBCA  C) BCDA  D) BDAC  E) ACDB",
+        "answer": "BDCA",
+        "solution": "Correct order: BDCA. However qualifies the benefit; that drawback triggers tutorial, and revised system follows the change. Paragraph: A new booking system reduced the time needed to reserve a room. However, it was difficult for first-time users to navigate. To address that drawback, the team added a guided tutorial. The revised system retained its speed while becoming easier to use.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. To address the latter concern, the council proposed timed access for delivery vehicles.\nB. Some residents favoured closing the road to private cars.\nC. The compromise retained the main restriction while allowing deliveries.\nD. Others argued that deliveries would become difficult.\n\nA) DBAC  B) BADC  C) BDCA  D) BDAC  E) CADB",
+          "answer": "BDAC",
+          "solution": "Correct order: BDAC. Some introduces one position, others contrasts, latter refers to deliveries, compromise synthesizes. Paragraph: Some residents favoured closing the road to private cars. Others argued that deliveries would become difficult. To address the latter concern, the council proposed timed access for delivery vehicles. The compromise retained the main restriction while allowing deliveries."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. However, the samples had been tested at different temperatures.\nB. The trial initially suggested that the new material was stronger.\nC. Under those conditions, the difference in strength disappeared.\nD. A repeat trial therefore used identical temperature conditions.\n\nA) ABDC  B) BADC  C) BDAC  D) BACD  E) CDAB",
+          "answer": "BADC",
+          "solution": "Correct order: BADC. The contrast identifies a confounder, repeat controls it, and those conditions precede the result. Paragraph: The trial initially suggested that the new material was stronger. However, the samples had been tested at different temperatures. A repeat trial therefore used identical temperature conditions. Under those conditions, the difference in strength disappeared."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The proposal would reduce operating costs.\nB. Its initial investment, however, was substantial.\nC. The board therefore approved the investment.\nD. Despite that expense, the projected long-term savings were larger.",
+          "answer": "ABDC",
+          "feedback": "Correct order: ABDC. Benefit precedes drawback, despite acknowledges that expense, and decision follows the net assessment. Paragraph: The proposal would reduce operating costs. Its initial investment, however, was substantial. Despite that expense, the projected long-term savings were larger. The board therefore approved the investment.",
+          "options": [
+            "BADC",
+            "ADBC",
+            "ABCD",
+            "CDBA",
+            "ABDC"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A new booking system reduced the time needed to reserve a room.",
+              "However, it was difficult for first-time users to navigate.",
+              "To address that drawback, the team added a guided tutorial.",
+              "The revised system retained its speed while becoming easier to use."
+            ],
+            "display": [
+              3,
+              0,
+              2,
+              1
+            ],
+            "why": "However qualifies the benefit; that drawback triggers tutorial, and revised system follows the change.",
+            "options": [
+              "BDCA",
+              "DBCA",
+              "BCDA",
+              "BDAC",
+              "ACDB"
+            ],
+            "answer": "BDCA"
+          },
+          {
+            "ordered": [
+              "Some residents favoured closing the road to private cars.",
+              "Others argued that deliveries would become difficult.",
+              "To address the latter concern, the council proposed timed access for delivery vehicles.",
+              "The compromise retained the main restriction while allowing deliveries."
+            ],
+            "display": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "why": "Some introduces one position, others contrasts, latter refers to deliveries, compromise synthesizes.",
+            "options": [
+              "DBAC",
+              "BADC",
+              "BDCA",
+              "BDAC",
+              "CADB"
+            ],
+            "answer": "BDAC"
+          },
+          {
+            "ordered": [
+              "The trial initially suggested that the new material was stronger.",
+              "However, the samples had been tested at different temperatures.",
+              "A repeat trial therefore used identical temperature conditions.",
+              "Under those conditions, the difference in strength disappeared."
+            ],
+            "display": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "why": "The contrast identifies a confounder, repeat controls it, and those conditions precede the result.",
+            "options": [
+              "ABDC",
+              "BADC",
+              "BDAC",
+              "BACD",
+              "CDAB"
+            ],
+            "answer": "BADC"
+          },
+          {
+            "ordered": [
+              "The proposal would reduce operating costs.",
+              "Its initial investment, however, was substantial.",
+              "Despite that expense, the projected long-term savings were larger.",
+              "The board therefore approved the investment."
+            ],
+            "display": [
+              0,
+              1,
+              3,
+              2
+            ],
+            "why": "Benefit precedes drawback, despite acknowledges that expense, and decision follows the net assessment.",
+            "options": [
+              "BADC",
+              "ADBC",
+              "ABCD",
+              "CDBA",
+              "ABDC"
+            ],
+            "answer": "ABDC"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VARC-PJ-4",
+    "title": "Advanced arrangement formats",
+    "concepts": [
+      {
+        "id": "VARC-PJ-4-1",
+        "title": "General-to-specific and example development",
+        "clue": "A general claim often precedes an illustration and its interpretation.",
+        "explanation": "Expository paragraphs often introduce a concept, narrow it to a specific example, explain the example and relate it back to the general claim. The reverse structure is also possible when an example is used inductively to introduce a conclusion. Explicit example markers and reference chains determine direction.",
+        "method": "Identify the broad concept and the specific case. Check for for example or for instance, then locate interpretation of the case and any return to the general claim.",
+        "shortcut": "An example introduced with for instance usually needs a preceding proposition to illustrate.",
+        "trap": "Assuming the most general sentence always opens even when an author intentionally begins with an anecdote.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. For example, a library widened its entrance.\nB. Small design changes can improve accessibility.\nC. The wider entrance allowed wheelchair users to enter more easily.\nD. This improvement illustrates how physical design affects access.\n\nA) ABCD  B) BCAD  C) BADC  D) BACD  E) DCAB",
+        "answer": "BACD",
+        "solution": "Correct order: BACD. General principle precedes explicit example, effect follows change, and illustration links back. Paragraph: Small design changes can improve accessibility. For example, a library widened its entrance. The wider entrance allowed wheelchair users to enter more easily. This improvement illustrates how physical design affects access.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. Workers used that sequence to avoid selecting the wrong setting.\nB. The diagrams showed the correct sequence of controls.\nC. For instance, a factory introduced labelled diagrams beside machines.\nD. Clear instructions can reduce avoidable errors.\n\nA) CDBA  B) DCBA  C) DBCA  D) DCAB  E) ABCD",
+          "answer": "DCBA",
+          "solution": "Correct order: DCBA. Claim → example → diagram content → use of that content. Paragraph: Clear instructions can reduce avoidable errors. For instance, a factory introduced labelled diagrams beside machines. The diagrams showed the correct sequence of controls. Workers used that sequence to avoid selecting the wrong setting."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The index links keywords to relevant pages.\nB. These links allow users to locate passages without reading every page.\nC. One such tool is a searchable document index.\nD. Some digital tools make information easier to retrieve.\n\nA) CDAB  B) DACB  C) DCBA  D) BACD  E) DCAB",
+          "answer": "DCAB",
+          "solution": "Correct order: DCAB. General class introduces a specific tool; index defines links; links explain benefit. Paragraph: Some digital tools make information easier to retrieve. One such tool is a searchable document index. The index links keywords to relevant pages. These links allow users to locate passages without reading every page."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. Consider a clinic that reduces waiting time by shortening consultations.\nB. This example shows why speed alone is an incomplete measure.\nC. The shorter consultations may leave patients feeling rushed.\nD. A single indicator may not capture service quality.",
+          "answer": "DACB",
+          "feedback": "Correct order: DACB. Claim leads to example, consequences of shorter consultations follow, and last interprets the example. Paragraph: A single indicator may not capture service quality. Consider a clinic that reduces waiting time by shortening consultations. The shorter consultations may leave patients feeling rushed. This example shows why speed alone is an incomplete measure.",
+          "options": [
+            "ADCB",
+            "DCAB",
+            "DACB",
+            "DABC",
+            "BCAD"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "Small design changes can improve accessibility.",
+              "For example, a library widened its entrance.",
+              "The wider entrance allowed wheelchair users to enter more easily.",
+              "This improvement illustrates how physical design affects access."
+            ],
+            "display": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "why": "General principle precedes explicit example, effect follows change, and illustration links back.",
+            "options": [
+              "ABCD",
+              "BCAD",
+              "BADC",
+              "BACD",
+              "DCAB"
+            ],
+            "answer": "BACD"
+          },
+          {
+            "ordered": [
+              "Clear instructions can reduce avoidable errors.",
+              "For instance, a factory introduced labelled diagrams beside machines.",
+              "The diagrams showed the correct sequence of controls.",
+              "Workers used that sequence to avoid selecting the wrong setting."
+            ],
+            "display": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "why": "Claim → example → diagram content → use of that content.",
+            "options": [
+              "CDBA",
+              "DCBA",
+              "DBCA",
+              "DCAB",
+              "ABCD"
+            ],
+            "answer": "DCBA"
+          },
+          {
+            "ordered": [
+              "Some digital tools make information easier to retrieve.",
+              "One such tool is a searchable document index.",
+              "The index links keywords to relevant pages.",
+              "These links allow users to locate passages without reading every page."
+            ],
+            "display": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "why": "General class introduces a specific tool; index defines links; links explain benefit.",
+            "options": [
+              "CDAB",
+              "DACB",
+              "DCBA",
+              "BACD",
+              "DCAB"
+            ],
+            "answer": "DCAB"
+          },
+          {
+            "ordered": [
+              "A single indicator may not capture service quality.",
+              "Consider a clinic that reduces waiting time by shortening consultations.",
+              "The shorter consultations may leave patients feeling rushed.",
+              "This example shows why speed alone is an incomplete measure."
+            ],
+            "display": [
+              1,
+              3,
+              2,
+              0
+            ],
+            "why": "Claim leads to example, consequences of shorter consultations follow, and last interprets the example.",
+            "options": [
+              "ADCB",
+              "DCAB",
+              "DACB",
+              "DABC",
+              "BCAD"
+            ],
+            "answer": "DACB"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-4-2",
+        "title": "Four-sentence arrangements",
+        "clue": "Combine an opener, two development steps and a closing move.",
+        "explanation": "Four-sentence jumbles reward efficient construction of a complete paragraph. Find the strongest dependency, such as a pronoun reference or explicit result, and use it to reduce the plausible sequences. A pair can fix relative order without guaranteeing adjacency. Test the remaining sentences for introduction, continuity and closure.",
+        "method": "Identify likely opening and closing sentences. Build strong links, insert remaining sentences, then read the whole paragraph for coherence.",
+        "shortcut": "With options, eliminate orders that violate a strong precedence link before evaluating subtle flow.",
+        "trap": "Assuming there must be exactly one introductory, two development and one concluding role in every paragraph.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. The reminders encouraged some students to contact the school.\nB. Those contacts helped staff identify reasons for absence.\nC. A school tested a new attendance system.\nD. The system sent reminders to absent students.\n\nA) DCAB  B) CDAB  C) CADB  D) CDBA  E) BADC",
+        "answer": "CDAB",
+        "solution": "Correct order: CDAB. System → reminders → contacts → reasons gives a four-step chain. Paragraph: A school tested a new attendance system. The system sent reminders to absent students. The reminders encouraged some students to contact the school. Those contacts helped staff identify reasons for absence.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. Its analysis identified a peak just after office hours.\nB. The added service reduced the reported overcrowding.\nC. A transport agency examined overcrowding on one route.\nD. An additional bus was scheduled for that peak period.\n\nA) ACDB  B) CDAB  C) CABD  D) BDAC  E) CADB",
+          "answer": "CADB",
+          "solution": "Correct order: CADB. Agency introduces analysis; peak precedes scheduled response; service precedes result. Paragraph: A transport agency examined overcrowding on one route. Its analysis identified a peak just after office hours. An additional bus was scheduled for that peak period. The added service reduced the reported overcrowding."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. A developer noticed that an app loaded slowly.\nB. After compression, the app loaded more quickly.\nC. She traced the delay to a large image file.\nD. The file was compressed without significant loss of quality.\n\nA) CADB  B) ADCB  C) ACDB  D) ACBD  E) BDCA",
+          "answer": "ACDB",
+          "solution": "Correct order: ACDB. Problem → diagnosis → repair → result. Paragraph: A developer noticed that an app loaded slowly. She traced the delay to a large image file. The file was compressed without significant loss of quality. After compression, the app loaded more quickly."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The revised mechanism was tested with a second group of customers.\nB. The survey revealed complaints about difficult opening.\nC. The packaging team redesigned the opening mechanism.\nD. A company surveyed customers about its packaging.",
+          "answer": "DBCA",
+          "feedback": "Correct order: DBCA. Survey yields complaints, complaints drive redesign, revised mechanism precedes testing. Paragraph: A company surveyed customers about its packaging. The survey revealed complaints about difficult opening. The packaging team redesigned the opening mechanism. The revised mechanism was tested with a second group of customers.",
+          "options": [
+            "DBCA",
+            "BDCA",
+            "DCBA",
+            "DBAC",
+            "ACBD"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A school tested a new attendance system.",
+              "The system sent reminders to absent students.",
+              "The reminders encouraged some students to contact the school.",
+              "Those contacts helped staff identify reasons for absence."
+            ],
+            "display": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "why": "System → reminders → contacts → reasons gives a four-step chain.",
+            "options": [
+              "DCAB",
+              "CDAB",
+              "CADB",
+              "CDBA",
+              "BADC"
+            ],
+            "answer": "CDAB"
+          },
+          {
+            "ordered": [
+              "A transport agency examined overcrowding on one route.",
+              "Its analysis identified a peak just after office hours.",
+              "An additional bus was scheduled for that peak period.",
+              "The added service reduced the reported overcrowding."
+            ],
+            "display": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "why": "Agency introduces analysis; peak precedes scheduled response; service precedes result.",
+            "options": [
+              "ACDB",
+              "CDAB",
+              "CABD",
+              "BDAC",
+              "CADB"
+            ],
+            "answer": "CADB"
+          },
+          {
+            "ordered": [
+              "A developer noticed that an app loaded slowly.",
+              "She traced the delay to a large image file.",
+              "The file was compressed without significant loss of quality.",
+              "After compression, the app loaded more quickly."
+            ],
+            "display": [
+              0,
+              3,
+              1,
+              2
+            ],
+            "why": "Problem → diagnosis → repair → result.",
+            "options": [
+              "CADB",
+              "ADCB",
+              "ACDB",
+              "ACBD",
+              "BDCA"
+            ],
+            "answer": "ACDB"
+          },
+          {
+            "ordered": [
+              "A company surveyed customers about its packaging.",
+              "The survey revealed complaints about difficult opening.",
+              "The packaging team redesigned the opening mechanism.",
+              "The revised mechanism was tested with a second group of customers."
+            ],
+            "display": [
+              3,
+              1,
+              2,
+              0
+            ],
+            "why": "Survey yields complaints, complaints drive redesign, revised mechanism precedes testing.",
+            "options": [
+              "DBCA",
+              "BDCA",
+              "DCBA",
+              "DBAC",
+              "ACBD"
+            ],
+            "answer": "DBCA"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-4-3",
+        "title": "Five-sentence arrangements and multi-link chains",
+        "clue": "Build several short chains and merge them using explicit dependencies.",
+        "explanation": "Five-sentence jumbles require tracking more than one local relationship. Construct a dependency graph: an arrow from sentence X to Y means X must appear earlier. Merge chains using references, chronology and rhetorical roles. Do not force adjacency unless a transition strongly requires it. Read the candidate order from start to finish to verify that no information arrives prematurely.",
+        "method": "Find two or three reliable links, merge overlapping chains, then position any remaining sentence using its rhetorical role.",
+        "shortcut": "Eliminate options breaking either chain; only then compare global flow.",
+        "trap": "Locking a weak pair too early or checking only the first and last sentences.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. Each deposit was weighed and recorded.\nB. Members deposited their produce at the facility.\nC. Those shares were listed on monthly statements.\nD. The records determined the members' shares of storage costs.\nE. A cooperative opened a shared storage facility.\n\nA) BEADC  B) EABDC  C) EBDAC  D) EBACD  E) EBADC",
+        "answer": "EBADC",
+        "solution": "Correct order: EBADC. Facility → deposits → records → shares → statements gives four links. Paragraph: A cooperative opened a shared storage facility. Members deposited their produce at the facility. Each deposit was weighed and recorded. The records determined the members' shares of storage costs. Those shares were listed on monthly statements.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. To reduce that heat, the engineers modified its casing.\nB. A research team developed a prototype device.\nC. A second test confirmed that the modification had worked.\nD. The device was tested in a laboratory.\nE. The test revealed excessive heat generation.\n\nA) DBEAC  B) BEDAC  C) BDEAC  D) BDAEC  E) BDECA",
+          "answer": "BDEAC",
+          "solution": "Correct order: BDEAC. Prototype → test → heat problem → modification → validation. Paragraph: A research team developed a prototype device. The device was tested in a laboratory. The test revealed excessive heat generation. To reduce that heat, the engineers modified its casing. A second test confirmed that the modification had worked."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The sequence was tested during peak hours.\nB. The trial showed that queues became shorter.\nC. The survey identified a bottleneck near a junction.\nD. Engineers proposed a new signal sequence for that junction.\nE. A council commissioned a traffic survey.\n\nA) ECDAB  B) CEDAB  C) EDCAB  D) ECADB  E) ECDBA",
+          "answer": "ECDAB",
+          "solution": "Correct order: ECDAB. Survey → bottleneck → signal proposal → trial → result. Paragraph: A council commissioned a traffic survey. The survey identified a bottleneck near a junction. Engineers proposed a new signal sequence for that junction. The sequence was tested during peak hours. The trial showed that queues became shorter."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. It encouraged participants to exchange feedback on their own work.\nB. These writers suggested adding a discussion segment.\nC. The sessions attracted several local writers.\nD. A bookshop began hosting weekly reading sessions.\nE. The suggested segment was introduced the following month.",
+          "answer": "DCBEA",
+          "feedback": "Correct order: DCBEA. Sessions → writers → suggestion → introduction → effect. Paragraph: A bookshop began hosting weekly reading sessions. The sessions attracted several local writers. These writers suggested adding a discussion segment. The suggested segment was introduced the following month. It encouraged participants to exchange feedback on their own work.",
+          "options": [
+            "CDBEA",
+            "DBCEA",
+            "DCEBA",
+            "DCBEA",
+            "DCBAE"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A cooperative opened a shared storage facility.",
+              "Members deposited their produce at the facility.",
+              "Each deposit was weighed and recorded.",
+              "The records determined the members' shares of storage costs.",
+              "Those shares were listed on monthly statements."
+            ],
+            "display": [
+              2,
+              1,
+              4,
+              3,
+              0
+            ],
+            "why": "Facility → deposits → records → shares → statements gives four links.",
+            "options": [
+              "BEADC",
+              "EABDC",
+              "EBDAC",
+              "EBACD",
+              "EBADC"
+            ],
+            "answer": "EBADC"
+          },
+          {
+            "ordered": [
+              "A research team developed a prototype device.",
+              "The device was tested in a laboratory.",
+              "The test revealed excessive heat generation.",
+              "To reduce that heat, the engineers modified its casing.",
+              "A second test confirmed that the modification had worked."
+            ],
+            "display": [
+              3,
+              0,
+              4,
+              1,
+              2
+            ],
+            "why": "Prototype → test → heat problem → modification → validation.",
+            "options": [
+              "DBEAC",
+              "BEDAC",
+              "BDEAC",
+              "BDAEC",
+              "BDECA"
+            ],
+            "answer": "BDEAC"
+          },
+          {
+            "ordered": [
+              "A council commissioned a traffic survey.",
+              "The survey identified a bottleneck near a junction.",
+              "Engineers proposed a new signal sequence for that junction.",
+              "The sequence was tested during peak hours.",
+              "The trial showed that queues became shorter."
+            ],
+            "display": [
+              3,
+              4,
+              1,
+              2,
+              0
+            ],
+            "why": "Survey → bottleneck → signal proposal → trial → result.",
+            "options": [
+              "ECDAB",
+              "CEDAB",
+              "EDCAB",
+              "ECADB",
+              "ECDBA"
+            ],
+            "answer": "ECDAB"
+          },
+          {
+            "ordered": [
+              "A bookshop began hosting weekly reading sessions.",
+              "The sessions attracted several local writers.",
+              "These writers suggested adding a discussion segment.",
+              "The suggested segment was introduced the following month.",
+              "It encouraged participants to exchange feedback on their own work."
+            ],
+            "display": [
+              4,
+              2,
+              1,
+              0,
+              3
+            ],
+            "why": "Sessions → writers → suggestion → introduction → effect.",
+            "options": [
+              "CDBEA",
+              "DBCEA",
+              "DCEBA",
+              "DCBEA",
+              "DCBAE"
+            ],
+            "answer": "DCBEA"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VARC-PJ-5",
+    "title": "Exam elimination and independent ordering",
+    "concepts": [
+      {
+        "id": "VARC-PJ-5-1",
+        "title": "Mandatory precedence and option elimination",
+        "clue": "Use a strong X-before-Y constraint to remove impossible answer choices.",
+        "explanation": "In a multiple-choice jumble, reliable precedence can remove several orders without arranging every sentence from scratch. Identify exact references, explicit time order and result dependencies. A constraint X before Y is weaker than an adjacency rule XY; choose the weaker valid constraint unless the wording requires immediate succession. Once one option remains, still read it fully.",
+        "method": "Mark the strongest reference chain. Cross out sequences violating its direction. Compare the survivors using a second independent constraint and verify the paragraph.",
+        "shortcut": "Use two independent links instead of relying on one uncertain opening sentence.",
+        "trap": "Eliminating a valid option because an intervening sentence breaks a merely assumed mandatory pair.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. This reduction lowered the city's energy bill.\nB. A city installed new street lights.\nC. The savings funded maintenance on other streets.\nD. The lights used less electricity than the old units.\n\nA) DBAC  B) BADC  C) BDAC  D) BDCA  E) CADB",
+        "answer": "BDAC",
+        "solution": "Correct order: BDAC. Lights must precede their comparison, reduction precedes savings, and savings precede their use. Paragraph: A city installed new street lights. The lights used less electricity than the old units. This reduction lowered the city's energy bill. The savings funded maintenance on other streets.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The survey was sent after their first month.\nB. A team developed a survey for new employees.\nC. Those findings led to a revision of the onboarding guide.\nD. Responses identified a need for clearer training materials.\n\nA) BADC  B) ABDC  C) BDAC  D) BACD  E) CDAB",
+          "answer": "BADC",
+          "solution": "Correct order: BADC. Survey before sending, responses before findings-based revision; each dependency rules out reversed sequences. Paragraph: A team developed a survey for new employees. The survey was sent after their first month. Responses identified a need for clearer training materials. Those findings led to a revision of the onboarding guide."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. A designer submitted two logo concepts.\nB. The first used a geometric symbol.\nC. The company compared both concepts before choosing the first.\nD. The second used a handwritten wordmark.\n\nA) BADC  B) ADBC  C) ABCD  D) ABDC  E) CDBA",
+          "answer": "ABDC",
+          "solution": "Correct order: ABDC. First and second must precede both; first-before-second is reinforced by the enumeration. Paragraph: A designer submitted two logo concepts. The first used a geometric symbol. The second used a handwritten wordmark. The company compared both concepts before choosing the first."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The farmer therefore decided not to adopt the variety yet.\nB. A farmer tested a new seed variety.\nC. The variety grew faster during the first month.\nD. However, its plants later suffered greater disease damage.",
+          "answer": "BCDA",
+          "feedback": "Correct order: BCDA. Introduction → initial benefit → later drawback → decision; however and later constrain the order. Paragraph: A farmer tested a new seed variety. The variety grew faster during the first month. However, its plants later suffered greater disease damage. The farmer therefore decided not to adopt the variety yet.",
+          "options": [
+            "CBDA",
+            "BCDA",
+            "BDCA",
+            "BCAD",
+            "ADCB"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A city installed new street lights.",
+              "The lights used less electricity than the old units.",
+              "This reduction lowered the city's energy bill.",
+              "The savings funded maintenance on other streets."
+            ],
+            "display": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "why": "Lights must precede their comparison, reduction precedes savings, and savings precede their use.",
+            "options": [
+              "DBAC",
+              "BADC",
+              "BDAC",
+              "BDCA",
+              "CADB"
+            ],
+            "answer": "BDAC"
+          },
+          {
+            "ordered": [
+              "A team developed a survey for new employees.",
+              "The survey was sent after their first month.",
+              "Responses identified a need for clearer training materials.",
+              "Those findings led to a revision of the onboarding guide."
+            ],
+            "display": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "why": "Survey before sending, responses before findings-based revision; each dependency rules out reversed sequences.",
+            "options": [
+              "BADC",
+              "ABDC",
+              "BDAC",
+              "BACD",
+              "CDAB"
+            ],
+            "answer": "BADC"
+          },
+          {
+            "ordered": [
+              "A designer submitted two logo concepts.",
+              "The first used a geometric symbol.",
+              "The second used a handwritten wordmark.",
+              "The company compared both concepts before choosing the first."
+            ],
+            "display": [
+              0,
+              1,
+              3,
+              2
+            ],
+            "why": "First and second must precede both; first-before-second is reinforced by the enumeration.",
+            "options": [
+              "BADC",
+              "ADBC",
+              "ABCD",
+              "ABDC",
+              "CDBA"
+            ],
+            "answer": "ABDC"
+          },
+          {
+            "ordered": [
+              "A farmer tested a new seed variety.",
+              "The variety grew faster during the first month.",
+              "However, its plants later suffered greater disease damage.",
+              "The farmer therefore decided not to adopt the variety yet."
+            ],
+            "display": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "why": "Introduction → initial benefit → later drawback → decision; however and later constrain the order.",
+            "options": [
+              "CBDA",
+              "BCDA",
+              "BDCA",
+              "BCAD",
+              "ADCB"
+            ],
+            "answer": "BCDA"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-5-2",
+        "title": "Independent ordering without options",
+        "clue": "Construct a sequence from evidence rather than comparing choices.",
+        "explanation": "Without options, you must produce the full order. Begin with self-contained sentences, mark all reference and logical dependencies, and form small chains. If more than one order seems possible, compare the author's purpose and transitions; some real texts permit multiple coherent orders, so a well-authored question should supply enough constraints. These exercises use strongly signalled chains.",
+        "method": "Write the letters in likely order before looking at any answer. Check every referring expression and transition. Revise only the weakest link if necessary.",
+        "shortcut": "Use a small precedence map and merge connected components instead of trying every possible permutation.",
+        "trap": "Treating a plausible local pair as certain or assuming all naturally written paragraphs have only one possible order.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. The two groups were compared at the end of the trial.\nB. One group received the fertiliser, while the other did not.\nC. She divided plants into two groups.\nD. A researcher examined the effect of a new fertiliser.",
+        "answer": "DCBA",
+        "solution": "Correct order: DCBA. Researcher precedes she, division precedes treatment, and comparison requires both groups. Paragraph: A researcher examined the effect of a new fertiliser. She divided plants into two groups. One group received the fertiliser, while the other did not. The two groups were compared at the end of the trial.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The examination identified several fragile maps.\nB. Those maps were digitised before being returned to storage.\nC. The collection was examined for physical damage.\nD. A library received a collection of old maps.",
+          "answer": "DCAB",
+          "solution": "Correct order: DCAB. Collection → examination → fragile maps → digitisation. Paragraph: A library received a collection of old maps. The collection was examined for physical damage. The examination identified several fragile maps. Those maps were digitised before being returned to storage."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The feature saved files every evening.\nB. That server was tested to ensure files could be recovered.\nC. The saved copies were stored on a separate server.\nD. A software team introduced an automatic backup feature.",
+          "answer": "DACB",
+          "solution": "Correct order: DACB. Feature → saved copies → server → recovery test. Paragraph: A software team introduced an automatic backup feature. The feature saved files every evening. The saved copies were stored on a separate server. That server was tested to ensure files could be recovered."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. During those sessions, participants repaired faulty appliances.\nB. A town opened a centre for vocational training.\nC. Their repairs were assessed by instructors.\nD. The centre offered a course in electrical repair.\nE. The course included supervised practical sessions.\n\nEnter the sequence as letters, e.g. ABCD.",
+          "answer": "BDEAC",
+          "feedback": "Correct order: BDEAC. Centre → course → sessions → repairs → assessment; produce the order before seeing options. Paragraph: A town opened a centre for vocational training. The centre offered a course in electrical repair. The course included supervised practical sessions. During those sessions, participants repaired faulty appliances. Their repairs were assessed by instructors."
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A researcher examined the effect of a new fertiliser.",
+              "She divided plants into two groups.",
+              "One group received the fertiliser, while the other did not.",
+              "The two groups were compared at the end of the trial."
+            ],
+            "display": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "why": "Researcher precedes she, division precedes treatment, and comparison requires both groups.",
+            "options": [
+              "DCBA",
+              "CDBA",
+              "DBCA",
+              "DCAB",
+              "ABCD"
+            ],
+            "answer": "DCBA"
+          },
+          {
+            "ordered": [
+              "A library received a collection of old maps.",
+              "The collection was examined for physical damage.",
+              "The examination identified several fragile maps.",
+              "Those maps were digitised before being returned to storage."
+            ],
+            "display": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "why": "Collection → examination → fragile maps → digitisation.",
+            "options": [
+              "CDAB",
+              "DACB",
+              "DCBA",
+              "DCAB",
+              "BACD"
+            ],
+            "answer": "DCAB"
+          },
+          {
+            "ordered": [
+              "A software team introduced an automatic backup feature.",
+              "The feature saved files every evening.",
+              "The saved copies were stored on a separate server.",
+              "That server was tested to ensure files could be recovered."
+            ],
+            "display": [
+              1,
+              3,
+              2,
+              0
+            ],
+            "why": "Feature → saved copies → server → recovery test.",
+            "options": [
+              "ADCB",
+              "DACB",
+              "DCAB",
+              "DABC",
+              "BCAD"
+            ],
+            "answer": "DACB"
+          },
+          {
+            "ordered": [
+              "A town opened a centre for vocational training.",
+              "The centre offered a course in electrical repair.",
+              "The course included supervised practical sessions.",
+              "During those sessions, participants repaired faulty appliances.",
+              "Their repairs were assessed by instructors."
+            ],
+            "display": [
+              3,
+              0,
+              4,
+              1,
+              2
+            ],
+            "why": "Centre → course → sessions → repairs → assessment; produce the order before seeing options.",
+            "options": [
+              "DBEAC",
+              "BEDAC",
+              "BDAEC",
+              "BDECA",
+              "BDEAC"
+            ],
+            "answer": "BDEAC"
+          }
+        ]
+      },
+      {
+        "id": "VARC-PJ-5-3",
+        "title": "Speed, verification and error diagnosis",
+        "clue": "Balance speed with a final coherence check and review the failed link.",
+        "explanation": "Timed arrangement solving is a two-stage process: identify high-confidence links quickly, then test the remaining uncertain relationships in the complete paragraph. In review, record whether the error came from a mistaken antecedent, reversed chronology, misread contrast, premature closure or an unsupported adjacency assumption. Speed targets are internal training guides, not official exam limits.",
+        "method": "Spend the initial pass on references, time markers and connectors. Eliminate incompatible options; read the surviving order once. If uncertain, flag and return. During review name the failed dependency.",
+        "shortcut": "A final read should answer: does every this have an antecedent, every contrast have a target and every result have a cause or prior finding?",
+        "trap": "Rereading all permutations repeatedly, skipping the final coherence check, or memorising answer letters.",
+        "seconds": 60,
+        "example": "Arrange the sentences into the most coherent paragraph.\nA. A company announced a trial of shorter meetings.\nB. The records showed that meetings became shorter.\nC. However, the records did not measure decision quality.\nD. During the trial, participants recorded meeting duration.\nE. The company therefore planned a further study before changing policy permanently.\n\nA) DABCE  B) ABDCE  C) ADCBE  D) ADBCE  E) ADBEC",
+        "answer": "ADBCE",
+        "solution": "Correct order: ADBCE. Trial before records, result before limitation, limitation before follow-up; verify contrast as well as references. Paragraph: A company announced a trial of shorter meetings. During the trial, participants recorded meeting duration. The records showed that meetings became shorter. However, the records did not measure decision quality. The company therefore planned a further study before changing policy permanently.",
+        "variant": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. It traced the increase to a leak in one district.\nB. A water authority noticed unusually high consumption.\nC. The leaking pipe was repaired.\nD. This result confirmed the suspected source of the increase.\nE. After the repair, consumption returned to its usual level.\n\nA) ABCED  B) BACED  C) BCAED  D) BAECD  E) BACDE",
+          "answer": "BACED",
+          "solution": "Correct order: BACED. Authority → diagnosis → repair → after-repair result → confirmation; check every time marker. Paragraph: A water authority noticed unusually high consumption. It traced the increase to a leak in one district. The leaking pipe was repaired. After the repair, consumption returned to its usual level. This result confirmed the suspected source of the increase."
+        },
+        "advanced": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. The quizzes revealed recurring mistakes in one topic.\nB. The second quiz showed fewer mistakes.\nC. A course introduced short quizzes after lessons.\nD. The instructor prepared an additional explanation of that topic.\nE. Students then attempted a new quiz on the same material.\n\nA) ACDEB  B) CDAEB  C) CAEDB  D) CADBE  E) CADEB",
+          "answer": "CADEB",
+          "solution": "Correct order: CADEB. Initial quizzes → problem → targeted explanation → new quiz → result; second quiz requires first. Paragraph: A course introduced short quizzes after lessons. The quizzes revealed recurring mistakes in one topic. The instructor prepared an additional explanation of that topic. Students then attempted a new quiz on the same material. The second quiz showed fewer mistakes."
+        },
+        "check": {
+          "question": "Arrange the sentences into the most coherent paragraph.\nA. In response, the group collected more observations.\nB. The estimate was criticised for relying on a small sample.\nC. The revised figure was reported alongside the original for comparison.\nD. The expanded sample produced a revised estimate.\nE. A research group published an initial estimate.",
+          "answer": "EBADC",
+          "feedback": "Correct order: EBADC. Estimate → criticism → response → revision → comparison; response requires prior criticism. Paragraph: A research group published an initial estimate. The estimate was criticised for relying on a small sample. In response, the group collected more observations. The expanded sample produced a revised estimate. The revised figure was reported alongside the original for comparison.",
+          "options": [
+            "BEADC",
+            "EABDC",
+            "EBADC",
+            "EBDAC",
+            "EBACD"
+          ]
+        },
+        "verification": [
+          {
+            "ordered": [
+              "A company announced a trial of shorter meetings.",
+              "During the trial, participants recorded meeting duration.",
+              "The records showed that meetings became shorter.",
+              "However, the records did not measure decision quality.",
+              "The company therefore planned a further study before changing policy permanently."
+            ],
+            "display": [
+              0,
+              2,
+              3,
+              1,
+              4
+            ],
+            "why": "Trial before records, result before limitation, limitation before follow-up; verify contrast as well as references.",
+            "options": [
+              "DABCE",
+              "ABDCE",
+              "ADCBE",
+              "ADBCE",
+              "ADBEC"
+            ],
+            "answer": "ADBCE"
+          },
+          {
+            "ordered": [
+              "A water authority noticed unusually high consumption.",
+              "It traced the increase to a leak in one district.",
+              "The leaking pipe was repaired.",
+              "After the repair, consumption returned to its usual level.",
+              "This result confirmed the suspected source of the increase."
+            ],
+            "display": [
+              1,
+              0,
+              2,
+              4,
+              3
+            ],
+            "why": "Authority → diagnosis → repair → after-repair result → confirmation; check every time marker.",
+            "options": [
+              "ABCED",
+              "BACED",
+              "BCAED",
+              "BAECD",
+              "BACDE"
+            ],
+            "answer": "BACED"
+          },
+          {
+            "ordered": [
+              "A course introduced short quizzes after lessons.",
+              "The quizzes revealed recurring mistakes in one topic.",
+              "The instructor prepared an additional explanation of that topic.",
+              "Students then attempted a new quiz on the same material.",
+              "The second quiz showed fewer mistakes."
+            ],
+            "display": [
+              1,
+              4,
+              0,
+              2,
+              3
+            ],
+            "why": "Initial quizzes → problem → targeted explanation → new quiz → result; second quiz requires first.",
+            "options": [
+              "ACDEB",
+              "CDAEB",
+              "CAEDB",
+              "CADBE",
+              "CADEB"
+            ],
+            "answer": "CADEB"
+          },
+          {
+            "ordered": [
+              "A research group published an initial estimate.",
+              "The estimate was criticised for relying on a small sample.",
+              "In response, the group collected more observations.",
+              "The expanded sample produced a revised estimate.",
+              "The revised figure was reported alongside the original for comparison."
+            ],
+            "display": [
+              2,
+              1,
+              4,
+              3,
+              0
+            ],
+            "why": "Estimate → criticism → response → revision → comparison; response requires prior criticism.",
+            "options": [
+              "BEADC",
+              "EABDC",
+              "EBADC",
+              "EBDAC",
+              "EBACD"
+            ],
+            "answer": "EBADC"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "id": "sc-1-1-1",
+    "type": "Segmented error spotting",
+    "concept": "VARC-SC-1-1",
+    "difficulty": "Medium",
+    "prompt": "Identify the erroneous segment: [A] Despite of the delay, [B] the passengers [C] remained calm [D] throughout the journey.",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A",
+      "No error"
+    ],
+    "answer": "A",
+    "solution": "Despite takes a noun phrase directly; use despite the delay, not despite of the delay.",
+    "expected": 30
+  },
+  {
+    "id": "sc-1-1-2",
+    "type": "Segmented error spotting",
+    "concept": "VARC-SC-1-1",
+    "difficulty": "Hard",
+    "prompt": "Identify the erroneous segment: [A] The consultant [B] explained the procedure [C] to the employees [D] who was newly hired.",
+    "options": [
+      "D",
+      "A",
+      "B",
+      "C",
+      "No error"
+    ],
+    "answer": "D",
+    "solution": "The relative pronoun who refers to plural employees; was must become were.",
+    "expected": 40
+  },
+  {
+    "id": "sc-1-2-1",
+    "type": "No-error decisions and false corrections",
+    "concept": "VARC-SC-1-2",
+    "difficulty": "Medium",
+    "prompt": "Choose the best revision: The information you provided is useful.",
+    "options": [
+      "The informations you provided are useful.",
+      "No change",
+      "The information you provided are useful.",
+      "The information you provided be useful.",
+      "The informations you provided is useful."
+    ],
+    "answer": "No change",
+    "solution": "Information is normally noncount, with singular agreement; the omitted object relative is also standard.",
+    "expected": 30
+  },
+  {
+    "id": "sc-1-2-2",
+    "type": "No-error decisions and false corrections",
+    "concept": "VARC-SC-1-2",
+    "difficulty": "Hard",
+    "prompt": "Choose the best revision: The team members have submitted their reports.",
+    "options": [
+      "The team members has submitted their reports.",
+      "The team members have submit their reports.",
+      "The team members has submitting their reports.",
+      "No change",
+      "The team members have submitted theirs reports."
+    ],
+    "answer": "No change",
+    "solution": "Plural members takes have; submitted is the past participle and their is the correct possessive determiner.",
+    "expected": 40
+  },
+  {
+    "id": "sc-1-3-1",
+    "type": "Multiple-error identification",
+    "concept": "VARC-SC-1-3",
+    "difficulty": "Medium",
+    "prompt": "Correct all errors: Neither of the two applicants have submit the form.",
+    "options": [
+      "Neither of the two applicants have submitted the form.",
+      "Neither of the two applicants has submit the form.",
+      "Neither of the two applicant has submitted the form.",
+      "Neither of the two applicants has submitting the form.",
+      "Neither of the two applicants has submitted the form."
+    ],
+    "answer": "Neither of the two applicants has submitted the form.",
+    "solution": "Formal distributive neither takes singular has here, and the perfect construction requires submitted.",
+    "expected": 30
+  },
+  {
+    "id": "sc-1-3-2",
+    "type": "Multiple-error identification",
+    "concept": "VARC-SC-1-3",
+    "difficulty": "Hard",
+    "prompt": "Correct all errors: The reports was incomplete and contained many irrelevant information.",
+    "options": [
+      "The reports was incomplete and contained much irrelevant information.",
+      "The reports were incomplete and contained much irrelevant information.",
+      "The reports were incomplete and contained many irrelevant information.",
+      "The reports were incomplete and contains much irrelevant information.",
+      "The reports was incomplete and contain many irrelevant informations."
+    ],
+    "answer": "The reports were incomplete and contained much irrelevant information.",
+    "solution": "Plural reports takes were; coordinated contained retains past tense; noncount information takes much rather than many.",
+    "expected": 40
+  },
+  {
+    "id": "sc-2-1-1",
+    "type": "Agreement and tense correction",
+    "concept": "VARC-SC-2-1",
+    "difficulty": "Medium",
+    "prompt": "Replace [did not attended] in: The director [did not attended] the meeting yesterday.",
+    "options": [
+      "Did not attends",
+      "Does not attended",
+      "Did not attending",
+      "Did not attended",
+      "Did not attend"
+    ],
+    "answer": "Did not attend",
+    "solution": "Did carries past tense; the following lexical verb must be base attend.",
+    "expected": 30
+  },
+  {
+    "id": "sc-2-1-2",
+    "type": "Agreement and tense correction",
+    "concept": "VARC-SC-2-1",
+    "difficulty": "Hard",
+    "prompt": "Replace [were] in: Every one of the files [were] checked yesterday.",
+    "options": [
+      "Are",
+      "Was",
+      "Have",
+      "Is",
+      "Were"
+    ],
+    "answer": "Was",
+    "solution": "Every one is singular, and yesterday establishes past time. Was checked preserves the passive construction.",
+    "expected": 40
+  },
+  {
+    "id": "sc-2-2-1",
+    "type": "Articles, nouns and quantifier repair",
+    "concept": "VARC-SC-2-2",
+    "difficulty": "Medium",
+    "prompt": "Replace [an equipment] in: They purchased [an equipment] for the lab, meaning one item.",
+    "options": [
+      "An equipments",
+      "An equipment",
+      "A piece of equipment",
+      "A equipment",
+      "One equipments"
+    ],
+    "answer": "A piece of equipment",
+    "solution": "Equipment is normally noncount; a piece of equipment supplies the required countable unit.",
+    "expected": 30
+  },
+  {
+    "id": "sc-2-2-2",
+    "type": "Articles, nouns and quantifier repair",
+    "concept": "VARC-SC-2-2",
+    "difficulty": "Hard",
+    "prompt": "Replace [these kind of errors] in: We must avoid [these kind of errors].",
+    "options": [
+      "These kind of errors",
+      "This kinds of errors",
+      "Those kind of error",
+      "These kinds of error are",
+      "These kinds of errors"
+    ],
+    "answer": "These kinds of errors",
+    "solution": "Plural these agrees with kinds; the phrase remains a complete object of avoid.",
+    "expected": 40
+  },
+  {
+    "id": "sc-2-3-1",
+    "type": "Verb complements and idiomatic prepositions",
+    "concept": "VARC-SC-2-3",
+    "difficulty": "Medium",
+    "prompt": "Replace [to repeat] in: The teacher made the students [to repeat] the answer.",
+    "options": [
+      "Repeat",
+      "Repeated",
+      "Repeats",
+      "Repeating",
+      "To repeat"
+    ],
+    "answer": "Repeat",
+    "solution": "Active make + object takes the bare infinitive repeat, not to repeat.",
+    "expected": 30
+  },
+  {
+    "id": "sc-2-3-2",
+    "type": "Verb complements and idiomatic prepositions",
+    "concept": "VARC-SC-2-3",
+    "difficulty": "Hard",
+    "prompt": "Replace [to coffee than tea] in: She prefers [to coffee than tea].",
+    "options": [
+      "Coffee from tea",
+      "Coffee of tea",
+      "Coffee to tea",
+      "To coffee than tea",
+      "Coffee at tea"
+    ],
+    "answer": "Coffee to tea",
+    "solution": "Prefer X to Y is the conventional comparative construction; neither extra to before coffee nor than is needed.",
+    "expected": 40
+  },
+  {
+    "id": "sc-3-1-1",
+    "type": "Modifier attachment and limiting words",
+    "concept": "VARC-SC-3-1",
+    "difficulty": "Medium",
+    "prompt": "Correct: Having finished the project, the computer was switched off by Maya.",
+    "options": [
+      "Having finished the project, Maya switched off the computer.",
+      "Having finished the project, the computer switched Maya off.",
+      "Having finished the project, the computer was switched off.",
+      "Having finished the project, the desk was cleared.",
+      "Having finished the project, the deadline passed."
+    ],
+    "answer": "Having finished the project, Maya switched off the computer.",
+    "solution": "Maya finished the project, so she must be the subject of the main clause after the introductory phrase.",
+    "expected": 30
+  },
+  {
+    "id": "sc-3-1-2",
+    "type": "Modifier attachment and limiting words",
+    "concept": "VARC-SC-3-1",
+    "difficulty": "Hard",
+    "prompt": "Correct: While analysing the survey, the percentage seemed unusual.",
+    "options": [
+      "While analysing the survey, the percentage appeared unusual.",
+      "While analysing the survey, the results seemed odd.",
+      "While analysing the survey, the researcher noticed an unusual percentage.",
+      "While analysing the survey, the report was printed.",
+      "While analysing the survey, the percentage seemed unusual."
+    ],
+    "answer": "While analysing the survey, the researcher noticed an unusual percentage.",
+    "solution": "The researcher performs the analysis and notices the unusual figure; the other versions retain a dangling modifier.",
+    "expected": 40
+  },
+  {
+    "id": "sc-3-2-1",
+    "type": "Parallelism and correlative repair",
+    "concept": "VARC-SC-3-2",
+    "difficulty": "Medium",
+    "prompt": "Improve: The proposal aims both to lower costs and improving quality.",
+    "options": [
+      "The proposal aims both lowering costs and to improve quality.",
+      "The proposal aims both to lower costs and improving quality.",
+      "The proposal aims to both lower costs and improved quality.",
+      "The proposal aims both to lower costs and to improve quality.",
+      "The proposal aims both to lowered costs and to improve quality."
+    ],
+    "answer": "The proposal aims both to lower costs and to improve quality.",
+    "solution": "Both and and link two to-infinitive phrases, preserving the two aims.",
+    "expected": 30
+  },
+  {
+    "id": "sc-3-2-2",
+    "type": "Parallelism and correlative repair",
+    "concept": "VARC-SC-3-2",
+    "difficulty": "Hard",
+    "prompt": "Improve: The manager requested either a written explanation or to apologise. Preserve the choice between an explanation and an apology.",
+    "options": [
+      "The manager requested either a written explanation or an apology.",
+      "The manager requested either a written explanation nor an apology.",
+      "The manager requested either a written explanation or apologise.",
+      "The manager requested either to written explanation or an apology.",
+      "The manager requested both a written explanation or an apology."
+    ],
+    "answer": "The manager requested either a written explanation or an apology.",
+    "solution": "Either/or links two parallel noun phrases representing the intended alternatives.",
+    "expected": 40
+  },
+  {
+    "id": "sc-3-3-1",
+    "type": "Logical comparisons and reference",
+    "concept": "VARC-SC-3-3",
+    "difficulty": "Medium",
+    "prompt": "Clarify: The laptop would not fit into the case because it was too small. The case is too small.",
+    "options": [
+      "The laptop would not fit into the case because the laptop was too small.",
+      "The laptop would not fit into the case because the case was too small.",
+      "The laptop would not fit into the case because both were too small.",
+      "The laptop would fit because the case was too small.",
+      "The laptop would not fit into the case because it was too small."
+    ],
+    "answer": "The laptop would not fit into the case because the case was too small.",
+    "solution": "Explicitly naming the case preserves the intended causal explanation and resolves the pronoun.",
+    "expected": 30
+  },
+  {
+    "id": "sc-3-3-2",
+    "type": "Logical comparisons and reference",
+    "concept": "VARC-SC-3-3",
+    "difficulty": "Hard",
+    "prompt": "Correct: The prices in Store A are lower than Store B.",
+    "options": [
+      "The prices in Store A are lower than that in Store B.",
+      "The prices in Store A are more lower than Store B.",
+      "The prices in Store A are lowest than Store B.",
+      "The prices in Store A are lower than those in Store B.",
+      "The prices in Store A are lower than Store B."
+    ],
+    "answer": "The prices in Store A are lower than those in Store B.",
+    "solution": "Those represents plural prices; it ensures the sentence compares prices in the two stores.",
+    "expected": 40
+  },
+  {
+    "id": "sc-4-1-1",
+    "type": "Redundancy and concise expression",
+    "concept": "VARC-SC-4-1",
+    "difficulty": "Medium",
+    "prompt": "Choose the most concise equivalent: The final outcome of the experiment was unexpected.",
+    "options": [
+      "The experiment was unsuccessful.",
+      "The outcome of the experiment was unexpected.",
+      "The experiment had no outcome.",
+      "The experiment may have an unexpected outcome.",
+      "The outcome was expected."
+    ],
+    "answer": "The outcome of the experiment was unexpected.",
+    "solution": "In this context outcome is the result; removing final avoids repetition while preserving the actual unexpected result.",
+    "expected": 30
+  },
+  {
+    "id": "sc-4-1-2",
+    "type": "Redundancy and concise expression",
+    "concept": "VARC-SC-4-1",
+    "difficulty": "Hard",
+    "prompt": "Choose the concise revision preserving the qualified claim: It is possible that the proposed plan may reduce costs.",
+    "options": [
+      "The proposed plan will reduce costs.",
+      "The proposed plan cannot reduce costs.",
+      "The plan has reduced costs.",
+      "The proposed plan may reduce costs.",
+      "The plan reduces all costs."
+    ],
+    "answer": "The proposed plan may reduce costs.",
+    "solution": "May retains possibility without duplicate hedging; will and the other alternatives change certainty or time.",
+    "expected": 40
+  },
+  {
+    "id": "sc-4-2-1",
+    "type": "Meaning preservation and ambiguity",
+    "concept": "VARC-SC-4-2",
+    "difficulty": "Medium",
+    "prompt": "Correct without changing causation: The match was cancelled because of it rained heavily.",
+    "options": [
+      "It rained heavily because the match was cancelled.",
+      "The match continued although it rained heavily.",
+      "The match was cancelled before it rained heavily.",
+      "The match may be cancelled if it rains.",
+      "The match was cancelled because it rained heavily."
+    ],
+    "answer": "The match was cancelled because it rained heavily.",
+    "solution": "Because introduces the finite reason clause. Keep past cancellation and the original causal direction.",
+    "expected": 30
+  },
+  {
+    "id": "sc-4-2-2",
+    "type": "Meaning preservation and ambiguity",
+    "concept": "VARC-SC-4-2",
+    "difficulty": "Hard",
+    "prompt": "Correct without changing comparison: Her second attempt was more better than her first.",
+    "options": [
+      "Her first attempt was better than her second.",
+      "Her second attempt was better than her first.",
+      "Her second attempt was the best of all attempts.",
+      "Her second attempt was as good as her first.",
+      "Her second attempt might be better next time."
+    ],
+    "answer": "Her second attempt was better than her first.",
+    "solution": "Better already marks the comparative; remove more while preserving direction, degree and time.",
+    "expected": 40
+  },
+  {
+    "id": "sc-4-3-1",
+    "type": "Clause boundaries, connectors and punctuation",
+    "concept": "VARC-SC-4-3",
+    "difficulty": "Medium",
+    "prompt": "Correct: Despite the weather was bad, the event continued.",
+    "options": [
+      "Despite of the weather was bad, the event continued.",
+      "Despite the weather was bad, the event continued.",
+      "Although the weather was bad, the event continued.",
+      "Although the weather was bad, but the event continued.",
+      "Because of the weather was bad, the event continued."
+    ],
+    "answer": "Although the weather was bad, the event continued.",
+    "solution": "Although introduces a finite clause; despite would require a noun phrase such as the bad weather.",
+    "expected": 30
+  },
+  {
+    "id": "sc-4-3-2",
+    "type": "Clause boundaries, connectors and punctuation",
+    "concept": "VARC-SC-4-3",
+    "difficulty": "Hard",
+    "prompt": "Choose the correctly punctuated sentence preserving the explanation.",
+    "options": [
+      "The project was delayed for one reason, the required permit had not arrived.",
+      "The project was delayed for: one reason the required permit had not arrived.",
+      "The project was delayed for one reason' the required permit had not arrived.",
+      "The project was delayed for one reason the required permit had not arrived.",
+      "The project was delayed for one reason: the required permit had not arrived."
+    ],
+    "answer": "The project was delayed for one reason: the required permit had not arrived.",
+    "solution": "A colon after the complete clause introduces an explanation; the other choices misuse the clause boundary.",
+    "expected": 40
+  },
+  {
+    "id": "sc-5-1-1",
+    "type": "Option elimination using grammar anchors",
+    "concept": "VARC-SC-5-1",
+    "difficulty": "Medium",
+    "prompt": "Choose the only standard replacement: He asked me [where did I work].",
+    "options": [
+      "Where did I worked",
+      "Where worked I",
+      "Where I worked",
+      "Where I did worked",
+      "Where do I worked"
+    ],
+    "answer": "Where I worked",
+    "solution": "An embedded question has statement order, and worked is a valid past form in the reported context.",
+    "expected": 30
+  },
+  {
+    "id": "sc-5-1-2",
+    "type": "Option elimination using grammar anchors",
+    "concept": "VARC-SC-5-1",
+    "difficulty": "Hard",
+    "prompt": "Choose the only standard replacement: Not until the meeting ended [we understood] the decision.",
+    "options": [
+      "We did understood",
+      "Did we understood",
+      "Understood did we",
+      "We understand did",
+      "Did we understand"
+    ],
+    "answer": "Did we understand",
+    "solution": "Fronted not until triggers auxiliary inversion in the main clause; did requires base understand.",
+    "expected": 40
+  },
+  {
+    "id": "sc-5-2-1",
+    "type": "Mixed-rule sentence improvement",
+    "concept": "VARC-SC-5-2",
+    "difficulty": "Medium",
+    "prompt": "Choose the fully corrected version: The number of errors have increased because of the system was not tested.",
+    "options": [
+      "The number of errors has increased because the system was not tested.",
+      "The number of errors have increased because the system was not tested.",
+      "The number of errors has increased because of the system was not tested.",
+      "The number of errors has increase because the system was not tested.",
+      "The number of errors are increased because the system was not tested."
+    ],
+    "answer": "The number of errors has increased because the system was not tested.",
+    "solution": "Singular number takes has, the perfect requires increased, and because introduces the finite reason clause.",
+    "expected": 30
+  },
+  {
+    "id": "sc-5-2-2",
+    "type": "Mixed-rule sentence improvement",
+    "concept": "VARC-SC-5-2",
+    "difficulty": "Hard",
+    "prompt": "Choose the fully corrected version: Neither of the reports were complete, and both contained informations that was irrelevant.",
+    "options": [
+      "Neither of the reports were complete, and both contained informations that was irrelevant.",
+      "Neither of the reports was complete, and both contained informations that were irrelevant.",
+      "Neither of the reports was complete, and both contained information that was irrelevant.",
+      "Neither of the reports was complete, and both contained information that were irrelevant.",
+      "Neither of the reports was complete, and both contains information that was irrelevant."
+    ],
+    "answer": "Neither of the reports was complete, and both contained information that was irrelevant.",
+    "solution": "Formal distributive neither takes was; information is noncount and takes singular was in its relative clause; both contained is correct.",
+    "expected": 40
+  },
+  {
+    "id": "sc-5-3-1",
+    "type": "Diagnostic review and speed management",
+    "concept": "VARC-SC-5-3",
+    "difficulty": "Medium",
+    "prompt": "A learner corrected 'between you and I' to 'between you and me'. Which rule explains the repair?",
+    "options": [
+      "Every pronoun must be possessive.",
+      "Two subjects require a plural auxiliary.",
+      "A modal requires a base verb.",
+      "A preposition takes object case.",
+      "A comparative takes than."
+    ],
+    "answer": "A preposition takes object case.",
+    "solution": "Between is a preposition; the pronoun coordinated with you takes object case me.",
+    "expected": 30
+  },
+  {
+    "id": "sc-5-3-2",
+    "type": "Diagnostic review and speed management",
+    "concept": "VARC-SC-5-3",
+    "difficulty": "Hard",
+    "prompt": "A learner repeatedly misses errors because they stop checking after fixing agreement. Which review method directly addresses the problem?",
+    "options": [
+      "Audit each independent rule before choosing.",
+      "Always choose the shortest option.",
+      "Memorise the option letter.",
+      "Ignore the remainder after the subject.",
+      "Use only the first detected error."
+    ],
+    "answer": "Audit each independent rule before choosing.",
+    "solution": "A rule-by-rule audit identifies additional faults in complements, modifiers or other structures after agreement has been repaired.",
+    "expected": 40
+  }
+]
