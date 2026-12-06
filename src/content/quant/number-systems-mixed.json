@@ -1,0 +1,424 @@
+[
+  {
+    "id": "QA02-37",
+    "title": "Mixed divisibility and factors",
+    "concepts": [
+      {
+        "id": "QA02-37-1",
+        "title": "Combined remainders with exclusions",
+        "clue": "Combined remainders with exclusions",
+        "explanation": "Compatible remainder conditions repeat with the LCM of all moduli, including the excluded divisor.",
+        "method": "Find valid residues in one combined period, count complete blocks and leftover positions.",
+        "shortcut": "Count the intersection rather than subtracting all forbidden multiples.",
+        "trap": "Check inclusive bounds.",
+        "seconds": 50,
+        "example": "Count integers from 1 through 150 with remainders 1 modulo 4 and 2 modulo 5, excluding multiples of 3.",
+        "answer": "5",
+        "solution": "Period=60; matches 17, 37, 57; allowed 17, 37. Full periods and prefix give 5.",
+        "variant": {
+          "question": "Count integers from 1 through 181 with remainders 2 modulo 5 and 3 modulo 6, excluding multiples of 4.",
+          "answer": "6",
+          "solution": "Period=60; matches 27, 57; allowed 27, 57. Full periods and prefix give 6."
+        },
+        "advanced": {
+          "question": "Count integers from 1 through 212 with remainders 3 modulo 6 and 4 modulo 7, excluding multiples of 5.",
+          "answer": "4",
+          "solution": "Period=210; matches 39, 81, 123, 165, 207; allowed 39, 81, 123, 207. Full periods and prefix give 4."
+        },
+        "check": {
+          "question": "Count integers from 1 through 243 with remainders 1 modulo 7 and 2 modulo 8, excluding multiples of 6.",
+          "answer": "3",
+          "feedback": "Period=168; matches 50, 106, 162; allowed 50, 106. Full periods and prefix give 3."
+        }
+      },
+      {
+        "id": "QA02-37-2",
+        "title": "HCF–LCM pairs with minimum sum",
+        "clue": "HCF–LCM pairs with minimum sum",
+        "explanation": "If HCF=g and LCM=L, normalized factors are coprime with product L/g. The closest admissible pair minimizes their sum.",
+        "method": "Enumerate coprime factor pairs near the square root; rescale by g.",
+        "shortcut": "For fixed product, maximize the smaller admissible factor.",
+        "trap": "The closest arbitrary factor pair may not be coprime.",
+        "seconds": 55,
+        "example": "Two positive integers have HCF 3 and LCM 90. Find their minimum possible sum.",
+        "answer": "33",
+        "solution": "Normalized product 30. Closest coprime pair 5,6; multiply sum by 3: 33.",
+        "variant": {
+          "question": "Two positive integers have HCF 4 and LCM 168. Find their minimum possible sum.",
+          "answer": "52",
+          "solution": "Normalized product 42. Closest coprime pair 6,7; multiply sum by 4: 52."
+        },
+        "advanced": {
+          "question": "Two positive integers have HCF 5 and LCM 300. Find their minimum possible sum.",
+          "answer": "85",
+          "solution": "Normalized product 60. Closest coprime pair 5,12; multiply sum by 5: 85."
+        },
+        "check": {
+          "question": "Two positive integers have HCF 6 and LCM 420. Find their minimum possible sum.",
+          "answer": "102",
+          "feedback": "Normalized product 70. Closest coprime pair 7,10; multiply sum by 6: 102."
+        }
+      },
+      {
+        "id": "QA02-37-3",
+        "title": "Square divisors and terminating decimals",
+        "clue": "Square divisors and terminating decimals",
+        "explanation": "For 1/d to terminate, d has only factors 2 and 5. A square divisor requires even exponents.",
+        "method": "Factorise n, count allowed even 2 and 5 exponents, multiply choices.",
+        "shortcut": "Every other prime exponent must be zero.",
+        "trap": "Include divisor 1.",
+        "seconds": 45,
+        "example": "How many positive perfect-square divisors d of 2100 have a terminating decimal reciprocal 1/d?",
+        "answer": "4",
+        "solution": "2100=2^2 × 3^1 × 5^2 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 2 and 2 to get 4.",
+        "variant": {
+          "question": "How many positive perfect-square divisors d of 63000 have a terminating decimal reciprocal 1/d?",
+          "answer": "4",
+          "solution": "63000=2^3 × 3^2 × 5^3 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 2 and 2 to get 4."
+        },
+        "advanced": {
+          "question": "How many positive perfect-square divisors d of 1890000 have a terminating decimal reciprocal 1/d?",
+          "answer": "9",
+          "solution": "1890000=2^4 × 3^3 × 5^4 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 3 and 3 to get 9."
+        },
+        "check": {
+          "question": "How many positive perfect-square divisors d of 2100000 have a terminating decimal reciprocal 1/d?",
+          "answer": "9",
+          "feedback": "2100000=2^5 × 3^1 × 5^5 × 7^1. Only even exponents of 2 and 5 are allowed; multiply 3 and 3 to get 9."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-38",
+    "title": "Factorials and perfect powers",
+    "concepts": [
+      {
+        "id": "QA02-38-1",
+        "title": "Factorial valuations and restricted square divisors",
+        "clue": "Factorial valuations and restricted square divisors",
+        "explanation": "In n!, Legendre gives prime supplies. Square divisors using 2 and 5 have even exponents; divisibility by 10^k imposes lower bounds.",
+        "method": "Find v₂ and v₅; round k up to an even exponent; count choices.",
+        "shortcut": "Multiply independent exponent choices.",
+        "trap": "Do not assume equal supplies.",
+        "seconds": 55,
+        "example": "Count positive perfect-square divisors of 25! containing only primes 2 and 5 (if any), divisible by 10^1.",
+        "answer": "33",
+        "solution": "v₂=22, v₅=6; even exponents start at 2. Choices 11,3; product=33.",
+        "variant": {
+          "question": "Count positive perfect-square divisors of 30! containing only primes 2 and 5 (if any), divisible by 10^2.",
+          "answer": "39",
+          "solution": "v₂=26, v₅=7; even exponents start at 2. Choices 13,3; product=39."
+        },
+        "advanced": {
+          "question": "Count positive perfect-square divisors of 35! containing only primes 2 and 5 (if any), divisible by 10^3.",
+          "answer": "45",
+          "solution": "v₂=32, v₅=8; even exponents start at 4. Choices 15,3; product=45."
+        },
+        "check": {
+          "question": "Count positive perfect-square divisors of 40! containing only primes 2 and 5 (if any), divisible by 10^4.",
+          "answer": "54",
+          "feedback": "v₂=38, v₅=9; even exponents start at 4. Choices 18,3; product=54."
+        }
+      },
+      {
+        "id": "QA02-38-2",
+        "title": "Factorial quotient and last nonzero digit",
+        "clue": "Factorial quotient and last nonzero digit",
+        "explanation": "In an interval product n!/m!, remove matched pairs of 2 and 5, then calculate the remaining last digit.",
+        "method": "Strip 2s and 5s from factors, combine residues, restore surplus powers.",
+        "shortcut": "Only modular residues and prime counts are needed.",
+        "trap": "Do not divide last nonzero digits of factorials.",
+        "seconds": 55,
+        "example": "Find the last nonzero decimal digit of 35!/25!.",
+        "answer": "8",
+        "solution": "Interval 26…35: twos 10, fives 2, stripped residue 3. Cancel 2 pairs; restore surplus powers: 8.",
+        "variant": {
+          "question": "Find the last nonzero decimal digit of 42!/31!.",
+          "answer": "8",
+          "solution": "Interval 32…42: twos 13, fives 2, stripped residue 1. Cancel 2 pairs; restore surplus powers: 8."
+        },
+        "advanced": {
+          "question": "Find the last nonzero decimal digit of 49!/37!.",
+          "answer": "6",
+          "solution": "Interval 38…49: twos 12, fives 2, stripped residue 9. Cancel 2 pairs; restore surplus powers: 6."
+        },
+        "check": {
+          "question": "Find the last nonzero decimal digit of 56!/43!.",
+          "answer": "2",
+          "feedback": "Interval 44…56: twos 14, fives 4, stripped residue 3. Cancel 4 pairs; restore surplus powers: 2."
+        }
+      },
+      {
+        "id": "QA02-38-3",
+        "title": "Perfect cubes with trailing-zero constraints",
+        "clue": "Perfect cubes with trailing-zero constraints",
+        "explanation": "Cube exponents are multiples of 3; divisibility by 10^k requires both 2 and 5 exponents ≥k.",
+        "method": "Round each prime exponent to the least multiple of three satisfying the constraints.",
+        "shortcut": "Construct the product of missing powers only.",
+        "trap": "A cube alone may not have enough zeros.",
+        "seconds": 55,
+        "example": "Find smallest positive m such that 6×m is a perfect cube divisible by 10^1.",
+        "answer": "4500",
+        "solution": "Required correction 2^2 × 3^2 × 5^3=4500. Each final exponent is the smallest permitted multiple of 3.",
+        "variant": {
+          "question": "Find smallest positive m such that 60×m is a perfect cube divisible by 10^2.",
+          "answer": "450",
+          "solution": "Required correction 2^1 × 3^2 × 5^2=450. Each final exponent is the smallest permitted multiple of 3."
+        },
+        "advanced": {
+          "question": "Find smallest positive m such that 600×m is a perfect cube divisible by 10^3.",
+          "answer": "45",
+          "solution": "Required correction 2^0 × 3^2 × 5^1=45. Each final exponent is the smallest permitted multiple of 3."
+        },
+        "check": {
+          "question": "Find smallest positive m such that 48×m is a perfect cube divisible by 10^4.",
+          "answer": "562500",
+          "feedback": "Required correction 2^2 × 3^2 × 5^6=562500. Each final exponent is the smallest permitted multiple of 3."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-39",
+    "title": "Cyclic powers and sums",
+    "concepts": [
+      {
+        "id": "QA02-39-1",
+        "title": "Power towers and last two digits",
+        "clue": "Power towers and last two digits",
+        "explanation": "For gcd(a,100)=1, a^40≡1 mod 100. Reduce the inner exponent of a^(b^c) modulo 40.",
+        "method": "Compute inner exponent residue, then outer power modulo 100.",
+        "shortcut": "Use repeated squaring; exponent residue zero is valid for coprime bases.",
+        "trap": "Do not use this shortcut for noncoprime bases.",
+        "seconds": 50,
+        "example": "Find the last two decimal digits of 3^(2^2), as an integer from 0 through 99.",
+        "answer": "81",
+        "solution": "gcd(3,100)=1. Inner exponent residue modulo 40=4; outer residue=81 (ending 81).",
+        "variant": {
+          "question": "Find the last two decimal digits of 7^(3^3), as an integer from 0 through 99.",
+          "answer": "43",
+          "solution": "gcd(7,100)=1. Inner exponent residue modulo 40=27; outer residue=43 (ending 43)."
+        },
+        "advanced": {
+          "question": "Find the last two decimal digits of 9^(4^4), as an integer from 0 through 99.",
+          "answer": "41",
+          "solution": "gcd(9,100)=1. Inner exponent residue modulo 40=16; outer residue=41 (ending 41)."
+        },
+        "check": {
+          "question": "Find the last two decimal digits of 11^(5^5), as an integer from 0 through 99.",
+          "answer": "51",
+          "feedback": "gcd(11,100)=1. Inner exponent residue modulo 40=5; outer residue=51 (ending 51)."
+        }
+      },
+      {
+        "id": "QA02-39-2",
+        "title": "Power sums and least divisibility correction",
+        "clue": "Power sums and least divisibility correction",
+        "explanation": "For simultaneous divisibility, use LCM of divisors; find the negative of the sum residue modulo that LCM.",
+        "method": "Sum modular powers then normalize the negative residue.",
+        "shortcut": "Group repeating blocks where helpful.",
+        "trap": "Do not multiply noncoprime divisors.",
+        "seconds": 50,
+        "example": "Find the least nonnegative integer to add to 2+2²+…+2^21 for divisibility by both 4 and 5.",
+        "answer": "18",
+        "solution": "LCM=20; sum residue=2; least correction=18.",
+        "variant": {
+          "question": "Find the least nonnegative integer to add to 3+3²+…+3^24 for divisibility by both 5 and 6.",
+          "answer": "0",
+          "solution": "LCM=30; sum residue=0; least correction=0."
+        },
+        "advanced": {
+          "question": "Find the least nonnegative integer to add to 4+4²+…+4^27 for divisibility by both 6 and 7.",
+          "answer": "0",
+          "solution": "LCM=42; sum residue=0; least correction=0."
+        },
+        "check": {
+          "question": "Find the least nonnegative integer to add to 5+5²+…+5^30 for divisibility by both 7 and 5.",
+          "answer": "0",
+          "feedback": "LCM=35; sum residue=0; least correction=0."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-40",
+    "title": "Base and digit constraints",
+    "concepts": [
+      {
+        "id": "QA02-40-1",
+        "title": "Missing digits in another base",
+        "clue": "Missing digits in another base",
+        "explanation": "A base-B numeral axc has decimal value aB²+xB+c. Divisibility becomes a restricted congruence.",
+        "method": "Expand, solve or enumerate legal digits, verify divisibility.",
+        "shortcut": "Check gcd(B,m) before cancellation.",
+        "trap": "Digits must be smaller than B.",
+        "seconds": 45,
+        "example": "How many digits x (0 through 4) make (1x0) in base 5 divisible by 3 in decimal value?",
+        "answer": "2",
+        "solution": "Expansion 25+5x+0; valid digits 1, 4. Count=2.",
+        "variant": {
+          "question": "How many digits x (0 through 5) make (2x1) in base 6 divisible by 4 in decimal value?",
+          "answer": "0",
+          "solution": "Expansion 72+6x+1; valid digits none. Count=0."
+        },
+        "advanced": {
+          "question": "How many digits x (0 through 6) make (3x2) in base 7 divisible by 5 in decimal value?",
+          "answer": "1",
+          "solution": "Expansion 147+7x+2; valid digits 3. Count=1."
+        },
+        "check": {
+          "question": "How many digits x (0 through 7) make (1x3) in base 8 divisible by 6 in decimal value?",
+          "answer": "0",
+          "feedback": "Expansion 64+8x+3; valid digits none. Count=0."
+        }
+      },
+      {
+        "id": "QA02-40-2",
+        "title": "Distinct digit counting with divisibility",
+        "clue": "Distinct digit counting with divisibility",
+        "explanation": "Select distinct digit triples whose sum is divisible by 3; divisibility by 6 additionally requires an even last digit.",
+        "method": "Count arrangements of each eligible unordered triple, excluding leading zeros.",
+        "shortcut": "Each triple contributes at most six arrangements.",
+        "trap": "Do not count leading zeros or repeated digits.",
+        "seconds": 55,
+        "example": "Count three-digit positive integers formed from digits 0 through 3 without repetition and divisible by 6.",
+        "answer": "5",
+        "solution": "2 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit and even last digit: 5.",
+        "variant": {
+          "question": "Count three-digit positive integers formed from digits 0 through 4 without repetition and divisible by 3.",
+          "answer": "20",
+          "solution": "4 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit: 20."
+        },
+        "advanced": {
+          "question": "Count three-digit positive integers formed from digits 0 through 5 without repetition and divisible by 6.",
+          "answer": "20",
+          "solution": "8 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit and even last digit: 20."
+        },
+        "check": {
+          "question": "Count three-digit positive integers formed from digits 0 through 6 without repetition and divisible by 3.",
+          "answer": "68",
+          "feedback": "13 distinct triples have digit sum divisible by 3. Count valid permutations with nonzero first digit: 68."
+        }
+      },
+      {
+        "id": "QA02-40-3",
+        "title": "Digit reversal and minimum HCF",
+        "clue": "Digit reversal and minimum HCF",
+        "explanation": "A two-digit number and its reverse have sum 11(a+b) and difference 9(a−b). Their HCF divides both.",
+        "method": "Use digit sum and order to restrict candidate pairs, then compare HCF values.",
+        "shortcut": "HCF(a,b)=HCF(a,b−a); use the reversal difference.",
+        "trap": "Both digits must be positive and original must exceed reverse.",
+        "seconds": 55,
+        "example": "Among two-digit integers with nonzero digits summing to 3, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+        "answer": "3",
+        "solution": "Candidates and HCF: 21→3. Minimum=3.",
+        "variant": {
+          "question": "Among two-digit integers with nonzero digits summing to 4, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+          "answer": "1",
+          "solution": "Candidates and HCF: 31→1. Minimum=1."
+        },
+        "advanced": {
+          "question": "Among two-digit integers with nonzero digits summing to 5, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+          "answer": "1",
+          "solution": "Candidates and HCF: 32→1, 41→1. Minimum=1."
+        },
+        "check": {
+          "question": "Among two-digit integers with nonzero digits summing to 6, and greater than their reversal, find the minimum possible HCF of a number and its reversal.",
+          "answer": "3",
+          "feedback": "Candidates and HCF: 42→6, 51→3. Minimum=3."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-41",
+    "title": "Rational and radical combinations",
+    "concepts": [
+      {
+        "id": "QA02-41-1",
+        "title": "Recurring decimal and denominator divisors",
+        "clue": "Recurring decimal and denominator divisors",
+        "explanation": "Convert to a reduced fraction, then count divisors of its denominator.",
+        "method": "Use nines and zeros, reduce by HCF, factor the denominator.",
+        "shortcut": "Keep leading zeros when counting digits.",
+        "trap": "Factor the reduced denominator, not raw denominator.",
+        "seconds": 50,
+        "example": "Convert 0.1(6) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+        "answer": "4",
+        "solution": "15/90 reduces to 1/6. Factor 6=2^1 × 3^1; divisor count=4.",
+        "variant": {
+          "question": "Convert 0.03(7) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+          "answer": "18",
+          "solution": "34/900 reduces to 17/450. Factor 450=2^1 × 3^2 × 5^2; divisor count=18."
+        },
+        "advanced": {
+          "question": "Convert 0.2(45) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+          "answer": "8",
+          "solution": "243/990 reduces to 27/110. Factor 110=2^1 × 5^1 × 11^1; divisor count=8."
+        },
+        "check": {
+          "question": "Convert 0.07(12) (parentheses repeat forever) to lowest terms. How many positive divisors does its denominator have?",
+          "answer": "24",
+          "feedback": "705/9900 reduces to 47/660. Factor 660=2^2 × 3^1 × 5^1 × 11^1; divisor count=24."
+        }
+      },
+      {
+        "id": "QA02-41-2",
+        "title": "Surd conjugates and decimal termination",
+        "clue": "Surd conjugates and decimal termination",
+        "explanation": "Conjugate product is a²−b²d; reduce the rational quotient, then test decimal termination.",
+        "method": "Evaluate the product; reduce; strip powers of 2 and 5.",
+        "shortcut": "Negative fractions may terminate too.",
+        "trap": "Denominator cannot be zero.",
+        "seconds": 50,
+        "example": "Find minimum decimal places to express 1/[(4+1√2)(4−1√2)] exactly; choose −1 if nonterminating.",
+        "answer": "-1",
+        "solution": "Conjugate product 14; reduced positive denominator 14; powers 2,5 are 1,0, residual factor 7. Answer=-1.",
+        "variant": {
+          "question": "Find minimum decimal places to express 2/[(5+2√3)(5−2√3)] exactly; choose −1 if nonterminating.",
+          "answer": "-1",
+          "solution": "Conjugate product 13; reduced positive denominator 13; powers 2,5 are 0,0, residual factor 13. Answer=-1."
+        },
+        "advanced": {
+          "question": "Find minimum decimal places to express 3/[(6+3√5)(6−3√5)] exactly; choose −1 if nonterminating.",
+          "answer": "-1",
+          "solution": "Conjugate product -9; reduced positive denominator 3; powers 2,5 are 0,0, residual factor 3. Answer=-1."
+        },
+        "check": {
+          "question": "Find minimum decimal places to express 4/[(7+1√6)(7−1√6)] exactly; choose −1 if nonterminating.",
+          "answer": "-1",
+          "feedback": "Conjugate product 43; reduced positive denominator 43; powers 2,5 are 0,0, residual factor 43. Answer=-1."
+        }
+      },
+      {
+        "id": "QA02-41-3",
+        "title": "Fractional indices and restricted divisor counts",
+        "clue": "Fractional indices and restricted divisor counts",
+        "explanation": "Simplify exact fractional powers first. If m divides N, divisors of N that are multiples of m correspond to divisors of N/m.",
+        "method": "Extract root, raise to numerator power, check divisibility then factor.",
+        "shortcut": "Use τ(N/m) when m divides N.",
+        "trap": "Do not count divisors of the unsimplified radicand.",
+        "seconds": 50,
+        "example": "Let N=36^(2/2). How many positive divisors of N are multiples of 2?",
+        "answer": "6",
+        "solution": "Root 6; N=36. N/2=18; count its positive divisors. Answer=6.",
+        "variant": {
+          "question": "Let N=343^(3/3). How many positive divisors of N are multiples of 3?",
+          "answer": "0",
+          "solution": "Root 7; N=343. Required multiple does not divide N. Answer=0."
+        },
+        "advanced": {
+          "question": "Let N=64^(4/2). How many positive divisors of N are multiples of 4?",
+          "answer": "11",
+          "solution": "Root 8; N=4096. N/4=1024; count its positive divisors. Answer=11."
+        },
+        "check": {
+          "question": "Let N=729^(2/3). How many positive divisors of N are multiples of 5?",
+          "answer": "0",
+          "feedback": "Root 9; N=81. Required multiple does not divide N. Answer=0."
+        }
+      }
+    ]
+  }
+]
