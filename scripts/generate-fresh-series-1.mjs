@@ -46,8 +46,8 @@ for(v=0;v<2;v++){
  seq("1D-14",range(8,j=>[a,d,k][j%3]),"Repeat the three-number block.");
  const m=324+v*123,ds=digits(m);
  rec("1E-1",m,x=>x+sum(digits(x)),"Add the sum of digits of the preceding term.");
- rec("1E-2",23+v*13,x=>x+prod(digits(x)),"Add the product of the preceding term's digits.");
- rec("1E-3",32+v*11,x=>x+Math.abs(digits(x)[0]-digits(x)[1]),"Add the absolute difference of the two digits.",5);
+ rec("1E-2",13+v*11,x=>x+prod(digits(x)),"Add the product of the preceding term's digits.");
+ rec("1E-3",17+v,x=>x+Math.abs(digits(x)[0]-digits(x)[1]),"Add the absolute difference of the two digits.",5);
  n("1E-4",`Reverse ${m}.`,Number(rev(m)),"Reverse digit order.");
  seq("1E-5",range(5,j=>Number(range(j+1,t=>String(2+v+t)).join(""))),"Append the next consecutive digit on the right.");
  seq("1E-6",range(5,j=>(2+j)*10+(9-v-j)), "Tens increase by 1; units decrease by 1.");

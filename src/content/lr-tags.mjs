@@ -31,7 +31,7 @@ export function primaryLRConcept(q){
  case 'Data Sufficiency|Numerical sufficiency':return q.answer==='Either alone'?'LR23-1-2':q.answer==='Both together'?'LR23-1-3':'LR23-1-1';
  case 'Venn Diagrams|Three-set survey':return /exactly two|only one|only A|only B|only C/i.test(p)?'LR22-1-5':'LR22-1-4';
  case 'Coding-Decoding|Shared message decoding':return /decode|represented by/i.test(p)?'CD-F-2':/codes| and /i.test(p)?'CD-F-3':'CD-F-1';
- case 'Games and Tournaments|League table':return /total|drawn|across|overall/i.test(p)?'LR28-2-1':/win|loss|draw/i.test(p)&&!/points/i.test(p)?'LR28-1-4':'LR28-1-3';
+ case 'Games and Tournaments|League table':return /total|drawn|across|overall/i.test(p)?'LR28-2-1':/win|loss|lose|draw/i.test(p)&&!/points/i.test(p)?'LR28-1-4':'LR28-1-3';
  case 'Binary Logic|Compound truth values':return /XOR|iff/i.test(p)?'LR30-1-3':/implies|→/i.test(p)?'LR30-1-4':'LR30-1-5';
  default:return undefined;
  }
