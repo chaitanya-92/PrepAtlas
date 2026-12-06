@@ -11,9 +11,13 @@ export function countdown(date,time,now=Date.now()){
  const end=timed?Date.parse(date+'T'+time+':00+05:30'):start;
  return {days:Math.max(0,days),calendarDays:days,seconds:Math.max(0,Math.ceil((end-now)/1000)),timed,passed:timed?now>=end:days<0};
 }
-export function horizon(date,now,goal,studied){
+export function availableToday(goal,studied,stopTime,now=Date.now()){
+ const target=Math.max(0,Math.floor(goal-studied/60));if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(stopTime||''))return target;
+ const stop=Date.parse(indiaDay(now)+'T'+stopTime+':00+05:30');return Math.min(target,Math.max(0,Math.floor((stop-now)/60000)));
+}
+export function horizon(date,now,goal,studied,stopTime=''){
  const c=countdown(date,'',now);if(!c)return null;
- const days=c.days,remainingToday=days>0?Math.max(0,Math.floor(goal-studied/60)):0;
+ const days=c.days,remainingToday=days>0?availableToday(goal,studied,stopTime,now):0;
  const minutes=remainingToday+Math.max(0,days-1)*goal;
  const reserveDays=days>=7?Math.min(14,Math.floor(days*.2)):days>=3?1:0;
  const reserveMinutes=Math.min(minutes,reserveDays*goal);
