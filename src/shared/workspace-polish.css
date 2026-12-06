@@ -59,3 +59,16 @@
  .learning-layout .lesson-scroll>*{flex-shrink:0}
  .lesson-workspace>.lesson-actions{flex:0 0 auto;position:relative;bottom:auto;margin:0}
 }
+
+/* Minimal Monochrome: one continuous shell, distinct reading canvas. */
+@media screen {
+ .app{background:var(--shell)}
+ .app>.sidebar,.app>.topbar{background:var(--shell);border:0;box-shadow:none}
+ .app>.workspace{background:var(--surface);border:1px solid var(--border);border-right:0;border-bottom:0;border-radius:12px 0 0 0}
+ .workspace-heading h1{font-size:26px;line-height:1.25}
+ .workspace-heading p{font-size:14px;line-height:1.55}
+ .topbar .shell-timer .study-clock,.mono,.metric{font-variant-numeric:tabular-nums}
+ .topbar .shell-timer-toggle{background:var(--surface)}
+ .lesson-course .worked-steps,.lesson-course .solution-reveal p{line-height:1.7}
+ @media(max-width:600px){.workspace-heading h1{font-size:22px}.app>.workspace{border-radius:8px 0 0 0}}
+}
