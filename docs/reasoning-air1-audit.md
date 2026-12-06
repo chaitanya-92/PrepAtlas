@@ -17,3 +17,6 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 ## Advanced AR batch
 - Eight new concepts (four figure series and four matrix), each with 12 timed items and four separate lesson exercises: 96 new MCQs, 32 lesson exercises. Total AR timed bank: 303. Vector-rendered 4×4 panel grids with missing-cell placeholders, accessible labels and five choices. Rule families are stated to avoid mathematically underdetermined puzzles; further exam-like unlabeled patterns and educator review remain necessary.
 - Independent coordinate-transform and Boolean-overlay tests verify the keys and unique possible answers for the new timed items. A 30-sectional non-overlap check verifies the available inventory, not official exam equivalence.
+
+## Advanced spatial batch
+12 concepts, 144 timed MCQs, 48 lesson exercises. Added Figure Completion and Pattern Assembly as internal chapters. Total 447 timed AR items across 11 chapters. Independent inverse-fold and motif/reconstruction solvers check keys; 44 disjoint 10-question sectionals supported. Responsive panels support varying grid sizes. Freeform geometric figures, actual PYQs and independent educator review remain outstanding.
