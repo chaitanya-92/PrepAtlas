@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=p=>JSON.parse(readFileSync(new URL('../src/content/quant/'+p+'.json',import.meta.url),'utf8'));
+const ref=x=>{let [k,a,b,c,d,e]=x;switch(k){case"sum":return a+b;case"sum3":return a+b+c;case"sub":return a-b;case"missing":return b-a;case"mul":return a*b;case"sq":return a**2;case"sym":return (a-b)*(a+b);case"cancel":return a*b/c;case"cancel3":return a*b*c/d/e;case"order":return a/b*c+d;case"bracket":return a/(b+c)*d;case"pow":return a**2-b*c+d;case"minus":return (a-b)-c;case"scale":return a*b;case"estimate":return Math.round(a/c)*c*Math.round(b/c)*c;}};
+test('Speed maths expanded to ten per concept',()=>{const qs=read('arithmetic-practice'),cs=read('arithmetic-speed').flatMap(m=>m.concepts),rs=read('arithmetic-speed-expansion-verification');assert.equal(rs.length,64);assert.equal(new Set(qs.map(q=>q.id)).size,qs.length);for(const c of cs)assert.ok(qs.filter(q=>q.concept===c.id).length>=10);for(const r of rs){const q=qs.find(q=>q.id===r.id);assert.ok(q);assert.ok(Math.abs(ref(r.inputs)-q.answer)<1e-8);assert.equal(q.answer,r.answer);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(typeof q.expected==='number'&&q.expected>0);}});
