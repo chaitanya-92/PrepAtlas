@@ -1,0 +1,423 @@
+{
+  "subject": "VARC",
+  "chapter": "Vocabulary",
+  "reviewedOn": "2026-12-06",
+  "reviewedBaseCommit": "eae5f17765d7b938ebf43ede9f139d851cfe8fba",
+  "reviewType": "second-pass-model-editorial-review",
+  "scope": {
+    "timedItemsScreened": 400,
+    "correctedItems": 13,
+    "remainingTimedItemsNotFlagged": 387,
+    "lessonExamplesNotSemanticallyReviewed": true
+  },
+  "status": "editorial-pass-completed-independent-review-pending",
+  "changes": [
+    {
+      "id": "voc-2-1-1",
+      "file": "vocabulary-practice.json",
+      "category": "word-formation-precision",
+      "before": {
+        "prompt": "Which word combines mal (bad) with a functioning process?",
+        "options": [
+          "Benediction",
+          "Prediction",
+          "Inspection",
+          "Transcription",
+          "Malfunction"
+        ],
+        "answer": "Malfunction",
+        "solution": "Malfunction means failure to function properly. Benediction is a blessing; the rest relate to prediction, examination and writing."
+      },
+      "after": {
+        "prompt": "Which word uses mal- (bad or badly) to indicate that something does not function properly?",
+        "options": [
+          "Benediction",
+          "Prediction",
+          "Inspection",
+          "Transcription",
+          "Malfunction"
+        ],
+        "answer": "Malfunction",
+        "solution": "Malfunction means fail to function properly; mal- contributes the sense of bad or badly. The other choices do not contain this prefix."
+      }
+    },
+    {
+      "id": "voc-air1-b1-018",
+      "file": "vocabulary-air1-batch1.json",
+      "category": "antonym-precision",
+      "before": {
+        "prompt": "Choose the contextual antonym of 'provisional' in: A provisional appointment pending confirmation.",
+        "options": [
+          "Tentative",
+          "Interim",
+          "Permanent",
+          "Conditional",
+          "Temporary"
+        ],
+        "answer": "Permanent",
+        "solution": "Provisional means temporary or subject to confirmation. Permanent contrasts with the appointment's temporary status; the other terms retain uncertainty or limited duration.",
+        "headword": "provisional"
+      },
+      "after": {
+        "prompt": "Choose the contextual antonym of 'provisional' in: A provisional appointment that is still awaiting formal confirmation.",
+        "options": [
+          "Tentative",
+          "Interim",
+          "Confirmed",
+          "Conditional",
+          "Temporary"
+        ],
+        "answer": "Confirmed",
+        "solution": "Confirmed directly contrasts with awaiting confirmation. A confirmed appointment can still be for a fixed term; permanent is not necessarily the opposite of provisional in this context.",
+        "headword": "provisional"
+      }
+    },
+    {
+      "id": "voc-air1-b2-008",
+      "file": "vocabulary-air1-batch2.json",
+      "category": "idiomatic-usage",
+      "before": {
+        "prompt": "The firm's accounting practices were legal but sailed close to the wind.\nChoose the closest meaning of 'sail close to the wind'.",
+        "options": [
+          "Take a risk by approaching an unacceptable limit",
+          "Follow every regulation conservatively",
+          "Withdraw from a risky market",
+          "Avoid a difficult decision",
+          "Operate without any legal constraints"
+        ],
+        "answer": "Take a risk by approaching an unacceptable limit",
+        "solution": "The idiom implies conduct near the boundary of acceptability, not necessarily an actual violation, complete caution or withdrawal.",
+        "headword": "sail close to the wind"
+      },
+      "after": {
+        "prompt": "The firm sailed close to the wind by adopting accounting practices that were technically legal but near the limits of acceptability.\nChoose the closest meaning of 'sail close to the wind'.",
+        "options": [
+          "Take a risk by approaching an unacceptable limit",
+          "Follow every regulation conservatively",
+          "Withdraw from a risky market",
+          "Avoid a difficult decision",
+          "Operate without any legal constraints"
+        ],
+        "answer": "Take a risk by approaching an unacceptable limit",
+        "solution": "Sail close to the wind means take a risk by behaving near the boundaries of what is permissible or acceptable. It does not necessarily mean breaking a rule.",
+        "headword": "sail close to the wind"
+      }
+    },
+    {
+      "id": "voc-air1-b2-021",
+      "file": "vocabulary-air1-batch2.json",
+      "category": "insufficient-context",
+      "before": {
+        "prompt": "Choose the sentence that correctly uses the idiom for accepting more work than one can handle.",
+        "options": [
+          "By volunteering for six projects, Ravi bit off more than he could chew.",
+          "Ravi bit off more than he could chew by finishing his only task early.",
+          "Ravi bit off more than he could chew by declining every assignment.",
+          "Ravi bit off more than he could chew by reducing his workload.",
+          "Ravi bit off more than he could chew by delegating all excess work."
+        ],
+        "answer": "By volunteering for six projects, Ravi bit off more than he could chew.",
+        "solution": "The six-project commitment illustrates overextension; completing one task, declining work, reducing work and delegating excess do not show taking on too much.",
+        "headword": "bite off more than one can chew"
+      },
+      "after": {
+        "prompt": "Choose the sentence that correctly uses the idiom for accepting more work than one can handle.",
+        "options": [
+          "By accepting six projects when he could complete only two, Ravi bit off more than he could chew.",
+          "Ravi bit off more than he could chew by finishing his only task early.",
+          "Ravi bit off more than he could chew by declining every assignment.",
+          "Ravi bit off more than he could chew by reducing his workload.",
+          "Ravi bit off more than he could chew by delegating all excess work."
+        ],
+        "answer": "By accepting six projects when he could complete only two, Ravi bit off more than he could chew.",
+        "solution": "The revised example establishes overcommitment explicitly: Ravi accepted more projects than he could complete. The other options describe declining work, reducing workload, finishing a task or delegating excess work.",
+        "headword": "bite off more than one can chew"
+      }
+    },
+    {
+      "id": "voc-air1-b3-032",
+      "file": "vocabulary-air1-batch3.json",
+      "category": "connotation-precision",
+      "before": {
+        "prompt": "Which adjective presents continued effort positively, without implying unreasonable refusal to change?",
+        "options": [
+          "Obstinate",
+          "Pig-headed",
+          "Recalcitrant",
+          "Intransigent",
+          "Persistent"
+        ],
+        "answer": "Persistent",
+        "solution": "Persistent describes continued effort and can be approving. The other terms suggest stubbornness, defiance or unwillingness to compromise.",
+        "headword": "persistent"
+      },
+      "after": {
+        "prompt": "Which adjective can describe sustained effort approvingly in 'Her ___ efforts eventually succeeded', without necessarily implying unreasonable refusal to change?",
+        "options": [
+          "Obstinate",
+          "Pig-headed",
+          "Recalcitrant",
+          "Intransigent",
+          "Persistent"
+        ],
+        "answer": "Persistent",
+        "solution": "Persistent means continuing despite difficulty and can be positive in this context. Obstinate, pig-headed, recalcitrant and intransigent more specifically suggest stubbornness, defiance or refusal to compromise.",
+        "headword": "persistent"
+      }
+    },
+    {
+      "id": "voc-air1-b3-041",
+      "file": "vocabulary-air1-batch3.json",
+      "category": "competing-interpretation",
+      "before": {
+        "prompt": "A member formally chose not to cast a vote although she was entitled to do so. Which verb most precisely describes her action?",
+        "options": [
+          "Dissented",
+          "Abstained",
+          "Objected",
+          "Recused",
+          "Ratified"
+        ],
+        "answer": "Abstained",
+        "solution": "Abstain is the specific voting term for not casting a vote. Dissent and objection express opposition, recusal is withdrawal from participation usually for a conflict, and ratification confirms approval.",
+        "headword": "abstain / refrain"
+      },
+      "after": {
+        "prompt": "A member took part in the debate, had no conflict of interest and remained eligible to vote, but formally chose to cast neither a supporting nor an opposing vote. Which verb most precisely describes her action?",
+        "options": [
+          "Dissented",
+          "Abstained",
+          "Objected",
+          "Recused",
+          "Ratified"
+        ],
+        "answer": "Abstained",
+        "solution": "Abstain means deliberately refrain from voting. Recusal involves withdrawing from participation, commonly because of a conflict of interest. Dissent and objection indicate opposition; ratification signifies approval.",
+        "headword": "abstain / refrain"
+      }
+    },
+    {
+      "id": "voc-air1-b4-031",
+      "file": "vocabulary-air1-batch4.json",
+      "category": "repeated-lexical-target",
+      "before": {
+        "prompt": "A person who compiles or edits dictionaries is a:",
+        "options": [
+          "Calligrapher",
+          "Cartographer",
+          "Biographer",
+          "Lexicographer",
+          "Choreographer"
+        ],
+        "answer": "Lexicographer",
+        "solution": "A lexicographer works on dictionaries. The distractors concern decorative writing, maps, life accounts and dance composition.",
+        "headword": "lexicographer"
+      },
+      "after": {
+        "prompt": "A specialist who studies the origins and historical development of words is an:",
+        "options": [
+          "Calligrapher",
+          "Cartographer",
+          "Biographer",
+          "Etymologist",
+          "Choreographer"
+        ],
+        "answer": "Etymologist",
+        "solution": "An etymologist investigates word origins and historical development. A calligrapher produces decorative writing, a cartographer makes maps, a biographer writes life accounts, and a choreographer designs dance movements.",
+        "headword": "etymologist"
+      }
+    },
+    {
+      "id": "voc-air1-b4-042",
+      "file": "vocabulary-air1-batch4.json",
+      "category": "repeated-spelling-target",
+      "before": {
+        "prompt": "Select the correctly spelled adjective meaning careful and diligent.",
+        "options": [
+          "Consciencious",
+          "Conscentious",
+          "Conscientous",
+          "Conscietious",
+          "Conscientious"
+        ],
+        "answer": "Conscientious",
+        "solution": "Conscientious is spelled con-scien-tious. The alternatives omit or replace letters in the middle or ending.",
+        "headword": "conscientious"
+      },
+      "after": {
+        "prompt": "Select the standard spelling of the verb meaning provide space or lodging for someone.",
+        "options": [
+          "Acommodate",
+          "Accomodate",
+          "Accommadate",
+          "Accommmodate",
+          "Accommodate"
+        ],
+        "answer": "Accommodate",
+        "solution": "Accommodate has double c and double m: ac-com-mo-date. The other options omit a repeated consonant or insert an extra letter.",
+        "headword": "accommodate"
+      }
+    },
+    {
+      "id": "voc-air1-b5-001",
+      "file": "vocabulary-air1-batch5.json",
+      "category": "collocation-precision",
+      "before": {
+        "prompt": "The mediator sought to ___ the competing demands into an acceptable agreement.",
+        "options": [
+          "accentuate",
+          "duplicate",
+          "reconcile",
+          "prolong",
+          "disregard"
+        ],
+        "answer": "reconcile",
+        "solution": "Reconcile means bring conflicting demands into agreement; the alternatives emphasise, repeat, extend or ignore them.",
+        "headword": "reconcile"
+      },
+      "after": {
+        "prompt": "The mediator sought to ___ the competing demands so that both parties could accept the resulting agreement.",
+        "options": [
+          "accentuate",
+          "duplicate",
+          "reconcile",
+          "prolong",
+          "disregard"
+        ],
+        "answer": "reconcile",
+        "solution": "Reconcile means bring incompatible demands or views into agreement. Accentuate emphasises differences, duplicate repeats, prolong extends, and disregard ignores them.",
+        "headword": "reconcile"
+      }
+    },
+    {
+      "id": "voc-air1-b5-037",
+      "file": "vocabulary-air1-batch5.json",
+      "category": "confusable-ambiguity",
+      "before": {
+        "prompt": "The mediator attempted to ___ the escalating tension before talks resumed.",
+        "options": [
+          "diffuse",
+          "deface",
+          "defuse",
+          "fuse",
+          "infuse"
+        ],
+        "answer": "defuse",
+        "solution": "Defuse means reduce dangerous tension. Diffuse means spread; deface damages appearance, fuse joins, and infuse introduces a quality.",
+        "headword": "defuse / diffuse"
+      },
+      "after": {
+        "prompt": "The mediator attempted to ___ the escalating dispute by making it less hostile, not by spreading the participants' concerns more widely.",
+        "options": [
+          "diffuse",
+          "deface",
+          "defuse",
+          "fuse",
+          "infuse"
+        ],
+        "answer": "defuse",
+        "solution": "Defuse means make a dangerous or tense situation less threatening. Diffuse primarily means spread or disperse; its figurative uses can overlap in some contexts, but the explicit meaning here is reducing hostility. Deface damages appearance, fuse joins, and infuse introduces a quality.",
+        "headword": "defuse / diffuse"
+      }
+    },
+    {
+      "id": "voc-air1-b6-038",
+      "file": "vocabulary-air1-batch6.json",
+      "category": "definition-precision",
+      "before": {
+        "prompt": "Early intervention helped arrest the deterioration of the building. Meaning?",
+        "options": [
+          "Take a person into custody",
+          "Attract public attention to",
+          "Measure the dimensions of",
+          "Stop or slow the progression of",
+          "Accelerate the process of"
+        ],
+        "answer": "Stop or slow the progression of",
+        "solution": "Arrest deterioration means check or halt its progression. The criminal-custody sense and other distractors do not fit the context.",
+        "headword": "arrest"
+      },
+      "after": {
+        "prompt": "Early intervention helped arrest the deterioration of the building. Meaning?",
+        "options": [
+          "Take a person into custody",
+          "Attract public attention to",
+          "Measure the dimensions of",
+          "Halt the progression of",
+          "Accelerate the process of"
+        ],
+        "answer": "Halt the progression of",
+        "solution": "In this context arrest means stop or halt the process of deterioration. Slowing it is a weaker claim and is not the exact lexical meaning being tested. The criminal-custody sense and other choices do not fit.",
+        "headword": "arrest"
+      }
+    },
+    {
+      "id": "voc-air1-b7-037",
+      "file": "vocabulary-air1-batch7.json",
+      "category": "definition-precision",
+      "before": {
+        "prompt": "Which verb is most appropriate in a formal declaration meaning live permanently at a given address?",
+        "options": [
+          "Hang out",
+          "Crash",
+          "Reside",
+          "Drop by",
+          "Loiter"
+        ],
+        "answer": "Reside",
+        "solution": "Reside is the formal verb meaning live at a place. The alternatives are informal or describe temporary presence.",
+        "headword": "reside"
+      },
+      "after": {
+        "prompt": "Which verb is most appropriate in a formal declaration meaning live at a specified address as one's place of residence?",
+        "options": [
+          "Hang out",
+          "Crash",
+          "Reside",
+          "Drop by",
+          "Loiter"
+        ],
+        "answer": "Reside",
+        "solution": "Reside means live or have one's home in a place; it does not require lifelong or permanent residence. The other choices are informal or denote a brief visit or presence.",
+        "headword": "reside"
+      }
+    },
+    {
+      "id": "voc-air1-b8-022",
+      "file": "vocabulary-air1-batch8.json",
+      "category": "confusable-context",
+      "before": {
+        "prompt": "The change in temperature may ___ the accuracy of the measurements.",
+        "options": [
+          "effect",
+          "effective",
+          "affect",
+          "affection",
+          "effectively"
+        ],
+        "answer": "affect",
+        "solution": "Affect as a verb means influence. Effect as a verb means bring about; the remaining options are an adjective, a noun and an adverb.",
+        "headword": "affect / effect"
+      },
+      "after": {
+        "prompt": "The change in temperature may ___ the accuracy of the measurements, making them less reliable than before.",
+        "options": [
+          "effect",
+          "effective",
+          "affect",
+          "affection",
+          "effectively"
+        ],
+        "answer": "affect",
+        "solution": "Affect means influence or alter; the change reduces existing accuracy. Effect as a verb means bring about, not influence an existing property. Effective, affection and effectively have incompatible word forms.",
+        "headword": "affect / effect"
+      }
+    }
+  ],
+  "limitations": [
+    "Read timed stems, options and keys; checked flagged explanations, not all unchanged explanations.",
+    "Two repeated timed lexical targets were replaced with new targets in the same concept and format. Other repeated words may serve distinct learning objectives; cross-chapter semantic deduplication is pending.",
+    "Question IDs, difficulty and answer positions retained. Historical attempts for edited questions, especially the two replacement targets, may refer to earlier content.",
+    "Source labels denote pattern-inspired original questions, not authenticated PYQs; no independent dictionary-by-dictionary verification or learner calibration was performed."
+  ]
+}

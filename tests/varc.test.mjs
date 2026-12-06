@@ -860,3 +860,15 @@ test('Grammar and Sentence Correction editorial review: formal usage and meaning
   }
  }
 });
+
+
+test('Vocabulary editorial review: precise meanings, contextual disambiguation and replacement targets',()=>{
+ const review=read('varc/vocabulary-editorial-review.json'),bank=['vocabulary-practice',...Array.from({length:8},(_,i)=>'vocabulary-air1-batch'+(i+1))].flatMap(f=>read('varc/'+f+'.json'));
+ assert.equal(bank.length,400);assert.equal(review.scope.timedItemsScreened,400);assert.equal(review.scope.correctedItems,13);assert.equal(review.changes.length,13);assert.equal(new Set(review.changes.map(c=>c.id)).size,13);
+ const byId=id=>bank.find(q=>q.id===id);
+ for(const c of review.changes){const q=byId(c.id);assert.ok(q,c.id);assert.equal(q.prompt,c.after.prompt);assert.deepEqual(q.options,c.after.options);assert.equal(q.answer,c.after.answer);assert.equal(q.solution,c.after.solution);assert.equal(q.headword,c.after.headword);assert.equal(q.options.indexOf(q.answer),c.before.options.indexOf(c.before.answer));}
+ assert.equal(byId('voc-air1-b1-018').answer,'Confirmed');assert.match(byId('voc-air1-b3-041').prompt,/remained eligible/);
+ assert.equal(byId('voc-air1-b4-031').answer,'Etymologist');assert.equal(byId('voc-air1-b4-042').answer,'Accommodate');
+ assert.equal(byId('voc-air1-b6-038').answer,'Halt the progression of');assert.match(byId('voc-air1-b7-037').solution,/does not require lifelong or permanent residence/);
+ assert.match(byId('voc-air1-b8-022').prompt,/less reliable/);
+});
