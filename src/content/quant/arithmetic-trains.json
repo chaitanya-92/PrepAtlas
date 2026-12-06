@@ -306,21 +306,21 @@
         "seconds": 40,
         "example": "A train crosses platforms of 120 m and 270 m in 20 s and 30 s at constant speed. Find train length in metres.",
         "answer": "180",
-        "solution": "v=(270−120)/(30−20)=15; L=15×20−120=180 m.",
+        "solution": "L+120=v×20; L+270=v×30. Subtract: 150=v×10; speed=15 m/s. L=15×20−120=180 m. Check second crossing: (180+270)/15=30 s.",
         "variant": {
           "question": "A train crosses platforms of 160 m and 360 m in 20 s and 30 s at constant speed. Find train length in metres.",
           "answer": "240",
-          "solution": "v=(360−160)/(30−20)=20; L=20×20−160=240 m."
+          "solution": "L+160=v×20; L+360=v×30. Subtract: 200=v×10; speed=20 m/s. L=20×20−160=240 m. Check second crossing: (240+360)/20=30 s."
         },
         "advanced": {
           "question": "A train crosses platforms of 150 m and 400 m in 20 s and 30 s at constant speed. Find train length in metres.",
           "answer": "350",
-          "solution": "v=(400−150)/(30−20)=25; L=25×20−150=350 m."
+          "solution": "L+150=v×20; L+400=v×30. Subtract: 250=v×10; speed=25 m/s. L=25×20−150=350 m. Check second crossing: (350+400)/25=30 s."
         },
         "check": {
           "question": "A train crosses platforms of 144 m and 324 m in 20 s and 30 s at constant speed. Find train length in metres.",
           "answer": "216",
-          "feedback": "v=(324−144)/(30−20)=18; L=18×20−144=216 m."
+          "feedback": "L+144=v×20; L+324=v×30. Subtract: 180=v×10; speed=18 m/s. L=18×20−144=216 m. Check second crossing: (216+324)/18=30 s."
         }
       },
       {
