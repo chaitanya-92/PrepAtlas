@@ -1,37 +1,39 @@
-import {useState,createElement} from 'react';
+import {useState,useRef} from 'react';
 import type {ReactNode} from 'react';
+import katex from 'katex';
+import 'katex/dist/katex.min.css';
+import {validProfile} from '../content/profile-sessions.mjs';
 
-// Explicit TeX is supported through a safe, offline subset rendered as native MathML.
-// Unrecognized input is preserved instead of guessing mathematical meaning.
-type Node={tag:string;children?:Node[];text?:string};
-const atom=(tag:string,text:string):Node=>({tag,text});
-function parse(source:string):Node[]|null{
- let i=0;
- function group():Node[]{if(source[i]!=='{')throw Error('Expected group');i++;const result=sequence('}');if(source[i++]!=='}')throw Error('Unclosed group');return result}
- function sequence(end=''):Node[]{const out:Node[]=[];while(i<source.length&&source[i]!==end){
- const c=source[i++];
- if(/\s/.test(c))continue;
- if(c==='\\'){const name=source.slice(i).match(/^[a-zA-Z]+/)?.[0];if(!name)throw Error('Unknown command');i+=name.length;
- if(name==='frac'){out.push({tag:'mfrac',children:[{tag:'mrow',children:group()},{tag:'mrow',children:group()}]});continue}
- if(name==='sqrt'){out.push({tag:'msqrt',children:group()});continue}
- const commands:Record<string,string>={times:'×',div:'÷',pm:'±',le:'≤',ge:'≥',neq:'≠',approx:'≈',cdot:'·',pi:'π',alpha:'α',beta:'β',theta:'θ',infty:'∞',sum:'∑'};
- if(!(name in commands))throw Error('Unsupported command');out.push(atom(/^(pi|alpha|beta|theta)$/.test(name)?'mi':'mo',commands[name]));continue}
- if(c==='^'||c==='_'){const base=out.pop();if(!base)throw Error('Missing base');const exponent=source[i]==='{'?group():[atom('mn',source[i++]??'')];out.push({tag:c==='^'?'msup':'msub',children:[base,{tag:'mrow',children:exponent}]});continue}
- if(c==='{'){i--;out.push({tag:'mrow',children:group()});continue}
- if(c==='}')throw Error('Unexpected group');
- if(/[0-9.]/.test(c)){const rest=source.slice(i).match(/^[0-9.]*/)?.[0]??'';i+=rest.length;out.push(atom('mn',c+rest));continue}
- out.push(atom(/[a-zA-Zα-ω]/.test(c)?'mi':'mo',c));
- }return out}
- try{const result=sequence();return i===source.length&&result.length?result:null}catch{return null}
-}
-const render=(n:Node,key:number):ReactNode=>createElement(n.tag,{key},n.text??n.children?.map(render));
 export function MathText({text}:{text:string}){
- // Only explicit delimiters trigger parsing; existing prose stays intact.
- return <>{text.split(/(\$\$[^$\n]+\$\$|\$[^$\n]+\$)/g).map((part,i)=>{if(!part.startsWith('$')||!part.endsWith('$'))return part;const source=part.replace(/^\$\$?|\$\$?$/g,'');const nodes=parse(source);return nodes?createElement('math',{key:i,display:part.startsWith('$')?'block':'inline','aria-label':source},createElement('mrow',null,nodes.map(render))):part})}</>
+ const pattern=/(\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$[^$\n]+?\$)/g;
+ return <>{text.split(pattern).map((part,i)=>{
+ const display=part.startsWith('$$')||part.startsWith('\\[');
+ const delimited=display||part.startsWith('\\(')||(part.startsWith('$')&&part.endsWith('$')&&part.length>2);
+ if(!delimited)return part;
+ const source=part.slice(display||part.startsWith('\\(')?2:1,display||part.startsWith('\\(')?-2:-1);
+ try{return <span key={i} className={display?'sc-math-display':'sc-math-inline'} dangerouslySetInnerHTML={{__html:katex.renderToString(source,{displayMode:display,throwOnError:true,trust:false,strict:'warn',maxExpand:1000,maxSize:20,output:'htmlAndMathml'})}}/>}catch{return <span key={i} title="Formula requires editorial review">{part}</span>}
+ })}</>
 }
+type Mark={start:number;end:number};
+function readMarks(key:string,total:number):Mark[]{try{const data=JSON.parse(localStorage.getItem(key)||'[]');return Array.isArray(data)?data.filter((x:Mark)=>Number.isInteger(x?.start)&&Number.isInteger(x?.end)&&x.start>=0&&x.end>x.start&&x.end<=total):[]}catch{return []}}
+function mergeMarks(marks:Mark[]):Mark[]{const out:Mark[]=[];for(const m of [...marks].sort((a,b)=>a.start-b.start)){const last=out.at(-1);if(last&&m.start<=last.end)last.end=Math.max(last.end,m.end);else out.push({...m})}return out}
 export function HighlightablePassage({paragraphs}:{paragraphs:string[]}){
- const [marks,setMarks]=useState<number[]>([]);
- return <div className="sc-reading"><div className="sc-reading-tools"><small>Select a paragraph to highlight it.</small><button type="button" className="secondary" disabled={!marks.length} onClick={()=>setMarks([])}>Clear highlights</button></div>{paragraphs.map((p,i)=><div key={i} className={'sc-highlight-row'+(marks.includes(i)?' sc-marked':'')}><button type="button" className="secondary sc-mark-button" aria-label={'Highlight paragraph '+(i+1)} aria-pressed={marks.includes(i)} onClick={()=>setMarks(old=>old.includes(i)?old.filter(n=>n!==i):[...old,i])}>{i+1}</button><p>{p}</p></div>)}</div>
+ const source=paragraphs.join('\n\n');
+ let profile='main';try{profile=validProfile(localStorage.getItem('prepatlas.active-profile'))}catch{}
+ // Exact text identity prevents stale offsets after a passage is edited.
+ const key='prepatlas.highlights.v2:'+profile+':'+source;
+ const [marks,setMarks]=useState<Mark[]>(()=>readMarks(key,source.length));
+ const [pending,setPending]=useState<Mark|null>(null);
+ const [notice,setNotice]=useState('');
+ const root=useRef<HTMLDivElement>(null);
+ function capture(){const selection=window.getSelection();if(!selection||selection.isCollapsed||!root.current||!selection.rangeCount){setPending(null);return}const range=selection.getRangeAt(0);const a=range.startContainer,b=range.endContainer;const paragraph=(node:Node)=>(node.nodeType===Node.ELEMENT_NODE?node as Element:node.parentElement)?.closest<HTMLElement>('[data-passage-offset]');
+ const first=paragraph(a),last=paragraph(b);if(!first||!last||!root.current.contains(first)||!root.current.contains(last)){setPending(null);return}
+ const offset=(element:HTMLElement,node:Node,n:number)=>{const r=document.createRange();r.selectNodeContents(element);r.setEnd(node,n);return Number(element.dataset.passageOffset)+r.toString().length};
+ const start=offset(first,a,range.startOffset),end=offset(last,b,range.endOffset);setPending(end>start?{start,end}:null)}
+ function save(next:Mark[]){setMarks(next);try{localStorage.setItem(key,JSON.stringify(next));setNotice('Highlights saved on this device.')}catch{setNotice('Storage unavailable. Highlights may not survive closing the app.')}setPending(null);window.getSelection()?.removeAllRanges()}
+ function pieces(p:string,offset:number){const bounds=[...new Set([0,p.length,...marks.flatMap(m=>[Math.max(0,Math.min(p.length,m.start-offset)),Math.max(0,Math.min(p.length,m.end-offset))])])].sort((a,b)=>a-b);return bounds.slice(0,-1).map((a,i)=>{const b=bounds[i+1];const text=p.slice(a,b);return marks.some(m=>m.start<=offset+a&&m.end>=offset+b)?<mark key={a}>{text}</mark>:<span key={a}>{text}</span>})}
+ let offset=0;
+ return <div className="sc-reading"><div className="sc-reading-tools"><small>Select words with your mouse or keyboard.</small><button type="button" className="secondary" onMouseDown={e=>e.preventDefault()} disabled={!pending} onClick={()=>pending&&save(mergeMarks([...marks,pending]))}>Highlight</button><button type="button" className="secondary" onMouseDown={e=>e.preventDefault()} disabled={!pending} onClick={()=>pending&&save(marks.flatMap(m=>m.end<=pending.start||m.start>=pending.end?[m]:[{start:m.start,end:Math.min(m.end,pending.start)},{start:Math.max(m.start,pending.end),end:m.end}].filter(x=>x.end>x.start)))}>Remove selection</button><button type="button" className="secondary" disabled={!marks.length} onClick={()=>save([])}>Clear all</button></div><div ref={root} onMouseUp={capture} onKeyUp={capture} onTouchEnd={capture}>{paragraphs.map((p,i)=>{const at=offset;offset+=p.length+2;return <p key={i} data-passage-offset={at}>{pieces(p,at)}</p>})}</div><small role="status">{notice}</small></div>
 }
 export function Derivation({steps}:{steps:ReactNode[]}){
  const [visible,setVisible]=useState(1);
