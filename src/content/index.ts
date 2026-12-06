@@ -88,6 +88,7 @@ import freshLR3 from './lr-fresh-classification.json';
 import freshLR4 from './lr-fresh-coding.json';
 import freshLR5 from './lr-fresh-relations.json';
 import freshLR6 from './lr-fresh-final.json';
+import depthSeries from './lr-depth-series.json';
 import lrSets from './lr-sets.json';
 import verbalLR from './lr-verbal-practice.json';
 import advancedLR from './lr-advanced-practice.json';
@@ -120,6 +121,7 @@ export const practiceBanks=[{id:'number-series',title:'Number Series',subject:'L
 const conceptTitle=new Map(concepts.filter(c=>c.subject==='Logical Reasoning').map(c=>[c.id,c.title]));
 const freshLR:Question[]=[...freshLR0,...freshLR1,...freshLR2,...freshLR3,...freshLR4,...freshLR5,...freshLR6];
 const allLR:Question[]=([...lrPractice,...advancedLR,...verbalLR,...freshLR] as Question[]).map(q=>{const concept=primaryLRConcept(q);return {...q,concept,type:q.source==='fresh-concept'||q.id.startsWith('lr-verbal-')?conceptTitle.get(concept||'')||q.type:q.type}});
+allLR.push(...depthSeries as Question[]);
 const expandedLR=curriculum[0].chapters.map((title,i)=>({id:'lr-'+(i+1),title,subject:'Logical Reasoning',questions:allLR.filter(q=>q.chapter===title)}));
 practiceBanks.splice(1,0,...expandedLR);
 export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({...q,chapter:q.chapter||b.title})));

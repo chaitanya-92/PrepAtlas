@@ -1,0 +1,1 @@
+export type WeightRow={topic:string;count:number};export type WeightRecord={total:number;rows:WeightRow[]};export function distribution(record:WeightRecord):WeightRow[];export function topSlices(rows:WeightRow[],n?:number):WeightRow[];
