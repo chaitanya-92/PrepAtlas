@@ -80,3 +80,6 @@ Eight concepts, 20 complete shared datasets, 80 timed original MCQs and 32 lesso
 
 ### Data Interpretation — pie charts
 Eight concepts, 20 complete shared datasets, 80 timed original MCQs and 32 lesson exercises. Covers percentages and angles, sector counts, inverse totals, unequal totals, combined shares, growth, income and expense, and margins. Reusable SVG pie chart includes degree and percentage labels, side-by-side pies, accessible tables and category legends. Reference calculations verified 112 answers; generated variants, full build/browser testing and external difficulty calibration remain pending.
+
+### Data Interpretation — caselets
+Eight concepts, 20 complete paragraph-based datasets, 80 timed original MCQs and 32 lesson exercises. Covers ratio allocation, transfers, two-way classification, conditional percentages, weighted scores, missing group averages, simultaneous cost constraints, profit margins and fixed-quantity price scenarios. Reconstructed tables appear in lesson worked solutions and submitted-set reviews, not in question stimuli. Includes reference regression and balanced answer positions. Datasets contain generated structural variants; external calibration and full build/browser verification remain pending.
