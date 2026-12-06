@@ -1,0 +1,170 @@
+{
+  "QA05-17-1": {
+    "steps": [
+      "Recover fixed sum",
+      "Apply balancing or restriction",
+      "Calculate optimum"
+    ],
+    "prevention": "Do not assume a square is feasible under a specified ratio or integer restriction.",
+    "trace": [
+      "Half perimeter=17; breadth=34/6, length=34/3. Area=64.22."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Fixed perimeter and area optimisation",
+        "64.22"
+      ]
+    ]
+  },
+  "QA05-17-2": {
+    "steps": [
+      "Write 2x+y=F",
+      "Maximise product",
+      "Check lengths"
+    ],
+    "prevention": "Do not use the four-side perimeter formula.",
+    "trace": [
+      "2x+y=36; maximum when x=9, y=18. Area=162."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Three-sided fencing and constrained rectangles",
+        "162"
+      ]
+    ]
+  },
+  "QA05-18-1": {
+    "steps": [
+      "Identify permitted solid",
+      "Apply optimal proportion",
+      "Recover dimensions"
+    ],
+    "prevention": "A minimum-material claim assumes unrestricted positive dimensions and uniform material cost.",
+    "trace": [
+      "Minimum occurs at cube of edge ∛9261=21. TSA=6×21²=2646."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Minimum material for fixed volume",
+        "2646"
+      ]
+    ]
+  },
+  "QA05-18-2": {
+    "steps": [
+      "Identify cut dimensions",
+      "Calculate folded base",
+      "Compare feasible volumes"
+    ],
+    "prevention": "Do not claim the best listed cut is the continuous maximum.",
+    "trace": [
+      "Height=3; base=30×18. Volume=1620."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Sheet folding and box constraints",
+        "1620"
+      ]
+    ]
+  },
+  "QA05-19-1": {
+    "steps": [
+      "Find initial volume",
+      "Deduct wastage",
+      "Divide and floor"
+    ],
+    "prevention": "Do not round fractional object counts up or apply loss to linear dimensions.",
+    "trace": [
+      "Usable volume=0.8×15³; divide by 3³ and take floor: 100."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Conservation with material loss",
+        "100"
+      ]
+    ]
+  },
+  "QA05-19-2": {
+    "steps": [
+      "Separate components",
+      "Subtract known contribution",
+      "Solve for missing dimension"
+    ],
+    "prevention": "Do not confuse total height with cylinder height or count internal interfaces.",
+    "trace": [
+      "Subtract hemisphere volume 523908; divide by πr². Height=42."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Combined solids and inverse dimensions",
+        "42"
+      ]
+    ]
+  },
+  "QA05-20-1": {
+    "steps": [
+      "Calculate transferred or displaced volume",
+      "Divide by receiving base area",
+      "Check units and capacity"
+    ],
+    "prevention": "The level change depends on cross-sectional area, not container perimeter.",
+    "trace": [
+      "Transfer=36×18 cm³. Rise=648/24=27 cm."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Tank transfer and immersed objects",
+        "27"
+      ]
+    ]
+  },
+  "QA05-20-2": {
+    "steps": [
+      "Identify dimensional factors",
+      "Calculate separate cost components",
+      "Add or compare"
+    ],
+    "prevention": "A volume discount or area rate cannot be applied to the wrong dimensional quantity.",
+    "trace": [
+      "Surface=216; volume=216; total=648+432=1080."
+    ],
+    "table": [
+      [
+        "Method",
+        "Result"
+      ],
+      [
+        "Area-volume transformation and multi-rate costs",
+        "1080"
+      ]
+    ]
+  }
+}
