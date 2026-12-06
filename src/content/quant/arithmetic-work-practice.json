@@ -1,0 +1,682 @@
+[
+  {
+    "id": "QA01-32-1-P1",
+    "concept": "QA01-32-1",
+    "type": "Work rate and completion time",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "A finishes a job in 12 days. What percentage of the job is completed in 3 days?",
+    "options": [
+      22.5,
+      25,
+      27.5,
+      30,
+      32.5
+    ],
+    "answer": 25,
+    "solution": "3/12×100=25%."
+  },
+  {
+    "id": "QA01-32-1-P2",
+    "concept": "QA01-32-1",
+    "type": "Work rate and completion time",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "A finishes a job in 50 days. What percentage of the job is completed in 19 days?",
+    "options": [
+      38,
+      41.75,
+      45.5,
+      49.25,
+      34.25
+    ],
+    "answer": 38,
+    "solution": "19/50×100=38%."
+  },
+  {
+    "id": "QA01-32-2-P1",
+    "concept": "QA01-32-2",
+    "type": "LCM method for combined work",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A and B alone finish in 24 and 40 days. How many days together?",
+    "options": [
+      16.5,
+      18,
+      19.5,
+      13.5,
+      15
+    ],
+    "answer": 15,
+    "solution": "Total=120 units; rates=5, 3; time=120/(5+3)=15 days."
+  },
+  {
+    "id": "QA01-32-2-P2",
+    "concept": "QA01-32-2",
+    "type": "LCM method for combined work",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A and B alone finish in 30 and 45 days. How many days together?",
+    "options": [
+      21.5,
+      23.25,
+      16.25,
+      18,
+      19.75
+    ],
+    "answer": 18,
+    "solution": "Total=90 units; rates=3, 2; time=90/(3+2)=18 days."
+  },
+  {
+    "id": "QA01-32-3-P1",
+    "concept": "QA01-32-3",
+    "type": "Efficiency and time ratios",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A:B efficiency ratio is 9:5. A completes the same job in 25 days. Find B's completion time.",
+    "options": [
+      58.5,
+      40.5,
+      45,
+      49.5,
+      54
+    ],
+    "answer": 45,
+    "solution": "B time=25×9/5=45 days."
+  },
+  {
+    "id": "QA01-32-3-P2",
+    "concept": "QA01-32-3",
+    "type": "Efficiency and time ratios",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A:B efficiency ratio is 8:3. A completes the same job in 18 days. Find B's completion time.",
+    "options": [
+      43.25,
+      48,
+      52.75,
+      57.5,
+      62.25
+    ],
+    "answer": 48,
+    "solution": "B time=18×8/3=48 days."
+  },
+  {
+    "id": "QA01-32-4-P1",
+    "concept": "QA01-32-4",
+    "type": "Percentage change in productivity",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A job takes 40 days at usual efficiency. Productivity increases by 60%. Find new duration.",
+    "options": [
+      25,
+      27.5,
+      30,
+      32.5,
+      22.5
+    ],
+    "answer": 25,
+    "solution": "40×100/160=25 days."
+  },
+  {
+    "id": "QA01-32-4-P2",
+    "concept": "QA01-32-4",
+    "type": "Percentage change in productivity",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A job takes 42 days at usual efficiency. Productivity decreases by 30%. Find new duration.",
+    "options": [
+      66,
+      72,
+      78,
+      54,
+      60
+    ],
+    "answer": 60,
+    "solution": "42×100/70=60 days."
+  },
+  {
+    "id": "QA01-33-1-P1",
+    "concept": "QA01-33-1",
+    "type": "Three workers together",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A, B and C alone take 30, 60 and 60 days. Find days when all work together.",
+    "options": [
+      18,
+      19.5,
+      13.5,
+      15,
+      16.5
+    ],
+    "answer": 15,
+    "solution": "Total=60; daily units=2+1+1; time=15 days."
+  },
+  {
+    "id": "QA01-33-1-P2",
+    "concept": "QA01-33-1",
+    "type": "Three workers together",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A, B and C alone take 40, 40 and 20 days. Find days when all work together.",
+    "options": [
+      13,
+      9,
+      10,
+      11,
+      12
+    ],
+    "answer": 10,
+    "solution": "Total=40; daily units=1+1+2; time=10 days."
+  },
+  {
+    "id": "QA01-33-2-P1",
+    "concept": "QA01-33-2",
+    "type": "Recovering an unknown worker's rate",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A alone takes 40 days; A and B together take 24 days. How many days for B alone?",
+    "options": [
+      54,
+      60,
+      66,
+      72,
+      78
+    ],
+    "answer": 60,
+    "solution": "40×24/(40−24)=60 days."
+  },
+  {
+    "id": "QA01-33-2-P2",
+    "concept": "QA01-33-2",
+    "type": "Recovering an unknown worker's rate",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A alone takes 45 days; A and B together take 30 days. How many days for B alone?",
+    "options": [
+      90,
+      99,
+      108,
+      117,
+      81
+    ],
+    "answer": 90,
+    "solution": "45×30/(45−30)=90 days."
+  },
+  {
+    "id": "QA01-33-3-P1",
+    "concept": "QA01-33-3",
+    "type": "Pairwise worker combinations",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "On a 5670-unit job, AB completes in 378 days, BC in 270 days and CA in 315 days. Find A's daily work units.",
+    "options": [
+      6.5,
+      7,
+      7.5,
+      5.5,
+      6
+    ],
+    "answer": 6,
+    "solution": "A=(15+18−21)/2=6 units/day."
+  },
+  {
+    "id": "QA01-33-3-P2",
+    "concept": "QA01-33-3",
+    "type": "Pairwise worker combinations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "On a 4590-unit job, AB completes in 306 days, BC in 255 days and CA in 270 days. Find A's daily work units.",
+    "options": [
+      8.5,
+      9.25,
+      6.25,
+      7,
+      7.75
+    ],
+    "answer": 7,
+    "solution": "A=(15+17−18)/2=7 units/day."
+  },
+  {
+    "id": "QA01-33-4-P1",
+    "concept": "QA01-33-4",
+    "type": "Work completed in a partial period",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A alone takes 50 days. After working 17 days, what percentage of the job remains?",
+    "options": [
+      85.5,
+      59.5,
+      66,
+      72.5,
+      79
+    ],
+    "answer": 66,
+    "solution": "100×(50−17)/50=66%."
+  },
+  {
+    "id": "QA01-33-4-P2",
+    "concept": "QA01-33-4",
+    "type": "Work completed in a partial period",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A alone takes 12 days. After working 3 days, what percentage of the job remains?",
+    "options": [
+      67.5,
+      75,
+      82.5,
+      90,
+      97.5
+    ],
+    "answer": 75,
+    "solution": "100×(12−3)/12=75%."
+  },
+  {
+    "id": "QA01-34-1-P1",
+    "concept": "QA01-34-1",
+    "type": "One worker leaves before completion",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A and B alone take 30 and 45 days. Both work for 9 days, then B leaves. How many additional days does A need?",
+    "options": [
+      15,
+      16.5,
+      18,
+      19.5,
+      13.5
+    ],
+    "answer": 15,
+    "solution": "Remaining=1−9(1/30+1/45); A's remaining time=30×remaining=15 days."
+  },
+  {
+    "id": "QA01-34-1-P2",
+    "concept": "QA01-34-1",
+    "type": "One worker leaves before completion",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A and B alone take 40 and 60 days. Both work for 12 days, then B leaves. How many additional days does A need?",
+    "options": [
+      22,
+      24,
+      26,
+      18,
+      20
+    ],
+    "answer": 20,
+    "solution": "Remaining=1−12(1/40+1/60); A's remaining time=40×remaining=20 days."
+  },
+  {
+    "id": "QA01-34-2-P1",
+    "concept": "QA01-34-2",
+    "type": "Worker joins after a delay",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A alone takes 30 days; B alone takes 45. A starts and works 10 days alone, then B joins. Find additional days together.",
+    "options": [
+      14.5,
+      15.75,
+      10.75,
+      12,
+      13.25
+    ],
+    "answer": 12,
+    "solution": "Remaining=1−10/30; additional time=remaining/(1/30+1/45)=12."
+  },
+  {
+    "id": "QA01-34-2-P2",
+    "concept": "QA01-34-2",
+    "type": "Worker joins after a delay",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A alone takes 40 days; B alone takes 60. A starts and works 10 days alone, then B joins. Find additional days together.",
+    "options": [
+      23.25,
+      16.25,
+      18,
+      19.75,
+      21.5
+    ],
+    "answer": 18,
+    "solution": "Remaining=1−10/40; additional time=remaining/(1/40+1/60)=18."
+  },
+  {
+    "id": "QA01-34-3-P1",
+    "concept": "QA01-34-3",
+    "type": "Alternate-day work with full cycles",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "A does 10 units/day and B 5 units/day. They alternate days starting with A, on a 50-unit job. Find total days, allowing fractional final day.",
+    "options": [
+      5.75,
+      6.5,
+      7.25,
+      8,
+      8.75
+    ],
+    "answer": 6.5,
+    "solution": "Each two-day cycle=15 units. Apply full cycles, then 10 units/day for A and 5 for B in order; completion=6.5 days."
+  },
+  {
+    "id": "QA01-34-3-P2",
+    "concept": "QA01-34-3",
+    "type": "Alternate-day work with full cycles",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A does 8 units/day and B 12 units/day. They alternate days starting with A, on a 54-unit job. Find total days, allowing fractional final day.",
+    "options": [
+      5.5,
+      6,
+      6.5,
+      7,
+      5
+    ],
+    "answer": 5.5,
+    "solution": "Each two-day cycle=20 units. Apply full cycles, then 8 units/day for A and 12 for B in order; completion=5.5 days."
+  },
+  {
+    "id": "QA01-34-4-P1",
+    "concept": "QA01-34-4",
+    "type": "Fixed rotating worker schedule",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "A does 10 units/day for 2 consecutive days, then B does 20 units on the next day, repeating. A starts a 70-unit job. Find days to finish.",
+    "options": [
+      6,
+      6.5,
+      7,
+      5,
+      5.5
+    ],
+    "answer": 5.5,
+    "solution": "Cycle=3 days, capacity=40. Count cycles and remaining A/B work in sequence; total=5.5 days."
+  },
+  {
+    "id": "QA01-34-4-P2",
+    "concept": "QA01-34-4",
+    "type": "Fixed rotating worker schedule",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A does 6 units/day for 3 consecutive days, then B does 18 units on the next day, repeating. A starts a 45-unit job. Find days to finish.",
+    "options": [
+      6.5,
+      7,
+      5,
+      5.5,
+      6
+    ],
+    "answer": 5.5,
+    "solution": "Cycle=4 days, capacity=36. Count cycles and remaining A/B work in sequence; total=5.5 days."
+  },
+  {
+    "id": "QA01-35-1-P1",
+    "concept": "QA01-35-1",
+    "type": "Workers and days",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "At identical efficiency, 16 workers finish a job in 30 days. How many days for 24 workers?",
+    "options": [
+      26,
+      18,
+      20,
+      22,
+      24
+    ],
+    "answer": 20,
+    "solution": "16×30/24=20 days."
+  },
+  {
+    "id": "QA01-35-1-P2",
+    "concept": "QA01-35-1",
+    "type": "Workers and days",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "At identical efficiency, 40 workers finish a job in 21 days. How many days for 28 workers?",
+    "options": [
+      27,
+      30,
+      33,
+      36,
+      39
+    ],
+    "answer": 30,
+    "solution": "40×21/28=30 days."
+  },
+  {
+    "id": "QA01-35-2-P1",
+    "concept": "QA01-35-2",
+    "type": "Workers, days and hours",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "30 workers work 6 hours/day for 16 days. How many days for 24 equally efficient workers at 8 hours/day for the same job?",
+    "options": [
+      15,
+      16.5,
+      18,
+      19.5,
+      13.5
+    ],
+    "answer": 15,
+    "solution": "30×16×6/(24×8)=15 days."
+  },
+  {
+    "id": "QA01-35-2-P2",
+    "concept": "QA01-35-2",
+    "type": "Workers, days and hours",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "20 workers work 9 hours/day for 18 days. How many days for 30 equally efficient workers at 6 hours/day for the same job?",
+    "options": [
+      19.75,
+      21.5,
+      23.25,
+      16.25,
+      18
+    ],
+    "answer": 18,
+    "solution": "20×18×9/(30×6)=18 days."
+  },
+  {
+    "id": "QA01-35-3-P1",
+    "concept": "QA01-35-3",
+    "type": "Different-sized jobs and team productivity",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "20 workers produce 1440 units in 4 days at 6 h/day. How many units can 16 equally efficient workers produce in 5 days at 8 h/day?",
+    "options": [
+      2304,
+      2496,
+      1728,
+      1920,
+      2112
+    ],
+    "answer": 1920,
+    "solution": "Per worker-hour=1440/(20×4×6)=3; output=16×5×8×3=1920."
+  },
+  {
+    "id": "QA01-35-3-P2",
+    "concept": "QA01-35-3",
+    "type": "Different-sized jobs and team productivity",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "9 workers produce 2160 units in 6 days at 8 h/day. How many units can 12 equally efficient workers produce in 5 days at 6 h/day?",
+    "options": [
+      2340,
+      1620,
+      1800,
+      1980,
+      2160
+    ],
+    "answer": 1800,
+    "solution": "Per worker-hour=2160/(9×6×8)=5; output=12×5×6×5=1800."
+  },
+  {
+    "id": "QA01-35-4-P1",
+    "concept": "QA01-35-4",
+    "type": "Workforce changes mid-project",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "40 workers can finish a job in 20 days. After 8 days, team size changes to 60 workers of equal efficiency. Find additional days.",
+    "options": [
+      7.25,
+      8,
+      8.75,
+      9.5,
+      10.25
+    ],
+    "answer": 8,
+    "solution": "Total=800 worker-days; done=320; remaining=480/60=8 days."
+  },
+  {
+    "id": "QA01-35-4-P2",
+    "concept": "QA01-35-4",
+    "type": "Workforce changes mid-project",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "18 workers can finish a job in 30 days. After 10 days, team size changes to 24 workers of equal efficiency. Find additional days.",
+    "options": [
+      15,
+      16.5,
+      18,
+      19.5,
+      13.5
+    ],
+    "answer": 15,
+    "solution": "Total=540 worker-days; done=180; remaining=360/24=15 days."
+  },
+  {
+    "id": "QA01-36-1-P1",
+    "concept": "QA01-36-1",
+    "type": "Wages proportional to completed work",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A produces 7 units/day for 10 days; B produces 10 units/day for 7 days. ₹11200 wages are split by output. Find A's share.",
+    "options": [
+      6160,
+      6720,
+      7280,
+      5040,
+      5600
+    ],
+    "answer": 5600,
+    "solution": "Contribution ratio=70:70; A receives 11200×70/140=₹5600."
+  },
+  {
+    "id": "QA01-36-1-P2",
+    "concept": "QA01-36-1",
+    "type": "Wages proportional to completed work",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A produces 8 units/day for 6 days; B produces 12 units/day for 9 days. ₹7020 wages are split by output. Find A's share.",
+    "options": [
+      2592,
+      2808,
+      1944,
+      2160,
+      2376
+    ],
+    "answer": 2160,
+    "solution": "Contribution ratio=48:108; A receives 7020×48/156=₹2160."
+  },
+  {
+    "id": "QA01-36-2-P1",
+    "concept": "QA01-36-2",
+    "type": "Different daily working hours and efficiency",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A produces 6 units/hour for 9 h/day, B 9 units/hour for 6 h/day. Find combined output in 8 days.",
+    "options": [
+      1123.5,
+      777.5,
+      864,
+      950.5,
+      1037
+    ],
+    "answer": 864,
+    "solution": "Daily output=6×9+9×6=108; total=864."
+  },
+  {
+    "id": "QA01-36-2-P2",
+    "concept": "QA01-36-2",
+    "type": "Different daily working hours and efficiency",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A produces 12 units/hour for 5 h/day, B 8 units/hour for 8 h/day. Find combined output in 10 days.",
+    "options": [
+      1116,
+      1240,
+      1364,
+      1488,
+      1612
+    ],
+    "answer": 1240,
+    "solution": "Daily output=12×5+8×8=124; total=1240."
+  },
+  {
+    "id": "QA01-36-3-P1",
+    "concept": "QA01-36-3",
+    "type": "Work and rest schedules",
+    "difficulty": "Easy",
+    "expected": 45,
+    "prompt": "A works at 12 units/day for 2 days, rests for 1 days, and repeats. Starting with work, how many calendar days to finish 60 units?",
+    "options": [
+      7,
+      7.75,
+      8.5,
+      9.25,
+      6.25
+    ],
+    "answer": 7,
+    "solution": "Full cycles before final block=2, elapsed=6; remaining=12 units; total=7 days."
+  },
+  {
+    "id": "QA01-36-3-P2",
+    "concept": "QA01-36-3",
+    "type": "Work and rest schedules",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "A works at 4 units/day for 5 days, rests for 2 days, and repeats. Starting with work, how many calendar days to finish 52 units?",
+    "options": [
+      18.75,
+      20.5,
+      22.25,
+      15.25,
+      17
+    ],
+    "answer": 17,
+    "solution": "Full cycles before final block=2, elapsed=14; remaining=12 units; total=17 days."
+  },
+  {
+    "id": "QA01-36-4-P1",
+    "concept": "QA01-36-4",
+    "type": "Fractional job and scaled completion",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "A team completes 35% of a job in 14 days at constant rate. Find total days for the entire job.",
+    "options": [
+      48,
+      52,
+      36,
+      40,
+      44
+    ],
+    "answer": 40,
+    "solution": "14×100/35=40 days."
+  },
+  {
+    "id": "QA01-36-4-P2",
+    "concept": "QA01-36-4",
+    "type": "Fractional job and scaled completion",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "A team completes 80% of a job in 24 days at constant rate. Find total days for the entire job.",
+    "options": [
+      39,
+      27,
+      30,
+      33,
+      36
+    ],
+    "answer": 30,
+    "solution": "24×100/80=30 days."
+  }
+]
