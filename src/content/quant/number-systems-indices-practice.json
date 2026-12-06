@@ -1,0 +1,2092 @@
+[
+  {
+    "id": "QA02-24-1-P1",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "If (2^6)^3 × 2^5 / 2^2 = 2^k, find k.",
+    "options": [
+      21,
+      12,
+      25,
+      15,
+      22
+    ],
+    "answer": 21,
+    "solution": "k=6×3+5−2=21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P2",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "If (3^7)^4 × 3^1 / 3^3 = 3^k, find k.",
+    "options": [
+      9,
+      26,
+      32,
+      30,
+      27
+    ],
+    "answer": 26,
+    "solution": "k=7×4+1−3=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P3",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "If (4^8)^2 × 4^2 / 4^1 = 4^k, find k.",
+    "options": [
+      11,
+      19,
+      17,
+      15,
+      18
+    ],
+    "answer": 17,
+    "solution": "k=8×2+2−1=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P4",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "If (5^9)^3 × 5^3 / 5^2 = 5^k, find k.",
+    "options": [
+      13,
+      32,
+      26,
+      28,
+      29
+    ],
+    "answer": 28,
+    "solution": "k=9×3+3−2=28.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P5",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "If (2^10)^4 × 2^4 / 2^3 = 2^k, find k.",
+    "options": [
+      15,
+      47,
+      39,
+      42,
+      41
+    ],
+    "answer": 41,
+    "solution": "k=10×4+4−3=41.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P6",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "If (3^11)^2 × 3^5 / 3^1 = 3^k, find k.",
+    "options": [
+      26,
+      17,
+      28,
+      18,
+      27
+    ],
+    "answer": 26,
+    "solution": "k=11×2+5−1=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P7",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "If (4^12)^3 × 4^1 / 4^2 = 4^k, find k.",
+    "options": [
+      14,
+      35,
+      39,
+      37,
+      36
+    ],
+    "answer": 35,
+    "solution": "k=12×3+1−2=35.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P8",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "If (5^13)^4 × 5^2 / 5^3 = 5^k, find k.",
+    "options": [
+      16,
+      57,
+      51,
+      53,
+      52
+    ],
+    "answer": 51,
+    "solution": "k=13×4+2−3=51.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P9",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "If (2^14)^2 × 2^3 / 2^1 = 2^k, find k.",
+    "options": [
+      18,
+      32,
+      26,
+      30,
+      31
+    ],
+    "answer": 30,
+    "solution": "k=14×2+3−1=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-1-P10",
+    "concept": "QA02-24-1",
+    "type": "Laws of indices",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "If (3^15)^3 × 3^4 / 3^2 = 3^k, find k.",
+    "options": [
+      20,
+      51,
+      43,
+      48,
+      47
+    ],
+    "answer": 47,
+    "solution": "k=15×3+4−2=47.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P1",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Evaluate (6/7)^(−3) as a reduced fraction or integer.",
+    "options": [
+      "343/216",
+      "216/343",
+      "7/6",
+      "43/27",
+      "49/31"
+    ],
+    "answer": "343/216",
+    "solution": "Invert: (7/6)^3=343/216=343/216.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P2",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Evaluate (7/3)^(−4) as a reduced fraction or integer.",
+    "options": [
+      "2401/81",
+      "81/2401",
+      "3/7",
+      "82/2401",
+      "81/2402"
+    ],
+    "answer": "81/2401",
+    "solution": "Invert: (3/7)^4=81/2401=81/2401.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P3",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Evaluate (8/4)^(−2) as a reduced fraction or integer.",
+    "options": [
+      "4",
+      "1/2",
+      "1/4",
+      "17/64",
+      "16/65"
+    ],
+    "answer": "1/4",
+    "solution": "Invert: (4/8)^2=16/64=1/4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P4",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Evaluate (9/5)^(−3) as a reduced fraction or integer.",
+    "options": [
+      "729/125",
+      "5/9",
+      "14/81",
+      "125/729",
+      "25/146"
+    ],
+    "answer": "125/729",
+    "solution": "Invert: (5/9)^3=125/729=125/729.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P5",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Evaluate (10/6)^(−4) as a reduced fraction or integer.",
+    "options": [
+      "625/81",
+      "3/5",
+      "1297/10000",
+      "1296/10001",
+      "81/625"
+    ],
+    "answer": "81/625",
+    "solution": "Invert: (6/10)^4=1296/10000=81/625.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P6",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Evaluate (11/7)^(−2) as a reduced fraction or integer.",
+    "options": [
+      "49/121",
+      "121/49",
+      "7/11",
+      "50/121",
+      "49/122"
+    ],
+    "answer": "49/121",
+    "solution": "Invert: (7/11)^2=49/121=49/121.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P7",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Evaluate (12/3)^(−3) as a reduced fraction or integer.",
+    "options": [
+      "64",
+      "1/64",
+      "1/4",
+      "7/432",
+      "27/1729"
+    ],
+    "answer": "1/64",
+    "solution": "Invert: (3/12)^3=27/1728=1/64.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P8",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Evaluate (13/4)^(−4) as a reduced fraction or integer.",
+    "options": [
+      "28561/256",
+      "4/13",
+      "256/28561",
+      "257/28561",
+      "128/14281"
+    ],
+    "answer": "256/28561",
+    "solution": "Invert: (4/13)^4=256/28561=256/28561.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P9",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Evaluate (14/5)^(−2) as a reduced fraction or integer.",
+    "options": [
+      "196/25",
+      "5/14",
+      "13/98",
+      "25/196",
+      "25/197"
+    ],
+    "answer": "25/196",
+    "solution": "Invert: (5/14)^2=25/196=25/196.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-2-P10",
+    "concept": "QA02-24-2",
+    "type": "Zero and negative indices",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Evaluate (15/6)^(−3) as a reduced fraction or integer.",
+    "options": [
+      "125/8",
+      "2/5",
+      "217/3375",
+      "27/422",
+      "8/125"
+    ],
+    "answer": "8/125",
+    "solution": "Invert: (6/15)^3=216/3375=8/125.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P1",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate 216^(−1/3) as a reduced fraction or integer.",
+    "options": [
+      "1/6",
+      "6",
+      "216",
+      "7",
+      "8"
+    ],
+    "answer": "1/6",
+    "solution": "3th root=6, then power 1 gives 6. Take reciprocal. Result=1/6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P2",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate 2401^(2/4) as a reduced fraction or integer.",
+    "options": [
+      "7",
+      "49",
+      "1/49",
+      "4802",
+      "50"
+    ],
+    "answer": "49",
+    "solution": "4th root=7, then power 2 gives 49. Result=49.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P3",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate 64^(3/2) as a reduced fraction or integer.",
+    "options": [
+      "8",
+      "1/512",
+      "512",
+      "192",
+      "513"
+    ],
+    "answer": "512",
+    "solution": "2th root=8, then power 3 gives 512. Result=512.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P4",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate 729^(−4/3) as a reduced fraction or integer.",
+    "options": [
+      "9",
+      "6561",
+      "2916",
+      "1/6561",
+      "6562"
+    ],
+    "answer": "1/6561",
+    "solution": "3th root=9, then power 4 gives 6561. Take reciprocal. Result=1/6561.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P5",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate 10000^(1/4) as a reduced fraction or integer.",
+    "options": [
+      "1/10",
+      "10000",
+      "11",
+      "12",
+      "10"
+    ],
+    "answer": "10",
+    "solution": "4th root=10, then power 1 gives 10. Result=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P6",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate 121^(2/2) as a reduced fraction or integer.",
+    "options": [
+      "121",
+      "11",
+      "1/121",
+      "242",
+      "122"
+    ],
+    "answer": "121",
+    "solution": "2th root=11, then power 2 gives 121. Result=121.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P7",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate 1728^(−3/3) as a reduced fraction or integer.",
+    "options": [
+      "12",
+      "1/1728",
+      "1728",
+      "5184",
+      "1729"
+    ],
+    "answer": "1/1728",
+    "solution": "3th root=12, then power 3 gives 1728. Take reciprocal. Result=1/1728.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P8",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate 28561^(4/4) as a reduced fraction or integer.",
+    "options": [
+      "13",
+      "1/28561",
+      "28561",
+      "114244",
+      "28562"
+    ],
+    "answer": "28561",
+    "solution": "4th root=13, then power 4 gives 28561. Result=28561.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P9",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate 196^(1/2) as a reduced fraction or integer.",
+    "options": [
+      "1/14",
+      "196",
+      "15",
+      "14",
+      "16"
+    ],
+    "answer": "14",
+    "solution": "2th root=14, then power 1 gives 14. Result=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-24-3-P10",
+    "concept": "QA02-24-3",
+    "type": "Fractional indices and principal roots",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate 3375^(−2/3) as a reduced fraction or integer.",
+    "options": [
+      "15",
+      "225",
+      "6750",
+      "226",
+      "1/225"
+    ],
+    "answer": "1/225",
+    "solution": "3th root=15, then power 2 gives 225. Take reciprocal. Result=1/225.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P1",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Solve for real x: 27^x × 9^5 = 3^28.",
+    "options": [
+      6,
+      18,
+      11,
+      5,
+      7
+    ],
+    "answer": 6,
+    "solution": "3x+10=28; x=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P2",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Solve for real x: 256^x × 64^1 = 4^31.",
+    "options": [
+      28,
+      7,
+      8,
+      6,
+      9
+    ],
+    "answer": 7,
+    "solution": "4x+3=31; x=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P3",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Solve for real x: 4^x × 16^2 = 2^24.",
+    "options": [
+      16,
+      12,
+      8,
+      10,
+      7
+    ],
+    "answer": 8,
+    "solution": "2x+8=24; x=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P4",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Solve for real x: 27^x × 243^3 = 3^42.",
+    "options": [
+      27,
+      14,
+      12,
+      9,
+      8
+    ],
+    "answer": 9,
+    "solution": "3x+15=42; x=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P5",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve for real x: 256^x × 16^4 = 4^48.",
+    "options": [
+      40,
+      12,
+      14,
+      9,
+      10
+    ],
+    "answer": 10,
+    "solution": "4x+8=48; x=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P6",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve for real x: 4^x × 8^5 = 2^37.",
+    "options": [
+      11,
+      22,
+      16,
+      10,
+      12
+    ],
+    "answer": 11,
+    "solution": "2x+15=37; x=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P7",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve for real x: 27^x × 81^1 = 3^40.",
+    "options": [
+      36,
+      12,
+      13,
+      11,
+      14
+    ],
+    "answer": 12,
+    "solution": "3x+4=40; x=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P8",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve for real x: 256^x × 1024^2 = 4^62.",
+    "options": [
+      52,
+      15,
+      13,
+      12,
+      14
+    ],
+    "answer": 13,
+    "solution": "4x+10=62; x=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P9",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve for real x: 4^x × 4^3 = 2^34.",
+    "options": [
+      28,
+      17,
+      13,
+      14,
+      15
+    ],
+    "answer": 14,
+    "solution": "2x+6=34; x=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-1-P10",
+    "concept": "QA02-25-1",
+    "type": "Exponential equations",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Solve for real x: 27^x × 27^4 = 3^57.",
+    "options": [
+      45,
+      19,
+      14,
+      16,
+      15
+    ],
+    "answer": 15,
+    "solution": "3x+12=57; x=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P1",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Write the ratio 27^6/81^3 as 3^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      6,
+      -6,
+      30,
+      18,
+      3
+    ],
+    "answer": 6,
+    "solution": "First exponent=18; second=12; difference=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P2",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Write the ratio 256^7/16^4 as 4^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      -20,
+      20,
+      36,
+      28,
+      3
+    ],
+    "answer": 20,
+    "solution": "First exponent=28; second=8; difference=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P3",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Write the ratio 4^8/8^5 as 2^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      -1,
+      31,
+      1,
+      16,
+      3
+    ],
+    "answer": 1,
+    "solution": "First exponent=16; second=15; difference=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P4",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Write the ratio 27^9/81^6 as 3^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      -3,
+      51,
+      27,
+      3,
+      4
+    ],
+    "answer": 3,
+    "solution": "First exponent=27; second=24; difference=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P5",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Write the ratio 256^10/16^2 as 4^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      -36,
+      44,
+      40,
+      8,
+      36
+    ],
+    "answer": 36,
+    "solution": "First exponent=40; second=4; difference=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P6",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Write the ratio 4^11/8^3 as 2^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      13,
+      -13,
+      31,
+      22,
+      8
+    ],
+    "answer": 13,
+    "solution": "First exponent=22; second=9; difference=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P7",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Write the ratio 27^12/81^4 as 3^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      -20,
+      20,
+      52,
+      36,
+      8
+    ],
+    "answer": 20,
+    "solution": "First exponent=36; second=16; difference=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P8",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Write the ratio 256^13/16^5 as 4^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      -42,
+      62,
+      42,
+      52,
+      8
+    ],
+    "answer": 42,
+    "solution": "First exponent=52; second=10; difference=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P9",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Write the ratio 4^14/8^6 as 2^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      -10,
+      46,
+      28,
+      10,
+      8
+    ],
+    "answer": 10,
+    "solution": "First exponent=28; second=18; difference=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-25-2-P10",
+    "concept": "QA02-25-2",
+    "type": "Comparing powers with a common base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Write the ratio 27^15/81^2 as 3^k. Find k, the signed exponent difference used to compare the two powers.",
+    "options": [
+      -37,
+      53,
+      45,
+      13,
+      37
+    ],
+    "answer": 37,
+    "solution": "First exponent=45; second=8; difference=37.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P1",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "If √252=k√7, find positive integer k.",
+    "options": [
+      6,
+      36,
+      7,
+      5,
+      252
+    ],
+    "answer": 6,
+    "solution": "252=6²×7; k=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P2",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "If √490=k√10, find positive integer k.",
+    "options": [
+      49,
+      7,
+      10,
+      8,
+      6
+    ],
+    "answer": 7,
+    "solution": "490=7²×10; k=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P3",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "If √704=k√11, find positive integer k.",
+    "options": [
+      64,
+      11,
+      8,
+      9,
+      7
+    ],
+    "answer": 8,
+    "solution": "704=8²×11; k=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P4",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "If √52=k√13, find positive integer k.",
+    "options": [
+      4,
+      13,
+      3,
+      2,
+      1
+    ],
+    "answer": 2,
+    "solution": "52=2²×13; k=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P5",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "If √126=k√14, find positive integer k.",
+    "options": [
+      9,
+      14,
+      4,
+      2,
+      3
+    ],
+    "answer": 3,
+    "solution": "126=3²×14; k=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P6",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "If √240=k√15, find positive integer k.",
+    "options": [
+      4,
+      16,
+      15,
+      5,
+      3
+    ],
+    "answer": 4,
+    "solution": "240=4²×15; k=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P7",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "If √425=k√17, find positive integer k.",
+    "options": [
+      25,
+      5,
+      17,
+      6,
+      4
+    ],
+    "answer": 5,
+    "solution": "425=5²×17; k=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P8",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "If √684=k√19, find positive integer k.",
+    "options": [
+      36,
+      19,
+      6,
+      7,
+      5
+    ],
+    "answer": 6,
+    "solution": "684=6²×19; k=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P9",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "If √1029=k√21, find positive integer k.",
+    "options": [
+      49,
+      21,
+      8,
+      7,
+      6
+    ],
+    "answer": 7,
+    "solution": "1029=7²×21; k=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-1-P10",
+    "concept": "QA02-26-1",
+    "type": "Simplifying square-root surds",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "If √1408=k√22, find positive integer k.",
+    "options": [
+      64,
+      22,
+      9,
+      7,
+      8
+    ],
+    "answer": 8,
+    "solution": "1408=8²×22; k=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P1",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "If √343+√28−√28=k√7, find k.",
+    "options": [
+      7,
+      11,
+      9,
+      8,
+      6
+    ],
+    "answer": 7,
+    "solution": "7√7+2√7−2√7=7√7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P2",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "If √90+√90−√90=k√10, find k.",
+    "options": [
+      9,
+      3,
+      6,
+      4,
+      2
+    ],
+    "answer": 3,
+    "solution": "3√10+3√10−3√10=3√10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P3",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "If √176+√176−√11=k√11, find k.",
+    "options": [
+      9,
+      1,
+      7,
+      8,
+      6
+    ],
+    "answer": 7,
+    "solution": "4√11+4√11−1√11=7√11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P4",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "If √325+√325−√52=k√13, find k.",
+    "options": [
+      12,
+      2,
+      10,
+      8,
+      9
+    ],
+    "answer": 8,
+    "solution": "5√13+5√13−2√13=8√13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P5",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "If √504+√56−√126=k√14, find k.",
+    "options": [
+      11,
+      7,
+      8,
+      6,
+      5
+    ],
+    "answer": 5,
+    "solution": "6√14+2√14−3√14=5√14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P6",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "If √735+√135−√15=k√15, find k.",
+    "options": [
+      9,
+      11,
+      5,
+      10,
+      8
+    ],
+    "answer": 9,
+    "solution": "7√15+3√15−1√15=9√15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P7",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "If √153+√272−√68=k√17, find k.",
+    "options": [
+      9,
+      5,
+      1,
+      7,
+      6
+    ],
+    "answer": 5,
+    "solution": "3√17+4√17−2√17=5√17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P8",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "If √304+√475−√171=k√19, find k.",
+    "options": [
+      12,
+      2,
+      6,
+      9,
+      7
+    ],
+    "answer": 6,
+    "solution": "4√19+5√19−3√19=6√19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P9",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "If √525+√84−√21=k√21, find k.",
+    "options": [
+      8,
+      4,
+      7,
+      6,
+      5
+    ],
+    "answer": 6,
+    "solution": "5√21+2√21−1√21=6√21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-2-P10",
+    "concept": "QA02-26-2",
+    "type": "Addition and subtraction of like surds",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "If √792+√198−√88=k√22, find k.",
+    "options": [
+      11,
+      5,
+      9,
+      8,
+      7
+    ],
+    "answer": 7,
+    "solution": "6√22+3√22−2√22=7√22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P1",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Evaluate (7+2√7)(7−2√7).",
+    "options": [
+      21,
+      77,
+      -21,
+      35,
+      22
+    ],
+    "answer": 21,
+    "solution": "7²−2²×7=21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P2",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Evaluate (8+3√10)(8−3√10).",
+    "options": [
+      154,
+      -26,
+      26,
+      34,
+      -25
+    ],
+    "answer": -26,
+    "solution": "8²−3²×10=-26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P3",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Evaluate (3+1√11)(3−1√11).",
+    "options": [
+      20,
+      2,
+      -2,
+      -1,
+      -3
+    ],
+    "answer": -2,
+    "solution": "3²−1²×11=-2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P4",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Evaluate (4+2√13)(4−2√13).",
+    "options": [
+      68,
+      36,
+      -10,
+      -36,
+      -35
+    ],
+    "answer": -36,
+    "solution": "4²−2²×13=-36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P5",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (5+3√14)(5−3√14).",
+    "options": [
+      151,
+      101,
+      -17,
+      -100,
+      -101
+    ],
+    "answer": -101,
+    "solution": "5²−3²×14=-101.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P6",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (6+1√15)(6−1√15).",
+    "options": [
+      21,
+      51,
+      -21,
+      22,
+      20
+    ],
+    "answer": 21,
+    "solution": "6²−1²×15=21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P7",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (7+2√17)(7−2√17).",
+    "options": [
+      117,
+      -19,
+      19,
+      15,
+      -18
+    ],
+    "answer": -19,
+    "solution": "7²−2²×17=-19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P8",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (8+3√19)(8−3√19).",
+    "options": [
+      235,
+      107,
+      -107,
+      7,
+      -106
+    ],
+    "answer": -107,
+    "solution": "8²−3²×19=-107.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P9",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (3+1√21)(3−1√21).",
+    "options": [
+      30,
+      12,
+      -11,
+      -12,
+      -13
+    ],
+    "answer": -12,
+    "solution": "3²−1²×21=-12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-26-3-P10",
+    "concept": "QA02-26-3",
+    "type": "Products and conjugates of surds",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Evaluate (4+2√22)(4−2√22).",
+    "options": [
+      104,
+      72,
+      -28,
+      -71,
+      -72
+    ],
+    "answer": -72,
+    "solution": "4²−2²×22=-72.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P1",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Write 1/(6+2√7) as (A+B√7)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      2,
+      4,
+      3,
+      -1,
+      1
+    ],
+    "answer": 2,
+    "solution": "Conjugate 6−2√7; reduce to (3 − 1√7)/4. A+B=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P2",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Write 2/(2+3√10) as (A+B√10)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      -5,
+      1,
+      -2,
+      3,
+      2
+    ],
+    "answer": 1,
+    "solution": "Conjugate 2−3√10; reduce to (-2 + 3√10)/43. A+B=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P3",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Write 3/(3+1√11) as (A+B√11)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      -12,
+      -9,
+      -6,
+      3,
+      -5
+    ],
+    "answer": -6,
+    "solution": "Conjugate 3−1√11; reduce to (-9 + 3√11)/2. A+B=-6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P4",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Write 4/(4+2√13) as (A+B√13)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      -6,
+      -4,
+      2,
+      -2,
+      -1
+    ],
+    "answer": -2,
+    "solution": "Conjugate 4−2√13; reduce to (-4 + 2√13)/9. A+B=-2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P5",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Write 1/(5+3√14) as (A+B√14)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      -8,
+      -5,
+      3,
+      -1,
+      -2
+    ],
+    "answer": -2,
+    "solution": "Conjugate 5−3√14; reduce to (-5 + 3√14)/101. A+B=-2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P6",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Write 2/(6+1√15) as (A+B√15)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      10,
+      14,
+      12,
+      -2,
+      11
+    ],
+    "answer": 10,
+    "solution": "Conjugate 6−1√15; reduce to (12 − 2√15)/21. A+B=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P7",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Write 3/(2+2√17) as (A+B√17)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      -6,
+      0,
+      -3,
+      3,
+      1
+    ],
+    "answer": 0,
+    "solution": "Conjugate 2−2√17; reduce to (-3 + 3√17)/32. A+B=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P8",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Write 4/(3+3√19) as (A+B√19)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      -4,
+      -2,
+      0,
+      2,
+      1
+    ],
+    "answer": 0,
+    "solution": "Conjugate 3−3√19; reduce to (-2 + 2√19)/27. A+B=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P9",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Write 1/(4+1√21) as (A+B√21)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      -5,
+      -4,
+      1,
+      -3,
+      -2
+    ],
+    "answer": -3,
+    "solution": "Conjugate 4−1√21; reduce to (-4 + 1√21)/5. A+B=-3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-1-P10",
+    "concept": "QA02-27-1",
+    "type": "Rationalising binomial denominators",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Write 2/(5+2√22) as (A+B√22)/C, with integers A,B,C, C>0 and gcd(|A|,|B|,C)=1. Find A+B.",
+    "options": [
+      -14,
+      -10,
+      4,
+      -5,
+      -6
+    ],
+    "answer": -6,
+    "solution": "Conjugate 5−2√22; reduce to (-10 + 4√22)/63. A+B=-6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P1",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "To denest √(19+2√78), find the larger of the positive integers m,n satisfying m+n=19, mn=78.",
+    "options": [
+      13,
+      6,
+      19,
+      78,
+      12
+    ],
+    "answer": 13,
+    "solution": "Factor pair 6,13 has sum 19; √6+√13 squares to the radicand. Larger=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P2",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "To denest √(16+2√28), find the larger of the positive integers m,n satisfying m+n=16, mn=28.",
+    "options": [
+      2,
+      14,
+      16,
+      28,
+      13
+    ],
+    "answer": 14,
+    "solution": "Factor pair 2,14 has sum 16; √2+√14 squares to the radicand. Larger=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P3",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "To denest √(18+2√45), find the larger of the positive integers m,n satisfying m+n=18, mn=45.",
+    "options": [
+      3,
+      18,
+      15,
+      45,
+      14
+    ],
+    "answer": 15,
+    "solution": "Factor pair 3,15 has sum 18; √3+√15 squares to the radicand. Larger=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P4",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "To denest √(20+2√64), find the larger of the positive integers m,n satisfying m+n=20, mn=64.",
+    "options": [
+      4,
+      20,
+      64,
+      16,
+      15
+    ],
+    "answer": 16,
+    "solution": "Factor pair 4,16 has sum 20; √4+√16 squares to the radicand. Larger=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P5",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "To denest √(22+2√85), find the larger of the positive integers m,n satisfying m+n=22, mn=85.",
+    "options": [
+      5,
+      22,
+      85,
+      16,
+      17
+    ],
+    "answer": 17,
+    "solution": "Factor pair 5,17 has sum 22; √5+√17 squares to the radicand. Larger=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P6",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "To denest √(24+2√108), find the larger of the positive integers m,n satisfying m+n=24, mn=108.",
+    "options": [
+      18,
+      6,
+      24,
+      108,
+      17
+    ],
+    "answer": 18,
+    "solution": "Factor pair 6,18 has sum 24; √6+√18 squares to the radicand. Larger=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P7",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "To denest √(21+2√38), find the larger of the positive integers m,n satisfying m+n=21, mn=38.",
+    "options": [
+      2,
+      19,
+      21,
+      38,
+      18
+    ],
+    "answer": 19,
+    "solution": "Factor pair 2,19 has sum 21; √2+√19 squares to the radicand. Larger=19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P8",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "To denest √(23+2√60), find the larger of the positive integers m,n satisfying m+n=23, mn=60.",
+    "options": [
+      3,
+      23,
+      20,
+      60,
+      19
+    ],
+    "answer": 20,
+    "solution": "Factor pair 3,20 has sum 23; √3+√20 squares to the radicand. Larger=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P9",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "To denest √(25+2√84), find the larger of the positive integers m,n satisfying m+n=25, mn=84.",
+    "options": [
+      4,
+      25,
+      84,
+      21,
+      20
+    ],
+    "answer": 21,
+    "solution": "Factor pair 4,21 has sum 25; √4+√21 squares to the radicand. Larger=21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-27-2-P10",
+    "concept": "QA02-27-2",
+    "type": "Nested radicals",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "To denest √(27+2√110), find the larger of the positive integers m,n satisfying m+n=27, mn=110.",
+    "options": [
+      5,
+      27,
+      110,
+      21,
+      22
+    ],
+    "answer": 22,
+    "solution": "Factor pair 5,22 has sum 27; √5+√22 squares to the radicand. Larger=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P1",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Solve √(0x + 4) = x−6 over the reals.",
+    "options": [
+      8,
+      4,
+      2,
+      6,
+      9
+    ],
+    "answer": 8,
+    "solution": "Let y=x−6≥0. Squaring gives y²=0y+4; (y−2)(y+2)=0. Reject y=−2; x=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P2",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Solve √(0x + 9) = x−7 over the reals.",
+    "options": [
+      4,
+      10,
+      3,
+      7,
+      11
+    ],
+    "answer": 10,
+    "solution": "Let y=x−7≥0. Squaring gives y²=0y+9; (y−3)(y+3)=0. Reject y=−3; x=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P3",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Solve √(3x − 20) = x−8 over the reals.",
+    "options": [
+      7,
+      4,
+      12,
+      8,
+      13
+    ],
+    "answer": 12,
+    "solution": "Let y=x−8≥0. Squaring gives y²=3y+4; (y−4)(y+1)=0. Reject y=−1; x=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P4",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Solve √(3x − 17) = x−9 over the reals.",
+    "options": [
+      7,
+      5,
+      9,
+      14,
+      15
+    ],
+    "answer": 14,
+    "solution": "Let y=x−9≥0. Squaring gives y²=3y+10; (y−5)(y+2)=0. Reject y=−2; x=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P5",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve √(-1x + 16) = x−10 over the reals.",
+    "options": [
+      7,
+      2,
+      10,
+      13,
+      12
+    ],
+    "answer": 12,
+    "solution": "Let y=x−10≥0. Squaring gives y²=-1y+6; (y−2)(y+3)=0. Reject y=−3; x=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P6",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve √(2x − 19) = x−11 over the reals.",
+    "options": [
+      14,
+      10,
+      3,
+      11,
+      15
+    ],
+    "answer": 14,
+    "solution": "Let y=x−11≥0. Squaring gives y²=2y+3; (y−3)(y+1)=0. Reject y=−1; x=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P7",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve √(2x − 16) = x−12 over the reals.",
+    "options": [
+      10,
+      16,
+      4,
+      12,
+      17
+    ],
+    "answer": 16,
+    "solution": "Let y=x−12≥0. Squaring gives y²=2y+8; (y−4)(y+2)=0. Reject y=−2; x=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P8",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve √(2x − 11) = x−13 over the reals.",
+    "options": [
+      10,
+      5,
+      18,
+      13,
+      19
+    ],
+    "answer": 18,
+    "solution": "Let y=x−13≥0. Squaring gives y²=2y+15; (y−5)(y+3)=0. Reject y=−3; x=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P9",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve √(1x − 12) = x−14 over the reals.",
+    "options": [
+      13,
+      2,
+      14,
+      16,
+      17
+    ],
+    "answer": 16,
+    "solution": "Let y=x−14≥0. Squaring gives y²=1y+2; (y−2)(y+1)=0. Reject y=−1; x=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-28-1-P10",
+    "concept": "QA02-28-1",
+    "type": "Radical equations and extraneous roots",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Solve √(1x − 9) = x−15 over the reals.",
+    "options": [
+      13,
+      3,
+      15,
+      19,
+      18
+    ],
+    "answer": 18,
+    "solution": "Let y=x−15≥0. Squaring gives y²=1y+6; (y−3)(y+2)=0. Reject y=−2; x=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]
