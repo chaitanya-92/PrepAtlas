@@ -1,0 +1,542 @@
+[
+  {
+    "id": "rc-air1-b3-p1-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+    "passageTitle": "The value of spare capacity",
+    "prompt": "Why does the queue grow in the workshop example?",
+    "options": [
+      "Assembly waits for cutting to complete each batch before beginning.",
+      "Both stations have equal capacity but identical processing times.",
+      "Cutting produces components faster than assembly can process them.",
+      "Demand for completed products falls below the workshop's total output.",
+      "The cutting station receives insufficient material to operate."
+    ],
+    "answer": "Cutting produces components faster than assembly can process them.",
+    "solution": "Paragraph 2 explicitly identifies a rate mismatch. Waiting for a complete batch, equal capacities, falling demand and insufficient inputs are not stated causes of the queue.",
+    "expected": 125,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Economics and operations",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 453
+  },
+  {
+    "id": "rc-air1-b3-p1-q2",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Hard",
+    "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+    "passageTitle": "The value of spare capacity",
+    "prompt": "What can be inferred about improving cutting capacity alone?",
+    "options": [
+      "It must reduce completed output by increasing the assembly processing time.",
+      "It will improve delivery reliability provided cutting is used fully.",
+      "It cannot improve system output under any combination of production conditions.",
+      "It will reduce material costs whenever cutting operates faster than assembly.",
+      "It may increase unfinished inventory without increasing completed output when assembly remains the bottleneck."
+    ],
+    "answer": "It may increase unfinished inventory without increasing completed output when assembly remains the bottleneck.",
+    "solution": "The example establishes a downstream capacity constraint; more upstream output need not raise finished throughput. The first wrong alternative asserts a necessary decline; the others substitute local utilisation, universal impossibility or an unsupported cost effect.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Economics and operations",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 453
+  },
+  {
+    "id": "rc-air1-b3-p1-q3",
+    "type": "Strengthen argument",
+    "concept": "VARC-RC-4-4",
+    "difficulty": "Hard",
+    "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+    "passageTitle": "The value of spare capacity",
+    "prompt": "Which finding most strengthens the case for retaining some spare capacity in a variable-demand workshop?",
+    "options": [
+      "Production lines with more reserve capacity purchase more expensive machines.",
+      "Comparable production lines with modest reserve capacity recover from unexpected delays faster and complete more orders without higher total cost.",
+      "Factories that maintain reserve capacity report lower utilisation at individual stations.",
+      "Workers prefer less crowded storage areas, regardless of production volume.",
+      "A workshop experiencing constant demand achieved high output with no reserve capacity."
+    ],
+    "answer": "Comparable production lines with modest reserve capacity recover from unexpected delays faster and complete more orders without higher total cost.",
+    "solution": "The first finding tests the claimed system benefit and accounts for cost. Expensive equipment and lower utilisation alone do not demonstrate benefit; worker preference is indirect; constant demand addresses a different operating condition.",
+    "expected": 55,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Economics and operations",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 453
+  },
+  {
+    "id": "rc-air1-b3-p1-q4",
+    "type": "Weaken argument",
+    "concept": "VARC-RC-4-4",
+    "difficulty": "Hard",
+    "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+    "passageTitle": "The value of spare capacity",
+    "prompt": "Which evidence most weakens the recommendation to maintain reserve capacity in a particular workshop?",
+    "options": [
+      "A scheduling system absorbs all observed demand fluctuations at lower cost, with the same delivery reliability and no additional reserve equipment.",
+      "The workshop sometimes experiences delays even when reserve capacity is available.",
+      "Reserve machines have lower utilisation than machines used continuously.",
+      "A neighbouring workshop uses reserve capacity for different products.",
+      "The workshop manager dislikes recording unfinished inventory."
+    ],
+    "answer": "A scheduling system absorbs all observed demand fluctuations at lower cost, with the same delivery reliability and no additional reserve equipment.",
+    "solution": "The first option supplies a cheaper alternative meeting the same operational objective, directly challenging the case for reserve equipment in that setting. Occasional delays do not show no benefit; low utilisation is expected; a different workshop and managerial preference are not decisive.",
+    "expected": 55,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Economics and operations",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 453
+  },
+  {
+    "id": "rc-air1-b3-p1-q5",
+    "type": "Topic, main idea and scope",
+    "concept": "VARC-RC-1-1",
+    "difficulty": "Medium",
+    "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+    "passageTitle": "The value of spare capacity",
+    "prompt": "Which statement best captures the author's argument?",
+    "options": [
+      "Idle equipment generally improves productivity more than continuously operated equipment.",
+      "The slowest station determines every aspect of production performance.",
+      "Factories should focus on delivery reliability rather than any measure of resource utilisation.",
+      "Resource utilisation should be evaluated against system outcomes and the costs and benefits of flexibility.",
+      "Production queues arise primarily because supervisors misunderstand demand forecasts."
+    ],
+    "answer": "Resource utilisation should be evaluated against system outcomes and the costs and benefits of flexibility.",
+    "solution": "The final paragraphs retain utilisation as one useful measure while stressing system performance and trade-offs. The alternatives exaggerate the value of idle equipment, reduce the argument to one constraint, exclude utilisation or assign an unsupported primary cause.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Economics and operations",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 453
+  },
+  {
+    "id": "rc-air1-b3-p2-q1",
+    "type": "Vocabulary in context",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Medium",
+    "passage": "An archive is sometimes imagined as a neutral storehouse in which the past has been preserved for anyone sufficiently patient to examine it. This image underestimates the many decisions that determine which documents survive. A municipal office may retain formal decisions for decades while disposing of the correspondence that preceded them. A family may preserve letters written by a distinguished relative but discard those exchanged among less prominent members. The resulting collection can be carefully maintained and accurately catalogued without being an equally complete record of every aspect of life.\n\nThe historian who encounters a gap in such a collection must distinguish between different kinds of absence. Suppose that no complaints about a particular public service appear in the surviving records of a town council. This could indicate that residents were satisfied with the service. It could also indicate that the complaints were submitted verbally, that they were recorded in a separate register subsequently lost, or that residents believed that complaining would be pointless. The absence of complaints in the archive is an observation about the available evidence. Its significance as evidence about public satisfaction depends upon how complaints would have entered the record in the first place.\n\nThis distinction does not require historians to treat silence as entirely uninformative. If a regulation obliged officials to record every written complaint, if the relevant registers have survived in good condition, and if there is evidence that the regulation was consistently followed, the lack of complaints may support a limited conclusion about the number of written submissions. Even in that favourable situation, it would not establish that every resident was satisfied. People who lacked the means to write, did not know the procedure or feared repercussions might have remained silent.\n\nA useful response to gaps is to investigate the mechanisms by which the evidence was created and retained. Other documents may indicate whether a register existed, and records from comparable institutions may reveal the administrative practices of the period. Oral testimony may illuminate experiences absent from formal documents, although testimony too is shaped by memory and the selection of people who are available to speak. No alternative source automatically provides a complete picture.\n\nThe aim is not to abandon the search for historical knowledge whenever the surviving materials are incomplete. Almost every historical inquiry operates under some such limitation. It is instead to make the relationship between the surviving evidence and the proposed conclusion as explicit as possible. A statement that no complaint survives in the inspected registers is considerably narrower than a statement that no complaint was ever made. The difference may seem merely verbal, but it determines whether an account honestly reflects what can be established. An archive can tell us a great deal about the past when we understand not only its contents but the processes that produced them.",
+    "passageTitle": "A record of what was never found",
+    "prompt": "In context, 'silence' in paragraph 3 means:",
+    "options": [
+      "The deliberate destruction of all municipal correspondence.",
+      "The absence of a relevant record or expressed complaint.",
+      "The refusal of historians to publish their findings.",
+      "The absence of sound during archival research.",
+      "A proven agreement among the people concerned."
+    ],
+    "answer": "The absence of a relevant record or expressed complaint.",
+    "solution": "The preceding example concerns absent complaints; the author says such absence may be informative depending on recording practices. Destruction is only one possible mechanism, literal quiet is irrelevant, and agreement is not established.",
+    "expected": 125,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "History and archival research",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 470
+  },
+  {
+    "id": "rc-air1-b3-p2-q2",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Hard",
+    "passage": "An archive is sometimes imagined as a neutral storehouse in which the past has been preserved for anyone sufficiently patient to examine it. This image underestimates the many decisions that determine which documents survive. A municipal office may retain formal decisions for decades while disposing of the correspondence that preceded them. A family may preserve letters written by a distinguished relative but discard those exchanged among less prominent members. The resulting collection can be carefully maintained and accurately catalogued without being an equally complete record of every aspect of life.\n\nThe historian who encounters a gap in such a collection must distinguish between different kinds of absence. Suppose that no complaints about a particular public service appear in the surviving records of a town council. This could indicate that residents were satisfied with the service. It could also indicate that the complaints were submitted verbally, that they were recorded in a separate register subsequently lost, or that residents believed that complaining would be pointless. The absence of complaints in the archive is an observation about the available evidence. Its significance as evidence about public satisfaction depends upon how complaints would have entered the record in the first place.\n\nThis distinction does not require historians to treat silence as entirely uninformative. If a regulation obliged officials to record every written complaint, if the relevant registers have survived in good condition, and if there is evidence that the regulation was consistently followed, the lack of complaints may support a limited conclusion about the number of written submissions. Even in that favourable situation, it would not establish that every resident was satisfied. People who lacked the means to write, did not know the procedure or feared repercussions might have remained silent.\n\nA useful response to gaps is to investigate the mechanisms by which the evidence was created and retained. Other documents may indicate whether a register existed, and records from comparable institutions may reveal the administrative practices of the period. Oral testimony may illuminate experiences absent from formal documents, although testimony too is shaped by memory and the selection of people who are available to speak. No alternative source automatically provides a complete picture.\n\nThe aim is not to abandon the search for historical knowledge whenever the surviving materials are incomplete. Almost every historical inquiry operates under some such limitation. It is instead to make the relationship between the surviving evidence and the proposed conclusion as explicit as possible. A statement that no complaint survives in the inspected registers is considerably narrower than a statement that no complaint was ever made. The difference may seem merely verbal, but it determines whether an account honestly reflects what can be established. An archive can tell us a great deal about the past when we understand not only its contents but the processes that produced them.",
+    "passageTitle": "A record of what was never found",
+    "prompt": "Which inference about the complaint register is most defensible?",
+    "options": [
+      "If officials followed the regulation, every dissatisfied resident necessarily submitted a written complaint.",
+      "Its survival makes oral testimony unnecessary for investigating residents' experiences.",
+      "If no written complaint survives, verbal complaints become the most probable explanation.",
+      "Its completeness as a record of written submissions need not make it a complete measure of dissatisfaction.",
+      "The lack of recorded complaints cannot support any conclusion even if the recording system is known."
+    ],
+    "answer": "Its completeness as a record of written submissions need not make it a complete measure of dissatisfaction.",
+    "solution": "Paragraph 3 limits a defensible inference to written submissions, separating those from actual dissatisfaction. Other options equate recording with reporting, dismiss complementary evidence, prefer an unproven cause, or deny any evidential value.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "History and archival research",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 470
+  },
+  {
+    "id": "rc-air1-b3-p2-q3",
+    "type": "Strengthen argument",
+    "concept": "VARC-RC-4-4",
+    "difficulty": "Hard",
+    "passage": "An archive is sometimes imagined as a neutral storehouse in which the past has been preserved for anyone sufficiently patient to examine it. This image underestimates the many decisions that determine which documents survive. A municipal office may retain formal decisions for decades while disposing of the correspondence that preceded them. A family may preserve letters written by a distinguished relative but discard those exchanged among less prominent members. The resulting collection can be carefully maintained and accurately catalogued without being an equally complete record of every aspect of life.\n\nThe historian who encounters a gap in such a collection must distinguish between different kinds of absence. Suppose that no complaints about a particular public service appear in the surviving records of a town council. This could indicate that residents were satisfied with the service. It could also indicate that the complaints were submitted verbally, that they were recorded in a separate register subsequently lost, or that residents believed that complaining would be pointless. The absence of complaints in the archive is an observation about the available evidence. Its significance as evidence about public satisfaction depends upon how complaints would have entered the record in the first place.\n\nThis distinction does not require historians to treat silence as entirely uninformative. If a regulation obliged officials to record every written complaint, if the relevant registers have survived in good condition, and if there is evidence that the regulation was consistently followed, the lack of complaints may support a limited conclusion about the number of written submissions. Even in that favourable situation, it would not establish that every resident was satisfied. People who lacked the means to write, did not know the procedure or feared repercussions might have remained silent.\n\nA useful response to gaps is to investigate the mechanisms by which the evidence was created and retained. Other documents may indicate whether a register existed, and records from comparable institutions may reveal the administrative practices of the period. Oral testimony may illuminate experiences absent from formal documents, although testimony too is shaped by memory and the selection of people who are available to speak. No alternative source automatically provides a complete picture.\n\nThe aim is not to abandon the search for historical knowledge whenever the surviving materials are incomplete. Almost every historical inquiry operates under some such limitation. It is instead to make the relationship between the surviving evidence and the proposed conclusion as explicit as possible. A statement that no complaint survives in the inspected registers is considerably narrower than a statement that no complaint was ever made. The difference may seem merely verbal, but it determines whether an account honestly reflects what can be established. An archive can tell us a great deal about the past when we understand not only its contents but the processes that produced them.",
+    "passageTitle": "A record of what was never found",
+    "prompt": "Which discovery would most strengthen the inference that few written complaints were submitted in a particular year?",
+    "options": [
+      "Independent records confirm that written complaints were reliably entered into a complete surviving register for that year.",
+      "The council published a statement claiming that residents liked its services.",
+      "A later resident recalls hearing several verbal complaints.",
+      "The register for a different town survives in excellent condition.",
+      "The surviving register is indexed alphabetically but its earlier pages are missing."
+    ],
+    "answer": "Independent records confirm that written complaints were reliably entered into a complete surviving register for that year.",
+    "solution": "Independent confirmation of complete and consistent registration directly addresses the evidential bridge. A satisfaction claim, oral complaints, another town's register and indexing of an incomplete register cannot establish it.",
+    "expected": 55,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "History and archival research",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 470
+  },
+  {
+    "id": "rc-air1-b3-p2-q4",
+    "type": "Weaken argument",
+    "concept": "VARC-RC-4-4",
+    "difficulty": "Hard",
+    "passage": "An archive is sometimes imagined as a neutral storehouse in which the past has been preserved for anyone sufficiently patient to examine it. This image underestimates the many decisions that determine which documents survive. A municipal office may retain formal decisions for decades while disposing of the correspondence that preceded them. A family may preserve letters written by a distinguished relative but discard those exchanged among less prominent members. The resulting collection can be carefully maintained and accurately catalogued without being an equally complete record of every aspect of life.\n\nThe historian who encounters a gap in such a collection must distinguish between different kinds of absence. Suppose that no complaints about a particular public service appear in the surviving records of a town council. This could indicate that residents were satisfied with the service. It could also indicate that the complaints were submitted verbally, that they were recorded in a separate register subsequently lost, or that residents believed that complaining would be pointless. The absence of complaints in the archive is an observation about the available evidence. Its significance as evidence about public satisfaction depends upon how complaints would have entered the record in the first place.\n\nThis distinction does not require historians to treat silence as entirely uninformative. If a regulation obliged officials to record every written complaint, if the relevant registers have survived in good condition, and if there is evidence that the regulation was consistently followed, the lack of complaints may support a limited conclusion about the number of written submissions. Even in that favourable situation, it would not establish that every resident was satisfied. People who lacked the means to write, did not know the procedure or feared repercussions might have remained silent.\n\nA useful response to gaps is to investigate the mechanisms by which the evidence was created and retained. Other documents may indicate whether a register existed, and records from comparable institutions may reveal the administrative practices of the period. Oral testimony may illuminate experiences absent from formal documents, although testimony too is shaped by memory and the selection of people who are available to speak. No alternative source automatically provides a complete picture.\n\nThe aim is not to abandon the search for historical knowledge whenever the surviving materials are incomplete. Almost every historical inquiry operates under some such limitation. It is instead to make the relationship between the surviving evidence and the proposed conclusion as explicit as possible. A statement that no complaint survives in the inspected registers is considerably narrower than a statement that no complaint was ever made. The difference may seem merely verbal, but it determines whether an account honestly reflects what can be established. An archive can tell us a great deal about the past when we understand not only its contents but the processes that produced them.",
+    "passageTitle": "A record of what was never found",
+    "prompt": "Which discovery would most weaken a historian's claim that the lack of complaints reflects widespread satisfaction?",
+    "options": [
+      "The council changed the colour of the complaint register.",
+      "Several residents submitted complaints in the preceding decade.",
+      "The surviving register contains every complaint officially accepted for recording.",
+      "The archive introduced a new catalogue after the period studied.",
+      "Residents were required to obtain permission from the service provider before submitting a complaint, and many requests for permission were refused."
+    ],
+    "answer": "Residents were required to obtain permission from the service provider before submitting a complaint, and many requests for permission were refused.",
+    "solution": "Restricted reporting means dissatisfaction might not reach the record. Historical complaints may be relevant background but do not directly establish current suppression; completeness of accepted complaints does not resolve that problem, and cataloguing details are immaterial.",
+    "expected": 55,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "History and archival research",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 470
+  },
+  {
+    "id": "rc-air1-b3-p2-q5",
+    "type": "Paragraph function and passage mapping",
+    "concept": "VARC-RC-1-2",
+    "difficulty": "Medium",
+    "passage": "An archive is sometimes imagined as a neutral storehouse in which the past has been preserved for anyone sufficiently patient to examine it. This image underestimates the many decisions that determine which documents survive. A municipal office may retain formal decisions for decades while disposing of the correspondence that preceded them. A family may preserve letters written by a distinguished relative but discard those exchanged among less prominent members. The resulting collection can be carefully maintained and accurately catalogued without being an equally complete record of every aspect of life.\n\nThe historian who encounters a gap in such a collection must distinguish between different kinds of absence. Suppose that no complaints about a particular public service appear in the surviving records of a town council. This could indicate that residents were satisfied with the service. It could also indicate that the complaints were submitted verbally, that they were recorded in a separate register subsequently lost, or that residents believed that complaining would be pointless. The absence of complaints in the archive is an observation about the available evidence. Its significance as evidence about public satisfaction depends upon how complaints would have entered the record in the first place.\n\nThis distinction does not require historians to treat silence as entirely uninformative. If a regulation obliged officials to record every written complaint, if the relevant registers have survived in good condition, and if there is evidence that the regulation was consistently followed, the lack of complaints may support a limited conclusion about the number of written submissions. Even in that favourable situation, it would not establish that every resident was satisfied. People who lacked the means to write, did not know the procedure or feared repercussions might have remained silent.\n\nA useful response to gaps is to investigate the mechanisms by which the evidence was created and retained. Other documents may indicate whether a register existed, and records from comparable institutions may reveal the administrative practices of the period. Oral testimony may illuminate experiences absent from formal documents, although testimony too is shaped by memory and the selection of people who are available to speak. No alternative source automatically provides a complete picture.\n\nThe aim is not to abandon the search for historical knowledge whenever the surviving materials are incomplete. Almost every historical inquiry operates under some such limitation. It is instead to make the relationship between the surviving evidence and the proposed conclusion as explicit as possible. A statement that no complaint survives in the inspected registers is considerably narrower than a statement that no complaint was ever made. The difference may seem merely verbal, but it determines whether an account honestly reflects what can be established. An archive can tell us a great deal about the past when we understand not only its contents but the processes that produced them.",
+    "passageTitle": "A record of what was never found",
+    "prompt": "Why does the author discuss alternative evidence in paragraph 4?",
+    "options": [
+      "To establish that oral testimony is generally more reliable than formal documents.",
+      "To argue that comparable institutions always followed identical procedures.",
+      "To show how source-creation processes can be investigated while acknowledging that supplementary evidence also has limitations.",
+      "To suggest that historians should combine all sources without evaluating their origins.",
+      "To demonstrate that absent records can always be reconstructed from other sources."
+    ],
+    "answer": "To show how source-creation processes can be investigated while acknowledging that supplementary evidence also has limitations.",
+    "solution": "Paragraph 4 describes methods for investigating how gaps arose and qualifies the value of oral testimony. It provides neither a source hierarchy nor guaranteed reconstruction, identical practices or uncritical aggregation.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "History and archival research",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 470
+  },
+  {
+    "id": "rc-air1-b3-p3-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A coastal authority considering the installation of an early warning system faces a decision that cannot be reduced to the question of how accurately a sensor detects unusual conditions. The system must also translate its measurements into a warning that people understand and act upon. A technically impressive detector can contribute little to public safety if its output arrives too late, reaches too few people or is interpreted in a way that encourages an inappropriate response.\n\nConsider a hypothetical system that alerts residents whenever a combination of readings exceeds a specified threshold. Engineers can lower the threshold to identify smaller changes and thereby detect some events that would have been missed under the previous setting. However, fluctuations that do not indicate danger may also trigger alerts. Raising the threshold can reduce unnecessary warnings but may result in a genuine threat being detected later or not at all. The selection of a threshold therefore involves a trade-off rather than a simple effort to maximise the number of signals detected.\n\nThe consequences of false warnings depend partly on how the warnings are used. An automated system that asks a technician to examine an unusual reading may impose only a small additional workload when an alert is unnecessary. A public instruction to interrupt normal activity and move to a safer place imposes a greater cost. Repeated warnings that are not followed by danger may also affect the way residents interpret later instructions. This possible effect does not establish that frequent warnings will inevitably be ignored. It does establish a reason to distinguish a preliminary technical alert from a public warning requiring substantial action.\n\nOne response is to create several levels of notification. An initial signal can prompt further investigation, and a higher level can call for immediate protective action when the available evidence warrants it. Such arrangements require reliable communication between the people and systems responsible for the decision. They also require clarity about when an investigation must give way to action, particularly when waiting for additional confirmation could consume valuable time.\n\nAn evaluation should examine how the entire chain performs, from detection through communication to appropriate public response. It should consider the cost of missed events, the burden of unnecessary actions and the circumstances in which delays become unacceptable. It is not enough to report that the sensor correctly identified a high proportion of the dangerous conditions observed during a trial.\n\nThe best system need not be the one that issues the fewest warnings or detects the largest number of unusual readings. Those statistics are useful only in relation to the objective of reducing harm. If authorities make the underlying trade-offs explicit, they can revise their procedures as new evidence about both the environment and human responses becomes available.",
+    "passageTitle": "Designing for an imperfect signal",
+    "prompt": "What is a possible consequence of lowering the detection threshold?",
+    "options": [
+      "The time required for every public response necessarily decreases.",
+      "Every fluctuation is classified correctly.",
+      "Public confidence necessarily improves.",
+      "Genuine threats become less likely to be detected.",
+      "More genuine events may be detected, along with more unnecessary alerts."
+    ],
+    "answer": "More genuine events may be detected, along with more unnecessary alerts.",
+    "solution": "Paragraph 2 explicitly describes detection gains and increased false alerts. The other choices either reverse the detection effect or make guarantees about accuracy, timing or confidence.",
+    "expected": 125,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Science and public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 457
+  },
+  {
+    "id": "rc-air1-b3-p3-q2",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Hard",
+    "passage": "A coastal authority considering the installation of an early warning system faces a decision that cannot be reduced to the question of how accurately a sensor detects unusual conditions. The system must also translate its measurements into a warning that people understand and act upon. A technically impressive detector can contribute little to public safety if its output arrives too late, reaches too few people or is interpreted in a way that encourages an inappropriate response.\n\nConsider a hypothetical system that alerts residents whenever a combination of readings exceeds a specified threshold. Engineers can lower the threshold to identify smaller changes and thereby detect some events that would have been missed under the previous setting. However, fluctuations that do not indicate danger may also trigger alerts. Raising the threshold can reduce unnecessary warnings but may result in a genuine threat being detected later or not at all. The selection of a threshold therefore involves a trade-off rather than a simple effort to maximise the number of signals detected.\n\nThe consequences of false warnings depend partly on how the warnings are used. An automated system that asks a technician to examine an unusual reading may impose only a small additional workload when an alert is unnecessary. A public instruction to interrupt normal activity and move to a safer place imposes a greater cost. Repeated warnings that are not followed by danger may also affect the way residents interpret later instructions. This possible effect does not establish that frequent warnings will inevitably be ignored. It does establish a reason to distinguish a preliminary technical alert from a public warning requiring substantial action.\n\nOne response is to create several levels of notification. An initial signal can prompt further investigation, and a higher level can call for immediate protective action when the available evidence warrants it. Such arrangements require reliable communication between the people and systems responsible for the decision. They also require clarity about when an investigation must give way to action, particularly when waiting for additional confirmation could consume valuable time.\n\nAn evaluation should examine how the entire chain performs, from detection through communication to appropriate public response. It should consider the cost of missed events, the burden of unnecessary actions and the circumstances in which delays become unacceptable. It is not enough to report that the sensor correctly identified a high proportion of the dangerous conditions observed during a trial.\n\nThe best system need not be the one that issues the fewest warnings or detects the largest number of unusual readings. Those statistics are useful only in relation to the objective of reducing harm. If authorities make the underlying trade-offs explicit, they can revise their procedures as new evidence about both the environment and human responses becomes available.",
+    "passageTitle": "Designing for an imperfect signal",
+    "prompt": "What does the distinction between technical alerts and public warnings imply?",
+    "options": [
+      "An acceptable error rate may depend on the action triggered by the signal.",
+      "A technical alert should always be issued only after a public warning.",
+      "The optimal threshold can be determined without considering response costs.",
+      "A preliminary investigation should never be interrupted by urgent action.",
+      "A warning system should minimise all false alerts regardless of missed threats."
+    ],
+    "answer": "An acceptable error rate may depend on the action triggered by the signal.",
+    "solution": "Paragraphs 3–4 show that unnecessary actions have different consequences and that investigations cannot always precede urgent responses. Other options ignore response costs, reverse the order, impose delays or prioritise false alerts regardless of harm.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Science and public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 457
+  },
+  {
+    "id": "rc-air1-b3-p3-q3",
+    "type": "Strengthen argument",
+    "concept": "VARC-RC-4-4",
+    "difficulty": "Hard",
+    "passage": "A coastal authority considering the installation of an early warning system faces a decision that cannot be reduced to the question of how accurately a sensor detects unusual conditions. The system must also translate its measurements into a warning that people understand and act upon. A technically impressive detector can contribute little to public safety if its output arrives too late, reaches too few people or is interpreted in a way that encourages an inappropriate response.\n\nConsider a hypothetical system that alerts residents whenever a combination of readings exceeds a specified threshold. Engineers can lower the threshold to identify smaller changes and thereby detect some events that would have been missed under the previous setting. However, fluctuations that do not indicate danger may also trigger alerts. Raising the threshold can reduce unnecessary warnings but may result in a genuine threat being detected later or not at all. The selection of a threshold therefore involves a trade-off rather than a simple effort to maximise the number of signals detected.\n\nThe consequences of false warnings depend partly on how the warnings are used. An automated system that asks a technician to examine an unusual reading may impose only a small additional workload when an alert is unnecessary. A public instruction to interrupt normal activity and move to a safer place imposes a greater cost. Repeated warnings that are not followed by danger may also affect the way residents interpret later instructions. This possible effect does not establish that frequent warnings will inevitably be ignored. It does establish a reason to distinguish a preliminary technical alert from a public warning requiring substantial action.\n\nOne response is to create several levels of notification. An initial signal can prompt further investigation, and a higher level can call for immediate protective action when the available evidence warrants it. Such arrangements require reliable communication between the people and systems responsible for the decision. They also require clarity about when an investigation must give way to action, particularly when waiting for additional confirmation could consume valuable time.\n\nAn evaluation should examine how the entire chain performs, from detection through communication to appropriate public response. It should consider the cost of missed events, the burden of unnecessary actions and the circumstances in which delays become unacceptable. It is not enough to report that the sensor correctly identified a high proportion of the dangerous conditions observed during a trial.\n\nThe best system need not be the one that issues the fewest warnings or detects the largest number of unusual readings. Those statistics are useful only in relation to the objective of reducing harm. If authorities make the underlying trade-offs explicit, they can revise their procedures as new evidence about both the environment and human responses becomes available.",
+    "passageTitle": "Designing for an imperfect signal",
+    "prompt": "Which finding most strengthens the case for graded notifications in the setting described?",
+    "options": [
+      "A graded system displayed more categories than the older system.",
+      "Technicians preferred the visual design of the graded interface.",
+      "Public warnings occurred less often, but genuine threats were not tracked.",
+      "In comparable exercises, graded alerts reduced unnecessary public evacuations without delaying protective action during genuine emergencies.",
+      "The graded system detected the same number of unusual readings as the old system."
+    ],
+    "answer": "In comparable exercises, graded alerts reduced unnecessary public evacuations without delaying protective action during genuine emergencies.",
+    "solution": "The strongest finding jointly tests reduced unnecessary public action and timely protection. Categories and appearance do not measure those outcomes; warning counts without threat data and equal detection totals are insufficient.",
+    "expected": 55,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Science and public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 457
+  },
+  {
+    "id": "rc-air1-b3-p3-q4",
+    "type": "Weaken argument",
+    "concept": "VARC-RC-4-4",
+    "difficulty": "Hard",
+    "passage": "A coastal authority considering the installation of an early warning system faces a decision that cannot be reduced to the question of how accurately a sensor detects unusual conditions. The system must also translate its measurements into a warning that people understand and act upon. A technically impressive detector can contribute little to public safety if its output arrives too late, reaches too few people or is interpreted in a way that encourages an inappropriate response.\n\nConsider a hypothetical system that alerts residents whenever a combination of readings exceeds a specified threshold. Engineers can lower the threshold to identify smaller changes and thereby detect some events that would have been missed under the previous setting. However, fluctuations that do not indicate danger may also trigger alerts. Raising the threshold can reduce unnecessary warnings but may result in a genuine threat being detected later or not at all. The selection of a threshold therefore involves a trade-off rather than a simple effort to maximise the number of signals detected.\n\nThe consequences of false warnings depend partly on how the warnings are used. An automated system that asks a technician to examine an unusual reading may impose only a small additional workload when an alert is unnecessary. A public instruction to interrupt normal activity and move to a safer place imposes a greater cost. Repeated warnings that are not followed by danger may also affect the way residents interpret later instructions. This possible effect does not establish that frequent warnings will inevitably be ignored. It does establish a reason to distinguish a preliminary technical alert from a public warning requiring substantial action.\n\nOne response is to create several levels of notification. An initial signal can prompt further investigation, and a higher level can call for immediate protective action when the available evidence warrants it. Such arrangements require reliable communication between the people and systems responsible for the decision. They also require clarity about when an investigation must give way to action, particularly when waiting for additional confirmation could consume valuable time.\n\nAn evaluation should examine how the entire chain performs, from detection through communication to appropriate public response. It should consider the cost of missed events, the burden of unnecessary actions and the circumstances in which delays become unacceptable. It is not enough to report that the sensor correctly identified a high proportion of the dangerous conditions observed during a trial.\n\nThe best system need not be the one that issues the fewest warnings or detects the largest number of unusual readings. Those statistics are useful only in relation to the objective of reducing harm. If authorities make the underlying trade-offs explicit, they can revise their procedures as new evidence about both the environment and human responses becomes available.",
+    "passageTitle": "Designing for an imperfect signal",
+    "prompt": "Which result would most weaken a proposal to introduce an additional confirmation stage before urgent warnings?",
+    "options": [
+      "Some technicians considered the confirmation process inconvenient.",
+      "The confirmation stage reduced unnecessary public warnings.",
+      "In realistic trials, confirmation delayed warnings beyond the available response time in several genuine emergencies.",
+      "The extra stage required a small software update.",
+      "Residents understood the terminology used in the confirmation stage."
+    ],
+    "answer": "In realistic trials, confirmation delayed warnings beyond the available response time in several genuine emergencies.",
+    "solution": "The first result directly undermines the safety objective by revealing critical delays. Inconvenience and updates are secondary; reduced false warnings supports the proposal, while terminology comprehension does not test timeliness.",
+    "expected": 55,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Science and public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 457
+  },
+  {
+    "id": "rc-air1-b3-p3-q5",
+    "type": "Author's tone and attitude",
+    "concept": "VARC-RC-3-2",
+    "difficulty": "Medium",
+    "passage": "A coastal authority considering the installation of an early warning system faces a decision that cannot be reduced to the question of how accurately a sensor detects unusual conditions. The system must also translate its measurements into a warning that people understand and act upon. A technically impressive detector can contribute little to public safety if its output arrives too late, reaches too few people or is interpreted in a way that encourages an inappropriate response.\n\nConsider a hypothetical system that alerts residents whenever a combination of readings exceeds a specified threshold. Engineers can lower the threshold to identify smaller changes and thereby detect some events that would have been missed under the previous setting. However, fluctuations that do not indicate danger may also trigger alerts. Raising the threshold can reduce unnecessary warnings but may result in a genuine threat being detected later or not at all. The selection of a threshold therefore involves a trade-off rather than a simple effort to maximise the number of signals detected.\n\nThe consequences of false warnings depend partly on how the warnings are used. An automated system that asks a technician to examine an unusual reading may impose only a small additional workload when an alert is unnecessary. A public instruction to interrupt normal activity and move to a safer place imposes a greater cost. Repeated warnings that are not followed by danger may also affect the way residents interpret later instructions. This possible effect does not establish that frequent warnings will inevitably be ignored. It does establish a reason to distinguish a preliminary technical alert from a public warning requiring substantial action.\n\nOne response is to create several levels of notification. An initial signal can prompt further investigation, and a higher level can call for immediate protective action when the available evidence warrants it. Such arrangements require reliable communication between the people and systems responsible for the decision. They also require clarity about when an investigation must give way to action, particularly when waiting for additional confirmation could consume valuable time.\n\nAn evaluation should examine how the entire chain performs, from detection through communication to appropriate public response. It should consider the cost of missed events, the burden of unnecessary actions and the circumstances in which delays become unacceptable. It is not enough to report that the sensor correctly identified a high proportion of the dangerous conditions observed during a trial.\n\nThe best system need not be the one that issues the fewest warnings or detects the largest number of unusual readings. Those statistics are useful only in relation to the objective of reducing harm. If authorities make the underlying trade-offs explicit, they can revise their procedures as new evidence about both the environment and human responses becomes available.",
+    "passageTitle": "Designing for an imperfect signal",
+    "prompt": "Which best describes the author's position on detection accuracy?",
+    "options": [
+      "It is a misleading metric that should be excluded from system evaluation.",
+      "It matters, but should be assessed together with communication, response and consequences of errors.",
+      "It is more important than any human response to a warning.",
+      "It becomes irrelevant when several alert levels are available.",
+      "It is adequate as a sole measure if genuine-event detection is high."
+    ],
+    "answer": "It matters, but should be assessed together with communication, response and consequences of errors.",
+    "solution": "The final two paragraphs treat technical statistics as useful in relation to harm reduction and the entire warning chain. The alternatives either discard accuracy or treat it as sufficient, contrary to the text.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Science and public services",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 457
+  },
+  {
+    "id": "rc-air1-b3-p4-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+    "passageTitle": "The unexpected life of a public square",
+    "prompt": "Which activity in the square was not anticipated in the original design?",
+    "options": [
+      "Commuters crossing between the bus stop and offices.",
+      "People using the provided paths.",
+      "Organised events in the open area.",
+      "Informal musical gatherings near the pathway.",
+      "People sitting on the planned benches."
+    ],
+    "answer": "Informal musical gatherings near the pathway.",
+    "solution": "Paragraph 2 identifies the musicians and associated gatherings as unexpected. The other activities are described as intended features or expected circulation.",
+    "expected": 125,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Urban design and society",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 467
+  },
+  {
+    "id": "rc-air1-b3-p4-q2",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Hard",
+    "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+    "passageTitle": "The unexpected life of a public square",
+    "prompt": "Which inference best follows from the warning about observing existing users?",
+    "options": [
+      "Everyone who avoids the square must have a physical mobility limitation.",
+      "A square can appear successful to its observed users while deterring others whose needs it fails to meet.",
+      "Current users cannot provide useful evidence about the quality of a public space.",
+      "A survey of current users necessarily overestimates the popularity of organised events.",
+      "People who avoid the square should determine its design without consulting present users."
+    ],
+    "answer": "A square can appear successful to its observed users while deterring others whose needs it fails to meet.",
+    "solution": "Paragraph 4 identifies a selection problem: people deterred by access barriers may be missing from observations. It does not specify every nonuser's reason, reject existing-user evidence, identify event popularity or privilege one group exclusively.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Urban design and society",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 467
+  },
+  {
+    "id": "rc-air1-b3-p4-q3",
+    "type": "Strengthen argument",
+    "concept": "VARC-RC-4-4",
+    "difficulty": "Hard",
+    "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+    "passageTitle": "The unexpected life of a public square",
+    "prompt": "Which evidence most strengthens the author's suggested compromise?",
+    "options": [
+      "Visitors praised performances before any layout adjustment.",
+      "The city had previously banned gatherings at another square.",
+      "After relocating seating and informal performances beside the pathway, pedestrian access improved while gathering attendance remained similar.",
+      "The original pathway was expensive to construct.",
+      "Some performers preferred to stand in the busiest part of the pathway."
+    ],
+    "answer": "After relocating seating and informal performances beside the pathway, pedestrian access improved while gathering attendance remained similar.",
+    "solution": "The first result measures both circulation and continued social use, supporting compatibility. Praise of performances alone, unrelated restrictions, construction cost and preferences do not show that the compromise achieves both aims.",
+    "expected": 55,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Urban design and society",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 467
+  },
+  {
+    "id": "rc-air1-b3-p4-q4",
+    "type": "Weaken argument",
+    "concept": "VARC-RC-4-4",
+    "difficulty": "Hard",
+    "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+    "passageTitle": "The unexpected life of a public square",
+    "prompt": "Which finding would most weaken the suitability of a proposed designated gathering area in this square?",
+    "options": [
+      "Some shopkeepers prefer the existing informal location.",
+      "The area attracts fewer musicians during winter.",
+      "The designation was not part of the original architectural plan.",
+      "Pedestrians sometimes stop to listen to performances.",
+      "The designated area blocks the only accessible route even after feasible seating and timing adjustments."
+    ],
+    "answer": "The designated area blocks the only accessible route even after feasible seating and timing adjustments.",
+    "solution": "The first result directly defeats the central accessibility condition for this specific compromise. Preferences and seasonal variation warrant consideration but are not decisive; unplanned uses and stopping to listen are compatible with the author's argument.",
+    "expected": 55,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Urban design and society",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 467
+  },
+  {
+    "id": "rc-air1-b3-p4-q5",
+    "type": "Best title, central argument and summary",
+    "concept": "VARC-RC-4-1",
+    "difficulty": "Medium",
+    "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+    "passageTitle": "The unexpected life of a public square",
+    "prompt": "Which title best captures the passage's argument?",
+    "options": [
+      "Public space as a design that evolves through use",
+      "The importance of preserving every original architectural intention",
+      "Why informal gatherings should take priority over pedestrian movement",
+      "The financial benefits of public entertainment near shops",
+      "How to predict all activities in a public square before construction"
+    ],
+    "answer": "Public space as a design that evolves through use",
+    "solution": "The central theme is revising plans in light of actual use while retaining important purposes. Other titles privilege one competing aim, focus on unexamined finances or assert predictability the author questions.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Urban design and society",
+    "benchmarkSourceIds": [
+      "cetking-rc",
+      "apti4all-2025-varc-s1"
+    ],
+    "passageWordCount": 467
+  }
+]
