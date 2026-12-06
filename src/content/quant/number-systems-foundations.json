@@ -1,0 +1,362 @@
+[
+  {
+    "id": "QA02-1",
+    "title": "Number classes and primes",
+    "concepts": [
+      {
+        "id": "QA02-1-1",
+        "title": "Number classification",
+        "clue": "Number classification",
+        "explanation": "Natural numbers (starting at 1) ⊂ whole numbers ⊂ integers ⊂ rational numbers ⊂ real numbers. Irrationals are real but not rational.",
+        "method": "Simplify, then identify the smallest containing set.",
+        "shortcut": "Terminating and recurring decimals are rational.",
+        "trap": "Zero is neither positive nor negative.",
+        "seconds": 25,
+        "example": "Smallest set containing 0, if natural numbers start at 1?",
+        "answer": "Whole",
+        "solution": "Zero is whole but not natural by this convention.",
+        "variant": {
+          "question": "Smallest set containing −12?",
+          "answer": "Integer",
+          "solution": "A negative integer."
+        },
+        "advanced": {
+          "question": "Smallest set containing √81/3?",
+          "answer": "Natural",
+          "solution": "√81/3=3."
+        },
+        "check": {
+          "question": "Smallest set containing 7/8?",
+          "answer": "Rational",
+          "feedback": "A rational noninteger."
+        }
+      },
+      {
+        "id": "QA02-1-2",
+        "title": "Prime numbers and parity",
+        "clue": "Prime numbers and parity",
+        "explanation": "A prime has exactly two positive divisors. Test primes through √n. Even and odd integers have remainders 0 and 1 modulo 2.",
+        "method": "Eliminate small factors, then test primes up to √n; reduce parity expressions mod 2.",
+        "shortcut": "2 is the only even prime; 1 is neither prime nor composite.",
+        "trap": "Odd does not imply prime.",
+        "seconds": 30,
+        "example": "Is 91 prime or composite?",
+        "answer": "Composite",
+        "solution": "91=7×13.",
+        "variant": {
+          "question": "How many odd factors are displayed in 4×7×9×12?",
+          "answer": "2",
+          "solution": "7 and 9."
+        },
+        "advanced": {
+          "question": "How many primes from 20 to 40 inclusive?",
+          "answer": "4",
+          "solution": "23,29,31,37."
+        },
+        "check": {
+          "question": "Is 121 prime or composite?",
+          "answer": "Composite",
+          "feedback": "121=11²."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-2",
+    "title": "Divisibility rules",
+    "concepts": [
+      {
+        "id": "QA02-2-1",
+        "title": "Divisibility by 3 and 9",
+        "clue": "Divisibility by 3 and 9",
+        "explanation": "An integer has the same residue as its digit sum modulo 3 or 9.",
+        "method": "Sum known digits, then solve the congruence.",
+        "shortcut": "For 9, use the nearest valid multiple of 9.",
+        "trap": "Both 0 and 9 can be valid.",
+        "seconds": 30,
+        "example": "Find the sum of all digits x making 52x4 divisible by 9.",
+        "answer": "7",
+        "solution": "Valid digits: 7; sum=7.",
+        "variant": {
+          "question": "Find the sum of all digits x making 43x8 divisible by 3.",
+          "answer": "18",
+          "solution": "Valid digits: 0, 3, 6, 9; sum=18."
+        },
+        "advanced": {
+          "question": "Find the sum of all digits x making 81x9 divisible by 9.",
+          "answer": "9",
+          "solution": "Valid digits: 0, 9; sum=9."
+        },
+        "check": {
+          "question": "Find the sum of all digits x making 7x21 divisible by 9.",
+          "answer": "8",
+          "feedback": "Valid digits: 8; sum=8."
+        }
+      },
+      {
+        "id": "QA02-2-2",
+        "title": "Divisibility by 4 and 8",
+        "clue": "Divisibility by 4 and 8",
+        "explanation": "Divisibility by 4 depends on last two digits; by 8 on last three digits.",
+        "method": "Retain the relevant suffix and test possible digits.",
+        "shortcut": "1000 is divisible by 8, so earlier digits do not matter.",
+        "trap": "Do not use the last-two-digit test for 8.",
+        "seconds": 30,
+        "example": "Count all digits x making 73x2 divisible by 4.",
+        "answer": "5",
+        "solution": "Valid digits: 1, 3, 5, 7, 9; count=5.",
+        "variant": {
+          "question": "Count all digits x making 41x6 divisible by 8.",
+          "answer": "2",
+          "solution": "Valid digits: 3, 7; count=2."
+        },
+        "advanced": {
+          "question": "Count all digits x making 9x24 divisible by 8.",
+          "answer": "5",
+          "solution": "Valid digits: 0, 2, 4, 6, 8; count=5."
+        },
+        "check": {
+          "question": "Count all digits x making 7x36 divisible by 4.",
+          "answer": "10",
+          "feedback": "Valid digits: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9; count=10."
+        }
+      },
+      {
+        "id": "QA02-2-3",
+        "title": "Divisibility by 11",
+        "clue": "Divisibility by 11",
+        "explanation": "The difference of alternating digit sums is a multiple of 11, including zero.",
+        "method": "Separate alternate positions, subtract sums and solve for x.",
+        "shortcut": "Allow ±11 as well as zero.",
+        "trap": "Do not require difference exactly zero.",
+        "seconds": 35,
+        "example": "Find digit x making 4x62 divisible by 11.",
+        "answer": "8",
+        "solution": "Alternating digit sums differ by a multiple of 11 at x=8.",
+        "variant": {
+          "question": "Find digit x making 7x15 divisible by 11.",
+          "answer": "3",
+          "solution": "Alternating digit sums differ by a multiple of 11 at x=3."
+        },
+        "advanced": {
+          "question": "Find digit x making 8x37 divisible by 11.",
+          "answer": "4",
+          "solution": "Alternating digit sums differ by a multiple of 11 at x=4."
+        },
+        "check": {
+          "question": "Find digit x making 3x85 divisible by 11.",
+          "answer": "6",
+          "feedback": "Alternating digit sums differ by a multiple of 11 at x=6."
+        }
+      },
+      {
+        "id": "QA02-2-4",
+        "title": "Combined divisibility and inclusive ranges",
+        "clue": "Combined divisibility and inclusive ranges",
+        "explanation": "Divisibility by both a,b means divisibility by LCM(a,b). Count multiples in [L,R] as floor(R/m)−floor((L−1)/m).",
+        "method": "Find LCM and count inclusive multiples; for OR use inclusion-exclusion.",
+        "shortcut": "Subtract the count below L, not at L.",
+        "trap": "Do not multiply non-coprime divisors.",
+        "seconds": 40,
+        "example": "Count integers from 25 through 100 inclusive divisible by 4 and 6.",
+        "answer": "6",
+        "solution": "LCM=12; floor(100/12)−floor(24/12)=6.",
+        "variant": {
+          "question": "Count integers from 37 through 180 inclusive divisible by 6 and 9.",
+          "answer": "8",
+          "solution": "LCM=18; floor(180/18)−floor(36/18)=8."
+        },
+        "advanced": {
+          "question": "Count integers from 50 through 250 inclusive divisible by 8 and 12.",
+          "answer": "8",
+          "solution": "LCM=24; floor(250/24)−floor(49/24)=8."
+        },
+        "check": {
+          "question": "Count integers from 61 through 360 inclusive divisible by 12 and 15.",
+          "answer": "5",
+          "feedback": "LCM=60; floor(360/60)−floor(60/60)=5."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-3",
+    "title": "Factors, HCF and LCM",
+    "concepts": [
+      {
+        "id": "QA02-3-1",
+        "title": "Prime factorisation and divisor count",
+        "clue": "Prime factorisation and divisor count",
+        "explanation": "For n=∏pᵉ, divisor count=∏(e+1). Restrict exponent choices for odd, even, square or multiple divisors.",
+        "method": "Factorise and multiply the counts of allowed exponents.",
+        "shortcut": "Perfect squares have an odd number of positive divisors.",
+        "trap": "Include 1 and n.",
+        "seconds": 35,
+        "example": "Find the number of positive divisors of 72.",
+        "answer": "12",
+        "solution": "Eligible divisors: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72. Count=12.",
+        "variant": {
+          "question": "Find the number of positive divisors of 180.",
+          "answer": "18",
+          "solution": "Eligible divisors: 1, 2, 3, 4, 5, 6, 9, 10, 12, 15, 18, 20, 30, 36, 45, 60, 90, 180. Count=18."
+        },
+        "advanced": {
+          "question": "Find the number of positive divisors of 1200.",
+          "answer": "30",
+          "solution": "Eligible divisors: 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 16, 20, 24, 25, 30, 40, 48, 50, 60, 75, 80, 100, 120, 150, 200, 240, 300, 400, 600, 1200. Count=30."
+        },
+        "check": {
+          "question": "Find the number of positive divisors of 1080.",
+          "answer": "32",
+          "feedback": "Eligible divisors: 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 27, 30, 36, 40, 45, 54, 60, 72, 90, 108, 120, 135, 180, 216, 270, 360, 540, 1080. Count=32."
+        }
+      },
+      {
+        "id": "QA02-3-2",
+        "title": "Sum of positive divisors",
+        "clue": "Sum of positive divisors",
+        "explanation": "Divisor sum is ∏(1+p+…+pᵉ) for prime powers in n.",
+        "method": "Multiply geometric sums; restrict exponents if asked.",
+        "shortcut": "Subtract n for proper divisors.",
+        "trap": "Do not confuse divisor count with sum.",
+        "seconds": 40,
+        "example": "Find the sum of positive divisors of 12.",
+        "answer": "28",
+        "solution": "Eligible divisors: 1, 2, 3, 4, 6, 12. Sum=28.",
+        "variant": {
+          "question": "Find the sum of positive divisors of 24.",
+          "answer": "60",
+          "solution": "Eligible divisors: 1, 2, 3, 4, 6, 8, 12, 24. Sum=60."
+        },
+        "advanced": {
+          "question": "Find the sum of positive divisors of 36.",
+          "answer": "91",
+          "solution": "Eligible divisors: 1, 2, 3, 4, 6, 9, 12, 18, 36. Sum=91."
+        },
+        "check": {
+          "question": "Find the sum of positive divisors of 48.",
+          "answer": "124",
+          "feedback": "Eligible divisors: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48. Sum=124."
+        }
+      },
+      {
+        "id": "QA02-3-3",
+        "title": "HCF and Euclidean algorithm",
+        "clue": "HCF and Euclidean algorithm",
+        "explanation": "gcd(a,b)=gcd(b,a mod b) until remainder zero; the last nonzero divisor is HCF.",
+        "method": "Divide repeatedly using divisor and remainder.",
+        "shortcut": "Use Euclid for large numbers.",
+        "trap": "Do not return the quotient.",
+        "seconds": 35,
+        "example": "Find HCF of 252, 105.",
+        "answer": "21",
+        "solution": "HCF=21.",
+        "variant": {
+          "question": "Find HCF of 168, 120.",
+          "answer": "24",
+          "solution": "HCF=24."
+        },
+        "advanced": {
+          "question": "Find HCF of 391, 299.",
+          "answer": "23",
+          "solution": "HCF=23."
+        },
+        "check": {
+          "question": "Find HCF of 437, 323.",
+          "answer": "19",
+          "feedback": "HCF=19."
+        }
+      },
+      {
+        "id": "QA02-3-4",
+        "title": "LCM and product identity",
+        "clue": "LCM and product identity",
+        "explanation": "For two positive integers, HCF×LCM=product. For more than two use repeated LCM or prime maxima.",
+        "method": "Divide one factor by HCF and multiply by the other.",
+        "shortcut": "For coprime integers LCM equals product.",
+        "trap": "The two-number product identity does not directly generalise to three.",
+        "seconds": 35,
+        "example": "Find LCM of 24, 36.",
+        "answer": "72",
+        "solution": "Repeated LCM using ab/HCF(a,b) gives 72.",
+        "variant": {
+          "question": "Find LCM of 42, 56.",
+          "answer": "168",
+          "solution": "Repeated LCM using ab/HCF(a,b) gives 168."
+        },
+        "advanced": {
+          "question": "Find LCM of 72, 90.",
+          "answer": "360",
+          "solution": "Repeated LCM using ab/HCF(a,b) gives 360."
+        },
+        "check": {
+          "question": "Find LCM of 84, 126.",
+          "answer": "252",
+          "feedback": "Repeated LCM using ab/HCF(a,b) gives 252."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-4",
+    "title": "Combined applications",
+    "concepts": [
+      {
+        "id": "QA02-4-1",
+        "title": "HCF and equal remainders",
+        "clue": "HCF and equal remainders",
+        "explanation": "If several integers leave equal remainders, the divisor divides every pairwise difference. Largest divisor is HCF of differences.",
+        "method": "Subtract a reference value, then calculate HCF; for specified remainders subtract them individually.",
+        "shortcut": "Verify resulting remainders and require divisor larger than them.",
+        "trap": "Do not use HCF of original integers for nonzero remainders.",
+        "seconds": 45,
+        "example": "Greatest divisor leaving equal remainder for 41,65,101?",
+        "answer": "12",
+        "solution": "Adjusted values 24, 60; HCF=12; remainders 5, 5, 5.",
+        "variant": {
+          "question": "Greatest divisor leaving equal remainder for 43,97,133?",
+          "answer": "18",
+          "solution": "Adjusted values 54, 90; HCF=18; remainders 7, 7, 7."
+        },
+        "advanced": {
+          "question": "Greatest divisor leaving equal remainder for 107,179,227?",
+          "answer": "24",
+          "solution": "Adjusted values 72, 120; HCF=24; remainders 11, 11, 11."
+        },
+        "check": {
+          "question": "Greatest divisor leaving equal remainder for 49,109,154?",
+          "answer": "15",
+          "feedback": "Adjusted values 60, 105; HCF=15; remainders 4, 4, 4."
+        }
+      },
+      {
+        "id": "QA02-4-2",
+        "title": "LCM schedules and remainder alignment",
+        "clue": "LCM schedules and remainder alignment",
+        "explanation": "Common periodic events have period LCM. Integers leaving common remainder r have form kLCM+r.",
+        "method": "Compute LCM and choose smallest valid offset multiple meeting bound.",
+        "shortcut": "Strictly after T: k=floor((T−r)/LCM)+1.",
+        "trap": "Do not count time zero as a subsequent event.",
+        "seconds": 45,
+        "example": "Bells ring every 6,8,12 min, together now. First common ringing strictly after 30 min?",
+        "answer": "48",
+        "solution": "LCM=24; first multiple strictly above bound=48.",
+        "variant": {
+          "question": "Bells ring every 9,12,18 min, together now. First common ringing strictly after 36 min?",
+          "answer": "72",
+          "solution": "LCM=36; first multiple strictly above bound=72."
+        },
+        "advanced": {
+          "question": "Smallest integer greater than 100 leaving remainder 3 when divided by 10,15,20?",
+          "answer": "123",
+          "solution": "LCM=60; first valid offset multiple=123."
+        },
+        "check": {
+          "question": "Bells ring every 8,14,21 min, together now. First common ringing strictly after 200 min?",
+          "answer": "336",
+          "feedback": "LCM=168; first multiple strictly above bound=336."
+        }
+      }
+    ]
+  }
+]
