@@ -1,0 +1,11 @@
+import type {ExamQuestion} from './cet-exam.mjs';
+import type {Attempt} from '../shared/store';
+export type MasteryMode='sectional'|'chapter'|'weak'|'speed15'|'speed30'|'speed60';
+export type MasteryConfig={mode:MasteryMode;chapter:string;difficulty:string};
+export type Evidence={id:string;chapter:string;total:number;correct:number;skipped:number;slow:number;seconds:number;attempted:number;accuracy:number;average:number|null;priority:number;mastered:boolean};
+export type MasteryRow={id:string;chapter:string;total:number;correct:number;skipped:number;slow:number;seconds:number};
+export const masteryModes:Record<MasteryMode,{count:number;seconds:number}>;
+export function lrChapter(q:{chapter?:string}):string;
+export function conceptEvidence(bank:ExamQuestion[],attempts:Attempt[]):Evidence[];
+export function selectLRMastery(bank:ExamQuestion[],attempts:Attempt[],config:MasteryConfig,extraSeen?:string[],random?:()=>number):{questions:ExamQuestion[];seconds:number;chapters:number;groups:number}|null;
+export function masteryReview(questions:ExamQuestion[],records:Attempt[]):MasteryRow[];
