@@ -10,8 +10,9 @@ fn confirm_exit(app: tauri::AppHandle) {
     EXITING.store(true, Ordering::SeqCst);
     app.exit(0);
 }
+fn should_review(ready: bool, exiting: bool) -> bool { ready && !exiting }
 fn request_review(app: &tauri::AppHandle) -> bool {
-    if EXITING.load(Ordering::SeqCst) || !READY.load(Ordering::SeqCst) { return false; }
+    if !should_review(READY.load(Ordering::SeqCst), EXITING.load(Ordering::SeqCst)) { return false; }
     if let Some(window) = app.get_webview_window("main") {
         return window.eval("window.dispatchEvent(new Event('prepatlas-close-request'))").is_ok();
     }
@@ -31,4 +32,10 @@ fn main() {
                 if request_review(app) { api.prevent_exit(); }
             }
         });
+}
+
+#[cfg(test)]
+mod tests {
+ use super::should_review;
+ #[test] fn quit_gate_states() { assert!(!should_review(false,false)); assert!(should_review(true,false)); assert!(!should_review(true,true)); assert!(!should_review(false,true)); }
 }

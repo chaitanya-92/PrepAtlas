@@ -1,0 +1,27 @@
+name: Native macOS checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src-tauri/**'
+      - 'src/shared/native-exit.ts'
+      - 'src/features/DayReview.tsx'
+      - 'src/app/App.tsx'
+      - '.github/workflows/native-macos.yml'
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: dtolnay/rust-toolchain@stable
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: npm run build
+      - run: cargo test --manifest-path src-tauri/Cargo.toml
+      - run: npm run desktop:build -- --no-bundle

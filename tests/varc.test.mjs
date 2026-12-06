@@ -281,7 +281,7 @@ test('RC AIR 1 batch contains five intact longer original passages with checked 
  for(const q of bank){assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.ok(cs.has(q.concept)&&q.solution.length>80&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');assert.equal(q.passageWordCount,q.passage.split(/\s+/).length);for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id))}
  assert.deepEqual(slots,[5,5,5,5,5]);assert.equal(audit.items.length,9);assert.ok(audit.items.every(q=>q.officialKeyStatus==='unverified'&&!q.imported));assert.ok(audit.items.some(q=>q.localJudgment===null));
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8'),ui=readFileSync(new URL('../src/features/Practice.tsx',import.meta.url),'utf8');
- assert.ok(index.includes('[...readingPractice,...readingAir1Practice,...readingAir1Batch2,...readingAir1Batch3,...readingAir1Batch4,...readingAir1Batch5,...readingAir1Batch6,...readingAir1Batch7,...readingAir1Batch8,...readingAir1Batch9]'));assert.ok(ui.includes("rcCount==='all'?rcGroups.length:Number(rcCount)"));assert.ok(ui.includes('RC PYQ and external benchmark resources'));
+ assert.ok(index.includes('[...readingPractice,...readingAir1Practice,...readingAir1Batch2,...readingAir1Batch3,...readingAir1Batch4,...readingAir1Batch5,...readingAir1Batch6,...readingAir1Batch7,...readingAir1Batch8,...readingAir1Batch9]'));assert.ok(ui.includes("rcCount==='all'?freshRC.length:Number(rcCount)"));assert.ok(ui.includes('RC PYQ and external benchmark resources'));
 });
 
 test('RC batch 2: short and standalone passages with balanced five-option keys',()=>{
@@ -359,4 +359,13 @@ test('RC final batch: 240-question target, every concept covered and complete st
  assert.equal(keys.size,240);assert.equal(pairs.size,240);assert.equal(Object.keys(counts).length,13);assert.ok(Object.values(counts).every(n=>n>=10));assert.deepEqual(audit.concepts.map(c=>c.timedQuestions),lessons.map(c=>counts[c.id]));assert.deepEqual(audit.difficulty,diff);assert.deepEqual(audit.answerPositions,slots);assert.equal(audit.distinctPassages,groups.size);assert.equal(audit.timedQuestions,240);
  const lastGroups=new Map(),lastSlots=[0,0,0,0,0];for(const q of last){assert.equal(q.source,'pyq-pattern-original');assert.ok(q.solution.length>=95&&q.passageWordCount>=220&&q.passageWordCount<=370);assert.equal(q.passageWordCount,q.passage.trim().split(/\s+/).length);lastSlots[q.options.indexOf(q.answer)]++;lastGroups.set(q.passage,(lastGroups.get(q.passage)||0)+1);}
  assert.deepEqual([...lastGroups.values()].sort((a,b)=>a-b),[4,4,5,5,5]);assert.ok(lastSlots.every(n=>n===4||n===5));assert.equal(audit.status,'structural-coverage-complete');
+});
+
+test('Vocabulary AIR 1 batch 1: 40 distinct contextual and paired lexical questions',()=>{
+ const bank=read('varc/vocabulary-air1-batch1.json'),base=read('varc/vocabulary-practice.json'),ids=new Set(read('varc/vocabulary.json').flatMap(m=>m.concepts).map(c=>c.id)),registry=read('varc/pyq-sources.json'),slots=[0,0,0,0,0],formats={};
+ assert.equal(bank.length,40);assert.equal(new Set([...base,...bank].map(q=>q.id)).size,74);assert.equal(new Set([...base,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,74);assert.equal(new Set(bank.map(q=>q.headword)).size,40);
+ for(const q of bank){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=85&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id));formats[q.format]=(formats[q.format]||0)+1;}
+ assert.deepEqual(slots,[8,8,8,8,8]);assert.deepEqual(formats,{synonym:10,antonym:10,'context-clue':10,'synonym-pair':5,'antonym-pair':5});
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');assert.ok(index.includes('[...vocabularyPractice,...vocabularyAir1Batch1]'));
+ const audit=read('varc/vocabulary-source-key-audit-batch1.json');assert.equal(audit.items.length,2);assert.ok(audit.items.every(q=>q.officialKeyStatus==='unverified'&&!q.imported));assert.ok(audit.items.some(q=>q.localJudgment===null));
 });

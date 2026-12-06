@@ -26,3 +26,6 @@ Eleven concepts each have ten distinct timed MCQs. Verify 154 answers by exact p
 
 ### Fractions and decimals batch
 Ten concepts each have ten distinct timed MCQs. Use reduced fractions, exact integer arithmetic, leading-zero-aware repeating blocks, denominator factor conditions, long-division remainder cycles and strict interval bounds. Include solved conversion diagram and tables. The Number Systems timed-bank expansion target is now 1000; this remains an internal goal, not rank readiness. Some items are parameter variants; difficulty calibration remains pending.
+
+### Base systems and digit problems
+Ten concepts, ten timed MCQs per concept; cover positional weights, repeated division, binary grouping, valid unknown bases, carrying, reversal equations, constrained counting and combined divisibility. Check digit ranges and uniqueness, including exhaustive enumeration of decimal digit constraints. Include solved tables and a binary place-value diagram. Difficulty remains provisional; some items are parameter variants.
