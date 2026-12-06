@@ -1,6 +1,10 @@
 // Numeric counts are parsed only from explicit notation, never guessed from prose.
 export function vennModel(prompt){
  const fields={};for(const m of prompt.matchAll(/\b(ABC|AB|AC|BC|A|B|C|N|both|union|total)\s*=\s*(\d+)\b/gi))fields[m[1].toUpperCase()]=+m[2];
+ // Explicit survey wording used by the existing training banks.
+ for(const m of prompt.matchAll(/\b(\d+)\s+(?:take|study)\s+([ABC])(?:\s+and\s+([ABC]))?/gi)){const k=(m[2]+(m[3]||'')).toUpperCase().split('').sort().join('');fields[k]=+m[1];}
+ const both=prompt.match(/\b(\d+)\s+(?:study|take)\s+both\b/i);if(both)fields.AB=+both[1];
+ const abc=prompt.match(/\b(\d+)\s+(?:study|take)\s+all three\b/i);if(abc)fields.ABC=+abc[1];
  if(fields.N===undefined&&fields.TOTAL!==undefined)fields.N=fields.TOTAL;
  if(fields.N===undefined){const n=prompt.match(/\b(?:Among|Of)\s+(\d+)\s+(?:students|people)|\b(\d+)\s+surveyed\b/i);if(n)fields.N=+(n[1]||n[2]);}
  if(fields.UNION===undefined){const u=prompt.match(/\bunion\s+(\d+)\b/i);if(u)fields.UNION=+u[1];}
