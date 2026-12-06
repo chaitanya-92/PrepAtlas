@@ -77,3 +77,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Algebra Part 04 — Quadratic Equations
 14 concepts, 42 worked examples, 14 recalls, 140 timed five-option MCQs, 14 approach maps and tables, and three responsive discriminant, vertex and sign-interval diagrams. 196 mathematical answer checks, with regression tests. Algebra total: 52 concepts, 520 timed MCQs. Quant total: 352 concepts, 1056 worked examples, 352 recalls and 1816 timed MCQs. Original practice; difficulty calibration and independent educational review pending.
+
+### Algebra Part 05 — Polynomials and Higher-Degree Equations
+14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 specific approach maps and tables, and two responsive synthetic-division and multiplicity diagrams. All 196 answers checked by alternative calculations; regression tests included. Algebra total: 66 concepts, 660 timed MCQs. Quant total: 366 concepts, 1098 examples, 366 recalls, 1956 timed MCQs. Original practice; further question diversity, educator review and calibration pending.

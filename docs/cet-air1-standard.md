@@ -44,3 +44,6 @@ Fourteen concepts with ten distinct timed questions each: substitution, direct/s
 
 ### Quadratic equations
 Fourteen concepts with ten distinct timed practice items per concept. Include monic and nonmonic factorisation, formula, discriminant, repeated roots, root signs, Vieta, transformed roots, reciprocal expressions, completing the square, tangent lines, integer inequality intervals, rectangle applications and domain exclusions. Provide three graphical explanations and direct-calculation regression checks. Some stems are parameter variants; labels remain provisional, and bank size is not a mastery measure.
+
+### Polynomials and higher-degree equations
+Fourteen concepts with ten distinct timed questions each: degree and cancellation, Horner evaluation, factor/remainder theorem, synthetic division, quadratic divisor remainders, cubic factorisation, rational root candidates, multiplicity, cubic Vieta identities, shifts, biquadratics, coefficient matching and polynomial sign intervals. Include specific approach maps, solved tables and two diagrams. Some questions are parameter variants; difficulty and rank readiness remain uncalibrated.
