@@ -1,6 +1,14 @@
 name: Native macOS checks
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src-tauri/**'
+      - 'src/shared/native-exit.ts'
+      - 'src/features/DayReview.tsx'
+      - 'src/app/App.tsx'
+      - '.github/workflows/native-macos.yml'
 permissions:
   contents: read
 jobs:
