@@ -392,25 +392,25 @@
         "explanation": "If two articles sell at equal SP with profit p% and loss p%, the overall loss is p²/100 percent, for 0<p<100.",
         "method": "Recover each CP from the common SP and calculate combined loss.",
         "shortcut": "Equal SP and equal opposite rates always yield a loss.",
-        "trap": "The p²/100 shortcut requires both equal SP and equal opposite rates.",
+        "trap": "Requires equal positive selling prices, equal opposite percentage rates on cost, and 0≤p<100. Unequal rates or selling prices require separate cost recovery.",
         "seconds": 40,
         "example": "Two articles sell for the same price; one at 20% profit, the other at 20% loss. Find overall loss percentage.",
         "answer": "4",
-        "solution": "20²/100=4%.",
+        "solution": "Assume common SP=100 units. Combined CP=100/(1+0.2)+100/(1−0.2)=200/(1−0.2²). Combined SP=200. Loss fraction=(CP−200)/CP=0.2². Loss percentage=20²/100=4%.",
         "variant": {
           "question": "Two articles sell for the same price; one at 25% profit, the other at 25% loss. Find overall loss percentage.",
           "answer": "6.25",
-          "solution": "25²/100=6.25%."
+          "solution": "Assume common SP=100 units. Combined CP=100/(1+0.25)+100/(1−0.25)=200/(1−0.25²). Combined SP=200. Loss fraction=(CP−200)/CP=0.25². Loss percentage=25²/100=6.25%."
         },
         "advanced": {
           "question": "Two articles sell for the same price; one at 30% profit, the other at 30% loss. Find overall loss percentage.",
           "answer": "9",
-          "solution": "30²/100=9%."
+          "solution": "Assume common SP=100 units. Combined CP=100/(1+0.3)+100/(1−0.3)=200/(1−0.3²). Combined SP=200. Loss fraction=(CP−200)/CP=0.3². Loss percentage=30²/100=9%."
         },
         "check": {
           "question": "Two articles sell for the same price; one at 12.5% profit, the other at 12.5% loss. Find overall loss percentage.",
           "answer": "1.5625",
-          "feedback": "12.5²/100=1.5625%."
+          "feedback": "Assume common SP=100 units. Combined CP=100/(1+0.125)+100/(1−0.125)=200/(1−0.125²). Combined SP=200. Loss fraction=(CP−200)/CP=0.125². Loss percentage=12.5²/100=1.5625%."
         }
       },
       {
