@@ -63,7 +63,7 @@
         "id": "QA01-50-3",
         "title": "Recovering still-water and stream speeds",
         "clue": "Recovering still-water and stream speeds",
-        "explanation": "Given downstream d and upstream s, u=(d+s)/2 and v=(d−s)/2.",
+        "explanation": "For the same still-water speed and uniform current on both legs, d=u+v and s=u−v. Thus u=(d+s)/2 and v=(d−s)/2, requiring d≥s>0 for positive upstream progress.",
         "method": "Add and halve for boat speed; subtract and halve for current.",
         "shortcut": "The boat speed is midway between upstream and downstream speeds.",
         "trap": "Do not confuse the half-difference with the still-water speed.",
@@ -125,7 +125,7 @@
         "id": "QA01-51-1",
         "title": "Round-trip time over equal distances",
         "clue": "Round-trip time over equal distances",
-        "explanation": "A round trip of one-way distance D takes D/(u+v)+D/(u−v).",
+        "explanation": "For one-way distance D>0, unchanged still-water speed u and current 0≤v<u, round-trip moving time=D/(u+v)+D/(u−v). Add any stated stops separately.",
         "method": "Calculate each leg separately, then add the times.",
         "shortcut": "Choose convenient common multiples of the two speeds for mental arithmetic.",
         "trap": "Do not divide total distance by u alone.",
@@ -153,7 +153,7 @@
         "id": "QA01-51-2",
         "title": "Equal-distance average speed",
         "clue": "Equal-distance average speed",
-        "explanation": "For an equal-distance upstream/downstream round trip, average speed=2ds/(d+s)=(u²−v²)/u.",
+        "explanation": "For an equal-distance upstream/downstream round trip with u>v≥0 and no stops, average speed=2ds/(d+s)=(u²−v²)/u.",
         "method": "Use total distance divided by total time or the harmonic mean.",
         "shortcut": "Current always reduces the round-trip average below u when v>0.",
         "trap": "Do not average d and s arithmetically.",
@@ -274,7 +274,7 @@
         "explanation": "For a fixed distance, tUp:tDown=d:s=(u+v):(u−v).",
         "method": "Invert the speed ratio to obtain the time ratio; solve for missing speed when needed.",
         "shortcut": "If times are in ratio a:b, v/u=(a−b)/(a+b).",
-        "trap": "Upstream time is the larger term for positive current.",
+        "trap": "Use upstream:downstream times for a:b; if a=b current is zero. Require positive times, equal leg distances and unchanged still-water speed and current.",
         "seconds": 35,
         "example": "For equal distances, upstream time:downstream time=2:1. Boat speed in still water is 15 km/h. Find current speed.",
         "answer": "5",
@@ -445,28 +445,28 @@
         "id": "QA01-53-4",
         "title": "Dropped object and turning boat",
         "clue": "Dropped object and turning boat",
-        "explanation": "A drifting object and a boat share the same uniform current. In the water frame the object is stationary, so equal-speed outbound and return legs take equal times.",
+        "explanation": "In a uniform current, an ideal drifting object is stationary in the water frame. If the boat reverses immediately at the same still-water speed along the same line, time to return to the object equals the outbound time; its ground drift distance is current speed×total elapsed time.",
         "method": "Use the time before turning as the time needed to return to the object; drift distance=v×total elapsed time.",
         "shortcut": "The current cancels in the boat's motion relative to the object.",
         "trap": "Assume immediate turn, unchanged still-water speed and uniform current.",
         "seconds": 45,
         "example": "A boat moving downstream at 12 km/h in still water drops a floating object. After 30 minutes it immediately turns and returns at the same still-water speed. Current is 3 km/h. How far from the drop point in km does it retrieve the object?",
         "answer": "3",
-        "solution": "Return relative time=0.5 h; drift distance=3×2×0.5=3 km.",
+        "solution": "Water-frame outbound time=30/60=0.5 h; return takes the same time at unchanged still-water speed 12 km/h. Total drift time=1 h. Current speed=3 km/h, so object drifts 3×1=3 km.",
         "variant": {
           "question": "A boat moving downstream at 15 km/h in still water drops a floating object. After 36 minutes it immediately turns and returns at the same still-water speed. Current is 5 km/h. How far from the drop point in km does it retrieve the object?",
           "answer": "6",
-          "solution": "Return relative time=0.6 h; drift distance=5×2×0.6=6 km."
+          "solution": "Water-frame outbound time=36/60=0.6 h; return takes the same time at unchanged still-water speed 15 km/h. Total drift time=1.2 h. Current speed=5 km/h, so object drifts 5×1.2=6 km."
         },
         "advanced": {
           "question": "A boat moving downstream at 18 km/h in still water drops a floating object. After 45 minutes it immediately turns and returns at the same still-water speed. Current is 4 km/h. How far from the drop point in km does it retrieve the object?",
           "answer": "6",
-          "solution": "Return relative time=0.75 h; drift distance=4×2×0.75=6 km."
+          "solution": "Water-frame outbound time=45/60=0.75 h; return takes the same time at unchanged still-water speed 18 km/h. Total drift time=1.5 h. Current speed=4 km/h, so object drifts 4×1.5=6 km."
         },
         "check": {
           "question": "A boat moving downstream at 20 km/h in still water drops a floating object. After 30 minutes it immediately turns and returns at the same still-water speed. Current is 6 km/h. How far from the drop point in km does it retrieve the object?",
           "answer": "6",
-          "feedback": "Return relative time=0.5 h; drift distance=6×2×0.5=6 km."
+          "feedback": "Water-frame outbound time=30/60=0.5 h; return takes the same time at unchanged still-water speed 20 km/h. Total drift time=1 h. Current speed=6 km/h, so object drifts 6×1=6 km."
         }
       }
     ]

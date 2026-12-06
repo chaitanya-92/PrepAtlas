@@ -1,3 +1,5 @@
+import diHoldoutSetsRaw from './quant/di-holdout-sets.json';
+import diHoldoutQuestionsRaw from './quant/di-holdout-practice.json';
 import diPYQSources from './quant/di-pyq-sources.json';
 import quantAlgebra from './quant/algebra-fundamentals.json';
 import quantAlgebraPractice from './quant/algebra-fundamentals-practice.json';
@@ -311,6 +313,8 @@ const expandedLR=curriculum[0].chapters.map((title,i)=>({id:'lr-'+(i+1),title,su
 practiceBanks.splice(1,0,...expandedLR);
 practiceBanks.push(...curriculum.find(s=>s.title==='Abstract Reasoning')!.chapters.map((chapter,i)=>({id:'ar-'+(i+1),title:chapter,subject:'Abstract Reasoning',questions:[...abstractPractice,...advancedAbstractPractice,...spatialPractice,...geometryPractice,...transformPractice,...mixedPractice,...orbitPractice,...finalARPractice].filter(q=>q.chapter===chapter)})));
 export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({...q,chapter:q.chapter||b.title})));
+export const diHoldoutSets=diHoldoutSetsRaw;
+export const diHoldoutQuestions=diHoldoutQuestionsRaw as Question[];
 export const diLinkedPYQs:Question[]=diPYQSources.items.filter(i=>i.status==='reference-agrees' && i.reuse==='link-only' && /^[A-E]$/.test(i.key)).map(i=>({id:i.id,chapter:'Data Interpretation',type:i.topic,difficulty:'Uncalibrated',expected:60,prompt:'Open the linked '+i.year+' '+i.shift+' paper and answer its question '+i.number+'. Select the letter from the source options. Provider-reported paper; official final key not verified.',options:['A','B','C','D','E'],answer:i.key,solution:i.note+' Provider key independently reference-checked; official final key not obtained.',source:'reported-pyq-linked',reviewStatus:'reference-agrees'}));
 export const questionById=new Map(questions.map(q=>[q.id,q]));
 export {curriculum};

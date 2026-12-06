@@ -35,7 +35,7 @@
         "id": "QA01-46-2",
         "title": "Crossing a platform or bridge",
         "clue": "Crossing a platform or bridge",
-        "explanation": "To cross a stationary object of length P completely, a train of length L travels L+P from its front entering to its rear leaving.",
+        "explanation": "At constant positive speed, crossing time from front entering a stationary structure to rear leaving is (train length+structure length)/speed.",
         "method": "Add both lengths before dividing by speed.",
         "shortcut": "Crossing time=(L+P)/v.",
         "trap": "Do not subtract platform length.",
@@ -156,7 +156,7 @@
         "explanation": "A faster train must move the sum of both lengths relative to the slower train to overtake completely.",
         "method": "Subtract the slower speed from faster speed, then divide total length by relative speed.",
         "shortcut": "t=(LA+LB)/(vFast−vSlow).",
-        "trap": "The faster train's speed must exceed the slower train's speed.",
+        "trap": "The faster train must exceed the slower train's speed. The sum-of-lengths distance starts at first contact; add any separately stated initial gap.",
         "seconds": 30,
         "example": "A 180 m train at 90 km/h overtakes a 120 m train at 54 km/h in the same direction. Find complete overtaking time in seconds.",
         "answer": "30",
@@ -212,7 +212,7 @@
         "explanation": "A passenger seated at a fixed point in one train sees the entire length of the other train pass. The observer's own train length is irrelevant.",
         "method": "Divide the passing train's length by the appropriate relative speed.",
         "shortcut": "For opposite directions, use the sum; for same direction, use the absolute difference.",
-        "trap": "Do not add the observing train's length unless the question asks for both trains to cross.",
+        "trap": "Use only the passing train's length. Equal same-direction speeds give zero relative speed and no complete passing event.",
         "seconds": 35,
         "example": "A seated passenger in a train moving at 15 m/s observes a 300 m train moving at 25 m/s in the opposite direction. How many seconds does the other train take to pass the passenger?",
         "answer": "7.5",
@@ -302,25 +302,25 @@
         "explanation": "At constant speed v, platform times satisfy L+P₁=vt₁ and L+P₂=vt₂. Subtract to obtain v, then substitute for L.",
         "method": "Solve the difference equation first.",
         "shortcut": "v=(P₂−P₁)/(t₂−t₁), followed by L=vt₁−P₁.",
-        "trap": "Do not calculate speed from a single platform's length alone.",
+        "trap": "Use two distinct crossing times at the same positive speed. Equal times with equal lengths cannot determine speed; equal times with unequal lengths are inconsistent. Check recovered train length is positive.",
         "seconds": 40,
         "example": "A train crosses platforms of 120 m and 270 m in 20 s and 30 s at constant speed. Find train length in metres.",
         "answer": "180",
-        "solution": "v=(270−120)/(30−20)=15; L=15×20−120=180 m.",
+        "solution": "L+120=v×20; L+270=v×30. Subtract: 150=v×10; speed=15 m/s. L=15×20−120=180 m. Check second crossing: (180+270)/15=30 s.",
         "variant": {
           "question": "A train crosses platforms of 160 m and 360 m in 20 s and 30 s at constant speed. Find train length in metres.",
           "answer": "240",
-          "solution": "v=(360−160)/(30−20)=20; L=20×20−160=240 m."
+          "solution": "L+160=v×20; L+360=v×30. Subtract: 200=v×10; speed=20 m/s. L=20×20−160=240 m. Check second crossing: (240+360)/20=30 s."
         },
         "advanced": {
           "question": "A train crosses platforms of 150 m and 400 m in 20 s and 30 s at constant speed. Find train length in metres.",
           "answer": "350",
-          "solution": "v=(400−150)/(30−20)=25; L=25×20−150=350 m."
+          "solution": "L+150=v×20; L+400=v×30. Subtract: 250=v×10; speed=25 m/s. L=25×20−150=350 m. Check second crossing: (350+400)/25=30 s."
         },
         "check": {
           "question": "A train crosses platforms of 144 m and 324 m in 20 s and 30 s at constant speed. Find train length in metres.",
           "answer": "216",
-          "feedback": "v=(324−144)/(30−20)=18; L=18×20−144=216 m."
+          "feedback": "L+144=v×20; L+324=v×30. Subtract: 180=v×10; speed=18 m/s. L=18×20−144=216 m. Check second crossing: (216+324)/18=30 s."
         }
       },
       {
@@ -392,7 +392,7 @@
         "explanation": "For a tunnel longer than a train, time with the entire train inside equals (tunnel length−train length)/speed, measured from rear entry to front exit.",
         "method": "Subtract train length from tunnel length for the fully-inside interval.",
         "shortcut": "Complete traversal instead uses the sum of lengths.",
-        "trap": "If the tunnel is shorter than the train, there is no fully-inside interval.",
+        "trap": "If tunnel length is shorter than train length, the entire train is never inside. Equal lengths give only an instant and zero duration.",
         "seconds": 35,
         "example": "A 180 m train moving at 15 m/s passes through a 480 m tunnel. For how many seconds is the entire train inside the tunnel?",
         "answer": "20",

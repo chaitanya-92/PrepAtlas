@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-const read=p=>JSON.parse(readFileSync(new URL('../src/content/quant/'+p,import.meta.url),'utf8'));
+import {readLegacyQuant} from './legacy-quant-read.mjs';
+const read=p=>readLegacyQuant(p);
 test('Boats and streams: 16 unique concepts, 64 lesson answers, 32 distinct five-option questions',()=>{const cs=read('arithmetic-boats.json').flatMap(m=>m.concepts),qs=read('arithmetic-boats-practice.json');assert.equal(cs.length,16);assert.equal(new Set(cs.map(c=>c.id)).size,16);assert.equal(qs.length,32);assert.equal(new Set(qs.map(q=>q.id)).size,32);for(const c of cs){for(const k of ['title','clue','explanation','method','shortcut','trap','example','answer','solution'])assert.ok(c[k]);assert.equal(qs.filter(q=>q.concept===c.id).length,2);assert.equal(new Set([c.example,c.variant.question,c.advanced.question,c.check.question]).size,4)}for(const q of qs){assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(cs.some(c=>c.id===q.concept))}assert.deepEqual(cs.map(c=>[c.answer,c.variant.answer,c.advanced.answer,c.check.answer].map(Number)),[[15,19,23,26],[9,11,13,14],[15,4,21,6],[3,4,3,4],[9,9,9,8],[9,12,15,24],[48,60,72,75],[3,3,3,2],[3,15,6,24],[5,4,6,4],[3,5,6,4],[5,4,6,4],[3,3,2.5,3],[2,3,1.5,2.5],[7,7,7,7],[3,6,6,6]]);assert.deepEqual(qs.map(q=>q.answer),[23,32,9,16,17,8,3,5,9,8,16,18,96,60,3,2,7,24,6,9,8,4,6,5,4,3,3,3.5,8,8,20,12]);});

@@ -66,7 +66,7 @@
         "explanation": "If ages sum to S and differ by D, older age=(S+D)/2 and younger age=(S−D)/2.",
         "method": "Add sum and difference, then halve for the older person.",
         "shortcut": "Subtract and halve for the younger person.",
-        "trap": "Both ages must be nonnegative and the sum must be at least the difference.",
+        "trap": "Both ages must be nonnegative; the sum must be at least the difference. If whole-year ages are required, sum and difference must have the same parity.",
         "seconds": 25,
         "example": "Two ages sum to 60 years and differ by 24 years. Find the older age.",
         "answer": "42",
@@ -246,7 +246,7 @@
         "explanation": "For present younger age y and older age o, solve (o+t)=m(y+t) for the signed time t.",
         "method": "Rearrange to t=(o−my)/(m−1), with m≠1.",
         "shortcut": "Positive t indicates future; negative t indicates past.",
-        "trap": "The target must occur when both people have valid ages.",
+        "trap": "Both ages at the target date must be valid, and the denominator age must be positive for a ratio. For m=1, equal present ages remain equal; unequal ages never become equal in finite time.",
         "seconds": 35,
         "example": "A is 28 years old and B is 10. After how many years will A be 2 times B's age?",
         "answer": "8",
@@ -274,25 +274,25 @@
         "explanation": "Use a separate equation for each date. With two unknown current ages, two independent ratios determine them.",
         "method": "Set younger age y and older age o; express each dated ratio in terms of y,o.",
         "shortcut": "Use the constant age difference to reduce simultaneous equations.",
-        "trap": "Keep both time offsets consistent and require positive ages.",
+        "trap": "Require independent equations and positive ages at both specified dates; a singular or inconsistent pair of equations cannot determine unique ages.",
         "seconds": 40,
         "example": "3 years ago younger:older age ratio was 1:3. After 6 years it will be 1:2. Find younger present age.",
         "answer": "12",
-        "solution": "Let ages y,o. (3)(y−3)=(1)(o−3); (2)(y+6)=(1)(o+6). Solving gives y=12, o=30.",
+        "solution": "Let present ages be y (younger) and o (older). Past: 3(y−3)=1(o−3); future: 2(y+6)=1(o+6). Eliminating o: (3−2)y=(3−1)×3+(2−1)×6. Hence y=12, o=30. Check both dated ratios: 9:27 and 18:36.",
         "variant": {
           "question": "6 years ago younger:older age ratio was 1:3. After 6 years it will be 1:2. Find younger present age.",
           "answer": "18",
-          "solution": "Let ages y,o. (3)(y−6)=(1)(o−6); (2)(y+6)=(1)(o+6). Solving gives y=18, o=42."
+          "solution": "Let present ages be y (younger) and o (older). Past: 3(y−6)=1(o−6); future: 2(y+6)=1(o+6). Eliminating o: (3−2)y=(3−1)×6+(2−1)×6. Hence y=18, o=42. Check both dated ratios: 12:36 and 24:48."
         },
         "advanced": {
           "question": "5 years ago younger:older age ratio was 1:3. After 10 years it will be 1:2. Find younger present age.",
           "answer": "20",
-          "solution": "Let ages y,o. (3)(y−5)=(1)(o−5); (2)(y+10)=(1)(o+10). Solving gives y=20, o=50."
+          "solution": "Let present ages be y (younger) and o (older). Past: 3(y−5)=1(o−5); future: 2(y+10)=1(o+10). Eliminating o: (3−2)y=(3−1)×5+(2−1)×10. Hence y=20, o=50. Check both dated ratios: 15:45 and 30:60."
         },
         "check": {
           "question": "3 years ago younger:older age ratio was 4:11. After 9 years it will be 8:15. Find younger present age.",
           "answer": "15",
-          "feedback": "Let ages y,o. (11)(y−3)=(4)(o−3); (15)(y+9)=(8)(o+9). Solving gives y=15, o=36."
+          "feedback": "Let present ages be y (younger) and o (older). Past: 11(y−3)=4(o−3); future: 15(y+9)=8(o+9). Eliminating o: (2.75−1.875)y=(2.75−1)×3+(1.875−1)×9. Hence y=15, o=36. Check both dated ratios: 12:33 and 24:45."
         }
       },
       {
@@ -392,7 +392,7 @@
         "explanation": "If A+B, B+C, and C+A are known, total age is half the sum of all three pair sums.",
         "method": "Find total age, then subtract the pair that excludes the requested person.",
         "shortcut": "A=((A+B)+(A+C)−(B+C))/2.",
-        "trap": "Each person occurs twice in the three pair sums.",
+        "trap": "Each person occurs twice. Recover all three ages and reject negative values; if integer ages are required, the computed ages must be integers.",
         "seconds": 35,
         "example": "A+B=42, B+C=54, C+A=48. Find A's age.",
         "answer": "18",
@@ -445,7 +445,7 @@
         "id": "QA01-31-4",
         "title": "Age replacement in a group",
         "clue": "Age replacement in a group",
-        "explanation": "For fixed count n, replacing an age a with b changes the mean by (b−a)/n.",
+        "explanation": "For fixed positive count n, replacing age a with b at the same date changes mean by (b−a)/n. If time elapses, age the continuing group before applying the replacement.",
         "method": "Find total-age change from the difference in group means, then recover the replacement age.",
         "shortcut": "New age=old age+n(new mean−old mean).",
         "trap": "Do not use this shortcut if membership count changes.",

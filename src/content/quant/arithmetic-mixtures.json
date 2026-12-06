@@ -35,7 +35,7 @@
         "id": "QA01-23-2",
         "title": "Ratio to concentration",
         "clue": "Ratio to concentration",
-        "explanation": "For milk:water=a:b, milk fraction=a/(a+b); water fraction=b/(a+b).",
+        "explanation": "For a two-component milk:water ratio a:b with nonnegative terms and a+b>0, milk fraction=a/(a+b); water fraction=b/(a+b).",
         "method": "Add ratio terms before converting to percentage.",
         "shortcut": "For a:b=3:5, milk is 37.5%.",
         "trap": "Do not use a/b as the concentration fraction.",
@@ -128,25 +128,25 @@
         "explanation": "If L<M<H, the low:high quantity ratio is (H−M):(M−L), from balancing weighted deviations.",
         "method": "Draw low and high values beside target mean; cross-subtract.",
         "shortcut": "Check target lies strictly between ingredient values when both amounts must be positive.",
-        "trap": "The quantity ratio is opposite to the corresponding distances from the mean.",
+        "trap": "Require distinct ingredient strengths, consistent quantity units, and target in the closed interval. Equal strengths cannot determine a unique mix ratio; an outside target is impossible.",
         "seconds": 25,
         "example": "Mix ₹40/kg and ₹70/kg ingredients for mean ₹50/kg. Find the sum of terms in simplest low:high quantity ratio.",
         "answer": "3",
-        "solution": "Low:high=(70−50):(50−40)=2:1; sum=3.",
+        "solution": "Target 50 lies between 40 and 70. Low:high=(70−50):(50−40)=20:10. Divide by HCF 10: 2:1. Sum=3.",
         "variant": {
           "question": "Mix ₹25/kg and ₹55/kg ingredients for mean ₹45/kg. Find the sum of terms in simplest low:high quantity ratio.",
           "answer": "3",
-          "solution": "Low:high=(55−45):(45−25)=1:2; sum=3."
+          "solution": "Target 45 lies between 25 and 55. Low:high=(55−45):(45−25)=10:20. Divide by HCF 10: 1:2. Sum=3."
         },
         "advanced": {
           "question": "Mix ₹60/kg and ₹100/kg ingredients for mean ₹75/kg. Find the sum of terms in simplest low:high quantity ratio.",
           "answer": "8",
-          "solution": "Low:high=(100−75):(75−60)=5:3; sum=8."
+          "solution": "Target 75 lies between 60 and 100. Low:high=(100−75):(75−60)=25:15. Divide by HCF 5: 5:3. Sum=8."
         },
         "check": {
           "question": "Mix ₹30/kg and ₹90/kg ingredients for mean ₹55/kg. Find the sum of terms in simplest low:high quantity ratio.",
           "answer": "12",
-          "feedback": "Low:high=(90−55):(55−30)=7:5; sum=12."
+          "feedback": "Target 55 lies between 30 and 90. Low:high=(90−55):(55−30)=35:25. Divide by HCF 5: 7:5. Sum=12."
         }
       },
       {
@@ -156,7 +156,7 @@
         "explanation": "For target M between L and H, low amount=T(H−M)/(H−L).",
         "method": "Find low:high ratio by alligation, then split the total.",
         "shortcut": "High amount=T−low amount.",
-        "trap": "Do not interpret the ratio difference as an actual volume.",
+        "trap": "The target must lie in [L,H] with L<H. Endpoint targets require only one ingredient; outside targets are impossible without other changes.",
         "seconds": 30,
         "example": "Use 20% and 60% solutions to prepare 80 L at 35%. Find litres of lower-concentration solution.",
         "answer": "50",
@@ -243,7 +243,7 @@
         "id": "QA01-25-1",
         "title": "Dilution by adding water",
         "clue": "Dilution by adding water",
-        "explanation": "Adding pure water conserves the non-water component. For initial V at c%, target d<c, added water=V(c/d−1).",
+        "explanation": "For additive volumes, adding pure water conserves the non-water component. For V>0 and 0<d<c≤100, added water=V(c/d−1). A positive initial solute concentration cannot become exactly zero by finite dilution.",
         "method": "Set initial component amount equal to final component amount.",
         "shortcut": "Initial concentration×initial volume=target concentration×final volume.",
         "trap": "Do not add water to the numerator of the component fraction.",
@@ -327,7 +327,7 @@
         "id": "QA01-25-4",
         "title": "Withdrawing a homogeneous mixture",
         "clue": "Withdrawing a homogeneous mixture",
-        "explanation": "Removing a representative sample decreases every component in the same proportion; concentration remains unchanged.",
+        "explanation": "Removing a representative sample from a homogeneous mixture decreases every component proportionally. Concentration remains unchanged while a positive quantity remains.",
         "method": "Multiply withdrawn volume by original component fraction.",
         "shortcut": "Remaining component=(V−x)c/100.",
         "trap": "Stir thoroughly in the mathematical model before withdrawal.",
@@ -389,7 +389,7 @@
         "id": "QA01-26-2",
         "title": "Repeated equal-volume replacement",
         "clue": "Repeated equal-volume replacement",
-        "explanation": "With fixed capacity V and x replaced by pure water each time after mixing, original component remaining=C₀(1−x/V)^n.",
+        "explanation": "For fixed volume V>0, removal x with 0≤x≤V and n complete replacement cycles, original component remaining=C₀(1−x/V)^n. Mix thoroughly before each removal; replace with a liquid containing none of the tracked component.",
         "method": "Find retention factor and raise to number of cycles.",
         "shortcut": "Repeated replacement compounds rather than subtracting a fixed original amount.",
         "trap": "Mix fully each cycle; formula assumes equal x and pure replacement water.",
@@ -420,25 +420,25 @@
         "explanation": "With fixed V and different removal amounts x₁,x₂, the original component is multiplied by (1−x₁/V)(1−x₂/V).",
         "method": "Compute each retention factor separately and multiply them.",
         "shortcut": "Work directly with remaining fractions.",
-        "trap": "Do not substitute the sum of removed volumes into a single-cycle formula.",
+        "trap": "Each removal must lie between zero and the fixed capacity; mix thoroughly before every withdrawal. Multiplying retention factors is valid only when each replacement contains none of the tracked component.",
         "seconds": 40,
         "example": "A 60 L vessel starts with pure milk. Remove 15 L and replace with water; mix, then remove 20 L and replace with water. Find litres of milk left.",
         "answer": "30",
-        "solution": "60×(60−15)/60×(60−20)/60=30 L.",
+        "solution": "Start with 60 L milk. First withdrawal removes 15 L milk; 45 L remains in restored volume 60 L. Second withdrawal removes 20×45/60=15 L milk. Remaining=45−15=30 L.",
         "variant": {
           "question": "A 80 L vessel starts with pure milk. Remove 20 L and replace with water; mix, then remove 40 L and replace with water. Find litres of milk left.",
           "answer": "30",
-          "solution": "80×(80−20)/80×(80−40)/80=30 L."
+          "solution": "Start with 80 L milk. First withdrawal removes 20 L milk; 60 L remains in restored volume 80 L. Second withdrawal removes 40×60/80=30 L milk. Remaining=60−30=30 L."
         },
         "advanced": {
           "question": "A 100 L vessel starts with pure milk. Remove 20 L and replace with water; mix, then remove 25 L and replace with water. Find litres of milk left.",
           "answer": "60",
-          "solution": "100×(100−20)/100×(100−25)/100=60 L."
+          "solution": "Start with 100 L milk. First withdrawal removes 20 L milk; 80 L remains in restored volume 100 L. Second withdrawal removes 25×80/100=20 L milk. Remaining=80−20=60 L."
         },
         "check": {
           "question": "A 120 L vessel starts with pure milk. Remove 30 L and replace with water; mix, then remove 40 L and replace with water. Find litres of milk left.",
           "answer": "60",
-          "feedback": "120×(120−30)/120×(120−40)/120=60 L."
+          "feedback": "Start with 120 L milk. First withdrawal removes 30 L milk; 90 L remains in restored volume 120 L. Second withdrawal removes 40×90/120=30 L milk. Remaining=90−30=60 L."
         }
       },
       {
@@ -448,7 +448,7 @@
         "explanation": "For a single water replacement at fixed V, initial c%, final d%, x=V(c−d)/c for c>0.",
         "method": "Rearrange d=c(1−x/V).",
         "shortcut": "When starting from pure component, x=V(100−d)/100.",
-        "trap": "Do not use the formula for ordinary dilution where final volume changes.",
+        "trap": "Requires initial concentration c>0 and 0≤d≤c. The formula is not valid for ordinary dilution where final volume changes.",
         "seconds": 35,
         "example": "A 80 L mixture is 60% milk. One withdrawal and equal water replacement leaves 45% milk. Find litres replaced.",
         "answer": "20",
@@ -486,7 +486,7 @@
         "seconds": 40,
         "example": "Mix 10 kg at ₹40/kg, 20 kg at ₹50/kg and 30 kg at ₹60/kg. Find cost per kg. Round to 2 decimal places.",
         "answer": "53.33",
-        "solution": "(10×40+20×50+30×60)/(10+20+30)=₹53.333333333333336/kg. Rounded answer: 53.33.",
+        "solution": "Total cost=₹3,200; total mass=60 kg. Unit cost=3200/60=₹53.333…/kg, or ₹53.33/kg to two decimals.",
         "variant": {
           "question": "Mix 20 kg at ₹30/kg, 30 kg at ₹50/kg and 50 kg at ₹70/kg. Find cost per kg.",
           "answer": "56",
