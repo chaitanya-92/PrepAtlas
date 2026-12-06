@@ -1,4 +1,4 @@
-import {useState,type ReactNode} from 'react';
+import {useId,useRef,useState,type ReactNode} from 'react';
 import {ChoiceHover,useMovingChoiceHover} from './selection-motion';
 import * as Select from '@radix-ui/react-select';
 import * as AlertDialog from '@radix-ui/react-alert-dialog';
@@ -21,9 +21,10 @@ export function SelectField({label,value,options,onChange}:{label:string;value:s
 function AnimatedSelectOptions({options}:{options:Option[]}){const [node,ref]=useState<HTMLDivElement|null>(null),hover=useMovingChoiceHover(node,'radix');return <Select.Viewport ref={ref} className="motion-radix-root"><ChoiceHover target={hover}/>{options.map(o=><Select.Item key={o.value} value={o.value} className="select-item"><Select.ItemText>{o.label}</Select.ItemText><Select.ItemIndicator><Check size={15}/></Select.ItemIndicator></Select.Item>)}</Select.Viewport>}
 export const optionsFrom=(values:string[])=>values.map(value=>({value,label:value}));
 export function ConfirmDialog({open,onOpenChange,title,description,confirmLabel,onConfirm,danger=false}:{open:boolean;onOpenChange:(open:boolean)=>void;title:string;description:string;confirmLabel:string;onConfirm:()=>void;danger?:boolean}){
+  const priorFocus=useRef<HTMLElement|null>(null);
   return <AlertDialog.Root open={open} onOpenChange={onOpenChange}><AlertDialog.Portal>
     <AlertDialog.Overlay className="dialog-overlay"/>
-    <AlertDialog.Content className="dialog-content">
+    <AlertDialog.Content className="dialog-content" onOpenAutoFocus={()=>{priorFocus.current=document.activeElement instanceof HTMLElement?document.activeElement:null}} onCloseAutoFocus={e=>{e.preventDefault();const target=priorFocus.current;requestAnimationFrame(()=>{if(target?.isConnected&&!target.matches(':disabled'))target.focus({preventScroll:true});else document.getElementById('main-workspace')?.focus({preventScroll:true})})}}>
       <AlertDialog.Title className="dialog-title">{title}</AlertDialog.Title>
       <AlertDialog.Description className="dialog-description">{description}</AlertDialog.Description>
       <div className="dialog-actions"><AlertDialog.Cancel asChild><button className="secondary">Cancel</button></AlertDialog.Cancel><AlertDialog.Action asChild><button className={danger?'danger-button':''} onClick={onConfirm}>{confirmLabel}</button></AlertDialog.Action></div>
@@ -31,7 +32,7 @@ export function ConfirmDialog({open,onOpenChange,title,description,confirmLabel,
   </AlertDialog.Portal></AlertDialog.Root>
 }
 export function Tip({label,children}:{label:string;children:ReactNode}){return <Tooltip.Root><Tooltip.Trigger asChild>{children}</Tooltip.Trigger><Tooltip.Portal><Tooltip.Content className="tooltip-content" sideOffset={7} collisionPadding={10}>{label}<Tooltip.Arrow className="tooltip-arrow"/></Tooltip.Content></Tooltip.Portal></Tooltip.Root>}
-export function CheckField({checked,onChange,label}:{checked:boolean;onChange:(checked:boolean)=>void;label:string}){return <div className="check-field"><Checkbox.Root className="check-control" checked={checked} onCheckedChange={v=>onChange(v===true)} aria-label={label}><Checkbox.Indicator><Check size={13}/></Checkbox.Indicator></Checkbox.Root><span onClick={()=>onChange(!checked)}>{label}</span></div>}
+export function CheckField({checked,onChange,label}:{checked:boolean;onChange:(checked:boolean)=>void;label:string}){const id=useId();return <div className="check-field"><Checkbox.Root id={id} className="check-control" checked={checked} onCheckedChange={v=>onChange(v===true)} aria-label={label}><Checkbox.Indicator><Check size={13}/></Checkbox.Indicator></Checkbox.Root><label htmlFor={id} className="check-label">{label}</label></div>}
 export function ActionMenu({items,label='More actions'}:{label?:string;items:{label:string;action:()=>void;danger?:boolean}[]}){return <DropdownMenu.Root><DropdownMenu.Trigger asChild><button className="icon-btn" aria-label={label}><MoreHorizontal size={18}/></button></DropdownMenu.Trigger><DropdownMenu.Portal><AnimatedActionItems items={items}/></DropdownMenu.Portal></DropdownMenu.Root>}
 
 function AnimatedActionItems({items}:{items:{label:string;action:()=>void;danger?:boolean}[]}){const [node,ref]=useState<HTMLDivElement|null>(null),hover=useMovingChoiceHover(node,'radix');return <DropdownMenu.Content ref={ref} className="menu-content dropdown-surface motion-radix-root" align="end" sideOffset={6}><ChoiceHover target={hover}/>{items.map(item=><DropdownMenu.Item key={item.label} className={'menu-item '+(item.danger?'bad':'')} onSelect={item.action}>{item.label}</DropdownMenu.Item>)}</DropdownMenu.Content>}

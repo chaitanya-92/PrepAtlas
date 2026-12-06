@@ -25,12 +25,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
+      - run: npm install --no-save --package-lock=false @playwright/test@1.56.1 @axe-core/playwright@4.10.2
       - run: npx playwright install --with-deps chromium
       - run: npm run build
       - run: npx playwright test
       - uses: actions/upload-artifact@v4
-        if: failure()
+        if: always()
         with:
-          name: browser-ui-failure
+          name: browser-ui-evidence
           path: test-results/
