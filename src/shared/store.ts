@@ -1,7 +1,7 @@
 import {useEffect,useState} from 'react';
 import type {ReviewRecord} from '../content/quality.mjs';
 export type Attempt={id:string; questionId:string; answer:number|string|null; correct:boolean; seconds:number; at:string; revision?:boolean};
-export type Task={id:string; text:string; done:boolean; day:string; minutes?:number; spentSeconds?:number; auto?:boolean; planKey?:string; subject?:string; carried?:boolean; carriedFrom?:string};
+export type Task={id:string; text:string; done:boolean; day:string; minutes?:number; spentSeconds?:number; auto?:boolean; planKey?:string; subject?:string; carried?:boolean; carriedFrom?:string;carryHistory?:{day:string;spentSeconds:number;minutes:number}[]};
 export type Revision={questionId:string; stage:number; due:string};
 export type Recall={attempts:number;correct:number;lastCorrect:boolean;at:string};
 export type BookPractice={done:boolean;pages:string;attempted:number;correct:number;minutes:number;review:string};
