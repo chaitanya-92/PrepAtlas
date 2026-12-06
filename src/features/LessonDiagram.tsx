@@ -1,3 +1,4 @@
+import {ModernStatisticsDiagram} from './ModernStatisticsDiagram';
 import {ModernSetDiagram} from './ModernSetDiagram';
 import {ModernProbabilityDiagram} from './ModernProbabilityDiagram';
 import {ModernCombinationDiagram} from './ModernCombinationDiagram';
@@ -29,6 +30,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='modern-statistics')return <ModernStatisticsDiagram cells={d.cells}/>;
  if(d.layout==='modern-sets')return <ModernSetDiagram cells={d.cells}/>;
  if(d.layout==='modern-probability')return <ModernProbabilityDiagram cells={d.cells}/>;
  if(d.layout==='modern-combinations')return <ModernCombinationDiagram cells={d.cells}/>;
