@@ -542,5 +542,2437 @@
     ],
     "answer": 35,
     "solution": "Existing total=14×(32+2)=476; new mean=(476+49)/15=35."
+  },
+  {
+    "id": "QA01-9-1-P3",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "Find the mean of 18, 22, 26, 30.",
+    "options": [
+      24,
+      96,
+      18,
+      30,
+      26
+    ],
+    "answer": 24,
+    "solution": "Total=96; divide by 4 for mean 24. Answer=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-1-P4",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Easy",
+    "expected": 20,
+    "prompt": "Four observations have mean 27. Calculate their total.",
+    "options": [
+      27,
+      108,
+      18,
+      36,
+      30
+    ],
+    "answer": 108,
+    "solution": "Total=108; divide by 4 for mean 27. Answer=108.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-1-P5",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "Find the mean of 18, 26, 34, 42.",
+    "options": [
+      120,
+      18,
+      30,
+      42,
+      34
+    ],
+    "answer": 30,
+    "solution": "Total=120; divide by 4 for mean 30. Answer=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-1-P6",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "Four observations have mean 33. Calculate their total.",
+    "options": [
+      33,
+      27,
+      39,
+      132,
+      35
+    ],
+    "answer": 132,
+    "solution": "Total=132; divide by 4 for mean 33. Answer=132.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-1-P7",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Medium",
+    "expected": 20,
+    "prompt": "Find the mean of 27, 33, 39, 45.",
+    "options": [
+      144,
+      27,
+      45,
+      39,
+      36
+    ],
+    "answer": 36,
+    "solution": "Total=144; divide by 4 for mean 36. Answer=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-1-P8",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "Four observations have mean 39. Calculate their total.",
+    "options": [
+      156,
+      39,
+      27,
+      51,
+      43
+    ],
+    "answer": 156,
+    "solution": "Total=156; divide by 4 for mean 39. Answer=156.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-1-P9",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "Find the mean of 36, 40, 44, 48.",
+    "options": [
+      168,
+      42,
+      36,
+      48,
+      44
+    ],
+    "answer": 42,
+    "solution": "Total=168; divide by 4 for mean 42. Answer=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-1-P10",
+    "concept": "QA01-9-1",
+    "type": "Arithmetic mean and total",
+    "difficulty": "Hard",
+    "expected": 20,
+    "prompt": "Four observations have mean 45. Calculate their total.",
+    "options": [
+      45,
+      36,
+      180,
+      54,
+      48
+    ],
+    "answer": 180,
+    "solution": "Total=180; divide by 4 for mean 45. Answer=180.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-2-P3",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Five observations average 24. Four are 20, 22, 26, 30. Find the missing value.",
+    "options": [
+      24,
+      26,
+      28,
+      22,
+      120
+    ],
+    "answer": 22,
+    "solution": "Target total=120; known total=98; missing=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-2-P4",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Five test scores average 27. Four are 21, 24, 30, 36. Find the missing value.",
+    "options": [
+      27,
+      30,
+      33,
+      135,
+      24
+    ],
+    "answer": 24,
+    "solution": "Target total=135; known total=111; missing=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-2-P5",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Five observations average 30. Four are 22, 26, 34, 42. Find the missing value.",
+    "options": [
+      26,
+      30,
+      34,
+      38,
+      150
+    ],
+    "answer": 26,
+    "solution": "Target total=150; known total=124; missing=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-2-P6",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Five test scores average 33. Four are 29, 31, 35, 39. Find the missing value.",
+    "options": [
+      33,
+      31,
+      35,
+      37,
+      165
+    ],
+    "answer": 31,
+    "solution": "Target total=165; known total=134; missing=31.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-2-P7",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Five observations average 36. Four are 30, 33, 39, 45. Find the missing value.",
+    "options": [
+      36,
+      39,
+      33,
+      42,
+      180
+    ],
+    "answer": 33,
+    "solution": "Target total=180; known total=147; missing=33.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-2-P8",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "Five test scores average 39. Four are 31, 35, 43, 51. Find the missing value.",
+    "options": [
+      39,
+      43,
+      47,
+      35,
+      195
+    ],
+    "answer": 35,
+    "solution": "Target total=195; known total=160; missing=35.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-2-P9",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "Five observations average 42. Four are 38, 40, 44, 48. Find the missing value.",
+    "options": [
+      42,
+      44,
+      46,
+      210,
+      40
+    ],
+    "answer": 40,
+    "solution": "Target total=210; known total=170; missing=40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-2-P10",
+    "concept": "QA01-9-2",
+    "type": "Recovering a missing observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "Five test scores average 45. Four are 39, 42, 48, 54. Find the missing value.",
+    "options": [
+      42,
+      45,
+      48,
+      51,
+      225
+    ],
+    "answer": 42,
+    "solution": "Target total=225; known total=183; missing=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-3-P3",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Easy",
+    "expected": 15,
+    "prompt": "Find the mean of 13 terms of an arithmetic progression beginning at 24 with common difference 2.",
+    "options": [
+      24,
+      36,
+      48,
+      468,
+      38
+    ],
+    "answer": 36,
+    "solution": "Endpoints 24, 48; mean=36; sum=468. Answer=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-3-P4",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Easy",
+    "expected": 15,
+    "prompt": "An arithmetic progression has 15 terms, first term 27, and mean 48. Find last term.",
+    "options": [
+      27,
+      48,
+      69,
+      720,
+      51
+    ],
+    "answer": 69,
+    "solution": "Endpoints 27, 69; mean=48; sum=720. Answer=69.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-3-P5",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Medium",
+    "expected": 15,
+    "prompt": "An arithmetic progression has 17 terms, last term 94, and mean 62. Find first term.",
+    "options": [
+      94,
+      62,
+      1054,
+      30,
+      66
+    ],
+    "answer": 30,
+    "solution": "Endpoints 30, 94; mean=62; sum=1054. Answer=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-3-P6",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Medium",
+    "expected": 15,
+    "prompt": "Find the sum of 19 equally spaced terms from 33 through 69.",
+    "options": [
+      33,
+      69,
+      51,
+      53,
+      969
+    ],
+    "answer": 969,
+    "solution": "Endpoints 33, 69; mean=51; sum=969. Answer=969.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-3-P7",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Medium",
+    "expected": 15,
+    "prompt": "Find the mean of 21 terms of an arithmetic progression beginning at 36 with common difference 3.",
+    "options": [
+      66,
+      36,
+      96,
+      1386,
+      69
+    ],
+    "answer": 66,
+    "solution": "Endpoints 36, 96; mean=66; sum=1386. Answer=66.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-3-P8",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Hard",
+    "expected": 15,
+    "prompt": "An arithmetic progression has 23 terms, first term 39, and mean 83. Find last term.",
+    "options": [
+      39,
+      127,
+      83,
+      1909,
+      87
+    ],
+    "answer": 127,
+    "solution": "Endpoints 39, 127; mean=83; sum=1909. Answer=127.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-3-P9",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Hard",
+    "expected": 15,
+    "prompt": "An arithmetic progression has 25 terms, last term 90, and mean 66. Find first term.",
+    "options": [
+      90,
+      66,
+      42,
+      1650,
+      68
+    ],
+    "answer": 42,
+    "solution": "Endpoints 42, 90; mean=66; sum=1650. Answer=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-3-P10",
+    "concept": "QA01-9-3",
+    "type": "Consecutive and equally spaced numbers",
+    "difficulty": "Hard",
+    "expected": 15,
+    "prompt": "Find the sum of 27 equally spaced terms from 45 through 123.",
+    "options": [
+      45,
+      123,
+      84,
+      2268,
+      87
+    ],
+    "answer": 2268,
+    "solution": "Endpoints 45, 123; mean=84; sum=2268. Answer=2268.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-4-P3",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Using assumed mean 200, find the actual mean for observations 196, 198, 204, 210.",
+    "options": [
+      200,
+      198,
+      8,
+      208,
+      202
+    ],
+    "answer": 202,
+    "solution": "Deviations -4, -2, 4, 10 sum to 8; actual mean=200+2=202.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-4-P4",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "Using assumed mean 300, find the sum of signed deviations for observations 294, 297, 306, 315.",
+    "options": [
+      12,
+      300,
+      297,
+      312,
+      3
+    ],
+    "answer": 12,
+    "solution": "Deviations -6, -3, 6, 15 sum to 12; actual mean=300+3=303.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-4-P5",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Using assumed mean 400, find the actual mean for observations 392, 396, 408, 420.",
+    "options": [
+      400,
+      404,
+      396,
+      16,
+      416
+    ],
+    "answer": 404,
+    "solution": "Deviations -8, -4, 8, 20 sum to 16; actual mean=400+4=404.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-4-P6",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Using assumed mean 500, find the sum of signed deviations for observations 496, 498, 504, 510.",
+    "options": [
+      500,
+      498,
+      8,
+      508,
+      2
+    ],
+    "answer": 8,
+    "solution": "Deviations -4, -2, 4, 10 sum to 8; actual mean=500+2=502.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-4-P7",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Using assumed mean 600, find the actual mean for observations 594, 597, 606, 615.",
+    "options": [
+      600,
+      597,
+      12,
+      603,
+      612
+    ],
+    "answer": 603,
+    "solution": "Deviations -6, -3, 6, 15 sum to 12; actual mean=600+3=603.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-4-P8",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "Using assumed mean 700, find the sum of signed deviations for observations 692, 696, 708, 720.",
+    "options": [
+      700,
+      696,
+      716,
+      4,
+      16
+    ],
+    "answer": 16,
+    "solution": "Deviations -8, -4, 8, 20 sum to 16; actual mean=700+4=704.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-4-P9",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "Using assumed mean 800, find the actual mean for observations 796, 798, 804, 810.",
+    "options": [
+      802,
+      800,
+      798,
+      8,
+      808
+    ],
+    "answer": 802,
+    "solution": "Deviations -4, -2, 4, 10 sum to 8; actual mean=800+2=802.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-9-4-P10",
+    "concept": "QA01-9-4",
+    "type": "Assumed mean and deviations",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "Using assumed mean 900, find the sum of signed deviations for observations 894, 897, 906, 915.",
+    "options": [
+      900,
+      12,
+      897,
+      912,
+      3
+    ],
+    "answer": 12,
+    "solution": "Deviations -6, -3, 6, 15 sum to 12; actual mean=900+3=903.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-1-P3",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "The mean of 6 observations is 24. Add the observation 38. Find the new mean.",
+    "options": [
+      24,
+      38,
+      26,
+      40,
+      144
+    ],
+    "answer": 26,
+    "solution": "Original total=144; new total=182; count=7. Observation=38; mean=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-1-P4",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "The mean of 7 observations is 27. After adding one observation, mean is 30. Find that observation.",
+    "options": [
+      27,
+      30,
+      54,
+      51,
+      189
+    ],
+    "answer": 51,
+    "solution": "Original total=189; new total=240; count=8. Observation=51; mean=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-1-P5",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The mean of 8 observations is 30. Add the observation 66. Find the new mean.",
+    "options": [
+      30,
+      66,
+      70,
+      240,
+      34
+    ],
+    "answer": 34,
+    "solution": "Original total=240; new total=306; count=9. Observation=66; mean=34.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-1-P6",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The mean of 9 observations is 33. After adding one observation, mean is 35. Find that observation.",
+    "options": [
+      53,
+      33,
+      35,
+      55,
+      297
+    ],
+    "answer": 53,
+    "solution": "Original total=297; new total=350; count=10. Observation=53; mean=35.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-1-P7",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The mean of 10 observations is 36. Add the observation 69. Find the new mean.",
+    "options": [
+      36,
+      39,
+      69,
+      72,
+      360
+    ],
+    "answer": 39,
+    "solution": "Original total=360; new total=429; count=11. Observation=69; mean=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-1-P8",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "The mean of 11 observations is 39. After adding one observation, mean is 43. Find that observation.",
+    "options": [
+      39,
+      43,
+      87,
+      91,
+      429
+    ],
+    "answer": 87,
+    "solution": "Original total=429; new total=516; count=12. Observation=87; mean=43.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-1-P9",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "The mean of 12 observations is 42. Add the observation 68. Find the new mean.",
+    "options": [
+      42,
+      68,
+      70,
+      44,
+      504
+    ],
+    "answer": 44,
+    "solution": "Original total=504; new total=572; count=13. Observation=68; mean=44.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-1-P10",
+    "concept": "QA01-10-1",
+    "type": "Adding an observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "The mean of 13 observations is 45. After adding one observation, mean is 48. Find that observation.",
+    "options": [
+      45,
+      48,
+      90,
+      585,
+      87
+    ],
+    "answer": 87,
+    "solution": "Original total=585; new total=672; count=14. Observation=87; mean=48.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-2-P3",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "The mean of 6 observations is 24. Remove the observation 34. Find the new mean.",
+    "options": [
+      22,
+      24,
+      34,
+      36,
+      144
+    ],
+    "answer": 22,
+    "solution": "Original total=144; new total=110; count=5. Observation=34; mean=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-2-P4",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Easy",
+    "expected": 25,
+    "prompt": "The mean of 7 observations is 27. After removing one observation, mean is 24. Find that observation.",
+    "options": [
+      27,
+      45,
+      24,
+      48,
+      189
+    ],
+    "answer": 45,
+    "solution": "Original total=189; new total=144; count=6. Observation=45; mean=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-2-P5",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The mean of 8 observations is 30. Remove the observation 58. Find the new mean.",
+    "options": [
+      30,
+      58,
+      26,
+      62,
+      240
+    ],
+    "answer": 26,
+    "solution": "Original total=240; new total=182; count=7. Observation=58; mean=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-2-P6",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The mean of 9 observations is 33. After removing one observation, mean is 31. Find that observation.",
+    "options": [
+      33,
+      31,
+      51,
+      49,
+      297
+    ],
+    "answer": 49,
+    "solution": "Original total=297; new total=248; count=8. Observation=49; mean=31.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-2-P7",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "The mean of 10 observations is 36. Remove the observation 63. Find the new mean.",
+    "options": [
+      36,
+      63,
+      66,
+      360,
+      33
+    ],
+    "answer": 33,
+    "solution": "Original total=360; new total=297; count=9. Observation=63; mean=33.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-2-P8",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "The mean of 11 observations is 39. After removing one observation, mean is 35. Find that observation.",
+    "options": [
+      79,
+      39,
+      35,
+      83,
+      429
+    ],
+    "answer": 79,
+    "solution": "Original total=429; new total=350; count=10. Observation=79; mean=35.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-2-P9",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "The mean of 12 observations is 42. Remove the observation 64. Find the new mean.",
+    "options": [
+      42,
+      40,
+      64,
+      66,
+      504
+    ],
+    "answer": 40,
+    "solution": "Original total=504; new total=440; count=11. Observation=64; mean=40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-2-P10",
+    "concept": "QA01-10-2",
+    "type": "Removing an observation",
+    "difficulty": "Hard",
+    "expected": 25,
+    "prompt": "The mean of 13 observations is 45. After removing one observation, mean is 42. Find that observation.",
+    "options": [
+      45,
+      42,
+      81,
+      84,
+      585
+    ],
+    "answer": 81,
+    "solution": "Original total=585; new total=504; count=12. Observation=81; mean=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-3-P3",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "The mean of 6 observations is 24. Replace 22 by 34. Find new mean.",
+    "options": [
+      22,
+      34,
+      24,
+      26,
+      2
+    ],
+    "answer": 26,
+    "solution": "Total rises by 12 = 6×2; mean rises by 2. Answer=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-3-P4",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "The mean of 7 observations is 27. Replacing 24 increases mean to 30. Find replacement.",
+    "options": [
+      24,
+      30,
+      27,
+      3,
+      45
+    ],
+    "answer": 45,
+    "solution": "Total rises by 21 = 7×3; mean rises by 3. Answer=45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-3-P5",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "The mean of 8 observations is 30. Replacing an observation by 58 increases mean to 34. Find original entry.",
+    "options": [
+      26,
+      58,
+      34,
+      30,
+      4
+    ],
+    "answer": 26,
+    "solution": "Total rises by 32 = 8×4; mean rises by 4. Answer=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-3-P6",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "In a group of 9 observations, 31 is replaced by 49. Find increase in mean.",
+    "options": [
+      31,
+      2,
+      49,
+      35,
+      33
+    ],
+    "answer": 2,
+    "solution": "Total rises by 18 = 9×2; mean rises by 2. Answer=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-3-P7",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "The mean of 10 observations is 36. Replace 33 by 63. Find new mean.",
+    "options": [
+      33,
+      63,
+      39,
+      36,
+      3
+    ],
+    "answer": 39,
+    "solution": "Total rises by 30 = 10×3; mean rises by 3. Answer=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-3-P8",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "The mean of 11 observations is 39. Replacing 35 increases mean to 43. Find replacement.",
+    "options": [
+      35,
+      43,
+      39,
+      79,
+      4
+    ],
+    "answer": 79,
+    "solution": "Total rises by 44 = 11×4; mean rises by 4. Answer=79.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-3-P9",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "The mean of 12 observations is 42. Replacing an observation by 64 increases mean to 44. Find original entry.",
+    "options": [
+      64,
+      44,
+      42,
+      2,
+      40
+    ],
+    "answer": 40,
+    "solution": "Total rises by 24 = 12×2; mean rises by 2. Answer=40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-3-P10",
+    "concept": "QA01-10-3",
+    "type": "Replacement of an observation",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "In a group of 13 observations, 42 is replaced by 81. Find increase in mean.",
+    "options": [
+      3,
+      42,
+      81,
+      48,
+      45
+    ],
+    "answer": 3,
+    "solution": "Total rises by 39 = 13×3; mean rises by 3. Answer=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-4-P3",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A reported average of 24 for 6 values contains 22 instead of 34. Find corrected average.",
+    "options": [
+      22,
+      26,
+      34,
+      24,
+      2
+    ],
+    "answer": 26,
+    "solution": "Total rises by 12 = 6×2; mean rises by 2. Answer=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-4-P4",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "A reported average of 27 for 7 values contains wrong entry 24. Corrected average is 30. Find correct entry.",
+    "options": [
+      24,
+      30,
+      45,
+      27,
+      3
+    ],
+    "answer": 45,
+    "solution": "Total rises by 21 = 7×3; mean rises by 3. Answer=45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-4-P5",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "For 8 values, reported mean 30 becomes 34 after replacing an incorrect entry by 58. Find incorrect entry.",
+    "options": [
+      58,
+      34,
+      30,
+      26,
+      4
+    ],
+    "answer": 26,
+    "solution": "Total rises by 32 = 8×4; mean rises by 4. Answer=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-4-P6",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "For 9 observations, a correction changes mean from 33 to 35. Find increase in total.",
+    "options": [
+      31,
+      49,
+      35,
+      33,
+      18
+    ],
+    "answer": 18,
+    "solution": "Total rises by 18 = 9×2; mean rises by 2. Answer=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-4-P7",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "A reported average of 36 for 10 values contains 33 instead of 63. Find corrected average.",
+    "options": [
+      39,
+      33,
+      63,
+      36,
+      3
+    ],
+    "answer": 39,
+    "solution": "Total rises by 30 = 10×3; mean rises by 3. Answer=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-4-P8",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "A reported average of 39 for 11 values contains wrong entry 35. Corrected average is 43. Find correct entry.",
+    "options": [
+      35,
+      79,
+      43,
+      39,
+      4
+    ],
+    "answer": 79,
+    "solution": "Total rises by 44 = 11×4; mean rises by 4. Answer=79.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-4-P9",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "For 12 values, reported mean 42 becomes 44 after replacing an incorrect entry by 64. Find incorrect entry.",
+    "options": [
+      64,
+      44,
+      40,
+      42,
+      2
+    ],
+    "answer": 40,
+    "solution": "Total rises by 24 = 12×2; mean rises by 2. Answer=40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-10-4-P10",
+    "concept": "QA01-10-4",
+    "type": "Correcting a wrongly recorded value",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "For 13 observations, a correction changes mean from 45 to 48. Find increase in total.",
+    "options": [
+      42,
+      81,
+      48,
+      39,
+      45
+    ],
+    "answer": 39,
+    "solution": "Total rises by 39 = 13×3; mean rises by 3. Answer=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-1-P3",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Scores 24, 32, 40 carry respective weights 2, 1, 1. Find the weighted mean.",
+    "options": [
+      120,
+      24,
+      32,
+      40,
+      30
+    ],
+    "answer": 30,
+    "solution": "Weighted sum=2×24+32+40=120; weight total=4; mean=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-1-P4",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Easy",
+    "expected": 30,
+    "prompt": "Scores 27, 39, 51 carry respective weights 2, 1, 1. Find the weighted sum.",
+    "options": [
+      144,
+      36,
+      27,
+      39,
+      51
+    ],
+    "answer": 144,
+    "solution": "Weighted sum=2×27+39+51=144; weight total=4; mean=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-1-P5",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Scores 30, 46, 62 carry respective weights 2, 1, 1. Find the weighted mean.",
+    "options": [
+      168,
+      42,
+      30,
+      46,
+      62
+    ],
+    "answer": 42,
+    "solution": "Weighted sum=2×30+46+62=168; weight total=4; mean=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-1-P6",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Scores 33, 41, 49 carry respective weights 2, 1, 1. Find the weighted sum.",
+    "options": [
+      39,
+      33,
+      156,
+      41,
+      49
+    ],
+    "answer": 156,
+    "solution": "Weighted sum=2×33+41+49=156; weight total=4; mean=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-1-P7",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Scores 36, 48, 60 carry respective weights 2, 1, 1. Find the weighted mean.",
+    "options": [
+      180,
+      36,
+      48,
+      45,
+      60
+    ],
+    "answer": 45,
+    "solution": "Weighted sum=2×36+48+60=180; weight total=4; mean=45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-1-P8",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "Scores 39, 55, 71 carry respective weights 2, 1, 1. Find the weighted sum.",
+    "options": [
+      51,
+      39,
+      55,
+      71,
+      204
+    ],
+    "answer": 204,
+    "solution": "Weighted sum=2×39+55+71=204; weight total=4; mean=51.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-1-P9",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "Scores 42, 50, 58 carry respective weights 2, 1, 1. Find the weighted mean.",
+    "options": [
+      48,
+      192,
+      42,
+      50,
+      58
+    ],
+    "answer": 48,
+    "solution": "Weighted sum=2×42+50+58=192; weight total=4; mean=48.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-1-P10",
+    "concept": "QA01-11-1",
+    "type": "Weighted mean",
+    "difficulty": "Hard",
+    "expected": 30,
+    "prompt": "Scores 45, 57, 69 carry respective weights 2, 1, 1. Find the weighted sum.",
+    "options": [
+      54,
+      216,
+      45,
+      57,
+      69
+    ],
+    "answer": 216,
+    "solution": "Weighted sum=2×45+57+69=216; weight total=4; mean=54.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-2-P3",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Two disjoint teams of 12 and 18 members average 24 and 34 points respectively. Find combined mean.",
+    "options": [
+      900,
+      24,
+      30,
+      34,
+      12
+    ],
+    "answer": 30,
+    "solution": "Group totals=288, 612; total=900. Combined mean=30. Requested result=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-2-P4",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Two disjoint teams of 14 and 21 members average 27 and 37 points respectively. Find combined total points.",
+    "options": [
+      33,
+      27,
+      37,
+      1155,
+      14
+    ],
+    "answer": 1155,
+    "solution": "Group totals=378, 777; total=1155. Combined mean=33. Requested result=1155.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-2-P5",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Two disjoint teams of 16 and 24 members average 30 and 40 points respectively. Find combined mean.",
+    "options": [
+      1440,
+      30,
+      40,
+      16,
+      36
+    ],
+    "answer": 36,
+    "solution": "Group totals=480, 960; total=1440. Combined mean=36. Requested result=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-2-P6",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Two disjoint teams of 18 and 27 members average 33 and 43 points respectively. Find combined total points.",
+    "options": [
+      1755,
+      39,
+      33,
+      43,
+      18
+    ],
+    "answer": 1755,
+    "solution": "Group totals=594, 1161; total=1755. Combined mean=39. Requested result=1755.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-2-P7",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Two disjoint teams of 20 and 30 members average 36 and 46 points respectively. Find combined mean.",
+    "options": [
+      2100,
+      42,
+      36,
+      46,
+      20
+    ],
+    "answer": 42,
+    "solution": "Group totals=720, 1380; total=2100. Combined mean=42. Requested result=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-2-P8",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Two disjoint teams of 22 and 33 members average 39 and 49 points respectively. Find combined total points.",
+    "options": [
+      45,
+      39,
+      2475,
+      49,
+      22
+    ],
+    "answer": 2475,
+    "solution": "Group totals=858, 1617; total=2475. Combined mean=45. Requested result=2475.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-2-P9",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Two disjoint teams of 24 and 36 members average 42 and 52 points respectively. Find combined mean.",
+    "options": [
+      2880,
+      42,
+      52,
+      48,
+      24
+    ],
+    "answer": 48,
+    "solution": "Group totals=1008, 1872; total=2880. Combined mean=48. Requested result=48.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-2-P10",
+    "concept": "QA01-11-2",
+    "type": "Combined group averages",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Two disjoint teams of 26 and 39 members average 45 and 55 points respectively. Find combined total points.",
+    "options": [
+      51,
+      45,
+      55,
+      26,
+      3315
+    ],
+    "answer": 3315,
+    "solution": "Group totals=1170, 2145; total=3315. Combined mean=51. Requested result=3315.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-3-P3",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A group of 30 people averages 30. A subgroup of 12 people averages 24. Find mean of remaining people.",
+    "options": [
+      34,
+      900,
+      30,
+      24,
+      12
+    ],
+    "answer": 34,
+    "solution": "Group totals=288, 612; total=900. Combined mean=30. Requested result=34.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-3-P4",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A group of 35 people averages 33. A subgroup of 21 people averages 37. Find mean of remaining people.",
+    "options": [
+      1155,
+      27,
+      33,
+      37,
+      14
+    ],
+    "answer": 27,
+    "solution": "Group totals=378, 777; total=1155. Combined mean=33. Requested result=27.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-3-P5",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A group of 40 people averages 36. A subgroup of 16 people averages 30. Find mean of remaining people.",
+    "options": [
+      1440,
+      36,
+      40,
+      30,
+      16
+    ],
+    "answer": 40,
+    "solution": "Group totals=480, 960; total=1440. Combined mean=36. Requested result=40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-3-P6",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A group of 45 people averages 39. A subgroup of 27 people averages 43. Find mean of remaining people.",
+    "options": [
+      1755,
+      39,
+      43,
+      33,
+      18
+    ],
+    "answer": 33,
+    "solution": "Group totals=594, 1161; total=1755. Combined mean=39. Requested result=33.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-3-P7",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A group of 50 people averages 42. A subgroup of 20 people averages 36. Find mean of remaining people.",
+    "options": [
+      2100,
+      42,
+      36,
+      20,
+      46
+    ],
+    "answer": 46,
+    "solution": "Group totals=720, 1380; total=2100. Combined mean=42. Requested result=46.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-3-P8",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A group of 55 people averages 45. A subgroup of 33 people averages 49. Find mean of remaining people.",
+    "options": [
+      39,
+      2475,
+      45,
+      49,
+      22
+    ],
+    "answer": 39,
+    "solution": "Group totals=858, 1617; total=2475. Combined mean=45. Requested result=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-3-P9",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A group of 60 people averages 48. A subgroup of 24 people averages 42. Find mean of remaining people.",
+    "options": [
+      2880,
+      52,
+      48,
+      42,
+      24
+    ],
+    "answer": 52,
+    "solution": "Group totals=1008, 1872; total=2880. Combined mean=48. Requested result=52.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-3-P10",
+    "concept": "QA01-11-3",
+    "type": "Recovering one group mean",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A group of 65 people averages 51. A subgroup of 39 people averages 55. Find mean of remaining people.",
+    "options": [
+      3315,
+      51,
+      45,
+      55,
+      26
+    ],
+    "answer": 45,
+    "solution": "Group totals=1170, 2145; total=3315. Combined mean=51. Requested result=45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-4-P3",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Group A averages 24; group B averages 34. Combined average is 30. Group A has 12 members. Find group B size.",
+    "options": [
+      900,
+      30,
+      24,
+      18,
+      34
+    ],
+    "answer": 18,
+    "solution": "Balance deviations: A×6=B×4; size ratio 2:3. Answer=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-4-P4",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "Group A averages 27; group B averages 37. Combined average is 33. Group B has 21 members. Find group A size.",
+    "options": [
+      1155,
+      33,
+      27,
+      37,
+      14
+    ],
+    "answer": 14,
+    "solution": "Balance deviations: A×6=B×4; size ratio 2:3. Answer=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-4-P5",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Group A averages 30; group B averages 40. Combined average is 36. Group A has 16 members. Find group B size.",
+    "options": [
+      24,
+      1440,
+      36,
+      30,
+      40
+    ],
+    "answer": 24,
+    "solution": "Balance deviations: A×6=B×4; size ratio 2:3. Answer=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-4-P6",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Group A averages 33; group B averages 43. Combined average is 39. Group B has 27 members. Find group A size.",
+    "options": [
+      1755,
+      18,
+      39,
+      33,
+      43
+    ],
+    "answer": 18,
+    "solution": "Balance deviations: A×6=B×4; size ratio 2:3. Answer=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-4-P7",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Group A averages 36; group B averages 46. Combined average is 42. Group A has 20 members. Find group B size.",
+    "options": [
+      2100,
+      42,
+      30,
+      36,
+      46
+    ],
+    "answer": 30,
+    "solution": "Balance deviations: A×6=B×4; size ratio 2:3. Answer=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-4-P8",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Group A averages 39; group B averages 49. Combined average is 45. Group B has 33 members. Find group A size.",
+    "options": [
+      2475,
+      45,
+      39,
+      22,
+      49
+    ],
+    "answer": 22,
+    "solution": "Balance deviations: A×6=B×4; size ratio 2:3. Answer=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-4-P9",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Group A averages 42; group B averages 52. Combined average is 48. Group A has 24 members. Find group B size.",
+    "options": [
+      2880,
+      48,
+      42,
+      52,
+      36
+    ],
+    "answer": 36,
+    "solution": "Balance deviations: A×6=B×4; size ratio 2:3. Answer=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-11-4-P10",
+    "concept": "QA01-11-4",
+    "type": "Recovering group size",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Group A averages 45; group B averages 55. Combined average is 51. Group B has 39 members. Find group A size.",
+    "options": [
+      26,
+      3315,
+      51,
+      45,
+      55
+    ],
+    "answer": 26,
+    "solution": "Balance deviations: A×6=B×4; size ratio 2:3. Answer=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-1-P3",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "Two equal distances are travelled at 18 and 36 km/h. Find average speed.",
+    "options": [
+      18,
+      24,
+      36,
+      15,
+      27
+    ],
+    "answer": 24,
+    "solution": "Equal-distance average=2uv/(u+v)=24. Speeds 18,36; each 180-km leg takes 10,5 hours respectively. Answer=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-1-P4",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A vehicle covers equal distances; first speed is 21 km/h and average speed 28 km/h. Find second speed.",
+    "options": [
+      21,
+      28,
+      42,
+      15,
+      31.5
+    ],
+    "answer": 42,
+    "solution": "Equal-distance average=2uv/(u+v)=28. Speeds 21,42; each 210-km leg takes 10,5 hours respectively. Answer=42.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-1-P5",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A vehicle covers equal distances; second speed is 48 km/h and average speed 32 km/h. Find first speed.",
+    "options": [
+      48,
+      32,
+      15,
+      24,
+      36
+    ],
+    "answer": 24,
+    "solution": "Equal-distance average=2uv/(u+v)=32. Speeds 24,48; each 240-km leg takes 10,5 hours respectively. Answer=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-1-P6",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A vehicle covers 270 km at 27 km/h and another 270 km at 54 km/h. Find total travel time in hours.",
+    "options": [
+      27,
+      54,
+      36,
+      40.5,
+      15
+    ],
+    "answer": 15,
+    "solution": "Equal-distance average=2uv/(u+v)=36. Speeds 27,54; each 270-km leg takes 10,5 hours respectively. Answer=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-1-P7",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Two equal distances are travelled at 30 and 60 km/h. Find average speed.",
+    "options": [
+      40,
+      30,
+      60,
+      15,
+      45
+    ],
+    "answer": 40,
+    "solution": "Equal-distance average=2uv/(u+v)=40. Speeds 30,60; each 300-km leg takes 10,5 hours respectively. Answer=40.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-1-P8",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A vehicle covers equal distances; first speed is 33 km/h and average speed 44 km/h. Find second speed.",
+    "options": [
+      33,
+      66,
+      44,
+      15,
+      49.5
+    ],
+    "answer": 66,
+    "solution": "Equal-distance average=2uv/(u+v)=44. Speeds 33,66; each 330-km leg takes 10,5 hours respectively. Answer=66.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-1-P9",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A vehicle covers equal distances; second speed is 72 km/h and average speed 48 km/h. Find first speed.",
+    "options": [
+      72,
+      48,
+      36,
+      15,
+      54
+    ],
+    "answer": 36,
+    "solution": "Equal-distance average=2uv/(u+v)=48. Speeds 36,72; each 360-km leg takes 10,5 hours respectively. Answer=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-1-P10",
+    "concept": "QA01-12-1",
+    "type": "Average speed for equal distances",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A vehicle covers 390 km at 39 km/h and another 390 km at 78 km/h. Find total travel time in hours.",
+    "options": [
+      39,
+      78,
+      52,
+      15,
+      58.5
+    ],
+    "answer": 15,
+    "solution": "Equal-distance average=2uv/(u+v)=52. Speeds 39,78; each 390-km leg takes 10,5 hours respectively. Answer=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-2-P3",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A car covers 180 km at 60 km/h and 240 km at 120 km/h. Find overall speed.",
+    "options": [
+      420,
+      5,
+      60,
+      120,
+      84
+    ],
+    "answer": 84,
+    "solution": "Leg distances 180,240; total=420 km; time=5 h; average=84 km/h. Answer=84.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-2-P4",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A vehicle drives 3 hours at 70 km/h and 2 hours at 140 km/h. Find total distance.",
+    "options": [
+      490,
+      98,
+      5,
+      70,
+      140
+    ],
+    "answer": 490,
+    "solution": "Leg distances 210,280; total=490 km; time=5 h; average=98 km/h. Answer=490.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-2-P5",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A vehicle travels 240 km at 80 km/h, then 320 km at 160 km/h. Find total time in hours.",
+    "options": [
+      112,
+      5,
+      560,
+      80,
+      160
+    ],
+    "answer": 5,
+    "solution": "Leg distances 240,320; total=560 km; time=5 h; average=112 km/h. Answer=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-2-P6",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A vehicle covers 630 km in 5 hours. First 3 hours at 90 km/h. Find average speed for remaining 2 hours.",
+    "options": [
+      126,
+      630,
+      180,
+      5,
+      90
+    ],
+    "answer": 180,
+    "solution": "Leg distances 270,360; total=630 km; time=5 h; average=126 km/h. Answer=180.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-2-P7",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A car covers 300 km at 100 km/h and 400 km at 200 km/h. Find overall speed.",
+    "options": [
+      700,
+      5,
+      100,
+      140,
+      200
+    ],
+    "answer": 140,
+    "solution": "Leg distances 300,400; total=700 km; time=5 h; average=140 km/h. Answer=140.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-2-P8",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A vehicle drives 3 hours at 110 km/h and 2 hours at 220 km/h. Find total distance.",
+    "options": [
+      154,
+      5,
+      110,
+      220,
+      770
+    ],
+    "answer": 770,
+    "solution": "Leg distances 330,440; total=770 km; time=5 h; average=154 km/h. Answer=770.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-2-P9",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A vehicle travels 360 km at 120 km/h, then 480 km at 240 km/h. Find total time in hours.",
+    "options": [
+      5,
+      168,
+      840,
+      120,
+      240
+    ],
+    "answer": 5,
+    "solution": "Leg distances 360,480; total=840 km; time=5 h; average=168 km/h. Answer=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-2-P10",
+    "concept": "QA01-12-2",
+    "type": "Average speed for unequal distances",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A vehicle covers 910 km in 5 hours. First 3 hours at 130 km/h. Find average speed for remaining 2 hours.",
+    "options": [
+      182,
+      260,
+      910,
+      5,
+      130
+    ],
+    "answer": 260,
+    "solution": "Leg distances 390,520; total=910 km; time=5 h; average=182 km/h. Answer=260.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-3-P3",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A batter has 6 completed innings averaging 24 runs. Find total runs required over the next 1 inning to reach overall average 26. Assume no not-outs.",
+    "options": [
+      26,
+      24,
+      38,
+      2,
+      64
+    ],
+    "answer": 38,
+    "solution": "Target total=182; current=144; needed=38; next average=38.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-3-P4",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Easy",
+    "expected": 35,
+    "prompt": "A batter has 7 completed innings averaging 27 runs. Find total runs required over the next 2 innings to reach overall average 30. Assume no not-outs.",
+    "options": [
+      40.5,
+      30,
+      27,
+      81,
+      3
+    ],
+    "answer": 81,
+    "solution": "Target total=270; current=189; needed=81; next average=40.5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-3-P5",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A batter has 8 completed innings averaging 30 runs. Find average runs required over the next 1 inning to reach overall average 34. Assume no not-outs.",
+    "options": [
+      34,
+      30,
+      4,
+      100,
+      66
+    ],
+    "answer": 66,
+    "solution": "Target total=306; current=240; needed=66; next average=66.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-3-P6",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A batter has 9 completed innings averaging 33 runs. Find average runs required over the next 2 innings to reach overall average 35. Assume no not-outs.",
+    "options": [
+      44,
+      88,
+      35,
+      33,
+      2
+    ],
+    "answer": 44,
+    "solution": "Target total=385; current=297; needed=88; next average=44.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-3-P7",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "A batter has 10 completed innings averaging 36 runs. Find total runs required over the next 1 inning to reach overall average 39. Assume no not-outs.",
+    "options": [
+      39,
+      69,
+      36,
+      3,
+      108
+    ],
+    "answer": 69,
+    "solution": "Target total=429; current=360; needed=69; next average=69.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-3-P8",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A batter has 11 completed innings averaging 39 runs. Find total runs required over the next 2 innings to reach overall average 43. Assume no not-outs.",
+    "options": [
+      65,
+      43,
+      130,
+      39,
+      4
+    ],
+    "answer": 130,
+    "solution": "Target total=559; current=429; needed=130; next average=65.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-3-P9",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A batter has 12 completed innings averaging 42 runs. Find average runs required over the next 1 inning to reach overall average 44. Assume no not-outs.",
+    "options": [
+      44,
+      42,
+      2,
+      68,
+      112
+    ],
+    "answer": 68,
+    "solution": "Target total=572; current=504; needed=68; next average=68.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-3-P10",
+    "concept": "QA01-12-3",
+    "type": "Average runs and required performance",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "A batter has 13 completed innings averaging 45 runs. Find average runs required over the next 2 innings to reach overall average 48. Assume no not-outs.",
+    "options": [
+      135,
+      48,
+      45,
+      3,
+      67.5
+    ],
+    "answer": 67.5,
+    "solution": "Target total=720; current=585; needed=135; next average=67.5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-4-P3",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A group of 6 people has mean age 24. After 3 years a member aged 41 joins. Find new mean age.",
+    "options": [
+      29,
+      41,
+      27,
+      162,
+      24
+    ],
+    "answer": 29,
+    "solution": "Old group after 3 years: mean=27, total=162. New member age=41; combined mean=29. Answer=29.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-4-P4",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Easy",
+    "expected": 40,
+    "prompt": "A group of 7 people has mean age 27. After 3 years a new member joins and mean becomes 32. Find age of new member on joining.",
+    "options": [
+      32,
+      46,
+      30,
+      210,
+      27
+    ],
+    "answer": 46,
+    "solution": "Old group after 3 years: mean=30, total=210. New member age=46; combined mean=32. Answer=46.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-4-P5",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A group of 8 people has mean age 30. Find mean after 3 years with unchanged membership.",
+    "options": [
+      35,
+      51,
+      33,
+      264,
+      30
+    ],
+    "answer": 33,
+    "solution": "Old group after 3 years: mean=33, total=264. Answer=33.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-4-P6",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A group of 9 people has mean age 33. Find total of their ages after 3 years with unchanged membership.",
+    "options": [
+      38,
+      56,
+      36,
+      324,
+      33
+    ],
+    "answer": 324,
+    "solution": "Old group after 3 years: mean=36, total=324. Answer=324.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-4-P7",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "A group of 10 people has mean age 36. After 3 years a member aged 61 joins. Find new mean age.",
+    "options": [
+      61,
+      39,
+      390,
+      36,
+      41
+    ],
+    "answer": 41,
+    "solution": "Old group after 3 years: mean=39, total=390. New member age=61; combined mean=41. Answer=41.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-4-P8",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A group of 11 people has mean age 39. After 3 years a new member joins and mean becomes 44. Find age of new member on joining.",
+    "options": [
+      66,
+      44,
+      42,
+      462,
+      39
+    ],
+    "answer": 66,
+    "solution": "Old group after 3 years: mean=42, total=462. New member age=66; combined mean=44. Answer=66.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-4-P9",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A group of 12 people has mean age 42. Find mean after 3 years with unchanged membership.",
+    "options": [
+      47,
+      45,
+      71,
+      540,
+      42
+    ],
+    "answer": 45,
+    "solution": "Old group after 3 years: mean=45, total=540. Answer=45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA01-12-4-P10",
+    "concept": "QA01-12-4",
+    "type": "Average age and group changes",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "A group of 13 people has mean age 45. Find total of their ages after 3 years with unchanged membership.",
+    "options": [
+      50,
+      76,
+      624,
+      48,
+      45
+    ],
+    "answer": 624,
+    "solution": "Old group after 3 years: mean=48, total=624. Answer=624.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
   }
 ]
