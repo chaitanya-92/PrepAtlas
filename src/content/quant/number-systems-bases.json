@@ -7,7 +7,7 @@
         "id": "QA02-33-1",
         "title": "Place value and conversion to decimal",
         "clue": "Place value and conversion to decimal",
-        "explanation": "A numeral in base b represents the sum of each digit times its positional power of b. Every digit must be smaller than b.",
+        "explanation": "In integer base b≥2, a numeral represents the sum of digit values times positional powers of b. Each digit is an integer from 0 to b−1.",
         "method": "Expand from rightmost position b⁰; add products.",
         "shortcut": "Use Horner's method: multiply running value by b and add next digit.",
         "trap": "Do not treat a base-b numeral as a decimal integer.",
@@ -38,7 +38,7 @@
         "explanation": "Repeated division by b gives the least significant digit first. Reverse the remainders to recover the numeral.",
         "method": "Divide by target base until quotient zero; read remainders bottom to top.",
         "shortcut": "Use largest positional power to estimate length.",
-        "trap": "Do not read remainders in division order.",
+        "trap": "Read remainders in reverse order. Zero converts to the numeral 0; for negative integers convert the absolute value and attach the sign.",
         "seconds": 35,
         "example": "Convert decimal 47 into base 2. Give digits only.",
         "answer": "101111",
@@ -70,21 +70,21 @@
         "seconds": 35,
         "example": "Convert binary 10101101 into base 16. Give digits only, using A–F when required.",
         "answer": "AD",
-        "solution": "Remainders read from bottom to top: AD.",
+        "solution": "Group from the right in 4-bit blocks: 1010 | 1101. Convert each block: A | D. Result=AD.",
         "variant": {
           "question": "Convert binary 11011000 into base 8. Give digits only, using A–F when required.",
           "answer": "330",
-          "solution": "Remainders read from bottom to top: 330."
+          "solution": "Group from the right in 3-bit blocks: 011 | 011 | 000. Convert each block: 3 | 3 | 0. Result=330."
         },
         "advanced": {
           "question": "Convert binary 100000011 into base 16. Give digits only, using A–F when required.",
           "answer": "103",
-          "solution": "Remainders read from bottom to top: 103."
+          "solution": "Group from the right in 4-bit blocks: 0001 | 0000 | 0011. Convert each block: 1 | 0 | 3. Result=103."
         },
         "check": {
           "question": "Convert binary 100101110 into base 8. Give digits only, using A–F when required.",
           "answer": "456",
-          "feedback": "Remainders read from bottom to top: 456."
+          "feedback": "Group from the right in 3-bit blocks: 100 | 101 | 110. Convert each block: 4 | 5 | 6. Result=456."
         }
       }
     ]
@@ -100,7 +100,7 @@
         "explanation": "A two-digit numeral (ab) in base B equals aB+b. Solve for B and check B exceeds every digit.",
         "method": "Expand and solve linear equation, then verify integer base and digit validity.",
         "shortcut": "For two digits, B=(value−units)/leading digit.",
-        "trap": "A solution with base ≤ maximum digit is invalid.",
+        "trap": "A valid ordinary integer base is at least 2 and exceeds every digit; the leading digit must be nonzero.",
         "seconds": 45,
         "example": "The numeral (20) in an unknown integer base B equals decimal 14. Find B.",
         "answer": "7",
