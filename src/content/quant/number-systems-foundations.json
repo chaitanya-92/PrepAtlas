@@ -35,7 +35,7 @@
         "id": "QA02-1-2",
         "title": "Prime numbers and parity",
         "clue": "Prime numbers and parity",
-        "explanation": "A prime has exactly two positive divisors. Test primes through √n. Even and odd integers have remainders 0 and 1 modulo 2.",
+        "explanation": "A prime is a positive integer greater than 1 with exactly two positive divisors. For n>1 test divisibility by primes up to and including √n. Even and odd integers have residues 0 and 1 modulo 2.",
         "method": "Eliminate small factors, then test primes up to √n; reduce parity expressions mod 2.",
         "shortcut": "2 is the only even prime; 1 is neither prime nor composite.",
         "trap": "Odd does not imply prime.",
@@ -127,7 +127,7 @@
         "clue": "Divisibility by 11",
         "explanation": "The difference of alternating digit sums is a multiple of 11, including zero.",
         "method": "Separate alternate positions, subtract sums and solve for x.",
-        "shortcut": "Allow ±11 as well as zero.",
+        "shortcut": "Allow any integer multiple of 11, including 0, ±11, ±22 and so on.",
         "trap": "Do not require difference exactly zero.",
         "seconds": 35,
         "example": "Find digit x making 4x62 divisible by 11.",
@@ -187,7 +187,7 @@
         "id": "QA02-3-1",
         "title": "Prime factorisation and divisor count",
         "clue": "Prime factorisation and divisor count",
-        "explanation": "For n=∏pᵉ, divisor count=∏(e+1). Restrict exponent choices for odd, even, square or multiple divisors.",
+        "explanation": "For positive integer n=∏pᵉ, the positive divisor count is ∏(e+1). For n=1 the empty product is 1. Restrict exponent choices for odd, even, square or multiple divisors.",
         "method": "Factorise and multiply the counts of allowed exponents.",
         "shortcut": "Perfect squares have an odd number of positive divisors.",
         "trap": "Include 1 and n.",
@@ -243,28 +243,28 @@
         "id": "QA02-3-3",
         "title": "HCF and Euclidean algorithm",
         "clue": "HCF and Euclidean algorithm",
-        "explanation": "gcd(a,b)=gcd(b,a mod b) until remainder zero; the last nonzero divisor is HCF.",
+        "explanation": "For nonnegative integers a,b not both zero, apply gcd(a,b)=gcd(b,a mod b) while b>0. When b=0, gcd(a,0)=a. Use absolute values for signed inputs.",
         "method": "Divide repeatedly using divisor and remainder.",
         "shortcut": "Use Euclid for large numbers.",
         "trap": "Do not return the quotient.",
         "seconds": 35,
         "example": "Find HCF of 252, 105.",
         "answer": "21",
-        "solution": "HCF=21.",
+        "solution": "252=2×105+42; 105=2×42+21; 42=2×21+0; last nonzero divisor=21.",
         "variant": {
           "question": "Find HCF of 168, 120.",
           "answer": "24",
-          "solution": "HCF=24."
+          "solution": "168=1×120+48; 120=2×48+24; 48=2×24+0; last nonzero divisor=24."
         },
         "advanced": {
           "question": "Find HCF of 391, 299.",
           "answer": "23",
-          "solution": "HCF=23."
+          "solution": "391=1×299+92; 299=3×92+23; 92=4×23+0; last nonzero divisor=23."
         },
         "check": {
           "question": "Find HCF of 437, 323.",
           "answer": "19",
-          "feedback": "HCF=19."
+          "feedback": "437=1×323+114; 323=2×114+95; 114=1×95+19; 95=5×19+0; last nonzero divisor=19."
         }
       },
       {
@@ -308,7 +308,7 @@
         "explanation": "If several integers leave equal remainders, the divisor divides every pairwise difference. Largest divisor is HCF of differences.",
         "method": "Subtract a reference value, then calculate HCF; for specified remainders subtract them individually.",
         "shortcut": "Verify resulting remainders and require divisor larger than them.",
-        "trap": "Do not use HCF of original integers for nonzero remainders.",
+        "trap": "Use the HCF of differences, not original integers. If all integers are identical, every positive divisor gives equal remainders, so there is no greatest divisor.",
         "seconds": 45,
         "example": "Greatest divisor leaving equal remainder for 41,65,101?",
         "answer": "12",
@@ -333,7 +333,7 @@
         "id": "QA02-4-2",
         "title": "LCM schedules and remainder alignment",
         "clue": "LCM schedules and remainder alignment",
-        "explanation": "Common periodic events have period LCM. Integers leaving common remainder r have form kLCM+r.",
+        "explanation": "Periodic events starting together have common period LCM. For positive divisors and a common standard remainder r with 0≤r<each divisor, solutions have form kLCM+r.",
         "method": "Compute LCM and choose smallest valid offset multiple meeting bound.",
         "shortcut": "Strictly after T: k=floor((T−r)/LCM)+1.",
         "trap": "Do not count time zero as a subsequent event.",
