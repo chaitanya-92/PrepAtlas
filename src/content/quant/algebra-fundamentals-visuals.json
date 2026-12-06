@@ -1,0 +1,374 @@
+{
+  "QA03-1-1": {
+    "steps": [
+      "Identify like terms",
+      "Substitute signed values",
+      "Evaluate in operation order"
+    ],
+    "prevention": "A negative substituted value must be parenthesized before squaring.",
+    "trace": [
+      "3×(-2)²−2×(-2)+1=17."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Square term",
+        "12"
+      ],
+      [
+        "Linear term",
+        "4"
+      ],
+      [
+        "Constant",
+        "1"
+      ],
+      [
+        "Answer",
+        "17"
+      ]
+    ]
+  },
+  "QA03-1-2": {
+    "steps": [
+      "Distribute both products",
+      "Isolate requested degree",
+      "Combine signed coefficients"
+    ],
+    "prevention": "Do not lose a minus sign outside parentheses.",
+    "trace": [
+      "Cross terms: 2x−6x; coefficient=-4."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "First cross term",
+        "2"
+      ],
+      [
+        "Second cross term",
+        "-6"
+      ],
+      [
+        "Answer",
+        "-4"
+      ]
+    ]
+  },
+  "QA03-2-1": {
+    "steps": [
+      "Recognise supplied sum and product",
+      "Choose square identity",
+      "Evaluate requested expression"
+    ],
+    "prevention": "Do not omit the cross term.",
+    "trace": [
+      "Use square identities: 6²−2×8=20."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Sum squared",
+        "36"
+      ],
+      [
+        "Product",
+        "8"
+      ],
+      [
+        "Answer",
+        "20"
+      ]
+    ]
+  },
+  "QA03-2-2": {
+    "steps": [
+      "Identify midpoint",
+      "Find half-difference",
+      "Subtract their squares"
+    ],
+    "prevention": "The midpoint and half-difference must match both factors.",
+    "trace": [
+      "(30+2)(30−2)=30²−2²=896."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Center squared",
+        "900"
+      ],
+      [
+        "Offset squared",
+        "4"
+      ],
+      [
+        "Answer",
+        "896"
+      ]
+    ]
+  },
+  "QA03-2-3": {
+    "steps": [
+      "Identify sum or difference",
+      "Compute product correction",
+      "Apply matching cube identity"
+    ],
+    "prevention": "Do not confuse the plus and minus factorisations.",
+    "trace": [
+      "6³ − 3×5×6=126."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Sum/difference cubed",
+        "216"
+      ],
+      [
+        "Correction",
+        "90"
+      ],
+      [
+        "Answer",
+        "126"
+      ]
+    ]
+  },
+  "QA03-3-1": {
+    "steps": [
+      "Group terms by shared factor",
+      "Extract common binomial",
+      "Evaluate factored form"
+    ],
+    "prevention": "Do not cancel terms across addition.",
+    "trace": [
+      "Factor to (6+2)(3+1)=32."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "First factor",
+        "8"
+      ],
+      [
+        "Second factor",
+        "4"
+      ],
+      [
+        "Answer",
+        "32"
+      ]
+    ]
+  },
+  "QA03-3-2": {
+    "steps": [
+      "Find signed factor pairs",
+      "Match their sum",
+      "Identify requested factor constant"
+    ],
+    "prevention": "Roots are the negatives of factor constants.",
+    "trace": [
+      "r+s=5, rs=-6. Matching constants 6, -1; larger r=6."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Sum",
+        "5"
+      ],
+      [
+        "Product",
+        "-6"
+      ],
+      [
+        "Constants",
+        "6, -1"
+      ],
+      [
+        "Answer",
+        "6"
+      ]
+    ]
+  },
+  "QA03-3-3": {
+    "steps": [
+      "Record forbidden values",
+      "Factor and cancel",
+      "Evaluate at permitted input"
+    ],
+    "prevention": "A cancelled denominator factor still excludes its zero.",
+    "trace": [
+      "Factor (x−3)(x+3); original x≠3. At x=7, x+3=10."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Excluded x",
+        "3"
+      ],
+      [
+        "Allowed x",
+        "7"
+      ],
+      [
+        "Simplified expression",
+        "x+3"
+      ],
+      [
+        "Answer",
+        "10"
+      ]
+    ]
+  },
+  "QA03-4-1": {
+    "steps": [
+      "Recognise reciprocal pair",
+      "Select recurrence or identity",
+      "Evaluate requested power"
+    ],
+    "prevention": "Real x requires |s|≥2.",
+    "trace": [
+      "T₀=2,T₁=3, Tₙ=3Tₙ₋₁−Tₙ₋₂. Sequence 2, 3, 7; answer=7."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "T0",
+        "2"
+      ],
+      [
+        "T1",
+        "3"
+      ],
+      [
+        "T2",
+        "7"
+      ],
+      [
+        "Answer",
+        "7"
+      ]
+    ]
+  },
+  "QA03-4-2": {
+    "steps": [
+      "Recover sum and product",
+      "Start with T₀ and T₁",
+      "Apply recurrence to requested power"
+    ],
+    "prevention": "Do not use the recurrence with plus ab.",
+    "trace": [
+      "T₀=2,T₁=6, Tₙ=6Tₙ₋₁−5Tₙ₋₂. Sequence 2, 6, 26, 126; answer=126."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "T0",
+        "2"
+      ],
+      [
+        "T1",
+        "6"
+      ],
+      [
+        "T2",
+        "26"
+      ],
+      [
+        "T3",
+        "126"
+      ],
+      [
+        "Answer",
+        "126"
+      ]
+    ]
+  },
+  "QA03-4-3": {
+    "steps": [
+      "Split each term",
+      "Cancel adjacent middle terms",
+      "Compute boundary difference"
+    ],
+    "prevention": "Do not drop the last denominator n+1.",
+    "trace": [
+      "1/[k(k+1)]=1/k−1/(k+1). Cancel middle terms; 1/2−1/8=3/8."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "First boundary",
+        "1/2"
+      ],
+      [
+        "Last boundary",
+        "−1/8"
+      ],
+      [
+        "Answer",
+        "3/8"
+      ]
+    ]
+  },
+  "QA03-5-1": {
+    "steps": [
+      "Identify repeated structures",
+      "Apply difference of squares",
+      "Express in known product"
+    ],
+    "prevention": "Do not assume a²−b² is determined in sign by a+b and ab alone.",
+    "trace": [
+      "Difference of squares gives (2a²)(2b²)=4(ab)²=4×5²=100."
+    ],
+    "table": [
+      [
+        "Step",
+        "Value"
+      ],
+      [
+        "Product ab",
+        "5"
+      ],
+      [
+        "Product squared",
+        "25"
+      ],
+      [
+        "Answer",
+        "100"
+      ]
+    ]
+  }
+}
