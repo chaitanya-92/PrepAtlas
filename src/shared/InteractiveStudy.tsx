@@ -1,4 +1,4 @@
-import {useState} from 'react';
+import {useState,createElement} from 'react';
 import type {ReactNode} from 'react';
 
 // Explicit TeX is supported through a safe, offline subset rendered as native MathML.
@@ -24,10 +24,10 @@ function parse(source:string):Node[]|null{
  }return out}
  try{const result=sequence();return i===source.length&&result.length?result:null}catch{return null}
 }
-const render=(n:Node,key:number):ReactNode=>{const children=n.text??n.children?.map(render);switch(n.tag){case 'mn':return <mn key={key}>{children}</mn>;case 'mi':return <mi key={key}>{children}</mi>;case 'mo':return <mo key={key}>{children}</mo>;case 'mfrac':return <mfrac key={key}>{children}</mfrac>;case 'msqrt':return <msqrt key={key}>{children}</msqrt>;case 'msup':return <msup key={key}>{children}</msup>;case 'msub':return <msub key={key}>{children}</msub>;default:return <mrow key={key}>{children}</mrow>}}
+const render=(n:Node,key:number):ReactNode=>createElement(n.tag,{key},n.text??n.children?.map(render));
 export function MathText({text}:{text:string}){
  // Only explicit delimiters trigger parsing; existing prose stays intact.
- return <>{text.split(/(\$\$[^$\n]+\$\$|\$[^$\n]+\$)/g).map((part,i)=>{if(!part.startsWith('$')||!part.endsWith('$'))return part;const source=part.replace(/^\$\$?|\$\$?$/g,'');const nodes=parse(source);return nodes?<math key={i} display={part.startsWith('$$')?'block':'inline'} aria-label={source}><mrow>{nodes.map(render)}</mrow></math>:part})}</>
+ return <>{text.split(/(\$\$[^$\n]+\$\$|\$[^$\n]+\$)/g).map((part,i)=>{if(!part.startsWith('$')||!part.endsWith('$'))return part;const source=part.replace(/^\$\$?|\$\$?$/g,'');const nodes=parse(source);return nodes?createElement('math',{key:i,display:part.startsWith('$')?'block':'inline','aria-label':source},createElement('mrow',null,nodes.map(render))):part})}</>
 }
 export function HighlightablePassage({paragraphs}:{paragraphs:string[]}){
  const [marks,setMarks]=useState<number[]>([]);
@@ -38,4 +38,4 @@ export function Derivation({steps}:{steps:ReactNode[]}){
  const count=Math.min(visible,steps.length);
  return <><div className="sc-reading-tools"><small>Step {count} of {steps.length}</small><button type="button" className="secondary" disabled={count<=1} onClick={()=>setVisible(1)}>Reset</button><button type="button" className="secondary" disabled={count>=steps.length} onClick={()=>setVisible(n=>n+1)}>Next step</button><button type="button" className="secondary" disabled={count>=steps.length} onClick={()=>setVisible(steps.length)}>Show all</button></div>{steps.slice(0,count)}</>
 }
-export function PercentageMemoryAid(){const [rate,setRate]=useState(20);return <figure className="sc-memory"><figcaption><strong>Visual memory: successive equal rise and fall</strong><p>The second change acts on the new base, not the original.</p></figcaption><label>Rate: {rate}% <input type="range" min="0" max="50" step="5" value={rate} onChange={e=>setRate(Number(e.target.value))}/></label><svg viewBox="0 0 320 150" role="img" aria-label={'Original 100, increased '+(100+rate)+', final '+(100-rate*rate/100)}>{[100,100+rate,100-rate*rate/100].map((v,i)=><g key={i}><rect x={15+i*106} y={112-v*.65} width="78" height={v*.65} rx="4" fill={i===2?'var(--primary)':'var(--muted)'} opacity={i===2?1:.65}/><text x={54+i*106} y={105-v*.65} textAnchor="middle" fill="currentColor" fontSize="12">{v}</text><text x={54+i*106} y="133" textAnchor="middle" fill="currentColor" fontSize="11">{['Original','After rise','After fall'][i]}</text></g>)}</svg><p><MathText text={'Net change: $-p^{2}/100$% = −'+rate*rate/100+'%'}/></p></figure>}
+export function PercentageMemoryAid(){const [rate,setRate]=useState(20);return <figure className="sc-memory"><figcaption><strong>Visual memory: successive equal rise and fall</strong><p>The second change acts on the new base, not the original.</p></figcaption><label>Rate: {rate}% <input type="range" min="0" max="50" step="5" value={rate} onChange={e=>setRate(Number(e.target.value))}/></label><svg viewBox="0 0 320 150" role="img" aria-label={'Original 100, increased '+(100+rate)+', final '+(100-rate*rate/100)}>{[100,100+rate,100-rate*rate/100].map((v,i)=><g key={i}><rect x={15+i*106} y={112-v*.65} width="78" height={v*.65} rx="4" fill={i===2?'var(--primary)':'var(--muted)'} opacity={i===2?1:.65}/><text x={54+i*106} y={105-v*.65} textAnchor="middle" fill="currentColor" fontSize="12">{v}</text><text x={54+i*106} y="133" textAnchor="middle" fill="currentColor" fontSize="11">{['Original','After rise','After fall'][i]}</text></g>)}</svg><p><MathText text={'Net change: $-\\frac{p^{2}}{100}$% = −'+rate*rate/100+'%'}/></p></figure>}
