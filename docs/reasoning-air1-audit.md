@@ -20,3 +20,6 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 
 ## Advanced spatial batch
 12 concepts, 144 timed MCQs, 48 lesson exercises. Added Figure Completion and Pattern Assembly as internal chapters. Total 447 timed AR items across 11 chapters. Independent inverse-fold and motif/reconstruction solvers check keys; 44 disjoint 10-question sectionals supported. Responsive panels support varying grid sizes. Freeform geometric figures, actual PYQs and independent educator review remain outstanding.
+
+## Advanced cubes, dice and counting figures
+13 new concepts, 156 timed items (84 cube/dice, 72 counting) and 52 lesson exercises. Total 603 timed AR questions. Vector dice, cube nets, cuboid schematics and sparse/crossed lattices. Integer lattice corner restriction excludes half-cell crossings; broader freeform figures remain outstanding. Independent boundary polynomial, orientation, net and perimeter verification passed for timed keys. Provisional difficulty and independent educator review remain.
