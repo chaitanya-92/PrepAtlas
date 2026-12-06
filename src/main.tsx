@@ -7,4 +7,5 @@ import '@fontsource/inter/700.css';
 import {App} from './app/App';
 import './shared/styles.css';
 import './shared/workspace-polish.css';
+import './shared/study-content.css';
 createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);

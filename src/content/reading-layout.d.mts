@@ -1,0 +1,1 @@
+export function readingBlocks(text:string):{text:string;kind:'space'|'step'|'equation'|'text'}[];export function passageParagraphs(text:string):string[];export function fractionParts(text:string):[string,string]|null;
