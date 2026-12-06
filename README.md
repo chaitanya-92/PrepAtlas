@@ -39,8 +39,5 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 ## Expanded LR practice
 790 new five-option training questions across all 30 LR chapters, plus the original 30 Number Series MCQs. 46 four-question shared-stimulus sets (184 questions included in the 790), covering linear/circular seating, floor and attribute puzzles, Venn surveys, message coding and league tables. Chapter/type/level filters, complete-set selection, scratchpad, timer, review, revision and diagrams. Generated variants are not official PYQs; difficulty labels are internal training labels. Six verbal-logic chapters start with five new authored MCQs each, and many concepts still need dedicated fresh drills. Automated verification is not independent human review.
 
-## Quantitative Aptitude — Arithmetic parts 1–7
-100 original concepts, 300 worked examples, 100 recall checks and 200 timed five-option MCQs. Covers Speed Maths, Percentages, Ratios, Averages, Profit/Loss, Interest and Mixture/Alligation. Part 07 adds 18 concepts including dilution, evaporation, replacement and multi-ingredient problems. Remaining arithmetic parts and other Quant chapters are outlines. Editorial and native verification pending.
-
-### Arithmetic Part 08 — Problems on Ages
-16 original concepts, 48 worked examples, 16 recall checks and 32 timed five-option MCQs. Covers age timelines, ratios, dated equations, parent/child relationships, three-person sums and group average changes. Cumulative: 116 concepts, 348 worked examples, 116 recalls and 232 timed MCQs. Remaining parts and editorial verification pending.
+## Quantitative Aptitude — Arithmetic parts 1–9
+136 original concepts, 408 worked examples, 136 recall checks and 272 timed five-option MCQs. Covers Speed Maths, Percentages, Ratios, Averages, Profit/Loss, Interest, Mixtures, Ages and Time/Work. Part 09 adds 20 concepts including LCM, combined rates, alternate schedules, workforce changes and wages. Remaining arithmetic parts and other Quant chapters are outlines. Editorial and native verification pending.
