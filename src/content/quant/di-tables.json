@@ -1,0 +1,944 @@
+[
+  {
+    "id": "QA07-04",
+    "title": "Reading and summarising tables",
+    "concepts": [
+      {
+        "id": "QA07-04-1",
+        "title": "Row and column totals",
+        "clue": "A table with separate category rows and period columns.",
+        "explanation": "Sum cells along a row for a category total; down a column for a period total.",
+        "method": "Read row and column headings before adding.",
+        "shortcut": "Use pairwise sums around round numbers.",
+        "trap": "Do not mix row totals with column totals.",
+        "seconds": 40,
+        "example": "Library loans recorded across three categories in January, February and March (counts). What is the total for Fiction across all three months?",
+        "answer": "300",
+        "solution": "60+90+150=300.",
+        "variant": {
+          "question": "Factory output recorded across three categories in January, February and March (counts). What is the total for February across all categories?",
+          "answer": "400",
+          "solution": "120+160+120=400."
+        },
+        "advanced": {
+          "question": "Store orders recorded across three categories in January, February and March (counts). What is the total for North across all three months? Data: Category | Jan | Feb | Mar; North | 100 | 150 | 250; Central | 150 | 200 | 150; South | 250 | 150 | 100",
+          "answer": "500",
+          "solution": "100+150+250=500."
+        },
+        "check": {
+          "question": "College applications recorded across three categories in January, February and March (counts). What is the total for February across all categories?",
+          "answer": "600",
+          "feedback": "180+240+180=600."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "Jan",
+                "Feb",
+                "Mar"
+              ],
+              [
+                "Fiction",
+                "60",
+                "90",
+                "150"
+              ],
+              [
+                "Science",
+                "90",
+                "120",
+                "90"
+              ],
+              [
+                "History",
+                "150",
+                "90",
+                "60"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "Jan",
+                "Feb",
+                "Mar"
+              ],
+              [
+                "Plant A",
+                "80",
+                "120",
+                "200"
+              ],
+              [
+                "Plant B",
+                "120",
+                "160",
+                "120"
+              ],
+              [
+                "Plant C",
+                "200",
+                "120",
+                "80"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "Jan",
+                "Feb",
+                "Mar"
+              ],
+              [
+                "Campus A",
+                "120",
+                "180",
+                "300"
+              ],
+              [
+                "Campus B",
+                "180",
+                "240",
+                "180"
+              ],
+              [
+                "Campus C",
+                "300",
+                "180",
+                "120"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-04-2",
+        "title": "Shares and cross-category ratios",
+        "clue": "Compare one row or cell with a different total.",
+        "explanation": "Share=100×part/whole; comparison ratio uses the stated second quantity.",
+        "method": "Calculate only the requested numerator and denominator.",
+        "shortcut": "Cancel common factors before dividing.",
+        "trap": "The grand total is not always the denominator.",
+        "seconds": 45,
+        "example": "Library loans recorded across three categories in January, February and March (counts). What percentage of the grand total is contributed by Science? Round to two decimals.",
+        "answer": "33.33",
+        "solution": "Row total 300; grand total 900; share = 100/300×100 ≈ 33.33%.",
+        "variant": {
+          "question": "Factory output recorded across three categories in January, February and March (counts). What percentage of March's total comes from Plant A?",
+          "answer": "50",
+          "solution": "March total 400; Plant A has 200; share = 50%."
+        },
+        "advanced": {
+          "question": "Store orders recorded across three categories in January, February and March (counts). What percentage of the grand total is contributed by Central? Round to two decimals. Data: Category | Jan | Feb | Mar; North | 100 | 150 | 250; Central | 150 | 200 | 150; South | 250 | 150 | 100",
+          "answer": "33.33",
+          "solution": "Row total 500; grand total 1500; share = 100/300×100 ≈ 33.33%."
+        },
+        "check": {
+          "question": "College applications recorded across three categories in January, February and March (counts). What percentage of March's total comes from Campus A?",
+          "answer": "50",
+          "feedback": "March total 600; Campus A has 300; share = 50%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "Jan",
+                "Feb",
+                "Mar"
+              ],
+              [
+                "Fiction",
+                "60",
+                "90",
+                "150"
+              ],
+              [
+                "Science",
+                "90",
+                "120",
+                "90"
+              ],
+              [
+                "History",
+                "150",
+                "90",
+                "60"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "Jan",
+                "Feb",
+                "Mar"
+              ],
+              [
+                "Plant A",
+                "80",
+                "120",
+                "200"
+              ],
+              [
+                "Plant B",
+                "120",
+                "160",
+                "120"
+              ],
+              [
+                "Plant C",
+                "200",
+                "120",
+                "80"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "Jan",
+                "Feb",
+                "Mar"
+              ],
+              [
+                "Campus A",
+                "120",
+                "180",
+                "300"
+              ],
+              [
+                "Campus B",
+                "180",
+                "240",
+                "180"
+              ],
+              [
+                "Campus C",
+                "300",
+                "180",
+                "120"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-05",
+    "title": "Growth and comparisons",
+    "concepts": [
+      {
+        "id": "QA07-05-1",
+        "title": "Absolute and percentage growth",
+        "clue": "Period comparisons in the same table.",
+        "explanation": "Absolute change=new−old; relative change=100×(new−old)/old.",
+        "method": "Read both values, then use the requested measure.",
+        "shortcut": "For a fixed proportional increase, compare against the starting value.",
+        "trap": "Do not use the latest period as the baseline.",
+        "seconds": 45,
+        "example": "Library loans in two consecutive years (counts). By how many did Science increase from 2025 to 2026?",
+        "answer": "36",
+        "solution": "216−180=36.",
+        "variant": {
+          "question": "Factory output in two consecutive years (counts). What was the percentage increase for Plant A?",
+          "answer": "25",
+          "solution": "(200−160)/160×100=25%."
+        },
+        "advanced": {
+          "question": "Store orders in two consecutive years (counts). By how many did Central increase from 2025 to 2026? Data: Category | 2025 | 2026; North | 200 | 250; Central | 300 | 360; South | 400 | 460",
+          "answer": "60",
+          "solution": "360−300=60."
+        },
+        "check": {
+          "question": "College applications in two consecutive years (counts). What was the percentage increase for Campus A?",
+          "answer": "25",
+          "feedback": "(300−240)/240×100=25%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Fiction",
+                "120",
+                "150"
+              ],
+              [
+                "Science",
+                "180",
+                "216"
+              ],
+              [
+                "History",
+                "240",
+                "276"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Plant A",
+                "160",
+                "200"
+              ],
+              [
+                "Plant B",
+                "240",
+                "288"
+              ],
+              [
+                "Plant C",
+                "320",
+                "368"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Campus A",
+                "240",
+                "300"
+              ],
+              [
+                "Campus B",
+                "360",
+                "432"
+              ],
+              [
+                "Campus C",
+                "480",
+                "552"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-05-2",
+        "title": "Comparison across years and categories",
+        "clue": "Multiple rows change across the same periods.",
+        "explanation": "To identify greatest relative growth, compare each (new−old)/old; absolute growth uses differences.",
+        "method": "Find a comparable change measure for every row.",
+        "shortcut": "Cross-multiply fractions when comparing ratios.",
+        "trap": "Greatest absolute increase need not have greatest percentage increase.",
+        "seconds": 60,
+        "example": "Library loans in two consecutive years (counts). Which category had the greatest percentage increase?",
+        "answer": "Fiction",
+        "solution": "Growth rates: 25%, 20%, 15%. Largest is Fiction.",
+        "variant": {
+          "question": "Factory output in two consecutive years (counts). By how many percentage points did the growth rate of Plant A exceed that of Plant C?",
+          "answer": "10",
+          "solution": "Growth rates 25% and 15%; difference = 10 percentage points."
+        },
+        "advanced": {
+          "question": "Store orders in two consecutive years (counts). Which category had the greatest percentage increase? Data: Category | 2025 | 2026; North | 200 | 250; Central | 300 | 360; South | 400 | 460",
+          "answer": "North",
+          "solution": "Growth rates: 25%, 20%, 15%. Largest is North."
+        },
+        "check": {
+          "question": "College applications in two consecutive years (counts). By how many percentage points did the growth rate of Campus A exceed that of Campus C?",
+          "answer": "10",
+          "feedback": "Growth rates 25% and 15%; difference = 10 percentage points."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Fiction",
+                "120",
+                "150"
+              ],
+              [
+                "Science",
+                "180",
+                "216"
+              ],
+              [
+                "History",
+                "240",
+                "276"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Plant A",
+                "160",
+                "200"
+              ],
+              [
+                "Plant B",
+                "240",
+                "288"
+              ],
+              [
+                "Plant C",
+                "320",
+                "368"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "table",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Campus A",
+                "240",
+                "300"
+              ],
+              [
+                "Campus B",
+                "360",
+                "432"
+              ],
+              [
+                "Campus C",
+                "480",
+                "552"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-06",
+    "title": "Joined data and business arithmetic",
+    "concepts": [
+      {
+        "id": "QA07-06-1",
+        "title": "Two-table matching and derived values",
+        "clue": "One table supplies quantities and another supplies unit prices or costs.",
+        "explanation": "Match row and period labels, then multiply quantity by unit rate to obtain money values.",
+        "method": "Align keys across both datasets before arithmetic.",
+        "shortcut": "Compute only matching cells needed for the question.",
+        "trap": "Never multiply totals of quantities and rates indiscriminately.",
+        "seconds": 60,
+        "example": "A shop reports quantities, selling prices and costs for three products. The quantity column is the sales table; the price and cost columns are a joined unit-rate table, matched by product. What is the revenue from Product B (₹)?",
+        "answer": "5400",
+        "solution": "60×90=5400.",
+        "variant": {
+          "question": "A shop reports quantities, selling prices and costs for three products. The quantity column is the sales table; the price and cost columns are a joined unit-rate table, matched by product. What is the combined revenue from Products A and C (₹)?",
+          "answer": "22400",
+          "solution": "3200+19200=22400."
+        },
+        "advanced": {
+          "question": "A shop reports quantities, selling prices and costs for three products. The quantity column is the sales table; the price and cost columns are a joined unit-rate table, matched by product. What is the revenue from Product B (₹)? Data: Product | Units sold | Price/unit (₹) | Cost/unit (₹); Product A | 50 | 100 | 60; Product B | 100 | 150 | 90; Product C | 150 | 200 | 150",
+          "answer": "15000",
+          "solution": "100×150=15000."
+        },
+        "check": {
+          "question": "A shop reports quantities, selling prices and costs for three products. The quantity column is the sales table; the price and cost columns are a joined unit-rate table, matched by product. What is the combined revenue from Products A and C (₹)?",
+          "answer": "50400",
+          "feedback": "7200+43200=50400."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "table",
+            "cells": [
+              [
+                "Product",
+                "Units sold",
+                "Price/unit (₹)",
+                "Cost/unit (₹)"
+              ],
+              [
+                "Product A",
+                "30",
+                "60",
+                "36"
+              ],
+              [
+                "Product B",
+                "60",
+                "90",
+                "54"
+              ],
+              [
+                "Product C",
+                "90",
+                "120",
+                "90"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "table",
+            "cells": [
+              [
+                "Product",
+                "Units sold",
+                "Price/unit (₹)",
+                "Cost/unit (₹)"
+              ],
+              [
+                "Product A",
+                "40",
+                "80",
+                "48"
+              ],
+              [
+                "Product B",
+                "80",
+                "120",
+                "72"
+              ],
+              [
+                "Product C",
+                "120",
+                "160",
+                "120"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "table",
+            "cells": [
+              [
+                "Product",
+                "Units sold",
+                "Price/unit (₹)",
+                "Cost/unit (₹)"
+              ],
+              [
+                "Product A",
+                "60",
+                "120",
+                "72"
+              ],
+              [
+                "Product B",
+                "120",
+                "180",
+                "108"
+              ],
+              [
+                "Product C",
+                "180",
+                "240",
+                "180"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-06-2",
+        "title": "Revenue, cost and profit margins",
+        "clue": "Quantities and per-unit revenue/cost are given in linked tables.",
+        "explanation": "Profit=quantity×(price−cost); margin (%)=100×profit/revenue.",
+        "method": "Find the per-unit contribution first, multiply by quantity and sum.",
+        "shortcut": "For equal prices, weight unit profits by quantities.",
+        "trap": "Profit margin divides by revenue, not cost.",
+        "seconds": 65,
+        "example": "A shop reports quantities, selling prices and costs for three products. The quantity column is the sales table; the price and cost columns are a joined unit-rate table, matched by product. What is the total profit across the three products (₹)?",
+        "answer": "5580",
+        "solution": "Quantity × (price−cost) for each product: 720+2160+2700=5580.",
+        "variant": {
+          "question": "A shop reports quantities, selling prices and costs for three products. The quantity column is the sales table; the price and cost columns are a joined unit-rate table, matched by product. What is the profit margin on Product B (%)?",
+          "answer": "40",
+          "solution": "Unit profit 48; divide by selling price 120 and multiply by 100 = 40%."
+        },
+        "advanced": {
+          "question": "A shop reports quantities, selling prices and costs for three products. The quantity column is the sales table; the price and cost columns are a joined unit-rate table, matched by product. What is the total profit across the three products (₹)? Data: Product | Units sold | Price/unit (₹) | Cost/unit (₹); Product A | 50 | 100 | 60; Product B | 100 | 150 | 90; Product C | 150 | 200 | 150",
+          "answer": "15500",
+          "solution": "Quantity × (price−cost) for each product: 2000+6000+7500=15500."
+        },
+        "check": {
+          "question": "A shop reports quantities, selling prices and costs for three products. The quantity column is the sales table; the price and cost columns are a joined unit-rate table, matched by product. What is the profit margin on Product B (%)?",
+          "answer": "40",
+          "feedback": "Unit profit 72; divide by selling price 180 and multiply by 100 = 40%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "table",
+            "cells": [
+              [
+                "Product",
+                "Units sold",
+                "Price/unit (₹)",
+                "Cost/unit (₹)"
+              ],
+              [
+                "Product A",
+                "30",
+                "60",
+                "36"
+              ],
+              [
+                "Product B",
+                "60",
+                "90",
+                "54"
+              ],
+              [
+                "Product C",
+                "90",
+                "120",
+                "90"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "table",
+            "cells": [
+              [
+                "Product",
+                "Units sold",
+                "Price/unit (₹)",
+                "Cost/unit (₹)"
+              ],
+              [
+                "Product A",
+                "40",
+                "80",
+                "48"
+              ],
+              [
+                "Product B",
+                "80",
+                "120",
+                "72"
+              ],
+              [
+                "Product C",
+                "120",
+                "160",
+                "120"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "table",
+            "cells": [
+              [
+                "Product",
+                "Units sold",
+                "Price/unit (₹)",
+                "Cost/unit (₹)"
+              ],
+              [
+                "Product A",
+                "60",
+                "120",
+                "72"
+              ],
+              [
+                "Product B",
+                "120",
+                "180",
+                "108"
+              ],
+              [
+                "Product C",
+                "180",
+                "240",
+                "180"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-07",
+    "title": "Missing values and weighted rates",
+    "concepts": [
+      {
+        "id": "QA07-07-1",
+        "title": "Missing entries from totals",
+        "clue": "A row or column includes a missing value and a total.",
+        "explanation": "Missing entry=total−sum of known entries.",
+        "method": "Identify the exact total and subtract matching cells.",
+        "shortcut": "Check the row and column constraints after recovery.",
+        "trap": "Do not treat a missing value as zero.",
+        "seconds": 45,
+        "example": "A programme reports participant counts and success rates. The total participant count is given; one group count is missing. All rates are exact. Find the missing participant count for Science.",
+        "answer": "600",
+        "solution": "1200−300−300=600.",
+        "variant": {
+          "question": "A programme reports participant counts and success rates. The total participant count is given; one group count is missing. All rates are exact. How many more participants are in Plant B than in Plant A?",
+          "answer": "400",
+          "solution": "Recovered count 800; subtract 400 to get 400."
+        },
+        "advanced": {
+          "question": "A programme reports participant counts and success rates. The total participant count is given; one group count is missing. All rates are exact. Find the missing participant count for Central. Data: Group | Participants | Success rate (%); North | 500 | 20; Central | ? | 50; South | 500 | 80; Total | 2000 | —",
+          "answer": "1000",
+          "solution": "2000−500−500=1000."
+        },
+        "check": {
+          "question": "A programme reports participant counts and success rates. The total participant count is given; one group count is missing. All rates are exact. How many more participants are in Campus B than in Campus A?",
+          "answer": "600",
+          "feedback": "Recovered count 1200; subtract 600 to get 600."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "table",
+            "cells": [
+              [
+                "Group",
+                "Participants",
+                "Success rate (%)"
+              ],
+              [
+                "Fiction",
+                "300",
+                "20"
+              ],
+              [
+                "Science",
+                "?",
+                "50"
+              ],
+              [
+                "History",
+                "300",
+                "80"
+              ],
+              [
+                "Total",
+                "1200",
+                "—"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "table",
+            "cells": [
+              [
+                "Group",
+                "Participants",
+                "Success rate (%)"
+              ],
+              [
+                "Plant A",
+                "400",
+                "20"
+              ],
+              [
+                "Plant B",
+                "?",
+                "50"
+              ],
+              [
+                "Plant C",
+                "400",
+                "80"
+              ],
+              [
+                "Total",
+                "1600",
+                "—"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "table",
+            "cells": [
+              [
+                "Group",
+                "Participants",
+                "Success rate (%)"
+              ],
+              [
+                "Campus A",
+                "600",
+                "20"
+              ],
+              [
+                "Campus B",
+                "?",
+                "50"
+              ],
+              [
+                "Campus C",
+                "600",
+                "80"
+              ],
+              [
+                "Total",
+                "2400",
+                "—"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-07-2",
+        "title": "Weighted rates in tables",
+        "clue": "Group totals and percentage outcomes are given together.",
+        "explanation": "Combined rate=Σ(group size×rate)/Σ(group size).",
+        "method": "Recover outcomes per row, then divide by combined group size.",
+        "shortcut": "Cancel common factors in group sizes.",
+        "trap": "Simple averages are valid only with equal weights.",
+        "seconds": 60,
+        "example": "A programme reports participant counts and success rates. The total participant count is given; one group count is missing. All rates are exact. How many successful participants are there in Science?",
+        "answer": "300",
+        "solution": "600×50/100=300.",
+        "variant": {
+          "question": "A programme reports participant counts and success rates. The total participant count is given; one group count is missing. All rates are exact. What is the combined success rate (%) across all three groups?",
+          "answer": "50",
+          "solution": "Successes: 80+400+320=800; divide by 1600 and multiply by 100=50%."
+        },
+        "advanced": {
+          "question": "A programme reports participant counts and success rates. The total participant count is given; one group count is missing. All rates are exact. How many successful participants are there in Central? Data: Group | Participants | Success rate (%); North | 500 | 20; Central | ? | 50; South | 500 | 80; Total | 2000 | —",
+          "answer": "500",
+          "solution": "1000×50/100=500."
+        },
+        "check": {
+          "question": "A programme reports participant counts and success rates. The total participant count is given; one group count is missing. All rates are exact. What is the combined success rate (%) across all three groups?",
+          "answer": "50",
+          "feedback": "Successes: 120+600+480=1200; divide by 2400 and multiply by 100=50%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "table",
+            "cells": [
+              [
+                "Group",
+                "Participants",
+                "Success rate (%)"
+              ],
+              [
+                "Fiction",
+                "300",
+                "20"
+              ],
+              [
+                "Science",
+                "?",
+                "50"
+              ],
+              [
+                "History",
+                "300",
+                "80"
+              ],
+              [
+                "Total",
+                "1200",
+                "—"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "table",
+            "cells": [
+              [
+                "Group",
+                "Participants",
+                "Success rate (%)"
+              ],
+              [
+                "Plant A",
+                "400",
+                "20"
+              ],
+              [
+                "Plant B",
+                "?",
+                "50"
+              ],
+              [
+                "Plant C",
+                "400",
+                "80"
+              ],
+              [
+                "Total",
+                "1600",
+                "—"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "table",
+            "cells": [
+              [
+                "Group",
+                "Participants",
+                "Success rate (%)"
+              ],
+              [
+                "Campus A",
+                "600",
+                "20"
+              ],
+              [
+                "Campus B",
+                "?",
+                "50"
+              ],
+              [
+                "Campus C",
+                "600",
+                "80"
+              ],
+              [
+                "Total",
+                "2400",
+                "—"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
