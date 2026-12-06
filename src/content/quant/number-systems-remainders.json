@@ -1,0 +1,312 @@
+[
+  {
+    "id": "QA02-9",
+    "title": "Signed residues and modular operations",
+    "concepts": [
+      {
+        "id": "QA02-9-1",
+        "title": "Division algorithm and signed remainders",
+        "clue": "Division algorithm and signed remainders",
+        "explanation": "For integer N and positive divisor m, N=mq+r with 0≤r<m. The quotient is floor(N/m), even when N is negative.",
+        "method": "Find the adjacent lower multiple of m, then subtract it from N. Use r=N−m floor(N/m).",
+        "shortcut": "If a positive value leaves nonzero remainder r, its negative leaves m−r.",
+        "trap": "A negative raw residue is not the standard least nonnegative remainder.",
+        "seconds": 30,
+        "example": "For 47= 7q+r with 0≤r<7, find the integer remainder.",
+        "answer": "5",
+        "solution": "Lower multiple=7×(6)=42; r=47−(42)=5. remainder=5.",
+        "variant": {
+          "question": "For -83= 8q+r with 0≤r<8, find the integer quotient.",
+          "answer": "-11",
+          "solution": "Lower multiple=8×(-11)=-88; r=-83−(-88)=5. quotient=-11."
+        },
+        "advanced": {
+          "question": "For -119= 9q+r with 0≤r<9, find the integer remainder.",
+          "answer": "7",
+          "solution": "Lower multiple=9×(-14)=-126; r=-119−(-126)=7. remainder=7."
+        },
+        "check": {
+          "question": "For 157= 10q+r with 0≤r<10, find the integer remainder.",
+          "answer": "7",
+          "feedback": "Lower multiple=10×(15)=150; r=157−(150)=7. remainder=7."
+        }
+      },
+      {
+        "id": "QA02-9-2",
+        "title": "Modular addition, subtraction and multiplication",
+        "clue": "Modular addition, subtraction and multiplication",
+        "explanation": "If a≡r (mod m) and b≡s (mod m), reduce addition, subtraction and multiplication to the corresponding operations on r,s. Normalize the final result.",
+        "method": "Reduce each operand, preserve order and signs, then reduce the result again.",
+        "shortcut": "Use small signed representatives such as −1 when a residue is m−1.",
+        "trap": "Do not divide congruences without checking invertibility.",
+        "seconds": 35,
+        "example": "Find the least nonnegative remainder of 47+111−13 when divided by 5.",
+        "answer": "0",
+        "solution": "Reduced operands: 2, 1, 3; apply original operations to get 0, then reduce modulo 5: 0.",
+        "variant": {
+          "question": "Find the least nonnegative remainder of 83×183+14 when divided by 6.",
+          "answer": "5",
+          "solution": "Reduced operands: 5, 3, 2; apply original operations to get 17, then reduce modulo 6: 5."
+        },
+        "advanced": {
+          "question": "Find the least nonnegative remainder of 119×(255−15) when divided by 7.",
+          "answer": "0",
+          "solution": "Reduced operands: 0, 3, 1; apply original operations to get 0, then reduce modulo 7: 0."
+        },
+        "check": {
+          "question": "Find the least nonnegative remainder of 157²−331×16 when divided by 8.",
+          "answer": "1",
+          "feedback": "Reduced operands: 5, 3, 0; apply original operations to get 25, then reduce modulo 8: 1."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-10",
+    "title": "Large powers and prime moduli",
+    "concepts": [
+      {
+        "id": "QA02-10-1",
+        "title": "Large powers by repeated squaring",
+        "clue": "Large powers by repeated squaring",
+        "explanation": "Congruences are preserved under nonnegative integer powers. Repeated squaring calculates a^e modulo m using binary decomposition, without expanding the entire power.",
+        "method": "Square residues successively and multiply the powers corresponding to the 1 bits of the exponent.",
+        "shortcut": "If a residue becomes 0, 1 or −1, simplify the remaining powers.",
+        "trap": "Do not reduce the exponent modulo m unless a valid period has been proved.",
+        "seconds": 45,
+        "example": "Find the least nonnegative remainder of 3^17 modulo 7.",
+        "answer": "5",
+        "solution": "Repeated squaring gives 3^17 ≡ 5 (mod 7).",
+        "variant": {
+          "question": "Find the least nonnegative remainder of 4^28 modulo 8.",
+          "answer": "0",
+          "solution": "Repeated squaring gives 4^28 ≡ 0 (mod 8)."
+        },
+        "advanced": {
+          "question": "Find the least nonnegative remainder of 5^39 modulo 9.",
+          "answer": "8",
+          "solution": "Repeated squaring gives 5^39 ≡ 8 (mod 9)."
+        },
+        "check": {
+          "question": "Find the least nonnegative remainder of 6^50 modulo 10.",
+          "answer": "6",
+          "feedback": "Repeated squaring gives 6^50 ≡ 6 (mod 10)."
+        }
+      },
+      {
+        "id": "QA02-10-2",
+        "title": "Fermat's little theorem and prime moduli",
+        "clue": "Fermat's little theorem and prime moduli",
+        "explanation": "For prime p and p not dividing a, a^(p−1)≡1 (mod p). Equivalently a^p≡a (mod p) for every integer a.",
+        "method": "Check primality and whether p divides a; if coprime, reduce exponent modulo p−1. Otherwise a^positive exponent has residue zero.",
+        "shortcut": "An exponent that is a multiple of p−1 gives residue 1 only when the base is not divisible by p.",
+        "trap": "Do not apply the p−1 exponent reduction to a composite modulus or a base divisible by p.",
+        "seconds": 45,
+        "example": "Find the least nonnegative remainder of 3^97 modulo 7.",
+        "answer": "3",
+        "solution": "7 is prime; exponent 97 ≡ 1 (mod 6). Repeated squaring gives 3^1 ≡ 3 (mod 7).",
+        "variant": {
+          "question": "Find the least nonnegative remainder of 4^128 modulo 11.",
+          "answer": "9",
+          "solution": "11 is prime; exponent 128 ≡ 8 (mod 10). Repeated squaring gives 4^8 ≡ 9 (mod 11)."
+        },
+        "advanced": {
+          "question": "Find the least nonnegative remainder of 5^159 modulo 13.",
+          "answer": "8",
+          "solution": "13 is prime; exponent 159 ≡ 3 (mod 12). Repeated squaring gives 5^3 ≡ 8 (mod 13)."
+        },
+        "check": {
+          "question": "Find the least nonnegative remainder of 6^190 modulo 17.",
+          "answer": "9",
+          "feedback": "17 is prime; exponent 190 ≡ 14 (mod 16). Repeated squaring gives 6^14 ≡ 9 (mod 17)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-11",
+    "title": "Modular inverses and congruences",
+    "concepts": [
+      {
+        "id": "QA02-11-1",
+        "title": "Modular inverse and linear congruence",
+        "clue": "Modular inverse and linear congruence",
+        "explanation": "The modular inverse of a modulo m exists exactly when gcd(a,m)=1. Then ax≡b (mod m) has one residue class x≡a⁻¹b (mod m).",
+        "method": "Use extended Euclid or test small multiples to find the inverse, then multiply by b and normalize.",
+        "shortcut": "An inverse is a multiplier producing remainder 1, not ordinary division.",
+        "trap": "Never cancel a common factor modulo m unless the new modulus is handled correctly.",
+        "seconds": 45,
+        "example": "Find the unique x in 0≤x<7 satisfying 2x ≡ 5 (mod 7).",
+        "answer": "6",
+        "solution": "gcd(2,7)=1; inverse of 2 is 4, since 2×4 ≡1. x≡4×5≡6.",
+        "variant": {
+          "question": "Find the unique x in 0≤x<11 satisfying 3x ≡ 6 (mod 11).",
+          "answer": "2",
+          "solution": "gcd(3,11)=1; inverse of 3 is 4, since 3×4 ≡1. x≡4×6≡2."
+        },
+        "advanced": {
+          "question": "Find the unique x in 0≤x<13 satisfying 4x ≡ 2 (mod 13).",
+          "answer": "7",
+          "solution": "gcd(4,13)=1; inverse of 4 is 10, since 4×10 ≡1. x≡10×2≡7."
+        },
+        "check": {
+          "question": "Find the unique x in 0≤x<17 satisfying 5x ≡ 4 (mod 17).",
+          "answer": "11",
+          "feedback": "gcd(5,17)=1; inverse of 5 is 7, since 5×7 ≡1. x≡7×4≡11."
+        }
+      },
+      {
+        "id": "QA02-11-2",
+        "title": "Linear congruence with noncoprime coefficients",
+        "clue": "Linear congruence with noncoprime coefficients",
+        "explanation": "For ax≡b (mod m), g=gcd(a,m). Solutions exist iff g divides b. If so divide a,b,m by g and solve the reduced congruence; there are g residues modulo m.",
+        "method": "Check divisibility by g; find the base residue modulo m/g and generate all g solutions.",
+        "shortcut": "If asked for the sum of solutions, use their arithmetic progression.",
+        "trap": "Dividing just a and b while leaving modulus unchanged loses solutions.",
+        "seconds": 50,
+        "example": "Find the number of integers x in 0≤x<14 satisfying 4x ≡ 2 (mod 14).",
+        "answer": "2",
+        "solution": "gcd=2; divide coefficient, RHS and modulus by 2. Root=4 modulo 7; solutions 4, 11. count=2.",
+        "variant": {
+          "question": "Find the sum (zero if no solution) of integers x in 0≤x<33 satisfying 9x ≡ 6 (mod 33).",
+          "answer": "57",
+          "solution": "gcd=3; divide coefficient, RHS and modulus by 3. Root=8 modulo 11; solutions 8, 19, 30. sum=57."
+        },
+        "advanced": {
+          "question": "Find the number of integers x in 0≤x<52 satisfying 16x ≡ 12 (mod 52).",
+          "answer": "4",
+          "solution": "gcd=4; divide coefficient, RHS and modulus by 4. Root=4 modulo 13; solutions 4, 17, 30, 43. count=4."
+        },
+        "check": {
+          "question": "Find the number of integers x in 0≤x<85 satisfying 10x ≡ 21 (mod 85).",
+          "answer": "0",
+          "feedback": "gcd=5 does not divide 21; no solution, answer 0."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-12",
+    "title": "Combined remainder conditions",
+    "concepts": [
+      {
+        "id": "QA02-12-1",
+        "title": "Chinese remainder theorem: coprime divisors",
+        "clue": "Chinese remainder theorem: coprime divisors",
+        "explanation": "Two remainder conditions x≡a (mod m), x≡b (mod n) with coprime m,n determine one class modulo mn.",
+        "method": "Write x=a+mk; solve mk≡b−a (mod n). Normalize x modulo mn, then adjust to any lower bound.",
+        "shortcut": "For small moduli, enumerate the progression of the larger divisor until both conditions match.",
+        "trap": "The least nonnegative solution can be zero; a least positive answer may differ.",
+        "seconds": 55,
+        "example": "Find the smallest integer greater than 0 leaving remainders 0 and 3 when divided by 7 and 11, respectively.",
+        "answer": "14",
+        "solution": "Write x=0+7k; solve 7k≡3 (mod 11). Base solution 14, period LCM=77. First value strictly above 0: 14.",
+        "variant": {
+          "question": "Find the smallest integer greater than 57 leaving remainders 1 and 5 when divided by 11 and 13, respectively.",
+          "answer": "122",
+          "solution": "Write x=1+11k; solve 11k≡4 (mod 13). Base solution 122, period LCM=143. First value strictly above 57: 122."
+        },
+        "advanced": {
+          "question": "Find the smallest integer greater than 64 leaving remainders 2 and 7 when divided by 13 and 17, respectively.",
+          "answer": "262",
+          "solution": "Write x=2+13k; solve 13k≡5 (mod 17). Base solution 41, period LCM=221. First value strictly above 64: 262."
+        },
+        "check": {
+          "question": "Find the smallest integer greater than 0 leaving remainders 3 and 9 when divided by 17 and 19, respectively.",
+          "answer": "275",
+          "feedback": "Write x=3+17k; solve 17k≡6 (mod 19). Base solution 275, period LCM=323. First value strictly above 0: 275."
+        }
+      },
+      {
+        "id": "QA02-12-2",
+        "title": "Chinese remainder theorem: shared factors",
+        "clue": "Chinese remainder theorem: shared factors",
+        "explanation": "For x≡a (mod m), x≡b (mod n), compatibility requires a≡b (mod gcd(m,n)). Compatible solutions repeat every LCM(m,n).",
+        "method": "Compute g; check compatibility; divide the congruence for k by g, solve, then normalize modulo LCM.",
+        "shortcut": "When conditions conflict modulo g, there is no integer solution.",
+        "trap": "Do not use mn as the fundamental period for noncoprime moduli.",
+        "seconds": 55,
+        "example": "Find the least nonnegative integer leaving remainders 3 and 9 when divided by 6 and 12, respectively (or choose No solution).",
+        "answer": "9",
+        "solution": "Write x=3+6k; solve 6k≡6 (mod 12). Base solution 9, period LCM=12. Least nonnegative value=9.",
+        "variant": {
+          "question": "Find the least nonnegative integer leaving remainders 4 and 6 when divided by 8 and 14, respectively (or choose No solution).",
+          "answer": "20",
+          "solution": "Write x=4+8k; solve 8k≡2 (mod 14). Base solution 20, period LCM=56. Least nonnegative value=20."
+        },
+        "advanced": {
+          "question": "Find the least nonnegative integer leaving remainders 1 and 15 when divided by 10 and 16, respectively (or choose No solution).",
+          "answer": "31",
+          "solution": "Write x=1+10k; solve 10k≡14 (mod 16). Base solution 31, period LCM=80. Least nonnegative value=31."
+        },
+        "check": {
+          "question": "Find the least nonnegative integer leaving remainders 6 and 7 when divided by 12 and 18, respectively (or choose No solution).",
+          "answer": "No solution",
+          "feedback": "gcd=6; 6 and 7 disagree modulo 6, so no integer works."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA02-13",
+    "title": "Polynomial and sum remainders",
+    "concepts": [
+      {
+        "id": "QA02-13-1",
+        "title": "Remainders of polynomial expressions",
+        "clue": "Remainders of polynomial expressions",
+        "explanation": "For integer x≡r (mod m), every integer-coefficient polynomial P satisfies P(x)≡P(r) (mod m). Separately, the algebraic remainder theorem says the remainder on dividing P(x) by x−c is P(c).",
+        "method": "For a numerical remainder reduce the input, then evaluate with Horner's method. For division by a linear polynomial, substitute its zero.",
+        "shortcut": "Horner evaluation reduces a cubic to three multiply-add operations.",
+        "trap": "Distinguish numerical modulus from polynomial division by x−c.",
+        "seconds": 45,
+        "example": "Find the least nonnegative remainder of P(47) modulo 7, where P(x)=2x³ − 3x² + 5x − 7.",
+        "answer": "4",
+        "solution": "Reduced input=5. Horner evaluation ((2×5+(-3))×5+5)×5+(-7)=193. Reduce modulo 7: 4.",
+        "variant": {
+          "question": "Find the least nonnegative remainder of P(83) modulo 8, where P(x)=3x³ − 2x² + 6x − 6.",
+          "answer": "3",
+          "solution": "Reduced input=3. Horner evaluation ((3×3+(-2))×3+6)×3+(-6)=75. Reduce modulo 8: 3."
+        },
+        "advanced": {
+          "question": "Find the polynomial remainder when P(x)=4x³ − 1x² + 7x − 5 is divided by x + 3.",
+          "answer": "-143",
+          "solution": "Root of divisor=-3. Horner evaluation ((4×-3+(-1))×-3+7)×-3+(-5)=-143."
+        },
+        "check": {
+          "question": "Find the least nonnegative remainder of P(157) modulo 10, where P(x)=5x³ + 0x² + 5x − 4.",
+          "answer": "6",
+          "feedback": "Reduced input=7. Horner evaluation ((5×7+(0))×7+5)×7+(-4)=1746. Reduce modulo 10: 6."
+        }
+      },
+      {
+        "id": "QA02-13-2",
+        "title": "Geometric sums and block remainders",
+        "clue": "Geometric sums and block remainders",
+        "explanation": "For S=1+a+…+a^(n−1), group repeated residue blocks or use S₂k=Sₖ+aᵏSₖ. The identity (a−1)S=a^n−1 permits modular division only when gcd(a−1,m)=1.",
+        "method": "Compute the residue cycle or recursively double the sum, then handle the leftover terms.",
+        "shortcut": "For a≡1 (mod m), S≡n (mod m); for a≡−1, alternating terms cancel in pairs.",
+        "trap": "Do not divide by a−1 modulo m when it is not invertible.",
+        "seconds": 50,
+        "example": "Find the least nonnegative remainder of 1+2+2²+…+2^20 modulo 6.",
+        "answer": "1",
+        "solution": "Use S(2h)=S(h)(1+a^h). For h=10, S(h)≡3, a^h≡4; S(2h)≡3. Add a^20≡4. Final residue=1.",
+        "variant": {
+          "question": "Find the least nonnegative remainder of 1+3+3²+…+3^29 modulo 7.",
+          "answer": "0",
+          "solution": "Use S(2h)=S(h)(1+a^h). For h=15, S(h)≡6, a^h≡6; S(2h)≡0. No extra term. Final residue=0."
+        },
+        "advanced": {
+          "question": "Find the least nonnegative remainder of 1+4+4²+…+4^38 modulo 8.",
+          "answer": "5",
+          "solution": "Use S(2h)=S(h)(1+a^h). For h=19, S(h)≡5, a^h≡0; S(2h)≡5. Add a^38≡0. Final residue=5."
+        },
+        "check": {
+          "question": "Find the least nonnegative remainder of 1+5+5²+…+5^47 modulo 9.",
+          "answer": "0",
+          "feedback": "Use S(2h)=S(h)(1+a^h). For h=24, S(h)≡0, a^h≡1; S(2h)≡0. No extra term. Final residue=0."
+        }
+      }
+    ]
+  }
+]
