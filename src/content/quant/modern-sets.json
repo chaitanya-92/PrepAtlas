@@ -1,0 +1,1468 @@
+[
+  {
+    "id": "QA06-18",
+    "title": "Set operations and two-set surveys",
+    "concepts": [
+      {
+        "id": "QA06-18-1",
+        "title": "Set operations and cardinality",
+        "clue": "Set operations and cardinality",
+        "explanation": "Union includes elements in either set; intersection includes elements in both; difference A\\B includes only A; complement Aᶜ is relative to universe U. |A∪B|=|A|+|B|−|A∩B|.",
+        "method": "Translate words such as either, both, only, neither into operations.",
+        "shortcut": "Translate words such as either, both, only, neither into operations.",
+        "trap": "Either may be inclusive; exactly one excludes the overlap.",
+        "seconds": 35,
+        "example": "Let A={1,2,…,5} and B={3,4,…,6}. Find the number of elements in A ∪ B.",
+        "answer": "6",
+        "solution": "A contains 5, B contains 4, overlap contains 3. Union = a+b−i = 6.",
+        "variant": {
+          "question": "Let A={1,2,…,6} and B={4,5,…,8}. Find the number of elements in A ∩ B.",
+          "answer": "3",
+          "solution": "A contains 6, B contains 5, overlap contains 3. Intersection = common elements = 3."
+        },
+        "advanced": {
+          "question": "Let A={1,2,…,7} and B={5,6,…,10}. Find the number of elements in A \\ B.",
+          "answer": "4",
+          "solution": "A contains 7, B contains 6, overlap contains 3. A only = a−i = 4."
+        },
+        "check": {
+          "question": "Let A={1,2,…,8} and B={6,7,…,12}. Find the number of elements in A ∪ B.",
+          "answer": "12",
+          "feedback": "A contains 8, B contains 7, overlap contains 3. Union = a+b−i = 12."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "A",
+                "1–5"
+              ],
+              [
+                "B",
+                "3–6"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "A",
+                "1–6"
+              ],
+              [
+                "B",
+                "4–8"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "A",
+                "1–7"
+              ],
+              [
+                "B",
+                "5–10"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "A",
+                "1–8"
+              ],
+              [
+                "B",
+                "6–12"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-18-2",
+        "title": "Two-set survey counts",
+        "clue": "Two-set survey counts",
+        "explanation": "For N respondents, A-only=a−i, B-only=b−i, both=i, neither=N−a−b+i.",
+        "method": "Fill the intersection first, then exclusive regions and outside.",
+        "shortcut": "Fill the intersection first, then exclusive regions and outside.",
+        "trap": "A total set count includes its intersection.",
+        "seconds": 40,
+        "example": "In a survey of 36 people, 22 use service A, 17 use service B and 7 use both. How many use only A?",
+        "answer": "15",
+        "solution": "Overlap=7; A only=15, B only=10; union=32, neither=4.",
+        "variant": {
+          "question": "In a survey of 48 people, 29 use service A, 22 use service B and 9 use both. How many use only B?",
+          "answer": "13",
+          "solution": "Overlap=9; A only=20, B only=13; union=42, neither=6."
+        },
+        "advanced": {
+          "question": "In a survey of 60 people, 36 use service A, 27 use service B and 11 use both. How many use neither?",
+          "answer": "8",
+          "solution": "Overlap=11; A only=25, B only=16; union=52, neither=8."
+        },
+        "check": {
+          "question": "In a survey of 72 people, 43 use service A, 32 use service B and 13 use both. How many use only A?",
+          "answer": "30",
+          "feedback": "Overlap=13; A only=30, B only=19; union=62, neither=10."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "36"
+              ],
+              [
+                "A total",
+                "22"
+              ],
+              [
+                "B total",
+                "17"
+              ],
+              [
+                "Both",
+                "7"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "48"
+              ],
+              [
+                "A total",
+                "29"
+              ],
+              [
+                "B total",
+                "22"
+              ],
+              [
+                "Both",
+                "9"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "60"
+              ],
+              [
+                "A total",
+                "36"
+              ],
+              [
+                "B total",
+                "27"
+              ],
+              [
+                "Both",
+                "11"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "72"
+              ],
+              [
+                "A total",
+                "43"
+              ],
+              [
+                "B total",
+                "32"
+              ],
+              [
+                "Both",
+                "13"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-19",
+    "title": "Reverse counts and intersection bounds",
+    "concepts": [
+      {
+        "id": "QA06-19-1",
+        "title": "Reverse two-set problems",
+        "clue": "Reverse two-set problems",
+        "explanation": "Given the union u, intersection i=a+b−u. Given neither z, union=N−z. Exactly one=a+b−2i.",
+        "method": "Recover the union from the outside count before calculating overlap.",
+        "shortcut": "Recover the union from the outside count before calculating overlap.",
+        "trap": "Do not interpret a count of exactly one as union.",
+        "seconds": 45,
+        "example": "A survey has 36 respondents; 22 prefer tea, 17 prefer coffee and 4 prefer neither. How many prefer both?",
+        "answer": "7",
+        "solution": "Union=32; intersection=22+17−32=7.",
+        "variant": {
+          "question": "Among 48 participants, 29 study A, 22 study B and 42 study at least one. Find the number studying both.",
+          "answer": "9",
+          "solution": "Union=42; intersection=29+22−42=9."
+        },
+        "advanced": {
+          "question": "Of 60 members, 36 play cricket, 27 play football and 41 play exactly one of these sports. Find the number playing both.",
+          "answer": "11",
+          "solution": "Exactly one=a+b−2i, so i=(36+27−41)/2=11."
+        },
+        "check": {
+          "question": "A survey has 72 respondents; 43 prefer tea, 32 prefer coffee and 10 prefer neither. How many prefer both?",
+          "answer": "13",
+          "feedback": "Union=62; intersection=43+32−62=13."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "36"
+              ],
+              [
+                "A total",
+                "22"
+              ],
+              [
+                "B total",
+                "17"
+              ],
+              [
+                "Neither",
+                "4"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "48"
+              ],
+              [
+                "A total",
+                "29"
+              ],
+              [
+                "B total",
+                "22"
+              ],
+              [
+                "Union",
+                "42"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "60"
+              ],
+              [
+                "A total",
+                "36"
+              ],
+              [
+                "B total",
+                "27"
+              ],
+              [
+                "Exactly one",
+                "41"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "72"
+              ],
+              [
+                "A total",
+                "43"
+              ],
+              [
+                "B total",
+                "32"
+              ],
+              [
+                "Neither",
+                "10"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-19-2",
+        "title": "Intersection bounds and feasibility",
+        "clue": "Intersection bounds and feasibility",
+        "explanation": "Given universe N and set sizes a,b, max(0,a+b−N)≤|A∩B|≤min(a,b). Union ranges from max(a,b) to min(N,a+b).",
+        "method": "For minimum overlap, place sets apart as far as possible; for maximum, nest the smaller.",
+        "shortcut": "For minimum overlap, place sets apart as far as possible; for maximum, nest the smaller.",
+        "trap": "Bounds must respect the universe size and nonnegative counts.",
+        "seconds": 50,
+        "example": "A population of 36 has 22 members in A and 17 in B, with no other overlap information. Find the minimum possible intersection size.",
+        "answer": "3",
+        "solution": "Minimum overlap=max(0,a+b−N)=3.",
+        "variant": {
+          "question": "A population of 48 has 29 members in A and 22 in B, with no other overlap information. Find the maximum possible intersection size.",
+          "answer": "22",
+          "solution": "Maximum overlap=min(a,b)=22."
+        },
+        "advanced": {
+          "question": "A population of 60 has 36 members in A and 27 in B, with no other overlap information. Find the maximum possible union size.",
+          "answer": "60",
+          "solution": "Maximum union=min(N,a+b)=60."
+        },
+        "check": {
+          "question": "A population of 72 has 43 members in A and 32 in B, with no other overlap information. Find the minimum possible intersection size.",
+          "answer": "3",
+          "feedback": "Minimum overlap=max(0,a+b−N)=3."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "36"
+              ],
+              [
+                "A total",
+                "22"
+              ],
+              [
+                "B total",
+                "17"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "48"
+              ],
+              [
+                "A total",
+                "29"
+              ],
+              [
+                "B total",
+                "22"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "60"
+              ],
+              [
+                "A total",
+                "36"
+              ],
+              [
+                "B total",
+                "27"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "two"
+              ],
+              [
+                "Population",
+                "72"
+              ],
+              [
+                "A total",
+                "43"
+              ],
+              [
+                "B total",
+                "32"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-20",
+    "title": "Three-set inclusion-exclusion and exclusive regions",
+    "concepts": [
+      {
+        "id": "QA06-20-1",
+        "title": "Three-set inclusion-exclusion",
+        "clue": "Three-set inclusion-exclusion",
+        "explanation": "|A∪B∪C|=a+b+c−ab−ac−bc+abc, where pairwise counts include the triple overlap.",
+        "method": "Add singles, subtract inclusive pairs, restore the triple once.",
+        "shortcut": "Add singles, subtract inclusive pairs, restore the triple once.",
+        "trap": "Do not substitute exactly-two counts for inclusive pair counts.",
+        "seconds": 50,
+        "example": "In a survey of 47 people, 21 belong to A, 21 to B and 24 to C. The inclusive pairwise intersections AB, AC, BC are 6, 10, 10, respectively. Exactly 2 belong to all three. Find the number belonging to at least one set.",
+        "answer": "42",
+        "solution": "Union=66−26+2=42. ",
+        "variant": {
+          "question": "In a survey of 57 people, 27 belong to A, 25 to B and 29 to C. The inclusive pairwise intersections AB, AC, BC are 8, 13, 12, respectively. Exactly 3 belong to all three. Find the number belonging to none.",
+          "answer": "6",
+          "solution": "Union=81−33+3=51. Neither of any set=57−51=6."
+        },
+        "advanced": {
+          "question": "In a survey of 67 people, 33 belong to A, 29 to B and 34 to C. The inclusive pairwise intersections AB, AC, BC are 10, 16, 14, respectively. Exactly 4 belong to all three. Find the total number of memberships across the three sets (counting a person once per set).",
+          "answer": "96",
+          "solution": "Memberships=33+29+34=96."
+        },
+        "check": {
+          "question": "In a survey of 77 people, 39 belong to A, 33 to B and 39 to C. The inclusive pairwise intersections AB, AC, BC are 12, 19, 16, respectively. Exactly 5 belong to all three. Find the number belonging to at least one set.",
+          "answer": "69",
+          "feedback": "Union=111−47+5=69. "
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "47"
+              ],
+              [
+                "A total",
+                "21"
+              ],
+              [
+                "B total",
+                "21"
+              ],
+              [
+                "C total",
+                "24"
+              ],
+              [
+                "A ∩ B",
+                "6"
+              ],
+              [
+                "A ∩ C",
+                "10"
+              ],
+              [
+                "B ∩ C",
+                "10"
+              ],
+              [
+                "All three",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "57"
+              ],
+              [
+                "A total",
+                "27"
+              ],
+              [
+                "B total",
+                "25"
+              ],
+              [
+                "C total",
+                "29"
+              ],
+              [
+                "A ∩ B",
+                "8"
+              ],
+              [
+                "A ∩ C",
+                "13"
+              ],
+              [
+                "B ∩ C",
+                "12"
+              ],
+              [
+                "All three",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "67"
+              ],
+              [
+                "A total",
+                "33"
+              ],
+              [
+                "B total",
+                "29"
+              ],
+              [
+                "C total",
+                "34"
+              ],
+              [
+                "A ∩ B",
+                "10"
+              ],
+              [
+                "A ∩ C",
+                "16"
+              ],
+              [
+                "B ∩ C",
+                "14"
+              ],
+              [
+                "All three",
+                "4"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "77"
+              ],
+              [
+                "A total",
+                "39"
+              ],
+              [
+                "B total",
+                "33"
+              ],
+              [
+                "C total",
+                "39"
+              ],
+              [
+                "A ∩ B",
+                "12"
+              ],
+              [
+                "A ∩ C",
+                "19"
+              ],
+              [
+                "B ∩ C",
+                "16"
+              ],
+              [
+                "All three",
+                "5"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-20-2",
+        "title": "Exactly one, two or three sets",
+        "clue": "Exactly one, two or three sets",
+        "explanation": "Let S₁=a+b+c, S₂=ab+ac+bc, t=abc. Exactly two=S₂−3t; exactly one=S₁−2S₂+3t; at least two=S₂−2t.",
+        "method": "For an individual pair-only region, subtract triple intersection from the inclusive pair.",
+        "shortcut": "For an individual pair-only region, subtract triple intersection from the inclusive pair.",
+        "trap": "A triple-overlap member occurs in three pairwise intersections.",
+        "seconds": 55,
+        "example": "In a survey of 47 people, 21 belong to A, 21 to B and 24 to C. The inclusive pairwise intersections AB, AC, BC are 6, 10, 10, respectively. 2 belong to all three. How many belong to exactly one of the sets?",
+        "answer": "20",
+        "solution": "S₁=66, S₂=26, triple=2. S₁−2S₂+3t=20.",
+        "variant": {
+          "question": "In a survey of 57 people, 27 belong to A, 25 to B and 29 to C. The inclusive pairwise intersections AB, AC, BC are 8, 13, 12, respectively. 3 belong to all three. How many belong to exactly two of the sets?",
+          "answer": "24",
+          "solution": "S₁=81, S₂=33, triple=3. S₂−3t=24."
+        },
+        "advanced": {
+          "question": "In a survey of 67 people, 33 belong to A, 29 to B and 34 to C. The inclusive pairwise intersections AB, AC, BC are 10, 16, 14, respectively. 4 belong to all three. How many belong to at least two of the sets?",
+          "answer": "32",
+          "solution": "S₁=96, S₂=40, triple=4. S₂−2t=32."
+        },
+        "check": {
+          "question": "In a survey of 77 people, 39 belong to A, 33 to B and 39 to C. The inclusive pairwise intersections AB, AC, BC are 12, 19, 16, respectively. 5 belong to all three. How many belong to exactly one of the sets?",
+          "answer": "32",
+          "feedback": "S₁=111, S₂=47, triple=5. S₁−2S₂+3t=32."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "47"
+              ],
+              [
+                "A total",
+                "21"
+              ],
+              [
+                "B total",
+                "21"
+              ],
+              [
+                "C total",
+                "24"
+              ],
+              [
+                "A ∩ B",
+                "6"
+              ],
+              [
+                "A ∩ C",
+                "10"
+              ],
+              [
+                "B ∩ C",
+                "10"
+              ],
+              [
+                "All three",
+                "2"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "57"
+              ],
+              [
+                "A total",
+                "27"
+              ],
+              [
+                "B total",
+                "25"
+              ],
+              [
+                "C total",
+                "29"
+              ],
+              [
+                "A ∩ B",
+                "8"
+              ],
+              [
+                "A ∩ C",
+                "13"
+              ],
+              [
+                "B ∩ C",
+                "12"
+              ],
+              [
+                "All three",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "67"
+              ],
+              [
+                "A total",
+                "33"
+              ],
+              [
+                "B total",
+                "29"
+              ],
+              [
+                "C total",
+                "34"
+              ],
+              [
+                "A ∩ B",
+                "10"
+              ],
+              [
+                "A ∩ C",
+                "16"
+              ],
+              [
+                "B ∩ C",
+                "14"
+              ],
+              [
+                "All three",
+                "4"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "77"
+              ],
+              [
+                "A total",
+                "39"
+              ],
+              [
+                "B total",
+                "33"
+              ],
+              [
+                "C total",
+                "39"
+              ],
+              [
+                "A ∩ B",
+                "12"
+              ],
+              [
+                "A ∩ C",
+                "19"
+              ],
+              [
+                "B ∩ C",
+                "16"
+              ],
+              [
+                "All three",
+                "5"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-21",
+    "title": "Missing regions and subset counting",
+    "concepts": [
+      {
+        "id": "QA06-21-1",
+        "title": "Recovering missing Venn regions",
+        "clue": "Recovering missing Venn regions",
+        "explanation": "Starting with the triple region, subtract it from each inclusive pair, then subtract the resulting exclusive pair regions and triple from each single-set total. Outside=N−union.",
+        "method": "Solve from the innermost known region outward; use the union identity to recover a missing triple.",
+        "shortcut": "Solve from the innermost known region outward; use the union identity to recover a missing triple.",
+        "trap": "Check every reconstructed region is a nonnegative integer.",
+        "seconds": 60,
+        "example": "In a survey of 47 people, 21 belong to A, 21 to B and 24 to C. The inclusive pairwise intersections AB, AC, BC are 6, 10, 10, respectively. 5 belong to none. How many belong to all three?",
+        "answer": "2",
+        "solution": "Union=47−5=42. Triple=union−S₁+S₂=2.",
+        "variant": {
+          "question": "In a survey of 57 people, 27 belong to A, 25 to B and 29 to C. The inclusive pairwise intersections AB, AC, BC are 8, 13, 12, respectively. 3 belong to all three. How many belong to A but to neither B nor C?",
+          "answer": "9",
+          "solution": "A only=27−8−13+3=9."
+        },
+        "advanced": {
+          "question": "In a survey of 67 people, 33 belong to A, 29 to B and 34 to C. The inclusive pairwise intersections AB, AC, BC are 10, 16, 14, respectively. 7 belong to none. How many belong to both B and C but not A?",
+          "answer": "10",
+          "solution": "Triple=60−96+40=4; BC only=14−4=10."
+        },
+        "check": {
+          "question": "In a survey of 77 people, 39 belong to A, 33 to B and 39 to C. The inclusive pairwise intersections AB, AC, BC are 12, 19, 16, respectively. 8 belong to none. How many belong to all three?",
+          "answer": "5",
+          "feedback": "Union=77−8=69. Triple=union−S₁+S₂=5."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "47"
+              ],
+              [
+                "A total",
+                "21"
+              ],
+              [
+                "B total",
+                "21"
+              ],
+              [
+                "C total",
+                "24"
+              ],
+              [
+                "A ∩ B",
+                "6"
+              ],
+              [
+                "A ∩ C",
+                "10"
+              ],
+              [
+                "B ∩ C",
+                "10"
+              ],
+              [
+                "None",
+                "5"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "57"
+              ],
+              [
+                "A total",
+                "27"
+              ],
+              [
+                "B total",
+                "25"
+              ],
+              [
+                "C total",
+                "29"
+              ],
+              [
+                "A ∩ B",
+                "8"
+              ],
+              [
+                "A ∩ C",
+                "13"
+              ],
+              [
+                "B ∩ C",
+                "12"
+              ],
+              [
+                "All three",
+                "3"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "67"
+              ],
+              [
+                "A total",
+                "33"
+              ],
+              [
+                "B total",
+                "29"
+              ],
+              [
+                "C total",
+                "34"
+              ],
+              [
+                "A ∩ B",
+                "10"
+              ],
+              [
+                "A ∩ C",
+                "16"
+              ],
+              [
+                "B ∩ C",
+                "14"
+              ],
+              [
+                "None",
+                "7"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "77"
+              ],
+              [
+                "A total",
+                "39"
+              ],
+              [
+                "B total",
+                "33"
+              ],
+              [
+                "C total",
+                "39"
+              ],
+              [
+                "A ∩ B",
+                "12"
+              ],
+              [
+                "A ∩ C",
+                "19"
+              ],
+              [
+                "B ∩ C",
+                "16"
+              ],
+              [
+                "None",
+                "8"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-21-2",
+        "title": "Subsets and power sets",
+        "clue": "Subsets and power sets",
+        "explanation": "A set of n distinct elements has 2^n subsets including the empty set and itself. Nonempty proper subsets=2^n−2 for n≥1. With t specified required elements and e specified excluded elements, remaining elements are independently optional, giving 2^(n−t−e).",
+        "method": "Treat each unrestricted element as a binary choice.",
+        "shortcut": "Treat each unrestricted element as a binary choice.",
+        "trap": "Do not confuse a subset of arbitrary size with a fixed-size combination.",
+        "seconds": 40,
+        "example": "A set has 5 distinct elements. How many subsets does it have, including empty and full sets?",
+        "answer": "32",
+        "solution": "Each element is independently included or excluded: 2^5=32.",
+        "variant": {
+          "question": "A set of 5 distinct elements has how many nonempty proper subsets?",
+          "answer": "30",
+          "solution": "Remove empty and full subsets: 2^5−2=30."
+        },
+        "advanced": {
+          "question": "A set of 5 distinct elements has 1 specified required element(s) and one other specified excluded element. How many subsets meet these requirements?",
+          "answer": "8",
+          "solution": "There are 3 optional elements, so 2^3=8."
+        },
+        "check": {
+          "question": "A set has 6 distinct elements. How many subsets does it have, including empty and full sets?",
+          "answer": "64",
+          "feedback": "Each element is independently included or excluded: 2^6=64."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "subsets"
+              ],
+              [
+                "Elements",
+                "5"
+              ],
+              [
+                "Restriction",
+                "All subsets"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "subsets"
+              ],
+              [
+                "Elements",
+                "5"
+              ],
+              [
+                "Restriction",
+                "Nonempty proper"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "subsets"
+              ],
+              [
+                "Elements",
+                "5"
+              ],
+              [
+                "Restriction",
+                "1 required, 1 excluded"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "subsets"
+              ],
+              [
+                "Elements",
+                "6"
+              ],
+              [
+                "Restriction",
+                "All subsets"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA06-22",
+    "title": "Three-set bounds and advanced surveys",
+    "concepts": [
+      {
+        "id": "QA06-22-1",
+        "title": "Three-set bounds and aggregate information",
+        "clue": "Three-set bounds and aggregate information",
+        "explanation": "With only N and single-set sizes a,b,c known, max(0,a+b+c−2N)≤|A∩B∩C|≤min(a,b,c). Union lies between max(a,b,c) and min(N,a+b+c).",
+        "method": "For a triple lower bound, count memberships beyond the maximum 2N possible without triple membership.",
+        "shortcut": "For a triple lower bound, count memberships beyond the maximum 2N possible without triple membership.",
+        "trap": "These sharp bounds assume no additional restrictions on overlaps.",
+        "seconds": 60,
+        "example": "A universe has 30 elements. Set sizes are |A|=25, |B|=21, |C|=20, with no additional overlap constraints. Find the minimum possible size of A ∩ B ∩ C.",
+        "answer": "6",
+        "solution": "Triple lower bound=max(0,a+b+c−2N)=6.",
+        "variant": {
+          "question": "A universe has 40 elements. Set sizes are |A|=33, |B|=28, |C|=26, with no additional overlap constraints. Find the maximum possible size of A ∩ B ∩ C.",
+          "answer": "26",
+          "solution": "Triple upper bound=min(a,b,c)=26."
+        },
+        "advanced": {
+          "question": "A universe has 50 elements. Set sizes are |A|=41, |B|=35, |C|=32, with no additional overlap constraints. Find the minimum possible size of A ∪ B ∪ C.",
+          "answer": "41",
+          "solution": "Union lower bound=max(a,b,c)=41."
+        },
+        "check": {
+          "question": "A universe has 60 elements. Set sizes are |A|=49, |B|=42, |C|=38, with no additional overlap constraints. Find the minimum possible size of A ∩ B ∩ C.",
+          "answer": "9",
+          "feedback": "Triple lower bound=max(0,a+b+c−2N)=9."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "30"
+              ],
+              [
+                "A total",
+                "25"
+              ],
+              [
+                "B total",
+                "21"
+              ],
+              [
+                "C total",
+                "20"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "40"
+              ],
+              [
+                "A total",
+                "33"
+              ],
+              [
+                "B total",
+                "28"
+              ],
+              [
+                "C total",
+                "26"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "50"
+              ],
+              [
+                "A total",
+                "41"
+              ],
+              [
+                "B total",
+                "35"
+              ],
+              [
+                "C total",
+                "32"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "three"
+              ],
+              [
+                "Population",
+                "60"
+              ],
+              [
+                "A total",
+                "49"
+              ],
+              [
+                "B total",
+                "42"
+              ],
+              [
+                "C total",
+                "38"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA06-22-2",
+        "title": "Advanced survey caselets",
+        "clue": "Advanced survey caselets",
+        "explanation": "Use the eight disjoint membership regions of three sets: none, only A/B/C, only AB/AC/BC, all three. Every person belongs to exactly one region.",
+        "method": "Build a region table and check that its sum is the population; use weighted membership counts when needed.",
+        "shortcut": "Build a region table and check that its sum is the population; use weighted membership counts when needed.",
+        "trap": "Membership totals count people multiple times; population totals count each person once.",
+        "seconds": 65,
+        "example": "A survey records disjoint groups: only A 7, only B 7, only C 6, only A and B 4, only A and C 8, only B and C 8, all three 2, none 5. Find the total number of memberships across A, B and C.",
+        "answer": "66",
+        "solution": "Single regions=20, double regions=20, triple=2. Memberships=20+2×20+3×2=66.",
+        "variant": {
+          "question": "A survey records disjoint groups: only A 9, only B 8, only C 7, only A and B 5, only A and C 10, only B and C 9, all three 3, none 6. Find the number belonging to at least two groups.",
+          "answer": "27",
+          "solution": "Add the three pair-only regions and triple: 27."
+        },
+        "advanced": {
+          "question": "A survey records disjoint groups: only A 11, only B 9, only C 8, only A and B 6, only A and C 12, only B and C 10, all three 4, none 7. Find the number belonging to exactly one group.",
+          "answer": "28",
+          "solution": "Add the three single-only regions: 28."
+        },
+        "check": {
+          "question": "A survey records disjoint groups: only A 13, only B 10, only C 9, only A and B 7, only A and C 14, only B and C 11, all three 5, none 8. Find the total number of memberships across A, B and C.",
+          "answer": "111",
+          "feedback": "Single regions=32, double regions=32, triple=5. Memberships=32+2×32+3×5=111."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "survey"
+              ],
+              [
+                "Only A",
+                "7"
+              ],
+              [
+                "Only B",
+                "7"
+              ],
+              [
+                "Only C",
+                "6"
+              ],
+              [
+                "AB only",
+                "4"
+              ],
+              [
+                "AC only",
+                "8"
+              ],
+              [
+                "BC only",
+                "8"
+              ],
+              [
+                "All three",
+                "2"
+              ],
+              [
+                "None",
+                "5"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "survey"
+              ],
+              [
+                "Only A",
+                "9"
+              ],
+              [
+                "Only B",
+                "8"
+              ],
+              [
+                "Only C",
+                "7"
+              ],
+              [
+                "AB only",
+                "5"
+              ],
+              [
+                "AC only",
+                "10"
+              ],
+              [
+                "BC only",
+                "9"
+              ],
+              [
+                "All three",
+                "3"
+              ],
+              [
+                "None",
+                "6"
+              ]
+            ]
+          },
+          "advanced": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "survey"
+              ],
+              [
+                "Only A",
+                "11"
+              ],
+              [
+                "Only B",
+                "9"
+              ],
+              [
+                "Only C",
+                "8"
+              ],
+              [
+                "AB only",
+                "6"
+              ],
+              [
+                "AC only",
+                "12"
+              ],
+              [
+                "BC only",
+                "10"
+              ],
+              [
+                "All three",
+                "4"
+              ],
+              [
+                "None",
+                "7"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "modern-sets",
+            "cells": [
+              [
+                "survey"
+              ],
+              [
+                "Only A",
+                "13"
+              ],
+              [
+                "Only B",
+                "10"
+              ],
+              [
+                "Only C",
+                "9"
+              ],
+              [
+                "AB only",
+                "7"
+              ],
+              [
+                "AC only",
+                "14"
+              ],
+              [
+                "BC only",
+                "11"
+              ],
+              [
+                "All three",
+                "5"
+              ],
+              [
+                "None",
+                "8"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
