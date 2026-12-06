@@ -1,0 +1,322 @@
+{
+  "QA07-16-1": {
+    "steps": [
+      "Read sector unit",
+      "Convert using 360° or 100%",
+      "Check total"
+    ],
+    "prevention": "Do not confuse degrees with percentages.",
+    "trace": [
+      "20×3.6=72°."
+    ],
+    "table": [
+      [
+        "Category",
+        "Share (%)"
+      ],
+      [
+        "A",
+        "20"
+      ],
+      [
+        "B",
+        "15"
+      ],
+      [
+        "C",
+        "25"
+      ],
+      [
+        "D",
+        "25"
+      ],
+      [
+        "E",
+        "15"
+      ]
+    ]
+  },
+  "QA07-16-2": {
+    "steps": [
+      "Identify total",
+      "Read requested shares",
+      "Multiply by total"
+    ],
+    "prevention": "A percentage-point difference is not a relative difference.",
+    "trace": [
+      "300×25/100=75."
+    ],
+    "table": [
+      [
+        "Category",
+        "Share (%)"
+      ],
+      [
+        "A",
+        "20"
+      ],
+      [
+        "B",
+        "15"
+      ],
+      [
+        "C",
+        "25"
+      ],
+      [
+        "D",
+        "25"
+      ],
+      [
+        "E",
+        "15"
+      ]
+    ]
+  },
+  "QA07-17-1": {
+    "steps": [
+      "Read known angles",
+      "Use full circle constraint",
+      "Convert angle into count"
+    ],
+    "prevention": "An entire pie is 360°, not 100°.",
+    "trace": [
+      "360−(60+90+72+84)=54°."
+    ],
+    "table": [
+      [
+        "Category",
+        "Angle (°)"
+      ],
+      [
+        "A",
+        "60"
+      ],
+      [
+        "B",
+        "90"
+      ],
+      [
+        "C",
+        "72"
+      ],
+      [
+        "D",
+        "84"
+      ],
+      [
+        "E",
+        "54"
+      ]
+    ]
+  },
+  "QA07-17-2": {
+    "steps": [
+      "Identify known sector",
+      "Recover scale factor",
+      "Calculate ratio or total"
+    ],
+    "prevention": "The angle ratio gives a count ratio only within the same total.",
+    "trace": [
+      "90/84≈1.07."
+    ],
+    "table": [
+      [
+        "Category",
+        "Angle (°)"
+      ],
+      [
+        "A",
+        "60"
+      ],
+      [
+        "B",
+        "90"
+      ],
+      [
+        "C",
+        "72"
+      ],
+      [
+        "D",
+        "84"
+      ],
+      [
+        "E",
+        "54"
+      ]
+    ]
+  },
+  "QA07-18-1": {
+    "steps": [
+      "Read both totals",
+      "Convert each share",
+      "Compare actual counts"
+    ],
+    "prevention": "A larger share need not represent a larger count.",
+    "trace": [
+      "125−60=65."
+    ],
+    "table": [
+      [
+        "Category",
+        "2025 (%)",
+        "2026 (%)"
+      ],
+      [
+        "A",
+        "20",
+        "25"
+      ],
+      [
+        "B",
+        "15",
+        "20"
+      ],
+      [
+        "C",
+        "25",
+        "15"
+      ],
+      [
+        "D",
+        "25",
+        "20"
+      ],
+      [
+        "E",
+        "15",
+        "20"
+      ]
+    ]
+  },
+  "QA07-18-2": {
+    "steps": [
+      "Recover both counts",
+      "Choose growth or combined total",
+      "Divide by correct base"
+    ],
+    "prevention": "Do not average percentages of unequal totals.",
+    "trace": [
+      "(75−75)/75×100≈0%."
+    ],
+    "table": [
+      [
+        "Category",
+        "2025 (%)",
+        "2026 (%)"
+      ],
+      [
+        "A",
+        "20",
+        "25"
+      ],
+      [
+        "B",
+        "15",
+        "20"
+      ],
+      [
+        "C",
+        "25",
+        "15"
+      ],
+      [
+        "D",
+        "25",
+        "20"
+      ],
+      [
+        "E",
+        "15",
+        "20"
+      ]
+    ]
+  },
+  "QA07-19-1": {
+    "steps": [
+      "Match category",
+      "Convert income and spending",
+      "Subtract amounts"
+    ],
+    "prevention": "Income share minus spending share is not the amount of profit.",
+    "trace": [
+      "160−75=85."
+    ],
+    "table": [
+      [
+        "Category",
+        "Income (%)",
+        "Expense (%)"
+      ],
+      [
+        "A",
+        "20",
+        "25"
+      ],
+      [
+        "B",
+        "15",
+        "20"
+      ],
+      [
+        "C",
+        "25",
+        "15"
+      ],
+      [
+        "D",
+        "25",
+        "20"
+      ],
+      [
+        "E",
+        "15",
+        "20"
+      ]
+    ]
+  },
+  "QA07-19-2": {
+    "steps": [
+      "Compute actual income and expense",
+      "Find balance",
+      "Use requested denominator"
+    ],
+    "prevention": "Margin and markup use different denominators.",
+    "trace": [
+      "(200−45)/200×100≈77.5%."
+    ],
+    "table": [
+      [
+        "Category",
+        "Income (%)",
+        "Expense (%)"
+      ],
+      [
+        "A",
+        "20",
+        "25"
+      ],
+      [
+        "B",
+        "15",
+        "20"
+      ],
+      [
+        "C",
+        "25",
+        "15"
+      ],
+      [
+        "D",
+        "25",
+        "20"
+      ],
+      [
+        "E",
+        "15",
+        "20"
+      ]
+    ]
+  }
+}
