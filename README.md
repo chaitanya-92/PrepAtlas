@@ -39,8 +39,5 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 ## Expanded LR practice
 790 new five-option training questions across all 30 LR chapters, plus the original 30 Number Series MCQs. 46 four-question shared-stimulus sets (184 questions included in the 790), covering linear/circular seating, floor and attribute puzzles, Venn surveys, message coding and league tables. Chapter/type/level filters, complete-set selection, scratchpad, timer, review, revision and diagrams. Generated variants are not official PYQs; difficulty labels are internal training labels. Six verbal-logic chapters start with five new authored MCQs each, and many concepts still need dedicated fresh drills. Automated verification is not independent human review.
 
-## Quantitative Aptitude — Arithmetic parts 1–3
-Speed Maths, Percentages, Ratio and Proportion contain 29 original lessons, 87 worked examples, 29 recall checks and 58 timed five-option MCQs. Includes direct/inverse/compound proportion, linked ratios, distribution and partnership. Remaining Arithmetic parts and later chapters are outlines. Editorial, CI and native verification remain pending.
-
-### Arithmetic Part 04 — Averages
-16 additional concepts, 48 worked examples, 16 recall checks and 32 original timed five-option questions; cumulative arithmetic coverage is 45 concepts, 135 worked examples, 45 recalls and 90 MCQs. Average speed, weighted/combined means, missing values and group changes are included. Editorial review and remaining arithmetic parts are pending.
+## Quantitative Aptitude — Arithmetic parts 1–5
+Speed Maths, Percentages, Ratio and Proportion, Averages, Profit/Loss/Discount: 63 original concepts, 189 worked examples, 63 recall checks and 126 timed five-option MCQs. Part 05 adds 18 concepts, including markup, successive discounts, target profits, equal selling prices, short weight, overheads and margin. Remaining arithmetic parts and other Quant chapters are outlines. Editorial and native verification pending.
