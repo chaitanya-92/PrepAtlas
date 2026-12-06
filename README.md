@@ -65,3 +65,30 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Number Systems Part 09 — Advanced Mixed Number Systems Problems
 14 mixed-concept lessons, 42 worked examples, 14 recalls, 140 timed MCQs, 14 specific approach maps and tables, and a factor-pair comparison SVG. 196 exercises checked by direct calculation and independent-search regression tests. Initial Number Systems curriculum complete (9/9 parts): 96 concepts, 888 timed MCQs of a 1000-question expansion target. Quant totals: 300 concepts, 900 worked examples, 300 recalls and 1296 timed MCQs. Coverage is not evidence of AIR 1 readiness; difficulty calibration, independent educator review, authentic PYQs, and more varied mixed problems remain pending.
+
+### Algebra Part 01 — Algebraic Fundamentals and Identities
+12 concepts, 36 worked examples, 12 recall checks, 120 timed five-option MCQs, 12 approach maps and worked tables, plus square-area and telescoping SVG explanations. 168 exercise values checked; independent regression included. Quant total: 312 concepts, 936 worked examples, 312 recall assessments and 1416 timed MCQs. Algebra initial bank: 120/500. Original training items, provisional difficulty; independent educator review and further diverse questions pending.
+
+### Algebra Part 02 — Linear Equations
+12 concepts, 36 worked examples, 12 recall assessments, 120 timed MCQs, 12 approach maps and calculation tables, and two responsive balance and parameter diagrams. 168 exercise values checked; substitution and enumeration regression included. Algebra total: 24 concepts, 240 timed MCQs. Quant total: 324 concepts, 972 worked examples, 324 recalls, 1536 timed MCQs. Original training items; independent educator review, difficulty calibration and broader question diversity pending.
+
+### Algebra Part 03 — Simultaneous Equations
+14 concepts, 42 worked examples, 14 recalls, 140 timed five-option MCQs, 14 approach maps and tables, plus two responsive graphical intersection and solution-classification diagrams. 196 exercise values checked, with regression tests. Algebra total: 38 concepts, 380 timed MCQs. Quant total: 338 concepts, 1014 examples, 338 recalls and 1676 timed MCQs. Original practice, provisional difficulty; independent review pending.
+
+### Algebra Part 04 — Quadratic Equations
+14 concepts, 42 worked examples, 14 recalls, 140 timed five-option MCQs, 14 approach maps and tables, and three responsive discriminant, vertex and sign-interval diagrams. 196 mathematical answer checks, with regression tests. Algebra total: 52 concepts, 520 timed MCQs. Quant total: 352 concepts, 1056 worked examples, 352 recalls and 1816 timed MCQs. Original practice; difficulty calibration and independent educational review pending.
+
+### Algebra Part 05 — Polynomials and Higher-Degree Equations
+14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 specific approach maps and tables, and two responsive synthetic-division and multiplicity diagrams. All 196 answers checked by alternative calculations; regression tests included. Algebra total: 66 concepts, 660 timed MCQs. Quant total: 366 concepts, 1098 examples, 366 recalls, 1956 timed MCQs. Original practice; further question diversity, educator review and calibration pending.
+
+### Algebra Part 06 — Inequalities and Modulus
+14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 approach maps and calculation tables, and three responsive sign, distance and AM–GM diagrams. 196 answers checked; regression included. Algebra total: 80 concepts, 800 timed MCQs. Quant total: 380 concepts, 1140 examples, 380 recalls, 2096 timed MCQs. Difficulty provisional, some items are parameter variants; further review and diverse questions pending.
+
+### Algebra Part 07 — Logarithms and Exponential Equations
+14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 approach maps and calculation tables, and three responsive inverse-power, domain-check and monotonicity diagrams. 196 answers checked with regression tests; five-option answer positions balanced. Algebra total: 94 concepts, 940 timed MCQs. Quant total: 394 concepts, 1182 examples, 394 recalls, 2236 timed MCQs. Algebra internal expansion target updated from 500 to 1500 to fit the expanded roadmap. Original practice; provisional difficulty, additional diversity and educational review pending.
+
+### Algebra Part 08 — Sequences and Progressions
+14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 approach maps and calculation tables, and three responsive AP-pairing, infinite-GP and second-difference diagrams. 196 answers checked using independent calculations and automated regression tests. Algebra total: 108 concepts, 1080 timed MCQs. Quant total: 408 concepts, 1224 examples, 408 recalls, 2376 timed MCQs. Original practice with provisional difficulty; parameter variants, educator review and further question diversity remain considerations.
+
+### Algebra Part 09 — Functions and Graphs
+14 concepts, 42 worked examples, 14 recalls, 140 timed MCQs, 14 specific approach maps and calculation tables, and four responsive composition, restricted inverse, piecewise-boundary and translation diagrams. 196 exercise answers checked; regression included. Algebra total: 122 concepts, 1220 timed MCQs. Quant total: 422 concepts, 1266 examples, 422 recalls, 2516 timed MCQs. Original practice; difficulty provisional and several stems are parameter variants. Educator review, broader variety, official PYQs and native testing remain pending.

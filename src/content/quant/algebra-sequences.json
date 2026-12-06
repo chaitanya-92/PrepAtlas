@@ -1,0 +1,418 @@
+[
+  {
+    "id": "QA03-35",
+    "title": "Arithmetic progressions",
+    "concepts": [
+      {
+        "id": "QA03-35-1",
+        "title": "AP: common difference and nth term",
+        "clue": "AP: common difference and nth term",
+        "explanation": "An arithmetic progression has a constant signed difference d; Tₙ=a+(n−1)d.",
+        "method": "Identify the first term, difference and one-based position.",
+        "shortcut": "When moving k positions, add kd.",
+        "trap": "Use n−1, not n.",
+        "seconds": 30,
+        "example": "An AP starts at 8 with common difference 2. Find its 5th term.",
+        "answer": "16",
+        "solution": "T5=8+(5−1)×(2)=16.",
+        "variant": {
+          "question": "An AP starts at 11 with common difference -3. Find its 6th term.",
+          "answer": "-4",
+          "solution": "T6=11+(6−1)×(-3)=-4."
+        },
+        "advanced": {
+          "question": "An AP starts at 14 with common difference 4. Find its 7th term.",
+          "answer": "38",
+          "solution": "T7=14+(7−1)×(4)=38."
+        },
+        "check": {
+          "question": "An AP starts at 17 with common difference -5. Find its 8th term.",
+          "answer": "-18",
+          "feedback": "T8=17+(8−1)×(-5)=-18."
+        }
+      },
+      {
+        "id": "QA03-35-2",
+        "title": "AP: recovering first term and difference",
+        "clue": "AP: recovering first term and difference",
+        "explanation": "Two different term positions determine an AP: d=(Tq−Tp)/(q−p), a=Tp−(p−1)d.",
+        "method": "Subtract the given terms, divide by position gap, then recover a.",
+        "shortcut": "Do not list every intermediate term.",
+        "trap": "A difference between term values is not necessarily the common difference.",
+        "seconds": 40,
+        "example": "In an AP, T2=7 and T7=17. Find the first term.",
+        "answer": "5",
+        "solution": "d=(17−7)/(7−2)=2; a=7−(2−1)×2=5. First term=5.",
+        "variant": {
+          "question": "In an AP, T3=12 and T8=27. Find T10.",
+          "answer": "33",
+          "solution": "d=(27−12)/(8−3)=3; a=12−(3−1)×3=6. T10=33."
+        },
+        "advanced": {
+          "question": "In an AP, T4=19 and T9=39. Find the first term.",
+          "answer": "7",
+          "solution": "d=(39−19)/(9−4)=4; a=19−(4−1)×4=7. First term=7."
+        },
+        "check": {
+          "question": "In an AP, T2=13 and T10=53. Find T12.",
+          "answer": "63",
+          "feedback": "d=(53−13)/(10−2)=5; a=13−(2−1)×5=8. T12=63."
+        }
+      },
+      {
+        "id": "QA03-35-3",
+        "title": "AP: sum and reversed pairing",
+        "clue": "AP: sum and reversed pairing",
+        "explanation": "Sₙ=n[2a+(n−1)d]/2=n(a+Tₙ)/2.",
+        "method": "Find the first and last terms; multiply their average by n.",
+        "shortcut": "Pair terms from opposite ends; each pair has equal sum.",
+        "trap": "Do not confuse Tₙ with Sₙ.",
+        "seconds": 35,
+        "example": "Find the sum of the first 8 terms of an AP with first term 4 and common difference 2.",
+        "answer": "88",
+        "solution": "Last term=18. Pair sum=22. S8=8×(22)/2=88.",
+        "variant": {
+          "question": "Find the sum of the first 9 terms of an AP with first term 5 and common difference -3.",
+          "answer": "-63",
+          "solution": "Last term=-19. Pair sum=-14. S9=9×(-14)/2=-63."
+        },
+        "advanced": {
+          "question": "Find the sum of the first 10 terms of an AP with first term 6 and common difference 4.",
+          "answer": "240",
+          "solution": "Last term=42. Pair sum=48. S10=10×(48)/2=240."
+        },
+        "check": {
+          "question": "Find the sum of the first 11 terms of an AP with first term 7 and common difference -5.",
+          "answer": "-198",
+          "feedback": "Last term=-43. Pair sum=-36. S11=11×(-36)/2=-198."
+        }
+      },
+      {
+        "id": "QA03-35-4",
+        "title": "AP: inverse sum and term count",
+        "clue": "AP: inverse sum and term count",
+        "explanation": "For known a,d,Sₙ, solve n[2a+(n−1)d]/2=Sₙ; n must be a positive integer.",
+        "method": "Form the quadratic in n, reject inadmissible roots.",
+        "shortcut": "For positive terms, cumulative sums strictly increase.",
+        "trap": "A quadratic candidate may be negative or nonintegral.",
+        "seconds": 50,
+        "example": "An AP has first term 3, common difference 2, and sum of its first n terms 48. Find positive integer n.",
+        "answer": "6",
+        "solution": "n[6+(n−1)×2]/2=48. The positive integer root is 6; verify by substitution.",
+        "variant": {
+          "question": "An AP has first term 4, common difference 3, and sum of its first n terms 91. Find positive integer n.",
+          "answer": "7",
+          "solution": "n[8+(n−1)×3]/2=91. The positive integer root is 7; verify by substitution."
+        },
+        "advanced": {
+          "question": "An AP has first term 5, common difference 4, and sum of its first n terms 152. Find positive integer n.",
+          "answer": "8",
+          "solution": "n[10+(n−1)×4]/2=152. The positive integer root is 8; verify by substitution."
+        },
+        "check": {
+          "question": "An AP has first term 6, common difference 5, and sum of its first n terms 234. Find positive integer n.",
+          "answer": "9",
+          "feedback": "n[12+(n−1)×5]/2=234. The positive integer root is 9; verify by substitution."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-36",
+    "title": "Geometric progressions",
+    "concepts": [
+      {
+        "id": "QA03-36-1",
+        "title": "GP: term position and signed ratio",
+        "clue": "GP: term position and signed ratio",
+        "explanation": "A geometric progression has Tₙ=ar^(n−1); r may be negative, giving alternating signs.",
+        "method": "Use the exponent n−1 and account for parity of negative r.",
+        "shortcut": "Even exponents of a negative ratio are positive.",
+        "trap": "Do not assume every GP is increasing.",
+        "seconds": 30,
+        "example": "A GP starts at 2 with common ratio 2. Find its 4th term.",
+        "answer": "16",
+        "solution": "T4=2×(2)^3=16.",
+        "variant": {
+          "question": "A GP starts at 3 with common ratio -3. Find its 5th term.",
+          "answer": "243",
+          "solution": "T5=3×(-3)^4=243."
+        },
+        "advanced": {
+          "question": "A GP starts at 4 with common ratio 4. Find its 6th term.",
+          "answer": "4096",
+          "solution": "T6=4×(4)^5=4096."
+        },
+        "check": {
+          "question": "A GP starts at 5 with common ratio -2. Find its 7th term.",
+          "answer": "320",
+          "feedback": "T7=5×(-2)^6=320."
+        }
+      },
+      {
+        "id": "QA03-36-2",
+        "title": "GP: finite sums including r=1",
+        "clue": "GP: finite sums including r=1",
+        "explanation": "For r≠1, Sₙ=a(rⁿ−1)/(r−1); for r=1, Sₙ=na.",
+        "method": "Apply the matching sum formula after checking the ratio.",
+        "shortcut": "Use powers rather than listing terms.",
+        "trap": "When r=1 the quotient formula is undefined.",
+        "seconds": 40,
+        "example": "Find the sum of the first 4 terms of the GP with first term 3 and common ratio 1.",
+        "answer": "12",
+        "solution": "All 4 terms equal 3; sum=12.",
+        "variant": {
+          "question": "Find the sum of the first 5 terms of the GP with first term 4 and common ratio 2.",
+          "answer": "124",
+          "solution": "S5=4×[(2)^5−1]/(2−1)=124."
+        },
+        "advanced": {
+          "question": "Find the sum of the first 6 terms of the GP with first term 5 and common ratio -2.",
+          "answer": "-105",
+          "solution": "S6=5×[(-2)^6−1]/(-2−1)=-105."
+        },
+        "check": {
+          "question": "Find the sum of the first 7 terms of the GP with first term 6 and common ratio 3.",
+          "answer": "6558",
+          "feedback": "S7=6×[(3)^7−1]/(3−1)=6558."
+        }
+      },
+      {
+        "id": "QA03-36-3",
+        "title": "GP: convergent infinite series",
+        "clue": "GP: convergent infinite series",
+        "explanation": "For |r|<1, the infinite GP has sum a/(1−r). If |r|≥1 and a≠0, it does not converge.",
+        "method": "Check convergence before evaluating the fraction.",
+        "shortcut": "Negative ratios can converge too.",
+        "trap": "The condition is |r|<1, not simply r<1.",
+        "seconds": 40,
+        "example": "Find the sum to infinity of a GP with first term 5 and common ratio 1/2. Give a reduced fraction or integer.",
+        "answer": "10",
+        "solution": "|r|=1/2<1. S∞=5/(1−(1/2))=10.",
+        "variant": {
+          "question": "Find the sum to infinity of a GP with first term 6 and common ratio −1/3. Give a reduced fraction or integer.",
+          "answer": "9/2",
+          "solution": "|r|=1/3<1. S∞=6/(1−(-1/3))=9/2."
+        },
+        "advanced": {
+          "question": "Find the sum to infinity of a GP with first term 7 and common ratio 1/4. Give a reduced fraction or integer.",
+          "answer": "28/3",
+          "solution": "|r|=1/4<1. S∞=7/(1−(1/4))=28/3."
+        },
+        "check": {
+          "question": "Find the sum to infinity of a GP with first term 8 and common ratio −1/5. Give a reduced fraction or integer.",
+          "answer": "20/3",
+          "feedback": "|r|=1/5<1. S∞=8/(1−(-1/5))=20/3."
+        }
+      },
+      {
+        "id": "QA03-36-4",
+        "title": "Geometric means and missing GP terms",
+        "clue": "Geometric means and missing GP terms",
+        "explanation": "For three consecutive positive GP terms a,b,c, b²=ac; the middle term is √(ac). For k inserted means, the ratio satisfies r^(k+1)=last/first.",
+        "method": "Use exact roots to find the missing positive term or ratio.",
+        "shortcut": "For positive terms, the unique geometric mean is the positive square root.",
+        "trap": "The number of ratio steps is one more than the inserted means.",
+        "seconds": 40,
+        "example": "Insert 2 positive geometric means between 2 and 16. Find the first inserted mean.",
+        "answer": "4",
+        "solution": "There are 3 ratio steps, so r^3=16/2=8, giving r=2. Mean 1=2×2^1=4.",
+        "variant": {
+          "question": "Insert 3 positive geometric means between 3 and 243. Find the second inserted mean.",
+          "answer": "27",
+          "solution": "There are 4 ratio steps, so r^4=243/3=81, giving r=3. Mean 2=3×3^2=27."
+        },
+        "advanced": {
+          "question": "Insert 4 positive geometric means between 4 and 4096. Find the first inserted mean.",
+          "answer": "16",
+          "solution": "There are 5 ratio steps, so r^5=4096/4=1024, giving r=4. Mean 1=4×4^1=16."
+        },
+        "check": {
+          "question": "Insert 2 positive geometric means between 5 and 40. Find the second inserted mean.",
+          "answer": "20",
+          "feedback": "There are 3 ratio steps, so r^3=40/5=8, giving r=2. Mean 2=5×2^2=20."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-37",
+    "title": "Harmonic and arithmetic–geometric progressions",
+    "concepts": [
+      {
+        "id": "QA03-37-1",
+        "title": "HP: reciprocal AP and harmonic mean",
+        "clue": "HP: reciprocal AP and harmonic mean",
+        "explanation": "In a harmonic progression all terms are nonzero and their reciprocals form an AP. The harmonic mean of positive a,b is 2ab/(a+b).",
+        "method": "Work with reciprocals first and invert only after solving.",
+        "shortcut": "If reciprocal terms are integers, HP terms are their reciprocals.",
+        "trap": "The harmonic mean is not the arithmetic mean.",
+        "seconds": 40,
+        "example": "An HP has first term 1/2 and second term 1/4. Find its 4th term as a reduced fraction or integer.",
+        "answer": "1/8",
+        "solution": "Reciprocal AP has a=2, d=2. Its term is 8; invert to get 1/8.",
+        "variant": {
+          "question": "Find the harmonic mean of 1/3 and 1/15 as a reduced fraction or integer.",
+          "answer": "1/9",
+          "solution": "Reciprocal mean=(3+15)/2. Invert: 1/9."
+        },
+        "advanced": {
+          "question": "An HP has first term 1/4 and second term 1/8. Find its 6th term as a reduced fraction or integer.",
+          "answer": "1/24",
+          "solution": "Reciprocal AP has a=4, d=4. Its term is 24; invert to get 1/24."
+        },
+        "check": {
+          "question": "Find the harmonic mean of 1/5 and 1/35 as a reduced fraction or integer.",
+          "answer": "1/20",
+          "feedback": "Reciprocal mean=(5+35)/2. Invert: 1/20."
+        }
+      },
+      {
+        "id": "QA03-37-2",
+        "title": "Arithmetic–geometric series",
+        "clue": "Arithmetic–geometric series",
+        "explanation": "Terms (a+(k−1)d)r^(k−1) combine an AP coefficient and a GP factor. Multiply the sum by r and subtract to reduce it to a GP.",
+        "method": "Write S−rS=a+d(r+...+r^(n−1))−[a+(n−1)d]r^n, then divide by 1−r.",
+        "shortcut": "For small n compare against direct term addition; for larger n use the difference identity.",
+        "trap": "Keep the final boundary term and handle r=1 as AP.",
+        "seconds": 55,
+        "example": "Find the sum of the first 4 terms of (a+(k−1)d)r^(k−1), k=1,2,…, for a=2, d=1, r=2.",
+        "answer": "64",
+        "solution": "S−rS=a+d(r+…+r^(n−1))−Tₙ(AP)r^n. Here GP subtotal=14, last AP coefficient=5. S=[2+1×(14)−5×(2)^4]/(1−(2))=64.",
+        "variant": {
+          "question": "Find the sum of the first 5 terms of (a+(k−1)d)r^(k−1), k=1,2,…, for a=3, d=2, r=-2.",
+          "answer": "125",
+          "solution": "S−rS=a+d(r+…+r^(n−1))−Tₙ(AP)r^n. Here GP subtotal=10, last AP coefficient=11. S=[3+2×(10)−11×(-2)^5]/(1−(-2))=125."
+        },
+        "advanced": {
+          "question": "Find the sum of the first 6 terms of (a+(k−1)d)r^(k−1), k=1,2,…, for a=4, d=3, r=2.",
+          "answer": "1026",
+          "solution": "S−rS=a+d(r+…+r^(n−1))−Tₙ(AP)r^n. Here GP subtotal=62, last AP coefficient=19. S=[4+3×(62)−19×(2)^6]/(1−(2))=1026."
+        },
+        "check": {
+          "question": "Find the sum of the first 7 terms of (a+(k−1)d)r^(k−1), k=1,2,…, for a=5, d=4, r=-2.",
+          "answer": "1295",
+          "feedback": "S−rS=a+d(r+…+r^(n−1))−Tₙ(AP)r^n. Here GP subtotal=42, last AP coefficient=29. S=[5+4×(42)−29×(-2)^7]/(1−(-2))=1295."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-38",
+    "title": "Special sums and advanced sequences",
+    "concepts": [
+      {
+        "id": "QA03-38-1",
+        "title": "Special sums: natural numbers and squares",
+        "clue": "Special sums: natural numbers and squares",
+        "explanation": "Σk=n(n+1)/2; Σk²=n(n+1)(2n+1)/6. A range sum is the difference of two prefix sums.",
+        "method": "Subtract the prefix ending before the lower bound.",
+        "shortcut": "For squares use the cubic-order formula, not the square of the sum.",
+        "trap": "Include both specified endpoints.",
+        "seconds": 40,
+        "example": "Find the sum of values of all integers from 2 through 10, inclusive.",
+        "answer": "54",
+        "solution": "Subtract prefix sums: F(10)−F(1)=55−1=54.",
+        "variant": {
+          "question": "Find the sum of squares of all integers from 3 through 11, inclusive.",
+          "answer": "501",
+          "solution": "Subtract prefix sums: F(11)−F(2)=506−5=501."
+        },
+        "advanced": {
+          "question": "Find the sum of values of all integers from 4 through 12, inclusive.",
+          "answer": "72",
+          "solution": "Subtract prefix sums: F(12)−F(3)=78−6=72."
+        },
+        "check": {
+          "question": "Find the sum of squares of all integers from 5 through 13, inclusive.",
+          "answer": "789",
+          "feedback": "Subtract prefix sums: F(13)−F(4)=819−30=789."
+        }
+      },
+      {
+        "id": "QA03-38-2",
+        "title": "Sum of cubes and mixed polynomial sums",
+        "clue": "Sum of cubes and mixed polynomial sums",
+        "explanation": "Σk³=[n(n+1)/2]². Sums of polynomial expressions can be separated term by term.",
+        "method": "Apply the cube and square sum formulas to the requested expression.",
+        "shortcut": "Factor a shared coefficient after summing.",
+        "trap": "The sum of cubes is not the cube of the sum.",
+        "seconds": 45,
+        "example": "Evaluate Σ(k³+1k²) for k=1 through 5.",
+        "answer": "280",
+        "solution": "Sum cubes=225; sum squares=55. Total=225+1×55=280.",
+        "variant": {
+          "question": "Evaluate Σ(k³+2k²) for k=1 through 6.",
+          "answer": "623",
+          "solution": "Sum cubes=441; sum squares=91. Total=441+2×91=623."
+        },
+        "advanced": {
+          "question": "Evaluate Σ(k³+3k²) for k=1 through 7.",
+          "answer": "1204",
+          "solution": "Sum cubes=784; sum squares=140. Total=784+3×140=1204."
+        },
+        "check": {
+          "question": "Evaluate Σ(k³+4k²) for k=1 through 8.",
+          "answer": "2112",
+          "feedback": "Sum cubes=1296; sum squares=204. Total=1296+4×204=2112."
+        }
+      },
+      {
+        "id": "QA03-38-3",
+        "title": "Telescoping series with a gap",
+        "clue": "Telescoping series with a gap",
+        "explanation": "1/[k(k+h)]=(1/h)(1/k−1/(k+h)) for positive h. Terms h positions apart cancel.",
+        "method": "Write the first and last surviving h terms (when n≥h), then divide by h.",
+        "shortcut": "Keep both groups of boundary fractions.",
+        "trap": "Do not use the adjacent-term shortcut unchanged for h>1.",
+        "seconds": 55,
+        "example": "Find the reduced fraction Σ 1/[k(k+2)] for k=2 through 6.",
+        "answer": "95/336",
+        "solution": "Decompose each term into (1/k−1/(k+2))/2. First 2 denominators 2…3 remain positive; last 2 denominators 7…8 remain negative. Divide their difference 95/168 by 2: 95/336.",
+        "variant": {
+          "question": "Find the reduced fraction Σ 1/[k(k+3)] for k=3 through 8.",
+          "answer": "953/5940",
+          "solution": "Decompose each term into (1/k−1/(k+3))/3. First 3 denominators 3…5 remain positive; last 3 denominators 9…11 remain negative. Divide their difference 953/1980 by 3: 953/5940."
+        },
+        "advanced": {
+          "question": "Find the reduced fraction Σ 1/[k(k+4)] for k=4 through 10.",
+          "answer": "13121/120120",
+          "solution": "Decompose each term into (1/k−1/(k+4))/4. First 4 denominators 4…7 remain positive; last 4 denominators 11…14 remain negative. Divide their difference 13121/30030 by 4: 13121/120120."
+        },
+        "check": {
+          "question": "Find the reduced fraction Σ 1/[k(k+2)] for k=5 through 12.",
+          "answer": "149/1365",
+          "feedback": "Decompose each term into (1/k−1/(k+2))/2. First 2 denominators 5…6 remain positive; last 2 denominators 13…14 remain negative. Divide their difference 298/1365 by 2: 149/1365."
+        }
+      },
+      {
+        "id": "QA03-38-4",
+        "title": "Sequences from first and second differences",
+        "clue": "Sequences from first and second differences",
+        "explanation": "A constant second difference generates a quadratic sequence. If T₁=a, first difference d and second difference c, Tₙ=a+(n−1)d+c(n−1)(n−2)/2.",
+        "method": "Compute first differences and second differences, then extend or use the formula.",
+        "shortcut": "Sum an AP of successive first differences.",
+        "trap": "A constant second difference does not mean the original sequence is an AP.",
+        "seconds": 50,
+        "example": "A sequence begins 4, 7, 12, 19. Its second differences are constant. Find the 7th term.",
+        "answer": "52",
+        "solution": "First difference=3; constant second difference=2. T7=4+6×3+2×(6)×(5)/2=52.",
+        "variant": {
+          "question": "A sequence begins 5, 9, 16, 26. Its second differences are constant. Find the 8th term.",
+          "answer": "96",
+          "solution": "First difference=4; constant second difference=3. T8=5+7×4+3×(7)×(6)/2=96."
+        },
+        "advanced": {
+          "question": "A sequence begins 6, 11, 20, 33. Its second differences are constant. Find the 9th term.",
+          "answer": "158",
+          "solution": "First difference=5; constant second difference=4. T9=6+8×5+4×(8)×(7)/2=158."
+        },
+        "check": {
+          "question": "A sequence begins 7, 13, 21, 31. Its second differences are constant. Find the 10th term.",
+          "answer": "133",
+          "feedback": "First difference=6; constant second difference=2. T10=7+9×6+2×(9)×(8)/2=133."
+        }
+      }
+    ]
+  }
+]

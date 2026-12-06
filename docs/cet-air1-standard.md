@@ -32,3 +32,30 @@ Ten concepts, ten timed MCQs per concept; cover positional weights, repeated div
 
 ### Mixed Number Systems and initial chapter completion
 Fourteen lessons combine remainder restrictions, HCF/LCM optimization, terminating fractions and square divisors, factorial valuations, cube constraints, power towers, cyclic sums, digit and base restrictions, surds, and fractional powers. Ten distinct timed questions per concept; 196 mathematical answer checks. Some are parameter variants; difficulty labels are provisional. Initial chapter coverage is complete, but 112 timed items remain against the internal 1000-item expansion target. Do not equate curriculum coverage or bank size with mastery or rank readiness.
+
+### Algebra fundamentals
+Teach signed substitution, coefficients, square/cube identities, factorisation, domain-safe cancellation, reciprocal and symmetric power recurrences, telescoping and mixed expressions. Each of 12 concepts has ten timed questions; verify 168 exercises using direct substitution, exact rational sums or alternative calculations. Include area and cancellation visuals. Difficulty remains provisional; some questions are parameter variants.
+
+### Linear equations
+Twelve concepts with ten distinct timed items each: equivalent operations, brackets, fractions, exclusions, parameter cases, rearrangement, consecutive integers, ages, tariffs, mixtures, reverse operations and restricted absolute-value equations. Use substitution checks and responsive balance and parameter visuals. Some stems are parameter variants; difficulty is provisional.
+
+### Simultaneous equations
+Fourteen concepts with ten distinct timed questions each: substitution, direct/scaled elimination, determinants, fractional systems, parameter classification, graph intersections, three variables, linear combinations, count/value and mixture equations, boat speed, digit reversal, reciprocal transformations, and integer constraints. Add specific visual maps and tables, line intersection and classification diagrams, and regression checks. Some exercises remain parameter variants; difficulty calibration remains pending.
+
+### Quadratic equations
+Fourteen concepts with ten distinct timed practice items per concept. Include monic and nonmonic factorisation, formula, discriminant, repeated roots, root signs, Vieta, transformed roots, reciprocal expressions, completing the square, tangent lines, integer inequality intervals, rectangle applications and domain exclusions. Provide three graphical explanations and direct-calculation regression checks. Some stems are parameter variants; labels remain provisional, and bank size is not a mastery measure.
+
+### Polynomials and higher-degree equations
+Fourteen concepts with ten distinct timed questions each: degree and cancellation, Horner evaluation, factor/remainder theorem, synthetic division, quadratic divisor remainders, cubic factorisation, rational root candidates, multiplicity, cubic Vieta identities, shifts, biquadratics, coefficient matching and polynomial sign intervals. Include specific approach maps, solved tables and two diagrams. Some questions are parameter variants; difficulty and rank readiness remain uncalibrated.
+
+### Inequalities and modulus
+Fourteen concepts with ten timed questions each: sign reversal, compound and fractional inequalities, downward quadratics, rational poles, repeated factors, distance interpretation, absolute equations and outside intervals, sums and differences of distances, AM–GM, global parameter inequalities and mixed interval intersections. Check domains and endpoint inclusion. Include worked diagrams and regression checks. Original practice; difficulty and rank readiness remain uncalibrated.
+
+### Logarithms and exponential equations
+Fourteen concepts with ten distinct timed questions each: inverse powers, product and quotient laws, fractional logs, change of base, unknown bases, argument and base restrictions, logarithmic products and quotients, common-base equations, exponential and logarithmic quadratic substitutions, increasing and decreasing inequalities and variable-base squares. Include explicit original-domain checks and three visual explanations. Algebra expansion target 1500 is an internal planning figure, not official exam weight or rank readiness. Some stems are parameter variants; difficulty remains provisional.
+
+### Sequences and progressions
+Fourteen concepts with ten timed questions each: AP terms, recovery, sums and inverse sums; signed GP terms, finite sums including ratio one, convergent infinite sums and geometric means; harmonic progressions, arithmetic–geometric sums, prefix sums of natural numbers and squares, cubes, gapped telescoping and constant second differences. Use exact fractions, validate convergence and integer constraints, include method-specific tables and visual explanations. Difficulty labels are provisional and several stems use parameter variations; curriculum coverage does not imply rank readiness.
+
+### Functions and graphs
+Fourteen concepts with ten timed MCQs each: evaluation, radical/rational domain, restricted quadratic range, composition, affine and restricted quadratic inverses, piecewise rules, floor/ceiling, symmetry, graph translations, reflections and scaling, intersections, iteration and preimage constraints. Include domain and branch checks, four responsive visual explanations and mathematical regression. Some problems are parameter variants; difficulty is provisional and content coverage does not establish rank readiness.

@@ -1,0 +1,368 @@
+[
+  {
+    "id": "QA03-1",
+    "title": "Algebraic expressions and coefficients",
+    "concepts": [
+      {
+        "id": "QA03-1-1",
+        "title": "Variables, terms and substitution",
+        "clue": "Variables, terms and substitution",
+        "explanation": "A coefficient multiplies a variable; like terms have identical variable powers. Substitute signed values using parentheses.",
+        "method": "Combine like terms where useful, substitute values, then apply precedence.",
+        "shortcut": "Factor common terms before substitution.",
+        "trap": "A negative substituted value must be parenthesized before squaring.",
+        "seconds": 30,
+        "example": "Evaluate 3x²−2x+1 at x=-2.",
+        "answer": "17",
+        "solution": "3×(-2)²−2×(-2)+1=17.",
+        "variant": {
+          "question": "Evaluate 4x²−3x+2 at x=-3.",
+          "answer": "47",
+          "solution": "4×(-3)²−3×(-3)+2=47."
+        },
+        "advanced": {
+          "question": "Evaluate 5x²−4x+3 at x=-4.",
+          "answer": "99",
+          "solution": "5×(-4)²−4×(-4)+3=99."
+        },
+        "check": {
+          "question": "Evaluate 6x²−5x+4 at x=-5.",
+          "answer": "179",
+          "feedback": "6×(-5)²−5×(-5)+4=179."
+        }
+      },
+      {
+        "id": "QA03-1-2",
+        "title": "Distributive law and collecting coefficients",
+        "clue": "Distributive law and collecting coefficients",
+        "explanation": "Distribute a multiplier to every term. In a polynomial identity, coefficients of equal powers agree.",
+        "method": "Expand brackets, group by degree and add signed coefficients.",
+        "shortcut": "If only one coefficient is asked, ignore unrelated powers.",
+        "trap": "Do not lose a minus sign outside parentheses.",
+        "seconds": 30,
+        "example": "Find the coefficient of x in (2x−2)(3x+1).",
+        "answer": "-4",
+        "solution": "Cross terms: 2x−6x; coefficient=-4.",
+        "variant": {
+          "question": "Find the coefficient of x in (3x−3)(4x+2).",
+          "answer": "-6",
+          "solution": "Cross terms: 6x−12x; coefficient=-6."
+        },
+        "advanced": {
+          "question": "Find the coefficient of x in (4x−4)(5x+3).",
+          "answer": "-8",
+          "solution": "Cross terms: 12x−20x; coefficient=-8."
+        },
+        "check": {
+          "question": "Find the coefficient of x in (5x−5)(3x+4).",
+          "answer": "5",
+          "feedback": "Cross terms: 20x−15x; coefficient=5."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-2",
+    "title": "Square and cube identities",
+    "concepts": [
+      {
+        "id": "QA03-2-1",
+        "title": "Square identities and sum of squares",
+        "clue": "Square identities and sum of squares",
+        "explanation": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b². Therefore a²+b²=(a+b)²−2ab.",
+        "method": "Recover squares from sum and product without solving individual variables.",
+        "shortcut": "(a+b)²−(a−b)²=4ab.",
+        "trap": "Do not omit the cross term.",
+        "seconds": 35,
+        "example": "If a+b=6 and ab=8, find a²+b².",
+        "answer": "20",
+        "solution": "Use square identities: 6²−2×8=20.",
+        "variant": {
+          "question": "If a+b=8 and ab=15, find (a−b)².",
+          "answer": "4",
+          "solution": "Use square identities: 8²−4×15=4."
+        },
+        "advanced": {
+          "question": "If a+b=10 and ab=24, find (a+b)²−(a−b)².",
+          "answer": "96",
+          "solution": "Use square identities: 4×24=96."
+        },
+        "check": {
+          "question": "If a+b=12 and ab=35, find a²+b².",
+          "answer": "74",
+          "feedback": "Use square identities: 12²−2×35=74."
+        }
+      },
+      {
+        "id": "QA03-2-2",
+        "title": "Difference of squares and fast products",
+        "clue": "Difference of squares and fast products",
+        "explanation": "(a+b)(a−b)=a²−b². For two values equidistant from a center, multiply through the difference of squares.",
+        "method": "Find midpoint and half-difference; square and subtract.",
+        "shortcut": "Choose the nearest convenient center for mental multiplication.",
+        "trap": "The midpoint and half-difference must match both factors.",
+        "seconds": 30,
+        "example": "Evaluate 32 × 28 using a difference of squares.",
+        "answer": "896",
+        "solution": "(30+2)(30−2)=30²−2²=896.",
+        "variant": {
+          "question": "Evaluate 38 × 32 using a difference of squares.",
+          "answer": "1216",
+          "solution": "(35+3)(35−3)=35²−3²=1216."
+        },
+        "advanced": {
+          "question": "Evaluate 44 × 36 using a difference of squares.",
+          "answer": "1584",
+          "solution": "(40+4)(40−4)=40²−4²=1584."
+        },
+        "check": {
+          "question": "Evaluate 50 × 40 using a difference of squares.",
+          "answer": "2000",
+          "feedback": "(45+5)(45−5)=45²−5²=2000."
+        }
+      },
+      {
+        "id": "QA03-2-3",
+        "title": "Cube identities and symmetric expressions",
+        "clue": "Cube identities and symmetric expressions",
+        "explanation": "a³+b³=(a+b)(a²−ab+b²)=(a+b)³−3ab(a+b). For differences, a³−b³=(a−b)(a²+ab+b²).",
+        "method": "Use given sum or difference and product; avoid finding individual roots.",
+        "shortcut": "The cube correction is three times the product times the sum or difference.",
+        "trap": "Do not confuse the plus and minus factorisations.",
+        "seconds": 40,
+        "example": "Given a+b=6 and ab=5, find a³+b³.",
+        "answer": "126",
+        "solution": "6³ − 3×5×6=126.",
+        "variant": {
+          "question": "Given a−b=4 and ab=12, find a³−b³.",
+          "answer": "208",
+          "solution": "4³ + 3×12×4=208."
+        },
+        "advanced": {
+          "question": "Given a+b=10 and ab=21, find a³+b³.",
+          "answer": "370",
+          "solution": "10³ − 3×21×10=370."
+        },
+        "check": {
+          "question": "Given a−b=4 and ab=32, find a³−b³.",
+          "answer": "448",
+          "feedback": "4³ + 3×32×4=448."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-3",
+    "title": "Factorisation and rational expressions",
+    "concepts": [
+      {
+        "id": "QA03-3-1",
+        "title": "Factorisation by grouping",
+        "clue": "Factorisation by grouping",
+        "explanation": "Distributive factoring reverses expansion: ax+ay+bx+by=(a+b)(x+y). Group terms with a shared factor.",
+        "method": "Find a common binomial, factor each group, then factor the repeated binomial.",
+        "shortcut": "For numeric evaluation, group before multiplying.",
+        "trap": "Do not cancel terms across addition.",
+        "seconds": 35,
+        "example": "Evaluate 6×3+6×1+2×3+2×1 by grouping.",
+        "answer": "32",
+        "solution": "Factor to (6+2)(3+1)=32.",
+        "variant": {
+          "question": "Evaluate 7×4+7×2+3×4+3×2 by grouping.",
+          "answer": "60",
+          "solution": "Factor to (7+3)(4+2)=60."
+        },
+        "advanced": {
+          "question": "Evaluate 8×5+8×3+4×5+4×3 by grouping.",
+          "answer": "96",
+          "solution": "Factor to (8+4)(5+3)=96."
+        },
+        "check": {
+          "question": "Evaluate 9×6+9×1+5×6+5×1 by grouping.",
+          "answer": "98",
+          "feedback": "Factor to (9+5)(6+1)=98."
+        }
+      },
+      {
+        "id": "QA03-3-2",
+        "title": "Factorising monic quadratics",
+        "clue": "Factorising monic quadratics",
+        "explanation": "For x²+sx+p=(x+r)(x+t), r+t=s and rt=p. The constants must have correct signs.",
+        "method": "List signed factor pairs of p and match their sum to s.",
+        "shortcut": "If p is negative, the constants have opposite signs.",
+        "trap": "Roots are the negatives of factor constants.",
+        "seconds": 40,
+        "example": "The polynomial x² + 5x − 6 factors as (x+r)(x+s), r≥s. Find r.",
+        "answer": "6",
+        "solution": "r+s=5, rs=-6. Matching constants 6, -1; larger r=6.",
+        "variant": {
+          "question": "The polynomial x² + 5x − 14 factors as (x+r)(x+s), r≥s. Find r.",
+          "answer": "7",
+          "solution": "r+s=5, rs=-14. Matching constants 7, -2; larger r=7."
+        },
+        "advanced": {
+          "question": "The polynomial x² + 5x − 24 factors as (x+r)(x+s), r≥s. Find r.",
+          "answer": "8",
+          "solution": "r+s=5, rs=-24. Matching constants 8, -3; larger r=8."
+        },
+        "check": {
+          "question": "The polynomial x² + 5x − 36 factors as (x+r)(x+s), r≥s. Find r.",
+          "answer": "9",
+          "feedback": "r+s=5, rs=-36. Matching constants 9, -4; larger r=9."
+        }
+      },
+      {
+        "id": "QA03-3-3",
+        "title": "Algebraic fractions and cancellation restrictions",
+        "clue": "Algebraic fractions and cancellation restrictions",
+        "explanation": "Cancel common factors in a rational expression only when nonzero. Simplified expressions preserve the original domain restrictions.",
+        "method": "Factor numerator and denominator; record forbidden inputs before cancellation.",
+        "shortcut": "Difference-of-squares factorisation often reveals a common factor.",
+        "trap": "A cancelled denominator factor still excludes its zero.",
+        "seconds": 45,
+        "example": "Evaluate (x²−9)/(x−3) at x=7, retaining the original domain restriction.",
+        "answer": "10",
+        "solution": "Factor (x−3)(x+3); original x≠3. At x=7, x+3=10.",
+        "variant": {
+          "question": "Evaluate (x²−16)/(x−4) at x=9, retaining the original domain restriction.",
+          "answer": "13",
+          "solution": "Factor (x−4)(x+4); original x≠4. At x=9, x+4=13."
+        },
+        "advanced": {
+          "question": "Evaluate (x²−25)/(x−5) at x=11, retaining the original domain restriction.",
+          "answer": "16",
+          "solution": "Factor (x−5)(x+5); original x≠5. At x=11, x+5=16."
+        },
+        "check": {
+          "question": "Evaluate (x²−36)/(x−6) at x=13, retaining the original domain restriction.",
+          "answer": "19",
+          "feedback": "Factor (x−6)(x+6); original x≠6. At x=13, x+6=19."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-4",
+    "title": "Symmetric and telescoping expressions",
+    "concepts": [
+      {
+        "id": "QA03-4-1",
+        "title": "Reciprocal identities",
+        "clue": "Reciprocal identities",
+        "explanation": "For nonzero x, if x+1/x=s then x²+1/x²=s²−2 and x³+1/x³=s³−3s.",
+        "method": "Use symmetric identities; do not solve x when only symmetric powers are needed.",
+        "shortcut": "For higher powers use Tₙ=sTₙ₋₁−Tₙ₋₂, T₀=2,T₁=s.",
+        "trap": "Real x requires |s|≥2.",
+        "seconds": 45,
+        "example": "If x+1/x=3, find x^2+1/x^2.",
+        "answer": "7",
+        "solution": "T₀=2,T₁=3, Tₙ=3Tₙ₋₁−Tₙ₋₂. Sequence 2, 3, 7; answer=7.",
+        "variant": {
+          "question": "If x+1/x=4, find x^3+1/x^3.",
+          "answer": "52",
+          "solution": "T₀=2,T₁=4, Tₙ=4Tₙ₋₁−Tₙ₋₂. Sequence 2, 4, 14, 52; answer=52."
+        },
+        "advanced": {
+          "question": "If x+1/x=5, find x^4+1/x^4.",
+          "answer": "527",
+          "solution": "T₀=2,T₁=5, Tₙ=5Tₙ₋₁−Tₙ₋₂. Sequence 2, 5, 23, 110, 527; answer=527."
+        },
+        "check": {
+          "question": "If x+1/x=6, find x^5+1/x^5.",
+          "answer": "6726",
+          "feedback": "T₀=2,T₁=6, Tₙ=6Tₙ₋₁−Tₙ₋₂. Sequence 2, 6, 34, 198, 1154, 6726; answer=6726."
+        }
+      },
+      {
+        "id": "QA03-4-2",
+        "title": "Symmetric powers from sum and product",
+        "clue": "Symmetric powers from sum and product",
+        "explanation": "For Tₙ=aⁿ+bⁿ, Tₙ=(a+b)Tₙ₋₁−abTₙ₋₂, T₀=2,T₁=a+b.",
+        "method": "Find the sequence of symmetric powers from supplied sum and product.",
+        "shortcut": "Compute only up to the requested exponent.",
+        "trap": "Do not use the recurrence with plus ab.",
+        "seconds": 55,
+        "example": "If a+b=6 and ab=5, find a^3+b^3.",
+        "answer": "126",
+        "solution": "T₀=2,T₁=6, Tₙ=6Tₙ₋₁−5Tₙ₋₂. Sequence 2, 6, 26, 126; answer=126.",
+        "variant": {
+          "question": "If a+b=8 and ab=12, find a^4+b^4.",
+          "answer": "1312",
+          "solution": "T₀=2,T₁=8, Tₙ=8Tₙ₋₁−12Tₙ₋₂. Sequence 2, 8, 40, 224, 1312; answer=1312."
+        },
+        "advanced": {
+          "question": "If a+b=10 and ab=21, find a^5+b^5.",
+          "answer": "17050",
+          "solution": "T₀=2,T₁=10, Tₙ=10Tₙ₋₁−21Tₙ₋₂. Sequence 2, 10, 58, 370, 2482, 17050; answer=17050."
+        },
+        "check": {
+          "question": "If a+b=12 and ab=32, find a^3+b^3.",
+          "answer": "576",
+          "feedback": "T₀=2,T₁=12, Tₙ=12Tₙ₋₁−32Tₙ₋₂. Sequence 2, 12, 80, 576; answer=576."
+        }
+      },
+      {
+        "id": "QA03-4-3",
+        "title": "Telescoping algebraic sums",
+        "clue": "Telescoping algebraic sums",
+        "explanation": "For nonzero denominators, 1/[k(k+1)]=1/k−1/(k+1). Consecutive terms cancel in a sum.",
+        "method": "Decompose each fraction and cancel adjacent terms; retain the two boundary terms.",
+        "shortcut": "Sum from k=m to n equals 1/m−1/(n+1).",
+        "trap": "Do not drop the last denominator n+1.",
+        "seconds": 45,
+        "example": "Find the reduced fraction 1/(2×3) + 1/(3×4) + … + 1/(7×8).",
+        "answer": "3/8",
+        "solution": "1/[k(k+1)]=1/k−1/(k+1). Cancel middle terms; 1/2−1/8=3/8.",
+        "variant": {
+          "question": "Find the reduced fraction 1/(3×4) + 1/(4×5) + … + 1/(9×10).",
+          "answer": "7/30",
+          "solution": "1/[k(k+1)]=1/k−1/(k+1). Cancel middle terms; 1/3−1/10=7/30."
+        },
+        "advanced": {
+          "question": "Find the reduced fraction 1/(4×5) + 1/(5×6) + … + 1/(11×12).",
+          "answer": "1/6",
+          "solution": "1/[k(k+1)]=1/k−1/(k+1). Cancel middle terms; 1/4−1/12=1/6."
+        },
+        "check": {
+          "question": "Find the reduced fraction 1/(5×6) + 1/(6×7) + … + 1/(13×14).",
+          "answer": "9/70",
+          "feedback": "1/[k(k+1)]=1/k−1/(k+1). Cancel middle terms; 1/5−1/14=9/70."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-5",
+    "title": "Mixed identity applications",
+    "concepts": [
+      {
+        "id": "QA03-5-1",
+        "title": "Identity-based mixed expressions",
+        "clue": "Identity-based mixed expressions",
+        "explanation": "A difference of squared sums can expose a product; combine identities before substituting given values.",
+        "method": "Rewrite each expression in terms of the supplied sum and product, simplify symbolically, then substitute.",
+        "shortcut": "For (a²+b²)²−(a²−b²)² use 4a²b².",
+        "trap": "Do not assume a²−b² is determined in sign by a+b and ab alone.",
+        "seconds": 50,
+        "example": "Given a+b=6 and ab=5, evaluate (a²+b²)²−(a²−b²)².",
+        "answer": "100",
+        "solution": "Difference of squares gives (2a²)(2b²)=4(ab)²=4×5²=100.",
+        "variant": {
+          "question": "Given a+b=8 and ab=12, evaluate (a²+b²)²−(a²−b²)².",
+          "answer": "576",
+          "solution": "Difference of squares gives (2a²)(2b²)=4(ab)²=4×12²=576."
+        },
+        "advanced": {
+          "question": "Given a+b=10 and ab=21, evaluate (a²+b²)²−(a²−b²)².",
+          "answer": "1764",
+          "solution": "Difference of squares gives (2a²)(2b²)=4(ab)²=4×21²=1764."
+        },
+        "check": {
+          "question": "Given a+b=12 and ab=32, evaluate (a²+b²)²−(a²−b²)².",
+          "answer": "4096",
+          "feedback": "Difference of squares gives (2a²)(2b²)=4(ab)²=4×32²=4096."
+        }
+      }
+    ]
+  }
+]

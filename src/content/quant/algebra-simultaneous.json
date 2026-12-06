@@ -1,0 +1,424 @@
+[
+  {
+    "id": "QA03-10",
+    "title": "Substitution and elimination",
+    "concepts": [
+      {
+        "id": "QA03-10-1",
+        "title": "Substitution using an isolated variable",
+        "clue": "Substitution using an isolated variable",
+        "explanation": "If one equation isolates a variable, substitute that expression into the other equation to obtain a single-variable equation.",
+        "method": "Substitute, solve, recover the other variable and check both original equations.",
+        "shortcut": "Choose the equation with a coefficient of 1 or −1.",
+        "trap": "Substitute the entire expression, including brackets.",
+        "seconds": 35,
+        "example": "Solve y=5−x and 2x+8y=28. Find x.",
+        "answer": "2",
+        "solution": "Substitute y=5−x: (2−8)x=-12. x=2; y=3.",
+        "variant": {
+          "question": "Solve y=7−x and 3x+9y=45. Find x.",
+          "answer": "3",
+          "solution": "Substitute y=7−x: (3−9)x=-18. x=3; y=4."
+        },
+        "advanced": {
+          "question": "Solve y=9−x and 4x+10y=66. Find x.",
+          "answer": "4",
+          "solution": "Substitute y=9−x: (4−10)x=-24. x=4; y=5."
+        },
+        "check": {
+          "question": "Solve y=11−x and 2x+11y=76. Find x.",
+          "answer": "5",
+          "feedback": "Substitute y=11−x: (2−11)x=-45. x=5; y=6."
+        }
+      },
+      {
+        "id": "QA03-10-2",
+        "title": "Elimination using equal coefficients",
+        "clue": "Elimination using equal coefficients",
+        "explanation": "Adding or subtracting equalities preserves equality. Opposite variable coefficients cancel by addition; equal coefficients cancel by subtraction.",
+        "method": "Align variable terms, eliminate one variable, then substitute back.",
+        "shortcut": "Choose the variable already having matching coefficients.",
+        "trap": "Subtract every term of the second equation, including its constant.",
+        "seconds": 35,
+        "example": "Given 2x+4y=14 and 3x+4y=17, find x.",
+        "answer": "3",
+        "solution": "Subtract first equation from second: x=17−14=3; y=2.",
+        "variant": {
+          "question": "Given 3x+5y=27 and 4x+5y=31, find x.",
+          "answer": "4",
+          "solution": "Subtract first equation from second: x=31−27=4; y=3."
+        },
+        "advanced": {
+          "question": "Given 4x+6y=44 and 5x+6y=49, find x.",
+          "answer": "5",
+          "solution": "Subtract first equation from second: x=49−44=5; y=4."
+        },
+        "check": {
+          "question": "Given 5x+7y=65 and 6x+7y=71, find x.",
+          "answer": "6",
+          "feedback": "Subtract first equation from second: x=71−65=6; y=5."
+        }
+      },
+      {
+        "id": "QA03-10-3",
+        "title": "Scaled elimination and cross multiplication",
+        "clue": "Scaled elimination and cross multiplication",
+        "explanation": "For ax+by=c, dx+ey=f, determinant D=ae−bd. When D≠0, x=(ce−bf)/D and y=(af−cd)/D.",
+        "method": "Scale equations to match coefficients or use the determinant formulas.",
+        "shortcut": "Compute only the requested variable if the second is not needed.",
+        "trap": "A zero determinant requires separate classification.",
+        "seconds": 45,
+        "example": "Solve 2x+3y=13 and 1x+10y=32. Find y.",
+        "answer": "3",
+        "solution": "Determinant D=2×10−3×1=17. y=(2×32−1×13)/17=3.",
+        "variant": {
+          "question": "Solve 3x+4y=25 and 2x+11y=50. Find y.",
+          "answer": "4",
+          "solution": "Determinant D=3×11−4×2=25. y=(3×50−2×25)/25=4."
+        },
+        "advanced": {
+          "question": "Solve 4x+5y=41 and 1x+12y=64. Find y.",
+          "answer": "5",
+          "solution": "Determinant D=4×12−5×1=43. y=(4×64−1×41)/43=5."
+        },
+        "check": {
+          "question": "Solve 2x+6y=46 and 2x+10y=70. Find y.",
+          "answer": "6",
+          "feedback": "Determinant D=2×10−6×2=8. y=(2×70−2×46)/8=6."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-11",
+    "title": "Fractions, parameters and graph intersections",
+    "concepts": [
+      {
+        "id": "QA03-11-1",
+        "title": "Fractional simultaneous equations",
+        "clue": "Fractional simultaneous equations",
+        "explanation": "Multiply each equation by its own common denominator, then solve the equivalent integer-coefficient system.",
+        "method": "Clear all denominators in each equation before elimination.",
+        "shortcut": "Use an LCM rather than expanding unnecessary products.",
+        "trap": "Multiply the right-hand side as well as every left-hand term.",
+        "seconds": 45,
+        "example": "Given x/2+y/3=8/3 and x/2−y/3=4/3, find x.",
+        "answer": "4",
+        "solution": "Add the equations: 2x/2=4. Thus x=4.",
+        "variant": {
+          "question": "Given x/3+y/4=29/12 and x/3−y/4=11/12, find x.",
+          "answer": "5",
+          "solution": "Add the equations: 2x/3=10/3. Thus x=5."
+        },
+        "advanced": {
+          "question": "Given x/4+y/5=23/10 and x/4−y/5=7/10, find x.",
+          "answer": "6",
+          "solution": "Add the equations: 2x/4=3. Thus x=6."
+        },
+        "check": {
+          "question": "Given x/2+y/6=13/3 and x/2−y/6=8/3, find x.",
+          "answer": "7",
+          "feedback": "Add the equations: 2x/2=7. Thus x=7."
+        }
+      },
+      {
+        "id": "QA03-11-2",
+        "title": "Classifying parameter-dependent systems",
+        "clue": "Classifying parameter-dependent systems",
+        "explanation": "If coefficient rows are proportional, the lines are parallel or coincident. A consistent proportional system has infinitely many solutions; otherwise none. Nonzero determinant gives a unique solution.",
+        "method": "Find the parameter making determinant zero, then compare constants under the same scaling.",
+        "shortcut": "When coefficient rows match after scaling, only constants decide consistency.",
+        "trap": "A zero determinant alone does not establish infinitely many solutions.",
+        "seconds": 50,
+        "example": "For what real k does 2x+2y=3, kx+4y=7 have no solution?",
+        "answer": "4",
+        "solution": "For proportional coefficients k=2×2=4. RHS 7 differs from 2×3, so parallel distinct lines. k=4.",
+        "variant": {
+          "question": "For what real k does 3x+3y=4, kx+6y=8 have infinitely many solutions?",
+          "answer": "6",
+          "solution": "For proportional coefficients k=2×3=6. RHS 8 equals 2×4, so coincident lines. k=6."
+        },
+        "advanced": {
+          "question": "For what real k does 4x+4y=5, kx+8y=11 have no solution?",
+          "answer": "8",
+          "solution": "For proportional coefficients k=2×4=8. RHS 11 differs from 2×5, so parallel distinct lines. k=8."
+        },
+        "check": {
+          "question": "For what real k does 5x+5y=6, kx+10y=12 have infinitely many solutions?",
+          "answer": "10",
+          "feedback": "For proportional coefficients k=2×5=10. RHS 12 equals 2×6, so coincident lines. k=10."
+        }
+      },
+      {
+        "id": "QA03-11-3",
+        "title": "Graphical intersections and intercepts",
+        "clue": "Graphical intersections and intercepts",
+        "explanation": "Each linear equation in two variables represents a line. The simultaneous solution is their intersection; parallel distinct lines have no intersection.",
+        "method": "Rewrite as y=mx+c; equate the two expressions or use elimination.",
+        "shortcut": "Opposite slopes often make an intersection easy to locate.",
+        "trap": "An intercept of one line is not necessarily a simultaneous solution.",
+        "seconds": 40,
+        "example": "The lines y=1x − 1 and y=−2x+8 intersect at (x,y). Find x.",
+        "answer": "3",
+        "solution": "Equate: (1+2)x=9; x=3, y=2.",
+        "variant": {
+          "question": "The lines y=2x − 5 and y=−3x+15 intersect at (x,y). Find x.",
+          "answer": "4",
+          "solution": "Equate: (2+3)x=20; x=4, y=3."
+        },
+        "advanced": {
+          "question": "The lines y=3x − 11 and y=−4x+24 intersect at (x,y). Find x.",
+          "answer": "5",
+          "solution": "Equate: (3+4)x=35; x=5, y=4."
+        },
+        "check": {
+          "question": "The lines y=1x − 1 and y=−5x+35 intersect at (x,y). Find x.",
+          "answer": "6",
+          "feedback": "Equate: (1+5)x=36; x=6, y=5."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-12",
+    "title": "Multi-variable and combination techniques",
+    "concepts": [
+      {
+        "id": "QA03-12-1",
+        "title": "Three-variable linear systems",
+        "clue": "Three-variable linear systems",
+        "explanation": "Three independent linear equations can determine three unknowns. Eliminate the same variable from two equation pairs to reduce to a two-variable system.",
+        "method": "Choose an easy equation or subtract equations with common coefficients; solve reduced system, then recover third variable.",
+        "shortcut": "Subtract equations that differ in only one coefficient whenever possible.",
+        "trap": "Do not assume three equations guarantee a unique solution; independence matters.",
+        "seconds": 55,
+        "example": "Given x+y+z=9, x+2y+z=12, and 5x+y+2z=21, find z.",
+        "answer": "4",
+        "solution": "Subtract first from second: y=3. x+z=6. Third gives 5x+2z=18. Solve x=2, z=4.",
+        "variant": {
+          "question": "Given x+y+z=12, x+2y+z=16, and 6x+y+2z=32, find z.",
+          "answer": "5",
+          "solution": "Subtract first from second: y=4. x+z=8. Third gives 6x+2z=28. Solve x=3, z=5."
+        },
+        "advanced": {
+          "question": "Given x+y+z=15, x+2y+z=20, and 7x+y+2z=45, find z.",
+          "answer": "6",
+          "solution": "Subtract first from second: y=5. x+z=10. Third gives 7x+2z=40. Solve x=4, z=6."
+        },
+        "check": {
+          "question": "Given x+y+z=18, x+2y+z=24, and 5x+y+2z=45, find z.",
+          "answer": "7",
+          "feedback": "Subtract first from second: y=6. x+z=12. Third gives 5x+2z=39. Solve x=5, z=7."
+        }
+      },
+      {
+        "id": "QA03-12-2",
+        "title": "Linear expressions without solving all variables",
+        "clue": "Linear expressions without solving all variables",
+        "explanation": "If the requested expression is a linear combination of given equations, combine their sides with the same weights.",
+        "method": "Match target coefficients to a combination of known equations, then combine the constants.",
+        "shortcut": "For x+y and x−y, add or subtract directly rather than solve separately.",
+        "trap": "Do not combine left-hand sides without applying identical weights to right-hand sides.",
+        "seconds": 40,
+        "example": "If x+y=6 and x−y=2, find 5x − 1y.",
+        "answer": "18",
+        "solution": "Multiply first equation by 2, second by 3, add: 2×6+3×2=18.",
+        "variant": {
+          "question": "If x+y=8 and x−y=2, find 7x − 1y.",
+          "answer": "32",
+          "solution": "Multiply first equation by 3, second by 4, add: 3×8+4×2=32."
+        },
+        "advanced": {
+          "question": "If x+y=10 and x−y=2, find 9x − 1y.",
+          "answer": "50",
+          "solution": "Multiply first equation by 4, second by 5, add: 4×10+5×2=50."
+        },
+        "check": {
+          "question": "If x+y=12 and x−y=2, find 8x − 4y.",
+          "answer": "36",
+          "feedback": "Multiply first equation by 2, second by 6, add: 2×12+6×2=36."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-13",
+    "title": "Word-problem systems",
+    "concepts": [
+      {
+        "id": "QA03-13-1",
+        "title": "Ticket and denomination word problems",
+        "clue": "Ticket and denomination word problems",
+        "explanation": "A total count gives x+y=N; a total value gives px+qy=V. The two equations determine counts when p≠q.",
+        "method": "Subtract the value of N units at the cheaper rate, then divide by the rate difference.",
+        "shortcut": "Extra revenue per expensive item equals the price difference.",
+        "trap": "Require nonnegative integer counts and check the total.",
+        "seconds": 40,
+        "example": "A total of 13 tickets were sold, priced ₹20 or ₹50, earning ₹500. How many ₹50 tickets were sold?",
+        "answer": "8",
+        "solution": "Baseline 13×20=260. Extra ₹240; each expensive ticket adds ₹30. Count=8.",
+        "variant": {
+          "question": "A total of 15 tickets were sold, priced ₹25 or ₹55, earning ₹645. How many ₹55 tickets were sold?",
+          "answer": "9",
+          "solution": "Baseline 15×25=375. Extra ₹270; each expensive ticket adds ₹30. Count=9."
+        },
+        "advanced": {
+          "question": "A total of 17 tickets were sold, priced ₹30 or ₹60, earning ₹810. How many ₹60 tickets were sold?",
+          "answer": "10",
+          "solution": "Baseline 17×30=510. Extra ₹300; each expensive ticket adds ₹30. Count=10."
+        },
+        "check": {
+          "question": "A total of 19 tickets were sold, priced ₹35 or ₹50, earning ₹830. How many ₹50 tickets were sold?",
+          "answer": "11",
+          "feedback": "Baseline 19×35=665. Extra ₹165; each expensive ticket adds ₹15. Count=11."
+        }
+      },
+      {
+        "id": "QA03-13-2",
+        "title": "Mixture quantities with two concentrations",
+        "clue": "Mixture quantities with two concentrations",
+        "explanation": "For two solutions, total volume is x+y and pure solute is c₁x+c₂y. With different concentrations the quantities are determined by the two constraints.",
+        "method": "Use total volume and conserved solute; eliminate one quantity.",
+        "shortcut": "Alligation gives x:y=(c₂−c):(c−c₁) when c lies between c₁ and c₂.",
+        "trap": "Do not average concentrations without volume weights.",
+        "seconds": 45,
+        "example": "A 20-litre mixture is made from 10% and 50% solutions. It contains 6 litres of pure solute. How many litres of the 10% solution were used?",
+        "answer": "10",
+        "solution": "x+y=20, 10x+50y=600. Substitute y=20−x; (50-10)x=400. x=10 litres.",
+        "variant": {
+          "question": "A 22-litre mixture is made from 15% and 55% solutions. It contains 77/10 litres of pure solute. How many litres of the 15% solution were used?",
+          "answer": "11",
+          "solution": "x+y=22, 15x+55y=770. Substitute y=22−x; (55-15)x=440. x=11 litres."
+        },
+        "advanced": {
+          "question": "A 24-litre mixture is made from 20% and 60% solutions. It contains 48/5 litres of pure solute. How many litres of the 20% solution were used?",
+          "answer": "12",
+          "solution": "x+y=24, 20x+60y=960. Substitute y=24−x; (60-20)x=480. x=12 litres."
+        },
+        "check": {
+          "question": "A 26-litre mixture is made from 10% and 65% solutions. It contains 39/4 litres of pure solute. How many litres of the 10% solution were used?",
+          "answer": "13",
+          "feedback": "x+y=26, 10x+65y=975. Substitute y=26−x; (65-10)x=715. x=13 litres."
+        }
+      },
+      {
+        "id": "QA03-13-3",
+        "title": "Speed of boat and stream from two observations",
+        "clue": "Speed of boat and stream from two observations",
+        "explanation": "Downstream speed equals still-water speed plus current; upstream speed equals still-water speed minus current. Convert times and distances to speeds first.",
+        "method": "Compute both observed speeds, then take half their sum and half their difference.",
+        "shortcut": "Current is half the speed difference, not the entire difference.",
+        "trap": "Distances and times must use consistent units; upstream speed must be positive.",
+        "seconds": 45,
+        "example": "A boat travels 24 km downstream in 2 hours and 24 km upstream in 3 hours. Find the current speed in km/h.",
+        "answer": "2",
+        "solution": "Downstream=24/2=12; upstream=24/3=8. Current=half difference=2.",
+        "variant": {
+          "question": "A boat travels 42 km downstream in 3 hours and 32 km upstream in 4 hours. Find the current speed in km/h.",
+          "answer": "3",
+          "solution": "Downstream=42/3=14; upstream=32/4=8. Current=half difference=3."
+        },
+        "advanced": {
+          "question": "A boat travels 64 km downstream in 4 hours and 40 km upstream in 5 hours. Find the current speed in km/h.",
+          "answer": "4",
+          "solution": "Downstream=64/4=16; upstream=40/5=8. Current=half difference=4."
+        },
+        "check": {
+          "question": "A boat travels 36 km downstream in 2 hours and 48 km upstream in 6 hours. Find the current speed in km/h.",
+          "answer": "5",
+          "feedback": "Downstream=36/2=18; upstream=48/6=8. Current=half difference=5."
+        }
+      },
+      {
+        "id": "QA03-13-4",
+        "title": "Digit reversal and simultaneous constraints",
+        "clue": "Digit reversal and simultaneous constraints",
+        "explanation": "A two-digit number is 10a+b. Its reverse is 10b+a. Sum and difference conditions become two linear equations in digits.",
+        "method": "Convert number sum to digit sum and difference to digit difference, then recover digits.",
+        "shortcut": "Original plus reverse is 11(a+b), difference is 9(a−b).",
+        "trap": "Both digits must satisfy 0–9 and the original leading digit must be nonzero.",
+        "seconds": 45,
+        "example": "A two-digit number and its reverse sum to 33; the original minus its reverse equals 9. Find the original.",
+        "answer": "21",
+        "solution": "a+b=3, a−b=1. Digits 2,1; number=21.",
+        "variant": {
+          "question": "A two-digit number and its reverse sum to 44; the original minus its reverse equals 0. Find the original.",
+          "answer": "22",
+          "solution": "a+b=4, a−b=0. Digits 2,2; number=22."
+        },
+        "advanced": {
+          "question": "A two-digit number and its reverse sum to 44; the original minus its reverse equals 18. Find the original.",
+          "answer": "31",
+          "solution": "a+b=4, a−b=2. Digits 3,1; number=31."
+        },
+        "check": {
+          "question": "A two-digit number and its reverse sum to 55; the original minus its reverse equals 9. Find the original.",
+          "answer": "32",
+          "feedback": "a+b=5, a−b=1. Digits 3,2; number=32."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-14",
+    "title": "Advanced transformations and integer constraints",
+    "concepts": [
+      {
+        "id": "QA03-14-1",
+        "title": "Simultaneous equations in reciprocal variables",
+        "clue": "Simultaneous equations in reciprocal variables",
+        "explanation": "Equations linear in 1/x and 1/y can be solved by introducing u=1/x and v=1/y; recover x,y only if u,v are nonzero.",
+        "method": "Substitute reciprocals, eliminate, then invert the results.",
+        "shortcut": "Clear numerical denominators after the substitution.",
+        "trap": "x and y cannot be zero, and a zero reciprocal has no finite original value.",
+        "seconds": 55,
+        "example": "For nonzero real x,y, 2/x+3/y=2 and 2/x−3/y=0. Find x.",
+        "answer": "2",
+        "solution": "Add: 2×2/x=2. Therefore x=2.",
+        "variant": {
+          "question": "For nonzero real x,y, 3/x+4/y=2 and 3/x−4/y=0. Find x.",
+          "answer": "3",
+          "solution": "Add: 2×3/x=2. Therefore x=3."
+        },
+        "advanced": {
+          "question": "For nonzero real x,y, 4/x+5/y=2 and 4/x−5/y=0. Find x.",
+          "answer": "4",
+          "solution": "Add: 2×4/x=2. Therefore x=4."
+        },
+        "check": {
+          "question": "For nonzero real x,y, 2/x+6/y=7/5 and 2/x−6/y=-3/5. Find x.",
+          "answer": "5",
+          "feedback": "Add: 2×2/x=4/5. Therefore x=5."
+        }
+      },
+      {
+        "id": "QA03-14-2",
+        "title": "Integer solutions with nonnegative bounds",
+        "clue": "Integer solutions with nonnegative bounds",
+        "explanation": "A single linear equation ax+by=N can have several integer solutions. With x,y≥0, restrict x to a finite range and solve a modular condition.",
+        "method": "Enumerate x from 0 to floor(N/a) or use congruences to count valid values; require y integer and nonnegative.",
+        "shortcut": "When a,b are coprime, valid x values repeat every b.",
+        "trap": "A real-valued solution is not necessarily an integer solution.",
+        "seconds": 55,
+        "example": "How many ordered pairs of nonnegative integers (x,y) satisfy 3x+5y=45?",
+        "answer": "4",
+        "solution": "0≤x≤15; require 45−3x divisible by 5. Valid x: 0, 5, 10, 15. Count=4.",
+        "variant": {
+          "question": "How many ordered pairs of nonnegative integers (x,y) satisfy 4x+6y=52?",
+          "answer": "5",
+          "solution": "0≤x≤13; require 52−4x divisible by 6. Valid x: 1, 4, 7, 10, 13. Count=5."
+        },
+        "advanced": {
+          "question": "How many ordered pairs of nonnegative integers (x,y) satisfy 5x+7y=59?",
+          "answer": "2",
+          "solution": "0≤x≤11; require 59−5x divisible by 7. Valid x: 2, 9. Count=2."
+        },
+        "check": {
+          "question": "How many ordered pairs of nonnegative integers (x,y) satisfy 6x+8y=66?",
+          "answer": "3",
+          "feedback": "0≤x≤11; require 66−6x divisible by 8. Valid x: 3, 7, 11. Count=3."
+        }
+      }
+    ]
+  }
+]

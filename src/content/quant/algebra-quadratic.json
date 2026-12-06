@@ -1,0 +1,424 @@
+[
+  {
+    "id": "QA03-15",
+    "title": "Factorisation and quadratic formula",
+    "concepts": [
+      {
+        "id": "QA03-15-1",
+        "title": "Monic quadratics by factorisation",
+        "clue": "Monic quadratics by factorisation",
+        "explanation": "For x²−Sx+P=0, roots r,s satisfy r+s=S and rs=P. Factor into (x−r)(x−s).",
+        "method": "Find a signed factor pair of P with sum S; solve each linear factor.",
+        "shortcut": "Negative product implies opposite-signed real roots.",
+        "trap": "Factor constants are negatives of the roots.",
+        "seconds": 30,
+        "example": "Find the larger real root of x² − 2x − 8=0.",
+        "answer": "4",
+        "solution": "Root sum=2, product=-8. Factor (x−4)(x+2)=0. Larger root=4.",
+        "variant": {
+          "question": "Find the larger real root of x² − 2x − 15=0.",
+          "answer": "5",
+          "solution": "Root sum=2, product=-15. Factor (x−5)(x+3)=0. Larger root=5."
+        },
+        "advanced": {
+          "question": "Find the larger real root of x² − 2x − 24=0.",
+          "answer": "6",
+          "solution": "Root sum=2, product=-24. Factor (x−6)(x+4)=0. Larger root=6."
+        },
+        "check": {
+          "question": "Find the larger real root of x² − 2x − 35=0.",
+          "answer": "7",
+          "feedback": "Root sum=2, product=-35. Factor (x−7)(x+5)=0. Larger root=7."
+        }
+      },
+      {
+        "id": "QA03-15-2",
+        "title": "Nonmonic quadratics and rational roots",
+        "clue": "Nonmonic quadratics and rational roots",
+        "explanation": "For Ax²+Bx+C=0 with A≠0, split B into terms whose product is AC, then factor by grouping.",
+        "method": "Factor the integer polynomial; solve each factor as a linear equation.",
+        "shortcut": "Use the rational root theorem to restrict possible rational roots.",
+        "trap": "Do not assume roots are integers when A≠1.",
+        "seconds": 45,
+        "example": "Find the positive root of 2x² + 1x − 6=0 as a reduced fraction or integer.",
+        "answer": "3/2",
+        "solution": "AC=-12. Split B=4−3. Factor (2x−3)(x+2)=0. Positive root=3/2.",
+        "variant": {
+          "question": "Find the positive root of 3x² + 5x − 12=0 as a reduced fraction or integer.",
+          "answer": "4/3",
+          "solution": "AC=-36. Split B=9−4. Factor (3x−4)(x+3)=0. Positive root=4/3."
+        },
+        "advanced": {
+          "question": "Find the positive root of 4x² + 11x − 20=0 as a reduced fraction or integer.",
+          "answer": "5/4",
+          "solution": "AC=-80. Split B=16−5. Factor (4x−5)(x+4)=0. Positive root=5/4."
+        },
+        "check": {
+          "question": "Find the positive root of 5x² + 19x − 30=0 as a reduced fraction or integer.",
+          "answer": "6/5",
+          "feedback": "AC=-150. Split B=25−6. Factor (5x−6)(x+5)=0. Positive root=6/5."
+        }
+      },
+      {
+        "id": "QA03-15-3",
+        "title": "Quadratic formula and irrational roots",
+        "clue": "Quadratic formula and irrational roots",
+        "explanation": "The roots are (−B±√D)/(2A), with D=B²−4AC. For positive nonsquare D, retain an exact radical form.",
+        "method": "Compute D, simplify its square factor, and divide both terms by 2A.",
+        "shortcut": "When B is even, the half-coefficient formula can simplify arithmetic.",
+        "trap": "The denominator 2A divides the entire numerator.",
+        "seconds": 45,
+        "example": "The larger root of x² − 4x + 2=0 is 2+√k. Find the positive integer k.",
+        "answer": "2",
+        "solution": "D=8=4×2. Quadratic formula gives x=2±√2, so k=2.",
+        "variant": {
+          "question": "The larger root of x² − 6x + 6=0 is 3+√k. Find the positive integer k.",
+          "answer": "3",
+          "solution": "D=12=4×3. Quadratic formula gives x=3±√3, so k=3."
+        },
+        "advanced": {
+          "question": "The larger root of x² − 8x + 11=0 is 4+√k. Find the positive integer k.",
+          "answer": "5",
+          "solution": "D=20=4×5. Quadratic formula gives x=4±√5, so k=5."
+        },
+        "check": {
+          "question": "The larger root of x² − 10x + 19=0 is 5+√k. Find the positive integer k.",
+          "answer": "6",
+          "feedback": "D=24=4×6. Quadratic formula gives x=5±√6, so k=6."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-16",
+    "title": "Discriminant and root conditions",
+    "concepts": [
+      {
+        "id": "QA03-16-1",
+        "title": "Discriminant and number of real roots",
+        "clue": "Discriminant and number of real roots",
+        "explanation": "D>0 means two distinct real roots, D=0 one repeated real root, and D<0 no real roots, assuming A≠0.",
+        "method": "Compute B²−4AC; determine sign before attempting roots.",
+        "shortcut": "For A and C of opposite signs, D is automatically positive.",
+        "trap": "A repeated root counts as one distinct solution.",
+        "seconds": 30,
+        "example": "How many distinct real roots does x² + 6x + 11=0 have?",
+        "answer": "0",
+        "solution": "D=6²−4×1×11=-8. Negative discriminant gives 0 distinct real roots.",
+        "variant": {
+          "question": "How many distinct real roots does 2x² + 8x + 7=0 have?",
+          "answer": "2",
+          "solution": "D=8²−4×2×7=8. Positive discriminant gives 2 distinct real roots."
+        },
+        "advanced": {
+          "question": "How many distinct real roots does x² + 10x + 25=0 have?",
+          "answer": "1",
+          "solution": "D=10²−4×1×25=0. Zero discriminant gives 1 distinct real roots."
+        },
+        "check": {
+          "question": "How many distinct real roots does x² + 12x + 38=0 have?",
+          "answer": "0",
+          "feedback": "D=12²−4×1×38=-8. Negative discriminant gives 0 distinct real roots."
+        }
+      },
+      {
+        "id": "QA03-16-2",
+        "title": "Parameters for repeated roots",
+        "clue": "Parameters for repeated roots",
+        "explanation": "A genuine quadratic has a repeated real root exactly when its discriminant is zero.",
+        "method": "Set B²−4AC=0; solve the parameter and verify A≠0.",
+        "shortcut": "Repeated root is −B/(2A).",
+        "trap": "If the parameter changes A, exclude cases reducing the degree.",
+        "seconds": 40,
+        "example": "For which value of k does 1x²−4x+k=0 have exactly one distinct real root?",
+        "answer": "4",
+        "solution": "D=4²−4×1k=0; k=4. The equation is 1(x−2)²=0.",
+        "variant": {
+          "question": "For which value of k does 2x²−12x+k=0 have exactly one distinct real root?",
+          "answer": "18",
+          "solution": "D=12²−4×2k=0; k=18. The equation is 2(x−3)²=0."
+        },
+        "advanced": {
+          "question": "For which value of k does 3x²−24x+k=0 have exactly one distinct real root?",
+          "answer": "48",
+          "solution": "D=24²−4×3k=0; k=48. The equation is 3(x−4)²=0."
+        },
+        "check": {
+          "question": "For which value of k does 4x²−40x+k=0 have exactly one distinct real root?",
+          "answer": "100",
+          "feedback": "D=40²−4×4k=0; k=100. The equation is 4(x−5)²=0."
+        }
+      },
+      {
+        "id": "QA03-16-3",
+        "title": "Signs and locations of real roots",
+        "clue": "Signs and locations of real roots",
+        "explanation": "When real roots exist, product C/A and sum −B/A determine signs: negative product gives opposite signs; positive product gives same signs, decided by sum.",
+        "method": "Compute discriminant, sum and product. Check conditions together.",
+        "shortcut": "For both roots positive, require D≥0, sum>0 and product>0.",
+        "trap": "Positive sum and product alone do not guarantee real roots.",
+        "seconds": 45,
+        "example": "How many strictly positive real roots does x² − 5x + 6=0 have? Count distinct roots.",
+        "answer": "2",
+        "solution": "D=1≥0; sum=5, product=6>0. Both roots positive. Count=2.",
+        "variant": {
+          "question": "How many strictly positive real roots does x² + 7x + 12=0 have? Count distinct roots.",
+          "answer": "0",
+          "solution": "D=1≥0; sum=-7, product=12>0. Both roots negative. Count=0."
+        },
+        "advanced": {
+          "question": "How many strictly positive real roots does x² − 9x + 20=0 have? Count distinct roots.",
+          "answer": "2",
+          "solution": "D=1≥0; sum=9, product=20>0. Both roots positive. Count=2."
+        },
+        "check": {
+          "question": "How many strictly positive real roots does x² + 11x + 30=0 have? Count distinct roots.",
+          "answer": "0",
+          "feedback": "D=1≥0; sum=-11, product=30>0. Both roots negative. Count=0."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-17",
+    "title": "Vieta and transformed roots",
+    "concepts": [
+      {
+        "id": "QA03-17-1",
+        "title": "Vieta's formulas and symmetric powers",
+        "clue": "Vieta's formulas and symmetric powers",
+        "explanation": "For roots α,β of Ax²+Bx+C, S=−B/A and P=C/A. Then α²+β²=S²−2P; α³+β³=S³−3PS.",
+        "method": "Use root sum and product directly without solving the quadratic.",
+        "shortcut": "Use Tₙ=STₙ₋₁−PTₙ₋₂ for higher symmetric powers.",
+        "trap": "Normalize by A before using Vieta's formulas.",
+        "seconds": 40,
+        "example": "If α,β are roots of 2x² − 12x + 16=0, find α^2+β^2.",
+        "answer": "20",
+        "solution": "S=6, P=8. S²−2P=36−16=20.",
+        "variant": {
+          "question": "If α,β are roots of 3x² − 24x + 45=0, find α^3+β^3.",
+          "answer": "152",
+          "solution": "S=8, P=15. S³−3PS=512−360=152."
+        },
+        "advanced": {
+          "question": "If α,β are roots of 4x² − 40x + 96=0, find α^2+β^2.",
+          "answer": "52",
+          "solution": "S=10, P=24. S²−2P=100−48=52."
+        },
+        "check": {
+          "question": "If α,β are roots of 2x² − 24x + 70=0, find α^3+β^3.",
+          "answer": "468",
+          "feedback": "S=12, P=35. S³−3PS=1728−1260=468."
+        }
+      },
+      {
+        "id": "QA03-17-2",
+        "title": "Equation with transformed roots",
+        "clue": "Equation with transformed roots",
+        "explanation": "If roots are α,β and their sum and product are S,P, shifted roots α+k,β+k have sum S+2k and product P+kS+k². Reciprocal roots require P≠0.",
+        "method": "Calculate transformed sum and product; form monic polynomial x²−S′x+P′.",
+        "shortcut": "For reciprocal roots, sum becomes S/P and product 1/P.",
+        "trap": "Do not shift only one root when both are transformed.",
+        "seconds": 50,
+        "example": "If α,β are roots of x² − 5x + 6=0, the monic quadratic with roots α+1, β+1 has what constant term?",
+        "answer": "12",
+        "solution": "New product=P+1S+1²=6+5+1=12. New sum=7.",
+        "variant": {
+          "question": "If α,β are roots of x² − 7x + 12=0, the monic quadratic with roots α+2, β+2 has what constant term?",
+          "answer": "30",
+          "solution": "New product=P+2S+2²=12+14+4=30. New sum=11."
+        },
+        "advanced": {
+          "question": "If α,β are roots of x² − 9x + 20=0, the monic quadratic with roots α+3, β+3 has what constant term?",
+          "answer": "56",
+          "solution": "New product=P+3S+3²=20+27+9=56. New sum=15."
+        },
+        "check": {
+          "question": "If α,β are roots of x² − 11x + 30=0, the monic quadratic with roots α+4, β+4 has what constant term?",
+          "answer": "90",
+          "feedback": "New product=P+4S+4²=30+44+16=90. New sum=19."
+        }
+      },
+      {
+        "id": "QA03-17-3",
+        "title": "Root difference and reciprocal expressions",
+        "clue": "Root difference and reciprocal expressions",
+        "explanation": "(α−β)²=S²−4P. Also α/β+β/α=(S²−2P)/P when P≠0.",
+        "method": "Translate the requested symmetric expression into S,P.",
+        "shortcut": "Use discriminant D/A² for squared root difference.",
+        "trap": "Do not infer the signed difference without specifying root order.",
+        "seconds": 45,
+        "example": "For roots α,β of x² − 6x + 8=0, find α/β+β/α as a reduced fraction or integer.",
+        "answer": "5/2",
+        "solution": "(α²+β²)/(αβ)=(S²−2P)/P=20/8=5/2.",
+        "variant": {
+          "question": "For roots α,β of x² − 8x + 15=0, find α/β+β/α as a reduced fraction or integer.",
+          "answer": "34/15",
+          "solution": "(α²+β²)/(αβ)=(S²−2P)/P=34/15=34/15."
+        },
+        "advanced": {
+          "question": "For roots α,β of x² − 10x + 24=0, find α/β+β/α as a reduced fraction or integer.",
+          "answer": "13/6",
+          "solution": "(α²+β²)/(αβ)=(S²−2P)/P=52/24=13/6."
+        },
+        "check": {
+          "question": "For roots α,β of x² − 9x + 14=0, find α/β+β/α as a reduced fraction or integer.",
+          "answer": "53/14",
+          "feedback": "(α²+β²)/(αβ)=(S²−2P)/P=53/14=53/14."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-18",
+    "title": "Parabolas and sign intervals",
+    "concepts": [
+      {
+        "id": "QA03-18-1",
+        "title": "Completing the square and vertex",
+        "clue": "Completing the square and vertex",
+        "explanation": "Ax²+Bx+C=A(x+B/(2A))²+C−B²/(4A). The vertex is at x=−B/(2A). For A>0 it is a minimum; for A<0 a maximum.",
+        "method": "Complete the square to identify the vertex and extremum.",
+        "shortcut": "For integer center h, write A(x−h)²+k directly.",
+        "trap": "The sign of A determines whether the extremum is minimum or maximum.",
+        "seconds": 40,
+        "example": "Find the minimum real value of x² − 4x + 7.",
+        "answer": "3",
+        "solution": "Complete the square: 1(x−2)² + 3. Extremum=3 at x=2.",
+        "variant": {
+          "question": "Find the maximum real value of −2x² + 12x − 22.",
+          "answer": "-4",
+          "solution": "Complete the square: -2(x−3)² − 4. Extremum=-4 at x=3."
+        },
+        "advanced": {
+          "question": "Find the minimum real value of 3x² − 24x + 53.",
+          "answer": "5",
+          "solution": "Complete the square: 3(x−4)² + 5. Extremum=5 at x=4."
+        },
+        "check": {
+          "question": "Find the maximum real value of −1x² + 10x − 31.",
+          "answer": "-6",
+          "feedback": "Complete the square: -1(x−5)² − 6. Extremum=-6 at x=5."
+        }
+      },
+      {
+        "id": "QA03-18-2",
+        "title": "Parabola intersections and number of solutions",
+        "clue": "Parabola intersections and number of solutions",
+        "explanation": "Intersections of a parabola y=f(x) and line y=g(x) solve f(x)−g(x)=0. Tangency corresponds to zero discriminant of the difference polynomial.",
+        "method": "Subtract the line equation from the parabola equation; factor or use discriminant.",
+        "shortcut": "The tangent at x=h to y=x² has slope 2h and intercept −h².",
+        "trap": "Use the discriminant of the difference, not the parabola alone.",
+        "seconds": 50,
+        "example": "For what value of c is the line y=4x+c tangent to the parabola y=1x²?",
+        "answer": "-4",
+        "solution": "Difference 1x²−4x−c=0. Discriminant=16+4c=0, so c=-4; tangency at x=2.",
+        "variant": {
+          "question": "For what value of c is the line y=12x+c tangent to the parabola y=2x²?",
+          "answer": "-18",
+          "solution": "Difference 2x²−12x−c=0. Discriminant=144+8c=0, so c=-18; tangency at x=3."
+        },
+        "advanced": {
+          "question": "For what value of c is the line y=24x+c tangent to the parabola y=3x²?",
+          "answer": "-48",
+          "solution": "Difference 3x²−24x−c=0. Discriminant=576+12c=0, so c=-48; tangency at x=4."
+        },
+        "check": {
+          "question": "For what value of c is the line y=40x+c tangent to the parabola y=4x²?",
+          "answer": "-100",
+          "feedback": "Difference 4x²−40x−c=0. Discriminant=1600+16c=0, so c=-100; tangency at x=5."
+        }
+      },
+      {
+        "id": "QA03-18-3",
+        "title": "Quadratic inequalities and intervals",
+        "clue": "Quadratic inequalities and intervals",
+        "explanation": "For a factored quadratic A(x−r)(x−s), sign changes at distinct simple roots. If A>0, expression is negative between roots and positive outside.",
+        "method": "Find ordered roots, draw sign intervals, apply strict or inclusive boundary condition.",
+        "shortcut": "For integer counting, use the first and last admissible integers.",
+        "trap": "Do not include roots in strict inequalities.",
+        "seconds": 50,
+        "example": "How many integers x satisfy x² − 1x − 6 < 0?",
+        "answer": "4",
+        "solution": "Roots -2,3. Upward parabola is negative between roots; endpoints excluded. Count=4.",
+        "variant": {
+          "question": "How many integers x satisfy x² − 1x − 12 ≤ 0?",
+          "answer": "8",
+          "solution": "Roots -3,4. Upward parabola is negative between roots, including zeros for ≤. Count=8."
+        },
+        "advanced": {
+          "question": "How many integers x satisfy x² − 1x − 20 < 0?",
+          "answer": "8",
+          "solution": "Roots -4,5. Upward parabola is negative between roots; endpoints excluded. Count=8."
+        },
+        "check": {
+          "question": "How many integers x satisfy x² − 1x − 30 ≤ 0?",
+          "answer": "12",
+          "feedback": "Roots -5,6. Upward parabola is negative between roots, including zeros for ≤. Count=12."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-19",
+    "title": "Word problems and restricted roots",
+    "concepts": [
+      {
+        "id": "QA03-19-1",
+        "title": "Quadratic word problems: rectangles",
+        "clue": "Quadratic word problems: rectangles",
+        "explanation": "If perimeter gives length plus width S and area P, the dimensions are roots of t²−St+P=0.",
+        "method": "Translate the geometric conditions into sum/product and solve.",
+        "shortcut": "Use the positive factor pair of area with the required sum.",
+        "trap": "Reject negative lengths and ensure the requested dimension is identified.",
+        "seconds": 45,
+        "example": "A rectangle has perimeter 22 cm and area 24 cm². Find the longer side in cm.",
+        "answer": "8",
+        "solution": "Length+width=11, product=24. Solve t²−11t+24=0; dimensions 8,3. Longer=8.",
+        "variant": {
+          "question": "A rectangle has perimeter 26 cm and area 36 cm². Find the longer side in cm.",
+          "answer": "9",
+          "solution": "Length+width=13, product=36. Solve t²−13t+36=0; dimensions 9,4. Longer=9."
+        },
+        "advanced": {
+          "question": "A rectangle has perimeter 30 cm and area 50 cm². Find the longer side in cm.",
+          "answer": "10",
+          "solution": "Length+width=15, product=50. Solve t²−15t+50=0; dimensions 10,5. Longer=10."
+        },
+        "check": {
+          "question": "A rectangle has perimeter 34 cm and area 66 cm². Find the longer side in cm.",
+          "answer": "11",
+          "feedback": "Length+width=17, product=66. Solve t²−17t+66=0; dimensions 11,6. Longer=11."
+        }
+      },
+      {
+        "id": "QA03-19-2",
+        "title": "Quadratics with an extraneous or restricted root",
+        "clue": "Quadratics with an extraneous or restricted root",
+        "explanation": "Clearing denominators or squaring may create candidates outside the original domain. Factor or solve the resulting quadratic, then verify each root in the original expression.",
+        "method": "Record exclusions before algebraic manipulation; check candidates afterward.",
+        "shortcut": "An excluded root remains invalid even if a factor cancels.",
+        "trap": "Never count a root solely because it solves the transformed equation.",
+        "seconds": 55,
+        "example": "Solve (x² − 5x + 4)/(x−4)=0 over the reals. Find the valid root.",
+        "answer": "1",
+        "solution": "Original domain x≠4. Numerator=(x−4)(x−1); candidates 4,1. Reject 4; valid root=1.",
+        "variant": {
+          "question": "Solve (x² − 7x + 10)/(x−5)=0 over the reals. Find the valid root.",
+          "answer": "2",
+          "solution": "Original domain x≠5. Numerator=(x−5)(x−2); candidates 5,2. Reject 5; valid root=2."
+        },
+        "advanced": {
+          "question": "Solve (x² − 9x + 18)/(x−6)=0 over the reals. Find the valid root.",
+          "answer": "3",
+          "solution": "Original domain x≠6. Numerator=(x−6)(x−3); candidates 6,3. Reject 6; valid root=3."
+        },
+        "check": {
+          "question": "Solve (x² − 8x + 7)/(x−7)=0 over the reals. Find the valid root.",
+          "answer": "1",
+          "feedback": "Original domain x≠7. Numerator=(x−7)(x−1); candidates 7,1. Reject 7; valid root=1."
+        }
+      }
+    ]
+  }
+]
