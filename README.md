@@ -47,3 +47,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Number Systems Part 03 — Remainder Theorems and Modular Arithmetic
 10 concepts, 30 worked examples, 10 recall assessments, 100 timed five-option MCQs, ten approach maps and calculation tables, plus two responsive residue diagrams. All 140 exercise answers independently recomputed by direct arithmetic or exhaustive search; regression checks included. Number Systems total: 30 concepts and 228 timed MCQs. Quant total: 234 concepts, 702 worked examples, 234 recalls and 636 timed MCQs. Original practice; difficulty calibration and independent educational review pending.
+
+### Number Systems Part 04 — Unit Digit and Cyclicity
+10 concepts, 30 worked examples, 10 recall assessments, 100 timed five-option MCQs, ten approach maps and calculation tables, and one responsive power-cycle diagram. All 140 exercise answers checked using direct BigInt arithmetic or exhaustive counts. Number Systems total: 40 concepts and 328 timed MCQs. Quant total: 244 concepts, 732 worked examples, 244 recalls and 736 timed MCQs. Original practice, provisional difficulty; independent educational review pending.

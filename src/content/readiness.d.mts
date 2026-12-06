@@ -1,0 +1,15 @@
+import type {Concept,Question} from './index';import type {Attempt,Recall,BookPractice} from '../shared/store';
+export const policy:{foundation:number;standard:number;weak:number;accuracy:number;onTime:number;minWeakSample:number;theoryMinutes:number;practiceMinutes:number};
+export function indiaDay(now?:number):string;
+export function countdown(date:string,time:string,now?:number):{days:number;calendarDays:number;seconds:number;timed:boolean;passed:boolean}|null;
+export function availableToday(goal:number,studied:number,stopTime:string,now?:number):number;
+export function horizon(date:string,now:number,goal:number,studied:number,stopTime?:string):{days:number;remainingToday:number;minutes:number;reserveDays:number;reserveMinutes:number;foundationMinutes:number;phase:string}|null;
+export type ReadinessRow=Concept&{read:boolean;recalled:boolean;seen:number;answered:number;correct:number;accuracy:number|null;pace:number|null;weak:boolean;target:number;remaining:number;unseen:number;available:number;gap:number;bank:number;unresolved:number;good:boolean;estimate:number;score:number;bookAttempted:number};
+export type ScopedQuestion=Question&{subject:string;chapter:string};
+export function measureConcepts(concepts:Concept[],questions:ScopedQuestion[],attempts:Attempt[],completed:string[],recall:Record<string,Recall>,book:Record<string,BookPractice>):ReadinessRow[];
+export type SectionInput={subject:string;questions:number;trainingMinutes:number};
+export type SectionSummary=SectionInput&{concepts:number;read:number;ready:number;missing:string[];bank:number;target:number;seen:number;remaining:number;gap:number;estimate:number;unresolved:number};
+export function subjectSummary(rows:ReadinessRow[],sections:SectionInput[],curriculum:{title:string;chapters:string[]}[],questions:ScopedQuestion[]):SectionSummary[];
+export function ranked(rows:ReadinessRow[],subject?:string):ReadinessRow[];
+export function questionGoal(minutes:number,phase:string):number;
+export function dailyTargets(rows:ReadinessRow[],minutes:number,phase:string):{id:string;count:number;offline:number;external:number}[];

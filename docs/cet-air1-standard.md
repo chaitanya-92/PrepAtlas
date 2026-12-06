@@ -14,3 +14,6 @@ Eight new concept lessons meet the ten-item timed bank size target. Each include
 
 ### Modular arithmetic batch
 Ten concepts each have ten distinct timed MCQs. Direct integer arithmetic (including BigInt powers), exhaustive congruence searches and direct sums verify 140 answer values independently of the displayed shortcuts. Number-line and residue-intersection diagrams accompany the solved examples. Fermat's prime/coprime constraints, noncoprime congruence compatibility, and negative residues are explicitly taught. Some questions remain parameter variants, so difficulty labels and AIR 1 readiness remain unvalidated.
+
+### Unit digit and cyclicity batch
+Ten concepts have ten distinct timed MCQs each. Verify power endings by exact integer arithmetic, cycle-count questions by exhaustive enumeration, and nonzero product endings by direct removal of trailing zeros. Teach the distinction between a zero exponent and a zero exponent residue, noncoprime modulo-100 transients, and operation precedence. Solved examples include flow maps, calculation tables and a four-position cycle diagram. Some questions are parameter variants; AIR 1 readiness and difficulty calibration are not established.
