@@ -18,7 +18,7 @@
     ]
   },
   "f4": {
-    "source": "Difference in rates = final % − initial %; relative change divides by initial rate.",
+    "source": "Difference in rates = final % − initial % (percentage points); relative change divides by the nonzero initial rate.",
     "tex": [
       "\\text{Difference}=\\text{final \\%}-\\text{initial \\%}"
     ]
@@ -43,7 +43,7 @@
     ]
   },
   "f8": {
-    "source": "Mean = Σx/n; n is number of observations.",
+    "source": "Mean = Σx/n; n is the positive number of observations.",
     "tex": [
       "\\text{Mean}=\\frac{\\sum x}{n}"
     ]
@@ -93,7 +93,7 @@
     ]
   },
   "f16": {
-    "source": "A=P(1+r/(100m))^(mt); m compounds per year.",
+    "source": "A=P(1+r/(100m))^(mt); m is a positive integer compounding periods per year, r nominal annual %, t years, mt complete periods.",
     "tex": [
       "A=P\\left(1+\\frac{r}{100m}\\right)^{mt}"
     ]
@@ -105,7 +105,7 @@
     ]
   },
   "f18": {
-    "source": "T=ab/(a+b), a,b individual completion times at constant rates.",
+    "source": "T=ab/(a+b), for two workers with positive individual completion times and independent constant rates.",
     "tex": [
       "T=\\frac{ab}{a+b}"
     ]
@@ -129,13 +129,13 @@
     ]
   },
   "f22": {
-    "source": "Opposite directions: u+v; same direction: absolute difference.",
+    "source": "For collinear motion with nonnegative speeds u,v: opposite directions u+v; same direction absolute difference.",
     "tex": [
       "\\text{Opposite directions: }u+v"
     ]
   },
   "f23": {
-    "source": "Time=(train length + object length)/relative speed; use metres and seconds.",
+    "source": "Time=(train length + object length)/relative speed, for complete crossing of collinear objects with positive closing/passing speed; use consistent units.",
     "tex": [
       "\\text{Time}=\\frac{\\text{train length}+\\text{object length}}{\\text{relative speed}}"
     ]
@@ -147,13 +147,13 @@
     ]
   },
   "f25": {
-    "source": "Low:high quantity = (high−mean):(mean−low), mean between concentrations.",
+    "source": "Low:high quantity = (high−mean):(mean−low), for two additive mixtures, same concentration units, low < mean < high.",
     "tex": [
       "\\text{Low:high quantity}=(\\text{high}-\\text{mean}):(\\text{mean}-\\text{low})"
     ]
   },
   "f26": {
-    "source": "Remaining original=V(1−x/V)^n; fully mixed, V constant, x removed each round.",
+    "source": "Remaining original=V(1−x/V)^n; fully mixed, V>0 constant, 0≤x≤V removed each round, n nonnegative integer.",
     "tex": [
       "\\text{Remaining original}=V\\left(1-\\frac{x}{V}\\right)^n"
     ]
@@ -184,7 +184,7 @@
     ]
   },
   "f32": {
-    "source": "ax²+bx+c=0, a≠0: x=(−b±√(b²−4ac))/(2a).",
+    "source": "ax²+bx+c=0, a≠0: x=(−b±√(b²−4ac))/(2a); real roots require b²−4ac≥0.",
     "tex": [
       "ax^2+bx+c=0",
       "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
@@ -204,14 +204,14 @@
     ]
   },
   "f35": {
-    "source": "aₙ=a+(n−1)d; Sₙ=n[2a+(n−1)d]/2.",
+    "source": "aₙ=a+(n−1)d; Sₙ=n[2a+(n−1)d]/2; n positive integer.",
     "tex": [
       "a_n=a+(n-1)d",
       "S_n=\\frac{n[2a+(n-1)d]}2"
     ]
   },
   "f36": {
-    "source": "aₙ=ar^(n−1); Sₙ=a(1−rⁿ)/(1−r), r≠1; r=1 gives na.",
+    "source": "aₙ=ar^(n−1); Sₙ=a(1−rⁿ)/(1−r), r≠1; r=1 gives na; n positive integer.",
     "tex": [
       "a_n=ar^{n-1}",
       "S_n=\\frac{a(1-r^n)}{1-r},\\quad r\\ne1"
@@ -243,13 +243,13 @@
     ]
   },
   "f41": {
-    "source": "Sum=(n−2)×180°; n≥3.",
+    "source": "Sum=(n−2)×180° for a simple polygon with n≥3 sides.",
     "tex": [
       "\\text{Sum}=(n-2)\\times180^{\\circ}"
     ]
   },
   "f42": {
-    "source": "Area=lw; cuboid volume=lwh; surface area=2(lw+lh+wh).",
+    "source": "Rectangle area=lw; cuboid volume=lwh; cuboid total surface area=2(lw+lh+wh).",
     "tex": [
       "\\text{Area}=lw",
       "\\text{Volume}=lwh",
@@ -257,7 +257,7 @@
     ]
   },
   "f43": {
-    "source": "Volume=πr²h; curved area=2πrh; total=2πr(h+r).",
+    "source": "Right circular cylinder: volume=πr²h; curved area=2πrh; closed total area=2πr(h+r).",
     "tex": [
       "\\text{Volume}=\\pi r^2h",
       "\\text{Curved area}=2\\pi rh",
@@ -265,26 +265,26 @@
     ]
   },
   "f44": {
-    "source": "Cone V=πr²h/3; sphere V=4πr³/3, surface=4πr².",
+    "source": "Right circular cone V=πr²h/3; sphere V=4πr³/3, surface=4πr².",
     "tex": [
       "V_{\\text{cone}}=\\frac{\\pi r^2h}3",
       "V_{\\text{sphere}}=\\frac{4\\pi r^3}3,\\quad A_{\\text{sphere}}=4\\pi r^2"
     ]
   },
   "f45": {
-    "source": "nPr=n!/(n−r)!; ordered choice of r distinct from n.",
+    "source": "nPr=n!/(n−r)!; ordered choice of r distinct from n without replacement, integers 0≤r≤n.",
     "tex": [
       "{}^nP_r=\\frac{n!}{(n-r)!}"
     ]
   },
   "f46": {
-    "source": "nCr=n!/[r!(n−r)!]; unordered distinct choice.",
+    "source": "nCr=n!/[r!(n−r)!]; unordered choice without replacement, integers 0≤r≤n.",
     "tex": [
       "{}^nC_r=\\frac{n!}{r!(n-r)!}"
     ]
   },
   "f47": {
-    "source": "P(E)=favourable/equally likely outcomes; P(not E)=1−P(E).",
+    "source": "P(E)=number of favourable outcomes / total number of equally likely outcomes, for a finite nonempty sample space; P(not E)=1−P(E).",
     "tex": [
       "P(E)=\\frac{\\text{favourable}}{\\text{equally likely outcomes}}",
       "P(\\text{not }E)=1-P(E)"
@@ -297,14 +297,14 @@
     ]
   },
   "f49": {
-    "source": "Growth %=(current−previous)/previous×100; share %=part/total×100.",
+    "source": "Growth %=(current−previous)/previous×100, previous nonzero; share %=part/total×100, total nonzero.",
     "tex": [
       "\\text{Growth \\%}=\\frac{\\text{current}-\\text{previous}}{\\text{previous}}\\times100",
       "\\text{Share \\%}=\\frac{\\text{part}}{\\text{total}}\\times100"
     ]
   },
   "f51": {
-    "source": "Combined rate=Σnumerators/Σdenominators, not average of unequal-size rates.",
+    "source": "Combined rate=Σnumerators/Σdenominators, for additive compatible totals with positive denominators; not the simple average of unequal-size rates.",
     "tex": [
       "\\text{Combined rate}=\\frac{\\sum\\text{numerators}}{\\sum\\text{denominators}}"
     ]
