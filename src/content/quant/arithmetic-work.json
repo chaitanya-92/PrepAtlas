@@ -1,0 +1,592 @@
+[
+  {
+    "id": "QA01-32",
+    "title": "Work rate and LCM foundations",
+    "concepts": [
+      {
+        "id": "QA01-32-1",
+        "title": "Work rate and completion time",
+        "clue": "Work rate and completion time",
+        "explanation": "For a fixed job, a worker who finishes in T days has rate 1/T jobs per day, assuming constant productivity.",
+        "method": "Use work=rate×time; represent one full job as 1 or an integer number of work units.",
+        "shortcut": "If T divides a chosen total, use integer units instead of fractions.",
+        "trap": "Do not confuse days required with daily work rate.",
+        "seconds": 20,
+        "example": "A finishes a job in 20 days. What percentage of the job is completed in 5 days?",
+        "answer": "25",
+        "solution": "5/20×100=25%.",
+        "variant": {
+          "question": "A finishes a job in 16 days. What percentage of the job is completed in 6 days?",
+          "answer": "37.5",
+          "solution": "6/16×100=37.5%."
+        },
+        "advanced": {
+          "question": "A finishes a job in 25 days. What percentage of the job is completed in 8 days?",
+          "answer": "32",
+          "solution": "8/25×100=32%."
+        },
+        "check": {
+          "question": "A finishes a job in 40 days. What percentage of the job is completed in 14 days?",
+          "answer": "35",
+          "feedback": "14/40×100=35%."
+        }
+      },
+      {
+        "id": "QA01-32-2",
+        "title": "LCM method for combined work",
+        "clue": "LCM method for combined work",
+        "explanation": "Choose total work as LCM of individual completion times. Each daily efficiency is total work divided by individual time.",
+        "method": "Find LCM, compute integer rates, add rates, divide total work by combined rate.",
+        "shortcut": "Any common multiple works, but LCM usually gives smallest integers.",
+        "trap": "Add daily rates, not completion times.",
+        "seconds": 25,
+        "example": "A and B alone finish in 12 and 24 days. How many days together?",
+        "answer": "8",
+        "solution": "Total=24 units; rates=2, 1; time=24/(2+1)=8 days.",
+        "variant": {
+          "question": "A and B alone finish in 15 and 30 days. How many days together?",
+          "answer": "10",
+          "solution": "Total=30 units; rates=2, 1; time=30/(2+1)=10 days."
+        },
+        "advanced": {
+          "question": "A and B alone finish in 20 and 30 days. How many days together?",
+          "answer": "12",
+          "solution": "Total=60 units; rates=3, 2; time=60/(3+2)=12 days."
+        },
+        "check": {
+          "question": "A and B alone finish in 18 and 36 days. How many days together?",
+          "answer": "12",
+          "feedback": "Total=36 units; rates=2, 1; time=36/(2+1)=12 days."
+        }
+      },
+      {
+        "id": "QA01-32-3",
+        "title": "Efficiency and time ratios",
+        "clue": "Efficiency and time ratios",
+        "explanation": "For equal total work, efficiency is inversely proportional to time; eA:eB=tB:tA.",
+        "method": "Invert the efficiency ratio when deriving time ratio.",
+        "shortcut": "If A is twice as efficient as B, A needs half as much time.",
+        "trap": "A 25% increase in efficiency does not mean a 25% fall in time.",
+        "seconds": 25,
+        "example": "A:B efficiency ratio is 3:2. A completes the same job in 12 days. Find B's completion time.",
+        "answer": "18",
+        "solution": "B time=12×3/2=18 days.",
+        "variant": {
+          "question": "A:B efficiency ratio is 5:4. A completes the same job in 16 days. Find B's completion time.",
+          "answer": "20",
+          "solution": "B time=16×5/4=20 days."
+        },
+        "advanced": {
+          "question": "A:B efficiency ratio is 7:3. A completes the same job in 15 days. Find B's completion time.",
+          "answer": "35",
+          "solution": "B time=15×7/3=35 days."
+        },
+        "check": {
+          "question": "A:B efficiency ratio is 4:5. A completes the same job in 20 days. Find B's completion time.",
+          "answer": "16",
+          "feedback": "B time=20×4/5=16 days."
+        }
+      },
+      {
+        "id": "QA01-32-4",
+        "title": "Percentage change in productivity",
+        "clue": "Percentage change in productivity",
+        "explanation": "If efficiency changes by p%, time for the same job is multiplied by 100/(100+p) for signed p>−100.",
+        "method": "Convert percentage change into a rate multiplier and invert it.",
+        "shortcut": "For +25% productivity, time becomes 4/5 of original.",
+        "trap": "Do not subtract the productivity percentage directly from time.",
+        "seconds": 30,
+        "example": "A job takes 20 days at usual efficiency. Productivity increases by 25%. Find new duration.",
+        "answer": "16",
+        "solution": "20×100/125=16 days.",
+        "variant": {
+          "question": "A job takes 24 days at usual efficiency. Productivity decreases by 20%. Find new duration.",
+          "answer": "30",
+          "solution": "24×100/80=30 days."
+        },
+        "advanced": {
+          "question": "A job takes 30 days at usual efficiency. Productivity increases by 50%. Find new duration.",
+          "answer": "20",
+          "solution": "30×100/150=20 days."
+        },
+        "check": {
+          "question": "A job takes 36 days at usual efficiency. Productivity decreases by 25%. Find new duration.",
+          "answer": "48",
+          "feedback": "36×100/75=48 days."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-33",
+    "title": "Combined work and missing rates",
+    "concepts": [
+      {
+        "id": "QA01-33-1",
+        "title": "Three workers together",
+        "clue": "Three workers together",
+        "explanation": "Independent additive rates combine as 1/a+1/b+1/c; total completion time is the reciprocal.",
+        "method": "Choose common work units, add all three efficiencies, and divide total by combined rate.",
+        "shortcut": "Compute rates only for workers actually working.",
+        "trap": "Do not average individual completion times.",
+        "seconds": 30,
+        "example": "A, B and C alone take 12, 18 and 36 days. Find days when all work together.",
+        "answer": "6",
+        "solution": "Total=36; daily units=3+2+1; time=6 days.",
+        "variant": {
+          "question": "A, B and C alone take 20, 30 and 60 days. Find days when all work together.",
+          "answer": "10",
+          "solution": "Total=60; daily units=3+2+1; time=10 days."
+        },
+        "advanced": {
+          "question": "A, B and C alone take 24, 24 and 12 days. Find days when all work together.",
+          "answer": "6",
+          "solution": "Total=24; daily units=1+1+2; time=6 days."
+        },
+        "check": {
+          "question": "A, B and C alone take 18, 36 and 36 days. Find days when all work together.",
+          "answer": "9",
+          "feedback": "Total=36; daily units=2+1+1; time=9 days."
+        }
+      },
+      {
+        "id": "QA01-33-2",
+        "title": "Recovering an unknown worker's rate",
+        "clue": "Recovering an unknown worker's rate",
+        "explanation": "If A and B together finish in t days and A alone in a days, B rate=1/t−1/a.",
+        "method": "Subtract known individual rate from combined rate and invert.",
+        "shortcut": "B alone=at/(a−t) when a>t.",
+        "trap": "The combined time must be shorter than either positive individual time.",
+        "seconds": 35,
+        "example": "A alone takes 12 days; A and B together take 8 days. How many days for B alone?",
+        "answer": "24",
+        "solution": "12×8/(12−8)=24 days.",
+        "variant": {
+          "question": "A alone takes 20 days; A and B together take 12 days. How many days for B alone?",
+          "answer": "30",
+          "solution": "20×12/(20−12)=30 days."
+        },
+        "advanced": {
+          "question": "A alone takes 30 days; A and B together take 18 days. How many days for B alone?",
+          "answer": "45",
+          "solution": "30×18/(30−18)=45 days."
+        },
+        "check": {
+          "question": "A alone takes 24 days; A and B together take 16 days. How many days for B alone?",
+          "answer": "48",
+          "feedback": "24×16/(24−16)=48 days."
+        }
+      },
+      {
+        "id": "QA01-33-3",
+        "title": "Pairwise worker combinations",
+        "clue": "Pairwise worker combinations",
+        "explanation": "If AB, BC and CA rates are known, total individual rate=(rAB+rBC+rCA)/2. A rate=(rAB+rCA−rBC)/2.",
+        "method": "Convert times into rates before combining; each individual appears in two pairs.",
+        "shortcut": "Use common work units for all three pair times.",
+        "trap": "Subtract pair rates, not pair completion times.",
+        "seconds": 40,
+        "example": "On a 210-unit job, AB completes in 42 days, BC in 30 days and CA in 35 days. Find A's daily work units.",
+        "answer": "2",
+        "solution": "A=(5+6−7)/2=2 units/day.",
+        "variant": {
+          "question": "On a 504-unit job, AB completes in 72 days, BC in 56 days and CA in 63 days. Find A's daily work units.",
+          "answer": "3",
+          "solution": "A=(7+8−9)/2=3 units/day."
+        },
+        "advanced": {
+          "question": "On a 1680-unit job, AB completes in 168 days, BC in 120 days and CA in 140 days. Find A's daily work units.",
+          "answer": "4",
+          "solution": "A=(10+12−14)/2=4 units/day."
+        },
+        "check": {
+          "question": "On a 2688-unit job, AB completes in 224 days, BC in 168 days and CA in 192 days. Find A's daily work units.",
+          "answer": "5",
+          "feedback": "A=(12+14−16)/2=5 units/day."
+        }
+      },
+      {
+        "id": "QA01-33-4",
+        "title": "Work completed in a partial period",
+        "clue": "Work completed in a partial period",
+        "explanation": "If a worker's solo time is a days, d days completes d/a of the job. Remaining fraction=1−d/a.",
+        "method": "Multiply the daily rate by elapsed time; subtract from total work.",
+        "shortcut": "With integer work units, compute remaining units directly.",
+        "trap": "A worker cannot complete more than the stated job unless extra work is explicitly allowed.",
+        "seconds": 25,
+        "example": "A alone takes 20 days. After working 7 days, what percentage of the job remains?",
+        "answer": "65",
+        "solution": "100×(20−7)/20=65%.",
+        "variant": {
+          "question": "A alone takes 16 days. After working 4 days, what percentage of the job remains?",
+          "answer": "75",
+          "solution": "100×(16−4)/16=75%."
+        },
+        "advanced": {
+          "question": "A alone takes 25 days. After working 9 days, what percentage of the job remains?",
+          "answer": "64",
+          "solution": "100×(25−9)/25=64%."
+        },
+        "check": {
+          "question": "A alone takes 40 days. After working 18 days, what percentage of the job remains?",
+          "answer": "55",
+          "feedback": "100×(40−18)/40=55%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-34",
+    "title": "Changing workers and alternating schedules",
+    "concepts": [
+      {
+        "id": "QA01-34-1",
+        "title": "One worker leaves before completion",
+        "clue": "One worker leaves before completion",
+        "explanation": "Split the timeline into phases. Subtract work done together, then divide remaining work by the continuing worker's rate.",
+        "method": "Use W−d(rA+rB) to find remaining work after d days.",
+        "shortcut": "Keep elapsed time separate from remaining time.",
+        "trap": "Do not assume both workers stay until the end.",
+        "seconds": 40,
+        "example": "A and B alone take 12 and 24 days. Both work for 4 days, then B leaves. How many additional days does A need?",
+        "answer": "6",
+        "solution": "Remaining=1−4(1/12+1/24); A's remaining time=12×remaining=6 days.",
+        "variant": {
+          "question": "A and B alone take 20 and 30 days. Both work for 6 days, then B leaves. How many additional days does A need?",
+          "answer": "10",
+          "solution": "Remaining=1−6(1/20+1/30); A's remaining time=20×remaining=10 days."
+        },
+        "advanced": {
+          "question": "A and B alone take 18 and 36 days. Both work for 6 days, then B leaves. How many additional days does A need?",
+          "answer": "9",
+          "solution": "Remaining=1−6(1/18+1/36); A's remaining time=18×remaining=9 days."
+        },
+        "check": {
+          "question": "A and B alone take 24 and 48 days. Both work for 8 days, then B leaves. How many additional days does A need?",
+          "answer": "12",
+          "feedback": "Remaining=1−8(1/24+1/48); A's remaining time=24×remaining=12 days."
+        }
+      },
+      {
+        "id": "QA01-34-2",
+        "title": "Worker joins after a delay",
+        "clue": "Worker joins after a delay",
+        "explanation": "Work done by A before B joins is d/a. Remaining job is completed at combined rate.",
+        "method": "Subtract first phase, divide by combined rate, add first phase if total duration is requested.",
+        "shortcut": "Use integer work units to avoid fraction arithmetic.",
+        "trap": "Clarify whether the question asks total time or additional time.",
+        "seconds": 40,
+        "example": "A alone takes 12 days; B alone takes 24. A starts and works 3 days alone, then B joins. Find additional days together.",
+        "answer": "6",
+        "solution": "Remaining=1−3/12; additional time=remaining/(1/12+1/24)=6.",
+        "variant": {
+          "question": "A alone takes 20 days; B alone takes 30. A starts and works 5 days alone, then B joins. Find additional days together.",
+          "answer": "9",
+          "solution": "Remaining=1−5/20; additional time=remaining/(1/20+1/30)=9."
+        },
+        "advanced": {
+          "question": "A alone takes 18 days; B alone takes 36. A starts and works 6 days alone, then B joins. Find additional days together.",
+          "answer": "8",
+          "solution": "Remaining=1−6/18; additional time=remaining/(1/18+1/36)=8."
+        },
+        "check": {
+          "question": "A alone takes 24 days; B alone takes 24. A starts and works 8 days alone, then B joins. Find additional days together.",
+          "answer": "8",
+          "feedback": "Remaining=1−8/24; additional time=remaining/(1/24+1/24)=8."
+        }
+      },
+      {
+        "id": "QA01-34-3",
+        "title": "Alternate-day work with full cycles",
+        "clue": "Alternate-day work with full cycles",
+        "explanation": "For A and B alternating whole days, a full two-day cycle completes rA+rB. Count full cycles, then handle the residual day.",
+        "method": "Use integer total work and daily efficiencies; subtract completed cycles before calculating last-day fraction.",
+        "shortcut": "If remaining work is less than next day's capacity, divide residual by that day's rate.",
+        "trap": "Do not average rates blindly; order and partial final days matter.",
+        "seconds": 45,
+        "example": "A does 6 units/day and B 4 units/day. They alternate days starting with A, on a 25-unit job. Find total days, allowing fractional final day. Round to 2 decimal places.",
+        "answer": "4.83",
+        "solution": "Each two-day cycle=10 units. Apply full cycles, then 6 units/day for A and 4 for B in order; completion=4.83 days. Rounded: 4.83.",
+        "variant": {
+          "question": "A does 8 units/day and B 4 units/day. They alternate days starting with A, on a 32-unit job. Find total days, allowing fractional final day.",
+          "answer": "5",
+          "solution": "Each two-day cycle=12 units. Apply full cycles, then 8 units/day for A and 4 for B in order; completion=5 days."
+        },
+        "advanced": {
+          "question": "A does 5 units/day and B 10 units/day. They alternate days starting with A, on a 35-unit job. Find total days, allowing fractional final day.",
+          "answer": "5",
+          "solution": "Each two-day cycle=15 units. Apply full cycles, then 5 units/day for A and 10 for B in order; completion=5 days."
+        },
+        "check": {
+          "question": "A does 12 units/day and B 6 units/day. They alternate days starting with A, on a 45-unit job. Find total days, allowing fractional final day.",
+          "answer": "4.75",
+          "feedback": "Each two-day cycle=18 units. Apply full cycles, then 12 units/day for A and 6 for B in order; completion=4.75 days."
+        }
+      },
+      {
+        "id": "QA01-34-4",
+        "title": "Fixed rotating worker schedule",
+        "clue": "Fixed rotating worker schedule",
+        "explanation": "For a repeating schedule, calculate work per cycle using the rates and days actually worked. Handle leftover units in chronological order.",
+        "method": "Sum each phase's capacity within the cycle and account for the final partial phase.",
+        "shortcut": "Use a timeline for nonuniform shifts.",
+        "trap": "A cycle average is valid only for complete cycles.",
+        "seconds": 45,
+        "example": "A does 4 units/day for 2 consecutive days, then B does 8 units on the next day, repeating. A starts a 24-unit job. Find days to finish.",
+        "answer": "5",
+        "solution": "Cycle=3 days, capacity=16. Count cycles and remaining A/B work in sequence; total=5 days.",
+        "variant": {
+          "question": "A does 6 units/day for 2 consecutive days, then B does 12 units on the next day, repeating. A starts a 42-unit job. Find days to finish.",
+          "answer": "5.5",
+          "solution": "Cycle=3 days, capacity=24. Count cycles and remaining A/B work in sequence; total=5.5 days."
+        },
+        "advanced": {
+          "question": "A does 5 units/day for 3 consecutive days, then B does 10 units on the next day, repeating. A starts a 35-unit job. Find days to finish.",
+          "answer": "6",
+          "solution": "Cycle=4 days, capacity=25. Count cycles and remaining A/B work in sequence; total=6 days."
+        },
+        "check": {
+          "question": "A does 8 units/day for 2 consecutive days, then B does 16 units on the next day, repeating. A starts a 40-unit job. Find days to finish.",
+          "answer": "4",
+          "feedback": "Cycle=3 days, capacity=32. Count cycles and remaining A/B work in sequence; total=4 days."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-35",
+    "title": "Worker-days and hours",
+    "concepts": [
+      {
+        "id": "QA01-35-1",
+        "title": "Workers and days",
+        "clue": "Workers and days",
+        "explanation": "For equal productivity and hours, total work is proportional to workers×days. For fixed job, workers×days stays constant.",
+        "method": "Multiply original workforce by days, divide by new workforce.",
+        "shortcut": "More equal-rate workers require fewer days.",
+        "trap": "Do not assume constant output if job size changes.",
+        "seconds": 25,
+        "example": "At identical efficiency, 12 workers finish a job in 20 days. How many days for 15 workers?",
+        "answer": "16",
+        "solution": "12×20/15=16 days.",
+        "variant": {
+          "question": "At identical efficiency, 18 workers finish a job in 16 days. How many days for 24 workers?",
+          "answer": "12",
+          "solution": "18×16/24=12 days."
+        },
+        "advanced": {
+          "question": "At identical efficiency, 25 workers finish a job in 12 days. How many days for 20 workers?",
+          "answer": "15",
+          "solution": "25×12/20=15 days."
+        },
+        "check": {
+          "question": "At identical efficiency, 30 workers finish a job in 18 days. How many days for 45 workers?",
+          "answer": "12",
+          "feedback": "30×18/45=12 days."
+        }
+      },
+      {
+        "id": "QA01-35-2",
+        "title": "Workers, days and hours",
+        "clue": "Workers, days and hours",
+        "explanation": "Under constant hourly productivity, work ∝ workers×days×hours/day.",
+        "method": "Equate worker-hours for identical jobs, and solve unknown dimension.",
+        "shortcut": "Cancel common factors before multiplication.",
+        "trap": "Daily productivity depends on working hours in this model.",
+        "seconds": 35,
+        "example": "12 workers work 8 hours/day for 20 days. How many days for 16 equally efficient workers at 6 hours/day for the same job?",
+        "answer": "20",
+        "solution": "12×20×8/(16×6)=20 days.",
+        "variant": {
+          "question": "15 workers work 8 hours/day for 12 days. How many days for 20 equally efficient workers at 6 hours/day for the same job?",
+          "answer": "12",
+          "solution": "15×12×8/(20×6)=12 days."
+        },
+        "advanced": {
+          "question": "18 workers work 6 hours/day for 15 days. How many days for 15 equally efficient workers at 9 hours/day for the same job?",
+          "answer": "12",
+          "solution": "18×15×6/(15×9)=12 days."
+        },
+        "check": {
+          "question": "24 workers work 5 hours/day for 10 days. How many days for 20 equally efficient workers at 6 hours/day for the same job?",
+          "answer": "10",
+          "feedback": "24×10×5/(20×6)=10 days."
+        }
+      },
+      {
+        "id": "QA01-35-3",
+        "title": "Different-sized jobs and team productivity",
+        "clue": "Different-sized jobs and team productivity",
+        "explanation": "Output=worker count×hours×days×individual hourly rate. Scale output proportionally when multiple dimensions change.",
+        "method": "Find old output per worker-hour, then multiply new worker-hours.",
+        "shortcut": "Separate changed job size from changed workforce.",
+        "trap": "Assume identical worker efficiency only when stated.",
+        "seconds": 35,
+        "example": "10 workers produce 600 units in 5 days at 6 h/day. How many units can 15 equally efficient workers produce in 4 days at 8 h/day?",
+        "answer": "960",
+        "solution": "Per worker-hour=600/(10×5×6)=2; output=15×4×8×2=960.",
+        "variant": {
+          "question": "12 workers produce 720 units in 4 days at 5 h/day. How many units can 10 equally efficient workers produce in 6 days at 6 h/day?",
+          "answer": "1080",
+          "solution": "Per worker-hour=720/(12×4×5)=3; output=10×6×6×3=1080."
+        },
+        "advanced": {
+          "question": "8 workers produce 672 units in 6 days at 7 h/day. How many units can 14 equally efficient workers produce in 4 days at 6 h/day?",
+          "answer": "672",
+          "solution": "Per worker-hour=672/(8×6×7)=2; output=14×4×6×2=672."
+        },
+        "check": {
+          "question": "15 workers produce 1440 units in 3 days at 8 h/day. How many units can 10 equally efficient workers produce in 5 days at 6 h/day?",
+          "answer": "1200",
+          "feedback": "Per worker-hour=1440/(15×3×8)=4; output=10×5×6×4=1200."
+        }
+      },
+      {
+        "id": "QA01-35-4",
+        "title": "Workforce changes mid-project",
+        "clue": "Workforce changes mid-project",
+        "explanation": "Convert each phase to worker-days for equal daily efficiency. Subtract completed worker-days, divide remaining work by final workforce.",
+        "method": "Compute required total worker-days and completed worker-days separately.",
+        "shortcut": "A workforce increase changes future capacity, not past completed work.",
+        "trap": "Do not multiply all days by the final workforce.",
+        "seconds": 40,
+        "example": "20 workers can finish a job in 18 days. After 6 days, team size changes to 30 workers of equal efficiency. Find additional days.",
+        "answer": "8",
+        "solution": "Total=360 worker-days; done=120; remaining=240/30=8 days.",
+        "variant": {
+          "question": "24 workers can finish a job in 20 days. After 5 days, team size changes to 30 workers of equal efficiency. Find additional days.",
+          "answer": "12",
+          "solution": "Total=480 worker-days; done=120; remaining=360/30=12 days."
+        },
+        "advanced": {
+          "question": "15 workers can finish a job in 24 days. After 8 days, team size changes to 20 workers of equal efficiency. Find additional days.",
+          "answer": "12",
+          "solution": "Total=360 worker-days; done=120; remaining=240/20=12 days."
+        },
+        "check": {
+          "question": "30 workers can finish a job in 16 days. After 4 days, team size changes to 45 workers of equal efficiency. Find additional days.",
+          "answer": "8",
+          "feedback": "Total=480 worker-days; done=120; remaining=360/45=8 days."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-36",
+    "title": "Wages and advanced productivity",
+    "concepts": [
+      {
+        "id": "QA01-36-1",
+        "title": "Wages proportional to completed work",
+        "clue": "Wages proportional to completed work",
+        "explanation": "When wages are distributed by contribution at the same pay per work unit, share is proportional to efficiency×working time.",
+        "method": "Compute each person's work units, then divide total wages in that ratio.",
+        "shortcut": "Cancel common factors from the contribution ratio.",
+        "trap": "Equal days do not imply equal wages if productivity differs.",
+        "seconds": 30,
+        "example": "A produces 3 units/day for 10 days; B produces 5 units/day for 6 days. ₹6000 wages are split by output. Find A's share.",
+        "answer": "3000",
+        "solution": "Contribution ratio=30:30; A receives 6000×30/60=₹3000.",
+        "variant": {
+          "question": "A produces 4 units/day for 8 days; B produces 7 units/day for 4 days. ₹3000 wages are split by output. Find A's share.",
+          "answer": "1600",
+          "solution": "Contribution ratio=32:28; A receives 3000×32/60=₹1600."
+        },
+        "advanced": {
+          "question": "A produces 5 units/day for 12 days; B produces 8 units/day for 10 days. ₹5600 wages are split by output. Find A's share.",
+          "answer": "2400",
+          "solution": "Contribution ratio=60:80; A receives 5600×60/140=₹2400."
+        },
+        "check": {
+          "question": "A produces 6 units/day for 9 days; B produces 9 units/day for 8 days. ₹7560 wages are split by output. Find A's share.",
+          "answer": "3240",
+          "feedback": "Contribution ratio=54:72; A receives 7560×54/126=₹3240."
+        }
+      },
+      {
+        "id": "QA01-36-2",
+        "title": "Different daily working hours and efficiency",
+        "clue": "Different daily working hours and efficiency",
+        "explanation": "Work contribution = individual hourly rate×hours/day×days. Sum contributions for jointly completed work.",
+        "method": "Convert all efficiency figures to a common hourly basis.",
+        "shortcut": "Multiply hourly rates by hours before comparing daily efficiency.",
+        "trap": "Do not compare daily rates from shifts of different length without adjustment.",
+        "seconds": 40,
+        "example": "A produces 3 units/hour for 8 h/day, B 4 units/hour for 6 h/day. Find combined output in 5 days.",
+        "answer": "240",
+        "solution": "Daily output=3×8+4×6=48; total=240.",
+        "variant": {
+          "question": "A produces 5 units/hour for 6 h/day, B 6 units/hour for 8 h/day. Find combined output in 4 days.",
+          "answer": "312",
+          "solution": "Daily output=5×6+6×8=78; total=312."
+        },
+        "advanced": {
+          "question": "A produces 7 units/hour for 5 h/day, B 4 units/hour for 9 h/day. Find combined output in 6 days.",
+          "answer": "426",
+          "solution": "Daily output=7×5+4×9=71; total=426."
+        },
+        "check": {
+          "question": "A produces 8 units/hour for 6 h/day, B 10 units/hour for 4 h/day. Find combined output in 7 days.",
+          "answer": "616",
+          "feedback": "Daily output=8×6+10×4=88; total=616."
+        }
+      },
+      {
+        "id": "QA01-36-3",
+        "title": "Work and rest schedules",
+        "clue": "Work and rest schedules",
+        "explanation": "For fixed periodic work/rest blocks, cycle output equals work-rate×active time. Count completed cycles and finish on the next active block.",
+        "method": "Track elapsed calendar days including rests before completion.",
+        "shortcut": "Do not add rest after the job is already finished.",
+        "trap": "Assume no work occurs on rest days.",
+        "seconds": 45,
+        "example": "A works at 5 units/day for 3 days, rests for 1 days, and repeats. Starting with work, how many calendar days to finish 40 units?",
+        "answer": "10",
+        "solution": "Full cycles before final block=2, elapsed=8; remaining=10 units; total=10 days.",
+        "variant": {
+          "question": "A works at 6 units/day for 2 days, rests for 2 days, and repeats. Starting with work, how many calendar days to finish 30 units?",
+          "answer": "9",
+          "solution": "Full cycles before final block=2, elapsed=8; remaining=6 units; total=9 days."
+        },
+        "advanced": {
+          "question": "A works at 8 units/day for 4 days, rests for 1 days, and repeats. Starting with work, how many calendar days to finish 64 units?",
+          "answer": "9",
+          "solution": "Full cycles before final block=1, elapsed=5; remaining=32 units; total=9 days."
+        },
+        "check": {
+          "question": "A works at 10 units/day for 3 days, rests for 2 days, and repeats. Starting with work, how many calendar days to finish 75 units?",
+          "answer": "11.5",
+          "feedback": "Full cycles before final block=2, elapsed=10; remaining=15 units; total=11.5 days."
+        }
+      },
+      {
+        "id": "QA01-36-4",
+        "title": "Fractional job and scaled completion",
+        "clue": "Fractional job and scaled completion",
+        "explanation": "A team completing fraction f of a job in d days has rate f/d; full job takes d/f days if rate remains constant.",
+        "method": "Divide completed fraction by elapsed time; invert for total completion.",
+        "shortcut": "If f is a percentage, total days=100d/p.",
+        "trap": "Do not multiply elapsed time by the completed fraction.",
+        "seconds": 25,
+        "example": "A team completes 40% of a job in 8 days at constant rate. Find total days for the entire job.",
+        "answer": "20",
+        "solution": "8×100/40=20 days.",
+        "variant": {
+          "question": "A team completes 25% of a job in 6 days at constant rate. Find total days for the entire job.",
+          "answer": "24",
+          "solution": "6×100/25=24 days."
+        },
+        "advanced": {
+          "question": "A team completes 60% of a job in 18 days at constant rate. Find total days for the entire job.",
+          "answer": "30",
+          "solution": "18×100/60=30 days."
+        },
+        "check": {
+          "question": "A team completes 75% of a job in 15 days at constant rate. Find total days for the entire job.",
+          "answer": "20",
+          "feedback": "15×100/75=20 days."
+        }
+      }
+    ]
+  }
+]
