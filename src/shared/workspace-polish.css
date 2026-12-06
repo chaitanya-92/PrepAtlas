@@ -1,0 +1,46 @@
+/* Final workspace layer: shared spacing, readable hierarchy and stable controls. */
+:root{--workspace-gap:14px;--workspace-radius:10px}
+.app{grid-template-columns:230px minmax(0,1fr);grid-template-rows:56px minmax(0,1fr)}
+.app.collapsed{grid-template-columns:68px minmax(0,1fr)}
+.workspace{min-width:0;min-height:0;overflow:auto;scrollbar-gutter:stable;overscroll-behavior:contain}
+.workspace:has(>.learning-layout){overflow:hidden;scrollbar-gutter:auto}
+.page{width:100%;max-width:1440px;padding:20px;gap:var(--workspace-gap)}
+.topbar{gap:8px;min-width:0;white-space:nowrap;overflow:visible}
+.topbar .top-title{min-width:0;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}
+.topbar .spacer{min-width:0}
+.topbar .shell-timer{display:flex;align-items:center;gap:7px;flex:none;border:1px solid var(--border);border-radius:8px;padding:3px 8px 3px 3px}
+.topbar .shell-timer-toggle{padding:5px 8px;min-height:29px;border:0;background:var(--bg);font-size:11px}
+.topbar .shell-timer .study-clock{display:block;min-width:65px;font-variant-numeric:tabular-nums;font-size:12px;text-align:center}
+.topbar .search-launch{display:flex;gap:6px;min-width:0;flex:none}
+.topbar .profile-picker{min-width:100px;max-width:155px}
+.topbar .rd-nav-countdown{max-width:170px;overflow:hidden;text-overflow:ellipsis;display:block}
+.workspace-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.workspace-heading h1{font-size:25px;margin:0 0 5px}.workspace-heading p{margin:0;color:var(--muted);font-size:13px}.workspace-heading .eyebrow{margin:0 0 6px}
+.study-dashboard,.performance-workspace{display:grid;gap:var(--workspace-gap);min-width:0}
+.dashboard-hero,.dashboard-chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dashboard-next{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:155px}
+.dashboard-next h2{font-size:22px;margin:0;overflow-wrap:anywhere}.dashboard-next p{margin:0;color:var(--muted);font-size:12px}
+.dashboard-kicker{display:flex;align-items:center;gap:7px;color:var(--primary);font-size:11px;font-weight:650;letter-spacing:.045em}
+.dashboard-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.dashboard-countdown{display:grid;align-content:center;gap:10px}.dashboard-countdown .rd-countdown strong{font-size:30px}.dashboard-countdown .rd-countdown p{margin:0 0 8px}
+.dashboard-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.dashboard-metrics .metric{font-variant-numeric:tabular-nums;font-weight:600;font-size:24px;margin:8px 0}
+.dashboard-metrics .muted{font-size:12px}.dashboard-metrics small{font-size:11px}
+.dashboard-section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}.dashboard-section-head h2{margin:0 0 5px;font-size:16px}
+.dashboard-quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dashboard-quick{display:flex;justify-content:flex-start;align-items:center;gap:10px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;text-align:left;padding:12px;min-width:0}
+.dashboard-quick>svg{flex:none;color:var(--primary)}.dashboard-quick>svg:last-child{color:var(--muted);margin-left:auto}.dashboard-quick>span{min-width:0}.dashboard-quick strong{font-size:13px}.dashboard-quick small{font-size:11px;font-weight:400;margin-top:3px}
+.workspace-filter{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.workspace-filter button{font-size:12px}
+.workspace-table-tools{display:flex;align-items:center;gap:12px;margin:12px 0;flex-wrap:wrap}.workspace-table-tools>input{max-width:310px}.workspace-table-tools .inline{margin:0}.workspace-empty{padding:20px;text-align:center;color:var(--muted)}
+/* Do not stack CSS movement on layout-projection transforms. */
+.motion-choice-group .motion-choice:not(:disabled):active,.sidebar .sidebar-route:not(:disabled):active,.sidebar .sidebar-group-toggle:not(:disabled):active,.select-trigger:not(:disabled):active{transform:none}
+.motion-choice-group .motion-choice:not(:disabled):hover,.sidebar .sidebar-route:not(:disabled):hover{filter:none}
+.progress>span{transition:none!important}
+.choice-moving-hover,.sidebar-moving-hover{contain:layout paint}
+.dialog-content,.command-content{max-height:calc(100dvh - 32px);overflow:auto}
+.lesson-course p,.lesson-course .worked-steps,.lesson-course .solution-reveal p{line-height:1.6}
+@media(max-width:1250px){.topbar .search-launch kbd{display:none}.dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1079px){.app,.app.collapsed{grid-template-columns:68px minmax(0,1fr)}.shell-sidebar-toggle{display:none}.topbar .shell-search-label{display:none}.topbar .search-launch{padding:7px}.topbar .top-title{font-size:12px}.topbar .profile-picker{max-width:125px}}
+@media(max-width:820px){.dashboard-hero,.dashboard-chart-grid{grid-template-columns:minmax(0,1fr)}.topbar .rd-nav-countdown,.topbar .rd-countdown-empty{display:none}.topbar .shell-timer-toggle span{display:none}.page{padding:12px}.workspace-heading h1{font-size:22px}}
+@media(max-width:600px){.topbar{gap:5px;padding:0 7px}.topbar .top-title{display:none}.topbar .profile-picker{min-width:76px;max-width:100px}.dashboard-quick-grid{grid-template-columns:minmax(0,1fr)}.dashboard-metrics .metric{font-size:19px}.dashboard-metrics .panel{padding:10px}.workspace-heading h1{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.dropdown-surface[data-state],.sidebar-group-content[data-state],.accordion-content[data-state],.dialog-content,.command-content,.dialog-overlay{animation:none!important}.app{transition:none!important}}
+@media print{.workspace{overflow:visible;scrollbar-gutter:auto}.dashboard-actions,.dashboard-quick-grid,.workspace-filter,.workspace-table-tools{display:none}.page{max-width:none;padding:0}}
