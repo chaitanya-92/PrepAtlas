@@ -461,3 +461,12 @@ test('Grammar AIR 1 batch 3: prepositions, conjunctions, clauses and conditional
  assert.ok(slots.every(n=>n===9||n===10));assert.deepEqual(counts,{'VARC-GR-3-3':8,'VARC-GR-3-4':8,'VARC-GR-3-5':8,'VARC-GR-4-1':8,'VARC-GR-4-2':8,'VARC-GR-4-3':8});
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'grammar',title:'Grammar',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);for(const name of ['grammarAir1Batch1','grammarAir1Batch2','grammarAir1Batch3'])assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes(name));
 });
+
+test('Grammar AIR 1 batch 4: modifiers, parallelism, voice, reported speech, comparison, inversion, punctuation',()=>{
+ const bank=read('varc/grammar-air1-batch4.json'),prior=['grammar-practice',...Array.from({length:3},(_,i)=>'grammar-air1-batch'+(i+1))].flatMap(f=>read('varc/'+f+'.json')),ids=new Set(read('varc/grammar.json').flatMap(m=>m.concepts).map(c=>c.id)),slots=[0,0,0,0,0],counts={};
+ assert.equal(bank.length,56);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,234);assert.equal(new Set([...prior,...bank].map(q=>q.prompt+'\n'+q.options.slice().sort().join('|'))).size,234);
+ for(const q of [...prior,...bank]){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution&&Number.isFinite(q.expected)&&q.expected>0);}
+ for(const q of bank){slots[q.options.indexOf(q.answer)]++;assert.ok(q.solution.length>=65);assert.equal(q.source,'original-practice');counts[q.concept]=(counts[q.concept]||0)+1;}
+ assert.ok(slots.every(n=>n===11||n===12));assert.deepEqual(counts,{'VARC-GR-4-4':8,'VARC-GR-4-5':8,'VARC-GR-5-1':8,'VARC-GR-5-2':8,'VARC-GR-5-3':8,'VARC-GR-5-4':8,'VARC-GR-5-5':8});
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'grammar',title:'Grammar',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);for(let i=1;i<=4;i++)assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('grammarAir1Batch'+i));
+});
