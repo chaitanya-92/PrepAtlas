@@ -17,3 +17,6 @@ Ten concepts each have ten distinct timed MCQs. Direct integer arithmetic (inclu
 
 ### Unit digit and cyclicity batch
 Ten concepts have ten distinct timed MCQs each. Verify power endings by exact integer arithmetic, cycle-count questions by exhaustive enumeration, and nonzero product endings by direct removal of trailing zeros. Teach the distinction between a zero exponent and a zero exponent residue, noncoprime modulo-100 transients, and operation precedence. Solved examples include flow maps, calculation tables and a four-position cycle diagram. Some questions are parameter variants; AIR 1 readiness and difficulty calibration are not established.
+
+### Factorials and trailing zeros batch
+Eleven concepts each have ten distinct timed MCQs. Verify all 154 answers using direct exact factorials, integer division, repeated divisibility checks and direct searches. Teach Legendre valuations, composite-base bottlenecks, quotient/product valuations, exact-count plateaus and skipped values, minimum factorial divisibility, binomial coefficient valuations and nonzero endings. Include calculation tables and a trailing-zero step diagram. Some questions are parameter variants; AIR 1 readiness and difficulty calibration are not established.
