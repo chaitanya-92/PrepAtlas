@@ -791,3 +791,44 @@ test('Critical Reading AIR 1 batch 1: 45 original argument and inference questio
  }
  assert.equal(ids.size,75);assert.equal(keys.size,75);assert.equal(stems.size,135);assert.ok(lessons.every(c=>counts[c.id]===5));assert.deepEqual(slots,[9,9,9,9,9]);assert.deepEqual(difficulty,{Medium:15,Hard:30});assert.ok(kinds.every(k=>formats[k]===3));
 });
+
+
+test('Critical Reading final expansion: 160 timed questions and concept coverage audit',()=>{
+ const files=['critical-reading-practice',...Array.from({length:3},(_,i)=>'critical-reading-air1-batch'+(i+1))],bank=files.flatMap(f=>read('varc/'+f+'.json')),lessons=read('varc/critical-reading.json').flatMap(m=>m.concepts),audit=read('varc/critical-reading-coverage-audit.json'),policy=read('varc/air1-policy.json');
+ const kinds=['main-conclusion','argument-structure','claim-classification','necessary-assumption','deduction','supported-inference','strengthen','weaken','counterexample-alternative','causal-flaw','evidence-bias','logical-fallacy','author-stance','evaluate-evidence','mixed-critical-reading'];
+ const ids=new Set(),keys=new Set(),stems=new Set(lessons.flatMap(c=>[c.example,c.variant.question,c.advanced.question].map(s=>s.split('\n\n')[0]).concat(c.check.question))),counts={},difficulty={},sources={},formats={},positions=[0,0,0,0,0];
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8'),reg=index.match(/id:'critical-reading',title:'Critical Reading',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(reg);
+ for(let i=1;i<=3;i++)assert.ok(reg[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('criticalReadingAir1Batch'+i));
+ assert.equal(bank.length,160);assert.equal(bank.length,policy.chapterTargets['Critical Reading']);assert.equal(lessons.length,15);
+ for(const q of bank){const key=q.prompt+'\n'+q.options.slice().sort().join('|'),ci=lessons.findIndex(c=>c.id===q.concept&&c.title===q.type);assert.ok(ci>=0);assert.ok(!ids.has(q.id)&&!keys.has(key)&&!stems.has(q.prompt));ids.add(q.id);keys.add(key);stems.add(q.prompt);
+  assert.ok(q.prompt.length>70);assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution.length>35);assert.ok(Number.isFinite(q.expected)&&q.expected>0);
+  if(q.source==='original-practice'){assert.ok(q.prompt.length>=100&&q.solution.length>=100);assert.equal(q.reviewStatus,'author-reviewed');assert.equal(q.format,kinds[ci]);assert.ok(q.expected>=45&&q.expected<=65);}
+  counts[q.concept]=(counts[q.concept]||0)+1;difficulty[q.difficulty]=(difficulty[q.difficulty]||0)+1;positions[q.options.indexOf(q.answer)]++;sources[q.source||'unspecified']=(sources[q.source||'unspecified']||0)+1;formats[kinds[ci]]=(formats[kinds[ci]]||0)+1;
+ }
+ assert.equal(ids.size,160);assert.equal(keys.size,160);assert.equal(stems.size,220);assert.ok(lessons.every((c,i)=>counts[c.id]===(i<10?11:10)&&counts[c.id]>=policy.mastery.minimumFreshPerConcept));
+ assert.deepEqual(audit.concepts.map(c=>c.timedQuestions),lessons.map(c=>counts[c.id]));assert.deepEqual(audit.difficulty,difficulty);assert.deepEqual(audit.answerPositions,positions);assert.deepEqual(audit.sources,sources);assert.deepEqual(audit.formats,formats);assert.deepEqual(positions,[32,32,32,32,32]);assert.equal(audit.target,160);assert.equal(audit.timedQuestions,160);assert.equal(audit.status,'structural-coverage-complete');assert.equal(audit.checks.minimumQuestionsPerConcept,10);
+ for(const batch of [2,3]){const added=read('varc/critical-reading-air1-batch'+batch+'.json'),slots=[0,0,0,0,0],perConcept={},level={};assert.equal(added.length,batch===2?45:40);
+  for(const q of added){assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(['Medium','Hard'].includes(q.difficulty));slots[q.options.indexOf(q.answer)]++;perConcept[q.concept]=(perConcept[q.concept]||0)+1;level[q.difficulty]=(level[q.difficulty]||0)+1;}
+  assert.deepEqual(slots,Array(5).fill(batch===2?9:8));assert.deepEqual(level,batch===2?{Medium:15,Hard:30}:{Medium:6,Hard:34});assert.ok(lessons.every((c,i)=>perConcept[c.id]===(batch===2||i<10?3:2)));
+ }
+});
+
+test('VARC final structural audit: all registered banks, 2092 timed items and 154 covered concepts',()=>{
+ const audit=read('varc/varc-coverage-audit.json'),policy=read('varc/air1-policy.json'),index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ const imports=new Map(Array.from(index.matchAll(/import (\w+) from '\.\/varc\/([^']+\.json)'/g),m=>[m[1],m[2]]));
+ const registrations=Array.from(index.matchAll(/id:'([^']+)',title:'([^']+)',subject:'VARC',questions:\[([^\]]+)\]/g));
+ assert.equal(registrations.length,10);assert.equal(audit.chapters.length,10);assert.equal(audit.status,'planned-question-bank-structural-coverage-complete');
+ const globalIds=new Set(),conceptIds=new Set(),prefixes=new Set(),difficulty={Easy:0,Medium:0,Hard:0},sources={unspecified:0,'original-practice':0,'pyq-pattern-original':0};
+ let total=0,target=0,capped=0,min=Infinity,files=0;
+ for(const c of audit.chapters){
+  const reg=registrations.find(m=>m[1]===c.id&&m[2]===c.chapter);assert.ok(reg,c.chapter);const actualFiles=reg[3].split(',').map(s=>imports.get(s.trim().replace(/^\.\.\./,'')));assert.deepEqual(actualFiles,c.practiceFiles);files+=actualFiles.length;
+  const lessons=read('varc/'+c.id+'.json').flatMap(m=>m.concepts),ids=new Set(lessons.map(x=>x.id)),bank=actualFiles.flatMap(f=>read('varc/'+f)),counts={},keys=new Set(),chapterDifficulty={Easy:0,Medium:0,Hard:0},chapterSources={unspecified:0,'original-practice':0,'pyq-pattern-original':0};
+  assert.equal(c.target,policy.chapterTargets[c.chapter]);assert.equal(lessons.length,c.concepts);assert.equal(ids.size,c.concepts);for(const id of ids){assert.ok(!conceptIds.has(id));conceptIds.add(id);}
+  for(const q of bank){const key=(q.passage||'')+'\n'+q.prompt+'\n'+q.options.slice().sort().join('|');assert.ok(!globalIds.has(q.id),q.id);globalIds.add(q.id);assert.ok(!keys.has(key),q.id);keys.add(key);assert.ok(ids.has(q.concept),q.id);assert.equal(q.id.split('-')[0],c.idPrefix);assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution);assert.ok(Number.isFinite(q.expected)&&q.expected>0);
+   counts[q.concept]=(counts[q.concept]||0)+1;assert.ok(Object.hasOwn(chapterDifficulty,q.difficulty));chapterDifficulty[q.difficulty]++;difficulty[q.difficulty]++;const source=q.source||'unspecified';assert.ok(Object.hasOwn(chapterSources,source));chapterSources[source]++;sources[source]++;
+  }
+  const chapterMin=Math.min(...lessons.map(x=>counts[x.id]||0));assert.equal(chapterMin,c.minimumQuestionsPerConcept);assert.ok(chapterMin>=policy.mastery.minimumFreshPerConcept);assert.equal(bank.length,c.timedQuestions);assert.equal(keys.size,c.uniquePromptOptionIdentitiesWithinChapter);assert.equal(bank.length,c.uniqueQuestionIds);assert.equal(bank.length,c.validFiveOptionQuestions);assert.ok(bank.length>=c.target);assert.deepEqual(chapterDifficulty,c.difficulty);assert.deepEqual(chapterSources,c.sources);assert.ok(!prefixes.has(c.idPrefix));prefixes.add(c.idPrefix);
+  total+=bank.length;target+=c.target;capped+=Math.min(c.target,bank.length);min=Math.min(min,chapterMin);
+ }
+ assert.equal(total,2092);assert.equal(target,2090);assert.equal(capped,2090);assert.equal(conceptIds.size,154);assert.equal(globalIds.size,total);assert.equal(files,57);assert.equal(prefixes.size,10);assert.equal(audit.timedQuestions,total);assert.equal(audit.plannedTarget,target);assert.equal(audit.chapterCappedCoverage,capped);assert.equal(audit.totalConcepts,conceptIds.size);assert.equal(audit.completedChapters,10);assert.equal(audit.minimumQuestionsPerConcept,min);assert.deepEqual(audit.difficulty,difficulty);assert.deepEqual(audit.sources,sources);assert.equal(audit.checks.uniqueTimedQuestionIds,total);assert.ok(audit.checks.allPlannedChaptersMeetTarget&&audit.checks.allConceptsMeetMinimum);
+});
