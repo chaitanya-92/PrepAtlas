@@ -281,7 +281,7 @@ test('RC AIR 1 batch contains five intact longer original passages with checked 
  for(const q of bank){assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.ok(cs.has(q.concept)&&q.solution.length>80&&q.expected>0);assert.equal(q.source,'pyq-pattern-original');assert.equal(q.passageWordCount,q.passage.split(/\s+/).length);for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id))}
  assert.deepEqual(slots,[5,5,5,5,5]);assert.equal(audit.items.length,9);assert.ok(audit.items.every(q=>q.officialKeyStatus==='unverified'&&!q.imported));assert.ok(audit.items.some(q=>q.localJudgment===null));
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8'),ui=readFileSync(new URL('../src/features/Practice.tsx',import.meta.url),'utf8');
- assert.ok(index.includes('[...readingPractice,...readingAir1Practice,...readingAir1Batch2,...readingAir1Batch3,...readingAir1Batch4,...readingAir1Batch5,...readingAir1Batch6,...readingAir1Batch7]'));assert.ok(ui.includes("rcCount==='all'?rcGroups.length:Number(rcCount)"));assert.ok(ui.includes('RC PYQ and external benchmark resources'));
+ assert.ok(index.includes('[...readingPractice,...readingAir1Practice,...readingAir1Batch2,...readingAir1Batch3,...readingAir1Batch4,...readingAir1Batch5,...readingAir1Batch6,...readingAir1Batch7,...readingAir1Batch8]'));assert.ok(ui.includes("rcCount==='all'?rcGroups.length:Number(rcCount)"));assert.ok(ui.includes('RC PYQ and external benchmark resources'));
 });
 
 test('RC batch 2: short and standalone passages with balanced five-option keys',()=>{
@@ -340,4 +340,13 @@ test('RC batch 7: five mixed-domain passages, statement keys and argument evalua
  assert.equal(groups.size,5);assert.equal(new Set(bank.map(q=>q.genre)).size,5);for(const qs of groups.values()){assert.equal(qs.length,5);assert.equal(qs.filter(q=>q.format==='statement-combination').length,1);assert.equal(qs.reduce((s,q)=>s+q.expected,0),290);}
  assert.deepEqual(slots,[5,5,5,5,5]);assert.equal(bank.filter(q=>q.format==='strengthen').length,2);assert.equal(bank.filter(q=>q.format==='weaken').length,1);
  const observation=read('varc/rc-source-format-batch7.json');assert.equal(observation.status,'format-observation-only');
+});
+
+test('RC batch 8: six speed sets with references, assumptions and close-option elimination',()=>{
+ const bank=read('varc/reading-air1-batch8.json'),prior=['reading-practice','reading-air1-practice','reading-air1-batch2','reading-air1-batch3','reading-air1-batch4','reading-air1-batch5','reading-air1-batch6','reading-air1-batch7'].flatMap(f=>read('varc/'+f+'.json'));
+ const ids=new Set(read('varc/reading-comprehension.json').flatMap(m=>m.concepts).map(c=>c.id)),registry=read('varc/pyq-sources.json'),groups=new Map(),slots=[0,0,0,0,0];
+ assert.equal(bank.length,30);assert.equal(new Set([...prior,...bank].map(q=>q.id)).size,217);
+ for(const q of bank){assert.ok(ids.has(q.concept));assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));slots[q.options.indexOf(q.answer)]++;assert.equal(q.source,'pyq-pattern-original');assert.equal(q.passageWordCount,q.passage.trim().split(/\s+/).length);assert.ok(q.passageWordCount>=185&&q.passageWordCount<=290&&q.solution.length>=85&&q.expected>0);for(const id of q.benchmarkSourceIds)assert.ok(registry.sources.some(s=>s.id===id));groups.set(q.passage,[...(groups.get(q.passage)||[]),q]);}
+ assert.equal(groups.size,6);assert.equal(new Set(bank.map(q=>q.genre)).size,6);for(const qs of groups.values()){assert.equal(qs.length,5);assert.deepEqual(qs.map(q=>q.format),['factual','contextual-vocabulary','reference-and-cohesion','assumption','close-option']);assert.equal(qs.reduce((s,q)=>s+q.expected,0),235);}
+ assert.deepEqual(slots,[6,6,6,6,6]);assert.equal(new Set(bank.map(q=>q.passageTitle+' '+q.prompt)).size,30);
 });
