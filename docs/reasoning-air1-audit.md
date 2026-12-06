@@ -29,3 +29,6 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 
 ## Unlabelled mixed AR batch
 10 concepts, 200 timed MCQs and 40 lesson exercises; 983 total AR timed items. Unlabelled series, analogy, matrices and classification are checked for unique keys within finite tested rule families (not all conceivable mathematical rules). Freeform triangles and squares include all line intersections, including fractional-coordinate corners. Geometry solver uses actual segments and an independent intersection/straight-path verifier. New strict unseen advanced sectional selects one question from each of ten concepts in seven minutes and stops if any concept pool is exhausted; 20 disjoint balanced tests from an untouched bank. Review now re-renders question diagrams. Independent educator/PYQ review and broader pattern families remain outstanding.
+
+## Multi-object visual mastery and speed batch
+10 concepts, 200 timed items, 40 lesson exercises. Total 1,183 timed AR questions. Orbit renderer: eight positions, sizes, shading, arrows, nested and overlapping shapes. Independent checks verify keys and option encoding. Five-concept speed drill: 125-second shared timer, 20 non-overlapping five-question drills from untouched pools. Timing and difficulty provisional. Batch 6 restored on current main after PR #6 merged before its commit reached the PR.
