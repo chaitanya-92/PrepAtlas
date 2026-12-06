@@ -2658,5 +2658,765 @@
     "solution": "Candidates and HCF: 97→1. Minimum=1.",
     "source": "original-training",
     "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P11",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Count integers from 20 through 350 that leave remainder 2 on division by 5 and 3 on division by 6, but are not divisible by 7.",
+    "options": [
+      10,
+      11,
+      9,
+      12,
+      8
+    ],
+    "answer": 10,
+    "solution": "First residue=27 modulo 30. In the range 11 satisfy both conditions; 1 are excluded by divisibility by 7. Answer=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P12",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Count integers from 27 through 410 that leave remainder 2 on division by 6 and 3 on division by 7, but are not divisible by 7.",
+    "options": [
+      8,
+      9,
+      10,
+      11,
+      7
+    ],
+    "answer": 9,
+    "solution": "First residue=38 modulo 42. In the range 9 satisfy both conditions; 0 are excluded by divisibility by 7. Answer=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P13",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Count integers from 34 through 470 that leave remainder 2 on division by 7 and 3 on division by 8, but are not divisible by 7.",
+    "options": [
+      7,
+      9,
+      8,
+      10,
+      6
+    ],
+    "answer": 8,
+    "solution": "First residue=51 modulo 56. In the range 8 satisfy both conditions; 0 are excluded by divisibility by 7. Answer=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-1-P14",
+    "concept": "QA02-37-1",
+    "type": "Combined remainders with exclusions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Count integers from 41 through 530 that leave remainder 2 on division by 8 and 3 on division by 9, but are not divisible by 7.",
+    "options": [
+      7,
+      5,
+      8,
+      6,
+      4
+    ],
+    "answer": 6,
+    "solution": "First residue=66 modulo 72. In the range 7 satisfy both conditions; 1 are excluded by divisibility by 7. Answer=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P11",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Two positive integers have HCF 4 and LCM 720. Find the smaller integer in the pair having the least possible sum.",
+    "options": [
+      80,
+      4,
+      52,
+      40,
+      36
+    ],
+    "answer": 36,
+    "solution": "Write integers as 4x, 4y, with xy=180 and gcd(x,y)=1. Closest coprime pair is 9, 20; smaller integer=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P12",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Two positive integers have HCF 6 and LCM 1512. Find the smaller integer in the pair having the least possible sum.",
+    "options": [
+      54,
+      168,
+      6,
+      90,
+      60
+    ],
+    "answer": 54,
+    "solution": "Write integers as 6x, 6y, with xy=252 and gcd(x,y)=1. Closest coprime pair is 9, 28; smaller integer=54.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P13",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Two positive integers have HCF 8 and LCM 3360. Find the smaller integer in the pair having the least possible sum.",
+    "options": [
+      168,
+      160,
+      8,
+      161,
+      159
+    ],
+    "answer": 160,
+    "solution": "Write integers as 8x, 8y, with xy=420 and gcd(x,y)=1. Closest coprime pair is 20, 21; smaller integer=160.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-2-P14",
+    "concept": "QA02-37-2",
+    "type": "HCF–LCM pairs with minimum sum",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Two positive integers have HCF 10 and LCM 6600. Find the smaller integer in the pair having the least possible sum.",
+    "options": [
+      330,
+      10,
+      200,
+      250,
+      210
+    ],
+    "answer": 200,
+    "solution": "Write integers as 10x, 10y, with xy=660 and gcd(x,y)=1. Closest coprime pair is 20, 33; smaller integer=200.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P11",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "How many positive square divisors d greater than 1 of 18000 have a terminating decimal reciprocal?",
+    "options": [
+      6,
+      7,
+      20,
+      5,
+      4
+    ],
+    "answer": 5,
+    "solution": "N=2^4×5^3×3². Only even powers of 2 and 5 qualify. Count=(3)(2)−1=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P12",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "How many positive square divisors d greater than 1 of 180000 have a terminating decimal reciprocal?",
+    "options": [
+      9,
+      10,
+      30,
+      7,
+      8
+    ],
+    "answer": 8,
+    "solution": "N=2^5×5^4×3². Only even powers of 2 and 5 qualify. Count=(3)(3)−1=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P13",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "How many positive square divisors d greater than 1 of 1800000 have a terminating decimal reciprocal?",
+    "options": [
+      11,
+      12,
+      13,
+      42,
+      10
+    ],
+    "answer": 11,
+    "solution": "N=2^6×5^5×3². Only even powers of 2 and 5 qualify. Count=(4)(3)−1=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-37-3-P14",
+    "concept": "QA02-37-3",
+    "type": "Square divisors and terminating decimals",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "How many positive square divisors d greater than 1 of 144000 have a terminating decimal reciprocal?",
+    "options": [
+      8,
+      7,
+      9,
+      32,
+      6
+    ],
+    "answer": 7,
+    "solution": "N=2^7×5^3×3². Only even powers of 2 and 5 qualify. Count=(4)(2)−1=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P11",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Count perfect-square positive divisors of 30! that use only primes 2 and 5 and are divisible by 10^2.",
+    "options": [
+      40,
+      38,
+      39,
+      150,
+      41
+    ],
+    "answer": 39,
+    "solution": "Prime valuations are 26,7. Even exponents must be at least 2; count=(13)(3)=39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P12",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Count perfect-square positive divisors of 35! that use only primes 2 and 5 and are divisible by 10^3.",
+    "options": [
+      46,
+      44,
+      180,
+      45,
+      64
+    ],
+    "answer": 45,
+    "solution": "Prime valuations are 32,8. Even exponents must be at least 4; count=(15)(3)=45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P13",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Count perfect-square positive divisors of 40! that use only primes 2 and 5 and are divisible by 10^4.",
+    "options": [
+      55,
+      53,
+      210,
+      76,
+      54
+    ],
+    "answer": 54,
+    "solution": "Prime valuations are 38,9. Even exponents must be at least 4; count=(18)(3)=54.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-1-P14",
+    "concept": "QA02-38-1",
+    "type": "Factorial valuations and restricted square divisors",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Count perfect-square positive divisors of 45! that use only primes 2 and 5 and are divisible by 10^2.",
+    "options": [
+      100,
+      101,
+      99,
+      360,
+      102
+    ],
+    "answer": 100,
+    "solution": "Prime valuations are 41,10. Even exponents must be at least 2; count=(20)(5)=100.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P11",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of the product of all integers from 19 through 27, inclusive.",
+    "options": [
+      0,
+      6,
+      2,
+      4,
+      8
+    ],
+    "answer": 6,
+    "solution": "The product is 27!/18!. Remove 3 trailing zeros (pairs of 2 and 5); the remaining product ends in 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P12",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of the product of all integers from 25 through 34, inclusive.",
+    "options": [
+      0,
+      4,
+      2,
+      6,
+      8
+    ],
+    "answer": 2,
+    "solution": "The product is 34!/24!. Remove 3 trailing zeros (pairs of 2 and 5); the remaining product ends in 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P13",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of the product of all integers from 31 through 41, inclusive.",
+    "options": [
+      0,
+      2,
+      6,
+      4,
+      8
+    ],
+    "answer": 4,
+    "solution": "The product is 41!/30!. Remove 2 trailing zeros (pairs of 2 and 5); the remaining product ends in 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-2-P14",
+    "concept": "QA02-38-2",
+    "type": "Factorial quotient and last nonzero digit",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last nonzero decimal digit of the product of all integers from 37 through 48, inclusive.",
+    "options": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "answer": 8,
+    "solution": "The product is 48!/36!. Remove 2 trailing zeros (pairs of 2 and 5); the remaining product ends in 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P11",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the smallest positive integer m for which 60m is a perfect cube and is divisible by 10^2.",
+    "options": [
+      450,
+      900,
+      2250,
+      50,
+      3600
+    ],
+    "answer": 450,
+    "solution": "N=2^2×5^1×3. Target exponents are 3,3,3. Multiply by 2^1×5^2×3²=450.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P12",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the smallest positive integer m for which 600m is a perfect cube and is divisible by 10^3.",
+    "options": [
+      90,
+      45,
+      225,
+      5,
+      360
+    ],
+    "answer": 45,
+    "solution": "N=2^3×5^2×3. Target exponents are 3,3,3. Multiply by 2^0×5^1×3²=45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P13",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the smallest positive integer m for which 6000m is a perfect cube and is divisible by 10^4.",
+    "options": [
+      9000,
+      22500,
+      4500,
+      500,
+      36000
+    ],
+    "answer": 4500,
+    "solution": "N=2^4×5^3×3. Target exponents are 6,6,3. Multiply by 2^2×5^3×3²=4500.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-38-3-P14",
+    "concept": "QA02-38-3",
+    "type": "Perfect cubes with trailing-zero constraints",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the smallest positive integer m for which 480m is a perfect cube and is divisible by 10^5.",
+    "options": [
+      112500,
+      281250,
+      6250,
+      56250,
+      450000
+    ],
+    "answer": 56250,
+    "solution": "N=2^5×5^1×3. Target exponents are 6,6,3. Multiply by 2^1×5^5×3²=56250.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P11",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the last two decimal digits of 17^(3^3+1), expressed as an integer from 0 to 99.",
+    "options": [
+      73,
+      1,
+      17,
+      99,
+      41
+    ],
+    "answer": 41,
+    "solution": "Since gcd(17,100)=1, reduce exponent 28 modulo 40 to 28. Modular exponentiation gives 41.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P12",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the last two decimal digits of 19^(4^4+1), expressed as an integer from 0 to 99.",
+    "options": [
+      39,
+      81,
+      1,
+      19,
+      99
+    ],
+    "answer": 39,
+    "solution": "Since gcd(19,100)=1, reduce exponent 257 modulo 40 to 17. Modular exponentiation gives 39.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P13",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the last two decimal digits of 23^(5^5+1), expressed as an integer from 0 to 99.",
+    "options": [
+      43,
+      89,
+      1,
+      23,
+      99
+    ],
+    "answer": 89,
+    "solution": "Since gcd(23,100)=1, reduce exponent 3126 modulo 40 to 6. Modular exponentiation gives 89.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-1-P14",
+    "concept": "QA02-39-1",
+    "type": "Power towers and last two digits",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the last two decimal digits of 27^(6^3+1), expressed as an integer from 0 to 99.",
+    "options": [
+      61,
+      1,
+      47,
+      27,
+      99
+    ],
+    "answer": 47,
+    "solution": "Since gcd(27,100)=1, reduce exponent 217 modulo 40 to 17. Modular exponentiation gives 47.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P11",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative integer to add to the sum of the first 12 positive powers of 3 so the result is divisible by both 8 and 9.",
+    "options": [
+      48,
+      72,
+      25,
+      24,
+      23
+    ],
+    "answer": 24,
+    "solution": "LCM=72; sum of residues modulo 72 is 48. Correction=(72−48) mod 72=24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P12",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative integer to add to the sum of the first 15 positive powers of 4 so the result is divisible by both 9 and 10.",
+    "options": [
+      24,
+      90,
+      67,
+      65,
+      66
+    ],
+    "answer": 66,
+    "solution": "LCM=90; sum of residues modulo 90 is 24. Correction=(90−24) mod 90=66.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P13",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative integer to add to the sum of the first 18 positive powers of 5 so the result is divisible by both 10 and 11.",
+    "options": [
+      10,
+      100,
+      110,
+      11,
+      9
+    ],
+    "answer": 10,
+    "solution": "LCM=110; sum of residues modulo 110 is 100. Correction=(110−100) mod 110=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-39-2-P14",
+    "concept": "QA02-39-2",
+    "type": "Power sums and least divisibility correction",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative integer to add to the sum of the first 21 positive powers of 6 so the result is divisible by both 11 and 12.",
+    "options": [
+      6,
+      126,
+      132,
+      127,
+      125
+    ],
+    "answer": 126,
+    "solution": "LCM=132; sum of residues modulo 132 is 6. Correction=(132−6) mod 132=126.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P11",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the sum of all digits x valid in base 6 for which (2x3) in that base is divisible by 7 when interpreted as a decimal integer.",
+    "options": [
+      1,
+      6,
+      5,
+      0,
+      2
+    ],
+    "answer": 5,
+    "solution": "Decimal value=75+6x. Eligible digits: 5. Sum=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P12",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the sum of all digits x valid in base 7 for which (2x3) in that base is divisible by 8 when interpreted as a decimal integer.",
+    "options": [
+      1,
+      6,
+      0,
+      5,
+      2
+    ],
+    "answer": 5,
+    "solution": "Decimal value=101+7x. Eligible digits: 5. Sum=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P13",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the sum of all digits x valid in base 8 for which (2x3) in that base is divisible by 9 when interpreted as a decimal integer.",
+    "options": [
+      1,
+      7,
+      6,
+      0,
+      5
+    ],
+    "answer": 5,
+    "solution": "Decimal value=131+8x. Eligible digits: 5. Sum=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-1-P14",
+    "concept": "QA02-40-1",
+    "type": "Missing digits in another base",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the sum of all digits x valid in base 9 for which (2x3) in that base is divisible by 10 when interpreted as a decimal integer.",
+    "options": [
+      5,
+      1,
+      8,
+      6,
+      0
+    ],
+    "answer": 5,
+    "solution": "Decimal value=165+9x. Eligible digits: 5. Sum=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P11",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many three-digit integers formed from distinct digits 0 through 5 are divisible by 6? The first digit cannot be zero.",
+    "options": [
+      22,
+      20,
+      18,
+      40,
+      26
+    ],
+    "answer": 20,
+    "solution": "Select three distinct digits with sum divisible by 3, then require an even last digit. Exclude leading zero. Counting legal arrangements gives 20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P12",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many three-digit integers formed from distinct digits 0 through 6 are divisible by 9? The first digit cannot be zero.",
+    "options": [
+      28,
+      24,
+      26,
+      52,
+      32
+    ],
+    "answer": 26,
+    "solution": "Select three distinct digits with sum divisible by 9. Exclude leading zero. Counting legal arrangements gives 26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P13",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many three-digit integers formed from distinct digits 0 through 7 are divisible by 6? The first digit cannot be zero.",
+    "options": [
+      56,
+      52,
+      108,
+      54,
+      60
+    ],
+    "answer": 54,
+    "solution": "Select three distinct digits with sum divisible by 3, then require an even last digit. Exclude leading zero. Counting legal arrangements gives 54.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-40-2-P14",
+    "concept": "QA02-40-2",
+    "type": "Distinct digit counting with divisibility",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many three-digit integers formed from distinct digits 0 through 8 are divisible by 9? The first digit cannot be zero.",
+    "options": [
+      54,
+      50,
+      104,
+      58,
+      52
+    ],
+    "answer": 52,
+    "solution": "Select three distinct digits with sum divisible by 9. Exclude leading zero. Counting legal arrangements gives 52.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
   }
 ]
