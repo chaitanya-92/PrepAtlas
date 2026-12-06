@@ -104,21 +104,21 @@
         "seconds": 30,
         "example": "After a 20% increase, a value is 600. Find the original.",
         "answer": "500",
-        "solution": "600÷(120/100)=500.",
+        "solution": "Forward multiplier=1.2. Original×1.2=600; original=600÷1.2=500. Check: 500×1.2=600.",
         "variant": {
           "question": "After a 25% decrease, a value is 600. Find the original.",
           "answer": "800",
-          "solution": "600÷(75/100)=800."
+          "solution": "Forward multiplier=0.75. Original×0.75=600; original=600÷0.75=800. Check: 800×0.75=600."
         },
         "advanced": {
           "question": "After a 12.5% increase, a value is 1620. Find the original.",
           "answer": "1440",
-          "solution": "1620÷(112.5/100)=1440."
+          "solution": "Forward multiplier=1.125. Original×1.125=1620; original=1620÷1.125=1440. Check: 1440×1.125=1620."
         },
         "check": {
           "question": "After a 15% decrease, a value is 1020. Find the original.",
           "answer": "1200",
-          "feedback": "1020÷(85/100)=1200."
+          "feedback": "Forward multiplier=0.85. Original×0.85=1020; original=1020÷0.85=1200. Check: 1200×0.85=1020."
         }
       },
       {
@@ -188,21 +188,21 @@
         "seconds": 35,
         "example": "Price rises by 20%. Old quantity was 60. Find new quantity for unchanged expenditure.",
         "answer": "50",
-        "solution": "60×100/(120)=50.",
+        "solution": "Let old unit price be 100. Old spending=100×60=6000; new unit price=120. New quantity=6000÷120=50. Spending stays unchanged.",
         "variant": {
           "question": "Price rises by 25%. Old quantity was 100. Find new quantity for unchanged expenditure.",
           "answer": "80",
-          "solution": "100×100/(125)=80."
+          "solution": "Let old unit price be 100. Old spending=100×100=10000; new unit price=125. New quantity=10000÷125=80. Spending stays unchanged."
         },
         "advanced": {
           "question": "Price rises by 40%. Old quantity was 140. Find new quantity for unchanged expenditure.",
           "answer": "100",
-          "solution": "140×100/(140)=100."
+          "solution": "Let old unit price be 100. Old spending=100×140=14000; new unit price=140. New quantity=14000÷140=100. Spending stays unchanged."
         },
         "check": {
           "question": "Price rises by 50%. Old quantity was 150. Find new quantity for unchanged expenditure.",
           "answer": "100",
-          "feedback": "150×100/(150)=100."
+          "feedback": "Let old unit price be 100. Old spending=100×150=15000; new unit price=150. New quantity=15000÷150=100. Spending stays unchanged."
         }
       }
     ]
