@@ -1,0 +1,336 @@
+{
+  "subject": "VARC",
+  "chapter": "Para Completion",
+  "reviewedOn": "2026-12-06",
+  "reviewedBaseCommit": "4e95d48d363157a460b2bad71209158999124674",
+  "reviewType": "second-pass-model-editorial-review",
+  "scope": {
+    "timedItemsScreened": 180,
+    "correctedItems": 7,
+    "remainingTimedItemsNotFlagged": 173,
+    "lessonExamplesNotSemanticallyReviewed": 52
+  },
+  "status": "editorial-pass-completed-independent-review-pending",
+  "changes": [
+    {
+      "id": "pc-air1-b1-021",
+      "file": "para-completion-air1-batch1.json",
+      "category": "missing-comparison",
+      "before": {
+        "id": "pc-air1-b1-021",
+        "type": "General claim and supporting example",
+        "concept": "VARC-PC-3-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nThe usefulness of an indicator depends on whether it captures the outcome a decision-maker actually values. ___ In this case, the recorded improvement would say little about the objective the programme was established to achieve.",
+        "options": [
+          "A training programme aimed at improving workplace performance compares employees' task accuracy over time.",
+          "A training programme aimed at reducing errors measures error rates before and after the sessions.",
+          "A training programme aimed at improving workplace performance reports only the number of employees attending its sessions.",
+          "A training programme aimed at increasing attendance reports the proportion of employees present at each session.",
+          "A training programme aimed at extending access reports the number of employees newly able to attend."
+        ],
+        "answer": "A training programme aimed at improving workplace performance reports only the number of employees attending its sessions.",
+        "solution": "Attendance is a proxy that does not measure workplace performance. In the other four choices, attendance, errors, accuracy or access directly matches the stated objective.\n\nCompleted paragraph: The usefulness of an indicator depends on whether it captures the outcome a decision-maker actually values. A training programme aimed at improving workplace performance reports only the number of employees attending its sessions. In this case, the recorded improvement would say little about the objective the programme was established to achieve.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      },
+      "after": {
+        "id": "pc-air1-b1-021",
+        "type": "General claim and supporting example",
+        "concept": "VARC-PC-3-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nThe usefulness of an indicator depends on whether it captures the outcome a decision-maker actually values. ___ In this case, the recorded improvement would say little about the objective the programme was established to achieve.",
+        "options": [
+          "A training programme aimed at improving workplace performance compares employees' task accuracy over time.",
+          "A training programme aimed at reducing errors measures error rates before and after the sessions.",
+          "A training programme aimed at improving workplace performance reports rising attendance but does not assess employees' work.",
+          "A training programme aimed at increasing attendance reports the proportion of employees present at each session.",
+          "A training programme aimed at extending access reports the number of employees newly able to attend."
+        ],
+        "answer": "A training programme aimed at improving workplace performance reports rising attendance but does not assess employees' work.",
+        "solution": "Rising attendance measures participation rather than workplace performance. The other choices measure outcomes directly related to their stated objectives; they do not illustrate the mismatch.\n\nCompleted paragraph: The usefulness of an indicator depends on whether it captures the outcome a decision-maker actually values. A training programme aimed at improving workplace performance reports rising attendance but does not assess employees' work. In this case, the recorded improvement would say little about the objective the programme was established to achieve.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      }
+    },
+    {
+      "id": "pc-air1-b1-029",
+      "file": "para-completion-air1-batch1.json",
+      "category": "metric-precision",
+      "before": {
+        "id": "pc-air1-b1-029",
+        "type": "Predict before comparing options",
+        "concept": "VARC-PC-4-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nA company attempted to increase its recycling rate by placing more recycling bins on each floor. The proportion of waste classified as recyclable nevertheless remained low. ___ Management therefore replaced ambiguous labels with instructions identifying the materials accepted in each bin.",
+        "options": [
+          "An inspection found that staff often put recyclable materials in general waste because they were unsure which items each recycling bin accepted.",
+          "The company discovered that a large share of its waste consisted of materials that could not be recycled locally.",
+          "The contractor collected recyclable materials less often than general waste.",
+          "Employees reported that some floors still lacked sufficient recycling bins.",
+          "An inspection found that the bins were frequently full before the end of the working day."
+        ],
+        "answer": "An inspection found that staff often put recyclable materials in general waste because they were unsure which items each recycling bin accepted.",
+        "solution": "Predict the problem corrected by clearer labels: uncertainty about accepted materials. Capacity, number of bins, collection frequency and genuinely unrecyclable waste require different interventions.\n\nCompleted paragraph: A company attempted to increase its recycling rate by placing more recycling bins on each floor. The proportion of waste classified as recyclable nevertheless remained low. An inspection found that staff often put recyclable materials in general waste because they were unsure which items each recycling bin accepted. Management therefore replaced ambiguous labels with instructions identifying the materials accepted in each bin.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      },
+      "after": {
+        "id": "pc-air1-b1-029",
+        "type": "Predict before comparing options",
+        "concept": "VARC-PC-4-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nA company attempted to improve waste sorting by placing more recycling bins on each floor. The proportion of its waste placed in recycling bins nevertheless remained low. ___ Management therefore replaced ambiguous labels with instructions identifying the materials accepted in each bin.",
+        "options": [
+          "An inspection found that staff often put recyclable materials in general waste because they were unsure which items each recycling bin accepted.",
+          "The company discovered that a large share of its waste consisted of materials that could not be recycled locally.",
+          "The contractor collected recyclable materials less often than general waste.",
+          "Employees reported that some floors still lacked sufficient recycling bins.",
+          "An inspection found that the bins were frequently full before the end of the working day."
+        ],
+        "answer": "An inspection found that staff often put recyclable materials in general waste because they were unsure which items each recycling bin accepted.",
+        "solution": "The gap identifies confusion over accepted materials, which clearer labels directly address. Capacity, collection frequency and genuinely unrecyclable materials require different responses. Sorting into a bin is not itself proof of successful recycling.\n\nCompleted paragraph: A company attempted to improve waste sorting by placing more recycling bins on each floor. The proportion of its waste placed in recycling bins nevertheless remained low. An inspection found that staff often put recyclable materials in general waste because they were unsure which items each recycling bin accepted. Management therefore replaced ambiguous labels with instructions identifying the materials accepted in each bin.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      }
+    },
+    {
+      "id": "pc-air1-b3-002",
+      "file": "para-completion-air1-batch3.json",
+      "category": "overstated-inference",
+      "before": {
+        "id": "pc-air1-b3-002",
+        "type": "Missing opening sentence",
+        "concept": "VARC-PC-1-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\n___ The first practice reduces the number of observations collected; the second deliberately retains a smaller set after collection. Although both can produce datasets of similar size, the second allows the researcher to examine what has been excluded.",
+        "options": [
+          "Sampling before measurement and selecting observations after measurement are distinct ways of limiting a dataset.",
+          "Researchers may record observations manually or through automated instruments.",
+          "A dataset may be divided into training and evaluation subsets.",
+          "Random sampling and stratified sampling select observations by different rules.",
+          "Researchers may collect data through interviews or through direct observation."
+        ],
+        "answer": "Sampling before measurement and selecting observations after measurement are distinct ways of limiting a dataset.",
+        "solution": "The temporal distinction is before versus after collection. Sampling rules, collection modes, dataset partitions and recording methods do not match both described practices.\n\nCompleted paragraph: Sampling before measurement and selecting observations after measurement are distinct ways of limiting a dataset. The first practice reduces the number of observations collected; the second deliberately retains a smaller set after collection. Although both can produce datasets of similar size, the second allows the researcher to examine what has been excluded.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "opening-sentence-completion"
+      },
+      "after": {
+        "id": "pc-air1-b3-002",
+        "type": "Missing opening sentence",
+        "concept": "VARC-PC-1-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\n___ The first practice reduces the number of observations collected; the second selects a smaller set from the collected records. If the original records are preserved, the second allows the researcher to examine what has been excluded.",
+        "options": [
+          "Sampling before measurement and selecting observations after measurement are distinct ways of limiting a dataset.",
+          "Researchers may record observations manually or through automated instruments.",
+          "A dataset may be divided into training and evaluation subsets.",
+          "Random sampling and stratified sampling select observations by different rules.",
+          "Researchers may collect data through interviews or through direct observation."
+        ],
+        "answer": "Sampling before measurement and selecting observations after measurement are distinct ways of limiting a dataset.",
+        "solution": "The required distinction is selection before versus after measurement. Retaining original records makes the excluded observations available for inspection; this is not guaranteed when discarded records are lost. Other choices do not describe both temporal stages.\n\nCompleted paragraph: Sampling before measurement and selecting observations after measurement are distinct ways of limiting a dataset. The first practice reduces the number of observations collected; the second selects a smaller set from the collected records. If the original records are preserved, the second allows the researcher to examine what has been excluded.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "opening-sentence-completion"
+      }
+    },
+    {
+      "id": "pc-air1-b3-019",
+      "file": "para-completion-air1-batch3.json",
+      "category": "competing-example",
+      "before": {
+        "id": "pc-air1-b3-019",
+        "type": "General claim and supporting example",
+        "concept": "VARC-PC-3-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nA reduction in the number of recorded defects does not necessarily imply an improvement in the underlying process. ___ The example illustrates how a change in observation can alter the indicator without changing the phenomenon it was intended to measure.",
+        "options": [
+          "A factory inspected fewer finished items after reducing its inspection frequency and consequently recorded fewer defects, although the defect rate among inspected items remained unchanged.",
+          "A factory increased inspection frequency and discovered defects previously missed by its inspectors.",
+          "A factory inspected the same number of items and recorded a lower proportion of defects after changing its production method.",
+          "A factory reduced the number of products it sold after identifying a serious defect in one model.",
+          "A factory recorded fewer defects after replacing a machine that had repeatedly damaged components."
+        ],
+        "answer": "A factory inspected fewer finished items after reducing its inspection frequency and consequently recorded fewer defects, although the defect rate among inspected items remained unchanged.",
+        "solution": "Reduced inspection yields fewer detections without evidence of lower defect rate. Machine replacement and process changes suggest improvement; increased detection reverses the stated change; lower sales is not a measurement change.\n\nCompleted paragraph: A reduction in the number of recorded defects does not necessarily imply an improvement in the underlying process. A factory inspected fewer finished items after reducing its inspection frequency and consequently recorded fewer defects, although the defect rate among inspected items remained unchanged. The example illustrates how a change in observation can alter the indicator without changing the phenomenon it was intended to measure.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      },
+      "after": {
+        "id": "pc-air1-b3-019",
+        "type": "General claim and supporting example",
+        "concept": "VARC-PC-3-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nA reduction in the number of recorded defects does not necessarily imply an improvement in the underlying process. ___ The example illustrates how reduced observation can lower a defect count without demonstrating any improvement in the process itself.",
+        "options": [
+          "A factory inspected fewer finished items after reducing its inspection frequency and consequently recorded fewer defects, although the defect rate among inspected items remained unchanged.",
+          "A factory increased inspection frequency and discovered defects previously missed by its inspectors.",
+          "A factory inspected the same number of items and recorded a lower proportion of defects after changing its production method.",
+          "A factory reduced the number of products it sold after identifying a serious defect in one model.",
+          "A factory recorded fewer defects after replacing a machine that had repeatedly damaged components."
+        ],
+        "answer": "A factory inspected fewer finished items after reducing its inspection frequency and consequently recorded fewer defects, although the defect rate among inspected items remained unchanged.",
+        "solution": "Fewer inspections can produce fewer detections with no demonstrated improvement in production. Increased inspection gives the opposite direction; changed production methods and machine replacement introduce possible real improvements, while reduced sales is not evidence of reduced inspection.\n\nCompleted paragraph: A reduction in the number of recorded defects does not necessarily imply an improvement in the underlying process. A factory inspected fewer finished items after reducing its inspection frequency and consequently recorded fewer defects, although the defect rate among inspected items remained unchanged. The example illustrates how reduced observation can lower a defect count without demonstrating any improvement in the process itself.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      }
+    },
+    {
+      "id": "pc-air1-b4-013",
+      "file": "para-completion-air1-batch4.json",
+      "category": "weak-transition",
+      "before": {
+        "id": "pc-air1-b4-013",
+        "type": "Connectors and rhetorical relationships",
+        "concept": "VARC-PC-2-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nThe library's search system returned more accurate results when users entered complete titles. ___ Nevertheless, developers continued improving its handling of incomplete queries.",
+        "options": [
+          "The library received complaints about incomplete searches.",
+          "Incomplete queries frequently produced irrelevant results.",
+          "Users who remembered only part of a title often failed to retrieve the book.",
+          "It also reduced duplicate records appearing in precise searches.",
+          "The system struggled to interpret approximate spellings."
+        ],
+        "answer": "It also reduced duplicate records appearing in precise searches.",
+        "solution": "Nevertheless contrasts positive performance with the continuing work. The four problems with approximate queries would support rather than contrast with that work; reducing duplicates supplies an additional benefit.\n\nCompleted paragraph: The library's search system returned more accurate results when users entered complete titles. It also reduced duplicate records appearing in precise searches. Nevertheless, developers continued improving its handling of incomplete queries.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      },
+      "after": {
+        "id": "pc-air1-b4-013",
+        "type": "Connectors and rhetorical relationships",
+        "concept": "VARC-PC-2-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nThe library's search system returned more accurate results when users entered complete titles. ___ Despite these gains in precise searching, developers continued improving its handling of incomplete queries.",
+        "options": [
+          "The library received complaints about incomplete searches.",
+          "Incomplete queries frequently produced irrelevant results.",
+          "Users who remembered only part of a title often failed to retrieve the book.",
+          "It also reduced duplicate records appearing in precise searches.",
+          "The system struggled to interpret approximate spellings."
+        ],
+        "answer": "It also reduced duplicate records appearing in precise searches.",
+        "solution": "These gains requires an additional benefit in precise searching, which the reduction in duplicates supplies. The remaining choices describe unresolved problems with incomplete or approximate queries, not another gain that the final sentence concedes.\n\nCompleted paragraph: The library's search system returned more accurate results when users entered complete titles. It also reduced duplicate records appearing in precise searches. Despite these gains in precise searching, developers continued improving its handling of incomplete queries.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      }
+    },
+    {
+      "id": "pc-air1-b4-032",
+      "file": "para-completion-air1-batch4.json",
+      "category": "baseline-precision",
+      "before": {
+        "id": "pc-air1-b4-032",
+        "type": "Scope, extreme and irrelevant distractors",
+        "concept": "VARC-PC-4-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nA company reported fewer minor accidents after volunteers completed its driver-training programme. It did not examine participants' earlier accident records or follow a comparable group of untrained drivers. ___",
+        "options": [
+          "Participants and non-participants had identical accident records before training.",
+          "The programme is more effective than compulsory training.",
+          "Training caused the entire reduction in accidents.",
+          "The observed reduction alone cannot establish how much was caused by training rather than selection or other changes.",
+          "Voluntary participation establishes that training had no effect."
+        ],
+        "answer": "The observed reduction alone cannot establish how much was caused by training rather than selection or other changes.",
+        "solution": "Selection and other changes remain possible without comparable records. Full or zero causal effects, comparative superiority and equal baselines cannot be inferred.\n\nCompleted paragraph: A company reported fewer minor accidents after volunteers completed its driver-training programme. It did not examine participants' earlier accident records or follow a comparable group of untrained drivers. The observed reduction alone cannot establish how much was caused by training rather than selection or other changes.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "closing-sentence-completion"
+      },
+      "after": {
+        "id": "pc-air1-b4-032",
+        "type": "Scope, extreme and irrelevant distractors",
+        "concept": "VARC-PC-4-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nA company reported fewer minor accidents across its fleet after volunteers completed its driver-training programme. It did not compare the volunteers' individual accident histories with those of a comparable group of untrained drivers. ___",
+        "options": [
+          "Participants and non-participants had identical accident records before training.",
+          "The programme is more effective than compulsory training.",
+          "Training caused the entire reduction in accidents.",
+          "The observed reduction alone cannot establish how much was caused by training rather than selection or other changes.",
+          "Voluntary participation establishes that training had no effect."
+        ],
+        "answer": "The observed reduction alone cannot establish how much was caused by training rather than selection or other changes.",
+        "solution": "The fleet-level decline does not isolate a training effect. Different initial risk profiles and concurrent changes could explain some of it. Neither a full or zero effect, comparative superiority nor identical baselines follows from these aggregate observations.\n\nCompleted paragraph: A company reported fewer minor accidents across its fleet after volunteers completed its driver-training programme. It did not compare the volunteers' individual accident histories with those of a comparable group of untrained drivers. The observed reduction alone cannot establish how much was caused by training rather than selection or other changes.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "closing-sentence-completion"
+      }
+    },
+    {
+      "id": "pc-air1-b2-015",
+      "file": "para-completion-air1-batch2.json",
+      "category": "competing-transition",
+      "before": {
+        "id": "pc-air1-b2-015",
+        "type": "Connectors and rhetorical relationships",
+        "concept": "VARC-PC-2-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nSome advocates of a four-day working week argue that longer periods of rest improve employees' concentration. ___ Conversely, organisations that compress the same volume of demanding work into fewer hours may find that concentration declines during the working day. The effect of the arrangement may depend on how workloads are reorganised.",
+        "options": [
+          "Employees may prefer receiving their weekly salary in a single payment rather than several instalments.",
+          "The costs of providing office space vary across organisations and locations.",
+          "When unnecessary tasks are removed, shorter hours may allow employees to perform essential work with greater attention.",
+          "Some employees report difficulty maintaining concentration when their workloads become excessive.",
+          "Shorter working weeks necessarily increase the intensity of every task employees perform."
+        ],
+        "answer": "When unnecessary tasks are removed, shorter hours may allow employees to perform essential work with greater attention.",
+        "solution": "Conversely contrasts reduced unnecessary work and improved attention with compressed work and declining attention. Necessary intensification and excessive workloads duplicate the counterpoint; payment and office costs are unrelated.\n\nCompleted paragraph: Some advocates of a four-day working week argue that longer periods of rest improve employees' concentration. When unnecessary tasks are removed, shorter hours may allow employees to perform essential work with greater attention. Conversely, organisations that compress the same volume of demanding work into fewer hours may find that concentration declines during the working day. The effect of the arrangement may depend on how workloads are reorganised.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      },
+      "after": {
+        "id": "pc-air1-b2-015",
+        "type": "Connectors and rhetorical relationships",
+        "concept": "VARC-PC-2-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the sentence that best completes the paragraph.\nSome advocates of a four-day working week argue that longer periods of rest improve employees' concentration. ___ Conversely, organisations that compress the same volume of demanding work into fewer hours may find that concentration declines during the working day. The effect of the arrangement may depend on how workloads are reorganised.",
+        "options": [
+          "Employees may prefer receiving their weekly salary in a single payment rather than several instalments.",
+          "The costs of providing office space vary across organisations and locations.",
+          "When unnecessary tasks are removed, shorter hours may allow employees to perform essential work with greater attention.",
+          "Some employees report difficulty maintaining concentration when their workloads become excessive.",
+          "Shorter working weeks necessarily increase the intensity of every task employees perform."
+        ],
+        "answer": "When unnecessary tasks are removed, shorter hours may allow employees to perform essential work with greater attention.",
+        "solution": "Conversely requires a preceding case in which shorter hours support concentration. Removing unnecessary tasks supplies that mechanism, whereas difficulty concentrating under excessive workloads already describes the contrasting case. Pay and office-space costs do not explain concentration.\n\nCompleted paragraph: Some advocates of a four-day working week argue that longer periods of rest improve employees' concentration. When unnecessary tasks are removed, shorter hours may allow employees to perform essential work with greater attention. Conversely, organisations that compress the same volume of demanding work into fewer hours may find that concentration declines during the working day. The effect of the arrangement may depend on how workloads are reorganised.",
+        "expected": 60,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "middle-sentence-completion"
+      }
+    }
+  ],
+  "limitations": [
+    "Screened timed passage stems, keyed options and competing completions; rebuilt affected explanations, not all unchanged explanations.",
+    "Semantic uniqueness and difficulty remain subject to independent expert and learner review.",
+    "IDs, concept assignments, key positions and timings preserved; earlier attempts may refer to older wording."
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "subject": "VARC",
+  "chapter": "Para Summary",
+  "reviewedOn": "2026-12-06",
+  "reviewedBaseCommit": "4e95d48d363157a460b2bad71209158999124674",
+  "reviewType": "second-pass-model-editorial-review",
+  "scope": {
+    "timedItemsScreened": 140,
+    "correctedItems": 7,
+    "remainingTimedItemsNotFlagged": 133,
+    "lessonExamplesNotSemanticallyReviewed": 56
+  },
+  "status": "editorial-pass-completed-independent-review-pending",
+  "changes": [
+    {
+      "id": "ps-1-1-1",
+      "file": "para-summary-practice.json",
+      "category": "causal-and-scope-precision",
+      "before": {
+        "id": "ps-1-1-1",
+        "type": "Central idea versus topic",
+        "concept": "VARC-PS-1-1",
+        "difficulty": "Medium",
+        "prompt": "Choose the option that best summarises the paragraph.\nA museum removed admission charges for one week. Visitor numbers rose, but interviews suggested some residents still faced transport barriers. Free entry addressed price, not every obstacle to attendance.",
+        "options": [
+          "Transport barriers were eliminated when entry became free.",
+          "Museum visitors care only about the price of admission.",
+          "The museum should charge higher fees to improve attendance.",
+          "Removing admission charges can increase attendance while leaving nonfinancial access barriers unresolved.",
+          "Every resident visited during the free-entry week."
+        ],
+        "answer": "Removing admission charges can increase attendance while leaving nonfinancial access barriers unresolved.",
+        "solution": "Price and transport are distinct obstacles; the limited observation cannot support universal behaviour.",
+        "expected": 45
+      },
+      "after": {
+        "id": "ps-1-1-1",
+        "type": "Central idea versus topic",
+        "concept": "VARC-PS-1-1",
+        "difficulty": "Medium",
+        "prompt": "Choose the option that best summarises the paragraph.\nA museum removed admission charges for one week. Visitor numbers rose, but interviews suggested some residents still faced transport barriers. Free entry addressed price, not every obstacle to attendance.",
+        "options": [
+          "Transport barriers were eliminated when entry became free.",
+          "Museum visitors care only about the price of admission.",
+          "The museum should charge higher fees to improve attendance.",
+          "Attendance rose after admission charges were removed, but transport barriers to access remained.",
+          "Every resident visited during the free-entry week."
+        ],
+        "answer": "Attendance rose after admission charges were removed, but transport barriers to access remained.",
+        "solution": "The attendance rise followed free entry; the interviews identify a remaining transport barrier, which may itself involve costs. The summary retains the observed change and the limitation without assuming free entry caused the entire increase.",
+        "expected": 45
+      }
+    },
+    {
+      "id": "ps-5-2-2",
+      "file": "para-summary-practice.json",
+      "category": "reported-versus-observed",
+      "before": {
+        "id": "ps-5-2-2",
+        "type": "Timed prediction and summary error log",
+        "concept": "VARC-PS-5-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA city redesigned a pedestrian area to improve safety. Reported conflicts decreased during the observation period, but the study did not include seasonal events with unusually high crowds. The planners recommended further monitoring under those conditions.",
+        "options": [
+          "The redesign reduced observed conflicts, but its performance during unusually crowded events needs further monitoring.",
+          "The redesign guarantees safety in all crowd conditions.",
+          "Conflicts decreased during the observation period.",
+          "Crowded events were proven to be unsafe after the redesign.",
+          "The planners rejected the redesign because ordinary conflicts increased."
+        ],
+        "answer": "The redesign reduced observed conflicts, but its performance during unusually crowded events needs further monitoring.",
+        "solution": "The crucial scope limit is crowd conditions; the correct option retains the observed result and pending evaluation.",
+        "expected": 65
+      },
+      "after": {
+        "id": "ps-5-2-2",
+        "type": "Timed prediction and summary error log",
+        "concept": "VARC-PS-5-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA city redesigned a pedestrian area to improve safety. Reported conflicts decreased during the observation period, but the study did not include seasonal events with unusually high crowds. The planners recommended further monitoring under those conditions.",
+        "options": [
+          "Reported conflicts fell after the redesign, but its performance during unusually crowded events needs further monitoring.",
+          "The redesign guarantees safety in all crowd conditions.",
+          "Conflicts decreased during the observation period.",
+          "Crowded events were proven to be unsafe after the redesign.",
+          "The planners rejected the redesign because ordinary conflicts increased."
+        ],
+        "answer": "Reported conflicts fell after the redesign, but its performance during unusually crowded events needs further monitoring.",
+        "solution": "The passage reports a decline in recorded conflicts rather than demonstrating a causal reduction in all conflicts. The crowd-condition limitation and the recommendation for additional monitoring must both be preserved.",
+        "expected": 65
+      }
+    },
+    {
+      "id": "ps-air1-b1-030",
+      "file": "para-summary-air1-batch1.json",
+      "category": "metric-and-population-precision",
+      "before": {
+        "id": "ps-air1-b1-030",
+        "type": "Scope and quantifier distortions",
+        "concept": "VARC-PS-4-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA regional electricity provider studied the effect of a revised tariff on households with access to programmable appliances. Many shifted some electricity use to cheaper hours, reducing demand during the evening peak. Households unable to schedule their appliances were excluded from the study, and the provider did not establish whether total consumption fell.",
+        "options": [
+          "The provider demonstrated that the tariff reduced evening demand throughout the entire region.",
+          "Households without programmable appliances demonstrated the same response to the tariff.",
+          "The revised tariff helped studied households shift usage away from peak hours, without establishing total savings or effects on households lacking scheduling capability.",
+          "The study establishes that lower prices always cause households to use less electricity.",
+          "The tariff reduced total electricity consumption for every household in the region."
+        ],
+        "answer": "The revised tariff helped studied households shift usage away from peak hours, without establishing total savings or effects on households lacking scheduling capability.",
+        "solution": "Best summary: The revised tariff helped studied households shift usage away from peak hours, without establishing total savings or effects on households lacking scheduling capability.\n\nThe measured effect is time shifting among an eligible sample. Total consumption, excluded households, universal price response and region-wide reduction are not established.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      },
+      "after": {
+        "id": "ps-air1-b1-030",
+        "type": "Scope and quantifier distortions",
+        "concept": "VARC-PS-4-1",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA regional electricity provider studied the effect of a revised tariff on households with access to programmable appliances. Many shifted some electricity use to cheaper hours, reducing demand during the evening peak. Households unable to schedule their appliances were excluded from the study, and the provider did not establish whether total consumption fell.",
+        "options": [
+          "The provider demonstrated that the tariff reduced evening demand throughout the entire region.",
+          "Households without programmable appliances demonstrated the same response to the tariff.",
+          "Studied households shifted usage away from peak hours under the revised tariff, but changes in total consumption and effects on excluded households remain unknown.",
+          "The study establishes that lower prices always cause households to use less electricity.",
+          "The tariff reduced total electricity consumption for every household in the region."
+        ],
+        "answer": "Studied households shifted usage away from peak hours under the revised tariff, but changes in total consumption and effects on excluded households remain unknown.",
+        "solution": "Best summary: Studied households shifted usage away from peak hours under the revised tariff, but changes in total consumption and effects on excluded households remain unknown.\n\nThe sample shifted some electricity use to cheaper hours and reduced peak demand. Total electricity consumption and responses among excluded households were not established; monetary savings were not the measured limitation.",
+        "expected": 65,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      }
+    },
+    {
+      "id": "ps-air1-b1-040",
+      "file": "para-summary-air1-batch1.json",
+      "category": "self-report-precision",
+      "before": {
+        "id": "ps-air1-b1-040",
+        "type": "Timed prediction and summary error log",
+        "concept": "VARC-PS-5-2",
+        "difficulty": "Medium",
+        "prompt": "Choose the option that best summarises the paragraph.\nA community workshop offered short sessions teaching residents to repair everyday objects. Attendance was high, and participants reported feeling more confident about attempting repairs. The organisers had not yet established how often participants successfully repaired objects at home, so they treated confidence as an initial outcome rather than the final measure of success.",
+        "options": [
+          "The workshops failed to develop practical skills because home repairs were not measured.",
+          "The workshops established that residents could repair objects successfully without assistance.",
+          "The organisers regarded attendance as sufficient evidence of successful repairs.",
+          "The organisers found that confident residents attended more sessions than other residents.",
+          "The workshops encouraged repair confidence, but successful independent repairs remained to be measured."
+        ],
+        "answer": "The workshops encouraged repair confidence, but successful independent repairs remained to be measured.",
+        "solution": "Best summary: The workshops encouraged repair confidence, but successful independent repairs remained to be measured.\n\nPredict the observed benefit and the untested outcome. The closest distractor substitutes actual repair ability for confidence; attendance, failure and comparative attendance are also unsupported.",
+        "expected": 45,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      },
+      "after": {
+        "id": "ps-air1-b1-040",
+        "type": "Timed prediction and summary error log",
+        "concept": "VARC-PS-5-2",
+        "difficulty": "Medium",
+        "prompt": "Choose the option that best summarises the paragraph.\nA community workshop offered short sessions teaching residents to repair everyday objects. Attendance was high, and participants reported feeling more confident about attempting repairs. The organisers had not yet established how often participants successfully repaired objects at home, so they treated confidence as an initial outcome rather than the final measure of success.",
+        "options": [
+          "The workshops failed to develop practical skills because home repairs were not measured.",
+          "The workshops established that residents could repair objects successfully without assistance.",
+          "The organisers regarded attendance as sufficient evidence of successful repairs.",
+          "The organisers found that confident residents attended more sessions than other residents.",
+          "Workshop participants reported greater repair confidence, but successful independent repairs remained to be measured."
+        ],
+        "answer": "Workshop participants reported greater repair confidence, but successful independent repairs remained to be measured.",
+        "solution": "Best summary: Workshop participants reported greater repair confidence, but successful independent repairs remained to be measured.\n\nParticipants reported increased confidence, which is different from demonstrated skill or proof of a causal effect. Attendance alone cannot establish successful home repairs, and the missing assessment does not establish failure.",
+        "expected": 45,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      }
+    },
+    {
+      "id": "ps-air1-b3-017",
+      "file": "para-summary-air1-batch3.json",
+      "category": "environmental-metric-precision",
+      "before": {
+        "id": "ps-air1-b3-017",
+        "type": "Tone, uncertainty and degree of commitment",
+        "concept": "VARC-PS-3-3",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA report on a new building material found that its production required less energy than that of a commonly used alternative. The researchers cautioned that the material's durability, maintenance requirements and disposal costs could affect its total environmental impact. They regarded lower production energy as a reason for further investigation rather than as a conclusive demonstration of environmental superiority over the material's entire life.",
+        "options": [
+          "The material is environmentally superior throughout its life because production uses less energy.",
+          "The observed energy saving is irrelevant because durability is unknown.",
+          "The report recommends replacing existing materials immediately.",
+          "Maintenance and disposal will necessarily outweigh the energy saving.",
+          "Lower production energy makes the material promising, but its lifetime environmental advantage remains uncertain pending broader assessment."
+        ],
+        "answer": "Lower production energy makes the material promising, but its lifetime environmental advantage remains uncertain pending broader assessment.",
+        "solution": "Best summary: Lower production energy makes the material promising, but its lifetime environmental advantage remains uncertain pending broader assessment.\n\nThe tone is promising but provisional. Whole-life superiority, irrelevance, inevitable offset and immediate adoption overstate the evidence.",
+        "expected": 70,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      },
+      "after": {
+        "id": "ps-air1-b3-017",
+        "type": "Tone, uncertainty and degree of commitment",
+        "concept": "VARC-PS-3-3",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA report on a new building material found that its production required less energy than that of a commonly used alternative. The researchers cautioned that the material's durability, maintenance requirements and environmental effects of disposal could alter its total lifetime impact. They regarded lower production energy as a reason for further investigation rather than as a conclusive demonstration of environmental superiority over the material's entire life.",
+        "options": [
+          "The material is environmentally superior throughout its life because production uses less energy.",
+          "The observed energy saving is irrelevant because durability is unknown.",
+          "The report recommends replacing existing materials immediately.",
+          "Maintenance and disposal will necessarily outweigh the energy saving.",
+          "Lower production energy makes the material promising, but its lifetime environmental advantage remains uncertain pending broader assessment."
+        ],
+        "answer": "Lower production energy makes the material promising, but its lifetime environmental advantage remains uncertain pending broader assessment.",
+        "solution": "Best summary: Lower production energy makes the material promising, but its lifetime environmental advantage remains uncertain pending broader assessment.\n\nThe tone is promising but provisional. Production energy represents one stage of environmental impact; maintenance, durability and disposal impacts must be considered. Whole-life superiority, irrelevance, inevitable offset and immediate adoption overstate the evidence.",
+        "expected": 70,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      }
+    },
+    {
+      "id": "ps-air1-b3-028",
+      "file": "para-summary-air1-batch3.json",
+      "category": "causal-precision",
+      "before": {
+        "id": "ps-air1-b3-028",
+        "type": "Timed prediction and summary error log",
+        "concept": "VARC-PS-5-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA manufacturer offered employees a bonus for identifying opportunities to reduce material waste. The number of proposals rose substantially, but the company had not assessed how many could be implemented without reducing product quality or increasing other costs. It regarded the increase as evidence of engagement rather than proof of financial or environmental improvement. Further evaluation would compare the feasible proposals and their broader consequences.",
+        "options": [
+          "More proposals demonstrate that the company achieved financial savings.",
+          "The company established that most proposals were impractical.",
+          "The bonus encouraged waste-reduction proposals, but their feasibility and overall benefits still require evaluation.",
+          "The company should abandon the bonus because proposals have not been evaluated.",
+          "The bonus reduced material waste without affecting product quality."
+        ],
+        "answer": "The bonus encouraged waste-reduction proposals, but their feasibility and overall benefits still require evaluation.",
+        "solution": "Best summary: The bonus encouraged waste-reduction proposals, but their feasibility and overall benefits still require evaluation.\n\nPredict increased proposal activity and untested realised benefits. The distractors infer waste reduction, savings, rejection or impracticality without the required evaluation.",
+        "expected": 70,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      },
+      "after": {
+        "id": "ps-air1-b3-028",
+        "type": "Timed prediction and summary error log",
+        "concept": "VARC-PS-5-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA manufacturer offered employees a bonus for identifying opportunities to reduce material waste. The number of proposals rose substantially, but the company had not assessed how many could be implemented without reducing product quality or increasing other costs. It regarded the increase as evidence of engagement rather than proof of financial or environmental improvement. Further evaluation would compare the feasible proposals and their broader consequences.",
+        "options": [
+          "More proposals demonstrate that the company achieved financial savings.",
+          "The company established that most proposals were impractical.",
+          "Waste-reduction proposals increased after the bonus was introduced, but their feasibility and overall benefits still require evaluation.",
+          "The company should abandon the bonus because proposals have not been evaluated.",
+          "The bonus reduced material waste without affecting product quality."
+        ],
+        "answer": "Waste-reduction proposals increased after the bonus was introduced, but their feasibility and overall benefits still require evaluation.",
+        "solution": "Best summary: Waste-reduction proposals increased after the bonus was introduced, but their feasibility and overall benefits still require evaluation.\n\nProposal counts rose after the bonus was introduced; that observation does not independently isolate the bonus's causal effect or establish realised benefits. The distractors infer savings, waste reduction, rejection or impracticality without supporting evaluation.",
+        "expected": 70,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      }
+    },
+    {
+      "id": "ps-air1-b3-022",
+      "file": "para-summary-air1-batch3.json",
+      "category": "confounding-precision",
+      "before": {
+        "id": "ps-air1-b3-022",
+        "type": "Unsupported inference and outside knowledge",
+        "concept": "VARC-PS-4-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA school reported that pupils attending a voluntary reading club scored higher on a later comprehension test than pupils who did not attend. It had not measured comprehension before the club began or examined differences in pupils' reading habits at home. The comparison was consistent with a beneficial effect of participation, but it could also reflect differences that existed before pupils chose whether to join.",
+        "options": [
+          "Home reading habits explained the entire score difference.",
+          "The club caused the higher scores because attendees performed better.",
+          "Reading-club attendance was associated with higher comprehension scores, but pre-existing differences prevent firm causal attribution.",
+          "Pupils who joined were necessarily stronger readers beforehand.",
+          "The club was ineffective because participation was voluntary."
+        ],
+        "answer": "Reading-club attendance was associated with higher comprehension scores, but pre-existing differences prevent firm causal attribution.",
+        "solution": "Best summary: Reading-club attendance was associated with higher comprehension scores, but pre-existing differences prevent firm causal attribution.\n\nAssociation permits multiple explanations; causation, definite initial ability, a sole confound and zero effect are all unsupported.",
+        "expected": 70,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      },
+      "after": {
+        "id": "ps-air1-b3-022",
+        "type": "Unsupported inference and outside knowledge",
+        "concept": "VARC-PS-4-2",
+        "difficulty": "Hard",
+        "prompt": "Choose the option that best summarises the paragraph.\nA school reported that pupils attending a voluntary reading club scored higher on a later comprehension test than pupils who did not attend. It had not measured comprehension before the club began or examined differences in pupils' reading habits at home. The comparison was consistent with a beneficial effect of participation, but it could also reflect differences that existed before pupils chose whether to join.",
+        "options": [
+          "Home reading habits explained the entire score difference.",
+          "The club caused the higher scores because attendees performed better.",
+          "Reading-club attendance was associated with higher comprehension scores, but possible pre-existing differences prevent firm causal attribution.",
+          "Pupils who joined were necessarily stronger readers beforehand.",
+          "The club was ineffective because participation was voluntary."
+        ],
+        "answer": "Reading-club attendance was associated with higher comprehension scores, but possible pre-existing differences prevent firm causal attribution.",
+        "solution": "Best summary: Reading-club attendance was associated with higher comprehension scores, but possible pre-existing differences prevent firm causal attribution.\n\nHigher subsequent scores are an association. Initial comprehension and home reading were not measured, so differences may have preceded participation; the study does not establish that they existed or that they entirely explain the result.",
+        "expected": 70,
+        "source": "original-practice",
+        "reviewStatus": "author-reviewed",
+        "format": "five-option-paragraph-summary"
+      }
+    }
+  ],
+  "limitations": [
+    "Screened timed passages, keyed summaries and competing options; rebuilt affected explanations, not all unchanged explanations.",
+    "Semantic uniqueness and difficulty remain subject to independent expert and learner review.",
+    "IDs, concept assignments, key positions and timings preserved; earlier attempts may refer to older wording."
+  ]
+}

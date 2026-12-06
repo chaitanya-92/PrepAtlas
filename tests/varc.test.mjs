@@ -891,3 +891,25 @@ test('Para Jumbles and Odd Sentence Out editorial review: dependencies and exclu
   }
  }
 });
+
+
+test('Para Completion and Para Summary editorial review: continuity, scope and causal precision',()=>{
+ for(const [chapter,n,total] of [['para-completion',4,180],['para-summary',3,140]]){
+  const review=read('varc/'+chapter+'-editorial-review.json'),bank=[chapter+'-practice',...Array.from({length:n},(_,i)=>chapter+'-air1-batch'+(i+1))].flatMap(f=>read('varc/'+f+'.json'));
+  assert.equal(bank.length,total);assert.equal(review.scope.timedItemsScreened,total);assert.equal(review.scope.correctedItems,7);assert.equal(review.changes.length,7);assert.equal(new Set(review.changes.map(c=>c.id)).size,7);
+  const byId=id=>bank.find(q=>q.id===id);
+  for(const c of review.changes){const q=byId(c.id);assert.ok(q,c.id);assert.deepEqual(q,c.after);assert.equal(q.options.indexOf(q.answer),c.before.options.indexOf(c.before.answer));assert.equal(q.concept,c.before.concept);assert.equal(q.difficulty,c.before.difficulty);assert.equal(q.expected,c.before.expected);assert.equal(q.source,c.before.source);}
+  if(chapter==='para-completion'){
+   assert.match(byId('pc-air1-b1-021').answer,/rising attendance/);
+   assert.match(byId('pc-air1-b1-029').prompt,/waste placed in recycling bins/);
+   assert.match(byId('pc-air1-b3-002').prompt,/If the original records are preserved/);
+   assert.match(byId('pc-air1-b4-013').prompt,/Despite these gains/);
+  }else{
+   assert.match(byId('ps-5-2-2').answer,/Reported conflicts fell/);
+   assert.match(byId('ps-air1-b1-030').answer,/total consumption/);
+   assert.match(byId('ps-air1-b1-040').answer,/reported greater repair confidence/);
+   assert.match(byId('ps-air1-b3-022').answer,/possible pre-existing differences/);
+   assert.match(byId('ps-air1-b3-028').answer,/after the bonus was introduced/);
+  }
+ }
+});
