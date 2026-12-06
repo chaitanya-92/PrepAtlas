@@ -1,9 +1,9 @@
 {
   "QA02-37-1": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Find the joint period of all divisors",
+      "Remove forbidden positions within the period",
+      "Count complete periods and remaining positions"
     ],
     "prevention": "Check inclusive bounds.",
     "trace": [
@@ -34,9 +34,9 @@
   },
   "QA02-37-2": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Normalize the product by the HCF",
+      "Find the closest coprime factor pair",
+      "Multiply both factors by HCF and add"
     ],
     "prevention": "The closest arbitrary factor pair may not be coprime.",
     "trace": [
@@ -63,9 +63,9 @@
   },
   "QA02-37-3": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Factorise the original integer",
+      "Retain only even powers of 2 and 5",
+      "Multiply independent exponent choices"
     ],
     "prevention": "Include divisor 1.",
     "trace": [
@@ -92,9 +92,9 @@
   },
   "QA02-38-1": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Calculate prime supplies with Legendre",
+      "Round lower bound up to an even exponent",
+      "Count exponent combinations"
     ],
     "prevention": "Do not assume equal supplies.",
     "trace": [
@@ -125,9 +125,9 @@
   },
   "QA02-38-2": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Subtract endpoint prime valuations",
+      "Strip factors and cancel matched 2–5 pairs",
+      "Restore surplus factors modulo 10"
     ],
     "prevention": "Do not divide last nonzero digits of factorials.",
     "trace": [
@@ -158,9 +158,9 @@
   },
   "QA02-38-3": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Factorise the starting integer",
+      "Round each required exponent up to a multiple of 3",
+      "Multiply missing prime powers"
     ],
     "prevention": "A cube alone may not have enough zeros.",
     "trace": [
@@ -191,9 +191,9 @@
   },
   "QA02-39-1": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Check outer-base coprimality with 100",
+      "Reduce the inner exponent modulo 40",
+      "Compute the outer residue modulo 100"
     ],
     "prevention": "Do not use this shortcut for noncoprime bases.",
     "trace": [
@@ -220,9 +220,9 @@
   },
   "QA02-39-2": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Find LCM of both divisors",
+      "Accumulate modular powers",
+      "Normalize negative sum residue"
     ],
     "prevention": "Do not multiply noncoprime divisors.",
     "trace": [
@@ -249,9 +249,9 @@
   },
   "QA02-40-1": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Expand the unknown-digit numeral",
+      "Test modular divisibility",
+      "Count only legal digits"
     ],
     "prevention": "Digits must be smaller than B.",
     "trace": [
@@ -278,9 +278,9 @@
   },
   "QA02-40-2": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Filter distinct digit triples by digit sum",
+      "Count legal permutations without leading zero",
+      "Enforce even final digit when needed"
     ],
     "prevention": "Do not count leading zeros or repeated digits.",
     "trace": [
@@ -307,9 +307,9 @@
   },
   "QA02-41-1": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Convert recurring decimal to fraction",
+      "Reduce the denominator by HCF",
+      "Factorise and count its divisors"
     ],
     "prevention": "Factor the reduced denominator, not raw denominator.",
     "trace": [
@@ -336,9 +336,9 @@
   },
   "QA02-41-2": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Evaluate conjugate product",
+      "Reduce rational denominator",
+      "Check remaining factors after removing 2 and 5"
     ],
     "prevention": "Denominator cannot be zero.",
     "trace": [
@@ -369,9 +369,9 @@
   },
   "QA02-41-3": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Evaluate fractional exponent",
+      "Test required multiple divides the result",
+      "Count divisors of the quotient"
     ],
     "prevention": "Do not count divisors of the unsimplified radicand.",
     "trace": [
@@ -398,9 +398,9 @@
   },
   "QA02-40-3": {
     "steps": [
-      "Identify the combined constraints",
-      "Choose and apply the relevant shortcut",
-      "Verify every condition"
+      "Restrict digit pairs by their sum and order",
+      "Find HCF of each original and reversal",
+      "Compare HCF values and take minimum"
     ],
     "prevention": "Both digits must be positive and original must exceed reverse.",
     "trace": [

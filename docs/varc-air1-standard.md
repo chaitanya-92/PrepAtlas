@@ -71,3 +71,11 @@ Added 25 original PYQ-pattern MCQs across five 350–550-word passages, business
 ## Vocabulary expansion batch 1
 
 40 original CET-pattern MCQs: ten contextual synonyms, ten contextual antonyms, ten context clues, five synonym pairs, five antonym pairs. 20–30-second internal targets, balanced answer positions and contrastive explanations. IMS 2026 April 6 Slot 1 reports six synonym/antonym/pair questions, five idioms and five vocabulary fillers (historical feedback, not 2027 weights). Apti4All 2025 Slot 1 Q15 matches local judgment; Q6 flagged for lack of a direct antonym, not imported. No authentic question text copied or official final key verified. Author-estimated difficulty. Vocabulary 74/400; timed VARC 562/2090; RC 240/240. Next: idioms and phrasal verbs. No other subject or UI changes.
+
+## Vocabulary expansion batch 2
+
+50 original CET-pattern MCQs: 20 contextual idiom meanings, five idiom usage, 20 contextual phrasal verb meanings, five phrasal verb usage and syntax. Tests cover separable/inseparable verbs, pronoun placement and the gerund after look forward to. All 50 expression targets distinct within the batch; five-option keys balanced, 20–30 second internal timing targets. Existing IMS 2026 Slot 1 format benchmark reused; no new PYQ key audit or actual PYQ import. Difficulty author-estimated, independent review pending. Vocabulary 124/400; timed VARC 612/2090; RC 240/240. Next: collocations, confusables and word usage. No other subject or UI changes.
+
+## Vocabulary expansion batch 3
+
+50 original CET-pattern questions: 10 collocations, 10 confusables, 10 polysemy, five connotation/register, five intensity and 10 advanced contextual discrimination. British parliamentary sense of table explicitly identified; disinterested's impartial sense specified. All question identities and option sets checked, balanced answer slots, 20–30-second internal targets. Existing provider benchmarks reused, no new PYQ audit/import or official key verification. Difficulty provisional and independent educational review pending. Vocabulary 174/400; timed VARC 662/2090. Next: roots, prefixes, suffixes, word families, one-word substitutions and spelling. No other subject or UI changes.

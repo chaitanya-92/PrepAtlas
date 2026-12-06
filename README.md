@@ -62,3 +62,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Number Systems Part 08 — Base Systems and Digit Problems
 10 concepts, 30 worked examples, 10 recalls, 100 timed MCQs, ten approach maps and tables and a binary place-value diagram. 140 exercise answers checked, with independent conversion and enumeration regression tests. Number Systems total: 82 concepts, 748 timed MCQs. Quant total: 286 concepts, 858 worked examples, 286 recalls, 1156 timed MCQs. Preserves new vocabulary, LR depth and native workflow. Original practice, provisional difficulty; educational review pending.
+
+### Number Systems Part 09 — Advanced Mixed Number Systems Problems
+14 mixed-concept lessons, 42 worked examples, 14 recalls, 140 timed MCQs, 14 specific approach maps and tables, and a factor-pair comparison SVG. 196 exercises checked by direct calculation and independent-search regression tests. Initial Number Systems curriculum complete (9/9 parts): 96 concepts, 888 timed MCQs of a 1000-question expansion target. Quant totals: 300 concepts, 900 worked examples, 300 recalls and 1296 timed MCQs. Coverage is not evidence of AIR 1 readiness; difficulty calibration, independent educator review, authentic PYQs, and more varied mixed problems remain pending.

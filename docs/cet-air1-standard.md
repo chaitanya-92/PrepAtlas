@@ -29,3 +29,6 @@ Ten concepts each have ten distinct timed MCQs. Use reduced fractions, exact int
 
 ### Base systems and digit problems
 Ten concepts, ten timed MCQs per concept; cover positional weights, repeated division, binary grouping, valid unknown bases, carrying, reversal equations, constrained counting and combined divisibility. Check digit ranges and uniqueness, including exhaustive enumeration of decimal digit constraints. Include solved tables and a binary place-value diagram. Difficulty remains provisional; some items are parameter variants.
+
+### Mixed Number Systems and initial chapter completion
+Fourteen lessons combine remainder restrictions, HCF/LCM optimization, terminating fractions and square divisors, factorial valuations, cube constraints, power towers, cyclic sums, digit and base restrictions, surds, and fractional powers. Ten distinct timed questions per concept; 196 mathematical answer checks. Some are parameter variants; difficulty labels are provisional. Initial chapter coverage is complete, but 112 timed items remain against the internal 1000-item expansion target. Do not equate curriculum coverage or bank size with mastery or rank readiness.
