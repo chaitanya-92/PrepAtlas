@@ -1,0 +1,474 @@
+[
+  {
+    "id": "QA01-9",
+    "title": "Mean fundamentals",
+    "concepts": [
+      {
+        "id": "QA01-9-1",
+        "title": "Arithmetic mean and total",
+        "clue": "Arithmetic mean and total",
+        "explanation": "Arithmetic mean = sum of observations / number of observations.",
+        "method": "Find the sum and divide by count; reverse by multiplying mean by count.",
+        "shortcut": "Use deviations from a convenient assumed mean when numbers are close.",
+        "trap": "The mean need not be one of the observations.",
+        "seconds": 20,
+        "example": "Find the mean of 24, 36, 48.",
+        "answer": "36",
+        "solution": "(24+36+48)/3=36.",
+        "variant": {
+          "question": "Find the mean of 18, 27, 39.",
+          "answer": "28",
+          "solution": "(18+27+39)/3=28."
+        },
+        "advanced": {
+          "question": "Find the mean of 105, 117, 129.",
+          "answer": "117",
+          "solution": "(105+117+129)/3=117."
+        },
+        "check": {
+          "question": "Find the mean of 42, 54, 69.",
+          "answer": "55",
+          "feedback": "(42+54+69)/3=55."
+        }
+      },
+      {
+        "id": "QA01-9-2",
+        "title": "Recovering a missing observation",
+        "clue": "Recovering a missing observation",
+        "explanation": "If n observations have mean m, their sum is nm. Subtract the known sum to obtain the missing value.",
+        "method": "Calculate the target total before subtracting known values.",
+        "shortcut": "Use deviations from the mean when the list is short.",
+        "trap": "Do not divide the missing amount by n again.",
+        "seconds": 25,
+        "example": "Four observations have mean 20. Three are 12, 18, 22. Find the fourth.",
+        "answer": "28",
+        "solution": "Required total=80; known sum=52; missing=28.",
+        "variant": {
+          "question": "Four observations have mean 45. Three are 35, 42, 47. Find the fourth.",
+          "answer": "56",
+          "solution": "Required total=180; known sum=124; missing=56."
+        },
+        "advanced": {
+          "question": "Four observations have mean 88. Three are 72, 85, 91. Find the fourth.",
+          "answer": "104",
+          "solution": "Required total=352; known sum=248; missing=104."
+        },
+        "check": {
+          "question": "Four observations have mean 28. Three are 18, 26, 31. Find the fourth.",
+          "answer": "37",
+          "feedback": "Required total=112; known sum=75; missing=37."
+        }
+      },
+      {
+        "id": "QA01-9-3",
+        "title": "Consecutive and equally spaced numbers",
+        "clue": "Consecutive and equally spaced numbers",
+        "explanation": "The mean of a finite arithmetic progression equals (first+last)/2.",
+        "method": "Find the two endpoints and take their midpoint.",
+        "shortcut": "For an odd count, the middle term is the mean; for an even count, average the two central terms.",
+        "trap": "Endpoint shortcut requires equal spacing.",
+        "seconds": 15,
+        "example": "Find the mean of 9 equally spaced terms starting at 8 with common difference 3.",
+        "answer": "20",
+        "solution": "Last=8+8×3=32; mean=(8+32)/2=20.",
+        "variant": {
+          "question": "Find the mean of 6 equally spaced terms starting at 17 with common difference 5.",
+          "answer": "29.5",
+          "solution": "Last=17+5×5=42; mean=(17+42)/2=29.5."
+        },
+        "advanced": {
+          "question": "Find the mean of 12 equally spaced terms starting at 21 with common difference 8.",
+          "answer": "65",
+          "solution": "Last=21+11×8=109; mean=(21+109)/2=65."
+        },
+        "check": {
+          "question": "Find the mean of 15 equally spaced terms starting at 32 with common difference 4.",
+          "answer": "60",
+          "feedback": "Last=32+14×4=88; mean=(32+88)/2=60."
+        }
+      },
+      {
+        "id": "QA01-9-4",
+        "title": "Assumed mean and deviations",
+        "clue": "Assumed mean and deviations",
+        "explanation": "For a chosen reference A, mean = A + (sum of signed deviations)/n.",
+        "method": "Subtract A from every observation, average the deviations, then add A back.",
+        "shortcut": "Choose a round number near the centre to minimise calculations.",
+        "trap": "Retain negative deviations, not their absolute values.",
+        "seconds": 25,
+        "example": "Find the mean of 96, 102, 108 using reference 100.",
+        "answer": "102",
+        "solution": "Deviations=-4, 2, 8; mean=100+(6)/3=102.",
+        "variant": {
+          "question": "Find the mean of 188, 203, 215 using reference 200.",
+          "answer": "202",
+          "solution": "Deviations=-12, 3, 15; mean=200+(6)/3=202."
+        },
+        "advanced": {
+          "question": "Find the mean of 479, 509, 524 using reference 500.",
+          "answer": "504",
+          "solution": "Deviations=-21, 9, 24; mean=500+(12)/3=504."
+        },
+        "check": {
+          "question": "Find the mean of 73, 82, 91 using reference 80.",
+          "answer": "82",
+          "feedback": "Deviations=-7, 2, 11; mean=80+(6)/3=82."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-10",
+    "title": "Changes and corrections",
+    "concepts": [
+      {
+        "id": "QA01-10-1",
+        "title": "Adding an observation",
+        "clue": "Adding an observation",
+        "explanation": "When an observation x is added to n observations of mean m, new mean = (nm+x)/(n+1).",
+        "method": "Recover old total, add x, divide by new count.",
+        "shortcut": "New mean = m+(x−m)/(n+1).",
+        "trap": "The denominator increases by one.",
+        "seconds": 25,
+        "example": "The mean of 4 observations is 20. After adding 35, find the new mean.",
+        "answer": "23",
+        "solution": "(4×20+35)/5=23.",
+        "variant": {
+          "question": "The mean of 5 observations is 42. After adding 60, find the new mean.",
+          "answer": "45",
+          "solution": "(5×42+60)/6=45."
+        },
+        "advanced": {
+          "question": "The mean of 7 observations is 64. After adding 88, find the new mean.",
+          "answer": "67",
+          "solution": "(7×64+88)/8=67."
+        },
+        "check": {
+          "question": "The mean of 9 observations is 75. After adding 45, find the new mean.",
+          "answer": "72",
+          "feedback": "(9×75+45)/10=72."
+        }
+      },
+      {
+        "id": "QA01-10-2",
+        "title": "Removing an observation",
+        "clue": "Removing an observation",
+        "explanation": "If x is removed from n observations of mean m, new mean=(nm−x)/(n−1), with n>1.",
+        "method": "Subtract the removed value from the original total.",
+        "shortcut": "Change in mean=(m−x)/(n−1).",
+        "trap": "Removing an above-average value decreases the mean.",
+        "seconds": 25,
+        "example": "The mean of 5 observations is 28. After removing 40, find the new mean.",
+        "answer": "25",
+        "solution": "(5×28−40)/4=25.",
+        "variant": {
+          "question": "The mean of 7 observations is 36. After removing 24, find the new mean.",
+          "answer": "38",
+          "solution": "(7×36−24)/6=38."
+        },
+        "advanced": {
+          "question": "The mean of 9 observations is 55. After removing 79, find the new mean.",
+          "answer": "52",
+          "solution": "(9×55−79)/8=52."
+        },
+        "check": {
+          "question": "The mean of 11 observations is 48. After removing 18, find the new mean.",
+          "answer": "51",
+          "feedback": "(11×48−18)/10=51."
+        }
+      },
+      {
+        "id": "QA01-10-3",
+        "title": "Replacement of an observation",
+        "clue": "Replacement of an observation",
+        "explanation": "Replacing x with y preserves the count. New mean = old mean + (y−x)/n.",
+        "method": "Compute the signed change in total, divide by count and add to the old mean.",
+        "shortcut": "If the mean changes by d, the replacement changes the total by nd.",
+        "trap": "Do not change the denominator for a one-for-one replacement.",
+        "seconds": 30,
+        "example": "The mean of 8 observations is 45. Replace 30 with 54. Find the new mean.",
+        "answer": "48",
+        "solution": "45+(54−30)/8=48.",
+        "variant": {
+          "question": "The mean of 10 observations is 60. Replace 85 with 55. Find the new mean.",
+          "answer": "57",
+          "solution": "60+(55−85)/10=57."
+        },
+        "advanced": {
+          "question": "The mean of 12 observations is 72. Replace 60 with 108. Find the new mean.",
+          "answer": "76",
+          "solution": "72+(108−60)/12=76."
+        },
+        "check": {
+          "question": "The mean of 15 observations is 40. Replace 75 with 30. Find the new mean.",
+          "answer": "37",
+          "feedback": "40+(30−75)/15=37."
+        }
+      },
+      {
+        "id": "QA01-10-4",
+        "title": "Correcting a wrongly recorded value",
+        "clue": "Correcting a wrongly recorded value",
+        "explanation": "Correct total = reported total − wrong entry + correct entry. Count remains unchanged.",
+        "method": "Apply the correction to the total, then divide by count.",
+        "shortcut": "Correct mean = reported mean + (correct−wrong)/n.",
+        "trap": "Do not reverse wrong and correct entries.",
+        "seconds": 30,
+        "example": "A mean of 42 for 10 values includes 65 wrongly recorded instead of 35. Find the corrected mean.",
+        "answer": "39",
+        "solution": "42+(35−65)/10=39.",
+        "variant": {
+          "question": "A mean of 54 for 12 values includes 48 wrongly recorded instead of 84. Find the corrected mean.",
+          "answer": "57",
+          "solution": "54+(84−48)/12=57."
+        },
+        "advanced": {
+          "question": "A mean of 75 for 16 values includes 96 wrongly recorded instead of 64. Find the corrected mean.",
+          "answer": "73",
+          "solution": "75+(64−96)/16=73."
+        },
+        "check": {
+          "question": "A mean of 68 for 20 values includes 120 wrongly recorded instead of 60. Find the corrected mean.",
+          "answer": "65",
+          "feedback": "68+(60−120)/20=65."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-11",
+    "title": "Weighted and combined averages",
+    "concepts": [
+      {
+        "id": "QA01-11-1",
+        "title": "Weighted mean",
+        "clue": "Weighted mean",
+        "explanation": "Weighted mean = Σ(wᵢxᵢ)/Σwᵢ for nonnegative weights with positive total.",
+        "method": "Multiply every value by its weight, sum the products, and divide by total weight.",
+        "shortcut": "Equal weights reduce to ordinary arithmetic mean.",
+        "trap": "Do not divide by the number of categories unless weights are equal.",
+        "seconds": 30,
+        "example": "Find the weighted mean of 40 (weight 2) and 70 (weight 3).",
+        "answer": "58",
+        "solution": "(40×2+70×3)/(2+3)=58.",
+        "variant": {
+          "question": "Find the weighted mean of 60 (weight 3) and 80 (weight 2).",
+          "answer": "68",
+          "solution": "(60×3+80×2)/(3+2)=68."
+        },
+        "advanced": {
+          "question": "Find the weighted mean of 35 (weight 4) and 65 (weight 6).",
+          "answer": "53",
+          "solution": "(35×4+65×6)/(4+6)=53."
+        },
+        "check": {
+          "question": "Find the weighted mean of 72 (weight 5) and 88 (weight 3).",
+          "answer": "78",
+          "feedback": "(72×5+88×3)/(5+3)=78."
+        }
+      },
+      {
+        "id": "QA01-11-2",
+        "title": "Combined group averages",
+        "clue": "Combined group averages",
+        "explanation": "For disjoint groups, combined mean = (n₁m₁+n₂m₂)/(n₁+n₂).",
+        "method": "Recover both group totals, add and divide by combined count.",
+        "shortcut": "Use m₁+(m₂−m₁)n₂/(n₁+n₂) for a fast adjustment.",
+        "trap": "Do not average group means directly unless group sizes match.",
+        "seconds": 35,
+        "example": "Group A has 20 people with average 60; group B has 30 with average 70. Find the combined average.",
+        "answer": "66",
+        "solution": "(20×60+30×70)/(20+30)=66.",
+        "variant": {
+          "question": "Group A has 15 people with average 40; group B has 25 with average 56. Find the combined average.",
+          "answer": "50",
+          "solution": "(15×40+25×56)/(15+25)=50."
+        },
+        "advanced": {
+          "question": "Group A has 24 people with average 65; group B has 16 with average 85. Find the combined average.",
+          "answer": "73",
+          "solution": "(24×65+16×85)/(24+16)=73."
+        },
+        "check": {
+          "question": "Group A has 12 people with average 72; group B has 18 with average 82. Find the combined average.",
+          "answer": "78",
+          "feedback": "(12×72+18×82)/(12+18)=78."
+        }
+      },
+      {
+        "id": "QA01-11-3",
+        "title": "Recovering one group mean",
+        "clue": "Recovering one group mean",
+        "explanation": "If overall mean and the first group mean are known, the second group total is overall total minus first group total.",
+        "method": "Compute overall total, subtract known group total, divide by remaining count.",
+        "shortcut": "Check overall mean lies between the two group means.",
+        "trap": "Do not divide the remaining total by the original combined count.",
+        "seconds": 35,
+        "example": "A group of 50 has mean 62. Of these, 20 have mean 50. Find the mean of the remaining 30.",
+        "answer": "70",
+        "solution": "(50×62−20×50)/30=70.",
+        "variant": {
+          "question": "A group of 40 has mean 70. Of these, 15 have mean 60. Find the mean of the remaining 25.",
+          "answer": "76",
+          "solution": "(40×70−15×60)/25=76."
+        },
+        "advanced": {
+          "question": "A group of 40 has mean 73. Of these, 24 have mean 65. Find the mean of the remaining 16.",
+          "answer": "85",
+          "solution": "(40×73−24×65)/16=85."
+        },
+        "check": {
+          "question": "A group of 30 has mean 78. Of these, 12 have mean 72. Find the mean of the remaining 18.",
+          "answer": "82",
+          "feedback": "(30×78−12×72)/18=82."
+        }
+      },
+      {
+        "id": "QA01-11-4",
+        "title": "Recovering group size",
+        "clue": "Recovering group size",
+        "explanation": "If m lies between means a and b, group sizes satisfy n₁(m−a)=n₂(b−m).",
+        "method": "Set weighted deviations around overall mean equal, and solve for missing size.",
+        "shortcut": "n₁:n₂=(b−m):(m−a).",
+        "trap": "If both group means are equal, this formula cannot determine their sizes.",
+        "seconds": 40,
+        "example": "Group A has 20 people with mean 50; group B has mean 70. Combined mean is 62. Find group B size.",
+        "answer": "30",
+        "solution": "20×(62−50)=k×(70−62); k=30.",
+        "variant": {
+          "question": "Group A has 15 people with mean 60; group B has mean 76. Combined mean is 70. Find group B size.",
+          "answer": "25",
+          "solution": "15×(70−60)=k×(76−70); k=25."
+        },
+        "advanced": {
+          "question": "Group A has 24 people with mean 65; group B has mean 85. Combined mean is 73. Find group B size.",
+          "answer": "16",
+          "solution": "24×(73−65)=k×(85−73); k=16."
+        },
+        "check": {
+          "question": "Group A has 12 people with mean 72; group B has mean 82. Combined mean is 78. Find group B size.",
+          "answer": "18",
+          "feedback": "12×(78−72)=k×(82−78); k=18."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA01-12",
+    "title": "Applications and average speed",
+    "concepts": [
+      {
+        "id": "QA01-12-1",
+        "title": "Average speed for equal distances",
+        "clue": "Average speed for equal distances",
+        "explanation": "For two equal distances at speeds u and v, average speed=2uv/(u+v), because time=d/u+d/v.",
+        "method": "Add travel times rather than speeds, then divide total distance by total time.",
+        "shortcut": "Use the harmonic mean only for equal distances.",
+        "trap": "Arithmetic mean of speeds is generally wrong for equal distances.",
+        "seconds": 35,
+        "example": "A vehicle covers equal distances at 30 and 60 km/h. Find its average speed in km/h.",
+        "answer": "40",
+        "solution": "2×30×60/(30+60)=40.",
+        "variant": {
+          "question": "A vehicle covers equal distances at 40 and 60 km/h. Find its average speed in km/h.",
+          "answer": "48",
+          "solution": "2×40×60/(40+60)=48."
+        },
+        "advanced": {
+          "question": "A vehicle covers equal distances at 45 and 90 km/h. Find its average speed in km/h.",
+          "answer": "60",
+          "solution": "2×45×90/(45+90)=60."
+        },
+        "check": {
+          "question": "A vehicle covers equal distances at 60 and 120 km/h. Find its average speed in km/h.",
+          "answer": "80",
+          "feedback": "2×60×120/(60+120)=80."
+        }
+      },
+      {
+        "id": "QA01-12-2",
+        "title": "Average speed for unequal distances",
+        "clue": "Average speed for unequal distances",
+        "explanation": "Average speed = total distance / total travel time. Each leg time is distance/speed.",
+        "method": "Compute distance and time for each leg, sum separately, then divide.",
+        "shortcut": "If times are equal, use the arithmetic mean of speeds.",
+        "trap": "Never average speeds without checking distances or times.",
+        "seconds": 40,
+        "example": "A vehicle travels 60 km at 30 km/h, then 60 km at 60 km/h. Find average speed in km/h.",
+        "answer": "40",
+        "solution": "Total distance=120; time=2+1=3 h; speed=40.",
+        "variant": {
+          "question": "A vehicle travels 90 km at 45 km/h, then 225 km at 75 km/h. Find average speed in km/h.",
+          "answer": "63",
+          "solution": "Total distance=315; time=2+3=5 h; speed=63."
+        },
+        "advanced": {
+          "question": "A vehicle travels 120 km at 40 km/h, then 140 km at 70 km/h. Find average speed in km/h.",
+          "answer": "52",
+          "solution": "Total distance=260; time=3+2=5 h; speed=52."
+        },
+        "check": {
+          "question": "A vehicle travels 50 km at 50 km/h, then 320 km at 80 km/h. Find average speed in km/h.",
+          "answer": "74",
+          "feedback": "Total distance=370; time=1+4=5 h; speed=74."
+        }
+      },
+      {
+        "id": "QA01-12-3",
+        "title": "Average runs and required performance",
+        "clue": "Average runs and required performance",
+        "explanation": "A target average fixes a target total. Required next score = target total − current total.",
+        "method": "Multiply target average by target count and subtract current total.",
+        "shortcut": "For multiple future games, divide the required total by remaining games.",
+        "trap": "A target may be impossible if the required score exceeds a stated cap.",
+        "seconds": 35,
+        "example": "A player averages 36 runs over 4 innings. How many runs in the next innings to reach average 40? Assume no not-outs.",
+        "answer": "56",
+        "solution": "Target total=200; current=144; required=56.",
+        "variant": {
+          "question": "A player averages 42 runs over 7 innings. How many runs in the next innings to reach average 45? Assume no not-outs.",
+          "answer": "66",
+          "solution": "Target total=360; current=294; required=66."
+        },
+        "advanced": {
+          "question": "A player averages 54 runs over 9 innings. How many runs in the next innings to reach average 58? Assume no not-outs.",
+          "answer": "94",
+          "solution": "Target total=580; current=486; required=94."
+        },
+        "check": {
+          "question": "A player averages 60 runs over 5 innings. How many runs in the next innings to reach average 63? Assume no not-outs.",
+          "answer": "78",
+          "feedback": "Target total=378; current=300; required=78."
+        }
+      },
+      {
+        "id": "QA01-12-4",
+        "title": "Average age and group changes",
+        "clue": "Average age and group changes",
+        "explanation": "If every member ages by t years and membership stays fixed, mean age rises by t. Membership changes require adjusting the total.",
+        "method": "Update the existing group total for elapsed years, then add or remove ages.",
+        "shortcut": "First shift the mean of the unchanged group, then apply membership changes.",
+        "trap": "Do not age a new entrant before their stated entry age.",
+        "seconds": 40,
+        "example": "The mean age of 4 people is 24. After 3 years, a person aged 32 joins. Find the new mean age.",
+        "answer": "28",
+        "solution": "Existing total=4×(24+3)=108; new mean=(108+32)/5=28.",
+        "variant": {
+          "question": "The mean age of 5 people is 30. After 2 years, a person aged 44 joins. Find the new mean age.",
+          "answer": "34",
+          "solution": "Existing total=5×(30+2)=160; new mean=(160+44)/6=34."
+        },
+        "advanced": {
+          "question": "The mean age of 7 people is 28. After 4 years, a person aged 48 joins. Find the new mean age.",
+          "answer": "34",
+          "solution": "Existing total=7×(28+4)=224; new mean=(224+48)/8=34."
+        },
+        "check": {
+          "question": "The mean age of 9 people is 35. After 2 years, a person aged 57 joins. Find the new mean age.",
+          "answer": "39",
+          "feedback": "Existing total=9×(35+2)=333; new mean=(333+57)/10=39."
+        }
+      }
+    ]
+  }
+]
