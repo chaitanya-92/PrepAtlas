@@ -4,7 +4,16 @@ use tauri::{Manager, RunEvent, WindowEvent};
 static READY: AtomicBool = AtomicBool::new(false);
 static EXITING: AtomicBool = AtomicBool::new(false);
 #[tauri::command]
-fn frontend_ready() { READY.store(true, Ordering::SeqCst); }
+fn frontend_ready() {
+    READY.store(true, Ordering::SeqCst);
+    // Opt-in test acknowledgement; never overwrite an existing file.
+    if let Some(path) = std::env::var_os("PREPATLAS_SMOKE_READY_FILE") {
+        use std::io::Write;
+        if let Ok(mut file) = std::fs::OpenOptions::new().write(true).create_new(true).open(path) {
+            let _ = file.write_all(b"prepatlas-frontend-ready-v1\n");
+        }
+    }
+}
 #[tauri::command]
 fn confirm_exit(app: tauri::AppHandle) {
     EXITING.store(true, Ordering::SeqCst);

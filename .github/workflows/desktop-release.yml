@@ -5,9 +5,12 @@ on:
     paths:
       - 'src-tauri/**'
       - '.github/workflows/desktop-release.yml'
-      - 'src/content/lr-release-quality*'
-      - 'src/content/lr-quality.ts'
-      - 'src/features/ContentQuality.tsx'
+      - 'src/**'
+      - 'scripts/verify-desktop-release.mjs'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'vite.config.ts'
+      - 'tsconfig*.json'
 permissions:
   contents: read
 jobs:
@@ -21,6 +24,7 @@ jobs:
           - os: windows-latest
             bundle: msi
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,6 +37,15 @@ jobs:
       - run: cargo test --manifest-path src-tauri/Cargo.toml
       - run: npx tauri icon src-tauri/icons/icon.png
       - run: npm run desktop:build -- --config src-tauri/tauri.release.conf.json --bundles ${{ matrix.bundle }}
+      - name: Verify packaged installer and launch
+        run: node scripts/verify-desktop-release.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: desktop-evidence-${{ runner.os }}-${{ runner.arch }}-${{ github.sha }}
+          path: release-evidence/
+          if-no-files-found: warn
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
           name: prepatlas-unsigned-${{ runner.os }}-${{ runner.arch }}-${{ github.sha }}
