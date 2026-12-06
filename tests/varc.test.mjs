@@ -565,3 +565,33 @@ test('Para Jumbles AIR 1 batch 2: 40 context-rich arrangements with explicit dep
  assert.equal(ids.size,100);assert.equal(paragraphs.size,160);assert.deepEqual(slots,[8,8,8,8,8]);assert.deepEqual(lessons.map(c=>counts[c.id]),[3,3,3,3,3,3,3,3,3,3,2,2,2,2,2]);
  assert.ok(lessons.every(c=>[...prior,...bank].filter(q=>q.concept===c.id).length>=6));
 });
+
+
+test('Para Jumbles final expansion: 180 questions, 12 per concept and cumulative structural audit',()=>{
+ const files=['para-jumbles-practice',...Array.from({length:4},(_,i)=>'para-jumbles-air1-batch'+(i+1))],bank=files.flatMap(f=>read('varc/'+f+'.json')),lessons=read('varc/para-jumbles.json').flatMap(m=>m.concepts),audit=read('varc/para-jumbles-coverage-audit.json'),policy=read('varc/air1-policy.json');
+ const ids=new Set(),identities=new Set(),paragraphs=new Set(lessons.flatMap(c=>c.verification.map(v=>v.ordered.join(' ')))),counts={},difficulty={},sources={},lengths={},slots=[0,0,0,0,0];
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ const reg=index.match(/id:'para-jumbles',title:'Para Jumbles',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(reg);
+ for(let i=1;i<=4;i++)assert.ok(reg[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('paraJumblesAir1Batch'+i));
+ assert.equal(bank.length,180);assert.equal(bank.length,policy.chapterTargets['Para Jumbles']);assert.equal(lessons.length,15);
+ for(const q of bank){
+  const v=q.verification,n=v.ordered.length,letters='ABCDE'.slice(0,n),range=Array.from({length:n},(_,i)=>i),paragraph=v.ordered.join(' '),key=q.prompt+'\n'+q.options.slice().sort().join('|');
+  assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));assert.ok(!ids.has(q.id)&&!identities.has(key)&&!paragraphs.has(paragraph));ids.add(q.id);identities.add(key);paragraphs.add(paragraph);
+  assert.ok(n===4||n===5);assert.deepEqual(v.display.slice().sort((a,b)=>a-b),range);assert.ok(v.display.some((x,i)=>x!==i));assert.equal(new Set(v.ordered).size,n);
+  assert.equal(range.map(i=>letters[v.display.indexOf(i)]).join(''),q.answer);
+  assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));for(const o of q.options)assert.equal(o.split('').sort().join(''),letters);
+  for(let i=0;i<n;i++)assert.ok(q.prompt.includes(letters[i]+'. '+v.ordered[v.display[i]]));
+  assert.ok(q.solution.includes(paragraph)&&q.solution.includes(v.why));assert.ok(Number.isFinite(q.expected)&&q.expected>0);
+  counts[q.concept]=(counts[q.concept]||0)+1;difficulty[q.difficulty]=(difficulty[q.difficulty]||0)+1;slots[q.options.indexOf(q.answer)]++;sources[q.source||'unspecified']=(sources[q.source||'unspecified']||0)+1;lengths[n]=(lengths[n]||0)+1;
+ }
+ assert.equal(ids.size,180);assert.equal(identities.size,180);assert.equal(paragraphs.size,240);assert.ok(lessons.every(c=>counts[c.id]===12&&counts[c.id]>=policy.mastery.minimumFreshPerConcept));
+ assert.deepEqual(audit.concepts.map(c=>c.timedQuestions),lessons.map(c=>counts[c.id]));assert.deepEqual(audit.difficulty,difficulty);assert.deepEqual(audit.answerPositions,slots);assert.deepEqual(audit.sources,sources);assert.deepEqual(audit.sentenceCounts,lengths);assert.equal(audit.timedQuestions,180);assert.equal(audit.target,180);assert.equal(audit.status,'structural-coverage-complete');assert.equal(audit.checks.minimumQuestionsPerConcept,12);
+ for(const batch of [3,4]){
+  const added=read('varc/para-jumbles-air1-batch'+batch+'.json'),positions=[0,0,0,0,0],perConcept={};assert.equal(added.length,40);
+  for(const q of added){const a=q.answer,links=Array.from({length:a.length-1},(_,i)=>a[i]+' → '+a[i+1]);assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(q.expected>=45&&q.expected<=65);assert.ok(links.every(l=>q.verification.why.includes(l+': ')));
+   for(const o of q.options.filter(x=>x!==a)){const reversed=links.filter((l,i)=>o.indexOf(a[i])>o.indexOf(a[i+1]));assert.ok(reversed.length>0);assert.ok(q.solution.includes(o+' reverses '+reversed.join(' and ')+'.'));}
+   positions[q.options.indexOf(a)]++;perConcept[q.concept]=(perConcept[q.concept]||0)+1;
+  }
+  assert.deepEqual(positions,[8,8,8,8,8]);assert.deepEqual(lessons.map(c=>perConcept[c.id]),lessons.map((c,i)=>batch===3?(i<10?2:4):(i<10?3:2)));
+ }
+});
