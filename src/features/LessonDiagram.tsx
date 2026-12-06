@@ -1,3 +1,4 @@
+import {GeometryTriangleDiagram} from './GeometryTriangleDiagram';
 import {GeometryAngleDiagram} from './GeometryAngleDiagram';
 import {DIMixedChart} from './DIMixedChart';
 import {DIPieChart} from './DIPieChart';
@@ -13,6 +14,7 @@ const points:Record<string,Point[]>={
 };
 const accessibleLabels:Record<string,string[]>={triangle:['Left base','Right base','Apex'],circle:['Top','Left','Right','Centre'],square:['Top left','Top right','Bottom left','Bottom right'],cross:['Top','Bottom','Left','Right','Centre']};
 export function LessonDiagram({diagram:d}:{diagram:Diagram}){
+ if(d.layout==='geometry-triangle')return <GeometryTriangleDiagram cells={d.cells}/>;
  if(d.layout==='geometry-angle')return <GeometryAngleDiagram cells={d.cells}/>;
  if(d.layout==='di-mixed')return <DIMixedChart key={JSON.stringify(d.panels)} panels={d.panels||[]}/>;
  if(d.layout.startsWith('di-pie-'))return <DIPieChart key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
