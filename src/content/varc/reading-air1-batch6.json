@@ -1,0 +1,677 @@
+[
+  {
+    "id": "rc-air1-b6-p1-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "Meera had walked to the bus stop intending to catch the final service home. Her interview had ended later than expected, and she had promised her younger brother that she would return in time to help him prepare for a school competition. When she reached the shelter, the electronic display showed that the bus had already departed. She checked her watch and noticed that she was only two minutes late.\n\nA man sitting beside the shelter told her that the display had been unreliable throughout the afternoon. He had seen several buses arrive after their scheduled departure times. Meera was [BLANK] to rely on his account: she had never met him, and the alternative route involved a twenty-minute walk to another station. If she stayed and the bus did not arrive, she might miss the alternative service as well.\n\nShe opened the operator's website, but its live tracking page would not load. Instead of waiting indefinitely, she decided to give the bus five minutes. While she waited, a shopkeeper nearby began lowering his shutters. He mentioned that roadworks had delayed several buses earlier that evening. His comment gave her some additional reason to remain, although it did not establish that her particular bus was still coming.\n\nFour minutes later, headlights appeared at the end of the street. Meera recognised the route number and boarded. On the journey home, she reflected that her decision had not been based on certainty. She had simply set a limit on how long she was prepared to wait, given the other possibility available to her. The bus's arrival made the decision successful on this occasion; it did not mean that waiting at an unreliable display would always be wise.",
+    "passageTitle": "The last bus",
+    "prompt": "What did Meera do immediately after discovering that the live tracking page would not load?",
+    "options": [
+      "She walked to the alternative station.",
+      "She asked the shopkeeper to contact the bus operator.",
+      "She decided to wait for a limited period.",
+      "She called her brother to cancel their arrangement.",
+      "She boarded the first bus she saw."
+    ],
+    "answer": "She decided to wait for a limited period.",
+    "solution": "Paragraph 3 explicitly places the five-minute decision after the failed tracking attempt. The other actions either never occur or belong to a later stage.",
+    "expected": 110,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · everyday life",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b6-p1-q2",
+    "type": "Passage vocabulary filler",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Medium",
+    "passage": "Meera had walked to the bus stop intending to catch the final service home. Her interview had ended later than expected, and she had promised her younger brother that she would return in time to help him prepare for a school competition. When she reached the shelter, the electronic display showed that the bus had already departed. She checked her watch and noticed that she was only two minutes late.\n\nA man sitting beside the shelter told her that the display had been unreliable throughout the afternoon. He had seen several buses arrive after their scheduled departure times. Meera was [BLANK] to rely on his account: she had never met him, and the alternative route involved a twenty-minute walk to another station. If she stayed and the bus did not arrive, she might miss the alternative service as well.\n\nShe opened the operator's website, but its live tracking page would not load. Instead of waiting indefinitely, she decided to give the bus five minutes. While she waited, a shopkeeper nearby began lowering his shutters. He mentioned that roadworks had delayed several buses earlier that evening. His comment gave her some additional reason to remain, although it did not establish that her particular bus was still coming.\n\nFour minutes later, headlights appeared at the end of the street. Meera recognised the route number and boarded. On the journey home, she reflected that her decision had not been based on certainty. She had simply set a limit on how long she was prepared to wait, given the other possibility available to her. The bus's arrival made the decision successful on this occasion; it did not mean that waiting at an unreliable display would always be wise.",
+    "passageTitle": "The last bus",
+    "prompt": "Which word best fills [BLANK]?",
+    "options": [
+      "determined",
+      "obliged",
+      "content",
+      "entitled",
+      "hesitant"
+    ],
+    "answer": "hesitant",
+    "solution": "The stranger's uncertain reliability and the risk of losing the alternative explain reluctance to rely on him. Determination or contentment contradicts the hesitation; obligation and entitlement are unsupported.\n\nCompleted sentence: Meera was hesitant to rely on his account: she had never met him, and the alternative route involved a twenty-minute walk to another station.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · everyday life",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "passage-filler"
+  },
+  {
+    "id": "rc-air1-b6-p1-q3",
+    "type": "Sequence of events",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Medium",
+    "passage": "Meera had walked to the bus stop intending to catch the final service home. Her interview had ended later than expected, and she had promised her younger brother that she would return in time to help him prepare for a school competition. When she reached the shelter, the electronic display showed that the bus had already departed. She checked her watch and noticed that she was only two minutes late.\n\nA man sitting beside the shelter told her that the display had been unreliable throughout the afternoon. He had seen several buses arrive after their scheduled departure times. Meera was [BLANK] to rely on his account: she had never met him, and the alternative route involved a twenty-minute walk to another station. If she stayed and the bus did not arrive, she might miss the alternative service as well.\n\nShe opened the operator's website, but its live tracking page would not load. Instead of waiting indefinitely, she decided to give the bus five minutes. While she waited, a shopkeeper nearby began lowering his shutters. He mentioned that roadworks had delayed several buses earlier that evening. His comment gave her some additional reason to remain, although it did not establish that her particular bus was still coming.\n\nFour minutes later, headlights appeared at the end of the street. Meera recognised the route number and boarded. On the journey home, she reflected that her decision had not been based on certainty. She had simply set a limit on how long she was prepared to wait, given the other possibility available to her. The bus's arrival made the decision successful on this occasion; it did not mean that waiting at an unreliable display would always be wise.",
+    "passageTitle": "The last bus",
+    "prompt": "Arrange these events in chronological order: I. The shopkeeper mentions roadworks. II. Meera checks the tracking page. III. A man mentions the unreliable display. IV. Meera boards the bus.",
+    "options": [
+      "III–II–I–IV",
+      "II–III–I–IV",
+      "III–I–II–IV",
+      "I–III–II–IV",
+      "III–II–IV–I"
+    ],
+    "answer": "III–II–I–IV",
+    "solution": "Paragraph 2 introduces the man; paragraph 3 records the tracking attempt followed by the shopkeeper's comment; paragraph 4 records boarding. The remaining orders reverse at least one explicit pair.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · everyday life",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "sequence"
+  },
+  {
+    "id": "rc-air1-b6-p1-q4",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "Meera had walked to the bus stop intending to catch the final service home. Her interview had ended later than expected, and she had promised her younger brother that she would return in time to help him prepare for a school competition. When she reached the shelter, the electronic display showed that the bus had already departed. She checked her watch and noticed that she was only two minutes late.\n\nA man sitting beside the shelter told her that the display had been unreliable throughout the afternoon. He had seen several buses arrive after their scheduled departure times. Meera was [BLANK] to rely on his account: she had never met him, and the alternative route involved a twenty-minute walk to another station. If she stayed and the bus did not arrive, she might miss the alternative service as well.\n\nShe opened the operator's website, but its live tracking page would not load. Instead of waiting indefinitely, she decided to give the bus five minutes. While she waited, a shopkeeper nearby began lowering his shutters. He mentioned that roadworks had delayed several buses earlier that evening. His comment gave her some additional reason to remain, although it did not establish that her particular bus was still coming.\n\nFour minutes later, headlights appeared at the end of the street. Meera recognised the route number and boarded. On the journey home, she reflected that her decision had not been based on certainty. She had simply set a limit on how long she was prepared to wait, given the other possibility available to her. The bus's arrival made the decision successful on this occasion; it did not mean that waiting at an unreliable display would always be wise.",
+    "passageTitle": "The last bus",
+    "prompt": "Why does the shopkeeper's comment influence Meera's decision without resolving her uncertainty?",
+    "options": [
+      "It establishes that the display always reports departures incorrectly.",
+      "It shows that the alternative station has also closed.",
+      "It guarantees that the final bus will reach the shelter within five minutes.",
+      "It gives independent evidence of general delays but does not confirm the status of her own bus.",
+      "It provides information about her interview rather than transport."
+    ],
+    "answer": "It gives independent evidence of general delays but does not confirm the status of her own bus.",
+    "solution": "The comment supports the possibility of a delay, not the exact bus's status or arrival time. The other explanations invent closure, certainty, universal display failure or irrelevant information.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · everyday life",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b6-p1-q5",
+    "type": "Author's tone and attitude",
+    "concept": "VARC-RC-3-2",
+    "difficulty": "Hard",
+    "passage": "Meera had walked to the bus stop intending to catch the final service home. Her interview had ended later than expected, and she had promised her younger brother that she would return in time to help him prepare for a school competition. When she reached the shelter, the electronic display showed that the bus had already departed. She checked her watch and noticed that she was only two minutes late.\n\nA man sitting beside the shelter told her that the display had been unreliable throughout the afternoon. He had seen several buses arrive after their scheduled departure times. Meera was [BLANK] to rely on his account: she had never met him, and the alternative route involved a twenty-minute walk to another station. If she stayed and the bus did not arrive, she might miss the alternative service as well.\n\nShe opened the operator's website, but its live tracking page would not load. Instead of waiting indefinitely, she decided to give the bus five minutes. While she waited, a shopkeeper nearby began lowering his shutters. He mentioned that roadworks had delayed several buses earlier that evening. His comment gave her some additional reason to remain, although it did not establish that her particular bus was still coming.\n\nFour minutes later, headlights appeared at the end of the street. Meera recognised the route number and boarded. On the journey home, she reflected that her decision had not been based on certainty. She had simply set a limit on how long she was prepared to wait, given the other possibility available to her. The bus's arrival made the decision successful on this occasion; it did not mean that waiting at an unreliable display would always be wise.",
+    "passageTitle": "The last bus",
+    "prompt": "How does the narrator regard Meera's successful decision?",
+    "options": [
+      "Convinced that trusting strangers is generally preferable to checking official information.",
+      "Approving of the bounded decision process without treating its outcome as proof of a universal rule.",
+      "Critical of the decision because a successful result cannot justify any uncertainty.",
+      "Indifferent to how Meera chose between her available options.",
+      "Certain that waiting is the best strategy whenever tracking fails."
+    ],
+    "answer": "Approving of the bounded decision process without treating its outcome as proof of a universal rule.",
+    "solution": "The ending separates the reasoning process from a single favourable outcome. The alternatives generalise from the stranger, condemn any uncertain decision, ignore the reasoning or prescribe waiting universally.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · everyday life",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "tone"
+  },
+  {
+    "id": "rc-air1-b6-p2-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "At the end of a drawing workshop, Arun discovered a small unsigned sketch beneath the pile of papers he had collected. It depicted a tree beside a narrow bridge. The drawing was more assured than most of the exercises he had completed that afternoon, and for a moment he wondered whether he had forgotten making it. He soon dismissed the thought: he had spent the entire session attempting a drawing of a market.\n\nThe instructor was preparing an exhibition of the participants' work. Arun placed the sketch on the instructor's desk and explained where he had found it. The instructor examined the paper, then asked Arun whether he wished to submit it under his own name. Arun was startled by the question. The exhibition carried no prize, but it would be attended by several local artists, and having an impressive drawing displayed might help him make useful contacts.\n\nHe declined, saying that he could not [BLANK] authorship of a work he had not produced. He suggested displaying the sketch temporarily with a notice asking its creator to identify it. The instructor agreed and placed it beside the workshop register.\n\nA week later, a woman who had attended the morning session recognised the drawing. She explained that she had left it to dry and forgotten to collect it. The instructor thanked Arun for returning it and included one of his own market drawings in the exhibition. His work was less polished than the unsigned sketch, but he was pleased to see it displayed. He knew exactly which parts he wanted to improve the next time he attempted the scene.\n\nYears later, Arun remembered the incident not as a missed opportunity to impress people but as an early lesson in how much a person's work can reveal about what they still need to learn.",
+    "passageTitle": "The unsigned sketch",
+    "prompt": "Why did Arun reject the possibility that he had drawn the sketch?",
+    "options": [
+      "The instructor recognised someone else's signature.",
+      "The sketch had been produced before the workshop existed.",
+      "The woman had already identified the sketch.",
+      "Arun had not taken part in any drawing exercises.",
+      "He had spent the workshop drawing a market rather than a tree and bridge."
+    ],
+    "answer": "He had spent the workshop drawing a market rather than a tree and bridge.",
+    "solution": "Paragraph 1 supplies his own memory of the session. The sketch is unsigned; identification occurs later, and the other claims contradict or go beyond the narrative.",
+    "expected": 110,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · art",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 302,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b6-p2-q2",
+    "type": "Passage vocabulary filler",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Medium",
+    "passage": "At the end of a drawing workshop, Arun discovered a small unsigned sketch beneath the pile of papers he had collected. It depicted a tree beside a narrow bridge. The drawing was more assured than most of the exercises he had completed that afternoon, and for a moment he wondered whether he had forgotten making it. He soon dismissed the thought: he had spent the entire session attempting a drawing of a market.\n\nThe instructor was preparing an exhibition of the participants' work. Arun placed the sketch on the instructor's desk and explained where he had found it. The instructor examined the paper, then asked Arun whether he wished to submit it under his own name. Arun was startled by the question. The exhibition carried no prize, but it would be attended by several local artists, and having an impressive drawing displayed might help him make useful contacts.\n\nHe declined, saying that he could not [BLANK] authorship of a work he had not produced. He suggested displaying the sketch temporarily with a notice asking its creator to identify it. The instructor agreed and placed it beside the workshop register.\n\nA week later, a woman who had attended the morning session recognised the drawing. She explained that she had left it to dry and forgotten to collect it. The instructor thanked Arun for returning it and included one of his own market drawings in the exhibition. His work was less polished than the unsigned sketch, but he was pleased to see it displayed. He knew exactly which parts he wanted to improve the next time he attempted the scene.\n\nYears later, Arun remembered the incident not as a missed opportunity to impress people but as an early lesson in how much a person's work can reveal about what they still need to learn.",
+    "passageTitle": "The unsigned sketch",
+    "prompt": "Which word best fills [BLANK]?",
+    "options": [
+      "assign",
+      "claim",
+      "infer",
+      "renounce",
+      "verify"
+    ],
+    "answer": "claim",
+    "solution": "Claim authorship means assert that one created the work. Assign would attribute authorship to someone else, infer or verify concerns establishing it, and renounce presupposes an existing claim.\n\nCompleted sentence: He declined, saying that he could not claim authorship of a work he had not produced.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · art",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 302,
+    "format": "passage-filler"
+  },
+  {
+    "id": "rc-air1-b6-p2-q3",
+    "type": "Sequence of events",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Medium",
+    "passage": "At the end of a drawing workshop, Arun discovered a small unsigned sketch beneath the pile of papers he had collected. It depicted a tree beside a narrow bridge. The drawing was more assured than most of the exercises he had completed that afternoon, and for a moment he wondered whether he had forgotten making it. He soon dismissed the thought: he had spent the entire session attempting a drawing of a market.\n\nThe instructor was preparing an exhibition of the participants' work. Arun placed the sketch on the instructor's desk and explained where he had found it. The instructor examined the paper, then asked Arun whether he wished to submit it under his own name. Arun was startled by the question. The exhibition carried no prize, but it would be attended by several local artists, and having an impressive drawing displayed might help him make useful contacts.\n\nHe declined, saying that he could not [BLANK] authorship of a work he had not produced. He suggested displaying the sketch temporarily with a notice asking its creator to identify it. The instructor agreed and placed it beside the workshop register.\n\nA week later, a woman who had attended the morning session recognised the drawing. She explained that she had left it to dry and forgotten to collect it. The instructor thanked Arun for returning it and included one of his own market drawings in the exhibition. His work was less polished than the unsigned sketch, but he was pleased to see it displayed. He knew exactly which parts he wanted to improve the next time he attempted the scene.\n\nYears later, Arun remembered the incident not as a missed opportunity to impress people but as an early lesson in how much a person's work can reveal about what they still need to learn.",
+    "passageTitle": "The unsigned sketch",
+    "prompt": "Which is the correct chronology? I. The woman identifies the sketch. II. Arun finds it. III. His market drawing is exhibited. IV. The instructor asks whether he wants to submit it.",
+    "options": [
+      "IV–II–I–III",
+      "II–I–IV–III",
+      "II–IV–III–I",
+      "II–IV–I–III",
+      "I–II–IV–III"
+    ],
+    "answer": "II–IV–I–III",
+    "solution": "Discovery precedes the instructor's question; a week later the woman recognises the sketch, and the instructor then includes Arun's own work. Each distractor reverses a stated temporal relationship.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · art",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 302,
+    "format": "sequence"
+  },
+  {
+    "id": "rc-air1-b6-p2-q4",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "At the end of a drawing workshop, Arun discovered a small unsigned sketch beneath the pile of papers he had collected. It depicted a tree beside a narrow bridge. The drawing was more assured than most of the exercises he had completed that afternoon, and for a moment he wondered whether he had forgotten making it. He soon dismissed the thought: he had spent the entire session attempting a drawing of a market.\n\nThe instructor was preparing an exhibition of the participants' work. Arun placed the sketch on the instructor's desk and explained where he had found it. The instructor examined the paper, then asked Arun whether he wished to submit it under his own name. Arun was startled by the question. The exhibition carried no prize, but it would be attended by several local artists, and having an impressive drawing displayed might help him make useful contacts.\n\nHe declined, saying that he could not [BLANK] authorship of a work he had not produced. He suggested displaying the sketch temporarily with a notice asking its creator to identify it. The instructor agreed and placed it beside the workshop register.\n\nA week later, a woman who had attended the morning session recognised the drawing. She explained that she had left it to dry and forgotten to collect it. The instructor thanked Arun for returning it and included one of his own market drawings in the exhibition. His work was less polished than the unsigned sketch, but he was pleased to see it displayed. He knew exactly which parts he wanted to improve the next time he attempted the scene.\n\nYears later, Arun remembered the incident not as a missed opportunity to impress people but as an early lesson in how much a person's work can reveal about what they still need to learn.",
+    "passageTitle": "The unsigned sketch",
+    "prompt": "Why is Arun pleased about displaying his less polished drawing?",
+    "options": [
+      "It represents his actual ability and helps him identify areas for improvement.",
+      "It proves that his drawing is superior to the recovered sketch.",
+      "He expects it to win the exhibition's prize.",
+      "He believes local artists will mistake it for the unsigned drawing.",
+      "The instructor guarantees him professional work."
+    ],
+    "answer": "It represents his actual ability and helps him identify areas for improvement.",
+    "solution": "Paragraphs 4–5 emphasise authentic work and learning gaps. There is no prize, superiority claim, mistaken identity or employment guarantee.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · art",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 302,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b6-p2-q5",
+    "type": "Author's purpose and rhetorical intent",
+    "concept": "VARC-RC-3-3",
+    "difficulty": "Hard",
+    "passage": "At the end of a drawing workshop, Arun discovered a small unsigned sketch beneath the pile of papers he had collected. It depicted a tree beside a narrow bridge. The drawing was more assured than most of the exercises he had completed that afternoon, and for a moment he wondered whether he had forgotten making it. He soon dismissed the thought: he had spent the entire session attempting a drawing of a market.\n\nThe instructor was preparing an exhibition of the participants' work. Arun placed the sketch on the instructor's desk and explained where he had found it. The instructor examined the paper, then asked Arun whether he wished to submit it under his own name. Arun was startled by the question. The exhibition carried no prize, but it would be attended by several local artists, and having an impressive drawing displayed might help him make useful contacts.\n\nHe declined, saying that he could not [BLANK] authorship of a work he had not produced. He suggested displaying the sketch temporarily with a notice asking its creator to identify it. The instructor agreed and placed it beside the workshop register.\n\nA week later, a woman who had attended the morning session recognised the drawing. She explained that she had left it to dry and forgotten to collect it. The instructor thanked Arun for returning it and included one of his own market drawings in the exhibition. His work was less polished than the unsigned sketch, but he was pleased to see it displayed. He knew exactly which parts he wanted to improve the next time he attempted the scene.\n\nYears later, Arun remembered the incident not as a missed opportunity to impress people but as an early lesson in how much a person's work can reveal about what they still need to learn.",
+    "passageTitle": "The unsigned sketch",
+    "prompt": "What is the main function of the retrospective final paragraph?",
+    "options": [
+      "It suggests that returning the sketch permanently damaged Arun's career.",
+      "It introduces doubt about who actually produced the sketch.",
+      "It reframes the incident as a lesson about honest self-assessment rather than short-term recognition.",
+      "It shows that exhibitions are unsuitable places for developing artists.",
+      "It explains why Arun subsequently stopped attempting difficult drawings."
+    ],
+    "answer": "It reframes the incident as a lesson about honest self-assessment rather than short-term recognition.",
+    "solution": "The retrospective contrast explicitly changes the significance from impression management to learning. The other choices attribute regret, uncertainty or later behaviour unsupported by the text.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · art",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 302,
+    "format": "purpose"
+  },
+  {
+    "id": "rc-air1-b6-p3-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "Every Saturday, Salma passed a vacant courtyard on her way to the market. The space belonged to the housing society, and although residents had once proposed a garden there, nothing had happened. One objection concerned the cost of installing a gate. Another concerned the difficulty of ensuring that everyone contributed equally to its maintenance.\n\nAt a residents' meeting, Salma suggested that the society begin with several movable planters rather than a complete garden. She offered to bring two planters herself and asked whether other residents would be willing to contribute plants, water or occasional labour. A committee member warned that the proposal was too modest to make a noticeable difference. Salma replied that the small scale was deliberate: the arrangement could be expanded if people used it and abandoned with relatively little loss if they did not.\n\nDuring the first month, only a few residents helped. However, children began stopping to look at the plants, and an elderly resident offered to water them on weekday mornings. A resident who had initially opposed the garden donated several unused pots. None of these contributions was recorded as a compulsory membership fee. The residents were free to contribute in ways that suited their circumstances.\n\nAt the next meeting, the committee revisited the question of a gate. By then, several residents had demonstrated a willingness to care for the plants, and the discussion moved from whether a garden was feasible to how it could be maintained. The gate was still expensive, and no decision about installing it was reached. But the earlier disagreement had become less [BLANK], because the residents were now discussing a specific arrangement rather than a hypothetical project.\n\nSalma did not claim that every collective problem could be solved through a small experiment. She had discovered only that an inexpensive beginning could sometimes reveal information that a discussion about a much larger commitment could not.",
+    "passageTitle": "A garden without a gate",
+    "prompt": "Why did Salma initially propose movable planters rather than a complete garden?",
+    "options": [
+      "They allowed the society to test participation with limited financial commitment.",
+      "She wanted to prevent children from visiting the courtyard.",
+      "She believed the society had already approved an expensive gate.",
+      "She wanted residents to pay equal mandatory fees.",
+      "She considered a garden unnecessary."
+    ],
+    "answer": "They allowed the society to test participation with limited financial commitment.",
+    "solution": "Paragraph 2 explains reversible experimentation. The other options contradict the aim, assume an approval not given, or invent restrictive conditions.",
+    "expected": 110,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · community",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 314,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b6-p3-q2",
+    "type": "Passage vocabulary filler",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Medium",
+    "passage": "Every Saturday, Salma passed a vacant courtyard on her way to the market. The space belonged to the housing society, and although residents had once proposed a garden there, nothing had happened. One objection concerned the cost of installing a gate. Another concerned the difficulty of ensuring that everyone contributed equally to its maintenance.\n\nAt a residents' meeting, Salma suggested that the society begin with several movable planters rather than a complete garden. She offered to bring two planters herself and asked whether other residents would be willing to contribute plants, water or occasional labour. A committee member warned that the proposal was too modest to make a noticeable difference. Salma replied that the small scale was deliberate: the arrangement could be expanded if people used it and abandoned with relatively little loss if they did not.\n\nDuring the first month, only a few residents helped. However, children began stopping to look at the plants, and an elderly resident offered to water them on weekday mornings. A resident who had initially opposed the garden donated several unused pots. None of these contributions was recorded as a compulsory membership fee. The residents were free to contribute in ways that suited their circumstances.\n\nAt the next meeting, the committee revisited the question of a gate. By then, several residents had demonstrated a willingness to care for the plants, and the discussion moved from whether a garden was feasible to how it could be maintained. The gate was still expensive, and no decision about installing it was reached. But the earlier disagreement had become less [BLANK], because the residents were now discussing a specific arrangement rather than a hypothetical project.\n\nSalma did not claim that every collective problem could be solved through a small experiment. She had discovered only that an inexpensive beginning could sometimes reveal information that a discussion about a much larger commitment could not.",
+    "passageTitle": "A garden without a gate",
+    "prompt": "Which word best fills [BLANK]?",
+    "options": [
+      "urgent",
+      "unanimous",
+      "expensive",
+      "abstract",
+      "generous"
+    ],
+    "answer": "abstract",
+    "solution": "The discussion shifted from a hypothetical scheme to a specific arrangement; less abstract captures this change. Urgency, unanimity, expense and generosity are not the distinction described.\n\nCompleted sentence: But the earlier disagreement had become less abstract, because the residents were now discussing a specific arrangement rather than a hypothetical project.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · community",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 314,
+    "format": "passage-filler"
+  },
+  {
+    "id": "rc-air1-b6-p3-q3",
+    "type": "Sequence of events",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Medium",
+    "passage": "Every Saturday, Salma passed a vacant courtyard on her way to the market. The space belonged to the housing society, and although residents had once proposed a garden there, nothing had happened. One objection concerned the cost of installing a gate. Another concerned the difficulty of ensuring that everyone contributed equally to its maintenance.\n\nAt a residents' meeting, Salma suggested that the society begin with several movable planters rather than a complete garden. She offered to bring two planters herself and asked whether other residents would be willing to contribute plants, water or occasional labour. A committee member warned that the proposal was too modest to make a noticeable difference. Salma replied that the small scale was deliberate: the arrangement could be expanded if people used it and abandoned with relatively little loss if they did not.\n\nDuring the first month, only a few residents helped. However, children began stopping to look at the plants, and an elderly resident offered to water them on weekday mornings. A resident who had initially opposed the garden donated several unused pots. None of these contributions was recorded as a compulsory membership fee. The residents were free to contribute in ways that suited their circumstances.\n\nAt the next meeting, the committee revisited the question of a gate. By then, several residents had demonstrated a willingness to care for the plants, and the discussion moved from whether a garden was feasible to how it could be maintained. The gate was still expensive, and no decision about installing it was reached. But the earlier disagreement had become less [BLANK], because the residents were now discussing a specific arrangement rather than a hypothetical project.\n\nSalma did not claim that every collective problem could be solved through a small experiment. She had discovered only that an inexpensive beginning could sometimes reveal information that a discussion about a much larger commitment could not.",
+    "passageTitle": "A garden without a gate",
+    "prompt": "Arrange the events: I. A resident offers weekday watering. II. Salma proposes movable planters. III. The committee revisits the gate. IV. A committee member doubts the plan's scale.",
+    "options": [
+      "IV–II–I–III",
+      "II–I–IV–III",
+      "II–IV–I–III",
+      "II–IV–III–I",
+      "I–II–IV–III"
+    ],
+    "answer": "II–IV–I–III",
+    "solution": "The proposal and objection occur during the first meeting, contributions follow during the first month, and the gate is reconsidered at the next meeting. Other sequences contradict that progression.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · community",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 314,
+    "format": "sequence"
+  },
+  {
+    "id": "rc-air1-b6-p3-q4",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "Every Saturday, Salma passed a vacant courtyard on her way to the market. The space belonged to the housing society, and although residents had once proposed a garden there, nothing had happened. One objection concerned the cost of installing a gate. Another concerned the difficulty of ensuring that everyone contributed equally to its maintenance.\n\nAt a residents' meeting, Salma suggested that the society begin with several movable planters rather than a complete garden. She offered to bring two planters herself and asked whether other residents would be willing to contribute plants, water or occasional labour. A committee member warned that the proposal was too modest to make a noticeable difference. Salma replied that the small scale was deliberate: the arrangement could be expanded if people used it and abandoned with relatively little loss if they did not.\n\nDuring the first month, only a few residents helped. However, children began stopping to look at the plants, and an elderly resident offered to water them on weekday mornings. A resident who had initially opposed the garden donated several unused pots. None of these contributions was recorded as a compulsory membership fee. The residents were free to contribute in ways that suited their circumstances.\n\nAt the next meeting, the committee revisited the question of a gate. By then, several residents had demonstrated a willingness to care for the plants, and the discussion moved from whether a garden was feasible to how it could be maintained. The gate was still expensive, and no decision about installing it was reached. But the earlier disagreement had become less [BLANK], because the residents were now discussing a specific arrangement rather than a hypothetical project.\n\nSalma did not claim that every collective problem could be solved through a small experiment. She had discovered only that an inexpensive beginning could sometimes reveal information that a discussion about a much larger commitment could not.",
+    "passageTitle": "A garden without a gate",
+    "prompt": "What does the contribution of the initially opposing resident suggest?",
+    "options": [
+      "Every resident who opposes a proposal will eventually support it.",
+      "Views or willingness to participate can change after an arrangement becomes concrete.",
+      "The committee forced reluctant residents to donate materials.",
+      "The project had eliminated disagreement about the gate.",
+      "Financial contributions were the only meaningful measure of support."
+    ],
+    "answer": "Views or willingness to participate can change after an arrangement becomes concrete.",
+    "solution": "The donation illustrates a possible change in participation after the trial. Universal conversion, coercion, resolved gate disagreement and exclusive financial measurement are not supported.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · community",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 314,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b6-p3-q5",
+    "type": "Best title, central argument and summary",
+    "concept": "VARC-RC-4-1",
+    "difficulty": "Medium",
+    "passage": "Every Saturday, Salma passed a vacant courtyard on her way to the market. The space belonged to the housing society, and although residents had once proposed a garden there, nothing had happened. One objection concerned the cost of installing a gate. Another concerned the difficulty of ensuring that everyone contributed equally to its maintenance.\n\nAt a residents' meeting, Salma suggested that the society begin with several movable planters rather than a complete garden. She offered to bring two planters herself and asked whether other residents would be willing to contribute plants, water or occasional labour. A committee member warned that the proposal was too modest to make a noticeable difference. Salma replied that the small scale was deliberate: the arrangement could be expanded if people used it and abandoned with relatively little loss if they did not.\n\nDuring the first month, only a few residents helped. However, children began stopping to look at the plants, and an elderly resident offered to water them on weekday mornings. A resident who had initially opposed the garden donated several unused pots. None of these contributions was recorded as a compulsory membership fee. The residents were free to contribute in ways that suited their circumstances.\n\nAt the next meeting, the committee revisited the question of a gate. By then, several residents had demonstrated a willingness to care for the plants, and the discussion moved from whether a garden was feasible to how it could be maintained. The gate was still expensive, and no decision about installing it was reached. But the earlier disagreement had become less [BLANK], because the residents were now discussing a specific arrangement rather than a hypothetical project.\n\nSalma did not claim that every collective problem could be solved through a small experiment. She had discovered only that an inexpensive beginning could sometimes reveal information that a discussion about a much larger commitment could not.",
+    "passageTitle": "A garden without a gate",
+    "prompt": "Which title best captures the passage?",
+    "options": [
+      "The necessity of compulsory maintenance fees",
+      "Why a public garden must remain ungated",
+      "A permanent solution to collective disagreement",
+      "The failure of a neighbourhood gardening experiment",
+      "Learning through a modest beginning"
+    ],
+    "answer": "Learning through a modest beginning",
+    "solution": "The final paragraph presents a small reversible experiment as a way to learn. The other titles substitute compulsory payments or the gate, universalise the lesson, or mischaracterise the trial as a failure.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Narrative · community",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 314,
+    "format": "title"
+  },
+  {
+    "id": "rc-air1-b6-p4-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "An organisation decided to simplify the instructions sent to applicants for a training scheme. Its existing email contained a list of documents, several explanations of eligibility and a warning about a deadline. Staff often received requests for clarification, especially about which documents were compulsory. A communications adviser proposed reorganising the email rather than merely reducing its length.\n\nThe adviser separated required documents from items that applied only to particular applicants. She moved the deadline to the beginning of the message and provided links to detailed eligibility explanations. The revised email was shorter than the original, but brevity was not her only aim. She wanted the reader to identify the next action without confusing a general rule with a conditional requirement.\n\nThe organisation first tested the revised message with people who had already completed the application process. They said the instructions were easy to follow. The adviser then invited people who had never applied before to attempt the task using the email alone. Several of them understood the document list but remained uncertain about whether they met one of the eligibility conditions.\n\nThe adviser modified that part of the email again. She added a short example illustrating how the condition applied to a typical applicant. During a second test with new readers, fewer participants needed help interpreting that rule. The organisation described the outcome as a [BLANK] improvement in communication, rather than a demonstration that the instructions would answer every possible question.\n\nThe experience persuaded the adviser that clarity should be evaluated through the actions readers can perform. A message may seem clear to someone who already understands the procedure, while the same message leaves a newcomer unable to proceed. Testing only experienced readers may therefore overlook precisely the difficulty the revised message is meant to address.",
+    "passageTitle": "The long route to a short message",
+    "prompt": "Which change was made in the first revision?",
+    "options": [
+      "Every eligibility explanation was removed without replacement.",
+      "The deadline was moved to the end of the message.",
+      "Experienced applicants were prohibited from reading the message.",
+      "Compulsory documents were separated from conditionally required ones.",
+      "All application documents became optional."
+    ],
+    "answer": "Compulsory documents were separated from conditionally required ones.",
+    "solution": "Paragraph 2 states the separation and relocated deadline. The adviser retained links to detailed material; no prohibition or change in actual document requirements is described.",
+    "expected": 110,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · communication",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 296,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b6-p4-q2",
+    "type": "Passage vocabulary filler",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Medium",
+    "passage": "An organisation decided to simplify the instructions sent to applicants for a training scheme. Its existing email contained a list of documents, several explanations of eligibility and a warning about a deadline. Staff often received requests for clarification, especially about which documents were compulsory. A communications adviser proposed reorganising the email rather than merely reducing its length.\n\nThe adviser separated required documents from items that applied only to particular applicants. She moved the deadline to the beginning of the message and provided links to detailed eligibility explanations. The revised email was shorter than the original, but brevity was not her only aim. She wanted the reader to identify the next action without confusing a general rule with a conditional requirement.\n\nThe organisation first tested the revised message with people who had already completed the application process. They said the instructions were easy to follow. The adviser then invited people who had never applied before to attempt the task using the email alone. Several of them understood the document list but remained uncertain about whether they met one of the eligibility conditions.\n\nThe adviser modified that part of the email again. She added a short example illustrating how the condition applied to a typical applicant. During a second test with new readers, fewer participants needed help interpreting that rule. The organisation described the outcome as a [BLANK] improvement in communication, rather than a demonstration that the instructions would answer every possible question.\n\nThe experience persuaded the adviser that clarity should be evaluated through the actions readers can perform. A message may seem clear to someone who already understands the procedure, while the same message leaves a newcomer unable to proceed. Testing only experienced readers may therefore overlook precisely the difficulty the revised message is meant to address.",
+    "passageTitle": "The long route to a short message",
+    "prompt": "Which word best fills [BLANK]?",
+    "options": [
+      "measurable",
+      "speculative",
+      "universal",
+      "cosmetic",
+      "imaginary"
+    ],
+    "answer": "measurable",
+    "solution": "A reduction in help requests during the second test supplies an observed improvement on a defined task. Speculative and imaginary deny the observation, universal exceeds the qualification, and cosmetic misstates a change in comprehension.\n\nCompleted sentence: The organisation described the outcome as a measurable improvement in communication, rather than a demonstration that the instructions would answer every possible question.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · communication",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 296,
+    "format": "passage-filler"
+  },
+  {
+    "id": "rc-air1-b6-p4-q3",
+    "type": "Sequence of events",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Medium",
+    "passage": "An organisation decided to simplify the instructions sent to applicants for a training scheme. Its existing email contained a list of documents, several explanations of eligibility and a warning about a deadline. Staff often received requests for clarification, especially about which documents were compulsory. A communications adviser proposed reorganising the email rather than merely reducing its length.\n\nThe adviser separated required documents from items that applied only to particular applicants. She moved the deadline to the beginning of the message and provided links to detailed eligibility explanations. The revised email was shorter than the original, but brevity was not her only aim. She wanted the reader to identify the next action without confusing a general rule with a conditional requirement.\n\nThe organisation first tested the revised message with people who had already completed the application process. They said the instructions were easy to follow. The adviser then invited people who had never applied before to attempt the task using the email alone. Several of them understood the document list but remained uncertain about whether they met one of the eligibility conditions.\n\nThe adviser modified that part of the email again. She added a short example illustrating how the condition applied to a typical applicant. During a second test with new readers, fewer participants needed help interpreting that rule. The organisation described the outcome as a [BLANK] improvement in communication, rather than a demonstration that the instructions would answer every possible question.\n\nThe experience persuaded the adviser that clarity should be evaluated through the actions readers can perform. A message may seem clear to someone who already understands the procedure, while the same message leaves a newcomer unable to proceed. Testing only experienced readers may therefore overlook precisely the difficulty the revised message is meant to address.",
+    "passageTitle": "The long route to a short message",
+    "prompt": "Arrange the events: I. New readers report uncertainty. II. The deadline is moved to the beginning. III. An illustrative example is added. IV. Experienced applicants test the revised message.",
+    "options": [
+      "IV–II–I–III",
+      "II–IV–I–III",
+      "II–I–IV–III",
+      "II–IV–III–I",
+      "I–II–III–IV"
+    ],
+    "answer": "II–IV–I–III",
+    "solution": "The first revision precedes the experienced-user test; unfamiliar users then expose an unresolved condition, which motivates the illustrative example. All other orders reverse a stated cause or sequence.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · communication",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 296,
+    "format": "sequence"
+  },
+  {
+    "id": "rc-air1-b6-p4-q4",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Medium",
+    "passage": "An organisation decided to simplify the instructions sent to applicants for a training scheme. Its existing email contained a list of documents, several explanations of eligibility and a warning about a deadline. Staff often received requests for clarification, especially about which documents were compulsory. A communications adviser proposed reorganising the email rather than merely reducing its length.\n\nThe adviser separated required documents from items that applied only to particular applicants. She moved the deadline to the beginning of the message and provided links to detailed eligibility explanations. The revised email was shorter than the original, but brevity was not her only aim. She wanted the reader to identify the next action without confusing a general rule with a conditional requirement.\n\nThe organisation first tested the revised message with people who had already completed the application process. They said the instructions were easy to follow. The adviser then invited people who had never applied before to attempt the task using the email alone. Several of them understood the document list but remained uncertain about whether they met one of the eligibility conditions.\n\nThe adviser modified that part of the email again. She added a short example illustrating how the condition applied to a typical applicant. During a second test with new readers, fewer participants needed help interpreting that rule. The organisation described the outcome as a [BLANK] improvement in communication, rather than a demonstration that the instructions would answer every possible question.\n\nThe experience persuaded the adviser that clarity should be evaluated through the actions readers can perform. A message may seem clear to someone who already understands the procedure, while the same message leaves a newcomer unable to proceed. Testing only experienced readers may therefore overlook precisely the difficulty the revised message is meant to address.",
+    "passageTitle": "The long route to a short message",
+    "prompt": "Why was the test with experienced applicants insufficient?",
+    "options": [
+      "Experienced applicants necessarily read more slowly than beginners.",
+      "They did not receive the revised message.",
+      "The organisation had deliberately excluded them from the test.",
+      "Their positive reactions proved the eligibility rule had changed.",
+      "Their previous knowledge could compensate for missing or unclear information in the email."
+    ],
+    "answer": "Their previous knowledge could compensate for missing or unclear information in the email.",
+    "solution": "The concluding paragraph identifies prior knowledge as a potential source of misleading clarity judgments. The other options invent reading-speed differences, exclusion or a change to the rule itself.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · communication",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 296,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b6-p4-q5",
+    "type": "NOT, EXCEPT and false-statement questions",
+    "concept": "VARC-RC-4-2",
+    "difficulty": "Medium",
+    "passage": "An organisation decided to simplify the instructions sent to applicants for a training scheme. Its existing email contained a list of documents, several explanations of eligibility and a warning about a deadline. Staff often received requests for clarification, especially about which documents were compulsory. A communications adviser proposed reorganising the email rather than merely reducing its length.\n\nThe adviser separated required documents from items that applied only to particular applicants. She moved the deadline to the beginning of the message and provided links to detailed eligibility explanations. The revised email was shorter than the original, but brevity was not her only aim. She wanted the reader to identify the next action without confusing a general rule with a conditional requirement.\n\nThe organisation first tested the revised message with people who had already completed the application process. They said the instructions were easy to follow. The adviser then invited people who had never applied before to attempt the task using the email alone. Several of them understood the document list but remained uncertain about whether they met one of the eligibility conditions.\n\nThe adviser modified that part of the email again. She added a short example illustrating how the condition applied to a typical applicant. During a second test with new readers, fewer participants needed help interpreting that rule. The organisation described the outcome as a [BLANK] improvement in communication, rather than a demonstration that the instructions would answer every possible question.\n\nThe experience persuaded the adviser that clarity should be evaluated through the actions readers can perform. A message may seem clear to someone who already understands the procedure, while the same message leaves a newcomer unable to proceed. Testing only experienced readers may therefore overlook precisely the difficulty the revised message is meant to address.",
+    "passageTitle": "The long route to a short message",
+    "prompt": "All the following are supported EXCEPT:",
+    "options": [
+      "The adviser focused on identifying the reader's next action.",
+      "Detailed information remained available through links.",
+      "The second test established that no future applicant would need clarification.",
+      "An example was added after inexperienced readers revealed uncertainty.",
+      "The adviser regarded brevity as insufficient on its own."
+    ],
+    "answer": "The second test established that no future applicant would need clarification.",
+    "solution": "The result was a limited improvement, not universal success. The other four statements are grounded in the second, third and fourth paragraphs.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · communication",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 296,
+    "format": "negative-stem"
+  },
+  {
+    "id": "rc-air1-b6-p5-q1",
+    "type": "Explicit fact and evidence location",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Easy",
+    "passage": "A team studying a busy pedestrian street wished to understand how people used the space outside working hours. It installed a camera that took a photograph at the same time each afternoon. After two weeks, the researchers noticed that a particular bench appeared empty in almost every image. They tentatively concluded that the bench was rarely used.\n\nA shopkeeper who worked opposite the bench questioned their conclusion. She explained that groups often sat there shortly after the surrounding offices closed, but the photographs were taken earlier. She also mentioned that the bench was popular in the morning when the nearby bakery opened. The researchers recognised that their observations covered a [BLANK] portion of the day rather than a representative sample of its activity.\n\nThey revised the procedure to record observations at several times, including morning, midday and evening. They also recorded weather conditions, since the bench had no shelter. The additional images revealed that use varied both with the time of day and with the weather. On dry evenings the bench was often occupied, whereas on rainy afternoons it remained empty for long periods.\n\nThe researchers retained the original photographs. Those images accurately showed the bench at the time they were taken and could still contribute to a study of afternoon activity. What changed was the range of conclusions the team considered justified by them.\n\nWhen the team presented the findings, it explained that the evidence did not establish whether the bench was optimally located or whether another seat would be useful nearby. Such questions would require further observation of people unable to find a place to sit. Its revised study established patterns of observed use, not the full range of demand for seating.",
+    "passageTitle": "A photograph taken twice",
+    "prompt": "What limitation did the shopkeeper identify?",
+    "options": [
+      "The camera was aimed at a different bench.",
+      "The chosen photography time missed other periods of substantial bench use.",
+      "Every photograph had been taken during rainy weather.",
+      "The bench had been removed before the study began.",
+      "The researchers had failed to take any photographs."
+    ],
+    "answer": "The chosen photography time missed other periods of substantial bench use.",
+    "solution": "Paragraph 2 specifies morning and post-work activity that the fixed afternoon images did not capture. The other choices invent technical failures or contradict the study.",
+    "expected": 110,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · observation and research",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "factual"
+  },
+  {
+    "id": "rc-air1-b6-p5-q2",
+    "type": "Passage vocabulary filler",
+    "concept": "VARC-RC-2-3",
+    "difficulty": "Medium",
+    "passage": "A team studying a busy pedestrian street wished to understand how people used the space outside working hours. It installed a camera that took a photograph at the same time each afternoon. After two weeks, the researchers noticed that a particular bench appeared empty in almost every image. They tentatively concluded that the bench was rarely used.\n\nA shopkeeper who worked opposite the bench questioned their conclusion. She explained that groups often sat there shortly after the surrounding offices closed, but the photographs were taken earlier. She also mentioned that the bench was popular in the morning when the nearby bakery opened. The researchers recognised that their observations covered a [BLANK] portion of the day rather than a representative sample of its activity.\n\nThey revised the procedure to record observations at several times, including morning, midday and evening. They also recorded weather conditions, since the bench had no shelter. The additional images revealed that use varied both with the time of day and with the weather. On dry evenings the bench was often occupied, whereas on rainy afternoons it remained empty for long periods.\n\nThe researchers retained the original photographs. Those images accurately showed the bench at the time they were taken and could still contribute to a study of afternoon activity. What changed was the range of conclusions the team considered justified by them.\n\nWhen the team presented the findings, it explained that the evidence did not establish whether the bench was optimally located or whether another seat would be useful nearby. Such questions would require further observation of people unable to find a place to sit. Its revised study established patterns of observed use, not the full range of demand for seating.",
+    "passageTitle": "A photograph taken twice",
+    "prompt": "Which word best fills [BLANK]?",
+    "options": [
+      "representative",
+      "continuous",
+      "restricted",
+      "randomised",
+      "comprehensive"
+    ],
+    "answer": "restricted",
+    "solution": "The fixed afternoon sampling covers a limited temporal window. Representative and comprehensive contradict the stated comparison; continuous and randomised do not describe a fixed daily observation time.\n\nCompleted sentence: The researchers recognised that their observations covered a restricted portion of the day rather than a representative sample of its activity.",
+    "expected": 30,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · observation and research",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "passage-filler"
+  },
+  {
+    "id": "rc-air1-b6-p5-q3",
+    "type": "Sequence of events",
+    "concept": "VARC-RC-2-1",
+    "difficulty": "Medium",
+    "passage": "A team studying a busy pedestrian street wished to understand how people used the space outside working hours. It installed a camera that took a photograph at the same time each afternoon. After two weeks, the researchers noticed that a particular bench appeared empty in almost every image. They tentatively concluded that the bench was rarely used.\n\nA shopkeeper who worked opposite the bench questioned their conclusion. She explained that groups often sat there shortly after the surrounding offices closed, but the photographs were taken earlier. She also mentioned that the bench was popular in the morning when the nearby bakery opened. The researchers recognised that their observations covered a [BLANK] portion of the day rather than a representative sample of its activity.\n\nThey revised the procedure to record observations at several times, including morning, midday and evening. They also recorded weather conditions, since the bench had no shelter. The additional images revealed that use varied both with the time of day and with the weather. On dry evenings the bench was often occupied, whereas on rainy afternoons it remained empty for long periods.\n\nThe researchers retained the original photographs. Those images accurately showed the bench at the time they were taken and could still contribute to a study of afternoon activity. What changed was the range of conclusions the team considered justified by them.\n\nWhen the team presented the findings, it explained that the evidence did not establish whether the bench was optimally located or whether another seat would be useful nearby. Such questions would require further observation of people unable to find a place to sit. Its revised study established patterns of observed use, not the full range of demand for seating.",
+    "passageTitle": "A photograph taken twice",
+    "prompt": "Arrange the events: I. Researchers add several observation times. II. A shopkeeper challenges the interpretation. III. The team sees predominantly empty-bench photographs. IV. The revised patterns are presented.",
+    "options": [
+      "II–III–I–IV",
+      "III–I–II–IV",
+      "I–III–II–IV",
+      "III–II–IV–I",
+      "III–II–I–IV"
+    ],
+    "answer": "III–II–I–IV",
+    "solution": "Initial images motivate the conclusion, the shopkeeper challenges it, expanded observations follow, and the team reports its revised findings. Every alternative reverses at least one explicit sequence.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · observation and research",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "sequence"
+  },
+  {
+    "id": "rc-air1-b6-p5-q4",
+    "type": "Supported inference and implications",
+    "concept": "VARC-RC-3-1",
+    "difficulty": "Hard",
+    "passage": "A team studying a busy pedestrian street wished to understand how people used the space outside working hours. It installed a camera that took a photograph at the same time each afternoon. After two weeks, the researchers noticed that a particular bench appeared empty in almost every image. They tentatively concluded that the bench was rarely used.\n\nA shopkeeper who worked opposite the bench questioned their conclusion. She explained that groups often sat there shortly after the surrounding offices closed, but the photographs were taken earlier. She also mentioned that the bench was popular in the morning when the nearby bakery opened. The researchers recognised that their observations covered a [BLANK] portion of the day rather than a representative sample of its activity.\n\nThey revised the procedure to record observations at several times, including morning, midday and evening. They also recorded weather conditions, since the bench had no shelter. The additional images revealed that use varied both with the time of day and with the weather. On dry evenings the bench was often occupied, whereas on rainy afternoons it remained empty for long periods.\n\nThe researchers retained the original photographs. Those images accurately showed the bench at the time they were taken and could still contribute to a study of afternoon activity. What changed was the range of conclusions the team considered justified by them.\n\nWhen the team presented the findings, it explained that the evidence did not establish whether the bench was optimally located or whether another seat would be useful nearby. Such questions would require further observation of people unable to find a place to sit. Its revised study established patterns of observed use, not the full range of demand for seating.",
+    "passageTitle": "A photograph taken twice",
+    "prompt": "Why did the researchers keep the original photographs?",
+    "options": [
+      "They established that the bench was rarely occupied across the entire day.",
+      "They were more representative than the later photographs.",
+      "They allowed the team to infer seating demand among people who could not find seats.",
+      "They remained valid observations for a narrower question about the selected afternoon period.",
+      "They proved that weather conditions had no effect on use."
+    ],
+    "answer": "They remained valid observations for a narrower question about the selected afternoon period.",
+    "solution": "Paragraph 4 explicitly distinguishes observation accuracy from the warranted scope of inference. The alternatives extend the evidence to the whole day, claim superior sampling, infer unobserved demand or deny weather variation.",
+    "expected": 40,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · observation and research",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "inference"
+  },
+  {
+    "id": "rc-air1-b6-p5-q5",
+    "type": "Option elimination and scope traps",
+    "concept": "VARC-RC-4-3",
+    "difficulty": "Hard",
+    "passage": "A team studying a busy pedestrian street wished to understand how people used the space outside working hours. It installed a camera that took a photograph at the same time each afternoon. After two weeks, the researchers noticed that a particular bench appeared empty in almost every image. They tentatively concluded that the bench was rarely used.\n\nA shopkeeper who worked opposite the bench questioned their conclusion. She explained that groups often sat there shortly after the surrounding offices closed, but the photographs were taken earlier. She also mentioned that the bench was popular in the morning when the nearby bakery opened. The researchers recognised that their observations covered a [BLANK] portion of the day rather than a representative sample of its activity.\n\nThey revised the procedure to record observations at several times, including morning, midday and evening. They also recorded weather conditions, since the bench had no shelter. The additional images revealed that use varied both with the time of day and with the weather. On dry evenings the bench was often occupied, whereas on rainy afternoons it remained empty for long periods.\n\nThe researchers retained the original photographs. Those images accurately showed the bench at the time they were taken and could still contribute to a study of afternoon activity. What changed was the range of conclusions the team considered justified by them.\n\nWhen the team presented the findings, it explained that the evidence did not establish whether the bench was optimally located or whether another seat would be useful nearby. Such questions would require further observation of people unable to find a place to sit. Its revised study established patterns of observed use, not the full range of demand for seating.",
+    "passageTitle": "A photograph taken twice",
+    "prompt": "Which conclusion goes beyond the revised evidence?",
+    "options": [
+      "The existing number and location of seats fully satisfy pedestrian demand.",
+      "Bench occupancy varies by time and weather.",
+      "The initial sampling schedule could miss periods of high use.",
+      "Afternoon photographs can remain relevant to questions about that period.",
+      "Evaluating unmet demand requires observing people who cannot find seats."
+    ],
+    "answer": "The existing number and location of seats fully satisfy pedestrian demand.",
+    "solution": "The final paragraph explicitly withholds conclusions about optimal location and total seating demand. The other four claims follow from the observed variation, sampling limitations and proposed further evidence.",
+    "expected": 45,
+    "source": "pyq-pattern-original",
+    "reviewStatus": "author-reviewed",
+    "genre": "Mixed · observation and research",
+    "benchmarkSourceIds": [
+      "cetking-rc"
+    ],
+    "passageWordCount": 284,
+    "format": "negative-stem"
+  }
+]

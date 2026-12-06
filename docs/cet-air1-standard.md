@@ -11,3 +11,6 @@ Use `src/content/quant/air1-policy.json` for Quant training targets. Distinguish
 
 ### Number Systems advanced factors batch
 Eight new concept lessons meet the ten-item timed bank size target. Each includes formula-based solutions checked by independent divisor enumeration or minimum-value search. Correct-option slots are balanced across the 80 MCQs; responsive exponent and factor tables accompany the solved examples. Some questions remain parameter variants of the same solving pattern, and difficulty labels are provisional. Do not equate bank size with mastery or rank readiness.
+
+### Modular arithmetic batch
+Ten concepts each have ten distinct timed MCQs. Direct integer arithmetic (including BigInt powers), exhaustive congruence searches and direct sums verify 140 answer values independently of the displayed shortcuts. Number-line and residue-intersection diagrams accompany the solved examples. Fermat's prime/coprime constraints, noncoprime congruence compatibility, and negative residues are explicitly taught. Some questions remain parameter variants, so difficulty labels and AIR 1 readiness remain unvalidated.
