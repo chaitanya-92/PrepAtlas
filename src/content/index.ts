@@ -270,6 +270,6 @@ practiceBanks.splice(1,0,...expandedLR);
 export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({...q,chapter:q.chapter||b.title})));
 export const diHoldoutSets=diHoldoutSetsRaw;
 export const diHoldoutQuestions=diHoldoutQuestionsRaw as Question[];
-export const diLinkedPYQs:Question[]=diPYQSources.items.filter(i=>i.status==='reference-agrees').map(i=>({id:i.id,chapter:'Data Interpretation',type:i.topic,difficulty:'Uncalibrated',expected:60,prompt:'Open the linked 2025 QA slot 1 paper and answer its question '+i.number+'. Select the letter from the source options.',options:['A','B','C','D','E'],answer:i.key,solution:i.note+' Provider key independently reference-checked; official final key not obtained.',source:'reported-pyq-linked',reviewStatus:'reference-agrees'}));
+export const diLinkedPYQs:Question[]=diPYQSources.items.filter(i=>i.status==='reference-agrees' && i.reuse==='link-only' && /^[A-E]$/.test(i.key)).map(i=>({id:i.id,chapter:'Data Interpretation',type:i.topic,difficulty:'Uncalibrated',expected:60,prompt:'Open the linked '+i.year+' '+i.shift+' paper and answer its question '+i.number+'. Select the letter from the source options. Provider-reported paper; official final key not verified.',options:['A','B','C','D','E'],answer:i.key,solution:i.note+' Provider key independently reference-checked; official final key not obtained.',source:'reported-pyq-linked',reviewStatus:'reference-agrees'}));
 export const questionById=new Map([...questions,...diHoldoutQuestions,...diLinkedPYQs].map(q=>[q.id,q]));
 export {curriculum};
