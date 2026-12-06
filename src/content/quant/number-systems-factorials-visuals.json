@@ -1,0 +1,374 @@
+{
+  "QA02-18-1": {
+    "steps": [
+      "Check that p is prime",
+      "Count multiples of p, p², p³,…",
+      "Add the floor quotients"
+    ],
+    "prevention": "Stop only when the quotient is zero.",
+    "trace": [
+      "Legendre: floor(25/5)=5; floor(25/25)=1. Sum=6."
+    ],
+    "table": [
+      [
+        "Prime power",
+        "Multiples"
+      ],
+      [
+        "5",
+        "5"
+      ],
+      [
+        "25",
+        "1"
+      ],
+      [
+        "Total",
+        "6"
+      ]
+    ]
+  },
+  "QA02-18-2": {
+    "steps": [
+      "Factorise the divisor",
+      "Compute prime valuations",
+      "Take the minimum normalized exponent"
+    ],
+    "prevention": "Use integer floors after dividing by each required exponent.",
+    "trace": [
+      "12=2^2×3^1; available exponents 2: 22 (requires 2 per copy), 3: 10 (requires 1 per copy). Minimum normalized count=10."
+    ],
+    "table": [
+      [
+        "Prime",
+        "Available",
+        "Needed",
+        "Copies"
+      ],
+      [
+        "2",
+        "22",
+        "2",
+        "11"
+      ],
+      [
+        "3",
+        "10",
+        "1",
+        "10"
+      ],
+      [
+        "Bottleneck",
+        "",
+        "",
+        "10"
+      ]
+    ]
+  },
+  "QA02-19-1": {
+    "steps": [
+      "Identify decimal base 10=2×5",
+      "Count factors of 5 with Legendre",
+      "Use that count as trailing zeros"
+    ],
+    "prevention": "Include the extra factors contributed by 25,125,…",
+    "trace": [
+      "10=2^1×5^1; available exponents 2: 39 (requires 1 per copy), 5: 9 (requires 1 per copy). Minimum normalized count=9."
+    ],
+    "table": [
+      [
+        "Prime",
+        "Available",
+        "Needed",
+        "Copies"
+      ],
+      [
+        "2",
+        "39",
+        "1",
+        "39"
+      ],
+      [
+        "5",
+        "9",
+        "1",
+        "9"
+      ],
+      [
+        "Bottleneck",
+        "",
+        "",
+        "9"
+      ]
+    ]
+  },
+  "QA02-19-2": {
+    "steps": [
+      "Factorise the target base",
+      "Calculate available prime exponents",
+      "Find bottleneck supply"
+    ],
+    "prevention": "Specify the base and distinguish prime valuation from base valuation.",
+    "trace": [
+      "45=3^2×5^1; available exponents 3: 15 (requires 2 per copy), 5: 7 (requires 1 per copy). Minimum normalized count=7."
+    ],
+    "table": [
+      [
+        "Prime",
+        "Available",
+        "Needed",
+        "Copies"
+      ],
+      [
+        "3",
+        "15",
+        "2",
+        "7"
+      ],
+      [
+        "5",
+        "7",
+        "1",
+        "7"
+      ],
+      [
+        "Bottleneck",
+        "",
+        "",
+        "7"
+      ]
+    ]
+  },
+  "QA02-20-1": {
+    "steps": [
+      "Identify inclusive product endpoints",
+      "Subtract factorial prime valuations",
+      "Take minimum of available twos and fives"
+    ],
+    "prevention": "The quotient's zeros may differ from the difference of decimal zero counts.",
+    "trace": [
+      "Twos: 32−19=13; fives: 8−4=4. Matched pairs=4."
+    ],
+    "table": [
+      [
+        "Prime",
+        "Numerator",
+        "Denominator",
+        "Difference"
+      ],
+      [
+        "2",
+        "32",
+        "19",
+        "13"
+      ],
+      [
+        "5",
+        "8",
+        "4",
+        "4"
+      ]
+    ]
+  },
+  "QA02-20-2": {
+    "steps": [
+      "Split the product into factorial powers",
+      "Multiply each valuation by its exponent",
+      "Add valuations and take the minimum"
+    ],
+    "prevention": "Add exponent supplies; do not multiply them.",
+    "trace": [
+      "Combined valuations: 2 → 54, 5 → 14. Minimum=14."
+    ],
+    "table": [
+      [
+        "Factor",
+        "Twos",
+        "Fives"
+      ],
+      [
+        "25! power 2",
+        "44",
+        "12"
+      ],
+      [
+        "12! power 1",
+        "10",
+        "2"
+      ],
+      [
+        "Total",
+        "54",
+        "14"
+      ]
+    ]
+  },
+  "QA02-21-1": {
+    "steps": [
+      "Set monotonic threshold Z(n)≥k",
+      "Locate the first satisfying n",
+      "Verify the preceding n fails"
+    ],
+    "prevention": "At least k is not the same as exactly k.",
+    "trace": [
+      "Z(14)=2 < 3, Z(15)=3 ≥ 3; smallest n=15."
+    ],
+    "table": [
+      [
+        "n",
+        "Z(n)"
+      ],
+      [
+        "14",
+        "2"
+      ],
+      [
+        "15",
+        "3"
+      ],
+      [
+        "19",
+        "3"
+      ],
+      [
+        "20",
+        "4"
+      ]
+    ]
+  },
+  "QA02-21-2": {
+    "steps": [
+      "Find first n with Z(n)≥k",
+      "Check equality versus a jump",
+      "Count plateau values or return zero"
+    ],
+    "prevention": "State the domain of n and include 0! when allowed.",
+    "trace": [
+      "Z jumps from 4 to 6 at n=25; 5 is skipped. Answer=0."
+    ],
+    "table": [
+      [
+        "n",
+        "Z(n)"
+      ],
+      [
+        "24",
+        "4"
+      ],
+      [
+        "25",
+        "6"
+      ],
+      [
+        "29",
+        "6"
+      ],
+      [
+        "30",
+        "7"
+      ]
+    ]
+  },
+  "QA02-22-1": {
+    "steps": [
+      "Factorise the target power",
+      "Test all valuation thresholds",
+      "Search first feasible n"
+    ],
+    "prevention": "Check n−1 fails at least one required prime condition.",
+    "trace": [
+      "Required prime exponents: 2: 4, 3: 2. At m=6 all requirements hold; at m=5 at least one fails. Minimum=6."
+    ],
+    "table": [
+      [
+        "Prime",
+        "Required",
+        "At 5!",
+        "At 6!"
+      ],
+      [
+        "2",
+        "4",
+        "3",
+        "4"
+      ],
+      [
+        "3",
+        "2",
+        "1",
+        "2"
+      ]
+    ]
+  },
+  "QA02-22-2": {
+    "steps": [
+      "Write factorial quotient",
+      "Subtract both denominator valuations",
+      "Take minimum of 2 and 5 supplies"
+    ],
+    "prevention": "Check both valuations, even when the numerator is a factorial.",
+    "trace": [
+      "Twos: 26−1−25=0. Fives: 7−0−6=1. Minimum=0."
+    ],
+    "table": [
+      [
+        "Prime",
+        "n!",
+        "k!",
+        "(n−k)!",
+        "Net"
+      ],
+      [
+        "2",
+        "26",
+        "1",
+        "25",
+        "0"
+      ],
+      [
+        "5",
+        "7",
+        "0",
+        "6",
+        "1"
+      ]
+    ]
+  },
+  "QA02-23-1": {
+    "steps": [
+      "Count and strip 2 and 5 factors",
+      "Cancel matched pairs",
+      "Restore surplus and reduce modulo 10"
+    ],
+    "prevention": "Verify the result is nonzero.",
+    "trace": [
+      "Strip all twos and fives: v₂=7, v₅=1, remaining product residue=3. Restore 6 surplus twos (residue 4); final digit=2."
+    ],
+    "table": [
+      [
+        "Factor supply",
+        "Value"
+      ],
+      [
+        "Twos",
+        "7"
+      ],
+      [
+        "Fives",
+        "1"
+      ],
+      [
+        "Surplus twos",
+        "6"
+      ],
+      [
+        "Stripped product residue",
+        "3"
+      ],
+      [
+        "Restored digit",
+        "2"
+      ]
+    ]
+  }
+}
