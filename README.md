@@ -53,3 +53,6 @@ Arithmetic initial curriculum (13 parts): 204 concepts, 408 timed MCQs. Number S
 
 ### Number Systems Part 05 — Factorials and Trailing Zeros
 11 concepts, 33 worked examples, 11 recall assessments, 110 timed five-option MCQs, eleven approach maps and calculation tables, and a responsive trailing-zero plateau diagram. All 154 exercise answers checked against exact BigInt factorial arithmetic. Number Systems total: 51 concepts and 438 timed MCQs. Quant total: 255 concepts, 765 worked examples, 255 recalls and 846 timed MCQs. Original practice, provisional difficulty; independent educational review pending.
+
+### Number Systems Part 06 — Indices, Surds and Roots
+11 concepts, 33 worked examples, 11 recall checks, 110 timed MCQs, eleven approach maps and calculation tables, and a responsive rationalisation diagram. 154 exercises checked using exact power identities, rational identities, root substitution and numerical surd checks. Number Systems total: 62 concepts and 548 timed MCQs. Quant total: 266 concepts, 798 worked examples, 266 recalls and 956 timed MCQs. Original practice, provisional difficulty; independent educational review pending.

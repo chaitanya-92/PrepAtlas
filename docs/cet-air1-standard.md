@@ -20,3 +20,6 @@ Ten concepts have ten distinct timed MCQs each. Verify power endings by exact in
 
 ### Factorials and trailing zeros batch
 Eleven concepts each have ten distinct timed MCQs. Verify all 154 answers using direct exact factorials, integer division, repeated divisibility checks and direct searches. Teach Legendre valuations, composite-base bottlenecks, quotient/product valuations, exact-count plateaus and skipped values, minimum factorial divisibility, binomial coefficient valuations and nonzero endings. Include calculation tables and a trailing-zero step diagram. Some questions are parameter variants; AIR 1 readiness and difficulty calibration are not established.
+
+### Indices, surds and roots batch
+Eleven concepts each have ten distinct timed MCQs. Verify 154 answers by exact power identities, rational identities, candidate substitution and numerical radical checks. Explicitly teach base and root restrictions, conjugates, principal roots, nested-radical sum/product conditions and extraneous solutions. Add solved visual tables and a conjugate rationalisation flow. Some stems are parameter variants; difficulty and rank readiness remain uncalibrated.
