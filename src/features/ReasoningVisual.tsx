@@ -1,3 +1,4 @@
+import {ModernStatisticsDiagram} from './ModernStatisticsDiagram';
 import {ModernSetDiagram} from './ModernSetDiagram';
 import {ModernProbabilityDiagram} from './ModernProbabilityDiagram';
 import {ModernCombinationDiagram} from './ModernCombinationDiagram';
@@ -28,6 +29,7 @@ export function ReasoningVisual({spec,solution=false}:{spec:DiagramSpec;solution
  const {kind}=spec,labels=spec.labels||[];const label=(x:number,y:number,s:string)=><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fill={ink} fontSize="12">{s}</text>;
  const node=(x:number,y:number,s:string,i:number,r=18)=><g key={i}><circle cx={x} cy={y} r={r} fill={selected===i?accent:surface} stroke={selected===i?accent:border} strokeWidth="1.5"/><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize="12" fill={selected===i?'white':ink}>{s}</text></g>;
  let graphic;let total=0;let explanation='';
+ if(kind==='modern-statistics')return <ModernStatisticsDiagram cells={spec.cells||[]}/>;
  if(kind==='modern-sets')return <ModernSetDiagram cells={spec.cells||[]}/>;
  if(kind==='modern-probability')return <ModernProbabilityDiagram cells={spec.cells||[]}/>;
  if(kind==='modern-combinations')return <ModernCombinationDiagram cells={spec.cells||[]}/>;
