@@ -44,3 +44,6 @@ Test every generated key with an independent solver or reviewer, review ambiguit
 
 ## Advanced machine input-output
 8 concepts, 64 shared sets, 320 timed MCQs and 32 distinct lesson exercises. Single/double-end selection, word order, mixed word-number ordering, digit sum, alternating arithmetic, inverse cyclic transforms and mixed permutations. Existing interactive logic table renders input, intermediate and complete solved rows. All six transitions per timed set and all answer keys independently checked; reverse steps independently reconstructed. Rules explicitly supplied; unlabelled rule inference is a remaining enhancement. Legacy quality audit now checks actual registered inventory and every generated concept rather than a stale fixed count.
+
+## Advanced syllogism and inequality mastery
+10 concepts, 300 original timed MCQs and 40 lesson exercises. Categorical logic uses universal restrictions and existential witnesses without existential import. Independent region checks and ordered partitions verify all timed keys. Reverse and missing relationships require unique consistent choices. Renamed seating mastery IDs LR11-4-* and machine mastery IDs LR13-3-* to resolve collisions with existing foundation concepts; question IDs unchanged. Difficulty and educator review provisional.
