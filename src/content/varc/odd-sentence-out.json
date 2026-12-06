@@ -1,0 +1,1279 @@
+[
+  {
+    "id": "VARC-OS-1",
+    "title": "Foundations of paragraph coherence",
+    "concepts": [
+      {
+        "id": "VARC-OS-1-1",
+        "title": "Central theme and topic boundary",
+        "clue": "Distinguish the paragraph's controlling idea from its broad subject.",
+        "explanation": "Odd sentence out requires identifying the four sentences that form a coherent paragraph and the one that does not serve their central purpose. Broad topical similarity is insufficient: sentences about libraries can address lending, architecture or staffing. Identify the narrow claim or process that the majority develops, then test whether each sentence contributes to it.",
+        "method": "State the shared purpose in one short phrase; identify the sentence outside that purpose; read the remaining four in a sensible order.",
+        "shortcut": "Use the narrowest theme supported by the majority rather than a broad category that includes all five.",
+        "trap": "Removing an unusual but essential detail just because it does not repeat the main keyword.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A library extended its evening hours.\n2. Students who finished classes late could now use the reading room.\n3. The library's oldest manuscript was written on handmade paper.\n4. The library used those records to decide whether to retain the change.\n5. Attendance records showed increased evening use.",
+        "answer": "3",
+        "solution": "Odd sentence: 3. The four connected sentences evaluate extended hours; the manuscript concerns collection history.\n\nCoherent order: 1 → 2 → 5 → 4.\nReconstructed paragraph: A library extended its evening hours. Students who finished classes late could now use the reading room. Attendance records showed increased evening use. The library used those records to decide whether to retain the change.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The workshop introduced a new logo on its uniforms.\n2. A workshop installed a system to collect rainwater.\n3. The collected water was stored in a tank.\n4. This reduced demand for treated water.\n5. Workers used it to wash equipment.",
+          "answer": "1",
+          "solution": "Odd sentence: 1. The sequence explains rainwater reuse; uniforms do not contribute.\n\nCoherent order: 2 → 3 → 5 → 4.\nReconstructed paragraph: A workshop installed a system to collect rainwater. The collected water was stored in a tank. Workers used it to wash equipment. This reduced demand for treated water."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A school introduced a peer-mentoring scheme.\n2. Senior pupils were paired with newcomers.\n3. The support helped new pupils adjust.\n4. The school auditorium has a wooden stage.\n5. The mentors answered questions about classes.",
+          "answer": "4",
+          "solution": "Odd sentence: 4. The four sentences develop mentoring and adjustment, not building features.\n\nCoherent order: 1 → 2 → 5 → 3.\nReconstructed paragraph: A school introduced a peer-mentoring scheme. Senior pupils were paired with newcomers. The mentors answered questions about classes. The support helped new pupils adjust."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The council surveyed residents about public transport.\n2. The council recently restored a historic clock tower.\n3. Respondents identified overcrowding at peak times.\n4. The council monitored whether crowding declined.\n5. Extra services were scheduled during those periods.",
+          "answer": "2",
+          "feedback": "Odd sentence: 2. The survey, finding, response and evaluation develop peak-time transport; heritage work is unrelated.\n\nCoherent order: 1 → 3 → 5 → 4.\nReconstructed paragraph: The council surveyed residents about public transport. Respondents identified overcrowding at peak times. Extra services were scheduled during those periods. The council monitored whether crowding declined.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A library extended its evening hours.",
+              "Students who finished classes late could now use the reading room.",
+              "Attendance records showed increased evening use.",
+              "The library used those records to decide whether to retain the change."
+            ],
+            "odd": "The library's oldest manuscript was written on handmade paper.",
+            "display": [
+              0,
+              1,
+              4,
+              3,
+              2
+            ],
+            "why": "The four connected sentences evaluate extended hours; the manuscript concerns collection history."
+          },
+          {
+            "main": [
+              "A workshop installed a system to collect rainwater.",
+              "The collected water was stored in a tank.",
+              "Workers used it to wash equipment.",
+              "This reduced demand for treated water."
+            ],
+            "odd": "The workshop introduced a new logo on its uniforms.",
+            "display": [
+              4,
+              0,
+              1,
+              3,
+              2
+            ],
+            "why": "The sequence explains rainwater reuse; uniforms do not contribute."
+          },
+          {
+            "main": [
+              "A school introduced a peer-mentoring scheme.",
+              "Senior pupils were paired with newcomers.",
+              "The mentors answered questions about classes.",
+              "The support helped new pupils adjust."
+            ],
+            "odd": "The school auditorium has a wooden stage.",
+            "display": [
+              0,
+              1,
+              3,
+              4,
+              2
+            ],
+            "why": "The four sentences develop mentoring and adjustment, not building features."
+          },
+          {
+            "main": [
+              "The council surveyed residents about public transport.",
+              "Respondents identified overcrowding at peak times.",
+              "Extra services were scheduled during those periods.",
+              "The council monitored whether crowding declined."
+            ],
+            "odd": "The council recently restored a historic clock tower.",
+            "display": [
+              0,
+              4,
+              1,
+              3,
+              2
+            ],
+            "why": "The survey, finding, response and evaluation develop peak-time transport; heritage work is unrelated."
+          }
+        ]
+      },
+      {
+        "id": "VARC-OS-1-2",
+        "title": "Given-to-new information and reference chains",
+        "clue": "Identify the chain of introduced and retrieved information.",
+        "explanation": "A coherent paragraph often introduces an entity, develops it, and then develops a related element. Definite expressions, pronouns and demonstratives indicate these transitions. The odd sentence may have no link to the chain or may refer to an entity never introduced. A valid paragraph may also contain a self-contained opener or conclusion, so lack of a pronoun is not itself evidence of irrelevance.",
+        "method": "Map each sentence's given and new information. Find the longest coherent chain of four and check all references after excluding the candidate.",
+        "shortcut": "Trace repeated nouns, this/these, and pronouns to their antecedents; identify dangling references.",
+        "trap": "Assuming a shared noun is enough, or treating every reference as a mandatory adjacent pair.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The research institute's cafeteria opens at noon.\n2. A researcher developed a compact sensor.\n3. The membrane generated a signal when pressure changed.\n4. The sensor contained a flexible membrane.\n5. That signal was processed to estimate pressure.",
+        "answer": "1",
+        "solution": "Odd sentence: 1. Sensor → membrane → signal → estimate; cafeteria has no role in the chain.\n\nCoherent order: 2 → 4 → 3 → 5.\nReconstructed paragraph: A researcher developed a compact sensor. The sensor contained a flexible membrane. The membrane generated a signal when pressure changed. That signal was processed to estimate pressure.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The archive digitised a collection of letters.\n2. The tags were added to a searchable index.\n3. Each digital copy was assigned a subject tag.\n4. These photographs were displayed in a separate gallery.\n5. The index allowed readers to find related letters.",
+          "answer": "4",
+          "solution": "Odd sentence: 4. Photographs are never introduced in the letters-and-index chain.\n\nCoherent order: 1 → 3 → 2 → 5.\nReconstructed paragraph: The archive digitised a collection of letters. Each digital copy was assigned a subject tag. The tags were added to a searchable index. The index allowed readers to find related letters."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A company created an online expense form.\n2. That supplier was selected after a lengthy tender.\n3. Uploaded receipts were checked automatically.\n4. The form included fields for uploading receipts.\n5. The checked records were forwarded to the accounts team.",
+          "answer": "2",
+          "solution": "Odd sentence: 2. The supplier has no antecedent; the other four connect expense submission to accounts.\n\nCoherent order: 1 → 4 → 3 → 5.\nReconstructed paragraph: A company created an online expense form. The form included fields for uploading receipts. Uploaded receipts were checked automatically. The checked records were forwarded to the accounts team."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A teacher prepared a set of sample answers.\n2. The methods were compared during class.\n3. Each answer illustrated a different reasoning method.\n4. This comparison helped pupils recognise alternative approaches.\n5. The teacher's commute is usually thirty minutes.",
+          "answer": "5",
+          "feedback": "Odd sentence: 5. Answers → methods → comparison → learning; commute is disconnected.\n\nCoherent order: 1 → 3 → 2 → 4.\nReconstructed paragraph: A teacher prepared a set of sample answers. Each answer illustrated a different reasoning method. The methods were compared during class. This comparison helped pupils recognise alternative approaches.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A researcher developed a compact sensor.",
+              "The sensor contained a flexible membrane.",
+              "The membrane generated a signal when pressure changed.",
+              "That signal was processed to estimate pressure."
+            ],
+            "odd": "The research institute's cafeteria opens at noon.",
+            "display": [
+              4,
+              0,
+              2,
+              1,
+              3
+            ],
+            "why": "Sensor → membrane → signal → estimate; cafeteria has no role in the chain."
+          },
+          {
+            "main": [
+              "The archive digitised a collection of letters.",
+              "Each digital copy was assigned a subject tag.",
+              "The tags were added to a searchable index.",
+              "The index allowed readers to find related letters."
+            ],
+            "odd": "These photographs were displayed in a separate gallery.",
+            "display": [
+              0,
+              2,
+              1,
+              4,
+              3
+            ],
+            "why": "Photographs are never introduced in the letters-and-index chain."
+          },
+          {
+            "main": [
+              "A company created an online expense form.",
+              "The form included fields for uploading receipts.",
+              "Uploaded receipts were checked automatically.",
+              "The checked records were forwarded to the accounts team."
+            ],
+            "odd": "That supplier was selected after a lengthy tender.",
+            "display": [
+              0,
+              4,
+              2,
+              1,
+              3
+            ],
+            "why": "The supplier has no antecedent; the other four connect expense submission to accounts."
+          },
+          {
+            "main": [
+              "A teacher prepared a set of sample answers.",
+              "Each answer illustrated a different reasoning method.",
+              "The methods were compared during class.",
+              "This comparison helped pupils recognise alternative approaches."
+            ],
+            "odd": "The teacher's commute is usually thirty minutes.",
+            "display": [
+              0,
+              2,
+              1,
+              3,
+              4
+            ],
+            "why": "Answers → methods → comparison → learning; commute is disconnected."
+          }
+        ]
+      },
+      {
+        "id": "VARC-OS-1-3",
+        "title": "Opening, development and closure",
+        "clue": "Retain the sentence that establishes context or completes the argument.",
+        "explanation": "An odd sentence can be found by reconstructing a paragraph's rhetorical roles: opener, development, evidence and conclusion. A sentence that introduces a separate thesis, restarts the explanation or closes a different argument may be the outlier. The opening need not be the broadest sentence and the last sentence need not contain therefore; focus on functional completeness.",
+        "method": "Find a plausible opener, build development links, then identify the sentence that closes the argument. Test removal of the remaining candidate.",
+        "shortcut": "A conclusion should resolve the question or claim introduced by the opener.",
+        "trap": "Mistaking the conclusion for an outlier because it generalises beyond the immediately preceding example, even though it synthesises it.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A new timetable was tested to reduce bus delays.\n2. The records showed fewer late arrivals.\n3. The department therefore retained the timetable.\n4. The history of fare collection raises a different question about ticket design.\n5. Arrival times were recorded throughout the trial.",
+        "answer": "4",
+        "solution": "Odd sentence: 4. The trial has a complete aim, measurement, finding and decision; ticket design starts another argument.\n\nCoherent order: 1 → 5 → 2 → 3.\nReconstructed paragraph: A new timetable was tested to reduce bus delays. Arrival times were recorded throughout the trial. The records showed fewer late arrivals. The department therefore retained the timetable.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A bakery tested selling unsold bread at a discount.\n2. The town's oldest bakery was founded in another neighbourhood.\n3. The number of loaves discarded each evening fell.\n4. The bakery decided to continue the offer.\n5. The offer was available near closing time.",
+          "answer": "2",
+          "solution": "Odd sentence: 2. The coherent sequence evaluates discounting waste; business history is not part of that evaluation.\n\nCoherent order: 1 → 5 → 3 → 4.\nReconstructed paragraph: A bakery tested selling unsold bread at a discount. The offer was available near closing time. The number of loaves discarded each evening fell. The bakery decided to continue the offer."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A team considered whether shorter meetings saved time.\n2. The average duration decreased.\n3. The trial therefore supported a time-saving claim, though decision quality remained unmeasured.\n4. It compared meeting durations before and after a trial.\n5. The meeting-room carpet was replaced during the summer.",
+          "answer": "5",
+          "solution": "Odd sentence: 5. The conclusion qualifies the evidence and is essential; the carpet detail is irrelevant.\n\nCoherent order: 1 → 4 → 2 → 3.\nReconstructed paragraph: A team considered whether shorter meetings saved time. It compared meeting durations before and after a trial. The average duration decreased. The trial therefore supported a time-saving claim, though decision quality remained unmeasured."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A report examined how clearer instructions affected product assembly.\n2. The report suggested that clearer information may reduce confusion.\n3. Assembly tools can be purchased in many colours.\n4. Customers received a revised instruction sheet.\n5. Requests for assembly help subsequently fell.",
+          "answer": "3",
+          "feedback": "Odd sentence: 3. The argument proceeds from question to intervention, observation and cautious inference.\n\nCoherent order: 1 → 4 → 5 → 2.\nReconstructed paragraph: A report examined how clearer instructions affected product assembly. Customers received a revised instruction sheet. Requests for assembly help subsequently fell. The report suggested that clearer information may reduce confusion.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A new timetable was tested to reduce bus delays.",
+              "Arrival times were recorded throughout the trial.",
+              "The records showed fewer late arrivals.",
+              "The department therefore retained the timetable."
+            ],
+            "odd": "The history of fare collection raises a different question about ticket design.",
+            "display": [
+              0,
+              2,
+              3,
+              4,
+              1
+            ],
+            "why": "The trial has a complete aim, measurement, finding and decision; ticket design starts another argument."
+          },
+          {
+            "main": [
+              "A bakery tested selling unsold bread at a discount.",
+              "The offer was available near closing time.",
+              "The number of loaves discarded each evening fell.",
+              "The bakery decided to continue the offer."
+            ],
+            "odd": "The town's oldest bakery was founded in another neighbourhood.",
+            "display": [
+              0,
+              4,
+              2,
+              3,
+              1
+            ],
+            "why": "The coherent sequence evaluates discounting waste; business history is not part of that evaluation."
+          },
+          {
+            "main": [
+              "A team considered whether shorter meetings saved time.",
+              "It compared meeting durations before and after a trial.",
+              "The average duration decreased.",
+              "The trial therefore supported a time-saving claim, though decision quality remained unmeasured."
+            ],
+            "odd": "The meeting-room carpet was replaced during the summer.",
+            "display": [
+              0,
+              2,
+              3,
+              1,
+              4
+            ],
+            "why": "The conclusion qualifies the evidence and is essential; the carpet detail is irrelevant."
+          },
+          {
+            "main": [
+              "A report examined how clearer instructions affected product assembly.",
+              "Customers received a revised instruction sheet.",
+              "Requests for assembly help subsequently fell.",
+              "The report suggested that clearer information may reduce confusion."
+            ],
+            "odd": "Assembly tools can be purchased in many colours.",
+            "display": [
+              0,
+              3,
+              4,
+              1,
+              2
+            ],
+            "why": "The argument proceeds from question to intervention, observation and cautious inference."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VARC-OS-2",
+    "title": "Logical and rhetorical consistency",
+    "concepts": [
+      {
+        "id": "VARC-OS-2-1",
+        "title": "Chronology and process dependencies",
+        "clue": "Check whether the sentence belongs to the same timeline or workflow.",
+        "explanation": "Process paragraphs develop a chain of prerequisite actions and outcomes. A sentence about a different stage, unrelated process or conflicting timeline may interrupt that chain. An event mentioned retrospectively is not automatically odd: a flashback may explain a present situation. Check whether the event can be integrated into the stated sequence without changing the paragraph's subject.",
+        "method": "Identify the process's start and end. Arrange its necessary intermediate stages, then test the remaining sentence for an actual role.",
+        "shortcut": "Use prerequisites: a document must be scanned before its digital image can be checked.",
+        "trap": "Removing a legitimate background or explanatory event solely because it appears earlier in time.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Staff received a box of unlabelled documents.\n2. Staff ordered new coffee mugs for the break room.\n3. Each digital file was checked before upload.\n4. They sorted the documents by date.\n5. The sorted documents were scanned.",
+        "answer": "2",
+        "solution": "Odd sentence: 2. Receipt, sorting, scanning and verification are archive-processing stages; mugs are unrelated.\n\nCoherent order: 1 → 4 → 5 → 3.\nReconstructed paragraph: Staff received a box of unlabelled documents. They sorted the documents by date. The sorted documents were scanned. Each digital file was checked before upload.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. An applicant created a portal account.\n2. The portal issued a receipt after submission.\n3. After verification, she completed the form.\n4. She attached the required documents.\n5. The portal's developers attended a design conference last year.",
+          "answer": "5",
+          "solution": "Odd sentence: 5. The four actions form the applicant's workflow; a developer conference is outside it.\n\nCoherent order: 1 → 3 → 4 → 2.\nReconstructed paragraph: An applicant created a portal account. After verification, she completed the form. She attached the required documents. The portal issued a receipt after submission."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The technician disconnected the power supply.\n2. The panel was closed before power was restored.\n3. The technician booked a holiday for the following month.\n4. The damaged cable was replaced.\n5. She opened the machine's outer panel.",
+          "answer": "3",
+          "solution": "Odd sentence: 3. The four stages form a safe repair sequence; a holiday is a separate timeline.\n\nCoherent order: 1 → 5 → 4 → 2.\nReconstructed paragraph: The technician disconnected the power supply. She opened the machine's outer panel. The damaged cable was replaced. The panel was closed before power was restored."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The garden's gate was repaired by a carpenter last winter.\n2. Seeds were placed in soil-filled trays.\n3. The young plants were later transferred to a garden.\n4. Emerging seedlings were moved to larger pots.\n5. The trays were watered regularly.",
+          "answer": "1",
+          "feedback": "Odd sentence: 1. Plant propagation has a clear sequence; gate repair is not one of its stages.\n\nCoherent order: 2 → 5 → 4 → 3.\nReconstructed paragraph: Seeds were placed in soil-filled trays. The trays were watered regularly. Emerging seedlings were moved to larger pots. The young plants were later transferred to a garden.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "Staff received a box of unlabelled documents.",
+              "They sorted the documents by date.",
+              "The sorted documents were scanned.",
+              "Each digital file was checked before upload."
+            ],
+            "odd": "Staff ordered new coffee mugs for the break room.",
+            "display": [
+              0,
+              4,
+              3,
+              1,
+              2
+            ],
+            "why": "Receipt, sorting, scanning and verification are archive-processing stages; mugs are unrelated."
+          },
+          {
+            "main": [
+              "An applicant created a portal account.",
+              "After verification, she completed the form.",
+              "She attached the required documents.",
+              "The portal issued a receipt after submission."
+            ],
+            "odd": "The portal's developers attended a design conference last year.",
+            "display": [
+              0,
+              3,
+              1,
+              2,
+              4
+            ],
+            "why": "The four actions form the applicant's workflow; a developer conference is outside it."
+          },
+          {
+            "main": [
+              "The technician disconnected the power supply.",
+              "She opened the machine's outer panel.",
+              "The damaged cable was replaced.",
+              "The panel was closed before power was restored."
+            ],
+            "odd": "The technician booked a holiday for the following month.",
+            "display": [
+              0,
+              3,
+              4,
+              2,
+              1
+            ],
+            "why": "The four stages form a safe repair sequence; a holiday is a separate timeline."
+          },
+          {
+            "main": [
+              "Seeds were placed in soil-filled trays.",
+              "The trays were watered regularly.",
+              "Emerging seedlings were moved to larger pots.",
+              "The young plants were later transferred to a garden."
+            ],
+            "odd": "The garden's gate was repaired by a carpenter last winter.",
+            "display": [
+              4,
+              0,
+              3,
+              2,
+              1
+            ],
+            "why": "Plant propagation has a clear sequence; gate repair is not one of its stages."
+          }
+        ]
+      },
+      {
+        "id": "VARC-OS-2-2",
+        "title": "Cause, consequence and response",
+        "clue": "Preserve the explanatory chain rather than the broad topic.",
+        "explanation": "Causal coherence requires the right cause, mechanism, effect and response. An outlier may discuss a similar problem with a different cause, or describe an action unrelated to the response. Avoid inferring causation simply from temporal proximity. Check whether the proposed remaining paragraph explains a specific outcome using the stated evidence.",
+        "method": "Map the explicit causes and effects. Identify which sentence does not contribute to the same explanatory chain.",
+        "shortcut": "Read the four remaining sentences using because, therefore or in response where justified.",
+        "trap": "Treating all events in the same setting as parts of one causal explanation.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A pipe leaked inside a building.\n2. The owner arranged repairs to the pipe and shelves.\n3. The excess moisture damaged wooden shelves.\n4. The leak increased moisture in a storage room.\n5. The building's rent increased after a change in ownership.",
+        "answer": "5",
+        "solution": "Odd sentence: 5. Moisture damage and its repair form the chain; rent changes have a different cause.\n\nCoherent order: 1 → 4 → 3 → 2.\nReconstructed paragraph: A pipe leaked inside a building. The leak increased moisture in a storage room. The excess moisture damaged wooden shelves. The owner arranged repairs to the pipe and shelves.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Some users could not access their accounts.\n2. A software update introduced a login fault.\n3. The software's original name was selected in a competition.\n4. Support requests increased as a result.\n5. Engineers rolled back the update to restore access.",
+          "answer": "3",
+          "solution": "Odd sentence: 3. The fault, access failure, support load and response are causal; naming history is not.\n\nCoherent order: 2 → 1 → 4 → 5.\nReconstructed paragraph: A software update introduced a login fault. Some users could not access their accounts. Support requests increased as a result. Engineers rolled back the update to restore access."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The firm had sponsored a local sporting event three years earlier.\n2. Production costs rose as a result.\n3. A supplier raised the price of a component.\n4. The higher costs reduced the firm's margin.\n5. The firm investigated ways to reduce material waste.",
+          "answer": "1",
+          "solution": "Odd sentence: 1. The four explain a cost pressure and response; sponsorship history has no causal role.\n\nCoherent order: 3 → 2 → 4 → 5.\nReconstructed paragraph: A supplier raised the price of a component. Production costs rose as a result. The higher costs reduced the firm's margin. The firm investigated ways to reduce material waste."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The missed deliveries reduced available stock.\n2. A damaged road prevented trucks reaching a warehouse.\n3. Shops experienced shortages of some items.\n4. The warehouse's entrance sign was designed by a local artist.\n5. The distributor arranged an alternative route.",
+          "answer": "4",
+          "feedback": "Odd sentence: 4. The sign does not explain disrupted deliveries or the stock response.\n\nCoherent order: 2 → 1 → 3 → 5.\nReconstructed paragraph: A damaged road prevented trucks reaching a warehouse. The missed deliveries reduced available stock. Shops experienced shortages of some items. The distributor arranged an alternative route.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A pipe leaked inside a building.",
+              "The leak increased moisture in a storage room.",
+              "The excess moisture damaged wooden shelves.",
+              "The owner arranged repairs to the pipe and shelves."
+            ],
+            "odd": "The building's rent increased after a change in ownership.",
+            "display": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "why": "Moisture damage and its repair form the chain; rent changes have a different cause."
+          },
+          {
+            "main": [
+              "A software update introduced a login fault.",
+              "Some users could not access their accounts.",
+              "Support requests increased as a result.",
+              "Engineers rolled back the update to restore access."
+            ],
+            "odd": "The software's original name was selected in a competition.",
+            "display": [
+              1,
+              0,
+              4,
+              2,
+              3
+            ],
+            "why": "The fault, access failure, support load and response are causal; naming history is not."
+          },
+          {
+            "main": [
+              "A supplier raised the price of a component.",
+              "Production costs rose as a result.",
+              "The higher costs reduced the firm's margin.",
+              "The firm investigated ways to reduce material waste."
+            ],
+            "odd": "The firm had sponsored a local sporting event three years earlier.",
+            "display": [
+              4,
+              1,
+              0,
+              2,
+              3
+            ],
+            "why": "The four explain a cost pressure and response; sponsorship history has no causal role."
+          },
+          {
+            "main": [
+              "A damaged road prevented trucks reaching a warehouse.",
+              "The missed deliveries reduced available stock.",
+              "Shops experienced shortages of some items.",
+              "The distributor arranged an alternative route."
+            ],
+            "odd": "The warehouse's entrance sign was designed by a local artist.",
+            "display": [
+              1,
+              0,
+              2,
+              4,
+              3
+            ],
+            "why": "The sign does not explain disrupted deliveries or the stock response."
+          }
+        ]
+      },
+      {
+        "id": "VARC-OS-2-3",
+        "title": "Contrast, concession and counterargument",
+        "clue": "Distinguish relevant disagreement from an unrelated point.",
+        "explanation": "A sentence that disagrees with a preceding claim may be essential to a paragraph. Contrast and concession often develop the argument, and removing the counterargument can destroy the author's intended balance. The outlier instead introduces a different dispute, criterion or claim that the remaining argument does not address. Examine the final synthesis before excluding a negative or contradictory statement.",
+        "method": "Map claim, objection, response and conclusion. Identify the sentence that does not serve any of these roles in the same argument.",
+        "shortcut": "A relevant however is often essential; check what it qualifies and whether the final sentence responds to it.",
+        "trap": "Removing the only negative sentence because the others appear positive.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. However, its interface was difficult for some users.\n2. A new booking system reduced waiting time.\n3. A competing debate concerned the cost of repainting the building.\n4. The revised system preserved speed while improving usability.\n5. A guided tutorial was added to address this limitation.",
+        "answer": "3",
+        "solution": "Odd sentence: 3. The negative interface sentence is essential to the improvement argument; repainting is a different issue.\n\nCoherent order: 2 → 1 → 5 → 4.\nReconstructed paragraph: A new booking system reduced waiting time. However, its interface was difficult for some users. A guided tutorial was added to address this limitation. The revised system preserved speed while improving usability.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Some shopkeepers preferred a different colour for shop signs.\n2. Shopkeepers worried that deliveries would become difficult.\n3. A proposed road restriction could reduce congestion.\n4. The compromise retained restrictions while addressing the concern.\n5. The council proposed timed delivery access.",
+          "answer": "1",
+          "solution": "Odd sentence: 1. Delivery concern and compromise belong to the policy argument; sign colour does not.\n\nCoherent order: 3 → 2 → 5 → 4.\nReconstructed paragraph: A proposed road restriction could reduce congestion. Shopkeepers worried that deliveries would become difficult. The council proposed timed delivery access. The compromise retained restrictions while addressing the concern."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Its cleaning process required water and energy.\n2. The redesigned container reduced discarded packaging.\n3. The overall benefit depended on how the container was used.\n4. The company's catalogue was printed in two languages.\n5. The team assessed both the waste reduction and cleaning burden.",
+          "answer": "4",
+          "solution": "Odd sentence: 4. Cleaning is a relevant counterweight; catalogue languages are not part of environmental assessment.\n\nCoherent order: 2 → 1 → 5 → 3.\nReconstructed paragraph: The redesigned container reduced discarded packaging. Its cleaning process required water and energy. The team assessed both the waste reduction and cleaning burden. The overall benefit depended on how the container was used."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Yet durability tests revealed a weakness.\n2. The device was advertised using a different typeface.\n3. The new device was cheaper to manufacture.\n4. A further trial evaluated whether savings could be retained without the defect.\n5. Engineers reinforced the vulnerable component.",
+          "answer": "2",
+          "feedback": "Odd sentence: 2. Durability qualifies cost savings and motivates reinforcement; advertising typography does not.\n\nCoherent order: 3 → 1 → 5 → 4.\nReconstructed paragraph: The new device was cheaper to manufacture. Yet durability tests revealed a weakness. Engineers reinforced the vulnerable component. A further trial evaluated whether savings could be retained without the defect.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A new booking system reduced waiting time.",
+              "However, its interface was difficult for some users.",
+              "A guided tutorial was added to address this limitation.",
+              "The revised system preserved speed while improving usability."
+            ],
+            "odd": "A competing debate concerned the cost of repainting the building.",
+            "display": [
+              1,
+              0,
+              4,
+              3,
+              2
+            ],
+            "why": "The negative interface sentence is essential to the improvement argument; repainting is a different issue."
+          },
+          {
+            "main": [
+              "A proposed road restriction could reduce congestion.",
+              "Shopkeepers worried that deliveries would become difficult.",
+              "The council proposed timed delivery access.",
+              "The compromise retained restrictions while addressing the concern."
+            ],
+            "odd": "Some shopkeepers preferred a different colour for shop signs.",
+            "display": [
+              4,
+              1,
+              0,
+              3,
+              2
+            ],
+            "why": "Delivery concern and compromise belong to the policy argument; sign colour does not."
+          },
+          {
+            "main": [
+              "The redesigned container reduced discarded packaging.",
+              "Its cleaning process required water and energy.",
+              "The team assessed both the waste reduction and cleaning burden.",
+              "The overall benefit depended on how the container was used."
+            ],
+            "odd": "The company's catalogue was printed in two languages.",
+            "display": [
+              1,
+              0,
+              3,
+              4,
+              2
+            ],
+            "why": "Cleaning is a relevant counterweight; catalogue languages are not part of environmental assessment."
+          },
+          {
+            "main": [
+              "The new device was cheaper to manufacture.",
+              "Yet durability tests revealed a weakness.",
+              "Engineers reinforced the vulnerable component.",
+              "A further trial evaluated whether savings could be retained without the defect."
+            ],
+            "odd": "The device was advertised using a different typeface.",
+            "display": [
+              1,
+              4,
+              0,
+              3,
+              2
+            ],
+            "why": "Durability qualifies cost savings and motivates reinforcement; advertising typography does not."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VARC-OS-3",
+    "title": "Advanced thematic discrimination",
+    "concepts": [
+      {
+        "id": "VARC-OS-3-1",
+        "title": "Same-topic but different focus",
+        "clue": "Distinguish the controlling claim from a neighbouring issue in the same domain.",
+        "explanation": "Harder odd-sentence tasks often contain five sentences about the same broad subject. Four develop a specific aspect, such as reliability of a bus service, while the fifth concerns another aspect, such as fare policy. Identify the dependent variable, objective or question that the coherent group shares. Topical similarity alone cannot resolve the task.",
+        "method": "State the exact issue being developed, then classify each sentence by its function. Check that the selected outlier changes the issue rather than merely adding an example.",
+        "shortcut": "Ask whether the sentence would belong more naturally to a different paragraph with its own title.",
+        "trap": "Keeping the outlier because it contains the main topic word or excluding a sentence that uses a synonym.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The operator offered discounted fares to students.\n2. Records showed that delays accumulated at a busy terminal.\n3. Dispatch times at the terminal were adjusted.\n4. A bus operator monitored departure punctuality.\n5. Later observations showed improved punctuality.",
+        "answer": "1",
+        "solution": "Odd sentence: 1. All concern buses, but four evaluate punctuality while the fare sentence concerns pricing.\n\nCoherent order: 4 → 2 → 3 → 5.\nReconstructed paragraph: A bus operator monitored departure punctuality. Records showed that delays accumulated at a busy terminal. Dispatch times at the terminal were adjusted. Later observations showed improved punctuality.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Learners could locate explanations using keywords.\n2. Search logs revealed frequently requested concepts.\n3. An online course introduced a search function.\n4. The course also offered a certificate after the final assessment.\n5. The course team improved the indexing of those concepts.",
+          "answer": "4",
+          "solution": "Odd sentence: 4. Search and indexing form the shared focus; certification addresses course credentials.\n\nCoherent order: 3 → 1 → 2 → 5.\nReconstructed paragraph: An online course introduced a search function. Learners could locate explanations using keywords. Search logs revealed frequently requested concepts. The course team improved the indexing of those concepts."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Interviews identified unclear signs as a difficulty.\n2. The museum acquired several sculptures for its permanent collection.\n3. Directional signs were placed at key intersections.\n4. A museum studied how visitors found exhibits.\n5. Follow-up observations showed fewer requests for directions.",
+          "answer": "2",
+          "solution": "Odd sentence: 2. All concern the museum, but acquisition is distinct from visitor navigation.\n\nCoherent order: 4 → 1 → 3 → 5.\nReconstructed paragraph: A museum studied how visitors found exhibits. Interviews identified unclear signs as a difficulty. Directional signs were placed at key intersections. Follow-up observations showed fewer requests for directions."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Tests identified weak packaging at the corners.\n2. The corners were reinforced.\n3. A retailer investigated why parcels arrived damaged.\n4. A repeat test showed improved protection.\n5. The retailer introduced a points scheme to reward repeat buyers.",
+          "answer": "5",
+          "feedback": "Odd sentence: 5. Packaging damage and testing form a focused argument; loyalty rewards concern retention.\n\nCoherent order: 3 → 1 → 2 → 4.\nReconstructed paragraph: A retailer investigated why parcels arrived damaged. Tests identified weak packaging at the corners. The corners were reinforced. A repeat test showed improved protection.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A bus operator monitored departure punctuality.",
+              "Records showed that delays accumulated at a busy terminal.",
+              "Dispatch times at the terminal were adjusted.",
+              "Later observations showed improved punctuality."
+            ],
+            "odd": "The operator offered discounted fares to students.",
+            "display": [
+              4,
+              1,
+              2,
+              0,
+              3
+            ],
+            "why": "All concern buses, but four evaluate punctuality while the fare sentence concerns pricing."
+          },
+          {
+            "main": [
+              "An online course introduced a search function.",
+              "Learners could locate explanations using keywords.",
+              "Search logs revealed frequently requested concepts.",
+              "The course team improved the indexing of those concepts."
+            ],
+            "odd": "The course also offered a certificate after the final assessment.",
+            "display": [
+              1,
+              2,
+              0,
+              4,
+              3
+            ],
+            "why": "Search and indexing form the shared focus; certification addresses course credentials."
+          },
+          {
+            "main": [
+              "A museum studied how visitors found exhibits.",
+              "Interviews identified unclear signs as a difficulty.",
+              "Directional signs were placed at key intersections.",
+              "Follow-up observations showed fewer requests for directions."
+            ],
+            "odd": "The museum acquired several sculptures for its permanent collection.",
+            "display": [
+              1,
+              4,
+              2,
+              0,
+              3
+            ],
+            "why": "All concern the museum, but acquisition is distinct from visitor navigation."
+          },
+          {
+            "main": [
+              "A retailer investigated why parcels arrived damaged.",
+              "Tests identified weak packaging at the corners.",
+              "The corners were reinforced.",
+              "A repeat test showed improved protection."
+            ],
+            "odd": "The retailer introduced a points scheme to reward repeat buyers.",
+            "display": [
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            "why": "Packaging damage and testing form a focused argument; loyalty rewards concern retention."
+          }
+        ]
+      },
+      {
+        "id": "VARC-OS-3-2",
+        "title": "Argument scope and level of analysis",
+        "clue": "Spot a change in population, measure or question without mistaking relevant qualifications for outliers.",
+        "explanation": "An outlier may share topic and vocabulary while shifting the level of analysis: individual experience versus total expenditure, accuracy versus processing speed, or one population versus another unrelated population. Some shifts are essential to a comparison. Identify whether the shift supports the paragraph's conclusion or opens a separate question that is never developed.",
+        "method": "Label the population, measure and decision criterion for each sentence. Reconstruct the four that share the same argument or explicit comparison.",
+        "shortcut": "Check whether the conclusion needs the apparent scope shift. If not, look for an independent theme.",
+        "trap": "Rejecting all shifts in scope even when the passage explicitly compares groups or balances measures.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Experts checked its labels against a reference dataset.\n2. Errors were grouped by image category.\n3. The review identified categories needing additional training data.\n4. A separate study estimated the electricity cost of running the model.\n5. A trial evaluated the accuracy of an image-classification model.",
+        "answer": "4",
+        "solution": "Odd sentence: 4. Accuracy and category errors form the stated evaluation; electricity cost is a distinct criterion not used in its conclusion.\n\nCoherent order: 5 → 1 → 2 → 3.\nReconstructed paragraph: A trial evaluated the accuracy of an image-classification model. Experts checked its labels against a reference dataset. Errors were grouped by image category. The review identified categories needing additional training data.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. It mapped walking distances to the nearest stops.\n2. A different analysis measured congestion on central urban roads.\n3. Villages beyond the target distance were identified.\n4. The planners proposed extending routes to those locations.\n5. The report examined access to buses in rural villages.",
+          "answer": "2",
+          "solution": "Odd sentence: 2. Rural stop access is the population and metric; urban road congestion is a different analysis.\n\nCoherent order: 5 → 1 → 3 → 4.\nReconstructed paragraph: The report examined access to buses in rural villages. It mapped walking distances to the nearest stops. Villages beyond the target distance were identified. The planners proposed extending routes to those locations."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Hourly occupancy was recorded during examination weeks.\n2. The records identified periods of insufficient seating.\n3. Additional seating was opened during those periods.\n4. A university investigated student use of its library's study spaces.\n5. A separate survey assessed alumni employment five years after graduation.",
+          "answer": "5",
+          "solution": "Odd sentence: 5. Study-space occupancy drives the response; alumni employment shifts population and outcome.\n\nCoherent order: 4 → 1 → 2 → 3.\nReconstructed paragraph: A university investigated student use of its library's study spaces. Hourly occupancy was recorded during examination weeks. The records identified periods of insufficient seating. Additional seating was opened during those periods."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Students completed equivalent calculations before and after instruction.\n2. The researchers limited their conclusion to the tested skill.\n3. Another project measured teachers' satisfaction with staff meetings.\n4. A study examined whether a new explanation improved fraction calculation.\n5. Scores indicated improved accuracy on those tasks.",
+          "answer": "3",
+          "feedback": "Odd sentence: 3. The outcome is fraction calculation; teacher satisfaction is not a supporting comparison.\n\nCoherent order: 4 → 1 → 5 → 2.\nReconstructed paragraph: A study examined whether a new explanation improved fraction calculation. Students completed equivalent calculations before and after instruction. Scores indicated improved accuracy on those tasks. The researchers limited their conclusion to the tested skill.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A trial evaluated the accuracy of an image-classification model.",
+              "Experts checked its labels against a reference dataset.",
+              "Errors were grouped by image category.",
+              "The review identified categories needing additional training data."
+            ],
+            "odd": "A separate study estimated the electricity cost of running the model.",
+            "display": [
+              1,
+              2,
+              3,
+              4,
+              0
+            ],
+            "why": "Accuracy and category errors form the stated evaluation; electricity cost is a distinct criterion not used in its conclusion."
+          },
+          {
+            "main": [
+              "The report examined access to buses in rural villages.",
+              "It mapped walking distances to the nearest stops.",
+              "Villages beyond the target distance were identified.",
+              "The planners proposed extending routes to those locations."
+            ],
+            "odd": "A different analysis measured congestion on central urban roads.",
+            "display": [
+              1,
+              4,
+              2,
+              3,
+              0
+            ],
+            "why": "Rural stop access is the population and metric; urban road congestion is a different analysis."
+          },
+          {
+            "main": [
+              "A university investigated student use of its library's study spaces.",
+              "Hourly occupancy was recorded during examination weeks.",
+              "The records identified periods of insufficient seating.",
+              "Additional seating was opened during those periods."
+            ],
+            "odd": "A separate survey assessed alumni employment five years after graduation.",
+            "display": [
+              1,
+              2,
+              3,
+              0,
+              4
+            ],
+            "why": "Study-space occupancy drives the response; alumni employment shifts population and outcome."
+          },
+          {
+            "main": [
+              "A study examined whether a new explanation improved fraction calculation.",
+              "Students completed equivalent calculations before and after instruction.",
+              "Scores indicated improved accuracy on those tasks.",
+              "The researchers limited their conclusion to the tested skill."
+            ],
+            "odd": "Another project measured teachers' satisfaction with staff meetings.",
+            "display": [
+              1,
+              3,
+              4,
+              0,
+              2
+            ],
+            "why": "The outcome is fraction calculation; teacher satisfaction is not a supporting comparison."
+          }
+        ]
+      },
+      {
+        "id": "VARC-OS-3-3",
+        "title": "Examples, evidence and rhetorical function",
+        "clue": "Keep evidence that supports the claim even when it introduces new vocabulary.",
+        "explanation": "Examples may look different from a general claim because their role is to instantiate it. Evidence, explanations and counterexamples are legitimate if they support or qualify the central argument. The odd sentence may contain a related example that illustrates a different principle. Ask what each example demonstrates, not merely what it describes.",
+        "method": "Paraphrase the claim, identify each example's contribution, then remove the sentence illustrating a different point.",
+        "shortcut": "Use the test: 'This is an example of [central claim].' If the fit is weak, inspect the other sentences.",
+        "trap": "Removing a concrete example because its subject differs from the abstract introduction.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A hospital used arrows to guide patients to reception.\n2. A hospital reduced electricity consumption by installing efficient lighting.\n3. Both measures helped visitors locate destinations.\n4. Clear visual information can make unfamiliar places easier to navigate.\n5. A library added high-contrast labels to its shelves.",
+        "answer": "2",
+        "solution": "Odd sentence: 2. Arrows and labels demonstrate navigation guidance; energy efficiency illustrates a different design objective.\n\nCoherent order: 4 → 1 → 5 → 3.\nReconstructed paragraph: Clear visual information can make unfamiliar places easier to navigate. A hospital used arrows to guide patients to reception. A library added high-contrast labels to its shelves. Both measures helped visitors locate destinations.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A workshop recovered usable cables from discarded equipment.\n2. Both practices replaced some newly purchased material.\n3. Reusing available materials can reduce demand for new inputs.\n4. A furniture maker used wood offcuts for small components.\n5. A retailer offered lower prices during its annual clearance sale.",
+          "answer": "5",
+          "solution": "Odd sentence: 5. Material recovery illustrates reuse; clearance discounts concern price, not input substitution.\n\nCoherent order: 3 → 1 → 4 → 2.\nReconstructed paragraph: Reusing available materials can reduce demand for new inputs. A workshop recovered usable cables from discarded equipment. A furniture maker used wood offcuts for small components. Both practices replaced some newly purchased material."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Two classes had the same mean score but very different score distributions.\n2. These examples show why distribution matters alongside a mean.\n3. A clinic changed the font on its appointment cards.\n4. Two clinics had the same average wait but different waits for urgent and routine patients.\n5. Averages can hide important variation within groups.",
+          "answer": "3",
+          "solution": "Odd sentence: 3. Both examples develop limitations of averages; appointment-card typography does not.\n\nCoherent order: 5 → 1 → 4 → 2.\nReconstructed paragraph: Averages can hide important variation within groups. Two classes had the same mean score but very different score distributions. Two clinics had the same average wait but different waits for urgent and routine patients. These examples show why distribution matters alongside a mean."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A teacher moved a lesson to a larger room to accommodate more pupils.\n2. A teacher explained which step in a calculation was incorrect.\n3. Both comments gave students a clear revision target.\n4. Another teacher identified missing evidence in an essay.\n5. Specific feedback helps learners identify what to improve.",
+          "answer": "1",
+          "feedback": "Odd sentence: 1. The calculation and essay cases exemplify actionable feedback; room capacity is a separate concern.\n\nCoherent order: 5 → 2 → 4 → 3.\nReconstructed paragraph: Specific feedback helps learners identify what to improve. A teacher explained which step in a calculation was incorrect. Another teacher identified missing evidence in an essay. Both comments gave students a clear revision target.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "Clear visual information can make unfamiliar places easier to navigate.",
+              "A hospital used arrows to guide patients to reception.",
+              "A library added high-contrast labels to its shelves.",
+              "Both measures helped visitors locate destinations."
+            ],
+            "odd": "A hospital reduced electricity consumption by installing efficient lighting.",
+            "display": [
+              1,
+              4,
+              3,
+              0,
+              2
+            ],
+            "why": "Arrows and labels demonstrate navigation guidance; energy efficiency illustrates a different design objective."
+          },
+          {
+            "main": [
+              "Reusing available materials can reduce demand for new inputs.",
+              "A workshop recovered usable cables from discarded equipment.",
+              "A furniture maker used wood offcuts for small components.",
+              "Both practices replaced some newly purchased material."
+            ],
+            "odd": "A retailer offered lower prices during its annual clearance sale.",
+            "display": [
+              1,
+              3,
+              0,
+              2,
+              4
+            ],
+            "why": "Material recovery illustrates reuse; clearance discounts concern price, not input substitution."
+          },
+          {
+            "main": [
+              "Averages can hide important variation within groups.",
+              "Two classes had the same mean score but very different score distributions.",
+              "Two clinics had the same average wait but different waits for urgent and routine patients.",
+              "These examples show why distribution matters alongside a mean."
+            ],
+            "odd": "A clinic changed the font on its appointment cards.",
+            "display": [
+              1,
+              3,
+              4,
+              2,
+              0
+            ],
+            "why": "Both examples develop limitations of averages; appointment-card typography does not."
+          },
+          {
+            "main": [
+              "Specific feedback helps learners identify what to improve.",
+              "A teacher explained which step in a calculation was incorrect.",
+              "Another teacher identified missing evidence in an essay.",
+              "Both comments gave students a clear revision target."
+            ],
+            "odd": "A teacher moved a lesson to a larger room to accommodate more pupils.",
+            "display": [
+              4,
+              1,
+              3,
+              2,
+              0
+            ],
+            "why": "The calculation and essay cases exemplify actionable feedback; room capacity is a separate concern."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VARC-OS-4",
+    "title": "Exam formats and verification",
+    "concepts": [
+      {
+        "id": "VARC-OS-4-1",
+        "title": "Four-sentence reconstruction and option elimination",
+        "clue": "Test the coherence of the four that remain, rather than selecting an isolated oddity.",
+        "explanation": "In the standard five-sentence format, the correct answer is the sentence whose removal leaves four that can form one coherent paragraph. Identify the strongest reference pairs, place independent introductions and outcomes, then compare candidate exclusions. A pair establishes precedence more often than mandatory adjacency. Do not assume the sentences appear in their original order.",
+        "method": "Find at least two strong links, construct the remaining four, and verify that the excluded sentence has no necessary rhetorical function.",
+        "shortcut": "A strong three-sentence chain plus a suitable opener or conclusion usually beats a superficial keyword match.",
+        "trap": "Selecting the first apparently unrelated sentence without checking that the other four actually connect.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The lights consumed less energy than the old units.\n2. The savings were used for other maintenance work.\n3. The reduction lowered electricity expenditure.\n4. A city installed new street lights.\n5. The city organised a competition for local photographers.",
+        "answer": "5",
+        "solution": "Odd sentence: 5. Lights → reduced consumption → expenditure → savings; the photography event has no place.\n\nCoherent order: 4 → 1 → 3 → 2.\nReconstructed paragraph: A city installed new street lights. The lights consumed less energy than the old units. The reduction lowered electricity expenditure. The savings were used for other maintenance work.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The team increased the permitted file size.\n2. A team tested a redesigned expense form.\n3. The accounts department selected a new meeting chairperson.\n4. Employees reported difficulty uploading large receipts.\n5. The updated form was tested again to check whether uploads succeeded.",
+          "answer": "3",
+          "solution": "Odd sentence: 3. The form test, upload problem, correction and retest connect; chair selection does not.\n\nCoherent order: 2 → 4 → 1 → 5.\nReconstructed paragraph: A team tested a redesigned expense form. Employees reported difficulty uploading large receipts. The team increased the permitted file size. The updated form was tested again to check whether uploads succeeded."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The college's sports ground was resurfaced last summer.\n2. The pairs met regularly to discuss academic challenges.\n3. A college launched a mentoring programme.\n4. Graduates were paired with first-year students.\n5. Feedback from those meetings informed additional student support.",
+          "answer": "1",
+          "solution": "Odd sentence: 1. Programme → pairs → meetings → feedback; resurfacing does not contribute.\n\nCoherent order: 3 → 4 → 2 → 5.\nReconstructed paragraph: A college launched a mentoring programme. Graduates were paired with first-year students. The pairs met regularly to discuss academic challenges. Feedback from those meetings informed additional student support."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The second performed better during sudden spikes.\n2. A research team compared two forecasting models.\n3. The first predicted normal demand accurately.\n4. The team's research papers were stored in a new filing cabinet.\n5. The team recommended choosing the model according to the forecasting objective.",
+          "answer": "4",
+          "feedback": "Odd sentence: 4. The comparative evidence supports the selection criterion; the cabinet is irrelevant.\n\nCoherent order: 2 → 3 → 1 → 5.\nReconstructed paragraph: A research team compared two forecasting models. The first predicted normal demand accurately. The second performed better during sudden spikes. The team recommended choosing the model according to the forecasting objective.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A city installed new street lights.",
+              "The lights consumed less energy than the old units.",
+              "The reduction lowered electricity expenditure.",
+              "The savings were used for other maintenance work."
+            ],
+            "odd": "The city organised a competition for local photographers.",
+            "display": [
+              1,
+              3,
+              2,
+              0,
+              4
+            ],
+            "why": "Lights → reduced consumption → expenditure → savings; the photography event has no place."
+          },
+          {
+            "main": [
+              "A team tested a redesigned expense form.",
+              "Employees reported difficulty uploading large receipts.",
+              "The team increased the permitted file size.",
+              "The updated form was tested again to check whether uploads succeeded."
+            ],
+            "odd": "The accounts department selected a new meeting chairperson.",
+            "display": [
+              2,
+              0,
+              4,
+              1,
+              3
+            ],
+            "why": "The form test, upload problem, correction and retest connect; chair selection does not."
+          },
+          {
+            "main": [
+              "A college launched a mentoring programme.",
+              "Graduates were paired with first-year students.",
+              "The pairs met regularly to discuss academic challenges.",
+              "Feedback from those meetings informed additional student support."
+            ],
+            "odd": "The college's sports ground was resurfaced last summer.",
+            "display": [
+              4,
+              2,
+              0,
+              1,
+              3
+            ],
+            "why": "Programme → pairs → meetings → feedback; resurfacing does not contribute."
+          },
+          {
+            "main": [
+              "A research team compared two forecasting models.",
+              "The first predicted normal demand accurately.",
+              "The second performed better during sudden spikes.",
+              "The team recommended choosing the model according to the forecasting objective."
+            ],
+            "odd": "The team's research papers were stored in a new filing cabinet.",
+            "display": [
+              2,
+              0,
+              1,
+              4,
+              3
+            ],
+            "why": "The comparative evidence supports the selection criterion; the cabinet is irrelevant."
+          }
+        ]
+      },
+      {
+        "id": "VARC-OS-4-2",
+        "title": "Competing exclusions and subtle topic shifts",
+        "clue": "Compare plausible exclusions by their impact on the whole argument.",
+        "explanation": "Advanced tasks can contain a sentence that appears peripheral yet provides a necessary qualification, and another that closely matches the topic but develops an independent claim. Compare the paragraph produced by removing each suspect. The best exclusion leaves all major references, evidence and conclusions intact. Real texts can be ambiguous, so well-designed questions need a defensible distinction rather than relying on stylistic taste.",
+        "method": "Shortlist two suspect sentences. Reconstruct the four-sentence paragraph for each removal and identify the precise missing link or change in argument.",
+        "shortcut": "If removing a sentence leaves this limitation, those results or both findings without an antecedent, restore it.",
+        "trap": "Confusing a change in sentiment with a change in theme or relying on first impressions.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The report therefore distinguished time savings from overall effectiveness.\n2. A trial of shorter meetings reduced average meeting duration.\n3. Meeting-room booking software also tracked the availability of conference equipment.\n4. Further evaluation was proposed before adopting the policy permanently.\n5. However, it did not measure the quality of decisions.",
+        "answer": "3",
+        "solution": "Odd sentence: 3. The unmeasured quality is essential to the conclusion; equipment booking introduces a separate administrative issue.\n\nCoherent order: 2 → 5 → 1 → 4.\nReconstructed paragraph: A trial of shorter meetings reduced average meeting duration. However, it did not measure the quality of decisions. The report therefore distinguished time savings from overall effectiveness. Further evaluation was proposed before adopting the policy permanently.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The package's printed branding was changed to match the firm's new logo.\n2. Engineers modified those corners while retaining the thinner material.\n3. The new packaging used less cardboard per unit.\n4. A second trial evaluated whether both goals could be achieved.\n5. Tests nevertheless showed that it offered less protection at the corners.",
+          "answer": "1",
+          "solution": "Odd sentence: 1. The corner weakness connects the modification and dual-goal test; branding is independent of the material/protection trade-off.\n\nCoherent order: 3 → 5 → 2 → 4.\nReconstructed paragraph: The new packaging used less cardboard per unit. Tests nevertheless showed that it offered less protection at the corners. Engineers modified those corners while retaining the thinner material. A second trial evaluated whether both goals could be achieved."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. This difference suggested that effectiveness depended on the skill tested.\n2. A college compared two methods of teaching statistics.\n3. The college planned separate assessments of the two skills.\n4. The college also changed its admission form to allow electronic signatures.\n5. Diagrams improved visual interpretation, but calculation scores changed little.",
+          "answer": "4",
+          "solution": "Odd sentence: 4. The apparent negative calculation finding is necessary to the skill-specific conclusion; admission signatures are unrelated.\n\nCoherent order: 2 → 5 → 1 → 3.\nReconstructed paragraph: A college compared two methods of teaching statistics. Diagrams improved visual interpretation, but calculation scores changed little. This difference suggested that effectiveness depended on the skill tested. The college planned separate assessments of the two skills."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The contrast showed that frequency and geographic coverage were distinct issues.\n2. A transport report separately examined the colour schemes used on buses.\n3. A city increased bus frequency on several existing routes.\n4. The planners decided to evaluate both when designing the network.\n5. Waiting times fell on those routes, while areas without routes saw no improvement.",
+          "answer": "2",
+          "feedback": "Odd sentence: 2. The unserved areas provide the crucial contrast; bus colour is a related domain but different question.\n\nCoherent order: 3 → 5 → 1 → 4.\nReconstructed paragraph: A city increased bus frequency on several existing routes. Waiting times fell on those routes, while areas without routes saw no improvement. The contrast showed that frequency and geographic coverage were distinct issues. The planners decided to evaluate both when designing the network.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "verification": [
+          {
+            "main": [
+              "A trial of shorter meetings reduced average meeting duration.",
+              "However, it did not measure the quality of decisions.",
+              "The report therefore distinguished time savings from overall effectiveness.",
+              "Further evaluation was proposed before adopting the policy permanently."
+            ],
+            "odd": "Meeting-room booking software also tracked the availability of conference equipment.",
+            "display": [
+              2,
+              0,
+              4,
+              3,
+              1
+            ],
+            "why": "The unmeasured quality is essential to the conclusion; equipment booking introduces a separate administrative issue."
+          },
+          {
+            "main": [
+              "The new packaging used less cardboard per unit.",
+              "Tests nevertheless showed that it offered less protection at the corners.",
+              "Engineers modified those corners while retaining the thinner material.",
+              "A second trial evaluated whether both goals could be achieved."
+            ],
+            "odd": "The package's printed branding was changed to match the firm's new logo.",
+            "display": [
+              4,
+              2,
+              0,
+              3,
+              1
+            ],
+            "why": "The corner weakness connects the modification and dual-goal test; branding is independent of the material/protection trade-off."
+          },
+          {
+            "main": [
+              "A college compared two methods of teaching statistics.",
+              "Diagrams improved visual interpretation, but calculation scores changed little.",
+              "This difference suggested that effectiveness depended on the skill tested.",
+              "The college planned separate assessments of the two skills."
+            ],
+            "odd": "The college also changed its admission form to allow electronic signatures.",
+            "display": [
+              2,
+              0,
+              3,
+              4,
+              1
+            ],
+            "why": "The apparent negative calculation finding is necessary to the skill-specific conclusion; admission signatures are unrelated."
+          },
+          {
+            "main": [
+              "A city increased bus frequency on several existing routes.",
+              "Waiting times fell on those routes, while areas without routes saw no improvement.",
+              "The contrast showed that frequency and geographic coverage were distinct issues.",
+              "The planners decided to evaluate both when designing the network."
+            ],
+            "odd": "A transport report separately examined the colour schemes used on buses.",
+            "display": [
+              2,
+              4,
+              0,
+              3,
+              1
+            ],
+            "why": "The unserved areas provide the crucial contrast; bus colour is a related domain but different question."
+          }
+        ]
+      },
+      {
+        "id": "VARC-OS-4-3",
+        "title": "Independent solving and mistake diagnosis",
+        "clue": "Select the odd label only after constructing and checking the surviving paragraph.",
+        "explanation": "An efficient solving routine is narrow theme, strong links, candidate exclusion and final reconstruction. Record errors as wrong theme, ignored reference, missed contrast, scope shift or failure to reconstruct. When practising without displayed choices, produce the odd sentence's number independently; the answer options in timed MCQs are only labels, not suggested paragraphs. Timing targets are internal practice guides.",
+        "method": "Read all five sentences; form a four-sentence chain; choose the remaining label; verify the chain and classify any mistake after review.",
+        "shortcut": "Use the first pass to establish links, the second to test the strongest alternative exclusion.",
+        "trap": "Guessing from vocabulary alone or memorising recurring answer positions.",
+        "seconds": 55,
+        "example": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The workshop's front door was painted blue.\n2. The labels helped technicians find suitable replacements more quickly.\n3. Parts were labelled according to their size and function.\n4. A workshop tested a new method for sorting spare parts.\n5. The workshop retained the system after reviewing search times.",
+        "answer": "1",
+        "solution": "Odd sentence: 1. Sorting → labels → retrieval → evaluation. The door colour fails the narrow-theme test.\n\nCoherent order: 4 → 3 → 2 → 5.\nReconstructed paragraph: A workshop tested a new method for sorting spare parts. Parts were labelled according to their size and function. The labels helped technicians find suitable replacements more quickly. The workshop retained the system after reviewing search times.",
+        "variant": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Feedback indicated that the option reduced disruptions to their study.\n2. Students with intermittent internet could study the downloaded files.\n3. A university provided downloadable versions of its online lessons.\n4. The university's cafeteria introduced a new lunch menu.\n5. The university expanded downloadable access to more lessons.",
+          "answer": "4",
+          "solution": "Odd sentence: 4. Downloads, access, feedback and expansion form the chain; food service is unrelated.\n\nCoherent order: 3 → 2 → 1 → 5.\nReconstructed paragraph: A university provided downloadable versions of its online lessons. Students with intermittent internet could study the downloaded files. Feedback indicated that the option reduced disruptions to their study. The university expanded downloadable access to more lessons."
+        },
+        "advanced": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Customers used the number to check the request's status.\n2. The company registered a new domain name for its corporate website.\n3. The process assigned each request a tracking number.\n4. The company tested a new process for handling customer complaints.\n5. This visibility reduced enquiries about outstanding complaints.",
+          "answer": "2",
+          "solution": "Odd sentence: 2. Tracking numbers explain status visibility and reduced enquiries; domain registration does not.\n\nCoherent order: 4 → 3 → 1 → 5.\nReconstructed paragraph: The company tested a new process for handling customer complaints. The process assigned each request a tracking number. Customers used the number to check the request's status. This visibility reduced enquiries about outstanding complaints."
+        },
+        "check": {
+          "question": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Long-term performance had not yet been assessed.\n2. The initial tests showed that it detected the target condition reliably.\n3. A team designed a low-cost monitoring device.\n4. The team planned extended tests before widespread deployment.\n5. The team's office received a new set of conference-room tables.",
+          "answer": "5",
+          "feedback": "Odd sentence: 5. The uncertainty is needed to explain further tests; the furniture is extraneous.\n\nCoherent order: 3 → 2 → 1 → 4.\nReconstructed paragraph: A team designed a low-cost monitoring device. The initial tests showed that it detected the target condition reliably. Long-term performance had not yet been assessed. The team planned extended tests before widespread deployment."
+        },
+        "verification": [
+          {
+            "main": [
+              "A workshop tested a new method for sorting spare parts.",
+              "Parts were labelled according to their size and function.",
+              "The labels helped technicians find suitable replacements more quickly.",
+              "The workshop retained the system after reviewing search times."
+            ],
+            "odd": "The workshop's front door was painted blue.",
+            "display": [
+              4,
+              2,
+              1,
+              0,
+              3
+            ],
+            "why": "Sorting → labels → retrieval → evaluation. The door colour fails the narrow-theme test."
+          },
+          {
+            "main": [
+              "A university provided downloadable versions of its online lessons.",
+              "Students with intermittent internet could study the downloaded files.",
+              "Feedback indicated that the option reduced disruptions to their study.",
+              "The university expanded downloadable access to more lessons."
+            ],
+            "odd": "The university's cafeteria introduced a new lunch menu.",
+            "display": [
+              2,
+              1,
+              0,
+              4,
+              3
+            ],
+            "why": "Downloads, access, feedback and expansion form the chain; food service is unrelated."
+          },
+          {
+            "main": [
+              "The company tested a new process for handling customer complaints.",
+              "The process assigned each request a tracking number.",
+              "Customers used the number to check the request's status.",
+              "This visibility reduced enquiries about outstanding complaints."
+            ],
+            "odd": "The company registered a new domain name for its corporate website.",
+            "display": [
+              2,
+              4,
+              1,
+              0,
+              3
+            ],
+            "why": "Tracking numbers explain status visibility and reduced enquiries; domain registration does not."
+          },
+          {
+            "main": [
+              "A team designed a low-cost monitoring device.",
+              "The initial tests showed that it detected the target condition reliably.",
+              "Long-term performance had not yet been assessed.",
+              "The team planned extended tests before widespread deployment."
+            ],
+            "odd": "The team's office received a new set of conference-room tables.",
+            "display": [
+              2,
+              1,
+              0,
+              3,
+              4
+            ],
+            "why": "The uncertainty is needed to explain further tests; the furniture is extraneous."
+          }
+        ]
+      }
+    ]
+  }
+]

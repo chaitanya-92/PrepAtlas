@@ -147,9 +147,9 @@ test('Shared LR and VARC typography uses bundled font tokens and common learning
  const main=readFileSync(new URL('../src/main.tsx',import.meta.url),'utf8');
  const learning=readFileSync(new URL('../src/features/Learning.tsx',import.meta.url),'utf8');
  const practice=readFileSync(new URL('../src/features/Practice.tsx',import.meta.url),'utf8');
- assert.ok(css.includes('--font-body:Inter,system-ui,sans-serif'));assert.ok(css.includes('--font-heading:Manrope,Inter,sans-serif'));assert.ok(css.includes("--font-example:'IBM Plex Mono',monospace"));
+ assert.ok(css.includes('--font-body:Inter,system-ui,sans-serif'));assert.ok(css.includes('--font-heading:var(--font-body)'));assert.ok(css.includes('--font-example:var(--font-body)'));assert.doesNotMatch(css,/IBM Plex Mono|Manrope|font-family:\s*monospace/);
  assert.ok(css.includes('.lesson-course .example,.concept-number,.lesson-nav-position{font-family:var(--font-example)}'));
- for(const f of ['inter','manrope','ibm-plex-mono'])assert.ok(main.includes('@fontsource/'+f+'/'));
+ for(const weight of [400,500,600,700])assert.ok(main.includes('@fontsource/inter/'+weight+'.css'));assert.doesNotMatch(main,/@fontsource\/(manrope|ibm-plex-mono)/);
  assert.ok(learning.includes('<ConceptLesson key={c.id} concept={c}'));assert.ok(practice.includes('className="practice-passage"'));
 });
 
@@ -174,4 +174,30 @@ test('Para Summary: 14 lessons, 84 distinct passages and valid five-option answe
   for(const q of qs)verify(q.prompt,q.answer,q.options,q.solution);
  }
  assert.equal(unique.size,84);
+});
+
+test('Odd Sentence Out: 12 lessons, 72 distinct paragraphs and correct exclusion reconstruction',()=>{
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes('makePart("Odd Sentence Out","Odd Sentence Out",1,oddSentence,"VARC")'));
+ assert.equal(read('curriculum.json')[1].chapters[7],'Odd Sentence Out');
+ const modules=read('varc/odd-sentence-out.json'),entries=modules.flatMap(m=>m.concepts),bank=read('varc/odd-sentence-out-practice.json');
+ assert.deepEqual(modules.map(m=>m.concepts.length),[3,3,3,3]);assert.equal(entries.length,12);assert.equal(bank.length,24);assert.equal(new Set(bank.map(q=>q.id)).size,24);
+ const previous=['reading-comprehension','vocabulary','grammar','sentence-correction','para-jumbles','para-completion','para-summary'].flatMap(f=>read('varc/'+f+'.json').flatMap(m=>m.concepts));
+ assert.equal(new Set([...previous,...entries].map(c=>c.id)).size,124);
+ const unique=new Set(),answerCounts=new Map();
+ function verify(v,prompt,answer,options,solution){
+  assert.equal(v.main.length,4);const original=[...v.main,v.odd];assert.equal(new Set(original).size,5);
+  assert.equal(v.display.slice().sort().join(''),'01234');assert.notEqual(v.display.filter(x=>x!==4).join(''),'0123');
+  assert.equal(answer,String(v.display.indexOf(4)+1));assert.ok(v.display.every((k,i)=>prompt.includes((i+1)+'. '+original[k])));
+  assert.ok(solution.includes(v.main.join(' '))&&solution.includes(v.why));assert.ok(!unique.has(v.main.join(' ')));unique.add(v.main.join(' '));
+  if(options)assert.deepEqual(options,['1','2','3','4','5']);
+  answerCounts.set(answer,(answerCounts.get(answer)||0)+1);
+ }
+ for(const c of entries){
+  assert.ok(c.explanation.length>100&&c.method&&c.shortcut&&c.trap&&c.seconds>0);
+  const a=[{question:c.example,answer:c.answer,solution:c.solution},c.variant,c.advanced,{question:c.check.question,answer:c.check.answer,solution:c.check.feedback}];
+  a.forEach((x,i)=>verify(c.verification[i],x.question,x.answer,i===3?c.check.options:undefined,x.solution));
+  const qs=bank.filter(q=>q.concept===c.id);assert.equal(qs.length,2);for(const q of qs)verify(q.verification,q.prompt,q.answer,q.options,q.solution);
+ }
+ assert.equal(unique.size,72);assert.equal(answerCounts.size,5);assert.ok(Math.max(...answerCounts.values())-Math.min(...answerCounts.values())<=1);
 });

@@ -1,0 +1,818 @@
+[
+  {
+    "id": "os-1-1-1",
+    "type": "Central theme and topic boundary",
+    "concept": "VARC-OS-1-1",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A clinic introduced appointment reminders.\n2. Patients received a message before each appointment.\n3. The clinic monitored whether missed appointments declined.\n4. Some used the message to confirm or reschedule.\n5. The clinic's waiting-room chairs were manufactured locally.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "solution": "Odd sentence: 5. Reminder use and evaluation form one coherent paragraph; chair sourcing does not.\n\nCoherent order: 1 → 2 → 4 → 3.\nReconstructed paragraph: A clinic introduced appointment reminders. Patients received a message before each appointment. Some used the message to confirm or reschedule. The clinic monitored whether missed appointments declined.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A clinic introduced appointment reminders.",
+        "Patients received a message before each appointment.",
+        "Some used the message to confirm or reschedule.",
+        "The clinic monitored whether missed appointments declined."
+      ],
+      "odd": "The clinic's waiting-room chairs were manufactured locally.",
+      "display": [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      "why": "Reminder use and evaluation form one coherent paragraph; chair sourcing does not."
+    }
+  },
+  {
+    "id": "os-1-1-2",
+    "type": "Central theme and topic boundary",
+    "concept": "VARC-OS-1-1",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A manufacturer redesigned its packaging to reduce waste.\n2. It was tested to ensure that products remained protected.\n3. The company's financial year ends in March.\n4. The new design used less cardboard.\n5. The trial supported wider use of the design.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "solution": "Odd sentence: 3. The design, material savings, protection testing and decision share a purpose; the accounting calendar is extraneous.\n\nCoherent order: 1 → 4 → 2 → 5.\nReconstructed paragraph: A manufacturer redesigned its packaging to reduce waste. The new design used less cardboard. It was tested to ensure that products remained protected. The trial supported wider use of the design.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A manufacturer redesigned its packaging to reduce waste.",
+        "The new design used less cardboard.",
+        "It was tested to ensure that products remained protected.",
+        "The trial supported wider use of the design."
+      ],
+      "odd": "The company's financial year ends in March.",
+      "display": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "why": "The design, material savings, protection testing and decision share a purpose; the accounting calendar is extraneous."
+    }
+  },
+  {
+    "id": "os-1-2-1",
+    "type": "Given-to-new information and reference chains",
+    "concept": "VARC-OS-1-2",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A village installed solar street lights.\n2. The batteries stored energy during daylight.\n3. Those diesel engines needed regular oil changes.\n4. This stored energy powered the lights at night.\n5. The lights contained rechargeable batteries.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "solution": "Odd sentence: 3. Diesel engines lack an antecedent and are unrelated to the solar energy mechanism.\n\nCoherent order: 1 → 5 → 2 → 4.\nReconstructed paragraph: A village installed solar street lights. The lights contained rechargeable batteries. The batteries stored energy during daylight. This stored energy powered the lights at night.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A village installed solar street lights.",
+        "The lights contained rechargeable batteries.",
+        "The batteries stored energy during daylight.",
+        "This stored energy powered the lights at night."
+      ],
+      "odd": "Those diesel engines needed regular oil changes.",
+      "display": [
+        0,
+        2,
+        4,
+        3,
+        1
+      ],
+      "why": "Diesel engines lack an antecedent and are unrelated to the solar energy mechanism."
+    }
+  },
+  {
+    "id": "os-1-2-2",
+    "type": "Given-to-new information and reference chains",
+    "concept": "VARC-OS-1-2",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The meeting room was painted green last year.\n2. A team interviewed local shopkeepers.\n3. The themes were recorded in a summary report.\n4. That report informed the next meeting.\n5. Their responses were grouped into themes.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "1",
+    "solution": "Odd sentence: 1. The first four form a data-to-decision chain; the room colour does not develop the meeting's purpose.\n\nCoherent order: 2 → 5 → 3 → 4.\nReconstructed paragraph: A team interviewed local shopkeepers. Their responses were grouped into themes. The themes were recorded in a summary report. That report informed the next meeting.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A team interviewed local shopkeepers.",
+        "Their responses were grouped into themes.",
+        "The themes were recorded in a summary report.",
+        "That report informed the next meeting."
+      ],
+      "odd": "The meeting room was painted green last year.",
+      "display": [
+        4,
+        0,
+        2,
+        3,
+        1
+      ],
+      "why": "The first four form a data-to-decision chain; the room colour does not develop the meeting's purpose."
+    }
+  },
+  {
+    "id": "os-1-3-1",
+    "type": "Opening, development and closure",
+    "concept": "VARC-OS-1-3",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Several schools organise annual music competitions.\n2. A city introduced a protected crossing near a school.\n3. The findings supported further evaluation at other locations.\n4. Observers recorded driver behaviour at the crossing.\n5. Drivers stopped more consistently during the trial.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "1",
+    "solution": "Odd sentence: 1. The closing implication follows the trial; music competitions introduce a separate topic.\n\nCoherent order: 2 → 4 → 5 → 3.\nReconstructed paragraph: A city introduced a protected crossing near a school. Observers recorded driver behaviour at the crossing. Drivers stopped more consistently during the trial. The findings supported further evaluation at other locations.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A city introduced a protected crossing near a school.",
+        "Observers recorded driver behaviour at the crossing.",
+        "Drivers stopped more consistently during the trial.",
+        "The findings supported further evaluation at other locations."
+      ],
+      "odd": "Several schools organise annual music competitions.",
+      "display": [
+        4,
+        0,
+        3,
+        1,
+        2
+      ],
+      "why": "The closing implication follows the trial; music competitions introduce a separate topic."
+    }
+  },
+  {
+    "id": "os-1-3-2",
+    "type": "Opening, development and closure",
+    "concept": "VARC-OS-1-3",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A company tested two delivery routes.\n2. The choice therefore depended on which advantage mattered more.\n3. The first consumed less fuel, while the second avoided narrow roads.\n4. A separate report investigated the popularity of online shopping.\n5. Both took approximately the same time.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "4",
+    "solution": "Odd sentence: 4. The four sentences establish and synthesise the route trade-off; shopping popularity is a distinct study.\n\nCoherent order: 1 → 3 → 5 → 2.\nReconstructed paragraph: A company tested two delivery routes. The first consumed less fuel, while the second avoided narrow roads. Both took approximately the same time. The choice therefore depended on which advantage mattered more.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A company tested two delivery routes.",
+        "The first consumed less fuel, while the second avoided narrow roads.",
+        "Both took approximately the same time.",
+        "The choice therefore depended on which advantage mattered more."
+      ],
+      "odd": "A separate report investigated the popularity of online shopping.",
+      "display": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "why": "The four sentences establish and synthesise the route trade-off; shopping popularity is a distinct study."
+    }
+  },
+  {
+    "id": "os-2-1-1",
+    "type": "Chronology and process dependencies",
+    "concept": "VARC-OS-2-1",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The survey team drafted a questionnaire.\n2. The revised questionnaire was sent to the intended sample.\n3. Their feedback guided revisions.\n4. The survey team's office lease expires next year.\n5. Volunteers tested the draft.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "4",
+    "solution": "Odd sentence: 4. The chain concerns questionnaire development; office leasing is unrelated.\n\nCoherent order: 1 → 5 → 3 → 2.\nReconstructed paragraph: The survey team drafted a questionnaire. Volunteers tested the draft. Their feedback guided revisions. The revised questionnaire was sent to the intended sample.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "The survey team drafted a questionnaire.",
+        "Volunteers tested the draft.",
+        "Their feedback guided revisions.",
+        "The revised questionnaire was sent to the intended sample."
+      ],
+      "odd": "The survey team's office lease expires next year.",
+      "display": [
+        0,
+        3,
+        2,
+        4,
+        1
+      ],
+      "why": "The chain concerns questionnaire development; office leasing is unrelated."
+    }
+  },
+  {
+    "id": "os-2-1-2",
+    "type": "Chronology and process dependencies",
+    "concept": "VARC-OS-2-1",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A publisher received a completed manuscript.\n2. The author's earlier novel was adapted for radio.\n3. The approved text was sent for printing.\n4. The revised manuscript was proofread.\n5. An editor reviewed it and requested revisions.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "2",
+    "solution": "Odd sentence: 2. The printing workflow is complete without an unrelated earlier publication.\n\nCoherent order: 1 → 5 → 4 → 3.\nReconstructed paragraph: A publisher received a completed manuscript. An editor reviewed it and requested revisions. The revised manuscript was proofread. The approved text was sent for printing.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A publisher received a completed manuscript.",
+        "An editor reviewed it and requested revisions.",
+        "The revised manuscript was proofread.",
+        "The approved text was sent for printing."
+      ],
+      "odd": "The author's earlier novel was adapted for radio.",
+      "display": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      "why": "The printing workflow is complete without an unrelated earlier publication."
+    }
+  },
+  {
+    "id": "os-2-2-1",
+    "type": "Cause, consequence and response",
+    "concept": "VARC-OS-2-2",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. An inspection identified faulty ventilation.\n2. The school's debate team won a regional event.\n3. A school noticed that its classrooms became too warm.\n4. The faulty equipment was repaired.\n5. Subsequent measurements showed lower indoor temperatures.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "2",
+    "solution": "Odd sentence: 2. The temperature problem, diagnosis, repair and observation are connected; debate results are not.\n\nCoherent order: 3 → 1 → 4 → 5.\nReconstructed paragraph: A school noticed that its classrooms became too warm. An inspection identified faulty ventilation. The faulty equipment was repaired. Subsequent measurements showed lower indoor temperatures.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A school noticed that its classrooms became too warm.",
+        "An inspection identified faulty ventilation.",
+        "The faulty equipment was repaired.",
+        "Subsequent measurements showed lower indoor temperatures."
+      ],
+      "odd": "The school's debate team won a regional event.",
+      "display": [
+        1,
+        4,
+        0,
+        2,
+        3
+      ],
+      "why": "The temperature problem, diagnosis, repair and observation are connected; debate results are not."
+    }
+  },
+  {
+    "id": "os-2-2-2",
+    "type": "Cause, consequence and response",
+    "concept": "VARC-OS-2-2",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The inaccurate readings triggered unnecessary alarms.\n2. A sensor produced readings above the actual values.\n3. The alarms disrupted operators' work.\n4. Calibration corrected the sensor's setting.\n5. Operators received new identification cards during the year.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "solution": "Odd sentence: 5. Calibration addresses the alarm cause; identification cards do not.\n\nCoherent order: 2 → 1 → 3 → 4.\nReconstructed paragraph: A sensor produced readings above the actual values. The inaccurate readings triggered unnecessary alarms. The alarms disrupted operators' work. Calibration corrected the sensor's setting.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A sensor produced readings above the actual values.",
+        "The inaccurate readings triggered unnecessary alarms.",
+        "The alarms disrupted operators' work.",
+        "Calibration corrected the sensor's setting."
+      ],
+      "odd": "Operators received new identification cards during the year.",
+      "display": [
+        1,
+        0,
+        2,
+        3,
+        4
+      ],
+      "why": "Calibration addresses the alarm cause; identification cards do not."
+    }
+  },
+  {
+    "id": "os-2-3-1",
+    "type": "Contrast, concession and counterargument",
+    "concept": "VARC-OS-2-3",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. It also noted difficulties coordinating flexible schedules.\n2. A report praised remote work for reducing commuting.\n3. The recommendation balanced flexibility with coordination.\n4. Shared collaboration hours were proposed.\n5. Remote workers were offered a choice of laptop bag colours.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "solution": "Odd sentence: 5. Coordination is integral to the trade-off; bag colours do not develop it.\n\nCoherent order: 2 → 1 → 4 → 3.\nReconstructed paragraph: A report praised remote work for reducing commuting. It also noted difficulties coordinating flexible schedules. Shared collaboration hours were proposed. The recommendation balanced flexibility with coordination.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A report praised remote work for reducing commuting.",
+        "It also noted difficulties coordinating flexible schedules.",
+        "Shared collaboration hours were proposed.",
+        "The recommendation balanced flexibility with coordination."
+      ],
+      "odd": "Remote workers were offered a choice of laptop bag colours.",
+      "display": [
+        1,
+        0,
+        3,
+        2,
+        4
+      ],
+      "why": "Coordination is integral to the trade-off; bag colours do not develop it."
+    }
+  },
+  {
+    "id": "os-2-3-2",
+    "type": "Contrast, concession and counterargument",
+    "concept": "VARC-OS-2-3",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Some documents nevertheless remained available only in print.\n2. The archive retained physical access alongside online discovery.\n3. The archive considered changing its building's exterior paint.\n4. The digital catalogue improved remote searching.\n5. This combination served users who needed original materials.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "solution": "Odd sentence: 3. The physical-access limitation supports the combined solution; paint is a distinct matter.\n\nCoherent order: 4 → 1 → 2 → 5.\nReconstructed paragraph: The digital catalogue improved remote searching. Some documents nevertheless remained available only in print. The archive retained physical access alongside online discovery. This combination served users who needed original materials.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "The digital catalogue improved remote searching.",
+        "Some documents nevertheless remained available only in print.",
+        "The archive retained physical access alongside online discovery.",
+        "This combination served users who needed original materials."
+      ],
+      "odd": "The archive considered changing its building's exterior paint.",
+      "display": [
+        1,
+        2,
+        4,
+        0,
+        3
+      ],
+      "why": "The physical-access limitation supports the combined solution; paint is a distinct matter."
+    }
+  },
+  {
+    "id": "os-3-1-1",
+    "type": "Same-topic but different focus",
+    "concept": "VARC-OS-3-1",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Messages were sent before scheduled visits.\n2. Missed appointments fell during the trial.\n3. The hospital revised its procedure for sterilising surgical instruments.\n4. The hospital planned a longer evaluation to test persistence.\n5. A hospital evaluated appointment reminders.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "solution": "Odd sentence: 3. Both concern hospital operations, but sterilisation does not address attendance.\n\nCoherent order: 5 → 1 → 2 → 4.\nReconstructed paragraph: A hospital evaluated appointment reminders. Messages were sent before scheduled visits. Missed appointments fell during the trial. The hospital planned a longer evaluation to test persistence.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A hospital evaluated appointment reminders.",
+        "Messages were sent before scheduled visits.",
+        "Missed appointments fell during the trial.",
+        "The hospital planned a longer evaluation to test persistence."
+      ],
+      "odd": "The hospital revised its procedure for sterilising surgical instruments.",
+      "display": [
+        1,
+        2,
+        4,
+        3,
+        0
+      ],
+      "why": "Both concern hospital operations, but sterilisation does not address attendance."
+    }
+  },
+  {
+    "id": "os-3-1-2",
+    "type": "Same-topic but different focus",
+    "concept": "VARC-OS-3-1",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The company revised its salary bands for experienced employees.\n2. Interviews showed that the written guide was difficult to navigate.\n3. The guide was reorganised by common tasks.\n4. New employees reported finding answers more easily.\n5. A company reviewed how new employees learned internal procedures.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "1",
+    "solution": "Odd sentence: 1. The four develop onboarding information usability; compensation is a different workforce issue.\n\nCoherent order: 5 → 2 → 3 → 4.\nReconstructed paragraph: A company reviewed how new employees learned internal procedures. Interviews showed that the written guide was difficult to navigate. The guide was reorganised by common tasks. New employees reported finding answers more easily.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A company reviewed how new employees learned internal procedures.",
+        "Interviews showed that the written guide was difficult to navigate.",
+        "The guide was reorganised by common tasks.",
+        "New employees reported finding answers more easily."
+      ],
+      "odd": "The company revised its salary bands for experienced employees.",
+      "display": [
+        4,
+        1,
+        2,
+        3,
+        0
+      ],
+      "why": "The four develop onboarding information usability; compensation is a different workforce issue."
+    }
+  },
+  {
+    "id": "os-3-2-1",
+    "type": "Argument scope and level of analysis",
+    "concept": "VARC-OS-3-2",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A separate survey asked customers which brand colours they preferred.\n2. The second design required less cardboard.\n3. The report recommended assessing the savings over a larger production run.\n4. The company measured the cost of materials used in two packaging designs.\n5. Material expenditure per unit fell in the trial.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "1",
+    "solution": "Odd sentence: 1. Material cost is the controlling measure; brand colour preference belongs to another evaluation.\n\nCoherent order: 4 → 2 → 5 → 3.\nReconstructed paragraph: The company measured the cost of materials used in two packaging designs. The second design required less cardboard. Material expenditure per unit fell in the trial. The report recommended assessing the savings over a larger production run.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "The company measured the cost of materials used in two packaging designs.",
+        "The second design required less cardboard.",
+        "Material expenditure per unit fell in the trial.",
+        "The report recommended assessing the savings over a larger production run."
+      ],
+      "odd": "A separate survey asked customers which brand colours they preferred.",
+      "display": [
+        4,
+        1,
+        3,
+        0,
+        2
+      ],
+      "why": "Material cost is the controlling measure; brand colour preference belongs to another evaluation."
+    }
+  },
+  {
+    "id": "os-3-2-2",
+    "type": "Argument scope and level of analysis",
+    "concept": "VARC-OS-3-2",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. It identified technical terms that readers misunderstood.\n2. A second assessment measured improved comprehension.\n3. A public service examined the accessibility of its forms for readers with limited literacy.\n4. The department separately estimated the cost of replacing its office computers.\n5. The terms were replaced with plain-language explanations.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "4",
+    "solution": "Odd sentence: 4. Form comprehension is the specific goal; hardware replacement costs introduce another question.\n\nCoherent order: 3 → 1 → 5 → 2.\nReconstructed paragraph: A public service examined the accessibility of its forms for readers with limited literacy. It identified technical terms that readers misunderstood. The terms were replaced with plain-language explanations. A second assessment measured improved comprehension.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A public service examined the accessibility of its forms for readers with limited literacy.",
+        "It identified technical terms that readers misunderstood.",
+        "The terms were replaced with plain-language explanations.",
+        "A second assessment measured improved comprehension."
+      ],
+      "odd": "The department separately estimated the cost of replacing its office computers.",
+      "display": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      "why": "Form comprehension is the specific goal; hardware replacement costs introduce another question."
+    }
+  },
+  {
+    "id": "os-3-3-1",
+    "type": "Examples, evidence and rhetorical function",
+    "concept": "VARC-OS-3-3",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A form prevented submission when a required field was empty.\n2. Both checks made it possible to correct problems early.\n3. A factory checked components before final assembly.\n4. A factory redesigned its logo for a new advertising campaign.\n5. Simple safeguards can prevent errors before they reach customers.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "4",
+    "solution": "Odd sentence: 4. The form and component checks exemplify early error prevention; advertising does not.\n\nCoherent order: 5 → 1 → 3 → 2.\nReconstructed paragraph: Simple safeguards can prevent errors before they reach customers. A form prevented submission when a required field was empty. A factory checked components before final assembly. Both checks made it possible to correct problems early.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "Simple safeguards can prevent errors before they reach customers.",
+        "A form prevented submission when a required field was empty.",
+        "A factory checked components before final assembly.",
+        "Both checks made it possible to correct problems early."
+      ],
+      "odd": "A factory redesigned its logo for a new advertising campaign.",
+      "display": [
+        1,
+        3,
+        2,
+        4,
+        0
+      ],
+      "why": "The form and component checks exemplify early error prevention; advertising does not."
+    }
+  },
+  {
+    "id": "os-3-3-2",
+    "type": "Examples, evidence and rhetorical function",
+    "concept": "VARC-OS-3-3",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. A call centre answered more calls but resolved fewer difficult issues.\n2. A clinic installed a new water cooler in its reception area.\n3. The cases illustrate why speed should be assessed alongside other outcomes.\n4. A clinic shortened consultations but some patients felt rushed.\n5. A single indicator may not represent overall service quality.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "2",
+    "solution": "Odd sentence: 2. The examples show a speed-quality trade-off; the water cooler does not illustrate that principle.\n\nCoherent order: 5 → 1 → 4 → 3.\nReconstructed paragraph: A single indicator may not represent overall service quality. A call centre answered more calls but resolved fewer difficult issues. A clinic shortened consultations but some patients felt rushed. The cases illustrate why speed should be assessed alongside other outcomes.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A single indicator may not represent overall service quality.",
+        "A call centre answered more calls but resolved fewer difficult issues.",
+        "A clinic shortened consultations but some patients felt rushed.",
+        "The cases illustrate why speed should be assessed alongside other outcomes."
+      ],
+      "odd": "A clinic installed a new water cooler in its reception area.",
+      "display": [
+        1,
+        4,
+        3,
+        2,
+        0
+      ],
+      "why": "The examples show a speed-quality trade-off; the water cooler does not illustrate that principle."
+    }
+  },
+  {
+    "id": "os-4-1-1",
+    "type": "Four-sentence reconstruction and option elimination",
+    "concept": "VARC-OS-4-1",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. Customers could use the updates to plan collection.\n2. The shop's owner attended a training session on tax filing.\n3. A repair shop received complaints about uncertainty over completion dates.\n4. The shop introduced regular progress updates.\n5. Complaints about uncertainty subsequently decreased.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "2",
+    "solution": "Odd sentence: 2. Complaint → intervention → use → observed outcome; tax training is separate.\n\nCoherent order: 3 → 4 → 1 → 5.\nReconstructed paragraph: A repair shop received complaints about uncertainty over completion dates. The shop introduced regular progress updates. Customers could use the updates to plan collection. Complaints about uncertainty subsequently decreased.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A repair shop received complaints about uncertainty over completion dates.",
+        "The shop introduced regular progress updates.",
+        "Customers could use the updates to plan collection.",
+        "Complaints about uncertainty subsequently decreased."
+      ],
+      "odd": "The shop's owner attended a training session on tax filing.",
+      "display": [
+        2,
+        4,
+        0,
+        1,
+        3
+      ],
+      "why": "Complaint → intervention → use → observed outcome; tax training is separate."
+    }
+  },
+  {
+    "id": "os-4-1-2",
+    "type": "Four-sentence reconstruction and option elimination",
+    "concept": "VARC-OS-4-1",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The tags allowed visitors to locate maps by region.\n2. A museum digitised a set of maps.\n3. Each file received searchable location tags.\n4. The museum reviewed search logs to improve the index.\n5. The museum's roof had been replaced before the digitisation project began.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "solution": "Odd sentence: 5. The digital search process is complete without unrelated building maintenance.\n\nCoherent order: 2 → 3 → 1 → 4.\nReconstructed paragraph: A museum digitised a set of maps. Each file received searchable location tags. The tags allowed visitors to locate maps by region. The museum reviewed search logs to improve the index.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A museum digitised a set of maps.",
+        "Each file received searchable location tags.",
+        "The tags allowed visitors to locate maps by region.",
+        "The museum reviewed search logs to improve the index."
+      ],
+      "odd": "The museum's roof had been replaced before the digitisation project began.",
+      "display": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "why": "The digital search process is complete without unrelated building maintenance."
+    }
+  },
+  {
+    "id": "os-4-2-1",
+    "type": "Competing exclusions and subtle topic shifts",
+    "concept": "VARC-OS-4-2",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. This limitation led the service to retain manual review for those cases.\n2. A new digital form accelerated simple applications.\n3. The revised process therefore combined automation with targeted human assessment.\n4. Complex cases still needed staff to interpret supporting documents.\n5. The service's annual report was translated into an additional language.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "solution": "Odd sentence: 5. Complex cases are essential to the hybrid conclusion; report translation does not address application processing.\n\nCoherent order: 2 → 4 → 1 → 3.\nReconstructed paragraph: A new digital form accelerated simple applications. Complex cases still needed staff to interpret supporting documents. This limitation led the service to retain manual review for those cases. The revised process therefore combined automation with targeted human assessment.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A new digital form accelerated simple applications.",
+        "Complex cases still needed staff to interpret supporting documents.",
+        "This limitation led the service to retain manual review for those cases.",
+        "The revised process therefore combined automation with targeted human assessment."
+      ],
+      "odd": "The service's annual report was translated into an additional language.",
+      "display": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "why": "Complex cases are essential to the hybrid conclusion; report translation does not address application processing."
+    }
+  },
+  {
+    "id": "os-4-2-2",
+    "type": "Competing exclusions and subtle topic shifts",
+    "concept": "VARC-OS-4-2",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The authors therefore avoided attributing the difference to the quiz alone.\n2. The learners had chosen whether to participate, so motivation might explain some of the difference.\n3. The quiz interface displayed the institution's updated visual identity.\n4. The research group observed higher scores among learners who used an optional quiz.\n5. They proposed a controlled comparison to isolate its effect.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "solution": "Odd sentence: 3. The self-selection qualification is essential to the cautious inference; visual identity is not part of the causal analysis.\n\nCoherent order: 4 → 2 → 1 → 5.\nReconstructed paragraph: The research group observed higher scores among learners who used an optional quiz. The learners had chosen whether to participate, so motivation might explain some of the difference. The authors therefore avoided attributing the difference to the quiz alone. They proposed a controlled comparison to isolate its effect.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "The research group observed higher scores among learners who used an optional quiz.",
+        "The learners had chosen whether to participate, so motivation might explain some of the difference.",
+        "The authors therefore avoided attributing the difference to the quiz alone.",
+        "They proposed a controlled comparison to isolate its effect."
+      ],
+      "odd": "The quiz interface displayed the institution's updated visual identity.",
+      "display": [
+        2,
+        1,
+        4,
+        0,
+        3
+      ],
+      "why": "The self-selection qualification is essential to the cautious inference; visual identity is not part of the causal analysis."
+    }
+  },
+  {
+    "id": "os-4-3-1",
+    "type": "Independent solving and mistake diagnosis",
+    "concept": "VARC-OS-4-3",
+    "difficulty": "Medium",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The crossing was redesigned to make movements more predictable.\n2. Observers recorded frequent conflicts between vehicles and pedestrians.\n3. The council published a guide to the town's historic buildings.\n4. A subsequent observation period assessed whether conflicts declined.\n5. A council examined the safety of a pedestrian crossing.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "solution": "Odd sentence: 3. Safety observation, redesign and reassessment form a coherent argument; the heritage guide does not.\n\nCoherent order: 5 → 2 → 1 → 4.\nReconstructed paragraph: A council examined the safety of a pedestrian crossing. Observers recorded frequent conflicts between vehicles and pedestrians. The crossing was redesigned to make movements more predictable. A subsequent observation period assessed whether conflicts declined.",
+    "expected": 45,
+    "verification": {
+      "main": [
+        "A council examined the safety of a pedestrian crossing.",
+        "Observers recorded frequent conflicts between vehicles and pedestrians.",
+        "The crossing was redesigned to make movements more predictable.",
+        "A subsequent observation period assessed whether conflicts declined."
+      ],
+      "odd": "The council published a guide to the town's historic buildings.",
+      "display": [
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "why": "Safety observation, redesign and reassessment form a coherent argument; the heritage guide does not."
+    }
+  },
+  {
+    "id": "os-4-3-2",
+    "type": "Independent solving and mistake diagnosis",
+    "concept": "VARC-OS-4-3",
+    "difficulty": "Hard",
+    "prompt": "Five sentences are given in jumbled order. Four form one coherent paragraph. Identify the odd sentence by its number.\n1. The course's registration system was moved to a different web server.\n2. Students used these explanations to identify similar mistakes in their own work.\n3. Each example showed why a tempting answer was incorrect.\n4. The instructor reviewed whether the errors became less frequent.\n5. A course introduced examples of common reasoning mistakes.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "1",
+    "solution": "Odd sentence: 1. Examples → explanations → self-diagnosis → review; server migration is not part of the learning mechanism.\n\nCoherent order: 5 → 3 → 2 → 4.\nReconstructed paragraph: A course introduced examples of common reasoning mistakes. Each example showed why a tempting answer was incorrect. Students used these explanations to identify similar mistakes in their own work. The instructor reviewed whether the errors became less frequent.",
+    "expected": 65,
+    "verification": {
+      "main": [
+        "A course introduced examples of common reasoning mistakes.",
+        "Each example showed why a tempting answer was incorrect.",
+        "Students used these explanations to identify similar mistakes in their own work.",
+        "The instructor reviewed whether the errors became less frequent."
+      ],
+      "odd": "The course's registration system was moved to a different web server.",
+      "display": [
+        4,
+        2,
+        1,
+        3,
+        0
+      ],
+      "why": "Examples → explanations → self-diagnosis → review; server migration is not part of the learning mechanism."
+    }
+  }
+]
