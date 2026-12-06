@@ -121,13 +121,13 @@
   },
   "practiceInventoryAudit": {
     "sourceCommit": "0dc9367b54799644304d42dc646778f8f51bf199",
-    "status": "practice-inventory-checked-full-regression-pending",
-    "ordinaryQuestions": 6848,
+    "status": "target-inventory-complete-full-regression-pending",
+    "ordinaryQuestions": 6960,
     "holdoutQuestions": 120,
     "chapterTargetTotal": 6960,
-    "targetGap": 112,
-    "observedConceptIdsBelowMinimum": 12,
-    "minimumPerObservedConceptGap": 72,
+    "targetGap": 0,
+    "observedConceptIdsBelowMinimum": 0,
+    "minimumPerObservedConceptGap": 0,
     "chapters": [
       {
         "chapter": "Arithmetic",
@@ -139,11 +139,11 @@
       },
       {
         "chapter": "Number Systems",
-        "actual": 888,
+        "actual": 1000,
         "target": 1000,
         "observedConceptIds": 96,
-        "belowMinimum": 12,
-        "minimumGap": 72
+        "belowMinimum": 0,
+        "minimumGap": 0
       },
       {
         "chapter": "Algebra",
@@ -191,15 +191,16 @@
       "lessonTimings": 10,
       "visualWarnings": 10
     },
-    "note": "Baseline inventory plus all 13 checked Arithmetic expansions. Arithmetic reaches 2,040 ordinary questions across 204 concepts. Number Systems remains 888/1,000, with 72 items required to bring 12 concepts to ten each and 40 additional items to reach the chapter count target. Full cross-reference audit, regression execution, qualitative review, browser/offline tests and external calibration remain pending.",
+    "note": "Planned ordinary practice inventory target reached: 6,960 questions, 692 lesson concepts, at least ten questions per concept according to the baseline inventory and subsequent expansions. Forty additional Number Systems mixed questions account for the target exceeding 692×10. Separate DI holdout contains 120 questions. Audit script DI-set filter fixed; full registered-content audit execution, regression suite, production build, browser/offline tests, official PYQ integration, qualitative review and empirical calibration remain pending.",
     "latestExpansion": {
-      "part": "Boats and Streams",
-      "concepts": 16,
-      "previousQuestions": 32,
-      "currentQuestions": 160,
-      "newQuestions": 128,
-      "referenceChecks": 128,
-      "commit": "c1389b19a86b58009e63c68268f596b2dd6ea9cc"
+      "part": "Number Systems foundations and mixed problems",
+      "conceptsExpandedToMinimum": 12,
+      "previousQuestions": 888,
+      "currentQuestions": 1000,
+      "newQuestions": 112,
+      "referenceChecks": 112,
+      "foundationCommit": "e6c3047078292f2563bfc16205f0ffde371c1895",
+      "mixedCommit": "b8f1432590d73f26baf7c2fae6a4b3ce81c4c000"
     },
     "lessonFieldScan": {
       "parts": 59,
