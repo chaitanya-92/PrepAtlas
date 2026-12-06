@@ -1,0 +1,418 @@
+[
+  {
+    "id": "QA03-48",
+    "title": "Identity and substitution combinations",
+    "concepts": [
+      {
+        "id": "QA03-48-1",
+        "title": "Reciprocal identities and powers",
+        "clue": "A variable and its reciprocal occur together.",
+        "explanation": "If u=x+1/x, then x²+1/x²=u²−2 and x³+1/x³=u³−3u.",
+        "method": "Replace the reciprocal pair by one variable; expand only the required power.",
+        "shortcut": "Use u²−2 or u³−3u without finding x.",
+        "trap": "x must be nonzero; the cube identity has a subtraction term.",
+        "seconds": 50,
+        "example": "For positive x, x+1/x=3. Find x²+1/x².",
+        "answer": "7",
+        "solution": "Square the pair: (x+1/x)²=x²+1/x²+2. Hence 3²−2=7.",
+        "variant": {
+          "question": "For positive x, x+1/x=4. Find x³+1/x³.",
+          "answer": "52",
+          "solution": "Cube the pair: (x+1/x)³=x³+1/x³+3(x+1/x). Hence 4³−3×4=52."
+        },
+        "advanced": {
+          "question": "For positive x, x+1/x=5. Find x²+1/x².",
+          "answer": "23",
+          "solution": "Square the pair: (x+1/x)²=x²+1/x²+2. Hence 5²−2=23."
+        },
+        "check": {
+          "question": "For positive x, x+1/x=6. Find x³+1/x³.",
+          "answer": "198",
+          "feedback": "Cube the pair: (x+1/x)³=x³+1/x³+3(x+1/x). Hence 6³−3×6=198."
+        }
+      },
+      {
+        "id": "QA03-48-2",
+        "title": "Symmetric expressions and hidden identities",
+        "clue": "Sum and product are given but higher powers are asked.",
+        "explanation": "Let S=x+y and P=xy. Then x²+y²=S²−2P and x⁴+y⁴=(S²−2P)²−2P².",
+        "method": "Reduce the degree using symmetric identities.",
+        "shortcut": "Compute S and P once; avoid solving both roots.",
+        "trap": "The second subtraction uses P², not P.",
+        "seconds": 65,
+        "example": "Real x,y satisfy x+y=14 and xy=40. Find (x−y)².",
+        "answer": "36",
+        "solution": "(x−y)²=(x+y)²−4xy=14²−4×40=36.",
+        "variant": {
+          "question": "Real x,y satisfy x+y=18 and xy=72. Find x⁴+y⁴.",
+          "answer": "22032",
+          "solution": "x²+y²=18²−2×72=180. Squaring and subtracting 2(xy)² gives 180²−2×72²=22032."
+        },
+        "advanced": {
+          "question": "Real x,y satisfy x+y=22 and xy=112. Find (x−y)².",
+          "answer": "36",
+          "solution": "(x−y)²=(x+y)²−4xy=22²−4×112=36."
+        },
+        "check": {
+          "question": "Real x,y satisfy x+y=23 and xy=130. Find x⁴+y⁴.",
+          "answer": "38561",
+          "feedback": "x²+y²=23²−2×130=269. Squaring and subtracting 2(xy)² gives 269²−2×130²=38561."
+        }
+      },
+      {
+        "id": "QA03-48-3",
+        "title": "Radical equations with domain filtering",
+        "clue": "A square root equals a linear expression.",
+        "explanation": "√(x+A)=x−B requires x≥B and x+A≥0. Squaring introduces possible extraneous roots.",
+        "method": "Set t=x−B, impose t≥0, solve the quadratic in t and substitute back.",
+        "shortcut": "Factor in t rather than expanding x.",
+        "trap": "Never accept a negative right-hand side after squaring.",
+        "seconds": 60,
+        "example": "Solve √(x+10)=x−2 over the reals. Find x.",
+        "answer": "6",
+        "solution": "Put u=x−2≥0. Then u²−u−12=0, so u=4 or -3. Reject -3; x=6. Requested value 6.",
+        "variant": {
+          "question": "Solve √(x+17)=x−3 over the reals. What is x−3?",
+          "answer": "5",
+          "solution": "Put u=x−3≥0. Then u²−u−20=0, so u=5 or -4. Reject -4; x=8. Requested value 5."
+        },
+        "advanced": {
+          "question": "Solve √(x+26)=x−4 over the reals. Find x.",
+          "answer": "10",
+          "solution": "Put u=x−4≥0. Then u²−u−30=0, so u=6 or -5. Reject -5; x=10. Requested value 10."
+        },
+        "check": {
+          "question": "Solve √(x+37)=x−5 over the reals. What is x−5?",
+          "answer": "7",
+          "feedback": "Put u=x−5≥0. Then u²−u−42=0, so u=7 or -6. Reject -6; x=12. Requested value 7."
+        }
+      },
+      {
+        "id": "QA03-48-4",
+        "title": "Rational equations and root selection",
+        "clue": "An equation contains x and 1/x with a stated restriction.",
+        "explanation": "For x+c/x=S, multiply by nonzero x to get x²−Sx+c=0.",
+        "method": "Factor and test the original inequality on the candidates.",
+        "shortcut": "Use Vieta: sum S, product c.",
+        "trap": "Multiplying by x is valid only when x≠0.",
+        "seconds": 55,
+        "example": "For real x>3, solve x+21/x=10. Find x.",
+        "answer": "7",
+        "solution": "Multiply by x≠0: x²−10x+21=0=(x−3)(x−7). Restriction x>3 selects 7; requested value 7.",
+        "variant": {
+          "question": "For real x>5, solve x+50/x=15. Find x−5.",
+          "answer": "5",
+          "solution": "Multiply by x≠0: x²−15x+50=0=(x−5)(x−10). Restriction x>5 selects 10; requested value 5."
+        },
+        "advanced": {
+          "question": "For real x>7, solve x+91/x=20. Find x.",
+          "answer": "13",
+          "solution": "Multiply by x≠0: x²−20x+91=0=(x−7)(x−13). Restriction x>7 selects 13; requested value 13."
+        },
+        "check": {
+          "question": "For real x>9, solve x+117/x=22. Find x−9.",
+          "answer": "4",
+          "feedback": "Multiply by x≠0: x²−22x+117=0=(x−9)(x−13). Restriction x>9 selects 13; requested value 4."
+        }
+      },
+      {
+        "id": "QA03-48-5",
+        "title": "Logarithmic products and quadratic domains",
+        "clue": "Two logarithms of shifted x add to a known constant.",
+        "explanation": "log₂(x−a)+log₂(x−b)=k implies (x−a)(x−b)=2ᵏ, but x>max(a,b).",
+        "method": "Combine logs, factor the quadratic, then reject the inadmissible root.",
+        "shortcut": "Substitute t=x−b to simplify the factors.",
+        "trap": "A positive product of two negative arguments does not make the original logs valid.",
+        "seconds": 75,
+        "example": "For real x, log₂(x−3)+log₂(x−5)=3. Find x.",
+        "answer": "7",
+        "solution": "Require x>5. Put t=x−5>0; t(t+2)=8. Thus t=2 or −4; reject the negative root. x=7, target 7.",
+        "variant": {
+          "question": "For real x, log₂(x−4)+log₂(x−8)=5. Find x−8.",
+          "answer": "4",
+          "solution": "Require x>8. Put t=x−8>0; t(t+4)=32. Thus t=4 or −8; reject the negative root. x=12, target 4."
+        },
+        "advanced": {
+          "question": "For real x, log₂(x−5)+log₂(x−13)=7. Find x.",
+          "answer": "21",
+          "solution": "Require x>13. Put t=x−13>0; t(t+8)=128. Thus t=8 or −16; reject the negative root. x=21, target 21."
+        },
+        "check": {
+          "question": "For real x, log₂(x−6)+log₂(x−22)=9. Find x−22.",
+          "answer": "16",
+          "feedback": "Require x>22. Put t=x−22>0; t(t+16)=512. Thus t=16 or −32; reject the negative root. x=38, target 16."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-49",
+    "title": "Parameters and simultaneous conditions",
+    "concepts": [
+      {
+        "id": "QA03-49-1",
+        "title": "Quadratic parameters and root separation",
+        "clue": "A monic quadratic has roots a known distance apart.",
+        "explanation": "For x²−2hx+c=0, the roots differ by 2√(h²−c).",
+        "method": "Use the discriminant or symmetric roots h±d.",
+        "shortcut": "Root separation squared equals the discriminant for a monic quadratic.",
+        "trap": "Do not confuse half the separation with the whole separation.",
+        "seconds": 55,
+        "example": "The roots of x²−10x+c=0 differ by 4. Find c.",
+        "answer": "21",
+        "solution": "The midpoint is 5 and half-gap is 2. Roots 3 and 7; product c=21. Requested value 21.",
+        "variant": {
+          "question": "The roots of x²−12x+c=0 differ by 6. Find the smaller root.",
+          "answer": "3",
+          "solution": "The midpoint is 6 and half-gap is 3. Roots 3 and 9; product c=27. Requested value 3."
+        },
+        "advanced": {
+          "question": "The roots of x²−14x+c=0 differ by 8. Find c.",
+          "answer": "33",
+          "solution": "The midpoint is 7 and half-gap is 4. Roots 3 and 11; product c=33. Requested value 33."
+        },
+        "check": {
+          "question": "The roots of x²−16x+c=0 differ by 4. Find the smaller root.",
+          "answer": "6",
+          "feedback": "The midpoint is 8 and half-gap is 2. Roots 6 and 10; product c=60. Requested value 6."
+        }
+      },
+      {
+        "id": "QA03-49-2",
+        "title": "Simultaneous equations through symmetry",
+        "clue": "Two variables satisfy a linear and quadratic condition.",
+        "explanation": "(x−y)²=2(x²+y²)−(x+y)². Also xy=((x+y)²−(x²+y²))/2.",
+        "method": "Find the positive difference or product from the two given invariants.",
+        "shortcut": "Use symmetry instead of two substitutions.",
+        "trap": "A difference has two signs unless an order is specified.",
+        "seconds": 60,
+        "example": "Real x>y satisfy x+y=10 and x²+y²=52. Find x−y.",
+        "answer": "2",
+        "solution": "(x−y)²=2×52−10²=4; x>y gives x−y=2. Also xy=(10²−52)/2=24. Requested value 2.",
+        "variant": {
+          "question": "Real x>y satisfy x+y=12 and x²+y²=80. Find xy.",
+          "answer": "32",
+          "solution": "(x−y)²=2×80−12²=16; x>y gives x−y=4. Also xy=(12²−80)/2=32. Requested value 32."
+        },
+        "advanced": {
+          "question": "Real x>y satisfy x+y=14 and x²+y²=116. Find x−y.",
+          "answer": "6",
+          "solution": "(x−y)²=2×116−14²=36; x>y gives x−y=6. Also xy=(14²−116)/2=40. Requested value 6."
+        },
+        "check": {
+          "question": "Real x>y satisfy x+y=16 and x²+y²=130. Find xy.",
+          "answer": "63",
+          "feedback": "(x−y)²=2×130−16²=4; x>y gives x−y=2. Also xy=(16²−130)/2=63. Requested value 63."
+        }
+      },
+      {
+        "id": "QA03-49-3",
+        "title": "Parameter-based inconsistent systems",
+        "clue": "Two linear equations become parallel at one parameter.",
+        "explanation": "A system is inconsistent when coefficient rows are proportional but constants are not.",
+        "method": "Match the coefficient ratios and verify the constant ratio fails.",
+        "shortcut": "Use the determinant zero condition, then check inconsistency.",
+        "trap": "A zero determinant alone also allows infinitely many solutions.",
+        "seconds": 55,
+        "example": "For which m does the system 2x+3y=5, 4x+my=11 have no solution?",
+        "answer": "6",
+        "solution": "Parallel coefficient rows require m/3=4/2=2, hence m=6. But 11≠2×5, so the lines are distinct and inconsistent.",
+        "variant": {
+          "question": "For which m does the system 3x+4y=6, 9x+my=19 have no solution?",
+          "answer": "12",
+          "solution": "Parallel coefficient rows require m/4=9/3=3, hence m=12. But 19≠3×6, so the lines are distinct and inconsistent."
+        },
+        "advanced": {
+          "question": "For which m does the system 4x+5y=7, 16x+my=29 have no solution?",
+          "answer": "20",
+          "solution": "Parallel coefficient rows require m/5=16/4=4, hence m=20. But 29≠4×7, so the lines are distinct and inconsistent."
+        },
+        "check": {
+          "question": "For which m does the system 5x+6y=8, 10x+my=17 have no solution?",
+          "answer": "12",
+          "feedback": "Parallel coefficient rows require m/6=10/5=2, hence m=12. But 17≠2×8, so the lines are distinct and inconsistent."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-50",
+    "title": "Integer, modulus and progression constraints",
+    "concepts": [
+      {
+        "id": "QA03-50-1",
+        "title": "Integer constraints and quadratic inequalities",
+        "clue": "A fixed sum combines with a lower bound on product.",
+        "explanation": "If x+y=2h, then xy=h²−(x−h)². A lower bound on xy restricts x to an integer interval.",
+        "method": "Convert the inequality to a distance bound and count feasible integers.",
+        "shortcut": "For inclusive integer endpoints L,H the count is H−L+1.",
+        "trap": "Count ordered pairs only when the question specifies them.",
+        "seconds": 65,
+        "example": "Positive integers x,y have x+y=10 and xy≥21. How many ordered pairs  are possible?",
+        "answer": "5",
+        "solution": "xy=5²−(x−5)²≥21 gives |x−5|≤2. Thus x ranges from 3 to 7. Count 5.",
+        "variant": {
+          "question": "Positive integers x,y have x+y=12 and xy≥20. How many ordered pairs also satisfy x≤y are possible?",
+          "answer": "5",
+          "solution": "xy=6²−(x−6)²≥20 gives |x−6|≤4. Thus x ranges from 2 to 10; with x≤y, x≤6. Count 5."
+        },
+        "advanced": {
+          "question": "Positive integers x,y have x+y=14 and xy≥33. How many ordered pairs  are possible?",
+          "answer": "9",
+          "solution": "xy=7²−(x−7)²≥33 gives |x−7|≤4. Thus x ranges from 3 to 11. Count 9."
+        },
+        "check": {
+          "question": "Positive integers x,y have x+y=16 and xy≥55. How many ordered pairs also satisfy x≤y are possible?",
+          "answer": "4",
+          "feedback": "xy=8²−(x−8)²≥55 gives |x−8|≤3. Thus x ranges from 5 to 11; with x≤y, x≤8. Count 4."
+        }
+      },
+      {
+        "id": "QA03-50-2",
+        "title": "Modulus and quadratic substitution",
+        "clue": "Absolute value and a square of the same expression appear.",
+        "explanation": "Set u=|x−h|≥0, so (x−h)²=u². Solve for u, then recover both x branches.",
+        "method": "Solve the lower-degree equation in u; use symmetry for the requested root quantity.",
+        "shortcut": "If u=t, the roots are h±t and their product is h²−t².",
+        "trap": "Reject negative u; u=0 yields only one root.",
+        "seconds": 65,
+        "example": "Find the product of all real solutions of |x−5|+(x−5)²=6.",
+        "answer": "21",
+        "solution": "Let u=|x−5|≥0. u²+u−6=0 has roots 2 and −3; reject the negative value. Then x=5±2; product=21.",
+        "variant": {
+          "question": "Find the sum of all real solutions of |x−6|+(x−6)²=20.",
+          "answer": "12",
+          "solution": "Let u=|x−6|≥0. u²+u−20=0 has roots 4 and −5; reject the negative value. Then x=6±4; sum=12."
+        },
+        "advanced": {
+          "question": "Find the product of all real solutions of |x−7|+(x−7)²=42.",
+          "answer": "13",
+          "solution": "Let u=|x−7|≥0. u²+u−42=0 has roots 6 and −7; reject the negative value. Then x=7±6; product=13."
+        },
+        "check": {
+          "question": "Find the sum of all real solutions of |x−8|+(x−8)²=30.",
+          "answer": "16",
+          "feedback": "Let u=|x−8|≥0. u²+u−30=0 has roots 5 and −6; reject the negative value. Then x=8±5; sum=16."
+        }
+      },
+      {
+        "id": "QA03-50-3",
+        "title": "AP recovery from coupled constraints",
+        "clue": "An AP has both a partial sum and an indexed term specified.",
+        "explanation": "Sₙ=n(a+tₙ)/2 and tₙ=a+(n−1)d.",
+        "method": "Find first term from the sum and last term, then recover d.",
+        "shortcut": "Use endpoint average rather than summing every term.",
+        "trap": "Use n−1 gaps, not n.",
+        "seconds": 60,
+        "example": "An arithmetic progression has sum of its first 4 terms equal to 32 and term 4 equal to 11. Find its common difference.",
+        "answer": "2",
+        "solution": "Endpoint average gives first term 2×32/4−11=5. Difference (11−5)/3=2. Requested value 2.",
+        "variant": {
+          "question": "An arithmetic progression has sum of its first 5 terms equal to 60 and term 5 equal to 18. Find its first term.",
+          "answer": "6",
+          "solution": "Endpoint average gives first term 2×60/5−18=6. Difference (18−6)/4=3. Requested value 6."
+        },
+        "advanced": {
+          "question": "An arithmetic progression has sum of its first 6 terms equal to 102 and term 6 equal to 27. Find its common difference.",
+          "answer": "4",
+          "solution": "Endpoint average gives first term 2×102/6−27=7. Difference (27−7)/5=4. Requested value 4."
+        },
+        "check": {
+          "question": "An arithmetic progression has sum of its first 7 terms equal to 98 and term 7 equal to 20. Find its first term.",
+          "answer": "8",
+          "feedback": "Endpoint average gives first term 2×98/7−20=8. Difference (20−8)/6=2. Requested value 8."
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA03-51",
+    "title": "Mixed optimisation and functions",
+    "concepts": [
+      {
+        "id": "QA03-51-1",
+        "title": "Weighted constrained optimisation",
+        "clue": "Linear budget uses unequal coefficients and a binding bound.",
+        "explanation": "If 2x+y=4h, then xy=2h²−2(x−h)². A lower bound x≥h+d shifts the optimum to the boundary.",
+        "method": "Eliminate y and check the unconstrained vertex against the feasible interval.",
+        "shortcut": "When the vertex is infeasible, compare the nearest feasible boundary for this concave quadratic.",
+        "trap": "Balancing x=y is not the right condition for a weighted budget.",
+        "seconds": 75,
+        "example": "Nonnegative reals x,y satisfy 2x+y=20 and x≥7. Find the maximum possible xy.",
+        "answer": "42",
+        "solution": "xy=x(20−2x)=50−2(x−5)². Vertex 5 is excluded; nearest feasible x=7, y=6. Requested value 42.",
+        "variant": {
+          "question": "Nonnegative reals x,y satisfy 2x+y=24 and x≥9. Find the value of y at maximum xy.",
+          "answer": "6",
+          "solution": "xy=x(24−2x)=72−2(x−6)². Vertex 6 is excluded; nearest feasible x=9, y=6. Requested value 6."
+        },
+        "advanced": {
+          "question": "Nonnegative reals x,y satisfy 2x+y=28 and x≥11. Find the maximum possible xy.",
+          "answer": "66",
+          "solution": "xy=x(28−2x)=98−2(x−7)². Vertex 7 is excluded; nearest feasible x=11, y=6. Requested value 66."
+        },
+        "check": {
+          "question": "Nonnegative reals x,y satisfy 2x+y=32 and x≥10. Find the value of y at maximum xy.",
+          "answer": "12",
+          "feedback": "xy=x(32−2x)=128−2(x−8)². Vertex 8 is excluded; nearest feasible x=10, y=12. Requested value 12."
+        }
+      },
+      {
+        "id": "QA03-51-2",
+        "title": "Function composition and multiple preimages",
+        "clue": "A composed quadratic function is set equal to a constant.",
+        "explanation": "If (g(x)−h)²=d², then g(x)−h=±d. Solve both branches.",
+        "method": "Undo the outer square before solving the inner linear equation.",
+        "shortcut": "The two preimages are symmetric around the transformed vertex.",
+        "trap": "Do not take only the positive square-root branch.",
+        "seconds": 65,
+        "example": "Let f(t)=(t−12)² and g(x)=2x+2. Find the product of all real x satisfying f(g(x))=16.",
+        "answer": "21",
+        "solution": "(2x+2−12)²=16, so 2x−10=±4. The roots are 3, 7; product=21.",
+        "variant": {
+          "question": "Let f(t)=(t−15)² and g(x)=2x+3. Find the sum of all real x satisfying f(g(x))=36.",
+          "answer": "12",
+          "solution": "(2x+3−15)²=36, so 2x−12=±6. The roots are 3, 9; sum=12."
+        },
+        "advanced": {
+          "question": "Let f(t)=(t−18)² and g(x)=2x+4. Find the product of all real x satisfying f(g(x))=64.",
+          "answer": "33",
+          "solution": "(2x+4−18)²=64, so 2x−14=±8. The roots are 3, 11; product=33."
+        },
+        "check": {
+          "question": "Let f(t)=(t−21)² and g(x)=2x+5. Find the sum of all real x satisfying f(g(x))=16.",
+          "answer": "16",
+          "feedback": "(2x+5−21)²=16, so 2x−16=±4. The roots are 6, 10; sum=16."
+        }
+      },
+      {
+        "id": "QA03-51-3",
+        "title": "Exponential substitution and Vieta",
+        "clue": "A quadratic in 2ˣ disguises an exponential equation.",
+        "explanation": "Set t=2ˣ>0, factor the resulting quadratic, then take base-2 logarithms.",
+        "method": "Recover each positive t root as a valid exponent.",
+        "shortcut": "Recognise 2²ˣ=(2ˣ)²; exponent sum is log₂ of the positive root product.",
+        "trap": "A nonpositive substituted root has no real logarithm.",
+        "seconds": 70,
+        "example": "Find the sum of all real solutions of 2²ˣ−6·2ˣ+8=0.",
+        "answer": "3",
+        "solution": "Let t=2ˣ>0. Factor t²−6t+8=(t−2)(t−4). Both t values are positive, so x=1 or 2. Requested value 3.",
+        "variant": {
+          "question": "Find the product of all real solutions of 2²ˣ−12·2ˣ+32=0.",
+          "answer": "6",
+          "solution": "Let t=2ˣ>0. Factor t²−12t+32=(t−4)(t−8). Both t values are positive, so x=2 or 3. Requested value 6."
+        },
+        "advanced": {
+          "question": "Find the sum of all real solutions of 2²ˣ−24·2ˣ+128=0.",
+          "answer": "7",
+          "solution": "Let t=2ˣ>0. Factor t²−24t+128=(t−8)(t−16). Both t values are positive, so x=3 or 4. Requested value 7."
+        },
+        "check": {
+          "question": "Find the product of all real solutions of 2²ˣ−48·2ˣ+512=0.",
+          "answer": "20",
+          "feedback": "Let t=2ˣ>0. Factor t²−48t+512=(t−16)(t−32). Both t values are positive, so x=4 or 5. Requested value 20."
+        }
+      }
+    ]
+  }
+]
