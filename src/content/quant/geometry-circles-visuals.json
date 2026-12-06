@@ -1,0 +1,254 @@
+{
+  "QA04-25-1": {
+    "steps": [
+      "Locate centre and chord",
+      "Bisect chord perpendicularly",
+      "Apply Pythagoras"
+    ],
+    "prevention": "Use half the chord, not the entire chord, in Pythagoras.",
+    "trace": [
+      "Half chord=√(10²−6²)=8. AB=16."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Circle basics and chord distance",
+        "16"
+      ]
+    ]
+  },
+  "QA04-25-2": {
+    "steps": [
+      "Identify intercepted arc",
+      "Choose central or inscribed angle",
+      "Apply factor two"
+    ],
+    "prevention": "For a major intercepted arc, use its reflex central angle.",
+    "trace": [
+      "Central angle=2×24=48°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Central and inscribed angles",
+        "48"
+      ]
+    ]
+  },
+  "QA04-26-1": {
+    "steps": [
+      "Mark diameter",
+      "Locate right angle",
+      "Solve remaining side"
+    ],
+    "prevention": "The right angle is at the third point, not at the centre.",
+    "trace": [
+      "∠ACB=90°. BC=√(10²−6²)=8."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Semicircle and diameter theorem",
+        "8"
+      ]
+    ]
+  },
+  "QA04-26-2": {
+    "steps": [
+      "Locate common chord",
+      "Check side of chord",
+      "Use equality or supplement"
+    ],
+    "prevention": "Do not equate angles on opposite sides of a chord.",
+    "trace": [
+      "Same-segment angles are equal: 35°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Same-segment angles and cyclic geometry",
+        "35"
+      ]
+    ]
+  },
+  "QA04-27-1": {
+    "steps": [
+      "Identify contact point",
+      "Mark radius perpendicular to tangent",
+      "Apply Pythagoras"
+    ],
+    "prevention": "A secant is not a tangent; the perpendicular property applies at contact.",
+    "trace": [
+      "OT⊥PT. PT=√(10²−6²)=8."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Radius and tangent perpendicularity",
+        "8"
+      ]
+    ]
+  },
+  "QA04-27-2": {
+    "steps": [
+      "Confirm shared external point",
+      "Identify equal tangents or angle pair",
+      "Calculate"
+    ],
+    "prevention": "Tangents from different external points need not have equal lengths.",
+    "trace": [
+      "Equal tangents from P: PB=10."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Equal tangents and tangent angle",
+        "10"
+      ]
+    ]
+  },
+  "QA04-27-3": {
+    "steps": [
+      "Identify tangent and chord",
+      "Locate alternate segment",
+      "Transfer angle"
+    ],
+    "prevention": "The tangent ray direction matters; specify which segment is meant.",
+    "trace": [
+      "By alternate segment theorem, ∠ACB=30°."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Alternate segment theorem",
+        "30"
+      ]
+    ]
+  },
+  "QA04-28-1": {
+    "steps": [
+      "Identify both chord segments",
+      "Set equal products",
+      "Find missing segment"
+    ],
+    "prevention": "Do not multiply the complete chord by one of its internal segments.",
+    "trace": [
+      "PD=PA×PB/PC=6×16/8=12."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Intersecting chords inside a circle",
+        "12"
+      ]
+    ]
+  },
+  "QA04-28-2": {
+    "steps": [
+      "Identify near and far points",
+      "Compute whole secant distances",
+      "Equate products"
+    ],
+    "prevention": "External×internal is not the correct formula.",
+    "trace": [
+      "PA×PB=PC×PD. PD=6×24/8=18."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Two secants from an external point",
+        "18"
+      ]
+    ]
+  },
+  "QA04-29-1": {
+    "steps": [
+      "Identify tangent and secant",
+      "Use tangent squared = external × whole",
+      "Solve requested length"
+    ],
+    "prevention": "Do not use PA×AB instead of PA×PB.",
+    "trace": [
+      "PB=18. PT=√(8×18)=12."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Tangent-secant theorem",
+        "12"
+      ]
+    ]
+  },
+  "QA04-29-2": {
+    "steps": [
+      "Classify tangent type",
+      "Select radius sum or difference",
+      "Apply Pythagoras"
+    ],
+    "prevention": "A transverse common tangent exists only for sufficiently separated circles.",
+    "trace": [
+      "Use difference of radii 10. Length=√(26²−10²)=24."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Common tangents of two circles",
+        "24"
+      ]
+    ]
+  },
+  "QA04-30-1": {
+    "steps": [
+      "Identify shared centre",
+      "Use inner radius as perpendicular distance",
+      "Apply chord formula"
+    ],
+    "prevention": "Do not confuse the inner radius with half the chord.",
+    "trace": [
+      "OM=6; AM=√(10²−6²)=8. AB=16."
+    ],
+    "table": [
+      [
+        "Rule",
+        "Result"
+      ],
+      [
+        "Concentric circles and mixed chord geometry",
+        "16"
+      ]
+    ]
+  }
+}
