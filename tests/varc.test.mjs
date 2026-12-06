@@ -515,3 +515,26 @@ test('Sentence Correction final batch: 200 questions, all 15 concepts and cumula
  const lastSlots=[0,0,0,0,0],added={};for(const q of last){assert.equal(q.source,'original-practice');assert.ok(q.solution.length>=65);lastSlots[q.options.indexOf(q.answer)]++;added[q.concept]=(added[q.concept]||0)+1;}assert.ok(lastSlots.every(n=>n===4||n===5));assert.deepEqual(added,{'VARC-SC-1-2':4,'VARC-SC-1-3':4,'VARC-SC-2-1':4,'VARC-SC-2-2':4,'VARC-SC-2-3':4,'VARC-SC-5-2':4});assert.equal(last.filter(q=>q.answer==='No change').length,3);
  const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');const match=index.match(/id:'sentence-correction',title:'Sentence Correction',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(match);for(let i=1;i<=4;i++)assert.ok(match[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('sentenceCorrectionAir1Batch'+i));
 });
+
+
+test('Para Jumbles AIR 1 batch 1: 30 original arrangements and verified reconstruction',()=>{
+ const bank=read('varc/para-jumbles-air1-batch1.json'),prior=read('varc/para-jumbles-practice.json'),lessons=read('varc/para-jumbles.json').flatMap(m=>m.concepts),ids=new Set(prior.map(q=>q.id)),prompts=new Set(prior.map(q=>q.prompt)),paragraphs=new Set([...prior.map(q=>q.verification.ordered.join(' ')),...lessons.flatMap(c=>c.verification.map(v=>v.ordered.join(' ')))]),slots=[0,0,0,0,0],counts={};
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8');
+ assert.ok(index.includes("import paraJumblesAir1Batch1 from './varc/para-jumbles-air1-batch1.json'"));
+ assert.ok(index.includes('questions:[...paraJumblesPractice,...paraJumblesAir1Batch1] as Question[]'));
+ assert.equal(bank.length,30);
+ for(const q of bank){
+  const v=q.verification,n=v.ordered.length,letters='ABCDE'.slice(0,n),range=Array.from({length:n},(_,i)=>i),paragraph=v.ordered.join(' ');
+  assert.ok(n===4||n===5);assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));
+  assert.ok(!ids.has(q.id)&&!prompts.has(q.prompt)&&!paragraphs.has(paragraph));ids.add(q.id);prompts.add(q.prompt);paragraphs.add(paragraph);
+  assert.deepEqual(v.display.slice().sort((a,b)=>a-b),range);assert.ok(v.display.some((x,i)=>x!==i));assert.equal(new Set(v.ordered).size,n);
+  assert.equal(range.map(i=>letters[v.display.indexOf(i)]).join(''),q.answer);
+  assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));
+  for(const o of q.options){assert.equal(o.split('').sort().join(''),letters);if(o!==q.answer)assert.ok(q.solution.includes(o+' reverses '));}
+  for(let i=0;i<n;i++)assert.ok(q.prompt.includes(letters[i]+'. '+v.ordered[v.display[i]]));
+  assert.ok(q.solution.includes(paragraph)&&q.solution.includes(v.why));assert.ok(Number.isFinite(q.expected)&&q.expected>0);
+  assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(['Medium','Hard'].includes(q.difficulty));
+  slots[q.options.indexOf(q.answer)]++;counts[q.concept]=(counts[q.concept]||0)+1;
+ }
+ assert.equal(ids.size,60);assert.equal(paragraphs.size,120);assert.deepEqual(slots,[6,6,6,6,6]);assert.equal(Object.keys(counts).length,15);assert.ok(Object.values(counts).every(n=>n===2));
+});
