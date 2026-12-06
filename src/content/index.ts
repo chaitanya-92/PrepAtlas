@@ -1,3 +1,4 @@
+import diPYQSources from './quant/di-pyq-sources.json';
 import quantAlgebra from './quant/algebra-fundamentals.json';
 import quantAlgebraPractice from './quant/algebra-fundamentals-practice.json';
 import quantLinear from './quant/algebra-linear.json';
@@ -280,14 +281,16 @@ export type LessonDetail={explanation:string;shortcut:string;variant:{question:s
 export type DIPanel={kind:string;title:string;cells:string[][]};
 export type LessonDiagram={panels?:DIPanel[];layout:string;cells:string[][]};
 export type Concept=LessonDetail & {diagrams?:{example:LessonDiagram;variant:LessonDiagram;check:LessonDiagram;advanced?:LessonDiagram};id:string;subject:string;title:string;clue:string;example:string;answer:string;solution:string;method:string;trap:string;seconds:number;part:string;chapter:string;number:string;localNumber:string};
-type RawConcept=Omit<Concept,'subject'|'part'|'chapter'|'number'|'localNumber'>;
+type RawDiagram=Omit<LessonDiagram,'cells'> & {cells:(string|number)[][]};
+type RawConcept=Omit<Concept,'subject'|'part'|'chapter'|'number'|'localNumber'|'diagrams'> & {diagrams?:{example:RawDiagram;variant:RawDiagram;check:RawDiagram;advanced?:RawDiagram}};
+const normalizeDiagram=(d:RawDiagram):LessonDiagram=>({...d,cells:d.cells.map(row=>row.map(String))});
 type RawModule={id:string;title:string;concepts:RawConcept[]};
 export type Module={id:string;title:string;number:string;concepts:Concept[]};
 const pad=(n:number)=>String(n).padStart(2,'0');
 function makePart(chapter:string,title:string,partIndex:number,raw:RawModule[],subject='Logical Reasoning'){
  const chapterIndex=(curriculum.find(s=>s.title===subject)?.chapters.indexOf(chapter)??-1)+1;
  if(chapterIndex<1)throw new Error('Unregistered chapter: '+subject+' / '+chapter);
- return {title,number:pad(partIndex),modules:raw.map((m,mi):Module=>({...m,number:pad(mi+1),concepts:m.concepts.map((c,ci)=>({...c,subject,chapter,part:title,number:[chapterIndex,partIndex,mi+1,ci+1].map(pad).join('.'),localNumber:[mi+1,ci+1].map(pad).join('.')}))}))};
+ return {title,number:pad(partIndex),modules:raw.map((m,mi):Module=>({...m,number:pad(mi+1),concepts:m.concepts.map((c,ci)=>({...c,diagrams:c.diagrams?{example:normalizeDiagram(c.diagrams.example),variant:normalizeDiagram(c.diagrams.variant),check:normalizeDiagram(c.diagrams.check),advanced:c.diagrams.advanced?normalizeDiagram(c.diagrams.advanced):undefined}:undefined,subject,chapter,part:title,number:[chapterIndex,partIndex,mi+1,ci+1].map(pad).join('.'),localNumber:[mi+1,ci+1].map(pad).join('.')}))}))};
 }
 const numberModules=rawModules.map(m=>({...m,concepts:m.concepts.map(c=>({...c,...(details as Record<string,LessonDetail>)[c.id]}))}));
 export const parts=[makePart('Series','Number Series',1,numberModules),makePart('Series','Alphabet Series',2,alphabetModules),makePart('Series','Alphanumeric Series',3,alphanumericModules),makePart('Series','Continuous Pattern Series',4,continuousModules),makePart('Series','Advanced layered series',5,seriesLessons),makePart('Series','Unlabelled pattern discovery',6,discoveryLessons)];
@@ -308,5 +311,6 @@ const expandedLR=curriculum[0].chapters.map((title,i)=>({id:'lr-'+(i+1),title,su
 practiceBanks.splice(1,0,...expandedLR);
 practiceBanks.push(...curriculum.find(s=>s.title==='Abstract Reasoning')!.chapters.map((chapter,i)=>({id:'ar-'+(i+1),title:chapter,subject:'Abstract Reasoning',questions:[...abstractPractice,...advancedAbstractPractice,...spatialPractice,...geometryPractice,...transformPractice,...mixedPractice,...orbitPractice,...finalARPractice].filter(q=>q.chapter===chapter)})));
 export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({...q,chapter:q.chapter||b.title})));
+export const diLinkedPYQs:Question[]=diPYQSources.items.filter(i=>i.status==='reference-agrees' && i.reuse==='link-only' && /^[A-E]$/.test(i.key)).map(i=>({id:i.id,chapter:'Data Interpretation',type:i.topic,difficulty:'Uncalibrated',expected:60,prompt:'Open the linked '+i.year+' '+i.shift+' paper and answer its question '+i.number+'. Select the letter from the source options. Provider-reported paper; official final key not verified.',options:['A','B','C','D','E'],answer:i.key,solution:i.note+' Provider key independently reference-checked; official final key not obtained.',source:'reported-pyq-linked',reviewStatus:'reference-agrees'}));
 export const questionById=new Map(questions.map(q=>[q.id,q]));
 export {curriculum};

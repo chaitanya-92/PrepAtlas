@@ -24,7 +24,7 @@ shapes.cyclic=[circlePoint(220),circlePoint(310),circlePoint(30),circlePoint(145
 const legendNames:Record<string,string>={mid:'Midsegment',h:'Perpendicular height',hB:'Height from B to AC',hD:'Height from D to AC'};
 export function GeometryQuadrilateralDiagram({cells}:{cells:string[][]}){
  const mode=cells[0]?.[0],p=shapes[mode];if(!p)return null;
- const [A,B,C,D]=p,l=Object.fromEntries(cells.slice(1).filter(row=>row.length===2)),center:Point=[p.reduce((s,v)=>s+v[0],0)/4,p.reduce((s,v)=>s+v[1],0)/4];
+ const [A,B,C,D]=p,l=Object.fromEntries<string>(cells.slice(1).filter(row=>row.length===2).map(row=>[row[0],row[1]] as const)),center:Point=[p.reduce((s,v)=>s+v[0],0)/4,p.reduce((s,v)=>s+v[1],0)/4];
  const O=mode==='kite'?[185,90] as Point:mid(A,C);
  const diag=mode==='rhombus'||mode==='kite'||!!(l.AC||l.BD||l.AO||l.OC||l.BO)||mode==='split';
  const right=mode==='square'||mode==='rectangle',trap=mode==='trapezium'||mode==='iso-trapezium';

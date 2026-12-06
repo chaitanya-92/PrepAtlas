@@ -1,6 +1,6 @@
 const ink='currentColor',accent='var(--primary)';
 export function ModernStatisticsDiagram({cells}:{cells:string[][]}){
- const mode=cells[0]?.[0],rows=cells.slice(1).filter(r=>r.length===2),data=Object.fromEntries(rows);
+ const mode=cells[0]?.[0],rows=cells.slice(1).filter(r=>r.length===2),data=Object.fromEntries<string>(rows.map(row=>[row[0],row[1]] as const));
  const txt=(x:number,y:number,v:string,size=12)=><text x={x} y={y} fill={ink} fontSize={size} textAnchor="middle" dominantBaseline="middle">{v}</text>;
  const panel={stroke:ink,strokeWidth:1.25,fill:accent,fillOpacity:.07};
  let graphic;

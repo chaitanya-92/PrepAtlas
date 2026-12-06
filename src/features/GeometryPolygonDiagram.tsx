@@ -2,7 +2,7 @@ type Point=[number,number];
 const ink='currentColor',accent='var(--primary)';
 const mid=(a:Point,b:Point):Point=>[(a[0]+b[0])/2,(a[1]+b[1])/2];
 export function GeometryPolygonDiagram({cells}:{cells:string[][]}){
- const mode=cells[0]?.[0],l=Object.fromEntries(cells.slice(1).filter(r=>r.length===2));
+ const mode=cells[0]?.[0],l=Object.fromEntries<string>(cells.slice(1).filter(r=>r.length===2).map(row=>[row[0],row[1]] as const));
  const n=Number(l.n),known=Number.isInteger(n)&&n>=3&&n<=60,center:Point=[180,112],r=82;
  const label=(p:Point,v:string,dx=0,dy=0)=><text x={p[0]+dx} y={p[1]+dy} fill={ink} fontSize="11" textAnchor="middle" dominantBaseline="middle">{v}</text>;
  const pts:Point[]=known?Array.from({length:n},(_,i)=>[center[0]+r*Math.cos(-Math.PI/2+2*Math.PI*i/n),center[1]+r*Math.sin(-Math.PI/2+2*Math.PI*i/n)]):[];

@@ -1,6 +1,6 @@
 const ink='currentColor',accent='var(--primary)';
 export function ModernCombinationDiagram({cells}:{cells:string[][]}){
- const mode=cells[0]?.[0],rows=cells.slice(1).filter(r=>r.length===2),data=Object.fromEntries(rows);
+ const mode=cells[0]?.[0],rows=cells.slice(1).filter(r=>r.length===2),data=Object.fromEntries<string>(rows.map(row=>[row[0],row[1]] as const));
  const panel={stroke:ink,strokeWidth:1.3,fill:accent,fillOpacity:.06};
  const txt=(x:number,y:number,v:string,size=12)=><text x={x} y={y} fontSize={size} fill={ink} textAnchor="middle" dominantBaseline="middle">{v}</text>;
  let graphic;

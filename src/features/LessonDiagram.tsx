@@ -56,6 +56,10 @@ export function LessonDiagram({diagram:d}:{diagram:Diagram}){
  if(d.layout==='geometry-triangle')return <GeometryTriangleDiagram cells={d.cells}/>;
  if(d.layout==='geometry-angle')return <GeometryAngleDiagram cells={d.cells}/>;
  if(d.layout==='di-mixed')return <DIMixedChart key={JSON.stringify(d.panels)} panels={d.panels||[]}/>;
+ if(d.layout.startsWith('di-pie-'))return <DIPieChart key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
+ if(d.layout.startsWith('di-line-'))return <DILineChart key={JSON.stringify(d.cells)} cells={d.cells}/>;
+ if(d.layout.startsWith('di-bar-'))return <DIBarChart key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
+ if(d.layout==='table')return <div className="reasoning-grid-wrap" style={{overflowX:'auto'}}><table className="reasoning-grid" aria-label="Lesson data table"><thead><tr>{(d.cells[0]||[]).map((v,j)=><th scope="col" key={j}>{v}</th>)}</tr></thead><tbody>{d.cells.slice(1).map((row,i)=><tr key={i}>{row.map((v,j)=>j===0?<th scope="row" key={j}>{v}</th>:<td key={j}>{v}</td>)}</tr>)}</tbody></table></div>;
  if(d.layout==='family-scratch'||d.layout==='route-scratch')return <SpatialScratch key={JSON.stringify(d.cells)} kind={d.layout} cells={d.cells}/>;
  if(d.layout==='weighted-network')return <WeightedNetwork key={JSON.stringify(d.cells)} cells={d.cells}/>;
  if(d.layout==='set-regions')return <SetRegionBoard key={JSON.stringify(d.cells)} cells={d.cells}/>;
