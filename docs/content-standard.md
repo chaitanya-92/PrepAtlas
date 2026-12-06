@@ -47,3 +47,6 @@ The reproducible bank contains 790 added questions and 46 four-question shared-s
 
 ### Quant Arithmetic parts 1–7
 100 original concepts with 600 numeric reference-value checks (400 lesson/recall and 200 practice answers). Mixture and Alligation adds 18 concepts, 54 worked examples, 18 recalls and 36 timed MCQs. Fixed-value regression tests included. Additive-volume and homogeneous replacement assumptions are explicit. Timing and difficulty are provisional, not official PYQs; independent educational review pending.
+
+### Problems on Ages
+16 original concepts with 96 numeric reference-value checks (64 lesson/recall answers and 32 practice answers). Fixed-value regression tests included. Cumulative arithmetic parts 1–8: 696 answer checks. Independent educational review remains pending.

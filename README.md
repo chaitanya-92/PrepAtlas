@@ -41,3 +41,6 @@ All 30 planned LR chapters are registered in the learning navigator. Chapters 08
 
 ## Quantitative Aptitude — Arithmetic parts 1–7
 100 original concepts, 300 worked examples, 100 recall checks and 200 timed five-option MCQs. Covers Speed Maths, Percentages, Ratios, Averages, Profit/Loss, Interest and Mixture/Alligation. Part 07 adds 18 concepts including dilution, evaporation, replacement and multi-ingredient problems. Remaining arithmetic parts and other Quant chapters are outlines. Editorial and native verification pending.
+
+### Arithmetic Part 08 — Problems on Ages
+16 original concepts, 48 worked examples, 16 recall checks and 32 timed five-option MCQs. Covers age timelines, ratios, dated equations, parent/child relationships, three-person sums and group average changes. Cumulative: 116 concepts, 348 worked examples, 116 recalls and 232 timed MCQs. Remaining parts and editorial verification pending.
