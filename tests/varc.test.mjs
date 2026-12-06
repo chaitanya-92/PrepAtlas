@@ -668,3 +668,26 @@ test('Para Summary AIR 1 batch 1: 42 original passages and summary reasoning acr
  }
  assert.equal(ids.size,70);assert.equal(keys.size,70);assert.equal(stems.size,126);assert.deepEqual(slots,[8,8,9,9,8]);assert.ok(lessons.every(c=>counts[c.id]===3&&[...prior,...bank].filter(q=>q.concept===c.id).length===5));
 });
+
+
+test('Para Summary final expansion: 140 timed summaries, ten per concept and cumulative audit',()=>{
+ const files=['para-summary-practice',...Array.from({length:3},(_,i)=>'para-summary-air1-batch'+(i+1))],bank=files.flatMap(f=>read('varc/'+f+'.json')),lessons=read('varc/para-summary.json').flatMap(m=>m.concepts),audit=read('varc/para-summary-coverage-audit.json'),policy=read('varc/air1-policy.json');
+ const ids=new Set(),keys=new Set(),stems=new Set(lessons.flatMap(c=>[c.example,c.variant.question,c.advanced.question,c.check.question].map(s=>s.split('\n')[1]))),counts={},difficulty={},sources={},slots=[0,0,0,0,0];
+ const index=readFileSync(new URL('../src/content/index.ts',import.meta.url),'utf8'),reg=index.match(/id:'para-summary',title:'Para Summary',subject:'VARC',questions:\[([^\]]+)\]/);assert.ok(reg);
+ for(let i=1;i<=3;i++)assert.ok(reg[1].split(',').map(x=>x.trim().replace(/^\.\.\./,'')).includes('paraSummaryAir1Batch'+i));
+ assert.equal(bank.length,140);assert.equal(bank.length,policy.chapterTargets['Para Summary']);assert.equal(lessons.length,14);
+ for(const q of bank){
+  const p=q.prompt.split('\n')[1],key=q.prompt+'\n'+q.options.slice().sort().join('|');
+  assert.ok(p.length>100);assert.ok(lessons.some(c=>c.id===q.concept&&c.title===q.type));assert.ok(!ids.has(q.id)&&!keys.has(key)&&!stems.has(p));ids.add(q.id);keys.add(key);stems.add(p);
+  assert.equal(q.options.length,5);assert.equal(new Set(q.options).size,5);assert.ok(q.options.includes(q.answer));assert.ok(q.solution.length>35);assert.ok(Number.isFinite(q.expected)&&q.expected>0);
+  if(q.source==='original-practice'){assert.ok(q.solution.startsWith('Best summary: '+q.answer));assert.ok(q.solution.split('\n\n')[1].length>=100);assert.equal(q.reviewStatus,'author-reviewed');assert.equal(q.format,'five-option-paragraph-summary');}
+  counts[q.concept]=(counts[q.concept]||0)+1;difficulty[q.difficulty]=(difficulty[q.difficulty]||0)+1;slots[q.options.indexOf(q.answer)]++;sources[q.source||'unspecified']=(sources[q.source||'unspecified']||0)+1;
+ }
+ assert.equal(ids.size,140);assert.equal(keys.size,140);assert.equal(stems.size,196);assert.ok(lessons.every(c=>counts[c.id]===10&&counts[c.id]>=policy.mastery.minimumFreshPerConcept));
+ assert.deepEqual(audit.concepts.map(c=>c.timedQuestions),lessons.map(c=>counts[c.id]));assert.deepEqual(audit.difficulty,difficulty);assert.deepEqual(audit.answerPositions,slots);assert.deepEqual(audit.sources,sources);assert.equal(audit.timedQuestions,140);assert.equal(audit.target,140);assert.equal(audit.status,'structural-coverage-complete');assert.equal(audit.checks.minimumQuestionsPerConcept,10);assert.equal(audit.checks.uniquePassagesIncludingLessonExamples,196);
+ for(const batch of [2,3]){
+  const added=read('varc/para-summary-air1-batch'+batch+'.json'),positions=[0,0,0,0,0],perConcept={};assert.equal(added.length,batch===2?42:28);
+  for(const q of added){assert.equal(q.source,'original-practice');assert.equal(q.reviewStatus,'author-reviewed');assert.ok(q.expected>=50&&q.expected<=70);assert.ok(q.prompt.split('\n')[1].split(/\s+/).length>=45);assert.ok(q.solution.split('\n\n')[1].length>=100);assert.ok(['Medium','Hard'].includes(q.difficulty));positions[q.options.indexOf(q.answer)]++;perConcept[q.concept]=(perConcept[q.concept]||0)+1;}
+  assert.ok(positions.every(n=>batch===2?(n===8||n===9):(n===5||n===6)));assert.ok(lessons.every(c=>perConcept[c.id]===(batch===2?3:2)));
+ }
+});
