@@ -1,0 +1,2662 @@
+[
+  {
+    "id": "QA03-20-1-P1",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the degree of (x^7+2x^6)−(x^7−2x^5).",
+    "options": [
+      6,
+      7,
+      5,
+      8,
+      0
+    ],
+    "answer": 6,
+    "solution": "Leading powers cancel. Remaining polynomial 2x^6+2x^5; degree 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P2",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the degree of (x^8+3x^7)−(x^8−3x^6).",
+    "options": [
+      8,
+      7,
+      6,
+      9,
+      0
+    ],
+    "answer": 7,
+    "solution": "Leading powers cancel. Remaining polynomial 3x^7+3x^6; degree 7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P3",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the degree of (x^9+4x^8)−(x^9−1x^7).",
+    "options": [
+      9,
+      7,
+      8,
+      10,
+      0
+    ],
+    "answer": 8,
+    "solution": "Leading powers cancel. Remaining polynomial 4x^8+1x^7; degree 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P4",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the degree of (x^10+5x^9)−(x^10−2x^8).",
+    "options": [
+      10,
+      8,
+      11,
+      9,
+      0
+    ],
+    "answer": 9,
+    "solution": "Leading powers cancel. Remaining polynomial 5x^9+2x^8; degree 9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P5",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the degree of (x^11+2x^10)−(x^11−3x^9).",
+    "options": [
+      11,
+      9,
+      12,
+      0,
+      10
+    ],
+    "answer": 10,
+    "solution": "Leading powers cancel. Remaining polynomial 2x^10+3x^9; degree 10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P6",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the degree of (x^12+3x^11)−(x^12−1x^10).",
+    "options": [
+      11,
+      12,
+      10,
+      13,
+      0
+    ],
+    "answer": 11,
+    "solution": "Leading powers cancel. Remaining polynomial 3x^11+1x^10; degree 11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P7",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the degree of (x^13+4x^12)−(x^13−2x^11).",
+    "options": [
+      13,
+      12,
+      11,
+      14,
+      0
+    ],
+    "answer": 12,
+    "solution": "Leading powers cancel. Remaining polynomial 4x^12+2x^11; degree 12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P8",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the degree of (x^14+5x^13)−(x^14−3x^12).",
+    "options": [
+      14,
+      12,
+      13,
+      15,
+      0
+    ],
+    "answer": 13,
+    "solution": "Leading powers cancel. Remaining polynomial 5x^13+3x^12; degree 13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P9",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the degree of (x^15+2x^14)−(x^15−1x^13).",
+    "options": [
+      15,
+      13,
+      16,
+      14,
+      0
+    ],
+    "answer": 14,
+    "solution": "Leading powers cancel. Remaining polynomial 2x^14+1x^13; degree 14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-1-P10",
+    "concept": "QA03-20-1",
+    "type": "Degree after cancellation",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the degree of (x^16+3x^15)−(x^16−2x^14).",
+    "options": [
+      16,
+      14,
+      17,
+      0,
+      15
+    ],
+    "answer": 15,
+    "solution": "Leading powers cancel. Remaining polynomial 3x^15+2x^14; degree 15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P1",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate P(-3) for P(x)=6x^3 −7x^2 +3x +1.",
+    "options": [
+      -233,
+      109,
+      233,
+      -234,
+      -232
+    ],
+    "answer": -233,
+    "solution": "Horner steps: 6 → -25 → 78 → -233. Value=-233.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P2",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate P(-4) for P(x)=7x^3 −3x^2 +4x +2.",
+    "options": [
+      418,
+      -510,
+      510,
+      -512,
+      -509
+    ],
+    "answer": -510,
+    "solution": "Horner steps: 7 → -31 → 128 → -510. Value=-510.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P3",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate P(-2) for P(x)=8x^3 −4x^2 +2x +3.",
+    "options": [
+      55,
+      81,
+      -81,
+      -84,
+      -80
+    ],
+    "answer": -81,
+    "solution": "Horner steps: 8 → -20 → 42 → -81. Value=-81.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P4",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Evaluate P(-3) for P(x)=9x^3 −5x^2 +3x +4.",
+    "options": [
+      211,
+      293,
+      -297,
+      -293,
+      -292
+    ],
+    "answer": -293,
+    "solution": "Horner steps: 9 → -32 → 99 → -293. Value=-293.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P5",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate P(-4) for P(x)=10x^3 −6x^2 +4x +1.",
+    "options": [
+      561,
+      751,
+      -752,
+      -750,
+      -751
+    ],
+    "answer": -751,
+    "solution": "Horner steps: 10 → -46 → 188 → -751. Value=-751.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P6",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate P(-2) for P(x)=11x^3 −7x^2 +2x +2.",
+    "options": [
+      -118,
+      66,
+      118,
+      -120,
+      -117
+    ],
+    "answer": -118,
+    "solution": "Horner steps: 11 → -29 → 60 → -118. Value=-118.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P7",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate P(-3) for P(x)=12x^3 −3x^2 +3x +3.",
+    "options": [
+      309,
+      -357,
+      357,
+      -360,
+      -356
+    ],
+    "answer": -357,
+    "solution": "Horner steps: 12 → -39 → 120 → -357. Value=-357.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P8",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate P(-4) for P(x)=13x^3 −4x^2 +4x +4.",
+    "options": [
+      788,
+      908,
+      -908,
+      -912,
+      -907
+    ],
+    "answer": -908,
+    "solution": "Horner steps: 13 → -56 → 228 → -908. Value=-908.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P9",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate P(-2) for P(x)=14x^3 −5x^2 +2x +1.",
+    "options": [
+      97,
+      135,
+      -136,
+      -135,
+      -134
+    ],
+    "answer": -135,
+    "solution": "Horner steps: 14 → -33 → 68 → -135. Value=-135.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-20-2-P10",
+    "concept": "QA03-20-2",
+    "type": "Horner evaluation",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Evaluate P(-3) for P(x)=15x^3 −6x^2 +3x +2.",
+    "options": [
+      362,
+      466,
+      -468,
+      -465,
+      -466
+    ],
+    "answer": -466,
+    "solution": "Horner steps: 15 → -51 → 156 → -466. Value=-466.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P1",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the remainder when 6x^3 +2x^2 −7x +3 is divided by x+3.",
+    "options": [
+      -120,
+      162,
+      120,
+      -123,
+      -119
+    ],
+    "answer": -120,
+    "solution": "P(−3)=-120 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P2",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the remainder when 7x^3 +3x^2 −3x +3 is divided by x+4.",
+    "options": [
+      487,
+      -385,
+      385,
+      -388,
+      -384
+    ],
+    "answer": -385,
+    "solution": "P(−4)=-385 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P3",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the remainder when 8x^3 +4x^2 −4x +3 is divided by x+2.",
+    "options": [
+      75,
+      37,
+      -37,
+      -40,
+      -36
+    ],
+    "answer": -37,
+    "solution": "P(−2)=-37 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P4",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the remainder when 9x^3 +5x^2 −5x +3 is divided by x+3.",
+    "options": [
+      276,
+      180,
+      -183,
+      -180,
+      -179
+    ],
+    "answer": -180,
+    "solution": "P(−3)=-180 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P5",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the remainder when 10x^3 +2x^2 −6x +3 is divided by x+4.",
+    "options": [
+      651,
+      581,
+      -584,
+      -580,
+      -581
+    ],
+    "answer": -581,
+    "solution": "P(−4)=-581 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P6",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the remainder when 11x^3 +3x^2 −7x +3 is divided by x+2.",
+    "options": [
+      -59,
+      89,
+      59,
+      -62,
+      -58
+    ],
+    "answer": -59,
+    "solution": "P(−2)=-59 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P7",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the remainder when 12x^3 +4x^2 −3x +3 is divided by x+3.",
+    "options": [
+      354,
+      -276,
+      276,
+      -279,
+      -275
+    ],
+    "answer": -276,
+    "solution": "P(−3)=-276 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P8",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the remainder when 13x^3 +5x^2 −4x +3 is divided by x+4.",
+    "options": [
+      899,
+      733,
+      -733,
+      -736,
+      -732
+    ],
+    "answer": -733,
+    "solution": "P(−4)=-733 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P9",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the remainder when 14x^3 +2x^2 −5x +3 is divided by x+2.",
+    "options": [
+      113,
+      91,
+      -94,
+      -91,
+      -90
+    ],
+    "answer": -91,
+    "solution": "P(−2)=-91 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-1-P10",
+    "concept": "QA03-21-1",
+    "type": "Remainder theorem",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the remainder when 15x^3 +3x^2 −6x +3 is divided by x+3.",
+    "options": [
+      417,
+      357,
+      -360,
+      -356,
+      -357
+    ],
+    "answer": -357,
+    "solution": "P(−3)=-357 by the remainder theorem.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P1",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "If x+3 is a factor of 7x³+kx+6, find k.",
+    "options": [
+      -61,
+      61,
+      63,
+      2,
+      -60
+    ],
+    "answer": -61,
+    "solution": "P(−3)=−189−3k+6=0. k=-61.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P2",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "If x+4 is a factor of 8x³+kx+12, find k.",
+    "options": [
+      125,
+      -125,
+      128,
+      3,
+      -124
+    ],
+    "answer": -125,
+    "solution": "P(−4)=−512−4k+12=0. k=-125.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P3",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "If x+2 is a factor of 9x³+kx+8, find k.",
+    "options": [
+      32,
+      36,
+      -32,
+      4,
+      -31
+    ],
+    "answer": -32,
+    "solution": "P(−2)=−72−2k+8=0. k=-32.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P4",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "If x+3 is a factor of 10x³+kx+15, find k.",
+    "options": [
+      85,
+      90,
+      5,
+      -85,
+      -84
+    ],
+    "answer": -85,
+    "solution": "P(−3)=−270−3k+15=0. k=-85.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P5",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "If x+4 is a factor of 11x³+kx+8, find k.",
+    "options": [
+      174,
+      176,
+      2,
+      -173,
+      -174
+    ],
+    "answer": -174,
+    "solution": "P(−4)=−704−4k+8=0. k=-174.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P6",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "If x+2 is a factor of 12x³+kx+6, find k.",
+    "options": [
+      -45,
+      45,
+      48,
+      3,
+      -44
+    ],
+    "answer": -45,
+    "solution": "P(−2)=−96−2k+6=0. k=-45.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P7",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "If x+3 is a factor of 13x³+kx+12, find k.",
+    "options": [
+      113,
+      -113,
+      117,
+      4,
+      -112
+    ],
+    "answer": -113,
+    "solution": "P(−3)=−351−3k+12=0. k=-113.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P8",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "If x+4 is a factor of 14x³+kx+20, find k.",
+    "options": [
+      219,
+      224,
+      -219,
+      5,
+      -218
+    ],
+    "answer": -219,
+    "solution": "P(−4)=−896−4k+20=0. k=-219.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P9",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "If x+2 is a factor of 15x³+kx+4, find k.",
+    "options": [
+      58,
+      60,
+      2,
+      -58,
+      -57
+    ],
+    "answer": -58,
+    "solution": "P(−2)=−120−2k+4=0. k=-58.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-2-P10",
+    "concept": "QA03-21-2",
+    "type": "Factor theorem and missing coefficients",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "If x+3 is a factor of 16x³+kx+9, find k.",
+    "options": [
+      141,
+      144,
+      3,
+      -140,
+      -141
+    ],
+    "answer": -141,
+    "solution": "P(−3)=−432−3k+9=0. k=-141.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P1",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "When 6x^3 −3x^2 +3x +5 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      9,
+      -3,
+      15,
+      21,
+      47
+    ],
+    "answer": 9,
+    "solution": "Synthetic division at 2: quotient 6x^2 +9x +21; remainder 47. Coefficient=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P2",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "When 7x^3 −4x^2 +4x +1 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      -4,
+      10,
+      18,
+      24,
+      49
+    ],
+    "answer": 10,
+    "solution": "Synthetic division at 2: quotient 7x^2 +10x +24; remainder 49. Coefficient=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P3",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "When 8x^3 −5x^2 +2x +2 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      -5,
+      21,
+      11,
+      24,
+      50
+    ],
+    "answer": 11,
+    "solution": "Synthetic division at 2: quotient 8x^2 +11x +24; remainder 50. Coefficient=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P4",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "When 9x^3 −6x^2 +3x +3 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      -6,
+      24,
+      27,
+      12,
+      57
+    ],
+    "answer": 12,
+    "solution": "Synthetic division at 2: quotient 9x^2 +12x +27; remainder 57. Coefficient=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P5",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "When 10x^3 −3x^2 +4x +4 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      -3,
+      23,
+      38,
+      80,
+      17
+    ],
+    "answer": 17,
+    "solution": "Synthetic division at 2: quotient 10x^2 +17x +38; remainder 80. Coefficient=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P6",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "When 11x^3 −4x^2 +2x +5 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      18,
+      -4,
+      26,
+      38,
+      81
+    ],
+    "answer": 18,
+    "solution": "Synthetic division at 2: quotient 11x^2 +18x +38; remainder 81. Coefficient=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P7",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "When 12x^3 −5x^2 +3x +1 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      -5,
+      19,
+      29,
+      41,
+      83
+    ],
+    "answer": 19,
+    "solution": "Synthetic division at 2: quotient 12x^2 +19x +41; remainder 83. Coefficient=19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P8",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "When 13x^3 −6x^2 +4x +2 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      -6,
+      32,
+      20,
+      44,
+      90
+    ],
+    "answer": 20,
+    "solution": "Synthetic division at 2: quotient 13x^2 +20x +44; remainder 90. Coefficient=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P9",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "When 14x^3 −3x^2 +2x +3 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      -3,
+      31,
+      52,
+      25,
+      107
+    ],
+    "answer": 25,
+    "solution": "Synthetic division at 2: quotient 14x^2 +25x +52; remainder 107. Coefficient=25.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-3-P10",
+    "concept": "QA03-21-3",
+    "type": "Synthetic division",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "When 15x^3 −4x^2 +3x +4 is divided by x−2, find the coefficient of x in the quotient.",
+    "options": [
+      -4,
+      34,
+      55,
+      114,
+      26
+    ],
+    "answer": 26,
+    "solution": "Synthetic division at 2: quotient 15x^2 +26x +55; remainder 114. Coefficient=26.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P1",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the constant term of the remainder when 7x^3 +x^2 −3x +7 is divided by (x−1)(x−3).",
+    "options": [
+      -80,
+      92,
+      12,
+      196,
+      -79
+    ],
+    "answer": -80,
+    "solution": "R(1)=12, R(3)=196. Slope=92, constant=-80.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P2",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the constant term of the remainder when 8x^3 +2x^2 −4x +3 is divided by (x−1)(x−4).",
+    "options": [
+      174,
+      -165,
+      9,
+      531,
+      -164
+    ],
+    "answer": -165,
+    "solution": "R(1)=9, R(4)=531. Slope=174, constant=-165.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P3",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the constant term of the remainder when 9x^3 +3x^2 −2x +4 is divided by (x−1)(x−2).",
+    "options": [
+      70,
+      14,
+      -56,
+      84,
+      -55
+    ],
+    "answer": -56,
+    "solution": "R(1)=14, R(2)=84. Slope=70, constant=-56.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P4",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the constant term of the remainder when 10x^3 +4x^2 −3x +5 is divided by (x−1)(x−3).",
+    "options": [
+      143,
+      16,
+      302,
+      -127,
+      -126
+    ],
+    "answer": -127,
+    "solution": "R(1)=16, R(3)=302. Slope=143, constant=-127.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P5",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the constant term of the remainder when 11x^3 +x^2 −4x +6 is divided by (x−1)(x−4).",
+    "options": [
+      232,
+      14,
+      710,
+      -217,
+      -218
+    ],
+    "answer": -218,
+    "solution": "R(1)=14, R(4)=710. Slope=232, constant=-218.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P6",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the constant term of the remainder when 12x^3 +2x^2 −2x +7 is divided by (x−1)(x−2).",
+    "options": [
+      -69,
+      88,
+      19,
+      107,
+      -68
+    ],
+    "answer": -69,
+    "solution": "R(1)=19, R(2)=107. Slope=88, constant=-69.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P7",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the constant term of the remainder when 13x^3 +3x^2 −3x +3 is divided by (x−1)(x−3).",
+    "options": [
+      178,
+      -162,
+      16,
+      372,
+      -161
+    ],
+    "answer": -162,
+    "solution": "R(1)=16, R(3)=372. Slope=178, constant=-162.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P8",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the constant term of the remainder when 14x^3 +4x^2 −4x +4 is divided by (x−1)(x−4).",
+    "options": [
+      310,
+      18,
+      -292,
+      948,
+      -291
+    ],
+    "answer": -292,
+    "solution": "R(1)=18, R(4)=948. Slope=310, constant=-292.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P9",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the constant term of the remainder when 15x^3 +x^2 −2x +5 is divided by (x−1)(x−2).",
+    "options": [
+      106,
+      19,
+      125,
+      -87,
+      -86
+    ],
+    "answer": -87,
+    "solution": "R(1)=19, R(2)=125. Slope=106, constant=-87.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-21-4-P10",
+    "concept": "QA03-21-4",
+    "type": "Quadratic divisor remainder",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the constant term of the remainder when 16x^3 +2x^2 −3x +6 is divided by (x−1)(x−3).",
+    "options": [
+      213,
+      21,
+      447,
+      -191,
+      -192
+    ],
+    "answer": -192,
+    "solution": "R(1)=21, R(3)=447. Slope=213, constant=-192.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P1",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Given that 2 is a root of x^3 −10x^2 −4x +40=0, find the largest real root.",
+    "options": [
+      10,
+      -2,
+      2,
+      -10,
+      11
+    ],
+    "answer": 10,
+    "solution": "Divide by x−2: x^2 −8x −20=0. Remaining roots 10, -2; largest=10.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P2",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Given that 3 is a root of x^3 −11x^2 −9x +99=0, find the largest real root.",
+    "options": [
+      -3,
+      11,
+      3,
+      -11,
+      12
+    ],
+    "answer": 11,
+    "solution": "Divide by x−3: x^2 −8x −33=0. Remaining roots 11, -3; largest=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P3",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Given that 1 is a root of x^3 −9x^2 −40x +48=0, find the largest real root.",
+    "options": [
+      -4,
+      1,
+      12,
+      -12,
+      13
+    ],
+    "answer": 12,
+    "solution": "Divide by x−1: x^2 −8x −48=0. Remaining roots 12, -4; largest=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P4",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Given that 2 is a root of x^3 −10x^2 −49x +130=0, find the largest real root.",
+    "options": [
+      -5,
+      2,
+      -13,
+      13,
+      14
+    ],
+    "answer": 13,
+    "solution": "Divide by x−2: x^2 −8x −65=0. Remaining roots 13, -5; largest=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P5",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Given that 3 is a root of x^3 −15x^2 +8x +84=0, find the largest real root.",
+    "options": [
+      -2,
+      3,
+      -14,
+      15,
+      14
+    ],
+    "answer": 14,
+    "solution": "Divide by x−3: x^2 −12x −28=0. Remaining roots 14, -2; largest=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P6",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Given that 1 is a root of x^3 −13x^2 −33x +45=0, find the largest real root.",
+    "options": [
+      15,
+      -3,
+      1,
+      -15,
+      16
+    ],
+    "answer": 15,
+    "solution": "Divide by x−1: x^2 −12x −45=0. Remaining roots 15, -3; largest=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P7",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Given that 2 is a root of x^3 −14x^2 −40x +128=0, find the largest real root.",
+    "options": [
+      -4,
+      16,
+      2,
+      -16,
+      17
+    ],
+    "answer": 16,
+    "solution": "Divide by x−2: x^2 −12x −64=0. Remaining roots 16, -4; largest=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P8",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Given that 3 is a root of x^3 −15x^2 −49x +255=0, find the largest real root.",
+    "options": [
+      -5,
+      3,
+      17,
+      -17,
+      18
+    ],
+    "answer": 17,
+    "solution": "Divide by x−3: x^2 −12x −85=0. Remaining roots 17, -5; largest=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P9",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Given that 1 is a root of x^3 −17x^2 −20x +36=0, find the largest real root.",
+    "options": [
+      -2,
+      1,
+      -18,
+      18,
+      19
+    ],
+    "answer": 18,
+    "solution": "Divide by x−1: x^2 −16x −36=0. Remaining roots 18, -2; largest=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-1-P10",
+    "concept": "QA03-22-1",
+    "type": "Cubic factorisation",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Given that 2 is a root of x^3 −18x^2 −25x +114=0, find the largest real root.",
+    "options": [
+      -3,
+      2,
+      -19,
+      20,
+      19
+    ],
+    "answer": 19,
+    "solution": "Divide by x−2: x^2 −16x −57=0. Remaining roots 19, -3; largest=19.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P1",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 6x³+2x²+x+7, before testing?",
+    "options": [
+      16,
+      8,
+      18,
+      17,
+      19
+    ],
+    "answer": 16,
+    "solution": "Positive reduced ratios: 1/1, 1/2, 1/3, 1/6, 7/1, 7/2, 7/3, 7/6. Both signs give 16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P2",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 7x³+2x²+x+3, before testing?",
+    "options": [
+      4,
+      8,
+      10,
+      9,
+      11
+    ],
+    "answer": 8,
+    "solution": "Positive reduced ratios: 1/1, 1/7, 3/1, 3/7. Both signs give 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P3",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 8x³+2x²+x+4, before testing?",
+    "options": [
+      24,
+      6,
+      12,
+      14,
+      13
+    ],
+    "answer": 12,
+    "solution": "Positive reduced ratios: 1/1, 1/2, 1/4, 1/8, 2/1, 4/1. Both signs give 12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P4",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 9x³+2x²+x+5, before testing?",
+    "options": [
+      6,
+      14,
+      13,
+      12,
+      15
+    ],
+    "answer": 12,
+    "solution": "Positive reduced ratios: 1/1, 1/3, 1/9, 5/1, 5/3, 5/9. Both signs give 12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P5",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 10x³+2x²+x+6, before testing?",
+    "options": [
+      16,
+      32,
+      12,
+      26,
+      24
+    ],
+    "answer": 24,
+    "solution": "Positive reduced ratios: 1/1, 1/2, 1/5, 1/10, 2/1, 2/5, 3/1, 3/2, 3/5, 3/10, 6/1, 6/5. Both signs give 24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P6",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 11x³+2x²+x+7, before testing?",
+    "options": [
+      8,
+      4,
+      10,
+      9,
+      11
+    ],
+    "answer": 8,
+    "solution": "Positive reduced ratios: 1/1, 1/11, 7/1, 7/11. Both signs give 8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P7",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 12x³+2x²+x+3, before testing?",
+    "options": [
+      12,
+      18,
+      24,
+      9,
+      20
+    ],
+    "answer": 18,
+    "solution": "Positive reduced ratios: 1/1, 1/2, 1/3, 1/4, 1/6, 1/12, 3/1, 3/2, 3/4. Both signs give 18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P8",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 13x³+2x²+x+4, before testing?",
+    "options": [
+      6,
+      14,
+      12,
+      13,
+      15
+    ],
+    "answer": 12,
+    "solution": "Positive reduced ratios: 1/1, 1/13, 2/1, 2/13, 4/1, 4/13. Both signs give 12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P9",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 14x³+2x²+x+5, before testing?",
+    "options": [
+      8,
+      18,
+      17,
+      16,
+      19
+    ],
+    "answer": 16,
+    "solution": "Positive reduced ratios: 1/1, 1/2, 1/7, 1/14, 5/1, 5/2, 5/7, 5/14. Both signs give 16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-2-P10",
+    "concept": "QA03-22-2",
+    "type": "Rational root candidates",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "How many distinct signed nonzero rational-root candidates does the rational root theorem give for 15x³+2x²+x+6, before testing?",
+    "options": [
+      16,
+      32,
+      12,
+      26,
+      24
+    ],
+    "answer": 24,
+    "solution": "Positive reduced ratios: 1/1, 1/3, 1/5, 1/15, 2/1, 2/3, 2/5, 2/15, 3/1, 3/5, 6/1, 6/5. Both signs give 24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P1",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the degree of (x−7)^1(x+2)^3(x+1)^1.",
+    "options": [
+      5,
+      3,
+      4,
+      6,
+      7
+    ],
+    "answer": 5,
+    "solution": "Degree=1+3+1=5. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P2",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the degree of (x−8)^2(x+2)^4(x+1)^2.",
+    "options": [
+      3,
+      8,
+      16,
+      6,
+      9
+    ],
+    "answer": 8,
+    "solution": "Degree=2+4+2=8. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P3",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the degree of (x−9)^3(x+2)^2(x+1)^1.",
+    "options": [
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "answer": 6,
+    "solution": "Degree=3+2+1=6. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P4",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Medium",
+    "expected": 30,
+    "prompt": "Find the degree of (x−10)^4(x+2)^3(x+1)^2.",
+    "options": [
+      3,
+      24,
+      7,
+      9,
+      10
+    ],
+    "answer": 9,
+    "solution": "Degree=4+3+2=9. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P5",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the degree of (x−11)^1(x+2)^4(x+1)^1.",
+    "options": [
+      3,
+      4,
+      5,
+      7,
+      6
+    ],
+    "answer": 6,
+    "solution": "Degree=1+4+1=6. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P6",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the degree of (x−12)^2(x+2)^2(x+1)^2.",
+    "options": [
+      6,
+      3,
+      8,
+      4,
+      7
+    ],
+    "answer": 6,
+    "solution": "Degree=2+2+2=6. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P7",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the degree of (x−13)^3(x+2)^3(x+1)^1.",
+    "options": [
+      3,
+      7,
+      9,
+      6,
+      8
+    ],
+    "answer": 7,
+    "solution": "Degree=3+3+1=7. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P8",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the degree of (x−14)^4(x+2)^4(x+1)^2.",
+    "options": [
+      3,
+      32,
+      10,
+      8,
+      11
+    ],
+    "answer": 10,
+    "solution": "Degree=4+4+2=10. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P9",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the degree of (x−15)^1(x+2)^2(x+1)^1.",
+    "options": [
+      3,
+      2,
+      5,
+      4,
+      6
+    ],
+    "answer": 4,
+    "solution": "Degree=1+2+1=4. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-22-3-P10",
+    "concept": "QA03-22-3",
+    "type": "Multiplicity and distinct roots",
+    "difficulty": "Hard",
+    "expected": 40,
+    "prompt": "Find the degree of (x−16)^2(x+2)^3(x+1)^2.",
+    "options": [
+      3,
+      12,
+      5,
+      8,
+      7
+    ],
+    "answer": 7,
+    "solution": "Degree=2+3+2=7. There are three distinct roots.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P1",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "If α,β,γ are roots of 2x^3 −16x^2 −8x +64=0, find α²+β²+γ².",
+    "options": [
+      72,
+      64,
+      -4,
+      56,
+      73
+    ],
+    "answer": 72,
+    "solution": "S=8, T=-4. S²−2T=72.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P2",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "If α,β,γ are roots of 3x^3 −27x^2 −27x +243=0, find α²+β²+γ².",
+    "options": [
+      81,
+      99,
+      -9,
+      63,
+      100
+    ],
+    "answer": 99,
+    "solution": "S=9, T=-9. S²−2T=99.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P3",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "If α,β,γ are roots of x^3 −13x^2 +26x +40=0, find α²+β²+γ².",
+    "options": [
+      169,
+      26,
+      117,
+      221,
+      118
+    ],
+    "answer": 117,
+    "solution": "S=13, T=26. S²−2T=117.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P4",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "If α,β,γ are roots of 2x^3 −28x^2 +46x +220=0, find α²+β²+γ².",
+    "options": [
+      196,
+      23,
+      242,
+      150,
+      151
+    ],
+    "answer": 150,
+    "solution": "S=14, T=23. S²−2T=150.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P5",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If α,β,γ are roots of 3x^3 −33x^2 −54x +216=0, find α²+β²+γ².",
+    "options": [
+      121,
+      -18,
+      85,
+      158,
+      157
+    ],
+    "answer": 157,
+    "solution": "S=11, T=-18. S²−2T=157.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P6",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If α,β,γ are roots of x^3 −15x^2 +23x +39=0, find α²+β²+γ².",
+    "options": [
+      179,
+      225,
+      23,
+      271,
+      180
+    ],
+    "answer": 179,
+    "solution": "S=15, T=23. S²−2T=179.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P7",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If α,β,γ are roots of 2x^3 −32x^2 +40x +224=0, find α²+β²+γ².",
+    "options": [
+      256,
+      216,
+      20,
+      296,
+      217
+    ],
+    "answer": 216,
+    "solution": "S=16, T=20. S²−2T=216.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P8",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If α,β,γ are roots of 3x^3 −51x^2 +45x +675=0, find α²+β²+γ².",
+    "options": [
+      289,
+      15,
+      259,
+      319,
+      260
+    ],
+    "answer": 259,
+    "solution": "S=17, T=15. S²−2T=259.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P9",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If α,β,γ are roots of x^3 −17x^2 +14x +32=0, find α²+β²+γ².",
+    "options": [
+      289,
+      14,
+      317,
+      261,
+      262
+    ],
+    "answer": 261,
+    "solution": "S=17, T=14. S²−2T=261.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-1-P10",
+    "concept": "QA03-23-1",
+    "type": "Cubic Vieta identities",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If α,β,γ are roots of 2x^3 −36x^2 +22x +204=0, find α²+β²+γ².",
+    "options": [
+      324,
+      11,
+      346,
+      303,
+      302
+    ],
+    "answer": 302,
+    "solution": "S=18, T=11. S²−2T=302.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P1",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "If P(x)=x^3 −9x^2 −4x +36, find the constant term of P(x−5).",
+    "options": [
+      -294,
+      -84,
+      294,
+      36,
+      -293
+    ],
+    "answer": -294,
+    "solution": "Evaluate P(−5)=-294. Shifted roots: 14, 7, 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P2",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "If P(x)=x^3 −10x^2 −9x +90, find the constant term of P(x−1).",
+    "options": [
+      72,
+      88,
+      -88,
+      90,
+      89
+    ],
+    "answer": 88,
+    "solution": "Evaluate P(−1)=88. Shifted roots: 11, 4, -2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P3",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "If P(x)=x^3 −8x^2 −37x +44, find the constant term of P(x−2).",
+    "options": [
+      -54,
+      -78,
+      78,
+      44,
+      79
+    ],
+    "answer": 78,
+    "solution": "Evaluate P(−2)=78. Shifted roots: 13, 3, -2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P4",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "If P(x)=x^3 −9x^2 −46x +120, find the constant term of P(x−3).",
+    "options": [
+      -72,
+      -150,
+      120,
+      150,
+      151
+    ],
+    "answer": 150,
+    "solution": "Evaluate P(−3)=150. Shifted roots: 15, 5, -2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P5",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If P(x)=x^3 −14x^2 +7x +78, find the constant term of P(x−4).",
+    "options": [
+      -54,
+      238,
+      78,
+      -237,
+      -238
+    ],
+    "answer": -238,
+    "solution": "Evaluate P(−4)=-238. Shifted roots: 17, 7, 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P6",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If P(x)=x^3 −12x^2 −31x +42, find the constant term of P(x−5).",
+    "options": [
+      -228,
+      -288,
+      228,
+      42,
+      -227
+    ],
+    "answer": -228,
+    "solution": "Evaluate P(−5)=-228. Shifted roots: 19, 6, 2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P7",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If P(x)=x^3 −13x^2 −38x +120, find the constant term of P(x−1).",
+    "options": [
+      70,
+      144,
+      -144,
+      120,
+      145
+    ],
+    "answer": 144,
+    "solution": "Evaluate P(−1)=144. Shifted roots: 16, 3, -3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P8",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If P(x)=x^3 −14x^2 −47x +240, find the constant term of P(x−2).",
+    "options": [
+      98,
+      -270,
+      270,
+      240,
+      271
+    ],
+    "answer": 270,
+    "solution": "Evaluate P(−2)=270. Shifted roots: 18, 5, -3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P9",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If P(x)=x^3 −16x^2 −19x +34, find the constant term of P(x−3).",
+    "options": [
+      -140,
+      80,
+      34,
+      -80,
+      -79
+    ],
+    "answer": -80,
+    "solution": "Evaluate P(−3)=-80. Shifted roots: 20, 4, 1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-2-P10",
+    "concept": "QA03-23-2",
+    "type": "Root shifts and transformed polynomials",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "If P(x)=x^3 −17x^2 −24x +108, find the constant term of P(x−4).",
+    "options": [
+      -196,
+      132,
+      108,
+      -131,
+      -132
+    ],
+    "answer": -132,
+    "solution": "Evaluate P(−4)=-132. Shifted roots: 22, 6, 1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P1",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many distinct real solutions does x^4 −85x^2 +1764=0 have?",
+    "options": [
+      4,
+      0,
+      1,
+      2,
+      3
+    ],
+    "answer": 4,
+    "solution": "Set t=x²; roots in t are 36, 49. Each positive t contributes two real x values; count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P2",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many distinct real solutions does x^4 −113x^2 +3136=0 have?",
+    "options": [
+      0,
+      4,
+      1,
+      2,
+      3
+    ],
+    "answer": 4,
+    "solution": "Set t=x²; roots in t are 49, 64. Each positive t contributes two real x values; count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P3",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many distinct real solutions does x^4 +17x^2 −5184=0 have?",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "answer": 2,
+    "solution": "Set t=x²; roots in t are 64, -81. Each positive t contributes two real x values; count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P4",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many distinct real solutions does x^4 −181x^2 +8100=0 have?",
+    "options": [
+      0,
+      1,
+      2,
+      4,
+      3
+    ],
+    "answer": 4,
+    "solution": "Set t=x²; roots in t are 81, 100. Each positive t contributes two real x values; count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P5",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many distinct real solutions does x^4 −221x^2 +12100=0 have?",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "answer": 4,
+    "solution": "Set t=x²; roots in t are 100, 121. Each positive t contributes two real x values; count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P6",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many distinct real solutions does x^4 +23x^2 −17424=0 have?",
+    "options": [
+      2,
+      0,
+      1,
+      3,
+      4
+    ],
+    "answer": 2,
+    "solution": "Set t=x²; roots in t are 121, -144. Each positive t contributes two real x values; count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P7",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many distinct real solutions does x^4 −313x^2 +24336=0 have?",
+    "options": [
+      0,
+      4,
+      1,
+      2,
+      3
+    ],
+    "answer": 4,
+    "solution": "Set t=x²; roots in t are 144, 169. Each positive t contributes two real x values; count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P8",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many distinct real solutions does x^4 −365x^2 +33124=0 have?",
+    "options": [
+      0,
+      1,
+      4,
+      2,
+      3
+    ],
+    "answer": 4,
+    "solution": "Set t=x²; roots in t are 169, 196. Each positive t contributes two real x values; count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P9",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many distinct real solutions does x^4 +29x^2 −44100=0 have?",
+    "options": [
+      0,
+      1,
+      3,
+      2,
+      4
+    ],
+    "answer": 2,
+    "solution": "Set t=x²; roots in t are 196, -225. Each positive t contributes two real x values; count=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-23-3-P10",
+    "concept": "QA03-23-3",
+    "type": "Biquadratic equations",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many distinct real solutions does x^4 −481x^2 +57600=0 have?",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "answer": 4,
+    "solution": "Set t=x²; roots in t are 225, 256. Each positive t contributes two real x values; count=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P1",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the coefficient of x² in (6x^2 +2x +7)(2x^2 +2x +3).",
+    "options": [
+      36,
+      12,
+      4,
+      21,
+      37
+    ],
+    "answer": 36,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 6×3+2×2+7×2=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P2",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the coefficient of x² in (7x^2 +3x +3)(3x^2 +2x +3).",
+    "options": [
+      21,
+      36,
+      6,
+      9,
+      37
+    ],
+    "answer": 36,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 7×3+3×2+3×3=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P3",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the coefficient of x² in (8x^2 +4x +4)(x^2 +2x +3).",
+    "options": [
+      8,
+      12,
+      36,
+      37,
+      38
+    ],
+    "answer": 36,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 8×3+4×2+4×1=36.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P4",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the coefficient of x² in (9x^2 +5x +5)(2x^2 +2x +3).",
+    "options": [
+      18,
+      10,
+      15,
+      47,
+      48
+    ],
+    "answer": 47,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 9×3+5×2+5×2=47.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P5",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the coefficient of x² in (10x^2 +2x +6)(3x^2 +2x +3).",
+    "options": [
+      30,
+      4,
+      18,
+      53,
+      52
+    ],
+    "answer": 52,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 10×3+2×2+6×3=52.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P6",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the coefficient of x² in (11x^2 +3x +7)(x^2 +2x +3).",
+    "options": [
+      46,
+      11,
+      6,
+      21,
+      47
+    ],
+    "answer": 46,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 11×3+3×2+7×1=46.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P7",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the coefficient of x² in (12x^2 +4x +3)(2x^2 +2x +3).",
+    "options": [
+      24,
+      50,
+      8,
+      9,
+      51
+    ],
+    "answer": 50,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 12×3+4×2+3×2=50.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P8",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the coefficient of x² in (13x^2 +5x +4)(3x^2 +2x +3).",
+    "options": [
+      39,
+      10,
+      61,
+      12,
+      62
+    ],
+    "answer": 61,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 13×3+5×2+4×3=61.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P9",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the coefficient of x² in (14x^2 +2x +5)(x^2 +2x +3).",
+    "options": [
+      14,
+      4,
+      15,
+      51,
+      52
+    ],
+    "answer": 51,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 14×3+2×2+5×1=51.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-1-P10",
+    "concept": "QA03-24-1",
+    "type": "Coefficient matching in polynomial products",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the coefficient of x² in (15x^2 +3x +6)(2x^2 +2x +3).",
+    "options": [
+      30,
+      6,
+      18,
+      64,
+      63
+    ],
+    "answer": 63,
+    "solution": "Degree pairs (2,0),(1,1),(0,2) give 15×3+3×2+6×2=63.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P1",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many integers x satisfy (x+6)(x−1)²(x−8)<0?",
+    "options": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "answer": 12,
+    "solution": "Simple outer factors give negative product for -6<x<8; exclude the even root 1. Count=12.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P2",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many integers x satisfy (x+7)(x−2)²(x−4)<0?",
+    "options": [
+      10,
+      9,
+      11,
+      12,
+      13
+    ],
+    "answer": 9,
+    "solution": "Simple outer factors give negative product for -7<x<4; exclude the even root 2. Count=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P3",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many integers x satisfy (x+8)(x−3)²(x−5)<0?",
+    "options": [
+      12,
+      13,
+      11,
+      14,
+      15
+    ],
+    "answer": 11,
+    "solution": "Simple outer factors give negative product for -8<x<5; exclude the even root 3. Count=11.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P4",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "How many integers x satisfy (x+9)(x−4)²(x−6)<0?",
+    "options": [
+      14,
+      15,
+      16,
+      13,
+      17
+    ],
+    "answer": 13,
+    "solution": "Simple outer factors give negative product for -9<x<6; exclude the even root 4. Count=13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P5",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many integers x satisfy (x+10)(x−1)²(x−7)<0?",
+    "options": [
+      16,
+      17,
+      18,
+      19,
+      15
+    ],
+    "answer": 15,
+    "solution": "Simple outer factors give negative product for -10<x<7; exclude the even root 1. Count=15.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P6",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many integers x satisfy (x+11)(x−2)²(x−8)<0?",
+    "options": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "answer": 17,
+    "solution": "Simple outer factors give negative product for -11<x<8; exclude the even root 2. Count=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P7",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many integers x satisfy (x+12)(x−3)²(x−4)<0?",
+    "options": [
+      15,
+      14,
+      16,
+      17,
+      18
+    ],
+    "answer": 14,
+    "solution": "Simple outer factors give negative product for -12<x<4; exclude the even root 3. Count=14.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P8",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many integers x satisfy (x+13)(x−4)²(x−5)<0?",
+    "options": [
+      17,
+      18,
+      16,
+      19,
+      20
+    ],
+    "answer": 16,
+    "solution": "Simple outer factors give negative product for -13<x<5; exclude the even root 4. Count=16.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P9",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many integers x satisfy (x+14)(x−1)²(x−6)<0?",
+    "options": [
+      19,
+      20,
+      21,
+      18,
+      22
+    ],
+    "answer": 18,
+    "solution": "Simple outer factors give negative product for -14<x<6; exclude the even root 1. Count=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA03-24-2-P10",
+    "concept": "QA03-24-2",
+    "type": "Polynomial inequalities and even roots",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "How many integers x satisfy (x+15)(x−2)²(x−7)<0?",
+    "options": [
+      21,
+      22,
+      23,
+      24,
+      20
+    ],
+    "answer": 20,
+    "solution": "Simple outer factors give negative product for -15<x<7; exclude the even root 2. Count=20.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]
