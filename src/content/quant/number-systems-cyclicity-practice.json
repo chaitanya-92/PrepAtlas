@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "QA02-14-1-P1",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the unit digit of 8^83.",
+    "options": [
+      2,
+      8,
+      3,
+      6,
+      1
+    ],
+    "answer": 2,
+    "solution": "Cycle: 8, 4, 2, 6; position 3 of 4; unit digit=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P2",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the unit digit of 9^96.",
+    "options": [
+      9,
+      1,
+      6,
+      2,
+      0
+    ],
+    "answer": 1,
+    "solution": "Cycle: 9, 1; position 2 of 2; unit digit=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P3",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the unit digit of 12^109.",
+    "options": [
+      9,
+      4,
+      2,
+      3,
+      1
+    ],
+    "answer": 2,
+    "solution": "Cycle: 2, 4, 8, 6; position 1 of 4; unit digit=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P4",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Medium",
+    "expected": 25,
+    "prompt": "Find the unit digit of 17^122.",
+    "options": [
+      7,
+      2,
+      3,
+      9,
+      0
+    ],
+    "answer": 9,
+    "solution": "Cycle: 7, 9, 3, 1; position 2 of 4; unit digit=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P5",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the unit digit of 23^135.",
+    "options": [
+      3,
+      5,
+      1,
+      8,
+      7
+    ],
+    "answer": 7,
+    "solution": "Cycle: 3, 9, 7, 1; position 3 of 4; unit digit=7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P6",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the unit digit of 28^148.",
+    "options": [
+      6,
+      8,
+      7,
+      5,
+      9
+    ],
+    "answer": 6,
+    "solution": "Cycle: 8, 4, 2, 6; position 4 of 4; unit digit=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P7",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the unit digit of 34^161.",
+    "options": [
+      1,
+      4,
+      6,
+      5,
+      3
+    ],
+    "answer": 4,
+    "solution": "Cycle: 4, 6; position 1 of 2; unit digit=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P8",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the unit digit of 39^174.",
+    "options": [
+      9,
+      4,
+      1,
+      2,
+      0
+    ],
+    "answer": 1,
+    "solution": "Cycle: 9, 1; position 2 of 2; unit digit=1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P9",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the unit digit of 47^187.",
+    "options": [
+      7,
+      1,
+      4,
+      3,
+      2
+    ],
+    "answer": 3,
+    "solution": "Cycle: 7, 9, 3, 1; position 3 of 4; unit digit=3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-1-P10",
+    "concept": "QA02-14-1",
+    "type": "Unit digit of positive powers",
+    "difficulty": "Hard",
+    "expected": 35,
+    "prompt": "Find the unit digit of 58^200.",
+    "options": [
+      8,
+      0,
+      7,
+      5,
+      6
+    ],
+    "answer": 6,
+    "solution": "Cycle: 8, 4, 2, 6; position 4 of 4; unit digit=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P1",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 8^49 + 17^68.",
+    "options": [
+      9,
+      8,
+      1,
+      7,
+      0
+    ],
+    "answer": 9,
+    "solution": "Power endings 8, 1. 8+1 ≡ 9 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P2",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 9^56 − 23^77.",
+    "options": [
+      1,
+      8,
+      3,
+      4,
+      9
+    ],
+    "answer": 8,
+    "solution": "Power endings 1, 3. 1−3 ≡ 8 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P3",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 12^63 + 28^86.",
+    "options": [
+      8,
+      4,
+      2,
+      3,
+      5
+    ],
+    "answer": 2,
+    "solution": "Power endings 8, 4. 8+4 ≡ 2 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P4",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Medium",
+    "expected": 35,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 17^70 − 34^95.",
+    "options": [
+      9,
+      4,
+      3,
+      5,
+      6
+    ],
+    "answer": 5,
+    "solution": "Power endings 9, 4. 9−4 ≡ 5 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P5",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 23^77 + 39^104.",
+    "options": [
+      3,
+      1,
+      2,
+      5,
+      4
+    ],
+    "answer": 4,
+    "solution": "Power endings 3, 1. 3+1 ≡ 4 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P6",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 28^84 − 47^113.",
+    "options": [
+      9,
+      6,
+      7,
+      3,
+      2
+    ],
+    "answer": 9,
+    "solution": "Power endings 6, 7. 6−7 ≡ 9 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P7",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 34^91 + 58^122.",
+    "options": [
+      4,
+      8,
+      6,
+      0,
+      9
+    ],
+    "answer": 8,
+    "solution": "Power endings 4, 4. 4+4 ≡ 8 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P8",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 39^98 − 2^131.",
+    "options": [
+      1,
+      8,
+      3,
+      9,
+      4
+    ],
+    "answer": 3,
+    "solution": "Power endings 1, 8. 1−8 ≡ 3 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P9",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 47^105 + 3^140.",
+    "options": [
+      7,
+      1,
+      6,
+      8,
+      9
+    ],
+    "answer": 8,
+    "solution": "Power endings 7, 1. 7+1 ≡ 8 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-2-P10",
+    "concept": "QA02-14-2",
+    "type": "Unit digits of sums and differences of powers",
+    "difficulty": "Hard",
+    "expected": 45,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 58^112 − 4^149.",
+    "options": [
+      6,
+      4,
+      0,
+      3,
+      2
+    ],
+    "answer": 2,
+    "solution": "Power endings 6, 4. 6−4 ≡ 2 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P1",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 8^43 × 28^51 + 57.",
+    "options": [
+      1,
+      2,
+      4,
+      0,
+      3
+    ],
+    "answer": 1,
+    "solution": "Power endings 2, 2. 2×2+57 ≡ 1 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P2",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 9^48 × 34^59 + 68.",
+    "options": [
+      1,
+      2,
+      4,
+      5,
+      7
+    ],
+    "answer": 2,
+    "solution": "Power endings 1, 4. 1×4+68 ≡ 2 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P3",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 12^53 × 39^67 + 79.",
+    "options": [
+      2,
+      9,
+      7,
+      1,
+      8
+    ],
+    "answer": 7,
+    "solution": "Power endings 2, 9. 2×9+79 ≡ 7 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P4",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Medium",
+    "expected": 40,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 17^58 × 47^75 + 90.",
+    "options": [
+      9,
+      3,
+      2,
+      7,
+      6
+    ],
+    "answer": 7,
+    "solution": "Power endings 9, 3. 9×3+90 ≡ 7 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P5",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 23^63 × 58^83 + 101.",
+    "options": [
+      7,
+      2,
+      9,
+      4,
+      5
+    ],
+    "answer": 5,
+    "solution": "Power endings 7, 2. 7×2+101 ≡ 5 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P6",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 28^68 × 2^91 + 112.",
+    "options": [
+      0,
+      6,
+      8,
+      4,
+      1
+    ],
+    "answer": 0,
+    "solution": "Power endings 6, 8. 6×8+112 ≡ 0 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P7",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 34^73 × 3^99 + 123.",
+    "options": [
+      4,
+      1,
+      7,
+      8,
+      2
+    ],
+    "answer": 1,
+    "solution": "Power endings 4, 7. 4×7+123 ≡ 1 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P8",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 39^78 × 4^107 + 134.",
+    "options": [
+      1,
+      4,
+      8,
+      5,
+      7
+    ],
+    "answer": 8,
+    "solution": "Power endings 1, 4. 1×4+134 ≡ 8 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P9",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 47^83 × 7^115 + 145.",
+    "options": [
+      3,
+      6,
+      9,
+      4,
+      0
+    ],
+    "answer": 4,
+    "solution": "Power endings 3, 3. 3×3+145 ≡ 4 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-14-3-P10",
+    "concept": "QA02-14-3",
+    "type": "Unit digits of products and mixed expressions",
+    "difficulty": "Hard",
+    "expected": 50,
+    "prompt": "Find the least nonnegative remainder modulo 10 of 58^88 × 8^123 + 156.",
+    "options": [
+      6,
+      2,
+      4,
+      9,
+      8
+    ],
+    "answer": 8,
+    "solution": "Power endings 6, 2. 6×2+156 ≡ 8 (mod 10).",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P1",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the unit digit of 8^(6^7).",
+    "options": [
+      6,
+      4,
+      8,
+      7,
+      9
+    ],
+    "answer": 6,
+    "solution": "Outer cycle: 8, 4, 2, 6. Inner exponent ≡ 0 modulo 4; positive exponent selects position 4, digit 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P2",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the unit digit of 9^(7^3).",
+    "options": [
+      1,
+      9,
+      7,
+      3,
+      0
+    ],
+    "answer": 9,
+    "solution": "Outer cycle: 9, 1. Inner exponent ≡ 1 modulo 2; positive exponent selects position 1, digit 9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P3",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the unit digit of 12^(8^4).",
+    "options": [
+      2,
+      8,
+      6,
+      4,
+      7
+    ],
+    "answer": 6,
+    "solution": "Outer cycle: 2, 4, 8, 6. Inner exponent ≡ 0 modulo 4; positive exponent selects position 4, digit 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P4",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the unit digit of 17^(2^5).",
+    "options": [
+      9,
+      7,
+      2,
+      1,
+      5
+    ],
+    "answer": 1,
+    "solution": "Outer cycle: 7, 9, 3, 1. Inner exponent ≡ 0 modulo 4; positive exponent selects position 4, digit 1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P5",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 23^(3^6).",
+    "options": [
+      9,
+      6,
+      4,
+      5,
+      3
+    ],
+    "answer": 3,
+    "solution": "Outer cycle: 3, 9, 7, 1. Inner exponent ≡ 1 modulo 4; positive exponent selects position 1, digit 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P6",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 28^(4^7).",
+    "options": [
+      6,
+      8,
+      4,
+      7,
+      9
+    ],
+    "answer": 6,
+    "solution": "Outer cycle: 8, 4, 2, 6. Inner exponent ≡ 0 modulo 4; positive exponent selects position 4, digit 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P7",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 34^(5^3).",
+    "options": [
+      6,
+      4,
+      5,
+      3,
+      7
+    ],
+    "answer": 4,
+    "solution": "Outer cycle: 4, 6. Inner exponent ≡ 1 modulo 2; positive exponent selects position 1, digit 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P8",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 39^(6^4).",
+    "options": [
+      9,
+      6,
+      1,
+      4,
+      2
+    ],
+    "answer": 1,
+    "solution": "Outer cycle: 9, 1. Inner exponent ≡ 0 modulo 2; positive exponent selects position 2, digit 1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P9",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 47^(7^5).",
+    "options": [
+      1,
+      7,
+      5,
+      3,
+      4
+    ],
+    "answer": 3,
+    "solution": "Outer cycle: 7, 9, 3, 1. Inner exponent ≡ 3 modulo 4; positive exponent selects position 3, digit 3.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-1-P10",
+    "concept": "QA02-15-1",
+    "type": "Exponent towers and cycle reduction",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 58^(8^6).",
+    "options": [
+      8,
+      7,
+      9,
+      0,
+      6
+    ],
+    "answer": 6,
+    "solution": "Outer cycle: 8, 4, 2, 6. Inner exponent ≡ 0 modulo 4; positive exponent selects position 4, digit 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P1",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers k from 1 through 53 have 8^k ending in 0?",
+    "options": [
+      0,
+      13,
+      14,
+      53,
+      1
+    ],
+    "answer": 0,
+    "solution": "Cycle 8, 4, 2, 6; 13 complete cycles with 0 matches each, plus 0 in the leftover 1 terms. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P2",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers k from 1 through 60 have 9^k ending in 1?",
+    "options": [
+      31,
+      30,
+      60,
+      29,
+      32
+    ],
+    "answer": 30,
+    "solution": "Cycle 9, 1; 30 complete cycles with 1 matches each, plus 0 in the leftover 0 terms. Answer=30.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P3",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers k from 1 through 67 have 12^k ending in 8?",
+    "options": [
+      16,
+      67,
+      17,
+      18,
+      19
+    ],
+    "answer": 17,
+    "solution": "Cycle 2, 4, 8, 6; 16 complete cycles with 1 matches each, plus 1 in the leftover 3 terms. Answer=17.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P4",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "How many integers k from 1 through 74 have 17^k ending in 1?",
+    "options": [
+      19,
+      74,
+      17,
+      18,
+      20
+    ],
+    "answer": 18,
+    "solution": "Cycle 7, 9, 3, 1; 18 complete cycles with 1 matches each, plus 0 in the leftover 2 terms. Answer=18.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P5",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers k from 1 through 81 have 23^k ending in 0?",
+    "options": [
+      20,
+      21,
+      81,
+      1,
+      0
+    ],
+    "answer": 0,
+    "solution": "Cycle 3, 9, 7, 1; 20 complete cycles with 0 matches each, plus 0 in the leftover 1 terms. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P6",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers k from 1 through 88 have 28^k ending in 4?",
+    "options": [
+      22,
+      23,
+      88,
+      21,
+      24
+    ],
+    "answer": 22,
+    "solution": "Cycle 8, 4, 2, 6; 22 complete cycles with 1 matches each, plus 0 in the leftover 0 terms. Answer=22.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P7",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers k from 1 through 95 have 34^k ending in 4?",
+    "options": [
+      47,
+      48,
+      95,
+      49,
+      50
+    ],
+    "answer": 48,
+    "solution": "Cycle 4, 6; 47 complete cycles with 1 matches each, plus 1 in the leftover 1 terms. Answer=48.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P8",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers k from 1 through 102 have 39^k ending in 1?",
+    "options": [
+      52,
+      102,
+      51,
+      50,
+      53
+    ],
+    "answer": 51,
+    "solution": "Cycle 9, 1; 51 complete cycles with 1 matches each, plus 0 in the leftover 0 terms. Answer=51.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P9",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers k from 1 through 109 have 47^k ending in 0?",
+    "options": [
+      27,
+      28,
+      109,
+      0,
+      1
+    ],
+    "answer": 0,
+    "solution": "Cycle 7, 9, 3, 1; 27 complete cycles with 0 matches each, plus 0 in the leftover 1 terms. Answer=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-15-2-P10",
+    "concept": "QA02-15-2",
+    "type": "Unknown exponent from a last-digit condition",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "How many integers k from 1 through 116 have 58^k ending in 4?",
+    "options": [
+      30,
+      116,
+      28,
+      31,
+      29
+    ],
+    "answer": 29,
+    "solution": "Cycle 8, 4, 2, 6; 29 complete cycles with 1 matches each, plus 0 in the leftover 0 terms. Answer=29.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P1",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the last two digits of 13^155, expressed as a number from 0 to 99.",
+    "options": [
+      57,
+      13,
+      7,
+      67,
+      47
+    ],
+    "answer": 57,
+    "solution": "Base is coprime to 100; exponent 155 ≡ 35 (mod 40). Repeated squaring gives 57, i.e. ending 57.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P2",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the last two digits of 17^172, expressed as a number from 0 to 99.",
+    "options": [
+      17,
+      61,
+      1,
+      71,
+      51
+    ],
+    "answer": 61,
+    "solution": "Base is coprime to 100; exponent 172 ≡ 12 (mod 40). Repeated squaring gives 61, i.e. ending 61.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P3",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the last two digits of 19^189, expressed as a number from 0 to 99.",
+    "options": [
+      19,
+      9,
+      79,
+      89,
+      69
+    ],
+    "answer": 79,
+    "solution": "Base is coprime to 100; exponent 189 ≡ 29 (mod 40). Repeated squaring gives 79, i.e. ending 79.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P4",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the last two digits of 21^206, expressed as a number from 0 to 99.",
+    "options": [
+      1,
+      31,
+      11,
+      21,
+      22
+    ],
+    "answer": 21,
+    "solution": "Base is coprime to 100; exponent 206 ≡ 6 (mod 40). Repeated squaring gives 21, i.e. ending 21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P5",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last two digits of 23^223, expressed as a number from 0 to 99.",
+    "options": [
+      23,
+      7,
+      77,
+      57,
+      67
+    ],
+    "answer": 67,
+    "solution": "Base is coprime to 100; exponent 223 ≡ 23 (mod 40). Repeated squaring gives 67, i.e. ending 67.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P6",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last two digits of 27^240, expressed as a number from 0 to 99.",
+    "options": [
+      1,
+      27,
+      11,
+      91,
+      2
+    ],
+    "answer": 1,
+    "solution": "Base is coprime to 100; exponent 240 ≡ 0 (mod 40). Repeated squaring gives 1, i.e. ending 01.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P7",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last two digits of 29^257, expressed as a number from 0 to 99.",
+    "options": [
+      29,
+      9,
+      19,
+      99,
+      10
+    ],
+    "answer": 9,
+    "solution": "Base is coprime to 100; exponent 257 ≡ 17 (mod 40). Repeated squaring gives 9, i.e. ending 09.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P8",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last two digits of 31^274, expressed as a number from 0 to 99.",
+    "options": [
+      31,
+      1,
+      21,
+      11,
+      22
+    ],
+    "answer": 21,
+    "solution": "Base is coprime to 100; exponent 274 ≡ 34 (mod 40). Repeated squaring gives 21, i.e. ending 21.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P9",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last two digits of 37^291, expressed as a number from 0 to 99.",
+    "options": [
+      37,
+      3,
+      23,
+      13,
+      14
+    ],
+    "answer": 13,
+    "solution": "Base is coprime to 100; exponent 291 ≡ 11 (mod 40). Repeated squaring gives 13, i.e. ending 13.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-1-P10",
+    "concept": "QA02-16-1",
+    "type": "Last two digits: coprime bases",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the last two digits of 39^308, expressed as a number from 0 to 99.",
+    "options": [
+      39,
+      1,
+      91,
+      71,
+      81
+    ],
+    "answer": 81,
+    "solution": "Base is coprime to 100; exponent 308 ≡ 28 (mod 40). Repeated squaring gives 81, i.e. ending 81.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P1",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the last two digits of 12^86, expressed as a number from 0 to 99.",
+    "options": [
+      84,
+      12,
+      4,
+      94,
+      74
+    ],
+    "answer": 84,
+    "solution": "Positive-power residue sequence starts 12, 44, 28, 36, 32, 84, 8, 96, 52, 24, 88, 56. Prefix length 0, repeating period 20. Use the exponent offset to get 84, i.e. ending 84.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P2",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the last two digits of 14^97, expressed as a number from 0 to 99.",
+    "options": [
+      14,
+      4,
+      94,
+      5,
+      6
+    ],
+    "answer": 4,
+    "solution": "Positive-power residue sequence starts 14, 96, 44, 16, 24, 36, 4, 56, 84, 76, 64. Prefix length 1, repeating period 10. Use the exponent offset to get 4, i.e. ending 04.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P3",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the last two digits of 15^108, expressed as a number from 0 to 99.",
+    "options": [
+      15,
+      5,
+      25,
+      35,
+      26
+    ],
+    "answer": 25,
+    "solution": "Positive-power residue sequence starts 15, 25, 75. Prefix length 1, repeating period 2. Use the exponent offset to get 25, i.e. ending 25.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P4",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the last two digits of 18^119, expressed as a number from 0 to 99.",
+    "options": [
+      18,
+      2,
+      42,
+      32,
+      22
+    ],
+    "answer": 32,
+    "solution": "Positive-power residue sequence starts 18, 24, 32, 76, 68. Prefix length 1, repeating period 4. Use the exponent offset to get 32, i.e. ending 32.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P5",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two digits of 20^130, expressed as a number from 0 to 99.",
+    "options": [
+      20,
+      10,
+      90,
+      1,
+      0
+    ],
+    "answer": 0,
+    "solution": "Positive-power residue sequence starts 20, 0. Prefix length 1, repeating period 1. Use the exponent offset to get 0, i.e. ending 00.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P6",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two digits of 24^141, expressed as a number from 0 to 99.",
+    "options": [
+      24,
+      4,
+      34,
+      14,
+      25
+    ],
+    "answer": 24,
+    "solution": "Positive-power residue sequence starts 24, 76. Prefix length 0, repeating period 2. Use the exponent offset to get 24, i.e. ending 24.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P7",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two digits of 25^152, expressed as a number from 0 to 99.",
+    "options": [
+      5,
+      25,
+      35,
+      15,
+      26
+    ],
+    "answer": 25,
+    "solution": "Positive-power residue sequence starts 25. Prefix length 0, repeating period 1. Use the exponent offset to get 25, i.e. ending 25.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P8",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two digits of 30^163, expressed as a number from 0 to 99.",
+    "options": [
+      30,
+      10,
+      0,
+      90,
+      1
+    ],
+    "answer": 0,
+    "solution": "Positive-power residue sequence starts 30, 0. Prefix length 1, repeating period 1. Use the exponent offset to get 0, i.e. ending 00.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P9",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two digits of 35^174, expressed as a number from 0 to 99.",
+    "options": [
+      35,
+      5,
+      15,
+      25,
+      26
+    ],
+    "answer": 25,
+    "solution": "Positive-power residue sequence starts 35, 25, 75. Prefix length 1, repeating period 2. Use the exponent offset to get 25, i.e. ending 25.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-16-2-P10",
+    "concept": "QA02-16-2",
+    "type": "Last two digits: noncoprime bases",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the last two digits of 40^185, expressed as a number from 0 to 99.",
+    "options": [
+      40,
+      10,
+      90,
+      1,
+      0
+    ],
+    "answer": 0,
+    "solution": "Positive-power residue sequence starts 40, 0. Prefix length 1, repeating period 1. Use the exponent offset to get 0, i.e. ending 00.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P1",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the unit digit of 8+8²+…+8^95.",
+    "options": [
+      4,
+      0,
+      5,
+      2,
+      6
+    ],
+    "answer": 4,
+    "solution": "Cycle 8, 4, 2, 6 has sum 20; 23 full cycles and 3 leftover terms with sum 14. Total residue=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P2",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the unit digit of 9+9²+…+9^108.",
+    "options": [
+      8,
+      0,
+      1,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "Cycle 9, 1 has sum 10; 54 full cycles and 0 leftover terms with sum 0. Total residue=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P3",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the unit digit of 12+12²+…+12^121.",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "answer": 2,
+    "solution": "Cycle 2, 4, 8, 6 has sum 20; 30 full cycles and 1 leftover terms with sum 2. Total residue=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P4",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Medium",
+    "expected": 45,
+    "prompt": "Find the unit digit of 17+17²+…+17^134.",
+    "options": [
+      0,
+      4,
+      9,
+      6,
+      7
+    ],
+    "answer": 6,
+    "solution": "Cycle 7, 9, 3, 1 has sum 20; 33 full cycles and 2 leftover terms with sum 16. Total residue=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P5",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 23+23²+…+23^147.",
+    "options": [
+      0,
+      7,
+      1,
+      2,
+      9
+    ],
+    "answer": 9,
+    "solution": "Cycle 3, 9, 7, 1 has sum 20; 36 full cycles and 3 leftover terms with sum 19. Total residue=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P6",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 28+28²+…+28^160.",
+    "options": [
+      0,
+      6,
+      1,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "Cycle 8, 4, 2, 6 has sum 20; 40 full cycles and 0 leftover terms with sum 0. Total residue=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P7",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 34+34²+…+34^173.",
+    "options": [
+      0,
+      4,
+      3,
+      5,
+      6
+    ],
+    "answer": 4,
+    "solution": "Cycle 4, 6 has sum 10; 86 full cycles and 1 leftover terms with sum 4. Total residue=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P8",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 39+39²+…+39^186.",
+    "options": [
+      6,
+      1,
+      0,
+      2,
+      3
+    ],
+    "answer": 0,
+    "solution": "Cycle 9, 1 has sum 10; 93 full cycles and 0 leftover terms with sum 0. Total residue=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P9",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 47+47²+…+47^199.",
+    "options": [
+      0,
+      3,
+      1,
+      9,
+      2
+    ],
+    "answer": 9,
+    "solution": "Cycle 7, 9, 3, 1 has sum 20; 49 full cycles and 3 leftover terms with sum 19. Total residue=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-1-P10",
+    "concept": "QA02-17-1",
+    "type": "Sum of consecutive powers by cycle blocks",
+    "difficulty": "Hard",
+    "expected": 55,
+    "prompt": "Find the unit digit of 58+58²+…+58^212.",
+    "options": [
+      2,
+      6,
+      1,
+      3,
+      0
+    ],
+    "answer": 0,
+    "solution": "Cycle 8, 4, 2, 6 has sum 20; 53 full cycles and 0 leftover terms with sum 0. Total residue=0.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P1",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero digit of 20 × 45 × 55 × 12.",
+    "options": [
+      4,
+      7,
+      0,
+      2,
+      1
+    ],
+    "answer": 4,
+    "solution": "Counts of 2 and 5: 4, 3; cancel 3 pairs. Remaining coprime product has unit digit 7. Restore 2^1×5^0; answer=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P2",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero digit of 22 × 50 × 65 × 13.",
+    "options": [
+      9,
+      5,
+      0,
+      1,
+      2
+    ],
+    "answer": 5,
+    "solution": "Counts of 2 and 5: 2, 3; cancel 2 pairs. Remaining coprime product has unit digit 9. Restore 2^0×5^1; answer=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P3",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero digit of 24 × 55 × 75 × 14.",
+    "options": [
+      3,
+      0,
+      6,
+      2,
+      1
+    ],
+    "answer": 6,
+    "solution": "Counts of 2 and 5: 4, 3; cancel 3 pairs. Remaining coprime product has unit digit 3. Restore 2^1×5^0; answer=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P4",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Medium",
+    "expected": 55,
+    "prompt": "Find the last nonzero digit of 26 × 60 × 85 × 15.",
+    "options": [
+      0,
+      1,
+      3,
+      9,
+      2
+    ],
+    "answer": 9,
+    "solution": "Counts of 2 and 5: 3, 3; cancel 3 pairs. Remaining coprime product has unit digit 9. Restore 2^0×5^0; answer=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P5",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero digit of 28 × 65 × 95 × 16.",
+    "options": [
+      9,
+      0,
+      6,
+      1,
+      4
+    ],
+    "answer": 4,
+    "solution": "Counts of 2 and 5: 6, 2; cancel 2 pairs. Remaining coprime product has unit digit 9. Restore 2^4×5^0; answer=4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P6",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero digit of 30 × 70 × 105 × 17.",
+    "options": [
+      5,
+      7,
+      0,
+      1,
+      2
+    ],
+    "answer": 5,
+    "solution": "Counts of 2 and 5: 2, 3; cancel 2 pairs. Remaining coprime product has unit digit 7. Restore 2^0×5^1; answer=5.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P7",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero digit of 32 × 75 × 115 × 18.",
+    "options": [
+      1,
+      8,
+      0,
+      3,
+      9
+    ],
+    "answer": 8,
+    "solution": "Counts of 2 and 5: 6, 3; cancel 3 pairs. Remaining coprime product has unit digit 1. Restore 2^3×5^0; answer=8.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P8",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero digit of 34 × 80 × 125 × 19.",
+    "options": [
+      3,
+      0,
+      6,
+      2,
+      1
+    ],
+    "answer": 6,
+    "solution": "Counts of 2 and 5: 5, 4; cancel 4 pairs. Remaining coprime product has unit digit 3. Restore 2^1×5^0; answer=6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P9",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero digit of 36 × 85 × 135 × 20.",
+    "options": [
+      1,
+      0,
+      3,
+      2,
+      4
+    ],
+    "answer": 2,
+    "solution": "Counts of 2 and 5: 4, 3; cancel 3 pairs. Remaining coprime product has unit digit 1. Restore 2^1×5^0; answer=2.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-2-P10",
+    "concept": "QA02-17-2",
+    "type": "Last digits after removing trailing zeros from a product",
+    "difficulty": "Hard",
+    "expected": 65,
+    "prompt": "Find the last nonzero digit of 38 × 90 × 145 × 21.",
+    "options": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "answer": 9,
+    "solution": "Counts of 2 and 5: 2, 2; cancel 2 pairs. Remaining coprime product has unit digit 9. Restore 2^0×5^0; answer=9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P1",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the unit digit of 8^(5!).",
+    "options": [
+      6,
+      8,
+      5,
+      7,
+      9
+    ],
+    "answer": 6,
+    "solution": "5! ≡ 0 (mod 4); cycle 8, 4, 2, 6 selects digit 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P2",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the unit digit of 9^(6!).",
+    "options": [
+      9,
+      1,
+      6,
+      2,
+      3
+    ],
+    "answer": 1,
+    "solution": "6! ≡ 0 (mod 2); cycle 9, 1 selects digit 1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P3",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the unit digit of 12^(7!).",
+    "options": [
+      8,
+      2,
+      6,
+      7,
+      9
+    ],
+    "answer": 6,
+    "solution": "7! ≡ 0 (mod 4); cycle 2, 4, 8, 6 selects digit 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P4",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Medium",
+    "expected": 50,
+    "prompt": "Find the unit digit of 17^(1!).",
+    "options": [
+      1,
+      9,
+      8,
+      7,
+      0
+    ],
+    "answer": 7,
+    "solution": "1! ≡ 1 (mod 4); cycle 7, 9, 3, 1 selects digit 7.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P5",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the unit digit of 23^(2!).",
+    "options": [
+      1,
+      3,
+      2,
+      7,
+      9
+    ],
+    "answer": 9,
+    "solution": "2! ≡ 2 (mod 4); cycle 3, 9, 7, 1 selects digit 9.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P6",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the unit digit of 28^(3!).",
+    "options": [
+      4,
+      2,
+      8,
+      3,
+      5
+    ],
+    "answer": 4,
+    "solution": "3! ≡ 2 (mod 4); cycle 8, 4, 2, 6 selects digit 4.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P7",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the unit digit of 34^(4!).",
+    "options": [
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "answer": 6,
+    "solution": "4! ≡ 0 (mod 2); cycle 4, 6 selects digit 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P8",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the unit digit of 39^(5!).",
+    "options": [
+      9,
+      5,
+      1,
+      2,
+      3
+    ],
+    "answer": 1,
+    "solution": "5! ≡ 0 (mod 2); cycle 9, 1 selects digit 1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P9",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the unit digit of 47^(6!).",
+    "options": [
+      9,
+      7,
+      6,
+      1,
+      2
+    ],
+    "answer": 1,
+    "solution": "6! ≡ 0 (mod 4); cycle 7, 9, 3, 1 selects digit 1.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  },
+  {
+    "id": "QA02-17-3-P10",
+    "concept": "QA02-17-3",
+    "type": "Cyclicity with factorial exponents",
+    "difficulty": "Hard",
+    "expected": 60,
+    "prompt": "Find the unit digit of 58^(7!).",
+    "options": [
+      2,
+      8,
+      7,
+      9,
+      6
+    ],
+    "answer": 6,
+    "solution": "7! ≡ 0 (mod 4); cycle 8, 4, 2, 6 selects digit 6.",
+    "source": "original-training",
+    "reviewStatus": "reference-checked"
+  }
+]
