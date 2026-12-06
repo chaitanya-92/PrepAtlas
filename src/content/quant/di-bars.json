@@ -1,0 +1,956 @@
+[
+  {
+    "id": "QA07-08",
+    "title": "Single bar graphs",
+    "concepts": [
+      {
+        "id": "QA07-08-1",
+        "title": "Single bars: scale and aggregation",
+        "clue": "Read the numerical axis, unit and category labels.",
+        "explanation": "A bar's length represents its value on a common baseline. Add only the requested categories.",
+        "method": "Read tick spacing and units, then sum selected bars.",
+        "shortcut": "Use differences from a convenient round number.",
+        "trap": "Do not infer values from area or a truncated baseline.",
+        "seconds": 40,
+        "example": "Monthly dispatches: the bar chart shows counts for four categories. All values are individual units. Find the combined count for Jan and Mar.",
+        "answer": "195",
+        "solution": "60+135=195.",
+        "variant": {
+          "question": "Regional orders: the bar chart shows counts for four categories. All values are individual units. Find the total across all four categories.",
+          "answer": "490",
+          "solution": "175+125+80+110=490."
+        },
+        "advanced": {
+          "question": "Library visits: the bar chart shows counts for four categories. All values are individual units. Find the combined count for Mon and Wed. Data: Category | Count; Mon | 100; Tue | 215; Wed | 160; Thu | 145",
+          "answer": "260",
+          "solution": "100+160=260."
+        },
+        "check": {
+          "question": "Course registrations: the bar chart shows counts for four categories. All values are individual units. Find the total across all four categories.",
+          "answer": "750",
+          "feedback": "120+195+255+180=750."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-bar-single",
+            "cells": [
+              [
+                "Category",
+                "Count"
+              ],
+              [
+                "Jan",
+                "60"
+              ],
+              [
+                "Feb",
+                "90"
+              ],
+              [
+                "Mar",
+                "135"
+              ],
+              [
+                "Apr",
+                "75"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-bar-single",
+            "cells": [
+              [
+                "Category",
+                "Count"
+              ],
+              [
+                "North",
+                "175"
+              ],
+              [
+                "South",
+                "125"
+              ],
+              [
+                "East",
+                "80"
+              ],
+              [
+                "West",
+                "110"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-bar-single",
+            "cells": [
+              [
+                "Category",
+                "Count"
+              ],
+              [
+                "Course A",
+                "120"
+              ],
+              [
+                "Course B",
+                "195"
+              ],
+              [
+                "Course C",
+                "255"
+              ],
+              [
+                "Course D",
+                "180"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-08-2",
+        "title": "Single bars: comparisons and shares",
+        "clue": "A category is compared with a maximum or with the total.",
+        "explanation": "Relative shortfall uses the reference category as denominator; share uses the sum.",
+        "method": "Find the relevant bar values and calculate the stated comparison.",
+        "shortcut": "When values share a common factor, cancel it first.",
+        "trap": "A difference and a percentage difference are not interchangeable.",
+        "seconds": 45,
+        "example": "Monthly dispatches: the bar chart shows counts for four categories. All values are individual units. Which category has the greatest count?",
+        "answer": "Mar",
+        "solution": "Compare 60, 90, 135, 75; largest is Mar.",
+        "variant": {
+          "question": "Regional orders: the bar chart shows counts for four categories. All values are individual units. What percentage of the overall count belongs to South? Round to two decimals.",
+          "answer": "25.51",
+          "solution": "125/490×100 ≈ 25.51%."
+        },
+        "advanced": {
+          "question": "Library visits: the bar chart shows counts for four categories. All values are individual units. Which category has the greatest count? Data: Category | Count; Mon | 100; Tue | 215; Wed | 160; Thu | 145",
+          "answer": "Tue",
+          "solution": "Compare 100, 215, 160, 145; largest is Tue."
+        },
+        "check": {
+          "question": "Course registrations: the bar chart shows counts for four categories. All values are individual units. What percentage of the overall count belongs to Course B? Round to two decimals.",
+          "answer": "26",
+          "feedback": "195/750×100 ≈ 26%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-bar-single",
+            "cells": [
+              [
+                "Category",
+                "Count"
+              ],
+              [
+                "Jan",
+                "60"
+              ],
+              [
+                "Feb",
+                "90"
+              ],
+              [
+                "Mar",
+                "135"
+              ],
+              [
+                "Apr",
+                "75"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-bar-single",
+            "cells": [
+              [
+                "Category",
+                "Count"
+              ],
+              [
+                "North",
+                "175"
+              ],
+              [
+                "South",
+                "125"
+              ],
+              [
+                "East",
+                "80"
+              ],
+              [
+                "West",
+                "110"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-bar-single",
+            "cells": [
+              [
+                "Category",
+                "Count"
+              ],
+              [
+                "Course A",
+                "120"
+              ],
+              [
+                "Course B",
+                "195"
+              ],
+              [
+                "Course C",
+                "255"
+              ],
+              [
+                "Course D",
+                "180"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-09",
+    "title": "Grouped bar graphs",
+    "concepts": [
+      {
+        "id": "QA07-09-1",
+        "title": "Grouped bars: year-to-year change",
+        "clue": "Two series appear side by side for each category.",
+        "explanation": "Absolute change = later − earlier; relative change = 100×change/earlier.",
+        "method": "Match series by legend, compare within a category.",
+        "shortcut": "Compare ratios by cross multiplication when only ranking is asked.",
+        "trap": "Do not mistake the later value for the earlier baseline.",
+        "seconds": 45,
+        "example": "Monthly dispatches in two years, 2025 and 2026. The grouped bars show counts. By how many did Feb increase from 2025 to 2026?",
+        "answer": "24",
+        "solution": "144−120=24.",
+        "variant": {
+          "question": "Regional orders in two years, 2025 and 2026. The grouped bars show counts. Find the percentage increase for North (round to two decimals).",
+          "answer": "10",
+          "solution": "(88−80)/80×100=10%."
+        },
+        "advanced": {
+          "question": "Library visits in two years, 2025 and 2026. The grouped bars show counts. By how many did Tue increase from 2025 to 2026? Data: Category | 2025 | 2026; Mon | 100 | 120; Tue | 200 | 220; Wed | 300 | 405; Thu | 400 | 460",
+          "answer": "20",
+          "solution": "220−200=20."
+        },
+        "check": {
+          "question": "Course registrations in two years, 2025 and 2026. The grouped bars show counts. Find the percentage increase for Course A (round to two decimals).",
+          "answer": "15",
+          "feedback": "(138−120)/120×100=15%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-bar-grouped",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Jan",
+                "60",
+                "75"
+              ],
+              [
+                "Feb",
+                "120",
+                "144"
+              ],
+              [
+                "Mar",
+                "180",
+                "207"
+              ],
+              [
+                "Apr",
+                "240",
+                "264"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-bar-grouped",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "North",
+                "80",
+                "88"
+              ],
+              [
+                "South",
+                "160",
+                "208"
+              ],
+              [
+                "East",
+                "240",
+                "288"
+              ],
+              [
+                "West",
+                "320",
+                "368"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-bar-grouped",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Course A",
+                "120",
+                "138"
+              ],
+              [
+                "Course B",
+                "240",
+                "288"
+              ],
+              [
+                "Course C",
+                "360",
+                "396"
+              ],
+              [
+                "Course D",
+                "480",
+                "672"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-09-2",
+        "title": "Grouped bars: comparison across categories",
+        "clue": "Multiple categories have distinct growth rates.",
+        "explanation": "Compare each later/earlier ratio or total as the question requires.",
+        "method": "Find a common comparison measure before ranking.",
+        "shortcut": "A larger increase in units may mean a smaller percentage increase.",
+        "trap": "Do not compare different denominators without normalising.",
+        "seconds": 55,
+        "example": "Monthly dispatches in two years, 2025 and 2026. The grouped bars show counts. Which category recorded the greatest percentage growth?",
+        "answer": "Jan",
+        "solution": "Growth rates in category order: 25, 20, 15, 10%. Largest belongs to Jan.",
+        "variant": {
+          "question": "Regional orders in two years, 2025 and 2026. The grouped bars show counts. Find the increase in the combined count from 2025 to 2026.",
+          "answer": "152",
+          "solution": "Combined later minus combined earlier = 952−800=152."
+        },
+        "advanced": {
+          "question": "Library visits in two years, 2025 and 2026. The grouped bars show counts. Which category recorded the greatest percentage growth? Data: Category | 2025 | 2026; Mon | 100 | 120; Tue | 200 | 220; Wed | 300 | 405; Thu | 400 | 460",
+          "answer": "Wed",
+          "solution": "Growth rates in category order: 20, 10, 35, 15%. Largest belongs to Wed."
+        },
+        "check": {
+          "question": "Course registrations in two years, 2025 and 2026. The grouped bars show counts. Find the increase in the combined count from 2025 to 2026.",
+          "answer": "294",
+          "feedback": "Combined later minus combined earlier = 1494−1200=294."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-bar-grouped",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Jan",
+                "60",
+                "75"
+              ],
+              [
+                "Feb",
+                "120",
+                "144"
+              ],
+              [
+                "Mar",
+                "180",
+                "207"
+              ],
+              [
+                "Apr",
+                "240",
+                "264"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-bar-grouped",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "North",
+                "80",
+                "88"
+              ],
+              [
+                "South",
+                "160",
+                "208"
+              ],
+              [
+                "East",
+                "240",
+                "288"
+              ],
+              [
+                "West",
+                "320",
+                "368"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-bar-grouped",
+            "cells": [
+              [
+                "Category",
+                "2025",
+                "2026"
+              ],
+              [
+                "Course A",
+                "120",
+                "138"
+              ],
+              [
+                "Course B",
+                "240",
+                "288"
+              ],
+              [
+                "Course C",
+                "360",
+                "396"
+              ],
+              [
+                "Course D",
+                "480",
+                "672"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-10",
+    "title": "Stacked bar graphs",
+    "concepts": [
+      {
+        "id": "QA07-10-1",
+        "title": "Stacked bars: components and totals",
+        "clue": "Each bar is split into additive segments.",
+        "explanation": "Total equals sum of segment magnitudes; a segment share divides by that bar's total.",
+        "method": "Read component lengths rather than cumulative top coordinates.",
+        "shortcut": "Subtract previous cumulative boundary from the next if only boundaries are labelled.",
+        "trap": "The top coordinate is not the value of the upper segment.",
+        "seconds": 50,
+        "example": "Monthly dispatches: each stacked bar separates online and offline counts. Its full height is the total. Find the combined online and offline count for Jan.",
+        "answer": "90",
+        "solution": "60+30=90.",
+        "variant": {
+          "question": "Regional orders: each stacked bar separates online and offline counts. Its full height is the total. Find the offline count for South.",
+          "answer": "60",
+          "solution": "Read the offline segment for South: 60."
+        },
+        "advanced": {
+          "question": "Library visits: each stacked bar separates online and offline counts. Its full height is the total. Find the combined online and offline count for Mon. Data: Category | Online | Offline; Mon | 100 | 60; Tue | 175 | 75; Wed | 135 | 150; Thu | 200 | 110",
+          "answer": "160",
+          "solution": "100+60=160."
+        },
+        "check": {
+          "question": "Course registrations: each stacked bar separates online and offline counts. Its full height is the total. Find the offline count for Course B.",
+          "answer": "90",
+          "feedback": "Read the offline segment for Course B: 90."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-bar-stacked",
+            "cells": [
+              [
+                "Category",
+                "Online",
+                "Offline"
+              ],
+              [
+                "Jan",
+                "60",
+                "30"
+              ],
+              [
+                "Feb",
+                "105",
+                "45"
+              ],
+              [
+                "Mar",
+                "75",
+                "90"
+              ],
+              [
+                "Apr",
+                "120",
+                "60"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-bar-stacked",
+            "cells": [
+              [
+                "Category",
+                "Online",
+                "Offline"
+              ],
+              [
+                "North",
+                "80",
+                "45"
+              ],
+              [
+                "South",
+                "140",
+                "60"
+              ],
+              [
+                "East",
+                "105",
+                "120"
+              ],
+              [
+                "West",
+                "160",
+                "85"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-bar-stacked",
+            "cells": [
+              [
+                "Category",
+                "Online",
+                "Offline"
+              ],
+              [
+                "Course A",
+                "120",
+                "75"
+              ],
+              [
+                "Course B",
+                "210",
+                "90"
+              ],
+              [
+                "Course C",
+                "165",
+                "180"
+              ],
+              [
+                "Course D",
+                "240",
+                "135"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-10-2",
+        "title": "Stacked bars: cross-category composition",
+        "clue": "Components can vary independently of total size.",
+        "explanation": "Compare component totals across categories or calculate composition shares.",
+        "method": "Read only the requested segments, then combine or normalise.",
+        "shortcut": "A higher component amount need not mean a higher share.",
+        "trap": "Never add percentages across unequal bases.",
+        "seconds": 55,
+        "example": "Monthly dispatches: each stacked bar separates online and offline counts. Its full height is the total. Find the total online count across all categories.",
+        "answer": "360",
+        "solution": "Sum online segments: 60+105+75+120=360.",
+        "variant": {
+          "question": "Regional orders: each stacked bar separates online and offline counts. Its full height is the total. What percentage of East's total is offline? Round to two decimals.",
+          "answer": "53.33",
+          "solution": "Offline share = 120/225×100 ≈ 53.33%."
+        },
+        "advanced": {
+          "question": "Library visits: each stacked bar separates online and offline counts. Its full height is the total. Find the total online count across all categories. Data: Category | Online | Offline; Mon | 100 | 60; Tue | 175 | 75; Wed | 135 | 150; Thu | 200 | 110",
+          "answer": "610",
+          "solution": "Sum online segments: 100+175+135+200=610."
+        },
+        "check": {
+          "question": "Course registrations: each stacked bar separates online and offline counts. Its full height is the total. What percentage of Course C's total is offline? Round to two decimals.",
+          "answer": "52.17",
+          "feedback": "Offline share = 180/345×100 ≈ 52.17%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-bar-stacked",
+            "cells": [
+              [
+                "Category",
+                "Online",
+                "Offline"
+              ],
+              [
+                "Jan",
+                "60",
+                "30"
+              ],
+              [
+                "Feb",
+                "105",
+                "45"
+              ],
+              [
+                "Mar",
+                "75",
+                "90"
+              ],
+              [
+                "Apr",
+                "120",
+                "60"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-bar-stacked",
+            "cells": [
+              [
+                "Category",
+                "Online",
+                "Offline"
+              ],
+              [
+                "North",
+                "80",
+                "45"
+              ],
+              [
+                "South",
+                "140",
+                "60"
+              ],
+              [
+                "East",
+                "105",
+                "120"
+              ],
+              [
+                "West",
+                "160",
+                "85"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-bar-stacked",
+            "cells": [
+              [
+                "Category",
+                "Online",
+                "Offline"
+              ],
+              [
+                "Course A",
+                "120",
+                "75"
+              ],
+              [
+                "Course B",
+                "210",
+                "90"
+              ],
+              [
+                "Course C",
+                "165",
+                "180"
+              ],
+              [
+                "Course D",
+                "240",
+                "135"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "QA07-11",
+    "title": "Percentage stacked bar graphs",
+    "concepts": [
+      {
+        "id": "QA07-11-1",
+        "title": "100% stacked bars: converting shares to counts",
+        "clue": "Every bar totals 100%, but group sizes may differ.",
+        "explanation": "Actual count = percentage×group total/100.",
+        "method": "Obtain group totals from the context, then convert proportions into counts.",
+        "shortcut": "Cancel common factors before multiplication.",
+        "trap": "Equal percentage heights do not imply equal counts.",
+        "seconds": 50,
+        "example": "Monthly dispatches: 100% stacked bars show success percentages. Group totals: Jan = 300; Feb = 600; Mar = 900; Apr = 1200. All percentages are exact. How many successful records belong to Jan?",
+        "answer": "60",
+        "solution": "20% of 300=60.",
+        "variant": {
+          "question": "Regional orders: 100% stacked bars show success percentages. Group totals: North = 1600; South = 1200; East = 800; West = 400. All percentages are exact. How many other (not successful) records belong to South?",
+          "answer": "660",
+          "solution": "55% of 1200=660."
+        },
+        "advanced": {
+          "question": "Library visits: 100% stacked bars show success percentages. Group totals: Mon = 500; Tue = 1000; Wed = 1500; Thu = 2000. All percentages are exact. How many successful records belong to Mon? Data: Category | Successful | Other; Mon | 30 | 70; Tue | 40 | 60; Wed | 45 | 55; Thu | 50 | 50",
+          "answer": "150",
+          "solution": "30% of 500=150."
+        },
+        "check": {
+          "question": "Course registrations: 100% stacked bars show success percentages. Group totals: Course A = 2400; Course B = 1800; Course C = 1200; Course D = 600. All percentages are exact. How many other (not successful) records belong to Course B?",
+          "answer": "1170",
+          "feedback": "65% of 1800=1170."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-bar-percent",
+            "cells": [
+              [
+                "Category",
+                "Successful",
+                "Other"
+              ],
+              [
+                "Jan",
+                "20",
+                "80"
+              ],
+              [
+                "Feb",
+                "50",
+                "50"
+              ],
+              [
+                "Mar",
+                "35",
+                "65"
+              ],
+              [
+                "Apr",
+                "60",
+                "40"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-bar-percent",
+            "cells": [
+              [
+                "Category",
+                "Successful",
+                "Other"
+              ],
+              [
+                "North",
+                "25",
+                "75"
+              ],
+              [
+                "South",
+                "45",
+                "55"
+              ],
+              [
+                "East",
+                "40",
+                "60"
+              ],
+              [
+                "West",
+                "55",
+                "45"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-bar-percent",
+            "cells": [
+              [
+                "Category",
+                "Successful",
+                "Other"
+              ],
+              [
+                "Course A",
+                "35",
+                "65"
+              ],
+              [
+                "Course B",
+                "35",
+                "65"
+              ],
+              [
+                "Course C",
+                "35",
+                "65"
+              ],
+              [
+                "Course D",
+                "45",
+                "55"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "id": "QA07-11-2",
+        "title": "100% stacked bars: weighted shares and comparison",
+        "clue": "Combine percentages from groups with different sizes.",
+        "explanation": "Combined share = total component count / combined group count ×100.",
+        "method": "Convert each share to a count and aggregate.",
+        "shortcut": "Cross-multiply to compare counts without computing all products.",
+        "trap": "Do not average percentages unless group totals match.",
+        "seconds": 65,
+        "example": "Monthly dispatches: 100% stacked bars show success percentages. Group totals: Jan = 300; Feb = 600; Mar = 900; Apr = 1200. All percentages are exact. Which category has the most successful records (count, not percentage)?",
+        "answer": "Apr",
+        "solution": "Successful counts in category order: 60, 300, 315, 720; largest belongs to Apr.",
+        "variant": {
+          "question": "Regional orders: 100% stacked bars show success percentages. Group totals: North = 1600; South = 1200; East = 800; West = 400. All percentages are exact. Find the overall success percentage across all groups, rounded to two decimals.",
+          "answer": "37",
+          "solution": "Total successes 1480; total records 4000. 1480/4000×100 ≈ 37%."
+        },
+        "advanced": {
+          "question": "Library visits: 100% stacked bars show success percentages. Group totals: Mon = 500; Tue = 1000; Wed = 1500; Thu = 2000. All percentages are exact. Which category has the most successful records (count, not percentage)? Data: Category | Successful | Other; Mon | 30 | 70; Tue | 40 | 60; Wed | 45 | 55; Thu | 50 | 50",
+          "answer": "Thu",
+          "solution": "Successful counts in category order: 150, 400, 675, 1000; largest belongs to Thu."
+        },
+        "check": {
+          "question": "Course registrations: 100% stacked bars show success percentages. Group totals: Course A = 2400; Course B = 1800; Course C = 1200; Course D = 600. All percentages are exact. Find the overall success percentage across all groups, rounded to two decimals.",
+          "answer": "36",
+          "feedback": "Total successes 2160; total records 6000. 2160/6000×100 ≈ 36%."
+        },
+        "diagrams": {
+          "example": {
+            "layout": "di-bar-percent",
+            "cells": [
+              [
+                "Category",
+                "Successful",
+                "Other"
+              ],
+              [
+                "Jan",
+                "20",
+                "80"
+              ],
+              [
+                "Feb",
+                "50",
+                "50"
+              ],
+              [
+                "Mar",
+                "35",
+                "65"
+              ],
+              [
+                "Apr",
+                "60",
+                "40"
+              ]
+            ]
+          },
+          "variant": {
+            "layout": "di-bar-percent",
+            "cells": [
+              [
+                "Category",
+                "Successful",
+                "Other"
+              ],
+              [
+                "North",
+                "25",
+                "75"
+              ],
+              [
+                "South",
+                "45",
+                "55"
+              ],
+              [
+                "East",
+                "40",
+                "60"
+              ],
+              [
+                "West",
+                "55",
+                "45"
+              ]
+            ]
+          },
+          "check": {
+            "layout": "di-bar-percent",
+            "cells": [
+              [
+                "Category",
+                "Successful",
+                "Other"
+              ],
+              [
+                "Course A",
+                "35",
+                "65"
+              ],
+              [
+                "Course B",
+                "35",
+                "65"
+              ],
+              [
+                "Course C",
+                "35",
+                "65"
+              ],
+              [
+                "Course D",
+                "45",
+                "55"
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
