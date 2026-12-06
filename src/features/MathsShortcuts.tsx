@@ -1,0 +1,10 @@
+import {useState} from 'react';
+import {ArrowRight,AlertTriangle} from 'lucide-react';
+import shortcuts from '../content/maths-shortcuts.json';
+export function MathsShortcuts({print=false}:{print?:boolean}){
+ const [query,setQuery]=useState('');const [category,setCategory]=useState('All');const [revealed,setRevealed]=useState<Record<string,boolean>>({});
+ const categories=['All',...new Set(shortcuts.map(s=>s.category))];
+ const visible=print?shortcuts:shortcuts.filter(s=>(category==='All'||s.category===category)&&[s.title,s.rule,s.category].join(' ').toLowerCase().includes(query.toLowerCase().trim()));
+ return <section className="maths-shortcuts"><h2>Maths calculation shortcuts</h2><p>Exact mental calculations for CET speed. Learn the rule, follow the worked calculation, then solve a fresh example without a calculator.</p>{!print&&<><label>Find a shortcut<input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search multiplication, percentage, square…"/></label><div className="shortcut-filters" role="group" aria-label="Shortcut categories">{categories.map(c=><button key={c} type="button" className={category===c?'selected':'secondary'} aria-pressed={category===c} onClick={()=>setCategory(c)}>{c}</button>)}</div><small>{visible.length}/{shortcuts.length} techniques</small></>}
+ <div className="shortcut-grid">{visible.map(s=><article key={s.id} className="shortcut-card"><small>{s.category}</small><h3>{s.title}</h3><p>{s.rule}</p><div className="shortcut-trace"><strong>{s.example}</strong><ArrowRight size={15}/><span>{s.working}</span></div><p className="shortcut-trap"><AlertTriangle size={13}/><span>{s.trap}</span></p><div className="shortcut-practice"><small>TRY FROM MEMORY</small><strong>{s.question}</strong>{print||revealed[s.id]?<><p className="shortcut-answer">{s.answer} · {s.solution}</p>{!print&&<button className="secondary" onClick={()=>setRevealed(r=>({...r,[s.id]:false}))}>Hide answer</button>}</>:<button className="secondary" onClick={()=>setRevealed(r=>({...r,[s.id]:true}))}>Reveal answer</button>}</div></article>)}</div>{!visible.length&&<p>No matching shortcuts.</p>}</section>
+}
