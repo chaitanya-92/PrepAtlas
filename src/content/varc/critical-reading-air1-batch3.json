@@ -73,7 +73,7 @@
       "Checks should continue on heavily used machines."
     ],
     "answer": "Total operating time increased after accounting for check time.",
-    "solution": "The net operating-time inference draws on stoppage and check-time data, then supports continuation under the demand condition. The final recommendation is limited to heavily used machines.",
+    "solution": "The net operating-time calculation is an intermediate conclusion inferred from stoppage and checking-time observations. It then supports the recommendation given the conditional value of more operating time when demand exceeds capacity; the passage does not independently establish that demand condition for every machine.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -244,7 +244,7 @@
     "type": "Valid deduction and must-be-true inference",
     "concept": "VARC-CR-2-2",
     "difficulty": "Hard",
-    "prompt": "All contracts classified as high risk require an independent review. Some independently reviewed contracts are renewed. No contract renewed under the emergency procedure was independently reviewed. Which must be true?",
+    "prompt": "Every contract classified as high risk must have completed an independent review before renewal by any procedure. Some independently reviewed contracts are renewed. No contract renewed under the emergency procedure has completed an independent review. Which must be true?",
     "options": [
       "Every independently reviewed contract was high risk.",
       "Some high-risk contracts were renewed.",
@@ -253,7 +253,7 @@
       "No high-risk contract was renewed under the emergency procedure."
     ],
     "answer": "No high-risk contract was renewed under the emergency procedure.",
-    "solution": "High risk implies review, whereas emergency renewal implies no review. They cannot overlap. The some-reviewed-and-renewed premise does not establish that the renewed contracts were high risk.",
+    "solution": "A renewed high-risk contract must have undergone the review. Emergency renewal excludes completed review, so no high-risk contract was renewed by that procedure. The existence of some reviewed renewals does not establish any high-risk renewals, and the rule cannot be reversed.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -388,12 +388,12 @@
     "options": [
       "The immediate feedback contains more words.",
       "Immediate-feedback users report remembering the advice.",
-      "With equal practice time and comparable learners randomly allocated, immediate-feedback users correct more errors on a delayed unfamiliar task than delayed-feedback users.",
+      "With feedback content and practice time held equal, randomly assigned immediate-feedback learners correct more errors on a delayed unfamiliar task than delayed-feedback learners.",
       "Learners prefer immediate feedback.",
       "Immediate-feedback users finish their next attempt faster."
     ],
-    "answer": "With equal practice time and comparable learners randomly allocated, immediate-feedback users correct more errors on a delayed unfamiliar task than delayed-feedback users.",
-    "solution": "Delayed unfamiliar performance tests retention and transfer; equal time and allocation help isolate feedback timing. Next-attempt speed, preference, length and recall reports do not demonstrate later correction.",
+    "answer": "With feedback content and practice time held equal, randomly assigned immediate-feedback learners correct more errors on a delayed unfamiliar task than delayed-feedback learners.",
+    "solution": "Random allocation and equal practice time and feedback content isolate feedback timing more directly. The delayed unfamiliar task tests later transfer and error correction rather than immediate speed, preferences, feedback length or reported recall.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -429,11 +429,11 @@
       "The training includes more examples.",
       "The course is shorter than earlier training.",
       "Participants report enjoying the course.",
-      "Participants are reassigned to much simpler tasks after training, and comparable output per unit of task difficulty does not improve.",
+      "Participants receive much simpler assignments after training, while their output per hour on equivalent tasks remains unchanged.",
       "Participants receive the same salary."
     ],
-    "answer": "Participants are reassigned to much simpler tasks after training, and comparable output per unit of task difficulty does not improve.",
-    "solution": "Task mix can explain additional completions without improved productivity. Other facts may affect satisfaction or cost but do not establish the observed throughput's alternative cause.",
+    "answer": "Participants receive much simpler assignments after training, while their output per hour on equivalent tasks remains unchanged.",
+    "solution": "Simpler assignments explain the higher raw task count without demonstrating improved performance. No gain on equivalent tasks per hour directly weakens the productivity interpretation, whereas enjoyment, course length, pay and example counts do not measure comparable output.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -453,7 +453,7 @@
       "The new lights require fewer repairs."
     ],
     "answer": "The new lights operate sufficiently longer each night that total electricity purchases and charges increase.",
-    "solution": "Unit efficiency can coexist with higher expenditure if operating duration increases enough. The first observation directly counters the total-cost conclusion while accepting lower hourly use.",
+    "solution": "Lower hourly electricity consumption can coexist with higher total expenditure if operating duration increases sufficiently. The longer operating hours and increased charges directly counter the total-cost conclusion while accepting the premise about hourly efficiency.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -493,7 +493,7 @@
       "Capacity rises and unfulfilled orders fall."
     ],
     "answer": "Capacity rises under comparable conditions, but unfulfilled orders increase.",
-    "solution": "Only the first case meets the intervention and comparable-condition premise while contradicting the outcome. The demand surge changes a stated condition; other cases lack or support the antecedent.",
+    "solution": "A capacity increase followed by more unfulfilled orders under comparable conditions satisfies the intervention premise while contradicting the universal prediction. The demand surge violates a stated condition; the other cases lack the required antecedent or support the prediction.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -630,10 +630,10 @@
       "The first factory must be safer because eight is less than twelve.",
       "Accident data cannot inform safety comparisons.",
       "The first factory's workers necessarily face more hazardous tasks.",
-      "The second factory may have a lower accident rate per worker despite its higher total count."
+      "The second factory's recorded accident rate per worker is half the first factory's, despite its higher total count."
     ],
-    "answer": "The second factory may have a lower accident rate per worker despite its higher total count.",
-    "solution": "With equal hours per worker and triple workers, the second rate is 12/(3N)=4/N versus 8/N. Exposure-adjusted rates reverse the raw comparison; hazard mix may require further evaluation.",
+    "answer": "The second factory's recorded accident rate per worker is half the first factory's, despite its higher total count.",
+    "solution": "Let the first factory employ N workers and the second 3N. Their annual recorded accident rates per worker are 8/N and 12/(3N)=4/N respectively. The second rate is exactly half the first, despite the higher raw count. Comparable hours support an exposure comparison, but hazard mix and reporting completeness remain relevant to broader safety assessment.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",

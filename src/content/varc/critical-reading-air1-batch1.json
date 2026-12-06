@@ -13,7 +13,7 @@
       "Current acquisition spending is concentrated on printed reference material."
     ],
     "answer": "Future acquisitions should be guided by evidence of readers' demand.",
-    "solution": "The director's recommendation is the claim supported by the usage and request observations. The second, third and fifth choices are premises; replacing existing works exceeds her expressly limited recommendation.",
+    "solution": "The director recommends guiding future acquisitions by documented demand. Rare use, unmet requests and the current spending pattern are supporting observations, not the conclusion. Replacing existing printed works exceeds the expressly limited recommendation.",
     "expected": 45,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -153,7 +153,7 @@
       "The competing causal predictions remain unresolved."
     ],
     "answer": "The proposed reporting rule will discourage investment.",
-    "solution": "The first claim is the association's forecast. Stable investment is the regulator's response; the remaining claims express the journalist's assessment or its direct implication, not the association's position.",
+    "solution": "Discouraging investment is the association's forecast. Stable investment under comparable rules is the regulator's response. The remaining statements express the journalist's assessment of unresolved causal evidence.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -193,7 +193,7 @@
       "Most shoppers prefer purchasing without accounts in every online shop."
     ],
     "answer": "At least some shoppers who would otherwise abandon account creation would complete a purchase if that barrier were removed.",
-    "solution": "Negate the first claim: if none of the otherwise-abandoning shoppers would complete a purchase after removal, the cited abandonment evidence supplies no predicted purchase gain. Universal preferences, all shoppers' intentions, costs and optional accounts are not required.",
+    "solution": "Negate the condition that at least some otherwise-abandoning shoppers complete a purchase after removal: if none do, the cited abandonment evidence provides no predicted purchase gain. Universal preferences, every shopper's intentions, lower costs and optional accounts are not required.",
     "expected": 45,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -204,7 +204,7 @@
     "type": "Necessary assumptions and negation",
     "concept": "VARC-CR-2-1",
     "difficulty": "Hard",
-    "prompt": "A manufacturer expects a switch to a common component to reduce annual purchasing expenditure because the supplier charges a lower unit price for the common component than for the components it replaces. The argument uses the price comparison alone to predict the saving. Which assumption is required?",
+    "prompt": "A manufacturer expects a switch to a common component to reduce annual spending on purchases of the affected components because the supplier charges a lower unit price for the common component than for each component it replaces. Which assumption is required for that saving?",
     "options": [
       "The manufacturer will place the same number of purchase orders each year.",
       "The common component will last longer than every component it replaces.",
@@ -213,7 +213,7 @@
       "The new component is manufactured by the same supplier as every earlier component."
     ],
     "answer": "The number of components purchased under the new design will not increase enough to cancel the unit-price saving.",
-    "solution": "Lower unit price implies lower component spending only if quantities do not rise enough to erase the difference. Negating that assumption breaks the purchasing-expenditure inference; supplier identity, total operating costs, universal durability and order count need not remain fixed.",
+    "solution": "A lower unit price alone cannot establish a lower annual component bill if sufficiently many additional units must be purchased. Negating the quantity condition defeats the stated price-based prediction; supplier identity, other operating costs, durability and purchase-order counts are not independently necessary.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -273,7 +273,7 @@
       "Every item in the restricted room is a manuscript."
     ],
     "answer": "Some items in the restricted room are not manuscripts.",
-    "solution": "The existential premise supplies at least one restricted-room printed book, which by disjointness is not a manuscript. It refutes the second claim; it establishes neither all books' location nor quantities, and the manuscript rule rules out the fourth.",
+    "solution": "At least one printed book is in the restricted room, and the categories are disjoint. Therefore some restricted-room items are not manuscripts. Neither the location of all printed books nor comparative collection sizes follows; the manuscript rule excludes manuscripts outside the room.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -346,14 +346,14 @@
     "difficulty": "Hard",
     "prompt": "An archive offered a new search interface. During the first month, visitors completed a set of retrieval tasks faster than users of the earlier interface. The tasks had all been selected from frequently requested categories, and no tasks involving rare documents were tested. Which inference is strongest?",
     "options": [
-      "The new interface performed better on the tested common retrieval tasks; performance on rare-document tasks remains undetermined.",
+      "The new interface yielded faster completion of the tested common retrieval tasks; speed on rare-document tasks remains undetermined.",
       "The new interface produced more accurate results than the earlier interface.",
       "The new interface improves retrieval speed for every type of document.",
       "The new interface would produce the same speed advantage for all future users.",
       "The earlier interface is better for rare-document retrieval."
     ],
-    "answer": "The new interface performed better on the tested common retrieval tasks; performance on rare-document tasks remains undetermined.",
-    "solution": "The observation concerns completion time for tested common tasks. Rare-document superiority or inferiority, accuracy and universal future effects are not established.",
+    "answer": "The new interface yielded faster completion of the tested common retrieval tasks; speed on rare-document tasks remains undetermined.",
+    "solution": "The observation establishes faster completion of the tested common tasks, not an improvement on every performance dimension. Accuracy and rare-document performance are untested, and the sample cannot establish a universal future speed advantage.",
     "expected": 65,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -493,7 +493,7 @@
       "A customer was available despite receiving no notification."
     ],
     "answer": "A customer received the notification but was unavailable when the delivery arrived.",
-    "solution": "The universal conditional is notification implies availability at arrival. Only the first case satisfies the antecedent and falsifies the consequent. No-notification cases do not test the rule, a successful case supports it, and cancellation lacks an arrival event.",
+    "solution": "The universal conditional is notification implies availability at arrival. A notified customer unavailable at delivery satisfies the antecedent and falsifies the consequent. No-notification cases do not test the rule; a successful case supports it, and cancellation lacks an arrival event.",
     "expected": 45,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -673,7 +673,7 @@
       "It attacks the qualifications of staff rather than considering automation."
     ],
     "answer": "It ignores feasible intermediate options, such as automating routine queries while retaining staff for complex cases.",
-    "solution": "The either-or framing excludes hybrid approaches without justification. The second criticism adds a stronger claim not explicitly needed; the remaining options misidentify the argument as a universal observation, sampling issue or personal attack.",
+    "solution": "The either-or framing excludes hybrid approaches without justification. Automating routine queries while retaining staff for complex cases provides a concrete intermediate possibility. Universal superiority of automation is not required to expose this dilemma; the other criticisms do not identify the missing alternatives.",
     "expected": 45,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",
@@ -853,7 +853,7 @@
       "Do the reports contain the same number of sections as before?"
     ],
     "answer": "Will the value of the productive use or cost saving from released staff time exceed the licence and implementation costs?",
-    "solution": "The missing bridge is converting time savings into net financial benefit. The first question compares monetisable benefits with costs; formatting, preference, supplier choice and reporting time do not establish the net return.",
+    "solution": "The missing bridge is converting saved preparation time into net financial benefit. Compare productive-use value or realised labour-cost savings with licence and implementation expenses. Formatting, preferences, supplier choice and reporting time do not establish that net return.",
     "expected": 45,
     "source": "original-practice",
     "reviewStatus": "author-reviewed",

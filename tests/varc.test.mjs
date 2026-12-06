@@ -913,3 +913,27 @@ test('Para Completion and Para Summary editorial review: continuity, scope and c
   }
  }
 });
+
+
+test('Final VARC editorial screen: all ten chapter review reports and reading regressions',()=>{
+ const review=read('varc/varc-editorial-review.json'),audit=read('varc/varc-coverage-audit.json');
+ assert.equal(review.chapterCount,10);assert.equal(review.chapters.length,10);assert.equal(review.timedItemsScreened,2092);assert.equal(review.correctedItems,103);
+ let screened=0,corrected=0;const changedIds=new Set();
+ for(const c of review.chapters){
+  const chapter=audit.chapters.find(x=>x.id===c.id),report=read('varc/'+c.report),bank=chapter.practiceFiles.flatMap(f=>read('varc/'+f));
+  assert.equal(report.scope.timedItemsScreened,bank.length);assert.equal(c.timedItemsScreened,bank.length);assert.equal(c.correctedItems,report.changes.length);assert.equal(c.remainingTimedItemsNotFlagged,bank.length-report.changes.length);
+  screened+=bank.length;corrected+=report.changes.length;
+  for(const change of report.changes){assert.ok(!changedIds.has(change.id));changedIds.add(change.id);const q=bank.find(x=>x.id===change.id);assert.ok(q,change.id);assert.equal(q.answer,change.after.answer);assert.equal(q.prompt,change.after.prompt);assert.deepEqual(q.options,change.after.options);assert.equal(q.solution,change.after.solution);assert.equal(q.options.indexOf(q.answer),change.before.options.indexOf(change.before.answer));}
+  if(c.id==='critical-reading'){
+   assert.match(bank.find(q=>q.id==='cr-air1-b3-013').prompt,/completed an independent review before renewal/);
+   assert.match(bank.find(q=>q.id==='cr-air1-b3-032').answer,/half the first factory/);
+   assert.match(bank.find(q=>q.id==='cr-air1-b1-018').answer,/faster completion/);
+   assert.match(bank.find(q=>q.id==='cr-air1-b2-042').answer,/old and new systems/);
+  }
+  if(c.id==='reading-comprehension'){
+   assert.match(bank.find(q=>q.id==='rc-air1-b7-p1-q5').answer,/randomly assigned/);
+   assert.match(bank.find(q=>q.id==='rc-air1-b3-p1-q4').answer,/without relying on deliberately reserved capacity/);
+  }
+ }
+ assert.equal(screened,2092);assert.equal(corrected,103);assert.equal(changedIds.size,103);assert.equal(review.remainingTimedItemsNotFlagged,1989);
+});

@@ -1,0 +1,734 @@
+{
+  "subject": "VARC",
+  "chapter": "Reading Comprehension",
+  "reviewedOn": "2026-12-06",
+  "reviewedBaseCommit": "af2ec226196699ec6bfd396110212b7759b6ce89",
+  "reviewType": "second-pass-model-editorial-review",
+  "scope": {
+    "timedItemsScreened": 240,
+    "distinctTimedPassagesScreened": 57,
+    "correctedItems": 12,
+    "remainingTimedItemsNotFlagged": 228,
+    "lessonExamplesNotSemanticallyReviewed": 52
+  },
+  "status": "editorial-pass-completed-independent-review-pending",
+  "changes": [
+    {
+      "id": "rc-air1-b3-p1-q3",
+      "file": "reading-air1-batch3.json",
+      "category": "shuffled-option-reference",
+      "before": {
+        "id": "rc-air1-b3-p1-q3",
+        "type": "Strengthen argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+        "passageTitle": "The value of spare capacity",
+        "prompt": "Which finding most strengthens the case for retaining some spare capacity in a variable-demand workshop?",
+        "options": [
+          "Production lines with more reserve capacity purchase more expensive machines.",
+          "Comparable production lines with modest reserve capacity recover from unexpected delays faster and complete more orders without higher total cost.",
+          "Factories that maintain reserve capacity report lower utilisation at individual stations.",
+          "Workers prefer less crowded storage areas, regardless of production volume.",
+          "A workshop experiencing constant demand achieved high output with no reserve capacity."
+        ],
+        "answer": "Comparable production lines with modest reserve capacity recover from unexpected delays faster and complete more orders without higher total cost.",
+        "solution": "The first finding tests the claimed system benefit and accounts for cost. Expensive equipment and lower utilisation alone do not demonstrate benefit; worker preference is indirect; constant demand addresses a different operating condition.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Economics and operations",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 453
+      },
+      "after": {
+        "id": "rc-air1-b3-p1-q3",
+        "type": "Strengthen argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+        "passageTitle": "The value of spare capacity",
+        "prompt": "Which finding most strengthens the case for retaining some spare capacity in a variable-demand workshop?",
+        "options": [
+          "Production lines with more reserve capacity purchase more expensive machines.",
+          "Comparable production lines with modest reserve capacity recover from unexpected delays faster and complete more orders without higher total cost.",
+          "Factories that maintain reserve capacity report lower utilisation at individual stations.",
+          "Workers prefer less crowded storage areas, regardless of production volume.",
+          "A workshop experiencing constant demand achieved high output with no reserve capacity."
+        ],
+        "answer": "Comparable production lines with modest reserve capacity recover from unexpected delays faster and complete more orders without higher total cost.",
+        "solution": "The comparison of otherwise comparable lines tests faster recovery, completed orders and cost together. Expensive machines and low utilisation alone do not demonstrate benefit; worker preference is indirect, and constant demand addresses a different operating condition.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Economics and operations",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 453
+      }
+    },
+    {
+      "id": "rc-air1-b3-p1-q4",
+      "file": "reading-air1-batch3.json",
+      "category": "alternative-mechanism-precision",
+      "before": {
+        "id": "rc-air1-b3-p1-q4",
+        "type": "Weaken argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+        "passageTitle": "The value of spare capacity",
+        "prompt": "Which evidence most weakens the recommendation to maintain reserve capacity in a particular workshop?",
+        "options": [
+          "A scheduling system absorbs all observed demand fluctuations at lower cost, with the same delivery reliability and no additional reserve equipment.",
+          "The workshop sometimes experiences delays even when reserve capacity is available.",
+          "Reserve machines have lower utilisation than machines used continuously.",
+          "A neighbouring workshop uses reserve capacity for different products.",
+          "The workshop manager dislikes recording unfinished inventory."
+        ],
+        "answer": "A scheduling system absorbs all observed demand fluctuations at lower cost, with the same delivery reliability and no additional reserve equipment.",
+        "solution": "The first option supplies a cheaper alternative meeting the same operational objective, directly challenging the case for reserve equipment in that setting. Occasional delays do not show no benefit; low utilisation is expected; a different workshop and managerial preference are not decisive.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Economics and operations",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 453
+      },
+      "after": {
+        "id": "rc-air1-b3-p1-q4",
+        "type": "Weaken argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A factory manager who is assessed on the proportion of time that machines are running has a good reason to keep every machine busy. An unused machine appears to represent a missed opportunity to produce something. Yet an organisation that makes several kinds of products may discover that the most efficient use of individual machines does not necessarily produce the most efficient factory. The distinction becomes apparent when orders arrive at irregular intervals and each product requires a different combination of operations.\n\nImagine a workshop in which every component must pass through a cutting station and then through an assembly station. The cutting station can prepare components more rapidly than the assembly station can process them. If the supervisor insists on keeping the cutting equipment fully occupied, partly completed products accumulate in the space between the stations. This accumulation does not increase the number of finished products leaving the workshop. It instead consumes storage space, makes individual orders harder to locate and ties up materials that might have been used elsewhere.\n\nThe problem is not simply that one station is slower than another. Even two stations with similar average processing capacities may fail to work smoothly when processing times vary. A difficult component can occupy the assembly station for longer than expected. During that period, the components arriving from the cutting station form a queue. If the cutting station has no opportunity to adjust its output, the queue may persist long after the unusual component has been completed. A small amount of flexibility can help the system recover from such disturbances.\n\nThere are good reasons for avoiding unnecessary idle capacity. Equipment costs money, and staffing a station that rarely receives work may be an expensive way to deal with a problem that could be solved by scheduling changes. Conversely, insisting that every available resource operate at its maximum rate may leave the organisation unable to absorb changes in demand or recover from delays. The appropriate amount of reserve capacity depends on the cost of maintaining it and the consequences of having none.\n\nAn evaluation of the factory should therefore distinguish local utilisation from the performance of the production system as a whole. A supervisor might monitor completed orders, delivery reliability, work waiting between operations and the resources required to maintain those outcomes. This does not mean that machine utilisation is irrelevant. Rather, it is useful when interpreted alongside the other measures. The aim of operating a factory is not to generate the greatest possible quantity of activity at each station, but to produce the required goods reliably using the available resources. An apparently inactive machine may sometimes be contributing to that aim by allowing production to respond to the needs of the system.",
+        "passageTitle": "The value of spare capacity",
+        "prompt": "Which evidence most weakens the recommendation to maintain reserve capacity in a particular workshop?",
+        "options": [
+          "A scheduling system achieves equally reliable deliveries and recovery from observed fluctuations at lower cost, without relying on deliberately reserved capacity.",
+          "The workshop sometimes experiences delays even when reserve capacity is available.",
+          "Reserve machines have lower utilisation than machines used continuously.",
+          "A neighbouring workshop uses reserve capacity for different products.",
+          "The workshop manager dislikes recording unfinished inventory."
+        ],
+        "answer": "A scheduling system achieves equally reliable deliveries and recovery from observed fluctuations at lower cost, without relying on deliberately reserved capacity.",
+        "solution": "A scheduling method that achieves equivalent recovery and delivery reliability at lower cost without relying on deliberately reserved capacity directly challenges the need to maintain that capacity in this workshop. Occasional delays, low utilisation, another workshop and managerial preferences do not establish a superior alternative.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Economics and operations",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 453
+      }
+    },
+    {
+      "id": "rc-air1-b3-p3-q4",
+      "file": "reading-air1-batch3.json",
+      "category": "shuffled-option-reference",
+      "before": {
+        "id": "rc-air1-b3-p3-q4",
+        "type": "Weaken argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A coastal authority considering the installation of an early warning system faces a decision that cannot be reduced to the question of how accurately a sensor detects unusual conditions. The system must also translate its measurements into a warning that people understand and act upon. A technically impressive detector can contribute little to public safety if its output arrives too late, reaches too few people or is interpreted in a way that encourages an inappropriate response.\n\nConsider a hypothetical system that alerts residents whenever a combination of readings exceeds a specified threshold. Engineers can lower the threshold to identify smaller changes and thereby detect some events that would have been missed under the previous setting. However, fluctuations that do not indicate danger may also trigger alerts. Raising the threshold can reduce unnecessary warnings but may result in a genuine threat being detected later or not at all. The selection of a threshold therefore involves a trade-off rather than a simple effort to maximise the number of signals detected.\n\nThe consequences of false warnings depend partly on how the warnings are used. An automated system that asks a technician to examine an unusual reading may impose only a small additional workload when an alert is unnecessary. A public instruction to interrupt normal activity and move to a safer place imposes a greater cost. Repeated warnings that are not followed by danger may also affect the way residents interpret later instructions. This possible effect does not establish that frequent warnings will inevitably be ignored. It does establish a reason to distinguish a preliminary technical alert from a public warning requiring substantial action.\n\nOne response is to create several levels of notification. An initial signal can prompt further investigation, and a higher level can call for immediate protective action when the available evidence warrants it. Such arrangements require reliable communication between the people and systems responsible for the decision. They also require clarity about when an investigation must give way to action, particularly when waiting for additional confirmation could consume valuable time.\n\nAn evaluation should examine how the entire chain performs, from detection through communication to appropriate public response. It should consider the cost of missed events, the burden of unnecessary actions and the circumstances in which delays become unacceptable. It is not enough to report that the sensor correctly identified a high proportion of the dangerous conditions observed during a trial.\n\nThe best system need not be the one that issues the fewest warnings or detects the largest number of unusual readings. Those statistics are useful only in relation to the objective of reducing harm. If authorities make the underlying trade-offs explicit, they can revise their procedures as new evidence about both the environment and human responses becomes available.",
+        "passageTitle": "Designing for an imperfect signal",
+        "prompt": "Which result would most weaken a proposal to introduce an additional confirmation stage before urgent warnings?",
+        "options": [
+          "Some technicians considered the confirmation process inconvenient.",
+          "The confirmation stage reduced unnecessary public warnings.",
+          "In realistic trials, confirmation delayed warnings beyond the available response time in several genuine emergencies.",
+          "The extra stage required a small software update.",
+          "Residents understood the terminology used in the confirmation stage."
+        ],
+        "answer": "In realistic trials, confirmation delayed warnings beyond the available response time in several genuine emergencies.",
+        "solution": "The first result directly undermines the safety objective by revealing critical delays. Inconvenience and updates are secondary; reduced false warnings supports the proposal, while terminology comprehension does not test timeliness.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Science and public services",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 457
+      },
+      "after": {
+        "id": "rc-air1-b3-p3-q4",
+        "type": "Weaken argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A coastal authority considering the installation of an early warning system faces a decision that cannot be reduced to the question of how accurately a sensor detects unusual conditions. The system must also translate its measurements into a warning that people understand and act upon. A technically impressive detector can contribute little to public safety if its output arrives too late, reaches too few people or is interpreted in a way that encourages an inappropriate response.\n\nConsider a hypothetical system that alerts residents whenever a combination of readings exceeds a specified threshold. Engineers can lower the threshold to identify smaller changes and thereby detect some events that would have been missed under the previous setting. However, fluctuations that do not indicate danger may also trigger alerts. Raising the threshold can reduce unnecessary warnings but may result in a genuine threat being detected later or not at all. The selection of a threshold therefore involves a trade-off rather than a simple effort to maximise the number of signals detected.\n\nThe consequences of false warnings depend partly on how the warnings are used. An automated system that asks a technician to examine an unusual reading may impose only a small additional workload when an alert is unnecessary. A public instruction to interrupt normal activity and move to a safer place imposes a greater cost. Repeated warnings that are not followed by danger may also affect the way residents interpret later instructions. This possible effect does not establish that frequent warnings will inevitably be ignored. It does establish a reason to distinguish a preliminary technical alert from a public warning requiring substantial action.\n\nOne response is to create several levels of notification. An initial signal can prompt further investigation, and a higher level can call for immediate protective action when the available evidence warrants it. Such arrangements require reliable communication between the people and systems responsible for the decision. They also require clarity about when an investigation must give way to action, particularly when waiting for additional confirmation could consume valuable time.\n\nAn evaluation should examine how the entire chain performs, from detection through communication to appropriate public response. It should consider the cost of missed events, the burden of unnecessary actions and the circumstances in which delays become unacceptable. It is not enough to report that the sensor correctly identified a high proportion of the dangerous conditions observed during a trial.\n\nThe best system need not be the one that issues the fewest warnings or detects the largest number of unusual readings. Those statistics are useful only in relation to the objective of reducing harm. If authorities make the underlying trade-offs explicit, they can revise their procedures as new evidence about both the environment and human responses becomes available.",
+        "passageTitle": "Designing for an imperfect signal",
+        "prompt": "Which result would most weaken a proposal to introduce an additional confirmation stage before urgent warnings?",
+        "options": [
+          "Some technicians considered the confirmation process inconvenient.",
+          "The confirmation stage reduced unnecessary public warnings.",
+          "In realistic trials, confirmation delayed warnings beyond the available response time in several genuine emergencies.",
+          "The extra stage required a small software update.",
+          "Residents understood the terminology used in the confirmation stage."
+        ],
+        "answer": "In realistic trials, confirmation delayed warnings beyond the available response time in several genuine emergencies.",
+        "solution": "Delays beyond the available response time directly undermine the safety objective in genuine emergencies. Inconvenience and software updates are secondary; fewer unnecessary warnings support the proposal, and comprehension of terminology does not establish timely action.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Science and public services",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 457
+      }
+    },
+    {
+      "id": "rc-air1-b3-p4-q3",
+      "file": "reading-air1-batch3.json",
+      "category": "shuffled-option-reference",
+      "before": {
+        "id": "rc-air1-b3-p4-q3",
+        "type": "Strengthen argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+        "passageTitle": "The unexpected life of a public square",
+        "prompt": "Which evidence most strengthens the author's suggested compromise?",
+        "options": [
+          "Visitors praised performances before any layout adjustment.",
+          "The city had previously banned gatherings at another square.",
+          "After relocating seating and informal performances beside the pathway, pedestrian access improved while gathering attendance remained similar.",
+          "The original pathway was expensive to construct.",
+          "Some performers preferred to stand in the busiest part of the pathway."
+        ],
+        "answer": "After relocating seating and informal performances beside the pathway, pedestrian access improved while gathering attendance remained similar.",
+        "solution": "The first result measures both circulation and continued social use, supporting compatibility. Praise of performances alone, unrelated restrictions, construction cost and preferences do not show that the compromise achieves both aims.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Urban design and society",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 467
+      },
+      "after": {
+        "id": "rc-air1-b3-p4-q3",
+        "type": "Strengthen argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+        "passageTitle": "The unexpected life of a public square",
+        "prompt": "Which evidence most strengthens the author's suggested compromise?",
+        "options": [
+          "Visitors praised performances before any layout adjustment.",
+          "The city had previously banned gatherings at another square.",
+          "After relocating seating and informal performances beside the pathway, pedestrian access improved while gathering attendance remained similar.",
+          "The original pathway was expensive to construct.",
+          "Some performers preferred to stand in the busiest part of the pathway."
+        ],
+        "answer": "After relocating seating and informal performances beside the pathway, pedestrian access improved while gathering attendance remained similar.",
+        "solution": "Improved access with similar gathering attendance measures both sides of the proposed compromise. Praise of performances, restrictions elsewhere, construction costs and location preferences do not show that the adjustment achieves both circulation and continued social use.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Urban design and society",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 467
+      }
+    },
+    {
+      "id": "rc-air1-b3-p4-q4",
+      "file": "reading-air1-batch3.json",
+      "category": "shuffled-option-reference",
+      "before": {
+        "id": "rc-air1-b3-p4-q4",
+        "type": "Weaken argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+        "passageTitle": "The unexpected life of a public square",
+        "prompt": "Which finding would most weaken the suitability of a proposed designated gathering area in this square?",
+        "options": [
+          "Some shopkeepers prefer the existing informal location.",
+          "The area attracts fewer musicians during winter.",
+          "The designation was not part of the original architectural plan.",
+          "Pedestrians sometimes stop to listen to performances.",
+          "The designated area blocks the only accessible route even after feasible seating and timing adjustments."
+        ],
+        "answer": "The designated area blocks the only accessible route even after feasible seating and timing adjustments.",
+        "solution": "The first result directly defeats the central accessibility condition for this specific compromise. Preferences and seasonal variation warrant consideration but are not decisive; unplanned uses and stopping to listen are compatible with the author's argument.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Urban design and society",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 467
+      },
+      "after": {
+        "id": "rc-air1-b3-p4-q4",
+        "type": "Weaken argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "When a city redesigns a public square, the architect may begin with a list of activities that the finished space is expected to accommodate. Benches will provide places to sit, paths will allow people to cross, and an open area will be available for organised events. The success of the design can then be assessed by comparing observed activities with the original intentions. This is a reasonable starting point, but it assumes that the purposes of a public space can be specified in advance with sufficient precision.\n\nImagine a square constructed beside a cluster of shops and an office building. The plans include a broad pathway leading directly from a bus stop to the offices. After opening, the pathway is used heavily during the morning and evening, as expected. Around midday, however, street musicians begin to gather near its edge, and office workers stop to listen. Shopkeepers occasionally place small displays near the gathering. The resulting activity was not part of the original brief, and the crowd sometimes makes crossing the square less convenient. Nevertheless, the new gathering also brings people together and encourages them to remain in the space rather than passing through it.\n\nOne way to evaluate this development is to regard the gatherings as departures from the intended function and introduce rules requiring people to keep the entire pathway clear. Another is to regard every unexpected use as evidence of a successful design and avoid intervention altogether. Both responses overlook relevant considerations. A public space needs to accommodate people who wish to move through it efficiently, including those who cannot easily negotiate a crowd. But a design that permits only anticipated activities may suppress useful social practices that could not reasonably have been predicted before the space opened.\n\nA more flexible approach is to examine the conditions that make different uses compatible. A modest adjustment to the location of seating, a designated area near rather than across the pathway, or arrangements that vary with the time of day may preserve circulation while allowing gatherings to continue. The appropriate response will depend on the size of the square, the patterns of movement and the needs of those who use it. It should also account for people who might avoid the square altogether if access becomes difficult; observing only existing users can conceal their experience.\n\nThis approach changes the status of an architectural plan. Instead of treating it as a final description of the life that a space should contain, it becomes a proposal that can be examined against experience and revised. Not every unexpected activity deserves accommodation, and not every original intention should be abandoned when circumstances change. The task is to judge proposed adjustments in relation to the purposes of the public space, while recognising that those purposes may become clearer through use itself.",
+        "passageTitle": "The unexpected life of a public square",
+        "prompt": "Which finding would most weaken the suitability of a proposed designated gathering area in this square?",
+        "options": [
+          "Some shopkeepers prefer the existing informal location.",
+          "The area attracts fewer musicians during winter.",
+          "The designation was not part of the original architectural plan.",
+          "Pedestrians sometimes stop to listen to performances.",
+          "The designated area blocks the only accessible route even after feasible seating and timing adjustments."
+        ],
+        "answer": "The designated area blocks the only accessible route even after feasible seating and timing adjustments.",
+        "solution": "Blocking the only accessible route despite feasible adjustments defeats the central accessibility condition for this particular compromise. Seasonal variation and preferences may deserve consideration but are not decisive; unplanned uses and stopping to listen are compatible with the author's argument.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Urban design and society",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 467
+      }
+    },
+    {
+      "id": "rc-air1-b4-p4-q3",
+      "file": "reading-air1-batch4.json",
+      "category": "shuffled-option-reference",
+      "before": {
+        "id": "rc-air1-b4-p4-q3",
+        "type": "Timed passage strategy and evidence audit",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A subscription service may appear to sell an identical product to each of its customers every month. Yet a person deciding whether to renew a subscription is not in quite the same position as someone deciding whether to subscribe for the first time. The existing customer may have accumulated preferences, saved documents, learned how the service works or established routines around it. Moving to another provider can involve effort even when the competing subscription has the same listed price.\n\nEconomists sometimes describe such burdens as switching costs. They need not involve a fee payable to the old provider. The time required to transfer information, learn another interface or arrange a service interruption may be enough to make an otherwise attractive alternative inconvenient. These burdens can influence the decision to renew without revealing whether the existing provider continues to offer the best service on every relevant measure.\n\nSuppose a software company raises its monthly subscription charge and observes that very few customers cancel immediately. Its directors interpret the low cancellation rate as evidence that customers consider the higher price good value. That interpretation may be partly correct. Customers may genuinely believe that the service is worth the new price. But the same observation is compatible with a different account: some customers may intend to leave once they have had time to move their records or establish a replacement workflow.\n\nThe distinction matters because the two explanations suggest different future purchasing behaviour. A customer who regards the higher charge as justified may continue indefinitely, while a customer temporarily deterred by switching costs may leave when those burdens decline. An evaluation conducted immediately after a price change may fail to distinguish the two groups.\n\nSwitching costs are not necessarily evidence of a deliberate attempt to restrict competition. A service that genuinely helps customers organise complex information may become difficult to replace precisely because it has been useful. Nevertheless, providers can differ in the extent to which they make customers' information portable and their services compatible with alternatives. These design choices affect how easily customers can act upon a preference for another provider.\n\nOne policy response is to improve portability rather than directly regulate every subscription price. This approach attempts to reduce one barrier to changing providers, allowing customers' purchasing decisions to reflect their evaluations more readily. It cannot guarantee that all customers will move when another service is cheaper: they may reasonably value different features, reliability or familiarity.\n\nThe central issue is therefore not whether remaining with a provider proves satisfaction or proves dependence. Both may contribute to the same observed decision. To interpret retention as evidence of value, an analyst must consider the alternatives realistically available to customers and the burdens they would incur in choosing them. A stable customer base may be a sign of competitive strength, but the strength of that inference depends on the conditions under which customers remain.",
+        "passageTitle": "The market for the next decision",
+        "prompt": "Which finding would most strengthen the interpretation that retention reflects satisfaction rather than temporary switching barriers?",
+        "options": [
+          "Retention is especially high among customers with extensive records that cannot readily be exported.",
+          "Retention remains high among informed customers who can move their records and workflows to comparable alternatives with little effort.",
+          "Many customers postpone evaluating alternatives until the end of the financial year.",
+          "The provider earns more revenue in the month after raising its price.",
+          "Customers who recently subscribed report that learning the interface required considerable time."
+        ],
+        "answer": "Retention remains high among informed customers who can move their records and workflows to comparable alternatives with little effort.",
+        "solution": "The first finding reduces the competing explanation while preserving retention. Nonportable records, postponed comparison and learning costs point to barriers; immediate revenue does not distinguish reasons for staying.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Economics",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 480
+      },
+      "after": {
+        "id": "rc-air1-b4-p4-q3",
+        "type": "Timed passage strategy and evidence audit",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A subscription service may appear to sell an identical product to each of its customers every month. Yet a person deciding whether to renew a subscription is not in quite the same position as someone deciding whether to subscribe for the first time. The existing customer may have accumulated preferences, saved documents, learned how the service works or established routines around it. Moving to another provider can involve effort even when the competing subscription has the same listed price.\n\nEconomists sometimes describe such burdens as switching costs. They need not involve a fee payable to the old provider. The time required to transfer information, learn another interface or arrange a service interruption may be enough to make an otherwise attractive alternative inconvenient. These burdens can influence the decision to renew without revealing whether the existing provider continues to offer the best service on every relevant measure.\n\nSuppose a software company raises its monthly subscription charge and observes that very few customers cancel immediately. Its directors interpret the low cancellation rate as evidence that customers consider the higher price good value. That interpretation may be partly correct. Customers may genuinely believe that the service is worth the new price. But the same observation is compatible with a different account: some customers may intend to leave once they have had time to move their records or establish a replacement workflow.\n\nThe distinction matters because the two explanations suggest different future purchasing behaviour. A customer who regards the higher charge as justified may continue indefinitely, while a customer temporarily deterred by switching costs may leave when those burdens decline. An evaluation conducted immediately after a price change may fail to distinguish the two groups.\n\nSwitching costs are not necessarily evidence of a deliberate attempt to restrict competition. A service that genuinely helps customers organise complex information may become difficult to replace precisely because it has been useful. Nevertheless, providers can differ in the extent to which they make customers' information portable and their services compatible with alternatives. These design choices affect how easily customers can act upon a preference for another provider.\n\nOne policy response is to improve portability rather than directly regulate every subscription price. This approach attempts to reduce one barrier to changing providers, allowing customers' purchasing decisions to reflect their evaluations more readily. It cannot guarantee that all customers will move when another service is cheaper: they may reasonably value different features, reliability or familiarity.\n\nThe central issue is therefore not whether remaining with a provider proves satisfaction or proves dependence. Both may contribute to the same observed decision. To interpret retention as evidence of value, an analyst must consider the alternatives realistically available to customers and the burdens they would incur in choosing them. A stable customer base may be a sign of competitive strength, but the strength of that inference depends on the conditions under which customers remain.",
+        "passageTitle": "The market for the next decision",
+        "prompt": "Which finding would most strengthen the interpretation that retention reflects satisfaction rather than temporary switching barriers?",
+        "options": [
+          "Retention is especially high among customers with extensive records that cannot readily be exported.",
+          "Retention remains high among informed customers who can move their records and workflows to comparable alternatives with little effort.",
+          "Many customers postpone evaluating alternatives until the end of the financial year.",
+          "The provider earns more revenue in the month after raising its price.",
+          "Customers who recently subscribed report that learning the interface required considerable time."
+        ],
+        "answer": "Retention remains high among informed customers who can move their records and workflows to comparable alternatives with little effort.",
+        "solution": "High retention among informed customers facing low switching costs reduces the competing barrier explanation. Nonportable records, postponed comparisons and learning costs point to barriers, while immediate revenue does not distinguish reasons for staying.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Economics",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 480
+      }
+    },
+    {
+      "id": "rc-air1-b4-p5-q3",
+      "file": "reading-air1-batch4.json",
+      "category": "position-independent-explanation",
+      "before": {
+        "id": "rc-air1-b4-p5-q3",
+        "type": "Timed passage strategy and evidence audit",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A model is a deliberate simplification of something that a researcher wishes to understand. Its usefulness does not depend on representing every property of the subject. A model of pedestrian movement might describe the width of a passage and the number of people entering it while ignoring the colour of their clothing. Omitting the latter information is unlikely to matter for many questions about congestion. Omitting the existence of a staircase may be far more consequential if the research concerns access for people with limited mobility.\n\nThe significance of an omission therefore depends on the question asked of the model. It is tempting to assess models on a single scale running from simple to realistic, as though greater detail necessarily brings a researcher closer to understanding. But a detailed representation can be difficult to analyse, and the information required to specify its many parameters may not be available. A simpler model may make an important relationship easier to identify, provided its assumptions do not exclude the very mechanism the researcher is trying to investigate.\n\nConsider a hypothetical study of the movement of passengers through a railway station. A model assumes that all passengers walk towards their destination at a uniform speed. It produces predictions that correspond fairly well with the average flow during quiet periods. The researchers then use it to estimate delays when several trains arrive at once. They find that it consistently underestimates the length of queues, especially near narrow passages.\n\nOne response is to add more detail until the predictions agree with the recorded observations. The researchers might assign different walking speeds to different travellers, represent passengers stopping to consult signs or allow groups to move together. These modifications are reasonable candidates if they correspond to actual patterns of movement. But agreement with the existing observations does not by itself establish that the revised model represents the important mechanisms correctly. With enough adjustable assumptions, it may be possible to reproduce past results while making poor predictions under new conditions.\n\nA more informative evaluation would ask which changes address specific discrepancies, whether their parameter values are independently justified and how well the revised model performs on observations that were not used to develop it. Researchers may also compare different models that produce similar overall predictions but imply different explanations for those predictions. Further observations can sometimes discriminate between them.\n\nNone of this establishes that a model must predict accurately in every conceivable environment before it can be useful. The original uniform-speed model may remain adequate for estimating ordinary flows in quiet periods. Its limitations become serious when conclusions drawn within that domain are transferred without examination to conditions where its assumptions no longer hold.\n\nThe task is thus not to eliminate all simplification but to establish the domain within which the model's conclusions are warranted. A well-understood imperfect model can be more informative than an elaborate representation whose apparent accuracy has not been examined beyond the data that shaped it.",
+        "passageTitle": "The boundary of a useful model",
+        "prompt": "Which finding would most weaken the claim that variable walking speeds explain the original model's queue errors?",
+        "options": [
+          "Independent observations show that queue errors persist when measured walking speeds are incorporated but disappear when actual stopping behaviour is represented.",
+          "A revised model with variable speeds matches the development data more closely.",
+          "Passengers report that they dislike narrow passages.",
+          "Measured walking speeds differ between individual travellers.",
+          "The uniform-speed model remains accurate during quiet periods."
+        ],
+        "answer": "Independent observations show that queue errors persist when measured walking speeds are incorporated but disappear when actual stopping behaviour is represented.",
+        "solution": "The first finding directly compares the proposed mechanism with a competing explanation on independent observations. Development fit and speed differences are compatible with the claim but insufficient; preferences and quiet-period fit do not isolate the cause.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Academic research",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 492
+      },
+      "after": {
+        "id": "rc-air1-b4-p5-q3",
+        "type": "Timed passage strategy and evidence audit",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A model is a deliberate simplification of something that a researcher wishes to understand. Its usefulness does not depend on representing every property of the subject. A model of pedestrian movement might describe the width of a passage and the number of people entering it while ignoring the colour of their clothing. Omitting the latter information is unlikely to matter for many questions about congestion. Omitting the existence of a staircase may be far more consequential if the research concerns access for people with limited mobility.\n\nThe significance of an omission therefore depends on the question asked of the model. It is tempting to assess models on a single scale running from simple to realistic, as though greater detail necessarily brings a researcher closer to understanding. But a detailed representation can be difficult to analyse, and the information required to specify its many parameters may not be available. A simpler model may make an important relationship easier to identify, provided its assumptions do not exclude the very mechanism the researcher is trying to investigate.\n\nConsider a hypothetical study of the movement of passengers through a railway station. A model assumes that all passengers walk towards their destination at a uniform speed. It produces predictions that correspond fairly well with the average flow during quiet periods. The researchers then use it to estimate delays when several trains arrive at once. They find that it consistently underestimates the length of queues, especially near narrow passages.\n\nOne response is to add more detail until the predictions agree with the recorded observations. The researchers might assign different walking speeds to different travellers, represent passengers stopping to consult signs or allow groups to move together. These modifications are reasonable candidates if they correspond to actual patterns of movement. But agreement with the existing observations does not by itself establish that the revised model represents the important mechanisms correctly. With enough adjustable assumptions, it may be possible to reproduce past results while making poor predictions under new conditions.\n\nA more informative evaluation would ask which changes address specific discrepancies, whether their parameter values are independently justified and how well the revised model performs on observations that were not used to develop it. Researchers may also compare different models that produce similar overall predictions but imply different explanations for those predictions. Further observations can sometimes discriminate between them.\n\nNone of this establishes that a model must predict accurately in every conceivable environment before it can be useful. The original uniform-speed model may remain adequate for estimating ordinary flows in quiet periods. Its limitations become serious when conclusions drawn within that domain are transferred without examination to conditions where its assumptions no longer hold.\n\nThe task is thus not to eliminate all simplification but to establish the domain within which the model's conclusions are warranted. A well-understood imperfect model can be more informative than an elaborate representation whose apparent accuracy has not been examined beyond the data that shaped it.",
+        "passageTitle": "The boundary of a useful model",
+        "prompt": "Which finding would most weaken the claim that variable walking speeds explain the original model's queue errors?",
+        "options": [
+          "Independent observations show that queue errors persist when measured walking speeds are incorporated but disappear when actual stopping behaviour is represented.",
+          "A revised model with variable speeds matches the development data more closely.",
+          "Passengers report that they dislike narrow passages.",
+          "Measured walking speeds differ between individual travellers.",
+          "The uniform-speed model remains accurate during quiet periods."
+        ],
+        "answer": "Independent observations show that queue errors persist when measured walking speeds are incorporated but disappear when actual stopping behaviour is represented.",
+        "solution": "The independent comparison of measured walking speeds and stopping behaviour directly tests a competing explanation for the queue errors. Development fit and speed variation alone are insufficient; preferences and quiet-period accuracy do not isolate the cause.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Academic research",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 492
+      }
+    },
+    {
+      "id": "rc-air1-b5-p5-q5",
+      "file": "reading-air1-batch5.json",
+      "category": "shuffled-option-reference",
+      "before": {
+        "id": "rc-air1-b5-p5-q5",
+        "type": "Supported inference and implications",
+        "concept": "VARC-RC-3-1",
+        "difficulty": "Medium",
+        "passage": "A delivery company promised that parcels would arrive within a specified time window. Its dashboard recorded a delivery as successful when a driver marked the parcel as delivered before the window ended. The company reported a high success rate. Customer complaints, however, revealed that some parcels had been left at an incorrect entrance or at a collection point that customers had not agreed to use.\n\nThe operations team introduced a second measure based on whether the intended recipient could actually obtain the parcel at the agreed location. It retained the original timing measure because punctuality remained important, but no longer treated punctuality as sufficient evidence of a completed service. A parcel arriving early at the wrong location might still cause considerable inconvenience.\n\nThe company also distinguished exceptions outside a driver's control from errors in execution. A recipient might provide an incorrect address, or access to a building might be unexpectedly restricted. Such incidents still mattered to the customer's experience, even when it would be unreasonable to attribute them entirely to the driver. The company used this distinction to decide whether to improve routing instructions, customer communication or staff procedures.\n\nThe revised approach made performance reviews more complicated. Managers believed the additional detail was justified because the original measure identified only one part of the service the company had promised.",
+        "passageTitle": "The parcel that arrived on time",
+        "prompt": "Which situation best illustrates the limitation of the original dashboard?",
+        "options": [
+          "A driver delivers a parcel late to the agreed address and the dashboard records a failure.",
+          "A driver delivers a parcel on time to the correct recipient.",
+          "A customer changes the agreed location before dispatch and receives the parcel there on time.",
+          "A driver records a delayed delivery accurately after a road closure.",
+          "A driver records a parcel as delivered before the deadline, but leaves it at an entrance the recipient cannot access."
+        ],
+        "answer": "A driver records a parcel as delivered before the deadline, but leaves it at an entrance the recipient cannot access.",
+        "solution": "Only the first case produces a recorded success despite failure of the agreed service. The others are accurately recorded successes or failures under the timing measure.",
+        "expected": 35,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Business",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 219,
+        "format": "inference"
+      },
+      "after": {
+        "id": "rc-air1-b5-p5-q5",
+        "type": "Supported inference and implications",
+        "concept": "VARC-RC-3-1",
+        "difficulty": "Medium",
+        "passage": "A delivery company promised that parcels would arrive within a specified time window. Its dashboard recorded a delivery as successful when a driver marked the parcel as delivered before the window ended. The company reported a high success rate. Customer complaints, however, revealed that some parcels had been left at an incorrect entrance or at a collection point that customers had not agreed to use.\n\nThe operations team introduced a second measure based on whether the intended recipient could actually obtain the parcel at the agreed location. It retained the original timing measure because punctuality remained important, but no longer treated punctuality as sufficient evidence of a completed service. A parcel arriving early at the wrong location might still cause considerable inconvenience.\n\nThe company also distinguished exceptions outside a driver's control from errors in execution. A recipient might provide an incorrect address, or access to a building might be unexpectedly restricted. Such incidents still mattered to the customer's experience, even when it would be unreasonable to attribute them entirely to the driver. The company used this distinction to decide whether to improve routing instructions, customer communication or staff procedures.\n\nThe revised approach made performance reviews more complicated. Managers believed the additional detail was justified because the original measure identified only one part of the service the company had promised.",
+        "passageTitle": "The parcel that arrived on time",
+        "prompt": "Which situation best illustrates the limitation of the original dashboard?",
+        "options": [
+          "A driver delivers a parcel late to the agreed address and the dashboard records a failure.",
+          "A driver delivers a parcel on time to the correct recipient.",
+          "A customer changes the agreed location before dispatch and receives the parcel there on time.",
+          "A driver records a delayed delivery accurately after a road closure.",
+          "A driver records a parcel as delivered before the deadline, but leaves it at an entrance the recipient cannot access."
+        ],
+        "answer": "A driver records a parcel as delivered before the deadline, but leaves it at an entrance the recipient cannot access.",
+        "solution": "A parcel left at an inaccessible entrance can be recorded as punctual despite failing the agreed service. The other scenarios describe correctly recorded timing successes or failures; they do not expose this mismatch between the indicator and the service.",
+        "expected": 35,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Business",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 219,
+        "format": "inference"
+      }
+    },
+    {
+      "id": "rc-air1-b5-p6-q4",
+      "file": "reading-air1-batch5.json",
+      "category": "shuffled-option-reference",
+      "before": {
+        "id": "rc-air1-b5-p6-q4",
+        "type": "NOT, EXCEPT and false-statement questions",
+        "concept": "VARC-RC-4-2",
+        "difficulty": "Medium",
+        "passage": "A college library introduced a quiet reading room after students complained that conversations in the main hall made concentration difficult. The room was open to all students, but it contained fewer seats than the main hall. Library staff initially evaluated the new facility by counting the number of occupied seats during afternoon visits.\n\nThe counts showed that the room was frequently full. Some staff interpreted this as evidence that the facility was adequate because its seats were being used efficiently. Others argued that full occupancy might also indicate unmet demand: students who could not find a seat might simply leave without appearing in the occupancy count. The library therefore began recording unsuccessful attempts to find seats as well as the number of occupied seats.\n\nA later review found that demand varied considerably during the day. The room was often full before examinations but rarely full in the early morning. Rather than immediately convert more space permanently, the library tested temporary quiet zones during the busiest periods. This allowed it to increase available seating without reducing space for group work throughout the entire day.\n\nThe staff described the trial as a flexible response to changing demand. They did not regard temporary zones as a permanent solution to every possible shortage. Their aim was to determine when additional quiet space was necessary and whether the alternative arrangements addressed the needs of students.",
+        "passageTitle": "A change in the reading room",
+        "prompt": "All the following are supported EXCEPT:",
+        "options": [
+          "The quiet room was often full before examinations.",
+          "Early morning occupancy was often below capacity.",
+          "The library permanently converted the whole main hall into quiet space.",
+          "Students sometimes left when no seats were available, as a possible explanation for unmet demand.",
+          "Staff tested quiet zones during the busiest periods."
+        ],
+        "answer": "The library permanently converted the whole main hall into quiet space.",
+        "solution": "P3 explicitly contrasts the temporary trial with permanent conversion. The fourth choice is stated as a possibility rather than a verified count, consistent with P2; the remaining choices follow from P3.",
+        "expected": 30,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Public services",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 230,
+        "format": "negative-stem"
+      },
+      "after": {
+        "id": "rc-air1-b5-p6-q4",
+        "type": "NOT, EXCEPT and false-statement questions",
+        "concept": "VARC-RC-4-2",
+        "difficulty": "Medium",
+        "passage": "A college library introduced a quiet reading room after students complained that conversations in the main hall made concentration difficult. The room was open to all students, but it contained fewer seats than the main hall. Library staff initially evaluated the new facility by counting the number of occupied seats during afternoon visits.\n\nThe counts showed that the room was frequently full. Some staff interpreted this as evidence that the facility was adequate because its seats were being used efficiently. Others argued that full occupancy might also indicate unmet demand: students who could not find a seat might simply leave without appearing in the occupancy count. The library therefore began recording unsuccessful attempts to find seats as well as the number of occupied seats.\n\nA later review found that demand varied considerably during the day. The room was often full before examinations but rarely full in the early morning. Rather than immediately convert more space permanently, the library tested temporary quiet zones during the busiest periods. This allowed it to increase available seating without reducing space for group work throughout the entire day.\n\nThe staff described the trial as a flexible response to changing demand. They did not regard temporary zones as a permanent solution to every possible shortage. Their aim was to determine when additional quiet space was necessary and whether the alternative arrangements addressed the needs of students.",
+        "passageTitle": "A change in the reading room",
+        "prompt": "All the following are supported EXCEPT:",
+        "options": [
+          "The quiet room was often full before examinations.",
+          "Early morning occupancy was often below capacity.",
+          "The library permanently converted the whole main hall into quiet space.",
+          "Students sometimes left when no seats were available, as a possible explanation for unmet demand.",
+          "Staff tested quiet zones during the busiest periods."
+        ],
+        "answer": "The library permanently converted the whole main hall into quiet space.",
+        "solution": "The passage describes temporary quiet zones, not permanent conversion of the whole hall. Students leaving without finding seats is explicitly offered as a possible explanation for unmet demand; the other statements match the observations and trial.",
+        "expected": 30,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Public services",
+        "benchmarkSourceIds": [
+          "cetking-rc",
+          "apti4all-2025-varc-s1"
+        ],
+        "passageWordCount": 230,
+        "format": "negative-stem"
+      }
+    },
+    {
+      "id": "rc-air1-b7-p1-q5",
+      "file": "reading-air1-batch7.json",
+      "category": "shuffled-option-reference-and-control",
+      "before": {
+        "id": "rc-air1-b7-p1-q5",
+        "type": "Strengthen argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A group of researchers designed a simple experiment to investigate whether coloured signals affected the speed with which people responded to a task. Volunteers watched a screen and pressed a button whenever a coloured circle appeared. The researchers initially displayed blue circles against a pale background and red circles against a dark background. Participants responded more rapidly to the red circles, and the team considered whether red might be more effective as an attention signal.\n\nA colleague noticed that colour was not the only property that differed between the two displays. The brightness contrast between each circle and its background could also influence its visibility. If red circles happened to stand out more clearly, the measured difference might reflect contrast rather than colour itself. She proposed testing both colours against several backgrounds and varying their position in random order.\n\nThe revised experiment produced a more complicated result. On backgrounds where the two colours were equally easy to distinguish, the average difference in response time was small. When either colour was displayed with greater contrast, participants tended to respond more quickly. The researchers accordingly abandoned the broad claim that one colour was inherently superior for attracting attention.\n\nThey did not conclude that colour was irrelevant in every situation. Familiar conventions, such as colours used to indicate warnings or permissions, might influence responses when a signal carries an established meaning. Their experiment had measured detection of simple circles, not interpretation of meaningful signals. A new experiment would be needed to examine that question.\n\nThe episode illustrates the importance of defining exactly what a measurement represents. An experiment can record a reliable difference while leaving its explanation unresolved. Improving the design may narrow the conclusion without making the earlier measurements worthless.",
+        "passageTitle": "The colour of a signal",
+        "prompt": "Which result would most strengthen the hypothesis that learned conventions influence responses independently of visibility?",
+        "options": [
+          "Red circles are detected more quickly when they have higher contrast than blue circles.",
+          "Volunteers detect simple circles faster after repeated practice, regardless of colour.",
+          "With brightness contrast matched, volunteers familiar with a warning convention respond faster to its conventional colour when identifying danger than unfamiliar volunteers do.",
+          "A new monitor produces brighter circles than the original monitor.",
+          "Participants report that one colour looks more vivid under unequal lighting."
+        ],
+        "answer": "With brightness contrast matched, volunteers familiar with a warning convention respond faster to its conventional colour when identifying danger than unfamiliar volunteers do.",
+        "solution": "The first result controls visibility and relates convention familiarity to a meaningful task. The other findings concern contrast, practice, equipment or vividness, rather than isolating learned meanings.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Science",
+        "benchmarkSourceIds": [
+          "cetking-rc"
+        ],
+        "passageWordCount": 288,
+        "format": "strengthen"
+      },
+      "after": {
+        "id": "rc-air1-b7-p1-q5",
+        "type": "Strengthen argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A group of researchers designed a simple experiment to investigate whether coloured signals affected the speed with which people responded to a task. Volunteers watched a screen and pressed a button whenever a coloured circle appeared. The researchers initially displayed blue circles against a pale background and red circles against a dark background. Participants responded more rapidly to the red circles, and the team considered whether red might be more effective as an attention signal.\n\nA colleague noticed that colour was not the only property that differed between the two displays. The brightness contrast between each circle and its background could also influence its visibility. If red circles happened to stand out more clearly, the measured difference might reflect contrast rather than colour itself. She proposed testing both colours against several backgrounds and varying their position in random order.\n\nThe revised experiment produced a more complicated result. On backgrounds where the two colours were equally easy to distinguish, the average difference in response time was small. When either colour was displayed with greater contrast, participants tended to respond more quickly. The researchers accordingly abandoned the broad claim that one colour was inherently superior for attracting attention.\n\nThey did not conclude that colour was irrelevant in every situation. Familiar conventions, such as colours used to indicate warnings or permissions, might influence responses when a signal carries an established meaning. Their experiment had measured detection of simple circles, not interpretation of meaningful signals. A new experiment would be needed to examine that question.\n\nThe episode illustrates the importance of defining exactly what a measurement represents. An experiment can record a reliable difference while leaving its explanation unresolved. Improving the design may narrow the conclusion without making the earlier measurements worthless.",
+        "passageTitle": "The colour of a signal",
+        "prompt": "Which result would most strengthen the hypothesis that learned conventions influence responses independently of visibility?",
+        "options": [
+          "Red circles are detected more quickly when they have higher contrast than blue circles.",
+          "Volunteers detect simple circles faster after repeated practice, regardless of colour.",
+          "With visibility and practice time matched, randomly assigned groups learn different warning colours and each responds faster to its own learned danger signal.",
+          "A new monitor produces brighter circles than the original monitor.",
+          "Participants report that one colour looks more vivid under unequal lighting."
+        ],
+        "answer": "With visibility and practice time matched, randomly assigned groups learn different warning colours and each responds faster to its own learned danger signal.",
+        "solution": "Randomly assigning learned colour meanings while matching visibility and practice time tests whether the acquired convention changes interpretation speed. The other findings concern physical contrast, general practice, equipment or vividness rather than learned meanings.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Science",
+        "benchmarkSourceIds": [
+          "cetking-rc"
+        ],
+        "passageWordCount": 288,
+        "format": "strengthen"
+      }
+    },
+    {
+      "id": "rc-air1-b7-p3-q5",
+      "file": "reading-air1-batch7.json",
+      "category": "position-independent-explanation",
+      "before": {
+        "id": "rc-air1-b7-p3-q5",
+        "type": "Strengthen argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A town established a protected strip of land along a river. The strip was intended to preserve vegetation and limit the amount of soil washed into the water during heavy rain. Officials initially assessed the policy by recording whether construction had occurred within the designated boundary. The annual report showed that almost no new structures had appeared there.\n\nA local environmental group argued that compliance with the construction restriction was only one part of the policy's objective. Rainwater collected from paved surfaces outside the protected strip could still flow into the river through drainage channels. If that water arrived rapidly, it could erode banks and carry sediment despite the absence of buildings immediately beside the river.\n\nThe officials responded that the protected strip remained useful. It provided space for vegetation and prevented certain direct disturbances. They nevertheless accepted that the condition of the river also depended on activities beyond the designated boundary. They began monitoring water movement and sediment at several points rather than relying solely on records of new construction.\n\nThe new measurements revealed different patterns at different locations. Sections near drainage outlets experienced greater variation after storms, whereas some other sections remained relatively stable. The report recommended investigating the drainage network before deciding which additional measures were needed. It did not advocate abandoning the protected strip or assume that every upstream development was harmful.\n\nThe case demonstrates a limitation of evaluating an environmental policy exclusively through compliance statistics. A rule may be consistently obeyed while the environmental outcome it seeks to protect remains affected by processes outside the rule's scope. Compliance records help establish whether an intervention was implemented; outcome measurements help assess what that intervention has achieved. Both are necessary when decisions depend on distinguishing ineffective implementation from an intervention that addresses only part of a problem.",
+        "passageTitle": "A river beyond the fence",
+        "prompt": "Which finding would most strengthen the case for modifying drainage outlets in addition to retaining the protected strip?",
+        "options": [
+          "Comparable river sections show reduced storm-related sediment after drainage flow is slowed, while the protected strips remain unchanged.",
+          "Sections with the widest protected strips have the fewest buildings beside them.",
+          "The cost of enforcing the existing construction rule falls.",
+          "Residents report that vegetation beside the river is attractive.",
+          "Sediment varies between seasons without information about drainage flow."
+        ],
+        "answer": "Comparable river sections show reduced storm-related sediment after drainage flow is slowed, while the protected strips remain unchanged.",
+        "solution": "The first comparison directly tests the proposed complementary intervention. Building compliance, enforcement cost and appearance do not test drainage effects; seasonal variation without drainage data leaves the mechanism unresolved.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Environment",
+        "benchmarkSourceIds": [
+          "cetking-rc"
+        ],
+        "passageWordCount": 300,
+        "format": "strengthen"
+      },
+      "after": {
+        "id": "rc-air1-b7-p3-q5",
+        "type": "Strengthen argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A town established a protected strip of land along a river. The strip was intended to preserve vegetation and limit the amount of soil washed into the water during heavy rain. Officials initially assessed the policy by recording whether construction had occurred within the designated boundary. The annual report showed that almost no new structures had appeared there.\n\nA local environmental group argued that compliance with the construction restriction was only one part of the policy's objective. Rainwater collected from paved surfaces outside the protected strip could still flow into the river through drainage channels. If that water arrived rapidly, it could erode banks and carry sediment despite the absence of buildings immediately beside the river.\n\nThe officials responded that the protected strip remained useful. It provided space for vegetation and prevented certain direct disturbances. They nevertheless accepted that the condition of the river also depended on activities beyond the designated boundary. They began monitoring water movement and sediment at several points rather than relying solely on records of new construction.\n\nThe new measurements revealed different patterns at different locations. Sections near drainage outlets experienced greater variation after storms, whereas some other sections remained relatively stable. The report recommended investigating the drainage network before deciding which additional measures were needed. It did not advocate abandoning the protected strip or assume that every upstream development was harmful.\n\nThe case demonstrates a limitation of evaluating an environmental policy exclusively through compliance statistics. A rule may be consistently obeyed while the environmental outcome it seeks to protect remains affected by processes outside the rule's scope. Compliance records help establish whether an intervention was implemented; outcome measurements help assess what that intervention has achieved. Both are necessary when decisions depend on distinguishing ineffective implementation from an intervention that addresses only part of a problem.",
+        "passageTitle": "A river beyond the fence",
+        "prompt": "Which finding would most strengthen the case for modifying drainage outlets in addition to retaining the protected strip?",
+        "options": [
+          "Comparable river sections show reduced storm-related sediment after drainage flow is slowed, while the protected strips remain unchanged.",
+          "Sections with the widest protected strips have the fewest buildings beside them.",
+          "The cost of enforcing the existing construction rule falls.",
+          "Residents report that vegetation beside the river is attractive.",
+          "Sediment varies between seasons without information about drainage flow."
+        ],
+        "answer": "Comparable river sections show reduced storm-related sediment after drainage flow is slowed, while the protected strips remain unchanged.",
+        "solution": "The comparison with unchanged protected strips directly tests slowing drainage flow as a complementary intervention. Building compliance, enforcement cost and appearance do not test drainage effects; seasonal variation without drainage information leaves the mechanism unresolved.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Environment",
+        "benchmarkSourceIds": [
+          "cetking-rc"
+        ],
+        "passageWordCount": 300,
+        "format": "strengthen"
+      }
+    },
+    {
+      "id": "rc-air1-b7-p4-q5",
+      "file": "reading-air1-batch7.json",
+      "category": "shuffled-option-reference",
+      "before": {
+        "id": "rc-air1-b7-p4-q5",
+        "type": "Weaken argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A software company introduced a new interface for an application used by small businesses to prepare invoices. The designers hoped that consolidating several controls into one screen would reduce the number of steps needed to complete common tasks. In a laboratory demonstration, new users produced a sample invoice more quickly with the revised interface than with the old one.\n\nAfter release, however, the company received complaints from experienced customers. Several had developed efficient routines using keyboard shortcuts and predictable positions of controls. The new interface required fewer visible steps but disrupted some of those routines. The company's support team initially assumed that the complaints would disappear once customers became familiar with the update.\n\nThe designers then separated two questions: whether an interface was efficient after a user had learned it, and how much effort was required to move from an established routine to a new one. A tool may offer an enduring advantage while imposing a temporary adjustment cost. Conversely, an interface that appears simpler to a novice may remain less efficient for a specialist whose work involves repeated use of particular features.\n\nThe company compared performance over several weeks, examining both ordinary invoice preparation and more complex tasks. Some experienced customers recovered their former speed; others continued to take longer on tasks involving functions whose shortcuts had been removed. The designers restored several shortcuts and offered clearer explanations of the changed controls.\n\nThis response did not imply that every familiar feature should be preserved indefinitely. It reflected the need to distinguish inconvenience caused by learning from a continuing loss of functional efficiency. Evaluating an update solely through a first-use demonstration overlooks both the experience of established users and the range of tasks they perform. A sound assessment should therefore include learning time, performance after adjustment and the requirements of different user groups.",
+        "passageTitle": "When an update is not an improvement",
+        "prompt": "Which finding would most weaken the claim that restoring a removed shortcut improved specialist efficiency?",
+        "options": [
+          "Specialists report that they recognise the old shortcut.",
+          "Controlled tests show that restored-shortcut users perform the relevant tasks no faster than comparable users without it after equal training.",
+          "The restored shortcut is not used by most novices.",
+          "The company receives fewer questions about shortcut availability.",
+          "The revised interface has fewer visible controls than its predecessor."
+        ],
+        "answer": "Controlled tests show that restored-shortcut users perform the relevant tasks no faster than comparable users without it after equal training.",
+        "solution": "The first finding tests the relevant outcome after equal training and fails to show the claimed improvement. Recognition, novice uptake, support questions and control count do not establish specialist task speed.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Technology",
+        "benchmarkSourceIds": [
+          "cetking-rc"
+        ],
+        "passageWordCount": 303,
+        "format": "weaken"
+      },
+      "after": {
+        "id": "rc-air1-b7-p4-q5",
+        "type": "Weaken argument",
+        "concept": "VARC-RC-4-4",
+        "difficulty": "Hard",
+        "passage": "A software company introduced a new interface for an application used by small businesses to prepare invoices. The designers hoped that consolidating several controls into one screen would reduce the number of steps needed to complete common tasks. In a laboratory demonstration, new users produced a sample invoice more quickly with the revised interface than with the old one.\n\nAfter release, however, the company received complaints from experienced customers. Several had developed efficient routines using keyboard shortcuts and predictable positions of controls. The new interface required fewer visible steps but disrupted some of those routines. The company's support team initially assumed that the complaints would disappear once customers became familiar with the update.\n\nThe designers then separated two questions: whether an interface was efficient after a user had learned it, and how much effort was required to move from an established routine to a new one. A tool may offer an enduring advantage while imposing a temporary adjustment cost. Conversely, an interface that appears simpler to a novice may remain less efficient for a specialist whose work involves repeated use of particular features.\n\nThe company compared performance over several weeks, examining both ordinary invoice preparation and more complex tasks. Some experienced customers recovered their former speed; others continued to take longer on tasks involving functions whose shortcuts had been removed. The designers restored several shortcuts and offered clearer explanations of the changed controls.\n\nThis response did not imply that every familiar feature should be preserved indefinitely. It reflected the need to distinguish inconvenience caused by learning from a continuing loss of functional efficiency. Evaluating an update solely through a first-use demonstration overlooks both the experience of established users and the range of tasks they perform. A sound assessment should therefore include learning time, performance after adjustment and the requirements of different user groups.",
+        "passageTitle": "When an update is not an improvement",
+        "prompt": "Which finding would most weaken the claim that restoring a removed shortcut improved specialist efficiency?",
+        "options": [
+          "Specialists report that they recognise the old shortcut.",
+          "Controlled tests show that restored-shortcut users perform the relevant tasks no faster than comparable users without it after equal training.",
+          "The restored shortcut is not used by most novices.",
+          "The company receives fewer questions about shortcut availability.",
+          "The revised interface has fewer visible controls than its predecessor."
+        ],
+        "answer": "Controlled tests show that restored-shortcut users perform the relevant tasks no faster than comparable users without it after equal training.",
+        "solution": "Comparable users with equal training who gain no relevant task-speed improvement from the restored shortcut directly weaken the efficiency claim. Recognition, novice usage, support queries and visible control count do not establish specialist task performance.",
+        "expected": 55,
+        "source": "pyq-pattern-original",
+        "reviewStatus": "author-reviewed",
+        "genre": "Technology",
+        "benchmarkSourceIds": [
+          "cetking-rc"
+        ],
+        "passageWordCount": 303,
+        "format": "weaken"
+      }
+    }
+  ],
+  "limitations": [
+    "Screened timed passages, stems, answer choices and keys; additionally searched all explanations for position-dependent wording. Rebuilt flagged explanations, not all unflagged explanations.",
+    "Original pattern-inspired material is not authenticated PYQ; external source-key audit records remain unverified.",
+    "Independent expert verification, semantic uniqueness and learner calibration remain pending. IDs, concepts, timings and correct option positions retained. Historical attempts may refer to previous wording."
+  ]
+}
