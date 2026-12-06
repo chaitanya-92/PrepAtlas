@@ -44,7 +44,7 @@
     "Label original and official-source questions separately. Do not claim difficulty calibration, rank readiness or PYQ provenance without evidence."
   ],
   "diReadiness": {
-    "status": "initial-curriculum-complete-not-calibrated",
+    "status": "holdout-and-source-linked-benchmarks-added-calibration-pending",
     "targetFreshAccuracyPercent": 95,
     "stretchFreshAccuracyPercent": 98,
     "benchmarkSets": 30,
@@ -54,6 +54,24 @@
     "fullMockTargetQuestions": 150,
     "fullMockMinutes": 120,
     "source": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
-    "note": "Training benchmarks only, not official DI weightage or a rank prediction. Hold out independently authored or lawfully accessible past-paper sets; do not treat same-template variants as independent evidence."
+    "note": "Training benchmarks only, not official DI weightage or a rank prediction. Hold out independently authored or lawfully accessible past-paper sets; do not treat same-template variants as independent evidence.",
+    "holdout": {
+      "sets": 30,
+      "questions": 120,
+      "source": "original-holdout",
+      "excludedFromGeneralPractice": true
+    },
+    "pyq": {
+      "reportedSourceReferences": 6,
+      "referenceAgrees": 5,
+      "disputed": 1,
+      "officialFinalKeyVerified": 0,
+      "distribution": "link-only"
+    },
+    "fullValidation": {
+      "latestFreshMocks": 5,
+      "targetScore": 150,
+      "targetQA": 40
+    }
   }
 }
