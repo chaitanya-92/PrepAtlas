@@ -122,20 +122,20 @@
   "practiceInventoryAudit": {
     "sourceCommit": "0dc9367b54799644304d42dc646778f8f51bf199",
     "status": "practice-inventory-checked-full-regression-pending",
-    "ordinaryQuestions": 5216,
+    "ordinaryQuestions": 5280,
     "holdoutQuestions": 120,
     "chapterTargetTotal": 6960,
-    "targetGap": 1744,
-    "observedConceptIdsBelowMinimum": 216,
-    "minimumPerObservedConceptGap": 1704,
+    "targetGap": 1680,
+    "observedConceptIdsBelowMinimum": 208,
+    "minimumPerObservedConceptGap": 1640,
     "chapters": [
       {
         "chapter": "Arithmetic",
-        "actual": 408,
+        "actual": 472,
         "target": 2040,
         "observedConceptIds": 204,
-        "belowMinimum": 204,
-        "minimumGap": 1632
+        "belowMinimum": 196,
+        "minimumGap": 1568
       },
       {
         "chapter": "Number Systems",
@@ -191,6 +191,22 @@
       "lessonTimings": 10,
       "visualWarnings": 10
     },
-    "note": "Counts are from every registered Quant practice JSON file, not independent math verification. Minimum coverage uses observed practice concept IDs; additional lesson-only concepts require the full audit. Full regression, browser/offline tests and external calibration remain pending."
+    "note": "Baseline inventory plus checked speed-maths expansion. All 59 lesson parts inspected for required fields, positive numeric timing and within-chapter unique concept/module IDs. Full cross-reference audit, regression execution, mathematical/qualitative review, browser/offline tests and external calibration remain pending.",
+    "latestExpansion": {
+      "part": "Speed Maths and Simplification",
+      "concepts": 8,
+      "previousQuestions": 16,
+      "currentQuestions": 80,
+      "newQuestions": 64,
+      "referenceChecks": 64,
+      "commit": "0fac42c4a971ffc409424eaee7019aace703f038"
+    },
+    "lessonFieldScan": {
+      "parts": 59,
+      "concepts": 692,
+      "invalidRequiredFieldsOrTimings": 0,
+      "withinChapterDuplicateConceptIds": 0,
+      "withinChapterDuplicateModuleIds": 0
+    }
   }
 }
