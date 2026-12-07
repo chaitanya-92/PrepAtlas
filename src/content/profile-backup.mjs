@@ -11,7 +11,7 @@ export const backupSchema='prepatlas.profile-backup.v1';
 // Accidental-corruption checksum, not a signature or security mechanism.
 export function checksum(raw){let h=2166136261;for(let i=0;i<raw.length;i++){h^=raw.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
 const answer=x=>x===null||str(x)||typeof x==='number'&&Number.isFinite(x);
-const attempt=a=>object(a)&&str(a.id)&&!!a.id&&str(a.questionId)&&!!a.questionId&&answer(a.answer)&&typeof a.correct==='boolean'&&!(a.answer===null&&a.correct)&&finite(a.seconds)&&date(a.at)&&(a.sessionId===undefined||str(a.sessionId));
+const attempt=a=>object(a)&&str(a.id)&&!!a.id&&str(a.questionId)&&!!a.questionId&&answer(a.answer)&&typeof a.correct==='boolean'&&!(a.answer===null&&a.correct)&&finite(a.seconds)&&date(a.at)&&(a.sessionId===undefined||str(a.sessionId))&&(a.guessed===undefined||typeof a.guessed==='boolean');
 const result=r=>object(r)&&str(r.id)&&str(r.mode)&&date(r.at)&&finite(r.seconds)&&count(r.reused)&&Array.isArray(r.sections)&&r.sections.every(s=>object(s)&&str(s.subject)&&[s.correct,s.wrong,s.attempted,s.skipped,s.total].every(count)&&s.correct+s.wrong===s.attempted&&s.attempted+s.skipped===s.total);
 function unique(rows){return new Set(rows.map(x=>x.id)).size===rows.length}
 export function validateBackupData(raw){
@@ -36,6 +36,7 @@ export function previewBackup(file,profile){
  return {profile:file.profile,createdAt:file.createdAt,attempts:s.attempts.length,archived:s.archivedSessions.length,tests:s.cetHistory.length,notes:Object.keys(s.notes).length,completed:s.completed.length,papers:(s.benchmarkPapers||[]).length,consumed:(s.benchmarkPapers||[]).filter(p=>p.started).length};
 }
 export function assertExposurePreserved(current,incoming){
+ for(const [id,at] of Object.entries(current.mockExposure||{}))if(incoming.mockExposure?.[id]!==at)throw Error('Restore would erase numbered mock exposure. Use a newer backup.');
  for(const p of current.benchmarkPapers||[]){if(!p.started)continue;const next=(incoming.benchmarkPapers||[]).find(x=>x.id===p.id);
  if(!next||JSON.stringify(next.started)!==JSON.stringify(p.started)||JSON.stringify(next.questions)!==JSON.stringify(p.questions)||p.result&&JSON.stringify(next.result)!==JSON.stringify(p.result))throw Error('Restore would erase a consumed benchmark or submitted result. Use a newer backup.');
  }
