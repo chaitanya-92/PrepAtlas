@@ -90,6 +90,7 @@ function pickGroups(pool,requested,ctx,allowShort=false){
    // No repeated group is eligible; prefer suitable fresh items.
    const hardCap=Math.ceil(ctx.target[2]-1e-9);
    const overHard=Math.max(0,ctx.actual[2]+g.difficulty[2]-hardCap)-Math.max(0,ctx.actual[2]-hardCap);
+   if(overHard>0)continue;
    const chapterPenalty=g.chapters.reduce((n,c)=>n+(ctx.chapters.get(c)||0),0)/g.chapters.length;
    const conceptPenalty=g.questions.reduce((n,q)=>n+(ctx.concepts.get(q.concept||q.id)||0),0)/g.size;
    const preferredSeconds=ctx.tier==='Stretch'?55:ctx.tier==='Challenge'?50:44;
@@ -114,10 +115,11 @@ function sectionPlan(pool,subject,quota,bp,usage){
  const entries=Object.entries(targets).sort(([a],[b])=>a==='rc'||a==='di'?-1:b==='rc'||b==='di'?1:0);
  for(const [bucket,n] of entries){const remaining=quota-result.reduce((s,g)=>s+g.size,0);if(!remaining)break;const g=pickGroups(pool.filter(g=>g.bucket===bucket),Math.min(n,remaining),ctx,true);if(g)result.push(...g);}
  const left=quota-result.reduce((s,g)=>s+g.size,0);
- if(left>0){const more=pickGroups(pool,left,ctx);if(!more){
+ if(left>0){const fillPool=pool.filter(g=>g.bucket!=='rc'&&g.bucket!=='di');const more=pickGroups(fillPool,left,ctx);if(!more){
   // A quota allocation can leave only an incompatible group size. Retry exact selection from full pool.
   const retry={...ctx,chosen:new Set(),actual:[0,0,0],chapters:new Map(),concepts:new Map(),shared:0};
-  const all=pickGroups(pool,quota,retry);if(!all)return null;return all;
+  // Do not silently drop required RC/DI groups. A shortfall must be filled by expanding the bank.
+  return null;
  }result.push(...more)}
  return result;
 }
