@@ -9,8 +9,9 @@
     "preview": "vite preview",
     "test": "node --test tests/*.test.mjs",
     "desktop:dev": "tauri dev",
-    "desktop:build": "tauri build",
-    "benchmark": "node scripts/benchmark-bank.mjs"
+    "desktop:build": "npm run desktop:icons && tauri build",
+    "benchmark": "node scripts/benchmark-bank.mjs",
+    "desktop:icons": "tauri icon src-tauri/icons/source.svg"
   },
   "dependencies": {
     "react": "^19.0.0",
