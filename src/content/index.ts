@@ -1,3 +1,4 @@
+import mockVAv2 from './varc/mock-va-v2.json';
 import mockRCv2 from './varc/mock-rc-v2.json';
 import diHoldoutSetsRaw from './quant/di-holdout-sets.json';
 import diHoldoutQuestionsRaw from './quant/di-holdout-practice.json';
@@ -315,6 +316,7 @@ practiceBanks.splice(1,0,...expandedLR);
 practiceBanks.push(...curriculum.find(s=>s.title==='Abstract Reasoning')!.chapters.map((chapter,i)=>({id:'ar-'+(i+1),title:chapter,subject:'Abstract Reasoning',questions:[...abstractPractice,...advancedAbstractPractice,...spatialPractice,...geometryPractice,...transformPractice,...mixedPractice,...orbitPractice,...finalARPractice].filter(q=>q.chapter===chapter)})));
 // Supplemental original RC inventory; the base VARC coverage audit retains its original scope.
 practiceBanks.find(b=>b.id==='reading-comprehension')!.questions.push(...mockRCv2 as Question[]);
+for(const q of mockVAv2 as Question[]){const bank=practiceBanks.find(b=>b.subject==='VARC'&&b.title===q.chapter);if(!bank)throw Error('Unknown supplemental VARC chapter '+q.chapter);bank.questions.push(q);}
 export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({...q,chapter:q.chapter||b.title})));
 export const diHoldoutSets=diHoldoutSetsRaw;
 export const diHoldoutQuestions=diHoldoutQuestionsRaw as Question[];
