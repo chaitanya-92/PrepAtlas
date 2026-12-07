@@ -44,6 +44,28 @@
     "answer": "16"
   },
   {
+    "id": "series-5",
+    "chapter": "Series",
+    "title": "Factorial and product scan",
+    "recognition": "Large rapidly increasing terms",
+    "rule": "Compare factorials and neighboring products; divide adjacent nonzero terms to find increasing multipliers.",
+    "example": "2,6,24,120 → ×3,×4,×5; next 720.",
+    "trap": "Do not treat an approximate ratio as exact.",
+    "question": "2,6,24,120, ?",
+    "answer": "720"
+  },
+  {
+    "id": "series-6",
+    "chapter": "Series",
+    "title": "Digit-sum or digit-product recursion",
+    "recognition": "Terms appear unrelated by ordinary gaps",
+    "rule": "Test operations on the previous term's digits only when repeated transitions fit.",
+    "example": "12→15→21→24 by adding digit sum.",
+    "trap": "Check multiple transitions; many digit rules can fit short data.",
+    "question": "24 plus its digit sum?",
+    "answer": "30"
+  },
+  {
     "id": "alphabet-test-1",
     "chapter": "Alphabet Test",
     "title": "Rearranged row indexing",
@@ -75,6 +97,17 @@
     "trap": "Use forward direction only if explicitly demanded; repeated letters need care.",
     "question": "In CAB, do A and B have equal spacing in word and alphabet?",
     "answer": "Yes"
+  },
+  {
+    "id": "alphabet-test-4",
+    "chapter": "Alphabet Test",
+    "title": "Reverse-order mnemonic",
+    "recognition": "Memorise reverse positions without subtraction every time",
+    "rule": "Reverse anchors V=5,Q=10,L=15,G=20,B=25; derive nearby reverse ranks.",
+    "example": "W has reverse rank 4; P has 11.",
+    "trap": "VQ LGB are reverse-rank anchors, not forward ranks.",
+    "question": "Reverse rank of F?",
+    "answer": "21"
   },
   {
     "id": "number-test-1",
@@ -110,6 +143,17 @@
     "answer": "4"
   },
   {
+    "id": "number-test-4",
+    "chapter": "Number Test",
+    "title": "Interchange digit positions",
+    "recognition": "Swap positions in a number",
+    "rule": "For a swap at place values 10^i and 10^j, change = (b−a)(10^i−10^j), where a starts at i and b at j.",
+    "example": "Swap tens and units of 47 →74, increase 27.",
+    "trap": "Preserve leading-zero policy for digit strings.",
+    "question": "Swap tens and units in 36: increase?",
+    "answer": "27"
+  },
+  {
     "id": "missing-character-1",
     "chapter": "Missing Character",
     "title": "Row rule before blank",
@@ -141,6 +185,17 @@
     "trap": "Check sign/domain; a square can give two roots.",
     "question": "Positive b if 6²+b²=100?",
     "answer": "8"
+  },
+  {
+    "id": "missing-character-4",
+    "chapter": "Missing Character",
+    "title": "Four-cell balance",
+    "recognition": "Number box with equal sums/products",
+    "rule": "Test opposite-cell sums, products or diagonal differences on complete boxes.",
+    "example": "If a+d=b+c, 4+?=7+6 ⇒ 9.",
+    "trap": "Do not force equality when complete boxes contradict it.",
+    "question": "4+d=7+6: d?",
+    "answer": "9"
   },
   {
     "id": "analogy-1",
@@ -253,6 +308,28 @@
     "answer": "BADC"
   },
   {
+    "id": "coding-decoding-5",
+    "chapter": "Coding-Decoding",
+    "title": "Permutation inverse",
+    "recognition": "Code reorders characters",
+    "rule": "Write position order explicitly, then invert the mapping to decode.",
+    "example": "Order 3,1,2: ABC→CAB; inverse order 2,3,1.",
+    "trap": "A reversal is self-inverse; other permutations may not be.",
+    "question": "CAB encoded by order 3,1,2: original?",
+    "answer": "ABC"
+  },
+  {
+    "id": "coding-decoding-6",
+    "chapter": "Coding-Decoding",
+    "title": "Frequency and elimination",
+    "recognition": "One-to-one coded symbols",
+    "rule": "Use unique repetition patterns and known pairs to eliminate impossible mappings.",
+    "example": "ABBA must retain pattern 1,2,2,1 in a fixed substitution cipher.",
+    "trap": "Frequency alone is not unique evidence.",
+    "question": "Can ABBA map to XYXY under one-to-one substitution?",
+    "answer": "No"
+  },
+  {
     "id": "blood-relations-1",
     "chapter": "Blood Relations",
     "title": "Generation ladder",
@@ -284,6 +361,17 @@
     "trap": "Do not assume gender from names.",
     "question": "A is B's parent. Can A's gender be determined?",
     "answer": "No"
+  },
+  {
+    "id": "blood-relations-4",
+    "chapter": "Blood Relations",
+    "title": "Family tree constraint check",
+    "recognition": "Multiple family members, married couples",
+    "rule": "Draw parent–child edges separately from spouse/sibling links; resolve shared parents before gender labels.",
+    "example": "A and B share mother; A is female and B male ⇒ A is B's sister.",
+    "trap": "Shared mother does not prove shared father.",
+    "question": "A female, B male, same mother: A to B?",
+    "answer": "Sister"
   },
   {
     "id": "direction-sense-1",
@@ -319,6 +407,17 @@
     "answer": "Northwest"
   },
   {
+    "id": "direction-sense-4",
+    "chapter": "Direction Sense",
+    "title": "Shadow rule",
+    "recognition": "Direction inferred from sun or shadow",
+    "rule": "Under the simplified exam assumption sunrise east, sunset west, shadow points opposite sun.",
+    "example": "Morning sun in east → shadow west.",
+    "trap": "Real solar direction varies with location and season; use only stated exam assumptions.",
+    "question": "At idealized sunset in west, shadow direction?",
+    "answer": "East"
+  },
+  {
     "id": "ranking-and-ordering-1",
     "chapter": "Ranking and Ordering",
     "title": "Total rank formula",
@@ -350,6 +449,17 @@
     "trap": "Others' ranks remain unchanged only for a pure swap.",
     "question": "A 5th, B 12th; after swap A's left rank?",
     "answer": "12"
+  },
+  {
+    "id": "ranking-and-ordering-4",
+    "chapter": "Ranking and Ordering",
+    "title": "Unknown overlap total",
+    "recognition": "Two ranks from opposite ends for different people",
+    "rule": "Convert to one frame if total known; if order known and k between, solve rank equation with signed gap k+1.",
+    "example": "A 5th left, B 7th right, A before B, 3 between ⇒ N=5+3+7=15.",
+    "trap": "Do not add ranks without knowing relative order.",
+    "question": "A 5th left, B 7th right, A before B, 3 between: total?",
+    "answer": "15"
   },
   {
     "id": "seating-arrangements-1",
@@ -396,6 +506,17 @@
     "answer": "2"
   },
   {
+    "id": "seating-arrangements-5",
+    "chapter": "Seating Arrangements",
+    "title": "Parallel rows",
+    "recognition": "Facing each other in two rows",
+    "rule": "Number columns in page coordinates; convert left/right using each person's facing direction.",
+    "example": "A facing south: personal left is east.",
+    "trap": "Opposite means same column if rows aligned.",
+    "question": "Facing south: personal left direction?",
+    "answer": "East"
+  },
+  {
     "id": "puzzles-1",
     "chapter": "Puzzles",
     "title": "Common position grid",
@@ -440,6 +561,17 @@
     "answer": "3"
   },
   {
+    "id": "puzzles-5",
+    "chapter": "Puzzles",
+    "title": "All-different elimination",
+    "recognition": "Unique categories with restricted domains",
+    "rule": "If k variables have exactly k candidate values collectively, reserve those values for them.",
+    "example": "A,B in {1,2}; C in {1,2,3}: C=3.",
+    "trap": "Requires all-different constraint; not valid for repeatable values.",
+    "question": "A,B∈{1,2}; C∈{1,2,3}, distinct: C?",
+    "answer": "3"
+  },
+  {
     "id": "machine-input-output-1",
     "chapter": "Machine Input-Output",
     "title": "Placed-prefix detection",
@@ -471,6 +603,17 @@
     "trap": "A sorting rule may stop earlier; no universal n−1.",
     "question": "If 4 slots fixed one per step, maximum selection steps?",
     "answer": "4"
+  },
+  {
+    "id": "machine-input-output-4",
+    "chapter": "Machine Input-Output",
+    "title": "Stable order of unselected items",
+    "recognition": "One selected element moved each step",
+    "rule": "Track selected item and retain relative order of the rest if examples establish stability.",
+    "example": "Move 2 to front of 9 2 7 4 →2 9 7 4.",
+    "trap": "Do not assume sorting all unselected items.",
+    "question": "Move smallest to front of 9 2 7 4, stable remainder?",
+    "answer": "2 9 7 4"
   },
   {
     "id": "syllogism-1",
@@ -517,6 +660,28 @@
     "answer": "No"
   },
   {
+    "id": "syllogism-5",
+    "chapter": "Syllogism",
+    "title": "Possibility by witness",
+    "recognition": "Some A can be B",
+    "rule": "Construct one model satisfying every premise and the proposed overlap.",
+    "example": "All A are C, no C is B ⇒ A∩B must be empty.",
+    "trap": "A possibility is not a necessary conclusion.",
+    "question": "All A C; no C B: can some A B?",
+    "answer": "No"
+  },
+  {
+    "id": "syllogism-6",
+    "chapter": "Syllogism",
+    "title": "Either-or conclusions",
+    "recognition": "Two individual conclusions fail",
+    "rule": "Test whether conclusions are exact logical complements under the stated domain and convention.",
+    "example": "Some A B vs no A B are complements.",
+    "trap": "Some A B and some A not B can both hold; not complements.",
+    "question": "Are 'some A are B' and 'no A is B' complementary?",
+    "answer": "Yes"
+  },
+  {
     "id": "inequalities-1",
     "chapter": "Inequalities",
     "title": "Monotone chain",
@@ -548,6 +713,17 @@
     "trap": "Do not infer relation from common lower bound.",
     "question": "A>B<C: can A versus C be determined?",
     "answer": "No"
+  },
+  {
+    "id": "inequalities-4",
+    "chapter": "Inequalities",
+    "title": "Coded relation substitution",
+    "recognition": "Symbol denotes >, <, = or weak inequality",
+    "rule": "Replace all coded signs before tracing the comparison graph.",
+    "example": "P @ Q means P≥Q; Q # R means Q>R ⇒ P>R.",
+    "trap": "Read relation in the given direction.",
+    "question": "P≥Q and Q>R: P to R?",
+    "answer": "P>R"
   },
   {
     "id": "statement-and-conclusion-1",
@@ -583,6 +759,17 @@
     "answer": "Yes"
   },
   {
+    "id": "statement-and-conclusion-4",
+    "chapter": "Statement and Conclusion",
+    "title": "Necessary vs possible",
+    "recognition": "Could be true vs must be true",
+    "rule": "A possible conclusion needs one valid model; a necessary conclusion needs all valid models.",
+    "example": "A is older than B; either may be above 30 depending on ages.",
+    "trap": "Do not confuse not disproved with proved.",
+    "question": "A older than B: must A be older than 30?",
+    "answer": "No"
+  },
+  {
     "id": "statement-and-assumption-1",
     "chapter": "Statement and Assumption",
     "title": "Negation test",
@@ -613,6 +800,17 @@
     "example": "A local shop's promotion need not assume national demand.",
     "trap": "Reject unnecessary absolute claims.",
     "question": "Local shop advertises: must all national customers be interested?",
+    "answer": "No"
+  },
+  {
+    "id": "statement-and-assumption-4",
+    "chapter": "Statement and Assumption",
+    "title": "Alternative means test",
+    "recognition": "Argument proposes a specific action",
+    "rule": "Ask whether the claim still works if proposed assumption is false; distinguish necessary condition from sufficient support.",
+    "example": "Delivery by road need not assume every road is open.",
+    "trap": "A different feasible route can make an assumption unnecessary.",
+    "question": "Road delivery: must every road be open?",
     "answer": "No"
   },
   {
@@ -759,6 +957,28 @@
     "answer": "Yes"
   },
   {
+    "id": "critical-reasoning-5",
+    "chapter": "Critical Reasoning",
+    "title": "Sampling and denominator check",
+    "recognition": "Percentages, survey or comparative claims",
+    "rule": "Compare sample selection, base population and denominator before extrapolation.",
+    "example": "10 of 20 vs 20 of 100: rates 50% vs 20%.",
+    "trap": "Absolute counts can mislead when population sizes differ.",
+    "question": "10/20 vs 20/100: higher rate?",
+    "answer": "10/20"
+  },
+  {
+    "id": "critical-reasoning-6",
+    "chapter": "Critical Reasoning",
+    "title": "Necessary vs sufficient condition",
+    "recognition": "Only if, unless, requires",
+    "rule": "P only if Q means P⇒Q; Q is necessary, not automatically sufficient.",
+    "example": "Admission only if qualified: admission implies qualification.",
+    "trap": "Do not reverse only-if statements.",
+    "question": "Admission only if qualified: does qualification guarantee admission?",
+    "answer": "No"
+  },
+  {
     "id": "venn-diagrams-1",
     "chapter": "Venn Diagrams",
     "title": "Two-set inclusion exclusion",
@@ -792,6 +1012,28 @@
     "answer": "15"
   },
   {
+    "id": "venn-diagrams-4",
+    "chapter": "Venn Diagrams",
+    "title": "Three-set total shortcut",
+    "recognition": "Three set counts and inclusive intersections",
+    "rule": "Union = A+B+C−AB−AC−BC+ABC.",
+    "example": "20+18+15−8−6−5+2=36.",
+    "trap": "All pair totals must include triple intersection for this formula.",
+    "question": "20,18,15; pair overlaps 8,6,5; triple 2: union?",
+    "answer": "36"
+  },
+  {
+    "id": "venn-diagrams-5",
+    "chapter": "Venn Diagrams",
+    "title": "Bounds without full distribution",
+    "recognition": "Two sets in known universe",
+    "rule": "max(0,A+B−N) ≤ intersection ≤ min(A,B).",
+    "example": "A=30,B=25,N=40 ⇒ 15–25 overlap.",
+    "trap": "Bounds need not determine the exact intersection.",
+    "question": "A=30,B=25,N=40: minimum overlap?",
+    "answer": "15"
+  },
+  {
     "id": "data-sufficiency-1",
     "chapter": "Data Sufficiency",
     "title": "Separate statements",
@@ -822,6 +1064,17 @@
     "example": "x²=9 over reals allows ±3; positive domain fixes 3.",
     "trap": "Never assume positivity unless given.",
     "question": "x²=9 over real numbers: unique x?",
+    "answer": "No"
+  },
+  {
+    "id": "data-sufficiency-4",
+    "chapter": "Data Sufficiency",
+    "title": "Combining dependent equations",
+    "recognition": "Two linear equations",
+    "rule": "Count independent constraints, not raw equation count; check target invariance.",
+    "example": "x+y=8 and 2x+2y=16 give same constraint.",
+    "trap": "Even dependent equations may determine the requested sum.",
+    "question": "x+y=8 and 2x+2y=16: unique x?",
     "answer": "No"
   },
   {
@@ -869,6 +1122,28 @@
     "answer": "No"
   },
   {
+    "id": "clocks-and-calendars-5",
+    "chapter": "Clocks and Calendars",
+    "title": "Odd days in leap blocks",
+    "recognition": "Count days across years",
+    "rule": "Ordinary year contributes 1 odd day, leap year 2; reduce modulo 7.",
+    "example": "A normal year advances same date one weekday, where no leap day intervenes.",
+    "trap": "Check whether interval includes Feb 29 and endpoint convention.",
+    "question": "365 elapsed days shift weekday by how many?",
+    "answer": "1"
+  },
+  {
+    "id": "clocks-and-calendars-6",
+    "chapter": "Clocks and Calendars",
+    "title": "Mirror clock",
+    "recognition": "Ideal analog clock reflection in vertical mirror",
+    "rule": "Subtract displayed h:mm from 12:00 modulo 12 hours.",
+    "example": "3:40 appears 8:20.",
+    "trap": "Use analog vertical reflection, not digital display.",
+    "question": "Mirror image of 4:25?",
+    "answer": "7:35"
+  },
+  {
     "id": "mathematical-operations-1",
     "chapter": "Mathematical Operations",
     "title": "Replace then evaluate",
@@ -900,6 +1175,17 @@
     "trap": "Do not change unrelated symbols.",
     "question": "8−3 when − means +?",
     "answer": "11"
+  },
+  {
+    "id": "mathematical-operations-4",
+    "chapter": "Mathematical Operations",
+    "title": "Inverse operations with parentheses",
+    "recognition": "Missing value or operation chain",
+    "rule": "Undo operations in reverse order, preserving grouping.",
+    "example": "(x+3)×4=28 ⇒ x=7−3=4.",
+    "trap": "Reversal of a non-injective operation can give multiple solutions.",
+    "question": "(x+5)×3=24: x?",
+    "answer": "3"
   },
   {
     "id": "logical-sequence-of-words-1",
@@ -968,6 +1254,17 @@
     "answer": "7"
   },
   {
+    "id": "selection-and-distribution-4",
+    "chapter": "Selection and Distribution",
+    "title": "Complement of implication",
+    "recognition": "Rules with only if, either/or, exactly k",
+    "rule": "Translate logical restrictions first; use contraposition and exact cardinality.",
+    "example": "A only if B ⇒ A→B; not B rules out A.",
+    "trap": "Unless/OR may be inclusive; check question wording.",
+    "question": "A only if B; B absent: A allowed?",
+    "answer": "No"
+  },
+  {
     "id": "games-and-tournaments-1",
     "chapter": "Games and Tournaments",
     "title": "Round robin matches",
@@ -999,6 +1296,17 @@
     "trap": "Do not assume all games decisive.",
     "question": "5 decisive games and 2 draws at 3/1 scoring: total points?",
     "answer": "19"
+  },
+  {
+    "id": "games-and-tournaments-4",
+    "chapter": "Games and Tournaments",
+    "title": "Win/loss balance",
+    "recognition": "Complete league results",
+    "rule": "Across all teams, total wins equal total losses for decisive games.",
+    "example": "If 12 wins recorded league-wide, 12 losses recorded.",
+    "trap": "Draws contribute neither a win nor a loss; incomplete reporting breaks equality.",
+    "question": "Complete league: 12 wins, total losses?",
+    "answer": "12"
   },
   {
     "id": "routes-and-networks-1",
@@ -1034,6 +1342,17 @@
     "answer": "2"
   },
   {
+    "id": "routes-and-networks-4",
+    "chapter": "Routes and Networks",
+    "title": "Euler degree parity",
+    "recognition": "Traverse each undirected edge exactly once",
+    "rule": "Connected non-isolated graph has Euler circuit if every degree even; open Euler trail if exactly two odd vertices.",
+    "example": "Degrees 1,2,1: trail but no circuit.",
+    "trap": "This is edge traversal, not visit-every-vertex Hamiltonian path.",
+    "question": "Connected undirected graph with exactly two odd vertices: Euler circuit possible?",
+    "answer": "No"
+  },
+  {
     "id": "binary-logic-1",
     "chapter": "Binary Logic",
     "title": "Truth table",
@@ -1065,5 +1384,27 @@
     "trap": "Do not negate both clauses while keeping connective unchanged.",
     "question": "Negation of P AND Q?",
     "answer": "NOT P OR NOT Q"
+  },
+  {
+    "id": "binary-logic-4",
+    "chapter": "Binary Logic",
+    "title": "Exclusive or",
+    "recognition": "Either one statement or another, not both",
+    "rule": "P XOR Q is true exactly when truth values differ.",
+    "example": "True XOR true is false.",
+    "trap": "Inclusive OR differs from exclusive OR.",
+    "question": "True XOR true?",
+    "answer": "False"
+  },
+  {
+    "id": "binary-logic-5",
+    "chapter": "Binary Logic",
+    "title": "Conditional truth table",
+    "recognition": "If P then Q in truth-teller puzzles",
+    "rule": "P⇒Q is false only when P true and Q false.",
+    "example": "False⇒false is true in material implication.",
+    "trap": "Natural-language conditionals may require context; use formal convention if stated.",
+    "question": "P true, Q false: P⇒Q?",
+    "answer": "False"
   }
 ]
