@@ -14,7 +14,7 @@ export const mockModePrefix='Full mock · Series ';
 export const isSeriesMode=mode=>typeof mode==='string'&&mode.startsWith(mockModePrefix);
 export function blueprint(number){
  const tier=stretch.has(number)?'Stretch':challenge.has(number)?'Challenge':'CET-style';
- const mix=tier==='Stretch'?[.25,.50,.25]:tier==='Challenge'?[.32,.48,.20]:number<=4?[.48,.44,.08]:[.42,.48,.10];
+ const mix=tier==='Stretch'?[.15,.60,.25]:tier==='Challenge'?[.20,.60,.20]:number<=4?[.30,.58,.12]:[.25,.60,.15];
  // Mixed prior-slot profiles: standalone-heavy / balanced / set-heavy. Not official quotas.
  const v=(number-1)%4,lrSets=[8,14,20,12][v],verbal=[12,9,10,11][v],patterns=[18,15,12,16][v],spatial=[12,10,9,11][v];
  return {number,tier,mix,profile:['Standalone-heavy','Balanced','Set-heavy','Mixed-speed'][v],targets:{
@@ -78,14 +78,20 @@ function pickGroups(pool,requested,ctx,allowShort=false){
   for(const g of pool){
    if(ctx.chosen.has(g.key)||!possible.has(g.size))continue;
    const used=ctx.usage.get(g.key)||0;
-   // Strongly prioritize unused groups. Reuse only when a topic/complete-set quota needs it.
-   const difficulty=ctx.target.map((t,i)=>Math.max(0,ctx.actual[i]+g.difficulty[i]-t)-Math.max(0,ctx.actual[i]-t)).reduce((n,v)=>n+v,0)/g.size;
+   // Prefer unused groups within the hard-question budget; report any reuse.
+   const n=ctx.actual.reduce((a,b)=>a+b,0),quota=ctx.target.reduce((a,b)=>a+b,0);
+   // Prefer the desired mix throughout the section, not merely when a quota is exhausted.
+   const difficulty=ctx.target.map((t,i)=>Math.abs(ctx.actual[i]+g.difficulty[i]-t*(n+g.size)/quota)-Math.abs(ctx.actual[i]-t*n/quota)).reduce((sum,v)=>sum+v,0)/g.size;
+   // A limited hard-question budget outranks freshness when the two conflict.
+   // Prefer a disclosed repeat to filling a realistic paper with excessive hard-labelled items.
+   const hardCap=Math.ceil(ctx.target[2]-1e-9);
+   const overHard=Math.max(0,ctx.actual[2]+g.difficulty[2]-hardCap)-Math.max(0,ctx.actual[2]-hardCap);
    const chapterPenalty=g.chapters.reduce((n,c)=>n+(ctx.chapters.get(c)||0),0)/g.chapters.length;
    const conceptPenalty=g.questions.reduce((n,q)=>n+(ctx.concepts.get(q.concept||q.id)||0),0)/g.size;
    const preferredSeconds=ctx.tier==='Stretch'?55:ctx.tier==='Challenge'?50:44;
    const timePenalty=Math.abs(g.seconds/g.size-preferredSeconds)/80;
    const tie=hash(ctx.seed+'|'+g.key)/4294967296;
-   const score=used*1000+difficulty*12+chapterPenalty*.12+conceptPenalty*.8+timePenalty+tie;
+   const score=overHard*10000+used*1000+difficulty*35+chapterPenalty*.12+conceptPenalty*.8+timePenalty+tie;
    if(score<bestScore){bestScore=score;best=g}
   }
   if(!best)return null;
