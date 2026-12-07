@@ -82,7 +82,7 @@ function pickGroups(pool,requested,ctx,allowShort=false){
    if(ctx.chosen.has(g.key)||!possible.has(g.size))continue;
    if(ctx.maxShared!==undefined&&g.size>1&&ctx.shared+g.size>ctx.maxShared)continue;
    const used=0;
-   // Prefer unused groups within the hard-question budget; report any reuse.
+   // A previously selected group is never eligible.
    const n=ctx.actual.reduce((a,b)=>a+b,0),quota=ctx.target.reduce((a,b)=>a+b,0);
    // Prefer the desired mix throughout the section, not merely when a quota is exhausted.
    const difficulty=ctx.target.map((t,i)=>Math.abs(ctx.actual[i]+g.difficulty[i]-t*(n+g.size)/quota)-Math.abs(ctx.actual[i]-t*n/quota)).reduce((sum,v)=>sum+v,0)/g.size;
@@ -117,7 +117,6 @@ function sectionPlan(pool,subject,quota,bp,usage){
  const left=quota-result.reduce((s,g)=>s+g.size,0);
  if(left>0){const fillPool=pool.filter(g=>g.bucket!=='rc'&&g.bucket!=='di');const more=pickGroups(fillPool,left,ctx);if(!more){
   // A quota allocation can leave only an incompatible group size. Retry exact selection from full pool.
-  const retry={...ctx,chosen:new Set(),actual:[0,0,0],chapters:new Map(),concepts:new Map(),shared:0};
   // Do not silently drop required RC/DI groups. A shortfall must be filled by expanding the bank.
   return null;
  }result.push(...more)}
@@ -148,3 +147,6 @@ export function buildMockSeries(bank,sets,pattern,blockedIds=[]){
  }
  return {papers,excluded,uniqueQuestions:allIds.size,repeatedSlots:papers.length*150-allIds.size,reason:null};
 }
+
+// Numeric-placeholder fingerprints are advisory: related calculation templates can legitimately recur with new data.
+export function paperQuality(p){const stems=new Map(),families=new Map(),positions=[0,0,0,0,0];for(const q of p.questions){const key=q.subject+'|'+norm(q.prompt).replace(/\\d+(?:\\.\\d+)?/g,'#');if(!q.passage&&!q.setId)stems.set(key,(stems.get(key)||0)+1);const family=q.subject+'|'+q.chapter+'|'+(q.concept||q.type);families.set(family,(families.get(family)||0)+1);positions[q.options.indexOf(q.answer)]++;}return {answerPositions:positions,repeatedTemplateSlots:[...stems.values()].reduce((n,x)=>n+Math.max(0,x-1),0),maxSameConcept:Math.max(0,...families.values()),distinctConceptFamilies:families.size};}
