@@ -71,7 +71,7 @@ export function dailyChapters(date){return groups.filter(g=>g[0]===date).map(g=>
 
 /** Move whole unfinished overdue tasks to capacity-checked days. Never mutate the input or split records. */
 export function redistributeBacklog(s,from,through=from){
- const end=s.examDate, candidates=s.tasks.filter(t=>!t.done&&t.day<=through&&taskRemaining(t)>0).sort((a,b)=>a.day.localeCompare(b.day));
+ const end=s.examDate, candidates=s.tasks.filter(t=>!t.done&&t.day<=through&&taskRemaining(t)>0&&!(t.auto&&t.schedule&&!(t.spentSeconds>0)&&!t.actual)).sort((a,b)=>a.day.localeCompare(b.day));
  if(!end||from>=end||!Number.isFinite(Date.parse(end)))return {tasks:s.tasks,moves:[],unplaced:candidates.map(t=>t.id)};
  const candidateIds=new Set(candidates.map(t=>t.id)),busy=new Map(),recall=new Set(),mock=new Set();
  for(const t of s.tasks){if(t.day<from||candidateIds.has(t.id))continue;

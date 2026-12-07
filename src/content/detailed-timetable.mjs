@@ -24,10 +24,10 @@ export function buildUnits(concepts,questions){
 function remainingUnits(units,covered){return units.flatMap(u=>{const keep=u.ids.map((id,i)=>({id,title:u.titles[i]})).filter(x=>!covered.has(x.id));return keep.length?[{...u,ids:keep.map(x=>x.id),titles:keep.map(x=>x.title)}]:[]});}
 function slotText(u){const q=Math.min(u.minutes===45?8:5,u.questions);return {text:u.chapter+' / '+u.part+' — '+u.titles.join('; ')+'. Read rules and worked examples, then solve '+(q||'available')+' practice questions; revisit misses.',target:(u.minutes===45?'25 min concepts + 20 min practice':'20 min concepts + 10 min practice')+' · '+u.ids.length+' topics · '+(q?q+' questions (sample)':'review examples / source practice')};}
 function createDay(s,units,covered,date,today,now,existing=[],offset=0){
- const end=s.examDate;if(!end||date>=end)return {date,budget:0,rows:[],phase:'Exam / no new preparation',remaining:remainingUnits(units,covered).length,mock:false};
+ const end=s.examDate;if(!end||date>=end)return {date,budget:0,rows:existing,phase:'Exam / no new preparation',remaining:remainingUnits(units,covered).length,mock:false};
  const cap=dayGoal(date,s.goalMinutes,s.studyOverrides);
  const study=date===today?Math.floor((s.study[date]||0)/60):0;
- const start=mins(s.timetableStart)||300,stop=mins(s.studyStopTime)??1350;
+ const start=mins(s.timetableStart)??300,stop=mins(s.studyStopTime)??1350;
  let clock=date===today?Math.max(start,round5(localMinute(now))):start,free=Math.max(0,cap-study),since=0,breaks=0,serial=0;
  const rows=[],usedIds=new Set(s.tasks.map(t=>t.id));
  const nextId=()=>{let id;do{id='timetable:'+date+':'+serial++}while(usedIds.has(id));usedIds.add(id);return id};
@@ -42,7 +42,9 @@ function createDay(s,units,covered,date,today,now,existing=[],offset=0){
  // Existing completed work stays recorded. Manual/carried and partially worked tasks get first claim on time.
  const preserved=existing.filter(t=>t.done);
  rows.push(...preserved);
- const pending=existing.filter(t=>!t.done&&(!t.auto||t.carried||(t.spentSeconds||0)>0));
+ // Do not overlap a saved completed slot when the learner finishes early.
+ if(date===today)clock=Math.max(clock,...preserved.map(t=>t.schedule?.end||0));
+ const pending=existing.filter(t=>!t.done&&(!t.auto||t.carried||(t.spentSeconds||0)>0||!!t.actual?.trim()));
  for(const t of pending){
   const n=taskRemaining(t);
   if(n>0&&place(n,t.text,t.subject||'Study task',t.schedule?.kind||'personal',t.schedule?.target||'Complete existing task',t.schedule?.conceptIds||[],t.schedule?.chapter||'',t)){
