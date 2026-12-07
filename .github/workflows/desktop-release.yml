@@ -44,7 +44,7 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: cargo test --manifest-path src-tauri/Cargo.toml
-      - run: npx tauri icon src-tauri/icons/icon.png
+      - run: npm run desktop:icons
       - run: npm run desktop:build -- --config src-tauri/tauri.release.conf.json --bundles ${{ matrix.bundle }}
       - name: Verify packaged installer and launch
         run: node scripts/verify-desktop-release.mjs

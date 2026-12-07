@@ -14,6 +14,8 @@ export function validCheckpoint(d){
  if(!object(d.answers)||!object(d.times)||!object(d.scratch)||!object(d.marked)||!Object.values(d.answers).every(answer)||!Object.values(d.times).every(nonnegative)||!Object.values(d.scratch).every(x=>typeof x==='string')||!Object.values(d.marked).every(x=>typeof x==='boolean'))return false;
  const ids=new Set(d.questions.map(q=>q.id));if([...Object.keys(d.answers),...Object.keys(d.times),...Object.keys(d.marked)].some(id=>!ids.has(id)))return false;
  if(typeof d.mode!=='string'||typeof d.chapter!=='string'||typeof d.tag!=='boolean'||!nonnegative(d.deadline)||!nonnegative(d.duration)||!nonnegative(d.reused))return false;
+ if(d.visited!==undefined&&(!object(d.visited)||d.kind!=='cet'||Object.entries(d.visited).some(([id,v])=>!ids.has(id)||typeof v!=='boolean')))return false;
+ if(d.pending!==undefined&&(!object(d.pending)||d.kind!=='cet'||d.pending.id!==d.questions[d.index].id||!(d.pending.value===null||answer(d.pending.value))))return false;
  if(d.guesses!==undefined&&(!object(d.guesses)||d.kind!=='cet'||Object.entries(d.guesses).some(([id,v])=>!ids.has(id)||typeof v!=='boolean')))return false;
  if(d.readingAnnotations!==undefined&&(!validAnnotationBook(d.readingAnnotations,true)||d.kind!=='cet'))return false;
  return d.kind!=='cet'||d.duration>0&&d.deadline>0;
@@ -23,6 +25,7 @@ export function resolveCheckpoint(d,bank){
  const questions=d.questions.map(ref=>bank.get(ref.id));
  if(questions.some((q,i)=>!q||questionFingerprint(q)!==d.questions[i].version))return null;
  if(questions.some(q=>Object.hasOwn(d.answers,q.id)&&!q.options.includes(d.answers[q.id])))return null;
+ if(d.pending&&d.pending.value!==null&&!questions[d.index].options.includes(d.pending.value))return null;
  return questions;
 }
 export function readCheckpoint(storage,profile){try{const raw=storage.getItem(checkpointKey(profile));if(raw===null)return null;const d=JSON.parse(raw);return validCheckpoint(d)?{draft:d,invalid:false}:{draft:null,invalid:true}}catch{return {draft:null,invalid:true}}}
