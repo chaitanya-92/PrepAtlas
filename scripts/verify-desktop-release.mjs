@@ -6,7 +6,7 @@ import {execFileSync,spawn} from 'node:child_process';
 import {once} from 'node:events';
 const platform=process.platform;if(!['darwin','win32'].includes(platform))throw Error('Native release verification requires macOS or Windows');
 const evidence=resolve('release-evidence');mkdirSync(evidence,{recursive:true});const scratch=mkdtempSync(join(tmpdir(),'prepatlas-release-'));
-const report={platform,arch:process.arch,commit:process.env.GITHUB_SHA||'local',installer:null,sha256:null,bytes:0,packageCheck:false,frontendReady:false,launchMs:null,limitations:'Administrative extraction or read-only DMG mount and native IPC startup acknowledgement; no signed release, clean OS installation, offline native launch or interactive UI certification.'};
+const report={platform,arch:process.arch,commit:process.env.GITHUB_SHA||'local',installer:null,sha256:null,bytes:0,packageCheck:false,frontendReady:false,launchMs:null,limitations:'Administrative extraction or read-only DMG mount and native IPC startup acknowledgement; Gatekeeper approval on a fresh Mac, clean-machine installation, offline native launch and interactive UI checks require separate testing.'};
 const walk=d=>readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(join(d,e.name)):[join(d,e.name)]);
 const run=(bin,args)=>execFileSync(bin,args,{encoding:'utf8',timeout:180000,stdio:['ignore','pipe','pipe']});
 const hash=async p=>{const h=createHash('sha256');for await(const chunk of createReadStream(p))h.update(chunk);return h.digest('hex')};
@@ -18,7 +18,13 @@ try{
  let executable;
  if(platform==='darwin'){
   run('hdiutil',['verify',installer]);mkdirSync(mount);run('hdiutil',['attach','-readonly','-nobrowse','-mountpoint',mount,installer]);mounted=true;
-  const app=join(mount,'PrepAtlas.app'),plist=join(app,'Contents','Info.plist');const name=run('/usr/libexec/PlistBuddy',['-c','Print CFBundleExecutable',plist]).trim();executable=join(app,'Contents','MacOS',name);report.binary=run('file',[executable]).trim();const identifier=run('/usr/libexec/PlistBuddy',['-c','Print CFBundleIdentifier',plist]).trim();if(identifier!=='com.prepatlas.desktop')throw Error('Unexpected bundle identifier');
+  const app = join(mount, 'PrepAtlas.app');
+  if (!existsSync(join(app, 'Contents', '_CodeSignature', 'CodeResources'))) {
+    throw Error('Missing app bundle resource signature in the packaged DMG');
+  }
+  run('codesign', ['--verify', '--deep', '--strict', '--verbose=2', app]);
+  report.bundleSignatureVerified = true;
+  const plist=join(app,'Contents','Info.plist');const name=run('/usr/libexec/PlistBuddy',['-c','Print CFBundleExecutable',plist]).trim();executable=join(app,'Contents','MacOS',name);report.binary=run('file',[executable]).trim();const identifier=run('/usr/libexec/PlistBuddy',['-c','Print CFBundleIdentifier',plist]).trim();if(identifier!=='com.prepatlas.desktop')throw Error('Unexpected bundle identifier');
  }else{
   const extracted=join(scratch,'extract');mkdirSync(extracted);const log=join(evidence,'msi-extraction.log');
   run('msiexec.exe',['/a',installer,'/qn','TARGETDIR='+extracted,'/l*v',log]);const bins=walk(extracted).filter(p=>basename(p).toLowerCase()==='prepatlas.exe');if(bins.length!==1)throw Error('Expected one packaged PrepAtlas executable');executable=bins[0];
