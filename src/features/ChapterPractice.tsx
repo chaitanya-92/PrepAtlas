@@ -1,7 +1,8 @@
+import {buildTutorialSet,groupedChapters} from '../content/tutorial-practice';
 import {PracticeSolution} from './PracticeSolution';
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {chapterExtras,concepts,curriculum,questions,questionById,questionSets,type Question} from '../content';
-import {buildChapterSet,coreCurriculum,extensions,questionKey} from '../content/chapter-course';
+import {tutorialCards,chapterExtras,concepts,curriculum,questions,questionById,questionSets,type Question} from '../content';
+import {buildChapterSet,coreCurriculum,extensions,questionKey,questionFamily,coreSeries} from '../content/chapter-course';
 import {ordinaryQuestions,reservedMockIds} from '../content/mock-series-bank';
 import {commitResponse,examPrompt,paletteStatus,statusLabels} from '../content/exam-ui.mjs';
 import {questionRefs,resolveCheckpoint,type Checkpoint} from '../content/session-checkpoint.mjs';
@@ -25,11 +26,33 @@ function practiceBank(){
   }
   return bank;
 }
-type Props={profile:string; initialChapter?:string; recovered?:Checkpoint; attempts:Attempt[];onActive:(v:boolean)=>void;onFinish:(a:Attempt[])=>boolean;onCustom:()=>void};
-export function ChapterPractice({profile,initialChapter,recovered,attempts,onActive,onFinish,onCustom}:Props){
+type Props={lessonLaunch?:boolean;initialConcept?:string;profile:string; initialChapter?:string; recovered?:Checkpoint; attempts:Attempt[];onActive:(v:boolean)=>void;onFinish:(a:Attempt[])=>boolean;onCustom:(chapter:string)=>void};
+export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChapter,recovered,attempts,onActive,onFinish,onCustom}:Props){
   const [chapter,setChapter]=useState(recovered?.chapter||(initialChapter==='Number Series'?'Series':initialChapter)||'Series');
   const [subject,setSubject]=useState(curriculum.find(s=>s.chapters.includes(chapter))?.title||'Logical Reasoning');
   const [includeEnrichment,setIncludeEnrichment]=useState(extensions.has(chapter));
+  const [concept,setConcept]=useState('All concepts (mixed)');
+  const [difficulty,setDifficulty]=useState('All levels');
+  const [questionType,setQuestionType]=useState('All types');
+  const focused=concept!=='All concepts (mixed)'||difficulty!=='All levels'||questionType!=='All types';
+  const chapterPool=useMemo(()=>practiceBank().filter(q=>(q.chapter===chapter||
+    (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)),[chapter]);
+  const conceptName=(q:Question)=>chapter==='Series'?questionFamily(q):(conceptsById.get(q.concept||'')?.title||q.type);
+  const conceptNames=chapter==='Series'?coreSeries:[...new Set(chapterPool.map(conceptName))];
+  const conceptPool=concept==='All concepts (mixed)'?chapterPool:chapterPool.filter(q=>conceptName(q)===concept);
+  const eligible=useMemo(()=>{
+    const distinct=new Map<string,Question>();
+    for(const q of conceptPool){
+      if((difficulty==='All levels'||q.difficulty===difficulty)&&(questionType==='All types'||q.type===questionType))distinct.set(questionKey(q),q);
+    }
+    return [...distinct.values()];
+  },[conceptPool,difficulty,questionType]);
+  const [lessonComplete,setLessonComplete]=useState(false);
+  const tutorial=lessonLaunch&&!lessonComplete&&initialConcept;
+  const count=tutorial?8:focused?Math.min(40,eligible.length):40;
+  function changeChapter(value:string){
+    setChapter(value);setConcept('All concepts (mixed)');setQuestionType('All types');setDifficulty('All levels');setError('');
+  }
   const [session,setSession]=useState<Question[]>(()=>recovered?resolveCheckpoint(recovered,questionById)||[]:[]);
   const [index,setIndex]=useState(recovered?.index||0);
   const [answers,setAnswers]=useState<Checkpoint['answers']>(recovered?.answers||{});
@@ -59,10 +82,22 @@ export function ChapterPractice({profile,initialChapter,recovered,attempts,onAct
   },[q,review]);
   const clear=useSessionCheckpoint(profile,q&&!review?{schema:1,kind:'practice',id,questions:refs,index,answers,visited,marked,pending,times:times.current,scratch:{},elapsed:0,savedAt:Date.now(),mode,chapter,tag:false,deadline:0,duration:0,reused:0}:null);
   function start(){
-    const rows=buildChapterSet(practiceBank(),chapter,new Set(attempts.map(a=>a.questionId)));
-    if(rows.length!==40){setError('This chapter currently has '+rows.length+' distinct eligible questions.');return}
+    const seen=new Set(attempts.map(a=>a.questionId));
+    const rows=tutorial?buildTutorialSet([...chapterPool,...tutorialCards.filter(c=>c.concept===tutorial)],chapter,tutorial,seen,8)
+      :groupedChapters.has(chapter)?buildTutorialSet(focused?eligible:chapterPool,chapter,undefined,seen,count)
+      :focused?eligible.map(q=>({q,priority:Number(seen.has(q.id))+Math.random()}))
+      .sort((a,b)=>a.priority-b.priority).slice(0,count).map(item=>item.q)
+      .sort((a,b)=>['Easy','Medium','Hard'].indexOf(a.difficulty)-['Easy','Medium','Hard'].indexOf(b.difficulty))
+      :buildChapterSet(chapterPool,chapter,seen);
+    if(!rows.length||(tutorial?rows.length<5:!focused&&rows.length!==count)){setError('This selection has '+rows.length+' eligible questions. Choose a different filter.');return}
     times.current={};setError('');setSession(rows);setId(crypto.randomUUID());setIndex(0);setPage(0);setAnswers({});setVisited({[rows[0].id]:true});setMarked({});setPending(undefined);setReview(false);submitted.current=false;onActive(true);
   }
+  const launched=useRef(false);
+  useEffect(()=>{
+    if(lessonLaunch&&!recovered&&!launched.current){
+      launched.current=true;start();
+    }
+  },[lessonLaunch,recovered]);
   function navigate(next:number){setPending(undefined);setIndex(next);setVisited(v=>({...v,[session[next].id]:true}));}
   const current=pending?.id===q?.id&&pending?pending.value??undefined:q?answers[q.id]:undefined;
   function save(flag:boolean){const next=commitResponse(answers,marked,q.id,current,flag);setAnswers(next.answers);setMarked(next.marked);navigate(Math.min(index+1,session.length-1));}
@@ -74,32 +109,53 @@ export function ChapterPractice({profile,initialChapter,recovered,attempts,onAct
     if(!onFinish(records)){setDialog('');return}
     submitted.current=true;clear(true);setDialog('');setReview(true);onActive(false);
   }
-  if(review)return <div className="page"><h1>{chapter} practice review</h1><p>{session.filter(x=>answers[x.id]===x.answer).length} correct out of 40 · {40-Object.keys(answers).length} skipped</p><button onClick={()=>{setSession([]);setReview(false)}}>Choose another chapter</button><ReviewPagination total={40} page={page} onChange={setPage}/>{session.slice(page*10,page*10+10).map((x,i)=>{
+  if(review)return <div className="page"><h1>{chapter} practice review</h1><p>{session.filter(x=>answers[x.id]===x.answer).length} correct out of {session.length} · {session.length-Object.keys(answers).length} skipped</p><button onClick={()=>{setLessonComplete(true);setSession([]);setReview(false)}}>Choose another chapter</button><ReviewPagination total={session.length} page={page} onChange={setPage}/>{session.slice(page*10,page*10+10).map((x,i)=>{
     const context=x.setId?sets.get(x.setId):undefined, skill=conceptsById.get(x.concept||'');
     return <Panel key={x.id}><small>{skill?.title||x.type} · {answers[x.id]===undefined?'Skipped':answers[x.id]===x.answer?'Correct':'Incorrect'}</small>{context&&<PassageReader text={context.context} title={context.title}/>}
       {x.passage&&<PassageReader text={x.passage} title={x.passageTitle}/>}
       {context?.diagram&&<ReasoningVisual spec={context.diagram}/>}<QuestionPrompt number={page*10+i+1} text={x.prompt} math={subject==='Quantitative Aptitude'}/>
       {x.diagram&&<ReasoningVisual spec={x.diagram}/>}<AnswerComparison given={answers[x.id]} correct={x.answer} math={subject==='Quantitative Aptitude'}/><SolutionSteps text={x.solution} math={subject==='Quantitative Aptitude'}/>{skill?.trap&&<p><strong>Common mistake</strong> {skill.trap}</p>}</Panel>
-  })}<ReviewPagination total={40} page={page} onChange={setPage}/></div>;
+  })}<ReviewPagination total={session.length} page={page} onChange={setPage}/></div>;
   if(!q){
     const list=(includeEnrichment?curriculum:coreCurriculum).find(s=>s.title===subject)?.chapters||[];
-    return <div className="page"><h1>Chapter practice</h1><Panel><div className="practice-config"><SelectField label="Subject" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={v=>{setSubject(v);setChapter(coreCurriculum.find(s=>s.title===v)!.chapters[0]);setError('')}}/><SelectField label="Chapter" value={chapter} options={optionsFrom(list.includes(chapter)?list:[...list,chapter])} onChange={v=>{setChapter(v);setError('')}}/></div>
-    {subject==='Logical Reasoning'&&<label><input type="checkbox" checked={includeEnrichment} onChange={e=>{setIncludeEnrichment(e.target.checked);if(!e.target.checked&&extensions.has(chapter))setChapter('Series');setError('')}}/> Include enrichment chapters</label>}
-    <h2>{chapter} · 40 questions</h2><p>Questions 1–20 practise the building blocks. Questions 21–40 apply them in mixed CET-style problems. Use View solution on any question, or review all solutions after submitting.</p>
-    {error&&<p role="alert">{error}</p>}<button onClick={start}>Start 40-question practice</button></Panel><button className="secondary" onClick={onCustom}>Custom drills and passage sets</button></div>;
+    return <div className="page"><h1>Chapter practice</h1><Panel>
+      <div className="chapter-practice-controls">
+        <SelectField label="Section" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
+          setSubject(value);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
+        }}/>
+        <SelectField label="Chapter" value={chapter} options={optionsFrom(list.includes(chapter)?list:[...list,chapter])} onChange={changeChapter}/>
+        <SelectField label="Concept" value={concept} options={optionsFrom(['All concepts (mixed)',...conceptNames])} onChange={value=>{
+          setConcept(value);setQuestionType('All types');setError('');
+        }}/>
+        <button disabled={!count} onClick={start}>{count?'Start '+count+'-question practice':'No matching questions'}</button>
+      </div>
+      <p>{groupedChapters.has(chapter)?'Passages and sets stay together. Each shared context appears with its questions in order.':focused?'Up to 40 matching questions, ordered from easy to hard.':'Questions 1–20 are easy to medium. Questions 21–40 are CET-style challenges.'}</p>
+      <details><summary>Customize practice</summary>
+        <div className="practice-config">
+          <SelectField label="Question type" value={questionType} options={optionsFrom(['All types',...new Set(conceptPool.map(q=>q.type))])} onChange={setQuestionType}/>
+          <SelectField label="Difficulty" value={difficulty} options={optionsFrom(['All levels','Easy','Medium','Hard'])} onChange={setDifficulty}/>
+        </div>
+        {subject==='Logical Reasoning'&&<label><input type="checkbox" checked={includeEnrichment} onChange={e=>{
+          setIncludeEnrichment(e.target.checked);if(!e.target.checked&&extensions.has(chapter))changeChapter('Series');
+        }}/> Include enrichment chapters</label>}
+        <button className="secondary" onClick={()=>onCustom(chapter)}>Custom drills and passage sets</button>
+      </details>
+      {error&&<p role="alert">{error}</p>}
+    </Panel></div>;
   }
   const statuses=session.map(x=>paletteStatus(x.id,answers,marked,visited)),set=q.setId?sets.get(q.setId):undefined,context=set?.context||q.passage;
   return <div className="cet-shell chapter-exam" aria-label="Untimed chapter practice">
     <header className="cet-shell-header"><div className="cet-brand"><img src="/prepatlas.svg" alt=""/><div><strong>MAH MBA/MMS CET</strong><small>Chapter practice</small></div></div></header>
     <div className="cet-exam-toolbar"><span>{chapter}</span><button onClick={()=>setDialog('discard')}>Discard practice</button></div>
     <div className="cet-exam-body"><div className="cet-exam-main"><div className="cet-section-tabs"><button className="active">{subject}</button></div>
-    <div className="cet-question-meta"><h2>Question {index+1} / 40</h2></div><div className={'cet-question-content'+(context?' cet-with-context':'')} key={q.id}>
+    <div className="cet-question-meta"><h2>Question {index+1} / {session.length}</h2></div><div className={'cet-question-content'+(context?' cet-with-context':'')} key={q.id}>
     {context&&<section className="cet-context"><strong>Directions / Information</strong><div className="cet-stimulus-text">{context}</div>{set?.diagram&&<ReasoningVisual spec={set.diagram}/>}</section>}
     <section className="cet-question"><QuestionPrompt text={examPrompt(q.prompt)} math={subject==='Quantitative Aptitude'}/>{q.diagram&&<ReasoningVisual spec={q.diagram}/>}
-    <AnswerChoices options={q.options} value={current} onChange={value=>setPending({id:q.id,value})} math={subject==='Quantitative Aptitude'}/><PracticeSolution key={q.id} question={q} math={subject==='Quantitative Aptitude'} diagram={set?.solutionDiagram}/></section></div>
+     {q.source==='tutorial-recall'&&<details><summary>Check your recall</summary><p>{q.solution}</p><small>Mark whether you recalled the answer before checking.</small></details>}
+    <AnswerChoices options={q.options} value={current} onChange={value=>setPending({id:q.id,value})} math={subject==='Quantitative Aptitude'}/>{q.source!=='tutorial-recall'&&<PracticeSolution key={q.id} question={q} math={subject==='Quantitative Aptitude'} diagram={set?.solutionDiagram}/>}</section></div>
     <footer className="cet-actions"><div><button disabled={index===0} onClick={()=>navigate(index-1)}>Previous</button><button onClick={()=>save(true)}>Mark for Review &amp; Next</button><button onClick={()=>setPending({id:q.id,value:null})}>Clear Response</button></div><button className="cet-primary" onClick={()=>save(false)}>Save &amp; Next</button></footer></div>
     <aside className="cet-palette" aria-label="Question palette"><div className="cet-candidate"><span className="cet-avatar">PA</span><strong>Candidate</strong></div><div className="cet-legend">{Object.entries(statusLabels).map(([key,label])=><div key={key}><span className={'cet-status cet-'+key}>{statuses.filter(s=>s===key).length}{key==='answeredReview'&&<i>✓</i>}</span><span>{label}</span></div>)}</div>
     <div className="cet-palette-title">{chapter}</div><div className="cet-palette-scroll"><p>Choose a question</p><div className="cet-palette-grid">{statuses.map((s,i)=><button key={session[i].id} aria-label={'Question '+(i+1)+' · '+statusLabels[s]} aria-current={index===i?'step':undefined} className={'cet-status cet-'+s+(i===index?' cet-current':'')} onClick={()=>navigate(i)}>{i+1}{s==='answeredReview'&&<i>✓</i>}</button>)}</div></div>
     <div className="cet-palette-footer"><button className="cet-primary" disabled={!Object.keys(answers).length} onClick={()=>setDialog('submit')}>Submit</button><small>Use Save &amp; Next to record your response.</small></div></aside></div>
-    <ConfirmDialog open={!!dialog} onOpenChange={v=>{if(!v)setDialog('')}} title={dialog==='discard'?'Discard practice?':'Submit practice?'} description={dialog==='discard'?'This removes the unsubmitted session.':Object.keys(answers).length+' of 40 responses saved. Only saved responses are scored.'} confirmLabel={dialog==='discard'?'Discard':'Submit'} onConfirm={()=>{if(dialog==='submit'){finish();return}if(clear()){setSession([]);setDialog('');onActive(false)}}}/></div>;
+    <ConfirmDialog open={!!dialog} onOpenChange={v=>{if(!v)setDialog('')}} title={dialog==='discard'?'Discard practice?':'Submit practice?'} description={dialog==='discard'?'This removes the unsubmitted session.':Object.keys(answers).length+' of '+session.length+' responses saved. Only saved responses are scored.'} confirmLabel={dialog==='discard'?'Discard':'Submit'} onConfirm={()=>{if(dialog==='submit'){finish();return}if(clear()){setLessonComplete(true);setSession([]);setDialog('');onActive(false)}}}/></div>;
 }

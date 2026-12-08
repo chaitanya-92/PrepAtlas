@@ -156,3 +156,23 @@ export function lessonQuestions(lessons:Concept[]):Question[] {
   }
   return rows;
 }
+
+// Self-checked recall supplements concepts with small authored MCQ banks.
+export function tutorialRecall(lessons:Concept[]):Question[]{
+  return lessons.flatMap(c=>{
+    const cards=[
+      ['method','Describe the method for '+c.title+'.',c.method],
+      ['trap','Which mistake should you watch for in '+c.title+'?',c.trap],
+      ['clue','How would you recognise a question about '+c.title+'?',c.clue],
+      ['example',c.example,c.answer+' — '+c.solution],
+      ['variant',c.variant.question,c.variant.answer+' — '+c.variant.solution],
+      ['check',c.check.question,c.check.answer+' — '+c.check.feedback],
+    ];
+    return cards.filter(([,prompt,solution])=>prompt&&solution).map(([key,prompt,solution])=>({
+      id:'tutorial-recall-'+c.id+'-'+key,chapter:c.chapter,concept:c.id,type:c.title,
+      source:'tutorial-recall',difficulty:'Easy',prompt,solution,expected:c.seconds||45,
+      diagram:c.diagrams?.[key as 'example'|'variant'|'check']?{kind:c.diagrams[key as 'example'|'variant'|'check'].layout,cells:c.diagrams[key as 'example'|'variant'|'check'].cells,panels:c.diagrams[key as 'example'|'variant'|'check'].panels}:undefined,
+      options:['Recalled','Needs review'],answer:'Recalled'
+    }));
+  });
+}

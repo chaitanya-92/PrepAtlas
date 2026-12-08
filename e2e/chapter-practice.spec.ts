@@ -4,8 +4,7 @@ test('Series opens a mixed untimed chapter and restores committed and pending re
   await page.goto('/');
   const nav=page.getByRole('navigation',{name:'Main navigation'});
   await nav.getByRole('button',{name:'Chapterwise Learning',exact:true}).click();
-  await page.getByRole('button',{name:'Practise chapter · 40 questions'}).click();
-  await page.getByRole('button',{name:'Start 40-question practice'}).click();
+  await page.getByRole('button',{name:'Test this chapter · 40 mixed questions'}).click();
   await expect(page.getByRole('heading',{name:'Question 1 / 40'})).toBeVisible();
   await expect(page.locator('.cet-palette-grid button')).toHaveCount(40);
   await expect(page.getByRole('timer')).toHaveCount(0);

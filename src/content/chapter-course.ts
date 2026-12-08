@@ -4,8 +4,12 @@ import {curriculum,concepts,type Question} from './index';
 export const extensions=new Set(['Routes and Networks','Games and Tournaments','Binary Logic']);
 export const coreCurriculum=curriculum.map(s=>({...s,chapters:s.chapters.filter(c=>!extensions.has(c))}));
 const byConcept=new Map(concepts.map(c=>[c.id,c]));
-const coreSeries=['Number Series','Alphabet Series','Alphanumeric Series','Continuous Pattern Series'];
-const family=(q:Question)=>byConcept.get(q.concept||'')?.part||q.type;
+export const coreSeries=['Number Series','Alphabet Series','Alphanumeric Series','Continuous Pattern Series'];
+export function questionFamily(q:Question){
+  const part=byConcept.get(q.concept||'')?.part||q.type;
+  if(q.chapter==='Number Series'||(q.chapter==='Series'&&part==='Advanced layered series'&&q.options.every(option=>Number.isFinite(Number(option)))))return 'Number Series';
+  return part;
+}
 function shuffle<T>(items:T[]){
   const result=[...items];
   for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}
@@ -14,7 +18,7 @@ function shuffle<T>(items:T[]){
 export const questionKey=(q:Question)=>JSON.stringify([q.prompt.trim(),q.passage||'',q.setId||'',q.diagram||null,[...q.options].map(String).sort()]);
 export function buildChapterSet(bank:Question[],chapter:string,seen:Set<string>){
   const pool=shuffle(bank.filter(q=>(q.chapter===chapter||(chapter==='Series'&&q.chapter==='Number Series'))
-    &&q.options.length===5&&q.options.includes(q.answer))).map(q=>({q,key:questionKey(q),family:family(q),concept:q.concept||q.type}));
+    &&q.options.length===5&&q.options.includes(q.answer))).map(q=>({q,key:questionKey(q),family:questionFamily(q),concept:q.concept||q.type}));
   const result:Question[]=[],used=new Set<string>(),counts=new Map<string,number>(),conceptCounts=new Map<string,number>();
   let cycle:string[]=[];
   for(let i=0;i<40;i++){
