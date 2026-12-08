@@ -12,18 +12,18 @@ const daysBetween=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/86400000);
 const round5=n=>Math.ceil(n/5)*5;
 const studyKind=t=>t.schedule?.kind==='coverage';
 const alreadyCovered=(s,today)=>new Set([...s.completed,...s.tasks.filter(t=>t.done&&studyKind(t)&&t.day<=today).flatMap(t=>t.schedule.conceptIds||[])]);
-export function buildUnits(concepts,questions){
+export function buildUnits(concepts,questions,mode='detailed'){
  const groups=new Map(),counts=new Map();
  for(const q of questions)if(q.concept)counts.set(q.concept,(counts.get(q.concept)||0)+1);
- for(const c of concepts){const key=JSON.stringify([c.subject,c.chapter,c.part]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c);}
+ for(const c of concepts){const key=JSON.stringify(mode==='survey'?[c.subject,c.chapter]:[c.subject,c.chapter,c.part]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c);}
  const units=[];
- for(const cs of groups.values()){const {subject,chapter,part}=cs[0],size=complex.has(chapter)?3:4;
-  for(let i=0;i<cs.length;i+=size){const list=cs.slice(i,i+size);units.push({subject,chapter,part,ids:list.map(c=>c.id),titles:list.map(c=>c.title),minutes:complex.has(chapter)?45:30,questions:list.reduce((n,c)=>n+(counts.get(c.id)||0),0)});}
+ for(const cs of groups.values()){const {subject,chapter,part}=cs[0],size=mode==='survey'?(complex.has(chapter)?8:10):(complex.has(chapter)?3:4);
+  for(let i=0;i<cs.length;i+=size){const list=cs.slice(i,i+size);units.push({subject,chapter,part:mode==='survey'?[...new Set(list.map(c=>c.part))].join(' / '):part,ids:list.map(c=>c.id),titles:list.map(c=>c.title),minutes:mode==='survey'?(complex.has(chapter)?30:25):(complex.has(chapter)?45:30),survey:mode==='survey',questions:list.reduce((n,c)=>n+(counts.get(c.id)||0),0)});}
  }
  return units;
 }
 function remainingUnits(units,covered){return units.flatMap(u=>{const keep=u.ids.map((id,i)=>({id,title:u.titles[i]})).filter(x=>!covered.has(x.id));return keep.length?[{...u,ids:keep.map(x=>x.id),titles:keep.map(x=>x.title)}]:[]});}
-function slotText(u){const q=Math.min(u.minutes===45?8:5,u.questions);return {text:u.chapter+' / '+u.part+' — '+u.titles.join('; ')+'. Read rules and worked examples, then solve '+(q||'available')+' practice questions; revisit misses.',target:(u.minutes===45?'25 min concepts + 20 min practice':'20 min concepts + 10 min practice')+' · '+u.ids.length+' topics · '+(q?q+' questions (sample)':'review examples / source practice')};}
+function slotText(u){if(u.survey)return {text:u.chapter+' / '+u.part+' — '+u.titles.join('; ')+'. Rapidly scan rules, representative examples and traps. Flag unfamiliar concepts for deeper practice.',target:u.minutes+' min survey · '+u.ids.length+' concepts · separate chapter drills; not full mastery'};const q=Math.min(u.minutes===45?8:5,u.questions);return {text:u.chapter+' / '+u.part+' — '+u.titles.join('; ')+'. Read rules and worked examples, then solve '+(q||'available')+' practice questions; revisit misses.',target:(u.minutes===45?'25 min concepts + 20 min practice':'20 min concepts + 10 min practice')+' · '+u.ids.length+' topics · '+(q?q+' questions (sample)':'review examples / source practice')};}
 function createDay(s,units,covered,date,today,now,existing=[],offset=0){
  const end=s.examDate;if(!end||date>=end)return {date,budget:0,rows:existing,phase:'Exam / no new preparation',remaining:remainingUnits(units,covered).length,mock:false};
  const cap=dayGoal(date,s.goalMinutes,s.studyOverrides);
