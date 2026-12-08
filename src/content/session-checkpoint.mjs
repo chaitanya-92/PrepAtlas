@@ -14,8 +14,8 @@ export function validCheckpoint(d){
  if(!object(d.answers)||!object(d.times)||!object(d.scratch)||!object(d.marked)||!Object.values(d.answers).every(answer)||!Object.values(d.times).every(nonnegative)||!Object.values(d.scratch).every(x=>typeof x==='string')||!Object.values(d.marked).every(x=>typeof x==='boolean'))return false;
  const ids=new Set(d.questions.map(q=>q.id));if([...Object.keys(d.answers),...Object.keys(d.times),...Object.keys(d.marked)].some(id=>!ids.has(id)))return false;
  if(typeof d.mode!=='string'||typeof d.chapter!=='string'||typeof d.tag!=='boolean'||!nonnegative(d.deadline)||!nonnegative(d.duration)||!nonnegative(d.reused))return false;
- if(d.visited!==undefined&&(!object(d.visited)||d.kind!=='cet'||Object.entries(d.visited).some(([id,v])=>!ids.has(id)||typeof v!=='boolean')))return false;
- if(d.pending!==undefined&&(!object(d.pending)||d.kind!=='cet'||d.pending.id!==d.questions[d.index].id||!(d.pending.value===null||answer(d.pending.value))))return false;
+ if(d.visited!==undefined&&(!object(d.visited)||(d.kind!=='cet'&&!(d.kind==='practice'&&d.mode==='Untimed chapter practice'))||Object.entries(d.visited).some(([id,v])=>!ids.has(id)||typeof v!=='boolean')))return false;
+ if(d.pending!==undefined&&(!object(d.pending)||(d.kind!=='cet'&&!(d.kind==='practice'&&d.mode==='Untimed chapter practice'))||d.pending.id!==d.questions[d.index].id||!(d.pending.value===null||answer(d.pending.value))))return false;
  if(d.guesses!==undefined&&(!object(d.guesses)||d.kind!=='cet'||Object.entries(d.guesses).some(([id,v])=>!ids.has(id)||typeof v!=='boolean')))return false;
  if(d.readingAnnotations!==undefined&&(!validAnnotationBook(d.readingAnnotations,true)||d.kind!=='cet'))return false;
  return d.kind!=='cet'||d.duration>0&&d.deadline>0;
