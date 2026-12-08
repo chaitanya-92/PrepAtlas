@@ -31,14 +31,14 @@ export function recomputePrompt(prompt){
 }
 function equal(a,b){return Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(a),Math.abs(b))}
 export function semanticAudit(banks,sets){
- const context=new Map(sets.map(s=>[s.id,s.context])),rows=banks.flatMap(b=>b.questions.map(q=>({...q,subject:b.subject,chapter:q.chapter||b.title})));
+ const context=new Map(sets.map(s=>[s.id,s])),rows=banks.flatMap(b=>b.questions.map(q=>({...q,subject:b.subject,chapter:q.chapter||b.title})));
  const seen=new Map(),findings=[],computed=[];const add=(q,code,severity,message)=>findings.push({id:q.id,subject:q.subject,chapter:q.chapter,code,severity,message});
  for(const q of rows){
   if(!Array.isArray(q.options))continue;
   const optionKeys=q.options.map(keyOf),counts=new Map();for(const k of optionKeys)counts.set(k,(counts.get(k)||0)+1);
   if([...counts.values()].some(n=>n>1))add(q,'equivalent-options','review','Two or more choices normalize to the same value; verify unique answer.');
-  const stimulus=q.passage||context.get(q.setId)||q.setId||'';
-  const sig=JSON.stringify([q.subject,normalize(stimulus),normalize(q.prompt),optionKeys.slice().sort()]);
+  const stimulus=q.passage||context.get(q.setId)?.context||q.setId||'';
+  const sig=JSON.stringify([q.subject,normalize(stimulus),context.get(q.setId)?.diagram||null,q.diagram||null,normalize(q.prompt),optionKeys.slice().sort()]);
   const prior=seen.get(sig);if(prior&&prior.id!==q.id){if(keyOf(prior.answer)!==keyOf(q.answer))add(q,'conflicting-keys','blocking','Identical normalized context, prompt and choices have different keys: '+prior.id);else add(q,'normalized-duplicate','review','Same normalized content as '+prior.id)}else seen.set(sig,q);
   if(q.subject!=='Quantitative Aptitude'||stimulus)continue;
   const solved=recomputePrompt(q.prompt);if(!solved)continue;
