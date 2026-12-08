@@ -1,4 +1,6 @@
 import {test,expect} from '@playwright/test';
+import {readFileSync} from 'node:fs';
+const {version} = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 test.beforeEach(async({page})=>{await page.goto('/');await expect(page.getByRole('heading',{name:'Mission AIR 1 · JBIMS'})).toBeVisible()});
 const navigate=async(page:import('@playwright/test').Page,name:string)=>{await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name,exact:true}).click()};
 test('Dashboard actions and route scroll reset',async({page})=>{await expect(page.getByRole('button',{name:'Open lesson'})).toBeVisible();await page.locator('.workspace').evaluate(e=>{e.scrollTop=1000});await navigate(page,'Error log');await expect(page.getByRole('heading',{name:'Error & speed log'})).toBeVisible();expect(await page.locator('.workspace').evaluate(e=>e.scrollTop)).toBe(0);await expect(page.getByRole('heading',{name:'No active mistakes'})).toBeVisible();await page.getByRole('button',{name:/Archived sessions/}).click();await expect(page.getByRole('heading',{name:'No archived sessions'})).toBeVisible()});
@@ -81,7 +83,7 @@ test('Numbered mock series has forty papers and starts a full timed mock',async(
 
 test('Colour palette persists and every appearance uses the selected palette',async({page})=>{
  await navigate(page,'Settings');
- await expect(page.getByText('PrepAtlas 0.2.0',{exact:true})).toBeVisible();
+ await expect(page.getByText('PrepAtlas ' + version,{exact:true})).toBeVisible();
  const picker=page.getByRole('combobox',{name:'Colour palette'});
  for(const [name,id] of [['Navy & Teal','teal'],['Midnight Indigo','indigo'],['Forest','forest'],['Minimal Monochrome','mono'],['Paper & Ink','paper']]){
    await picker.click();await page.getByRole('option',{name,exact:true}).click();

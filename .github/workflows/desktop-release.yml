@@ -30,8 +30,10 @@ jobs:
         include:
           - os: macos-latest
             bundle: dmg
+            signing: adhoc
           - os: windows-latest
             bundle: msi
+            signing: unsigned
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     steps:
@@ -57,7 +59,7 @@ jobs:
           retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
-          name: prepatlas-unsigned-${{ runner.os }}-${{ runner.arch }}-${{ github.sha }}
+          name: prepatlas-${{ matrix.signing }}-${{ runner.os }}-${{ runner.arch }}-${{ github.sha }}
           path: src-tauri/target/release/bundle/**/*.${{ matrix.bundle }}
           if-no-files-found: error
           retention-days: 14
