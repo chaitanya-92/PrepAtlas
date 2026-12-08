@@ -20,7 +20,13 @@
       }
     ],
     "security": {
-      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'"
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'; media-src 'self' blob: asset: http://asset.localhost https://asset.localhost; frame-src https://www.youtube.com https://www.youtube-nocookie.com",
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "$DOCUMENT/PrepAtlas/Videos/Rodha Quant/**/*"
+        ]
+      }
     },
     "withGlobalTauri": true
   },
