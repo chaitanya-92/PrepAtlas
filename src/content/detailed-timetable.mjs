@@ -1,6 +1,7 @@
 import {dayGoal,startDate,shift} from './mca-plan.mjs';
 import {indiaDay} from './readiness.mjs';
 import {taskRemaining} from './adaptive-plan.mjs';
+import {air1Day} from './air1-roadmap.mjs';
 const QA='Quantitative Aptitude',LR='Logical Reasoning',VA='VARC',AR='Abstract Reasoning',DI='Data Interpretation';
 const rotation=[QA,LR,VA,QA,LR,AR,QA,VA,LR,DI,LR,VA];
 const complex=new Set(['Seating Arrangements','Puzzles','Data Interpretation','Reading Comprehension','Geometry','Mensuration','Games and Tournaments','Routes and Networks']);
@@ -11,18 +12,18 @@ const daysBetween=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/86400000);
 const round5=n=>Math.ceil(n/5)*5;
 const studyKind=t=>t.schedule?.kind==='coverage';
 const alreadyCovered=(s,today)=>new Set([...s.completed,...s.tasks.filter(t=>t.done&&studyKind(t)&&t.day<=today).flatMap(t=>t.schedule.conceptIds||[])]);
-export function buildUnits(concepts,questions){
+export function buildUnits(concepts,questions,mode='detailed'){
  const groups=new Map(),counts=new Map();
  for(const q of questions)if(q.concept)counts.set(q.concept,(counts.get(q.concept)||0)+1);
- for(const c of concepts){const key=JSON.stringify([c.subject,c.chapter,c.part]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c);}
+ for(const c of concepts){const key=JSON.stringify(mode==='survey'?[c.subject,c.chapter]:[c.subject,c.chapter,c.part]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c);}
  const units=[];
- for(const cs of groups.values()){const {subject,chapter,part}=cs[0],size=complex.has(chapter)?3:4;
-  for(let i=0;i<cs.length;i+=size){const list=cs.slice(i,i+size);units.push({subject,chapter,part,ids:list.map(c=>c.id),titles:list.map(c=>c.title),minutes:complex.has(chapter)?45:30,questions:list.reduce((n,c)=>n+(counts.get(c.id)||0),0)});}
+ for(const cs of groups.values()){const {subject,chapter,part}=cs[0],size=mode==='survey'?(complex.has(chapter)?8:10):(complex.has(chapter)?3:4);
+  for(let i=0;i<cs.length;i+=size){const list=cs.slice(i,i+size);units.push({subject,chapter,part:mode==='survey'?[...new Set(list.map(c=>c.part))].join(' / '):part,ids:list.map(c=>c.id),titles:list.map(c=>c.title),minutes:mode==='survey'?(complex.has(chapter)?30:25):(complex.has(chapter)?45:30),survey:mode==='survey',questions:list.reduce((n,c)=>n+(counts.get(c.id)||0),0)});}
  }
  return units;
 }
 function remainingUnits(units,covered){return units.flatMap(u=>{const keep=u.ids.map((id,i)=>({id,title:u.titles[i]})).filter(x=>!covered.has(x.id));return keep.length?[{...u,ids:keep.map(x=>x.id),titles:keep.map(x=>x.title)}]:[]});}
-function slotText(u){const q=Math.min(u.minutes===45?8:5,u.questions);return {text:u.chapter+' / '+u.part+' — '+u.titles.join('; ')+'. Read rules and worked examples, then solve '+(q||'available')+' practice questions; revisit misses.',target:(u.minutes===45?'25 min concepts + 20 min practice':'20 min concepts + 10 min practice')+' · '+u.ids.length+' topics · '+(q?q+' questions (sample)':'review examples / source practice')};}
+function slotText(u){if(u.survey)return {text:u.chapter+' / '+u.part+' — '+u.titles.join('; ')+'. Rapidly scan rules, representative examples and traps. Flag unfamiliar concepts for deeper practice.',target:u.minutes+' min survey · '+u.ids.length+' concepts · separate chapter drills; not full mastery'};const q=Math.min(u.minutes===45?8:5,u.questions);return {text:u.chapter+' / '+u.part+' — '+u.titles.join('; ')+'. Read rules and worked examples, then solve '+(q||'available')+' practice questions; revisit misses.',target:(u.minutes===45?'25 min concepts + 20 min practice':'20 min concepts + 10 min practice')+' · '+u.ids.length+' topics · '+(q?q+' questions (sample)':'review examples / source practice')};}
 function createDay(s,units,covered,date,today,now,existing=[],offset=0){
  const end=s.examDate;if(!end||date>=end)return {date,budget:0,rows:existing,phase:'Exam / no new preparation',remaining:remainingUnits(units,covered).length,mock:false};
  const cap=dayGoal(date,s.goalMinutes,s.studyOverrides);
@@ -52,7 +53,7 @@ function createDay(s,units,covered,date,today,now,existing=[],offset=0){
   }else rows.push({...t,schedule:undefined});
  }
  const left=()=>remainingUnits(units,covered);
- const phase=left().length?'First-pass coverage':'Mock-intensive practice';
+ const roadmap=air1Day(date);const phase=roadmap?.phase||(left().length?'First-pass coverage':'Mock-intensive practice');
  const completedRecall=existing.some(t=>t.done&&t.schedule?.kind==='recall');
  const existingRecall=rows.some(t=>!t.done&&t.schedule?.kind==='recall');
  const recall=Math.min(60,Math.max(0,Math.floor(cap/4/5)*5),free);
@@ -61,14 +62,25 @@ function createDay(s,units,covered,date,today,now,existing=[],offset=0){
  // After coverage, use every feasible day except the final two days. Never cut a full mock into fragments.
  const until=daysBetween(date,end),hasMock=rows.some(t=>t.schedule?.kind==='mock'),dueMock=until>2&&(phase==='Mock-intensive practice'||offset%4===0);
  let mock=hasMock;
- const needMock=dueMock&&!hasMock&&free>=240&&clock+pause()+240+30<=stop;
- if(needMock){
-  const ok=place(120,'Full CET mock — all four sections, 150 questions, no aids','Mock','mock','150 questions · 120 min · record score');
-  if(ok){mock=true;place(120,'Analyse full mock: wrong, guessed, skipped and slow questions; redo without hints','Analysis','analysis','Classify every missed mark; record corrective actions');}
+ const plannedMocks=roadmap?roadmap.mocks:(dueMock?[{label:'Full CET mock'}]:[]);
+ if(until>1&&!hasMock)for(const m of plannedMocks){
+  if(free<240||clock+pause()+270>stop)break;
+  if(place(120,m.label+' — 150 questions, no aids','Mock','mock','150 questions · 120 min · record score')){mock=true;place(120,'Analyse '+m.label+': wrong, guessed, skipped and slow questions','Analysis','analysis','Redo without hints; classify every missed mark');}
  }
- if(!mock&&free>=45)place(30,'Due errors and yesterday’s weak topics — redo without notes','Revision','errors','10–15 due questions or all available; record error cause');
+ if(!mock&&free>=45&&(!roadmap||roadmap.targets.length===0))place(30,'Due errors and yesterday’s weak topics — redo without notes','Revision','errors','10–15 due questions or all available; record error cause');
+ // Explicit baseline chapter question targets are scheduled when time permits. Never exceed the date budget.
+ if(roadmap)for(const [i,t] of roadmap.targets.entries()){
+  // Read one available matching concept block first if it fits while protecting today's remaining practice quota.
+  const needed=roadmap.targets.slice(i).reduce((n,x)=>n+2*x.questions,0);
+  const u=left().find(x=>x.subject===t.subject&&x.chapter===t.chapter);
+  if(u&&free>=needed+u.minutes&&clock+pause()+u.minutes+needed<=stop){const x=slotText(u);if(place(u.minutes,x.text,u.subject,'coverage',x.target,u.ids,u.chapter))for(const id of u.ids)covered.add(id);}
+  const n=Math.min(t.questions,Math.floor(free/2),Math.floor((stop-clock-pause())/2));
+  if(n<5)continue;
+  place(n*2,t.chapter+' — '+t.focus+'; solve and review',t.subject,'practice',n+' distinct questions'+(n<t.questions?' of '+t.questions+' target; remainder needs rescheduling':''),[],t.chapter);
+ }
  let order=offset%rotation.length,guard=0;
  while(free>=15&&guard++<100){
+  if(roadmap?.phase==='Final recall / rest'||roadmap?.phase==='Exam window')break;
   const pending=left();
   if(!pending.length){
    const subject=rotation[order++%rotation.length];const label=subject===DI?QA:subject;
@@ -77,7 +89,8 @@ function createDay(s,units,covered,date,today,now,existing=[],offset=0){
    continue;
   }
   let candidate=null;
-  for(let j=0;j<rotation.length;j++){const subject=rotation[order++%rotation.length];const pool=pending.filter(u=>subject===DI?u.chapter===DI:u.subject===subject&&u.chapter!==DI);if(pool.length&&pool[0].minutes<=free&&clock+pause()+pool[0].minutes<=stop){candidate=pool[0];break;}}
+  if(roadmap?.targets.length){const priorities=new Set(roadmap.targets.map(t=>t.subject+'|'+t.chapter));candidate=pending.find(u=>priorities.has(u.subject+'|'+u.chapter)&&u.minutes<=free&&clock+pause()+u.minutes<=stop)||null;}
+  for(let j=0;!candidate&&j<rotation.length;j++){const subject=rotation[order++%rotation.length];const pool=pending.filter(u=>subject===DI?u.chapter===DI:u.subject===subject&&u.chapter!==DI);if(pool.length&&pool[0].minutes<=free&&clock+pause()+pool[0].minutes<=stop){candidate=pool[0];break;}}
   if(!candidate){candidate=pending.find(u=>u.minutes<=free&&clock+pause()+u.minutes<=stop)||null;}
   if(!candidate){
    const n=Math.min(15,free);if(!place(n,'Short recall and correction of recent mistakes','Revision','practice','Recall key rules; redo available errors'))break;
@@ -110,9 +123,9 @@ export function projectTimetable(s,units,today,now=Date.now()){
   if(d===today&&existing.some(t=>t.schedule)){
    for(const t of existing)if(t.schedule?.kind==='coverage')for(const id of t.schedule.conceptIds)covered.add(id);
    const mock=existing.some(t=>t.schedule?.kind==='mock'),planned=existing.filter(t=>t.schedule&&!t.done).reduce((n,t)=>n+taskRemaining(t),0);
-   row={date:d,budget:dayGoal(d,s.goalMinutes,s.studyOverrides),rows:existing,phase:remainingUnits(units,alreadyCovered(s,today)).length?'First-pass coverage':'Mock-intensive practice',remaining:remainingUnits(units,covered).length,mock,planned,unallocated:0};
+   row={date:d,budget:dayGoal(d,s.goalMinutes,s.studyOverrides),rows:existing,phase:air1Day(d)?.phase||(remainingUnits(units,alreadyCovered(s,today)).length?'First-pass coverage':'Mock-intensive practice'),remaining:remainingUnits(units,covered).length,mock,planned,unallocated:0};
   }else row=createDay(s,units,covered,d,today,now,existing,daysBetween(startDate,d));
-  days.push(row);if(row.mock)mocks++;if(!completion&&row.remaining===0)completion=d;
+  days.push(row);mocks+=row.rows.filter(t=>t.schedule?.kind==='mock').length;if(!completion&&row.remaining===0)completion=d;
  }
  return {days,completion,mocks,remaining:remainingUnits(units,covered).length,initial};
 }
