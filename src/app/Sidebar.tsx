@@ -1,13 +1,13 @@
 import {useEffect,useId,useLayoutEffect,useRef,useState,type FocusEvent,type PointerEvent} from 'react';
 import {LayoutGroup,motion,useReducedMotion} from 'motion/react';
 import * as Accordion from '@radix-ui/react-accordion';
-import {LayoutDashboard,Target,ChartNoAxesCombined,CalendarDays,BookMarked,BookOpen,ListChecks,Timer,Layers,RotateCcw,NotebookPen,AlertCircle,ScanSearch,Settings,ChevronDown} from 'lucide-react';
+import {LayoutDashboard,Target,ChartNoAxesCombined,CalendarDays,BookMarked,BookOpen,ListChecks,Timer,Layers,RotateCcw,NotebookPen,AlertCircle,ScanSearch,Settings,ChevronDown,Video} from 'lucide-react';
 import {MovingHoverSurface,SlidingIndicator,CONTENT_EASE,type HoverTarget} from '../shared/navigation-motion';
 import './sidebar.css';
 
 export const groups=[
  {id:'planning',label:'Planning',items:[['Dashboard',LayoutDashboard],['Exam roadmap',Target],['Daily planner',CalendarDays],['PYQ weightage',ChartNoAxesCombined]]},
- {id:'learning',label:'Learning',items:[['Chapterwise Learning',BookOpen],['Daily 60m revision',BookMarked],['Notebook',NotebookPen]]},
+ {id:'learning',label:'Learning',items:[['Chapterwise Learning',BookOpen],['Video library',Video],['Daily 60m revision',BookMarked],['Notebook',NotebookPen]]},
  {id:'practice',label:'Practice & tests',items:[['Practice',ListChecks],['Concept drills',Layers],['CET tests',Timer]]},
  {id:'review',label:'Review & progress',items:[['Revision',RotateCcw],['Error log',AlertCircle],['Analytics',ChartNoAxesCombined]]},
  {id:'system',label:'Workspace',items:[['Content quality',ScanSearch],['Settings',Settings]]},
