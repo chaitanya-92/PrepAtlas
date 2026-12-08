@@ -9,8 +9,14 @@ test('Series opens a mixed untimed chapter and restores committed and pending re
   await expect(page.getByRole('heading',{name:'Question 1 / 40'})).toBeVisible();
   await expect(page.locator('.cet-palette-grid button')).toHaveCount(40);
   await expect(page.getByRole('timer')).toHaveCount(0);
+  await page.getByRole('button',{name:'View solution'}).click();
+  await expect(page.getByLabel('Worked solution')).toBeVisible();
+  await expect(page.getByRole('button',{name:'Submit',exact:true})).toBeDisabled();
+  await page.getByRole('button',{name:'Hide solution'}).click();
   await page.getByRole('radio').first().click();
+  await page.getByRole('button',{name:'View solution'}).click();
   await page.getByRole('button',{name:'Mark for Review & Next'}).click();
+  await expect(page.getByRole('button',{name:'View solution'})).toHaveAttribute('aria-expanded','false');
   await page.getByRole('radio').nth(1).click();
   await page.reload();
   await page.getByRole('button',{name:'Resume saved session'}).click();

@@ -1,6 +1,7 @@
+import {PracticeSolution} from './PracticeSolution';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {chapterExtras,concepts,curriculum,questions,questionById,questionSets,type Question} from '../content';
-import {buildChapterSet,coreCurriculum,questionKey} from '../content/chapter-course';
+import {buildChapterSet,coreCurriculum,extensions,questionKey} from '../content/chapter-course';
 import {ordinaryQuestions,reservedMockIds} from '../content/mock-series-bank';
 import {commitResponse,examPrompt,paletteStatus,statusLabels} from '../content/exam-ui.mjs';
 import {questionRefs,resolveCheckpoint,type Checkpoint} from '../content/session-checkpoint.mjs';
@@ -28,6 +29,7 @@ type Props={profile:string; initialChapter?:string; recovered?:Checkpoint; attem
 export function ChapterPractice({profile,initialChapter,recovered,attempts,onActive,onFinish,onCustom}:Props){
   const [chapter,setChapter]=useState(recovered?.chapter||(initialChapter==='Number Series'?'Series':initialChapter)||'Series');
   const [subject,setSubject]=useState(curriculum.find(s=>s.chapters.includes(chapter))?.title||'Logical Reasoning');
+  const [includeEnrichment,setIncludeEnrichment]=useState(extensions.has(chapter));
   const [session,setSession]=useState<Question[]>(()=>recovered?resolveCheckpoint(recovered,questionById)||[]:[]);
   const [index,setIndex]=useState(recovered?.index||0);
   const [answers,setAnswers]=useState<Checkpoint['answers']>(recovered?.answers||{});
@@ -80,9 +82,10 @@ export function ChapterPractice({profile,initialChapter,recovered,attempts,onAct
       {x.diagram&&<ReasoningVisual spec={x.diagram}/>}<AnswerComparison given={answers[x.id]} correct={x.answer} math={subject==='Quantitative Aptitude'}/><SolutionSteps text={x.solution} math={subject==='Quantitative Aptitude'}/>{skill?.trap&&<p><strong>Common mistake</strong> {skill.trap}</p>}</Panel>
   })}<ReviewPagination total={40} page={page} onChange={setPage}/></div>;
   if(!q){
-    const list=coreCurriculum.find(s=>s.title===subject)?.chapters||[];
+    const list=(includeEnrichment?curriculum:coreCurriculum).find(s=>s.title===subject)?.chapters||[];
     return <div className="page"><h1>Chapter practice</h1><Panel><div className="practice-config"><SelectField label="Subject" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={v=>{setSubject(v);setChapter(coreCurriculum.find(s=>s.title===v)!.chapters[0]);setError('')}}/><SelectField label="Chapter" value={chapter} options={optionsFrom(list.includes(chapter)?list:[...list,chapter])} onChange={v=>{setChapter(v);setError('')}}/></div>
-    <h2>{chapter} · 40 questions</h2><p>Questions 1–20 practise the building blocks. Questions 21–40 apply them in mixed CET-style problems. Work at your own pace and review solutions after submitting.</p>
+    {subject==='Logical Reasoning'&&<label><input type="checkbox" checked={includeEnrichment} onChange={e=>{setIncludeEnrichment(e.target.checked);if(!e.target.checked&&extensions.has(chapter))setChapter('Series');setError('')}}/> Include enrichment chapters</label>}
+    <h2>{chapter} · 40 questions</h2><p>Questions 1–20 practise the building blocks. Questions 21–40 apply them in mixed CET-style problems. Use View solution on any question, or review all solutions after submitting.</p>
     {error&&<p role="alert">{error}</p>}<button onClick={start}>Start 40-question practice</button></Panel><button className="secondary" onClick={onCustom}>Custom drills and passage sets</button></div>;
   }
   const statuses=session.map(x=>paletteStatus(x.id,answers,marked,visited)),set=q.setId?sets.get(q.setId):undefined,context=set?.context||q.passage;
@@ -93,7 +96,7 @@ export function ChapterPractice({profile,initialChapter,recovered,attempts,onAct
     <div className="cet-question-meta"><h2>Question {index+1} / 40</h2></div><div className={'cet-question-content'+(context?' cet-with-context':'')} key={q.id}>
     {context&&<section className="cet-context"><strong>Directions / Information</strong><div className="cet-stimulus-text">{context}</div>{set?.diagram&&<ReasoningVisual spec={set.diagram}/>}</section>}
     <section className="cet-question"><QuestionPrompt text={examPrompt(q.prompt)} math={subject==='Quantitative Aptitude'}/>{q.diagram&&<ReasoningVisual spec={q.diagram}/>}
-    <AnswerChoices options={q.options} value={current} onChange={value=>setPending({id:q.id,value})} math={subject==='Quantitative Aptitude'}/></section></div>
+    <AnswerChoices options={q.options} value={current} onChange={value=>setPending({id:q.id,value})} math={subject==='Quantitative Aptitude'}/><PracticeSolution key={q.id} question={q} math={subject==='Quantitative Aptitude'} diagram={set?.solutionDiagram}/></section></div>
     <footer className="cet-actions"><div><button disabled={index===0} onClick={()=>navigate(index-1)}>Previous</button><button onClick={()=>save(true)}>Mark for Review &amp; Next</button><button onClick={()=>setPending({id:q.id,value:null})}>Clear Response</button></div><button className="cet-primary" onClick={()=>save(false)}>Save &amp; Next</button></footer></div>
     <aside className="cet-palette" aria-label="Question palette"><div className="cet-candidate"><span className="cet-avatar">PA</span><strong>Candidate</strong></div><div className="cet-legend">{Object.entries(statusLabels).map(([key,label])=><div key={key}><span className={'cet-status cet-'+key}>{statuses.filter(s=>s===key).length}{key==='answeredReview'&&<i>✓</i>}</span><span>{label}</span></div>)}</div>
     <div className="cet-palette-title">{chapter}</div><div className="cet-palette-scroll"><p>Choose a question</p><div className="cet-palette-grid">{statuses.map((s,i)=><button key={session[i].id} aria-label={'Question '+(i+1)+' · '+statusLabels[s]} aria-current={index===i?'step':undefined} className={'cet-status cet-'+s+(i===index?' cet-current':'')} onClick={()=>navigate(i)}>{i+1}{s==='answeredReview'&&<i>✓</i>}</button>)}</div></div>
