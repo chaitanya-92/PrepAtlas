@@ -69,7 +69,11 @@ function createDay(s,units,covered,date,today,now,existing=[],offset=0){
  }
  if(!mock&&free>=45&&(!roadmap||roadmap.targets.length===0))place(30,'Due errors and yesterday’s weak topics — redo without notes','Revision','errors','10–15 due questions or all available; record error cause');
  // Explicit baseline chapter question targets are scheduled when time permits. Never exceed the date budget.
- if(roadmap)for(const t of roadmap.targets){
+ if(roadmap)for(const [i,t] of roadmap.targets.entries()){
+  // Read one available matching concept block first if it fits while protecting today's remaining practice quota.
+  const needed=roadmap.targets.slice(i).reduce((n,x)=>n+2*x.questions,0);
+  const u=left().find(x=>x.subject===t.subject&&x.chapter===t.chapter);
+  if(u&&free>=needed+u.minutes&&clock+pause()+u.minutes+needed<=stop){const x=slotText(u);if(place(u.minutes,x.text,u.subject,'coverage',x.target,u.ids,u.chapter))for(const id of u.ids)covered.add(id);}
   const n=Math.min(t.questions,Math.floor(free/2),Math.floor((stop-clock-pause())/2));
   if(n<5)continue;
   place(n*2,t.chapter+' — '+t.focus+'; solve and review',t.subject,'practice',n+' distinct questions'+(n<t.questions?' of '+t.questions+' target; remainder needs rescheduling':''),[],t.chapter);
@@ -119,7 +123,7 @@ export function projectTimetable(s,units,today,now=Date.now()){
   if(d===today&&existing.some(t=>t.schedule)){
    for(const t of existing)if(t.schedule?.kind==='coverage')for(const id of t.schedule.conceptIds)covered.add(id);
    const mock=existing.some(t=>t.schedule?.kind==='mock'),planned=existing.filter(t=>t.schedule&&!t.done).reduce((n,t)=>n+taskRemaining(t),0);
-   row={date:d,budget:dayGoal(d,s.goalMinutes,s.studyOverrides),rows:existing,phase:remainingUnits(units,alreadyCovered(s,today)).length?'First-pass coverage':'Mock-intensive practice',remaining:remainingUnits(units,covered).length,mock,planned,unallocated:0};
+   row={date:d,budget:dayGoal(d,s.goalMinutes,s.studyOverrides),rows:existing,phase:air1Day(d)?.phase||(remainingUnits(units,alreadyCovered(s,today)).length?'First-pass coverage':'Mock-intensive practice'),remaining:remainingUnits(units,covered).length,mock,planned,unallocated:0};
   }else row=createDay(s,units,covered,d,today,now,existing,daysBetween(startDate,d));
   days.push(row);mocks+=row.rows.filter(t=>t.schedule?.kind==='mock').length;if(!completion&&row.remaining===0)completion=d;
  }
