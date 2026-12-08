@@ -52,7 +52,7 @@ export function generateAdvanced(){
  }
  // League scoring sets: use actual simulated round-robin results, not incompatible aggregate data.
  for(let n=0;n<6;n++){
-  const teams=P.slice(0,5),games=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){const mode=(i*3+j*7+n*5)%3;games.push([teams[i],teams[j],mode===0?"Draw":mode===1?teams[i]:teams[j]]);}
+  const teams=P.slice(0,5),games=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){const mode=(i*3+j*7+n*5+Math.floor(n/3)*(i+j))%3;games.push([teams[i],teams[j],mode===0?"Draw":mode===1?teams[i]:teams[j]]);}
   const rows=teams.map(t=>{let W=0,D=0,L=0;for(const [a,b,r] of games)if(a===t||b===t){if(r==="Draw")D++;else if(r===t)W++;else L++;}return {t,W,D,L,points:3*W+D}});
   const set={id:`adv-league-${n+1}`,chapter:"Games and Tournaments",title:`League results ${n+1}`,context:`Five teams A–E play one match against each other. Win = 3 points, draw = 1, loss = 0. Results:\n${games.map(([a,b,r])=>`${a} vs ${b}: ${r==="Draw"?"draw":r+" wins"}`).join("\n")}`,verification:{kind:"league",teams,games,rows}};sets.push(set);
   let row=rows[n%5];num(set,"League table",`How many points does team ${row.t} earn?`,row.points,`${row.W} wins × 3 + ${row.D} draws = ${row.points}.`);
