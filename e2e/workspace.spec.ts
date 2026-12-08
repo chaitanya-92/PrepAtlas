@@ -13,10 +13,10 @@ test('LR mastery starts exact unseen 60-question test and can discard without re
 test('Live LR integrity audit exposes actual registered bank counts',async({page})=>{await navigate(page,'Content quality');await page.getByRole('combobox',{name:'Workspace'}).click();await page.getByRole('option',{name:'LR integrity audit'}).click();await expect(page.getByRole('heading',{name:'Live LR inventory audit'})).toBeVisible();await expect(page.getByRole('heading',{name:'Chapter inventory'})).toBeVisible();await expect(page.getByRole('button',{name:'Export LR audit'})).toBeEnabled();});
 
 
-test('Minimal Monochrome shell is unified and content stays distinct in both appearances',async({page})=>{
+test('Paper & Ink shell is unified and content stays distinct in both appearances',async({page})=>{
  const shell=()=>page.evaluate(()=>{const bg=(selector:string)=>getComputedStyle(document.querySelector(selector)!).backgroundColor;return {sidebar:bg('.sidebar'),topbar:bg('.topbar'),workspace:bg('.workspace'),primary:getComputedStyle(document.documentElement).getPropertyValue('--primary').trim()}});
- const light=await shell();expect(light.sidebar).toBe('rgb(240, 240, 240)');expect(light.topbar).toBe(light.sidebar);expect(light.workspace).toBe('rgb(255, 255, 255)');expect(light.primary.toLowerCase()).toBe('#27272a');
- await page.getByRole('button',{name:'Toggle theme'}).click();await expect(page.locator('html')).toHaveAttribute('data-theme','dark');const dark=await shell();expect(dark.topbar).toBe(dark.sidebar);expect(dark.workspace).not.toBe(dark.sidebar);expect(dark.primary.toLowerCase()).toBe('#f4f4f5');
+ const light=await shell();expect(light.sidebar).toBe('rgb(255, 253, 248)');expect(light.topbar).toBe(light.sidebar);expect(light.workspace).toBe('rgb(245, 243, 234)');expect(light.primary.toLowerCase()).toBe('#1f5fa8');
+ await page.getByRole('button',{name:'Toggle theme'}).click();await expect(page.locator('html')).toHaveAttribute('data-theme','dark');const dark=await shell();expect(dark.topbar).toBe(dark.sidebar);expect(dark.workspace).not.toBe(dark.sidebar);expect(dark.primary.toLowerCase()).toBe('#91bdf1');
  await page.reload();await expect(page.locator('html')).toHaveAttribute('data-theme','dark');expect((await shell()).sidebar).toBe(dark.sidebar);
 });
 
@@ -29,7 +29,7 @@ test('Every primary navigation route renders without page errors',async({page})=
 });
 
 
-test('All-subject content audit and monochrome settings are reachable',async({page})=>{await navigate(page,'Content quality');await page.getByRole('combobox',{name:'Workspace'}).click();await page.getByRole('option',{name:'All-subject integrity audit'}).click();await expect(page.getByRole('heading',{name:'Live all-subject inventory audit'})).toBeVisible();await expect(page.getByRole('button',{name:'Export all-subject audit'})).toBeEnabled();await navigate(page,'Settings');await expect(page.getByRole('combobox',{name:'Theme'})).toContainText('Minimal Monochrome');});
+test('All-subject content audit and monochrome settings are reachable',async({page})=>{await navigate(page,'Content quality');await page.getByRole('combobox',{name:'Workspace'}).click();await page.getByRole('option',{name:'All-subject integrity audit'}).click();await expect(page.getByRole('heading',{name:'Live all-subject inventory audit'})).toBeVisible();await expect(page.getByRole('button',{name:'Export all-subject audit'})).toBeEnabled();await navigate(page,'Settings');await expect(page.getByRole('combobox',{name:'Colour palette'})).toContainText('Paper & Ink');});
 test('Invalid profile data is not silently overwritten on launch',async({page})=>{await page.evaluate(()=>localStorage.setItem('prepatlas.v1','{"attempts":null}'));await page.reload();await expect(page.getByRole('alert').filter({hasText:'Local storage could not be read or saved'})).toBeVisible();await expect(page.getByRole('button',{name:'Export stored profile'})).toBeEnabled();expect(await page.evaluate(()=>localStorage.getItem('prepatlas.v1'))).toBe('{"attempts":null}');});
 
 
@@ -78,3 +78,15 @@ test('Numbered mock series has forty papers and starts a full timed mock',async(
 });
 
  test('CBT exam shell saves only committed responses and hides study navigation',async({page})=>{await navigate(page,'CET tests');await page.getByRole('button',{name:'Start LR mastery test'}).click();await expect(page.locator('.cet-shell')).toBeVisible();await expect(page.locator('.sidebar')).toBeHidden();await expect(page.locator('.topbar')).toBeHidden();await expect(page.getByRole('button',{name:'Question 1 · Not answered',exact:true})).toBeVisible();await page.getByRole('radio').first().click();await page.getByRole('button',{name:'Question 2 · Not visited',exact:true}).click();await page.getByRole('button',{name:'Question 1 · Not answered',exact:true}).click();await expect(page.getByRole('radio').first()).toHaveAttribute('aria-checked','false');await page.getByRole('radio').first().click();await page.getByRole('button',{name:'Save & Next',exact:true}).click();await expect(page.getByRole('button',{name:'Question 1 · Answered',exact:true})).toBeVisible();await page.getByRole('button',{name:'Mark for Review & Next',exact:true}).click();await expect(page.getByRole('button',{name:'Question 2 · Marked for review',exact:true})).toBeVisible();await page.getByRole('button',{name:'Discard test',exact:true}).click();await page.getByRole('button',{name:'Discard without saving'}).click();await expect(page.locator('.sidebar')).toBeVisible();});
+
+test('Colour palette persists and every appearance uses the selected palette',async({page})=>{
+ await navigate(page,'Settings');
+ await expect(page.getByText('PrepAtlas 0.2.0',{exact:true})).toBeVisible();
+ const picker=page.getByRole('combobox',{name:'Colour palette'});
+ for(const [name,id] of [['Navy & Teal','teal'],['Midnight Indigo','indigo'],['Forest','forest'],['Minimal Monochrome','mono'],['Paper & Ink','paper']]){
+   await picker.click();await page.getByRole('option',{name,exact:true}).click();
+   await expect(page.locator('html')).toHaveAttribute('data-palette',id);
+ }
+ await picker.click();await page.getByRole('option',{name:'Forest',exact:true}).click();
+ await page.reload();await expect(page.locator('html')).toHaveAttribute('data-palette','forest');
+});
