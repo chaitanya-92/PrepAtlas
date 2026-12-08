@@ -1,3 +1,4 @@
+import {chapterSupplement,lessonQuestions} from './chapter-supplement';
 import mockVAv2 from './varc/mock-va-v2.json';
 import mockRCv2 from './varc/mock-rc-v2.json';
 import diHoldoutSetsRaw from './quant/di-holdout-sets.json';
@@ -321,5 +322,6 @@ export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({
 export const diHoldoutSets=diHoldoutSetsRaw;
 export const diHoldoutQuestions=diHoldoutQuestionsRaw as Question[];
 export const diLinkedPYQs:Question[]=diPYQSources.items.filter(i=>i.status==='reference-agrees' && i.reuse==='link-only' && /^[A-E]$/.test(i.key)).map(i=>({id:i.id,chapter:'Data Interpretation',type:i.topic,difficulty:'Uncalibrated',expected:60,prompt:'Open the linked '+i.year+' '+i.shift+' paper and answer its question '+i.number+'. Select the letter from the source options. Provider-reported paper; official final key not verified.',options:['A','B','C','D','E'],answer:i.key,solution:i.note+' Provider key independently reference-checked; official final key not obtained.',source:'reported-pyq-linked',reviewStatus:'reference-agrees'}));
-export const questionById=new Map(questions.map(q=>[q.id,q]));
+export const chapterExtras=[...chapterSupplement(),...lessonQuestions(concepts)];
+export const questionById=new Map([...questions,...chapterExtras].map(q=>[q.id,q]));
 export {curriculum};
