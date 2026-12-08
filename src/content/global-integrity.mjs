@@ -12,7 +12,7 @@ export function auditBank(banks,concepts,sets){
   if(!['Easy','Medium','Hard'].includes(q.difficulty))issue(q,'invalid-difficulty',true,'Unknown difficulty label');
   if(q.concept&&!knownConcepts.has(q.concept))issue(q,'unknown-concept',false,'Concept link does not resolve');
   if(q.setId&&!knownSets.has(q.setId))issue(q,'unknown-set',true,'Shared stimulus does not resolve');
-  const key=JSON.stringify([q.subject,q.passage||q.setId||'',String(q.prompt).trim().replace(/\s+/g,' '),Array.isArray(q.options)?q.options.map(String).sort():[]]);
+  const key=JSON.stringify([q.subject,q.passage||q.setId||'',q.diagram||null,String(q.prompt).trim().replace(/\s+/g,' '),Array.isArray(q.options)?q.options.map(String).sort():[]]);
   if(signatures.has(key)&&signatures.get(key)!==q.id)issue(q,'duplicate-prompt',false,'Same prompt and choices as '+signatures.get(key));else signatures.set(key,q.id);
  }
  for(const q of rows)if(ids.get(q.id)>1)issue(q,'duplicate-id',true,'Question ID is not unique');

@@ -2502,7 +2502,112 @@
     "id": "adv-league-4",
     "chapter": "Games and Tournaments",
     "title": "League results 4",
-    "context": "Five teams A–E play one match against each other. Win = 3 points, draw = 1, loss = 0. Results:\nA vs B: A wins\nA vs C: C wins\nA vs D: draw\nA vs E: A wins\nB vs C: C wins\nB vs D: draw\nB vs E: B wins\nC vs D: draw\nC vs E: C wins\nD vs E: D wins",
+    "context": "Five teams A–E play one match against each other. Win = 3 points, draw = 1, loss = 0. Results:\nA vs B: B wins\nA vs C: A wins\nA vs D: draw\nA vs E: E wins\nB vs C: C wins\nB vs D: B wins\nB vs E: draw\nC vs D: D wins\nC vs E: C wins\nD vs E: E wins",
+    "verification": {
+      "kind": "league",
+      "teams": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "games": [
+        [
+          "A",
+          "B",
+          "B"
+        ],
+        [
+          "A",
+          "C",
+          "A"
+        ],
+        [
+          "A",
+          "D",
+          "Draw"
+        ],
+        [
+          "A",
+          "E",
+          "E"
+        ],
+        [
+          "B",
+          "C",
+          "C"
+        ],
+        [
+          "B",
+          "D",
+          "B"
+        ],
+        [
+          "B",
+          "E",
+          "Draw"
+        ],
+        [
+          "C",
+          "D",
+          "D"
+        ],
+        [
+          "C",
+          "E",
+          "C"
+        ],
+        [
+          "D",
+          "E",
+          "E"
+        ]
+      ],
+      "rows": [
+        {
+          "t": "A",
+          "W": 1,
+          "D": 1,
+          "L": 2,
+          "points": 4
+        },
+        {
+          "t": "B",
+          "W": 2,
+          "D": 1,
+          "L": 1,
+          "points": 7
+        },
+        {
+          "t": "C",
+          "W": 2,
+          "D": 0,
+          "L": 2,
+          "points": 6
+        },
+        {
+          "t": "D",
+          "W": 1,
+          "D": 1,
+          "L": 2,
+          "points": 4
+        },
+        {
+          "t": "E",
+          "W": 2,
+          "D": 1,
+          "L": 1,
+          "points": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "adv-league-5",
+    "chapter": "Games and Tournaments",
+    "title": "League results 5",
+    "context": "Five teams A–E play one match against each other. Win = 3 points, draw = 1, loss = 0. Results:\nA vs B: A wins\nA vs C: draw\nA vs D: D wins\nA vs E: A wins\nB vs C: B wins\nB vs D: draw\nB vs E: E wins\nC vs D: C wins\nC vs E: draw\nD vs E: D wins",
     "verification": {
       "kind": "league",
       "teams": [
@@ -2521,12 +2626,12 @@
         [
           "A",
           "C",
-          "C"
+          "Draw"
         ],
         [
           "A",
           "D",
-          "Draw"
+          "D"
         ],
         [
           "A",
@@ -2536,27 +2641,27 @@
         [
           "B",
           "C",
-          "C"
-        ],
-        [
-          "B",
-          "D",
-          "Draw"
-        ],
-        [
-          "B",
-          "E",
           "B"
         ],
         [
-          "C",
+          "B",
           "D",
           "Draw"
         ],
         [
+          "B",
+          "E",
+          "E"
+        ],
+        [
+          "C",
+          "D",
+          "C"
+        ],
+        [
           "C",
           "E",
-          "C"
+          "Draw"
         ],
         [
           "D",
@@ -2581,128 +2686,23 @@
         },
         {
           "t": "C",
-          "W": 3,
-          "D": 1,
-          "L": 0,
-          "points": 10
-        },
-        {
-          "t": "D",
-          "W": 1,
-          "D": 3,
-          "L": 0,
-          "points": 6
-        },
-        {
-          "t": "E",
-          "W": 0,
-          "D": 0,
-          "L": 4,
-          "points": 0
-        }
-      ]
-    }
-  },
-  {
-    "id": "adv-league-5",
-    "chapter": "Games and Tournaments",
-    "title": "League results 5",
-    "context": "Five teams A–E play one match against each other. Win = 3 points, draw = 1, loss = 0. Results:\nA vs B: draw\nA vs C: A wins\nA vs D: D wins\nA vs E: draw\nB vs C: B wins\nB vs D: D wins\nB vs E: draw\nC vs D: D wins\nC vs E: draw\nD vs E: draw",
-    "verification": {
-      "kind": "league",
-      "teams": [
-        "A",
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
-      "games": [
-        [
-          "A",
-          "B",
-          "Draw"
-        ],
-        [
-          "A",
-          "C",
-          "A"
-        ],
-        [
-          "A",
-          "D",
-          "D"
-        ],
-        [
-          "A",
-          "E",
-          "Draw"
-        ],
-        [
-          "B",
-          "C",
-          "B"
-        ],
-        [
-          "B",
-          "D",
-          "D"
-        ],
-        [
-          "B",
-          "E",
-          "Draw"
-        ],
-        [
-          "C",
-          "D",
-          "D"
-        ],
-        [
-          "C",
-          "E",
-          "Draw"
-        ],
-        [
-          "D",
-          "E",
-          "Draw"
-        ]
-      ],
-      "rows": [
-        {
-          "t": "A",
           "W": 1,
           "D": 2,
           "L": 1,
           "points": 5
         },
         {
-          "t": "B",
-          "W": 1,
-          "D": 2,
-          "L": 1,
-          "points": 5
-        },
-        {
-          "t": "C",
-          "W": 0,
-          "D": 1,
-          "L": 3,
-          "points": 1
-        },
-        {
           "t": "D",
-          "W": 3,
+          "W": 2,
           "D": 1,
-          "L": 0,
-          "points": 10
+          "L": 1,
+          "points": 7
         },
         {
           "t": "E",
-          "W": 0,
-          "D": 4,
-          "L": 0,
+          "W": 1,
+          "D": 1,
+          "L": 2,
           "points": 4
         }
       ]
@@ -2712,7 +2712,7 @@
     "id": "adv-league-6",
     "chapter": "Games and Tournaments",
     "title": "League results 6",
-    "context": "Five teams A–E play one match against each other. Win = 3 points, draw = 1, loss = 0. Results:\nA vs B: B wins\nA vs C: draw\nA vs D: A wins\nA vs E: E wins\nB vs C: draw\nB vs D: B wins\nB vs E: E wins\nC vs D: C wins\nC vs E: E wins\nD vs E: E wins",
+    "context": "Five teams A–E play one match against each other. Win = 3 points, draw = 1, loss = 0. Results:\nA vs B: draw\nA vs C: C wins\nA vs D: A wins\nA vs E: draw\nB vs C: draw\nB vs D: D wins\nB vs E: B wins\nC vs D: draw\nC vs E: E wins\nD vs E: draw",
     "verification": {
       "kind": "league",
       "teams": [
@@ -2726,12 +2726,12 @@
         [
           "A",
           "B",
-          "B"
+          "Draw"
         ],
         [
           "A",
           "C",
-          "Draw"
+          "C"
         ],
         [
           "A",
@@ -2741,7 +2741,7 @@
         [
           "A",
           "E",
-          "E"
+          "Draw"
         ],
         [
           "B",
@@ -2751,17 +2751,17 @@
         [
           "B",
           "D",
-          "B"
+          "D"
         ],
         [
           "B",
           "E",
-          "E"
+          "B"
         ],
         [
           "C",
           "D",
-          "C"
+          "Draw"
         ],
         [
           "C",
@@ -2771,23 +2771,23 @@
         [
           "D",
           "E",
-          "E"
+          "Draw"
         ]
       ],
       "rows": [
         {
           "t": "A",
           "W": 1,
-          "D": 1,
-          "L": 2,
-          "points": 4
+          "D": 2,
+          "L": 1,
+          "points": 5
         },
         {
           "t": "B",
-          "W": 2,
-          "D": 1,
+          "W": 1,
+          "D": 2,
           "L": 1,
-          "points": 7
+          "points": 5
         },
         {
           "t": "C",
@@ -2798,17 +2798,17 @@
         },
         {
           "t": "D",
-          "W": 0,
-          "D": 0,
-          "L": 4,
-          "points": 0
+          "W": 1,
+          "D": 2,
+          "L": 1,
+          "points": 5
         },
         {
           "t": "E",
-          "W": 4,
-          "D": 0,
-          "L": 0,
-          "points": 12
+          "W": 1,
+          "D": 2,
+          "L": 1,
+          "points": 5
         }
       ]
     }

@@ -4,3 +4,11 @@ test('Arithmetic parser respects precedence, exponent and unary signs without ev
 test('Conflicting keys and equivalent options detected with context isolation',()=>{const q={id:'a',prompt:'2+3=?',options:[5,6,7,8,9],answer:5};const r=semanticAudit([{subject:'Quantitative Aptitude',title:'Arithmetic',questions:[q,{...q,id:'b',answer:6},{...q,id:'c',passage:'Other context',answer:6},{...q,id:'d',prompt:'Other',options:['0.5','1/2',2,3,4],answer:'0.5'}]}],[]);assert.equal(r.computed,2);assert.equal(r.matched,1);assert.equal(r.blocking,2);assert.equal(r.review,1);});
 test('Actual Quant practice recomputation reports evidence for supported prompts',()=>{const dir=new URL('../src/content/quant/',import.meta.url);const files=readdirSync(dir).filter(n=>n.endsWith('-practice.json'));const banks=files.map(n=>({subject:'Quantitative Aptitude',title:n,questions:load('quant/'+n)}));const audit=semanticAudit(banks,[]);assert.ok(audit.computed>=20);assert.equal(audit.calculations.filter(x=>!x.match).length,0,JSON.stringify(audit.calculations.filter(x=>!x.match)));console.log('Actual quant prompt recomputation: '+audit.matched+'/'+audit.computed+' supported; '+audit.uncomputed+' outside this solver');});
 test('All 51 formula review snapshots match current content, including changed render source',()=>{const formulas=load('daily-formulas.json'),review=load('formula-editorial-review.json'),typeset=load('formula-typesetting.json');assert.equal(review.entries.length,51);for(const row of formulas){const r=review.entries.find(x=>x.id===row.id);assert.equal(r.formula,row.formula);assert.equal(r.example,row.example);assert.ok(r.note);if(typeset[row.id])assert.equal(typeset[row.id].source,row.formula);}});
+
+test('Figure questions use the displayed diagram when comparing answer keys',()=>{
+ const q={id:'mirror-a',prompt:'Which panel breaks the pattern?',options:[2,3,4,5,6],answer:2,diagram:{cells:[['A','B']]}};
+ const bank=questions=>[{subject:'Abstract Reasoning',title:'Figure Series',questions}];
+ const other={...q,id:'mirror-b',answer:3,diagram:{cells:[['B','A']]}};
+ assert.equal(semanticAudit(bank([q,other]),[]).blocking,0);
+ assert.equal(semanticAudit(bank([q,{...other,diagram:q.diagram}]),[]).blocking,1);
+});
