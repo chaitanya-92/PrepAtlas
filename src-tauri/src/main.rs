@@ -92,6 +92,7 @@ fn main() {
 
 #[cfg(test)]
 mod tests {
- use super::should_review;
+ use super::{should_review,video_extension,scan_video_dir};
+ #[test] fn video_scan_filters_extensions_and_keeps_relative_paths() { let root=std::env::temp_dir().join(format!("prepatlas-video-test-{}",std::process::id())); std::fs::create_dir_all(root.join("Arithmetic")).unwrap(); std::fs::write(root.join("Arithmetic").join("Percentages.MP4"),b"test").unwrap(); std::fs::write(root.join("ignore.txt"),b"ignore").unwrap(); assert!(video_extension(std::path::Path::new("test.MP4"))); assert!(!video_extension(std::path::Path::new("test.exe"))); let root=root.canonicalize().unwrap(); let mut rows=Vec::new(); scan_video_dir(&root,&root,&mut rows,0).unwrap(); assert_eq!(rows.len(),1); assert_eq!(rows[0].0,"Arithmetic/Percentages.MP4"); assert_eq!(rows[0].2,4); std::fs::remove_dir_all(root).unwrap(); }
  #[test] fn quit_gate_states() { assert!(!should_review(false,false)); assert!(should_review(true,false)); assert!(!should_review(true,true)); assert!(!should_review(false,true)); }
 }

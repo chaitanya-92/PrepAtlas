@@ -1,4 +1,4 @@
-export const rodhaPlaylist={id:'PLG4bwc5fquzgfMh4YFDnv7fttM0RIKiUQ',title:'Rodha · Quantitative Aptitude',subject:'Quantitative Aptitude',source:'https://www.youtube.com/playlist?list=PLG4bwc5fquzgfMh4YFDnv7fttM0RIKiUQ',embed:'https://www.youtube-nocookie.com/embed/videoseries?list=PLG4bwc5fquzgfMh4YFDnv7fttM0RIKiUQ'};
+export const rodhaPlaylist={id:'PLG4bwc5fquzgfMh4YFDnv7fttM0RIKiUQ',title:'Rodha · Quantitative Aptitude',subject:'Quantitative Aptitude',source:'https://www.youtube.com/playlist?list=PLG4bwc5fquzgfMh4YFDnv7fttM0RIKiUQ',embed:'https://www.youtube-nocookie.com/embed/videoseries?listType=playlist&list=PLG4bwc5fquzgfMh4YFDnv7fttM0RIKiUQ'};
 export const videoChapters=['Arithmetic','Number Systems','Algebra','Geometry','Mensuration','Modern Mathematics','Data Interpretation','Unassigned'];
 export function inferChapter(path){
  const s=path.toLowerCase().replace(/[_-]/g,' ');
