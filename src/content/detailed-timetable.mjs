@@ -1,6 +1,7 @@
 import {dayGoal,startDate,shift} from './mca-plan.mjs';
 import {indiaDay} from './readiness.mjs';
 import {taskRemaining} from './adaptive-plan.mjs';
+import {air1Day} from './air1-roadmap.mjs';
 const QA='Quantitative Aptitude',LR='Logical Reasoning',VA='VARC',AR='Abstract Reasoning',DI='Data Interpretation';
 const rotation=[QA,LR,VA,QA,LR,AR,QA,VA,LR,DI,LR,VA];
 const complex=new Set(['Seating Arrangements','Puzzles','Data Interpretation','Reading Comprehension','Geometry','Mensuration','Games and Tournaments','Routes and Networks']);
@@ -52,7 +53,7 @@ function createDay(s,units,covered,date,today,now,existing=[],offset=0){
   }else rows.push({...t,schedule:undefined});
  }
  const left=()=>remainingUnits(units,covered);
- const phase=left().length?'First-pass coverage':'Mock-intensive practice';
+ const roadmap=air1Day(date);const phase=roadmap?.phase||(left().length?'First-pass coverage':'Mock-intensive practice');
  const completedRecall=existing.some(t=>t.done&&t.schedule?.kind==='recall');
  const existingRecall=rows.some(t=>!t.done&&t.schedule?.kind==='recall');
  const recall=Math.min(60,Math.max(0,Math.floor(cap/4/5)*5),free);
@@ -61,14 +62,21 @@ function createDay(s,units,covered,date,today,now,existing=[],offset=0){
  // After coverage, use every feasible day except the final two days. Never cut a full mock into fragments.
  const until=daysBetween(date,end),hasMock=rows.some(t=>t.schedule?.kind==='mock'),dueMock=until>2&&(phase==='Mock-intensive practice'||offset%4===0);
  let mock=hasMock;
- const needMock=dueMock&&!hasMock&&free>=240&&clock+pause()+240+30<=stop;
- if(needMock){
-  const ok=place(120,'Full CET mock — all four sections, 150 questions, no aids','Mock','mock','150 questions · 120 min · record score');
-  if(ok){mock=true;place(120,'Analyse full mock: wrong, guessed, skipped and slow questions; redo without hints','Analysis','analysis','Classify every missed mark; record corrective actions');}
+ const plannedMocks=roadmap?roadmap.mocks:(dueMock?[{label:'Full CET mock'}]:[]);
+ if(until>1&&!hasMock)for(const m of plannedMocks){
+  if(free<240||clock+pause()+270>stop)break;
+  if(place(120,m.label+' — 150 questions, no aids','Mock','mock','150 questions · 120 min · record score')){mock=true;place(120,'Analyse '+m.label+': wrong, guessed, skipped and slow questions','Analysis','analysis','Redo without hints; classify every missed mark');}
  }
- if(!mock&&free>=45)place(30,'Due errors and yesterday’s weak topics — redo without notes','Revision','errors','10–15 due questions or all available; record error cause');
+ if(!mock&&free>=45&&(!roadmap||roadmap.targets.length===0))place(30,'Due errors and yesterday’s weak topics — redo without notes','Revision','errors','10–15 due questions or all available; record error cause');
+ // Explicit baseline chapter question targets are scheduled when time permits. Never exceed the date budget.
+ if(roadmap)for(const t of roadmap.targets){
+  const n=Math.min(t.questions,Math.floor(free/2),Math.floor((stop-clock-pause())/2));
+  if(n<5)continue;
+  place(n*2,t.chapter+' — '+t.focus+'; solve and review',t.subject,'practice',n+' distinct questions'+(n<t.questions?' of '+t.questions+' target; remainder needs rescheduling':''),[],t.chapter);
+ }
  let order=offset%rotation.length,guard=0;
  while(free>=15&&guard++<100){
+  if(roadmap?.phase==='Final recall / rest'||roadmap?.phase==='Exam window')break;
   const pending=left();
   if(!pending.length){
    const subject=rotation[order++%rotation.length];const label=subject===DI?QA:subject;
@@ -77,7 +85,8 @@ function createDay(s,units,covered,date,today,now,existing=[],offset=0){
    continue;
   }
   let candidate=null;
-  for(let j=0;j<rotation.length;j++){const subject=rotation[order++%rotation.length];const pool=pending.filter(u=>subject===DI?u.chapter===DI:u.subject===subject&&u.chapter!==DI);if(pool.length&&pool[0].minutes<=free&&clock+pause()+pool[0].minutes<=stop){candidate=pool[0];break;}}
+  if(roadmap?.targets.length){const priorities=new Set(roadmap.targets.map(t=>t.subject+'|'+t.chapter));candidate=pending.find(u=>priorities.has(u.subject+'|'+u.chapter)&&u.minutes<=free&&clock+pause()+u.minutes<=stop)||null;}
+  for(let j=0;!candidate&&j<rotation.length;j++){const subject=rotation[order++%rotation.length];const pool=pending.filter(u=>subject===DI?u.chapter===DI:u.subject===subject&&u.chapter!==DI);if(pool.length&&pool[0].minutes<=free&&clock+pause()+pool[0].minutes<=stop){candidate=pool[0];break;}}
   if(!candidate){candidate=pending.find(u=>u.minutes<=free&&clock+pause()+u.minutes<=stop)||null;}
   if(!candidate){
    const n=Math.min(15,free);if(!place(n,'Short recall and correction of recent mistakes','Revision','practice','Recall key rules; redo available errors'))break;
@@ -112,7 +121,7 @@ export function projectTimetable(s,units,today,now=Date.now()){
    const mock=existing.some(t=>t.schedule?.kind==='mock'),planned=existing.filter(t=>t.schedule&&!t.done).reduce((n,t)=>n+taskRemaining(t),0);
    row={date:d,budget:dayGoal(d,s.goalMinutes,s.studyOverrides),rows:existing,phase:remainingUnits(units,alreadyCovered(s,today)).length?'First-pass coverage':'Mock-intensive practice',remaining:remainingUnits(units,covered).length,mock,planned,unallocated:0};
   }else row=createDay(s,units,covered,d,today,now,existing,daysBetween(startDate,d));
-  days.push(row);if(row.mock)mocks++;if(!completion&&row.remaining===0)completion=d;
+  days.push(row);mocks+=row.rows.filter(t=>t.schedule?.kind==='mock').length;if(!completion&&row.remaining===0)completion=d;
  }
  return {days,completion,mocks,remaining:remainingUnits(units,covered).length,initial};
 }
