@@ -1,0 +1,48 @@
+/* Monochrome inherits the original light and dark tokens from styles.css. */
+:root[data-palette="paper"] {
+  --shell: #FFFDF8; --surface: #FFFDF8; --bg: #F5F3EA;
+  --primary: #1F5FA8; --selected: #E3ECF7; --on-primary: #FFFFFF;
+  --text: #1F2430; --muted: #5A6070; --border: #DAD4C4;
+  --control-border: #777467; --good: #1C6B3A; --bad: #A32626; --hover: #EBE8DE;
+}
+:root[data-palette="teal"] {
+  --shell: #EAF1F3; --surface: #FCFEFF; --bg: #F1F6F7;
+  --primary: #006B70; --selected: #D7EDEB; --text: #152C40; --muted: #465C69;
+  --border: #C4D4D9; --control-border: #657C85; --hover: #DFEAED;
+}
+:root[data-palette="indigo"] {
+  --shell: #EDECF6; --surface: #FDFCFF; --bg: #F5F4FA;
+  --primary: #4A4098; --selected: #E5E1FA; --text: #262338; --muted: #5C586C;
+  --border: #D4CFE3; --control-border: #7C738F; --hover: #E5E1F0;
+}
+:root[data-palette="forest"] {
+  --shell: #E9EFE5; --surface: #FCFDF7; --bg: #F2F5EB;
+  --primary: #296444; --selected: #D7EBD7; --text: #203327; --muted: #4B6050;
+  --border: #CDD8C7; --control-border: #6C806B; --hover: #DEE8D9;
+}
+:root[data-theme="dark"][data-palette="paper"] {
+  --shell: #1E2026; --surface: #20232A; --bg: #16181D; --text: #ECEAE4; --muted: #B5BBC8;
+  --primary: #91BDF1; --selected: #283B53; --on-primary: #142235; --border: #424954; --control-border: #87909D; --hover: #31363F;
+}
+:root[data-theme="dark"][data-palette="teal"] {
+  --shell: #142530; --surface: #1B303B; --bg: #11232D; --text: #EBF4F7; --muted: #B0C6CF;
+  --primary: #81D8CE; --selected: #26494A; --on-primary: #103331; --border: #36505B; --control-border: #839DA6; --hover: #263E49;
+}
+:root[data-theme="dark"][data-palette="indigo"] {
+  --shell: #232237; --surface: #2A2840; --bg: #1B1A2B; --text: #F0EDFF; --muted: #C0BBD6;
+  --primary: #BFB2FF; --selected: #413958; --on-primary: #241C40; --border: #4D4762; --control-border: #938BAA; --hover: #383447;
+}
+:root[data-theme="dark"][data-palette="forest"] {
+  --shell: #1C291F; --surface: #24362A; --bg: #18251B; --text: #EEF5EB; --muted: #BAC9B8;
+  --primary: #9DDBA9; --selected: #354F39; --on-primary: #193523; --border: #405546; --control-border: #879987; --hover: #324436;
+}
+@media screen {
+  html[data-palette]:not([data-palette="mono"]) .app > .workspace { background: var(--bg); }
+}
+.lesson-method-steps { max-width: 72ch; padding-inline-start: 1.65em; line-height: 1.65; }
+.lesson-method-steps li + li { margin-top: .45em; }
+.lesson-method-steps li::marker { color: var(--primary); font-weight: 650; }
+.chapter-example { border-inline-start: 3px solid var(--primary); background: var(--surface); border-radius: 4px; padding: 12px 16px; margin-block: 12px; }
+.chapter-example h2 { font-size: 1rem; color: var(--primary); }
+.chapter-example p { max-width: 70ch; margin-block: 8px; }
+.chapter-example summary, .lesson-course summary { cursor: pointer; color: var(--primary); font-weight: 600; }

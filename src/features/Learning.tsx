@@ -1,3 +1,4 @@
+import openers from '../content/chapter-openers.json';
 import chapterMemory from '../content/chapter-memory.json';
 import {coreCurriculum,extensions} from '../content/chapter-course';
 import {MotionChoice,MotionChoiceGroup} from '../shared/selection-motion';
@@ -42,6 +43,10 @@ export function Learning({state,select,complete,save,check,saveBook,onPractice,o
  const visibleCurriculum=showExtensions||extensions.has(chapter)?curriculum:coreCurriculum;
  const chapterList=visibleCurriculum.find(x=>x.title===subject)?.chapters||[];
  const overview=chapterMemory.find(item=>item.subject===subject&&item.chapter===chapter);
+ const opener=openers[chapter as keyof typeof openers];
+ const firstLesson=chapterData?.parts[0]?.modules[0]?.concepts[0]?.id===c?.id;
+ const chapterExample=opener&&<section className="chapter-example"><h2>Opening problem · {chapter}</h2>
+   <p>{opener[0]}</p><details><summary>Work through the answer</summary><p>{opener[1]}</p></details></section>;
  const module=groups.find(m=>m.concepts.some(x=>x.id===c?.id));
  function choose(x:Concept){select(x.id);setSubject(x.subject);setChapter(x.chapter);setPart(x.part);setOpened(o=>Array.from(new Set([...o,x.id.split('-').slice(0,-1).join('-')])));setSearch('')}
  function openEntries(list:Concept[]){const next=list.find(x=>x.id===selected.id)||list.find(x=>!state.completed.includes(x.id))||list[0];if(next)choose(next)}
@@ -55,8 +60,10 @@ export function Learning({state,select,complete,save,check,saveBook,onPractice,o
  {active&&<><div className="search"><Search size={14}/><input aria-label="Search concepts" placeholder="Search concepts" value={search} onChange={e=>setSearch(e.target.value)}/></div><small>{read} / {entries.length} theory entries · {entries.filter(x=>state.recall[x.id]?.lastCorrect).length} recall checks passed</small><Progress value={read} max={entries.length}/></>}</div>
  <MotionChoiceGroup className="curriculum-scroll" label="Concept navigation">{active&&<Accordion.Root type="multiple" value={search?groups.map(m=>m.id):opened} onValueChange={setOpened}>{groups.map(m=><Accordion.Item key={m.id} value={m.id} className="accordion-item"><Accordion.Header className="accordion-heading"><Accordion.Trigger className="group-title">{m.number} · {m.title}<ChevronRight className="accordion-chevron" size={14}/></Accordion.Trigger></Accordion.Header><Accordion.Content className="accordion-content"><div className="accordion-inner">{m.concepts.filter(x=>(x.localNumber+' '+x.title).toLowerCase().includes(search.toLowerCase())).map(x=><MotionChoice className="concept-link" active={c.id===x.id} key={x.id} aria-current={c.id===x.id?'true':false} onClick={()=>choose(x)}><span className="concept-number">{(c.chapter==='Analogy'||c.chapter==='Classification'||c.chapter==='Coding-Decoding')?current?.number+'.'+String(entries.indexOf(x)+1).padStart(2,'0'):x.localNumber}</span><span className="concept-name">{x.title}{state.completed.includes(x.id)&&<Check className="concept-completed" size={12} aria-label="Theory read"/>}</span></MotionChoice>)}</div></Accordion.Content></Accordion.Item>)}</Accordion.Root>}</MotionChoiceGroup>
  </aside>{!active?<section className="lesson-main" aria-label="Lesson outline"><Panel><BookOpen/><h1>{chapter}</h1><p>Curriculum outline only. Detailed lessons have not been added yet.</p></Panel></section>:<motion.section key={c.id} className="lesson-main lesson-workspace" aria-label="Lesson workspace" initial={false} animate={{opacity:1}}><div className="lesson-scroll" ref={lessonScroll} tabIndex={0} role="region" aria-label="Lesson content"><div className="eyebrow">{c.subject} / {String(chapterList.indexOf(c.chapter)+1).padStart(2,'0')} · {c.chapter}{(chapterData?.parts.length??0)>1?' / '+current?.number+' · '+c.part:''} / {module?.number} · {module?.title}</div><h1>{(c.chapter==='Analogy'||c.chapter==='Classification'||c.chapter==='Coding-Decoding')?current?.number+'.'+String(index+1).padStart(2,'0'):c.localNumber} · {c.title}</h1><p className="muted">{c.part} · Lesson {index+1} of {entries.length}</p>
+ {firstLesson&&chapterExample}
  <details className="chapter-overview"><summary>{chapter} overview</summary>
    {overview&&<><p>{overview.cue}</p><ol>{overview.steps.map(step=><li key={step}>{step}</li>)}</ol></>}
+   {!firstLesson&&chapterExample}
    <strong>Chapter contents</strong><ul>{chapterData?.parts.map(p=><li key={p.title}><button className="secondary" onClick={()=>choosePart(p.title)}>{p.title}</button></li>)}</ul>
  </details>
  {(c.part==='Alphabet Series'||c.chapter==='Alphabet Test'||c.part==='Alphabet Analogy'||c.part==='Letter Coding'||c.part==='Number and Symbol Coding'||c.part==='Choosing the Odd Letter Group'||(c.part==='Alphanumeric Series'&&c.id.startsWith('3A-')))&&<AlphabetStrip/>}
