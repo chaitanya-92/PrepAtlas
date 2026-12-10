@@ -1,9 +1,10 @@
+import {scopedStorageKey} from './storage-scope.mjs';
 import {validAnnotationBook} from './reading-annotations.mjs';
 // Unsubmitted work lives outside scored history, independently per study profile.
 const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
 const nonnegative=x=>Number.isFinite(x)&&x>=0;
 const answer=x=>typeof x==='string'||typeof x==='number'&&Number.isFinite(x);
-export const checkpointKey=profile=>'prepatlas.session.v1.'+profile;
+export const checkpointKey=profile=>scopedStorageKey('prepatlas.session.v1.'+profile);
 export function questionFingerprint(q){
  const raw=JSON.stringify([q.id,q.prompt,q.options,q.answer,q.solution,q.passage,q.passageTitle,q.setId,q.diagram,q.chapter,q.expected]);
  let hash=2166136261;for(let i=0;i<raw.length;i++){hash^=raw.charCodeAt(i);hash=Math.imul(hash,16777619)}return (hash>>>0).toString(16);
