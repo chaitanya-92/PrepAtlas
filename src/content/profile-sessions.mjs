@@ -1,5 +1,6 @@
+import {scopedStorageKey} from './storage-scope.mjs';
 export const profiles=[{id:'main',name:'Main preparation'},{id:'sandbox',name:'Sandbox'},{id:'mock',name:'Mock practice'},{id:'revision',name:'Revision practice'},{id:'extra',name:'Profile 5'}];
-export const profileKey=id=>id==='main'?'prepatlas.v1':'prepatlas.v1.profile.'+id;
+export const profileKey=id=>scopedStorageKey(id==='main'?'prepatlas.v1':'prepatlas.v1.profile.'+id);
 export const validProfile=id=>profiles.some(p=>p.id===id)?id:'main';
 export const hasAnswers=answers=>Object.values(answers).some(a=>a!==null&&a!==undefined);
 export function sessions(attempts,history){
