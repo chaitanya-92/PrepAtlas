@@ -1,7 +1,7 @@
-import {useEffect,useState,useRef,type FormEvent} from 'react';
+import {useEffect,useState,useRef,lazy,Suspense,type FormEvent} from 'react';
 import type {Session} from '@supabase/supabase-js';
 import {ArrowRight,BookOpen,ChartNoAxesCombined,Clock,Cloud,GraduationCap,Layers,ShieldCheck,Target} from 'lucide-react';
-import {App} from '../app/App';
+const App=lazy(()=>import('../app/App').then(m=>({default:m.App})));
 import {cloud,prepareCloud,pushCloud,replaceWithCloud} from '../shared/cloud';
 import {setStorageAccount} from '../content/storage-scope.mjs';
 import {native} from '../shared/native-exit';
@@ -29,15 +29,15 @@ export function CloudWorkspace(){
   else{const {error}=await cloud.auth.signInWithPassword({email,password});if(error)throw error}
   setPassword('');
  }catch(e){setNotice(e instanceof Error?e.message:'Unable to complete request. Please retry.')}finally{setBusy(false)}}
- async function openAccount(){if(!uid)return;setBusy(true);try{const ids=await prepareCloud(uid);setConflicts(ids);setStatus(ids.length?'Conflict — local copy kept':'Cloud connected')}catch{setStatus('Cloud unavailable — local copy kept')}finally{setBusy(false);setOpened(true)}}
+ async function openAccount(){if(!uid)return;const version=generation.current;setBusy(true);try{const ids=await prepareCloud(uid);if(version!==generation.current)return;setConflicts(ids);setStatus(ids.length?'Conflict — local copy kept':'Cloud connected')}catch{setStatus('Cloud unavailable — local copy kept')}finally{setBusy(false);if(version===generation.current)setOpened(true)}}
  async function leave(){if(!window.confirm('Finish or pause your study session before leaving. Interrupted sessions remain on this device. Return to account page?'))return;await sync();setOpened(false);setGuest(false)}
  async function signOut(){if(!cloud)return;setBusy(true);try{await sync();const {error}=await cloud.auth.signOut({scope:'local'});if(error)throw error;setOpened(false);setGuest(false);setNotice('Signed out. Local progress is retained for this account.')}catch{setNotice('Sign-out failed. Retry.')}finally{setBusy(false)}}
  async function useCloud(id:string){if(!window.confirm('Replace this local profile with its cloud copy? A local recovery file will be downloaded first.'))return;setBusy(true);try{await replaceWithCloud(uid,id);setConflicts(old=>old.filter(x=>x!==id));setNotice('Cloud copy restored. Keep the downloaded recovery file.')}catch{setNotice('Could not restore cloud data. Your local copy was retained.')}finally{setBusy(false)}}
  if(!ready)return <main className="pa-landing"><p role="status">Opening PrepAtlas…</p></main>;
  if((uid&&opened&&hydrated&&mode!=='recover')||(!uid&&guest)){
   setStorageAccount(uid&&opened?uid:'');
-  if(native()&&!cloud)return <App/>;
-  return <div className="pa-workspace"><div className="pa-accountbar"><span><Cloud size={15}/> {uid?status:'Guest · local progress only'}</span><div>{uid&&<button className="secondary" onClick={()=>void sync()}>Sync now</button>}<button className="secondary" onClick={()=>void leave()}>{uid?'Account':'Home / sign in'}</button></div></div><App key={uid||'guest'}/></div>;
+  if(native()&&!cloud)return <Suspense fallback={<p>Opening workspace…</p>}><App/></Suspense>;
+  return <div className="pa-workspace"><div className="pa-accountbar"><span><Cloud size={15}/> {uid?status:'Guest · local progress only'}</span><div>{uid&&<button className="secondary" onClick={()=>void sync()}>Sync now</button>}<button className="secondary" onClick={()=>void leave()}>{uid?'Account':'Home / sign in'}</button></div></div><Suspense fallback={<p role="status">Opening study workspace…</p>}><App key={uid||'guest'}/></Suspense></div>;
  }
  setStorageAccount('');
  return <main className="pa-landing">
