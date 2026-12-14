@@ -8,6 +8,11 @@ export const paperSources:Source[]=[
  {label:'Cracku · 2025 Slot 1',url:'https://cracku.in/mah-mba-cet-2025-previous-paper-slot-1-question-paper-solved'},
  {label:'Apti4All · 2025 Slot 1 QA/VARC',url:'https://www.apti4all.com/cat-mba/previous-year-papers/mah-cet/mah-cet-2025-slot-1'}
 ];
+export const lrPaperSources:Source[]=[
+ {label:'Apti4All · LR papers 2024–2025 (four slots)',url:'https://www.apti4all.com/cat-mba/previous-year-papers/mah-cet/lr-pyqs'},
+ ck('CETKing · 2023–2026 topic-wise archive','mba-cet-actual-papers'),
+ {label:'Cracku · 2025 Slot 1 LR',url:'https://cracku.in/mah-mba-cet-previous-papers/mah-cet-2025-Logical-reasoning'}
+];
 export const chapterPYQLinks:Record<string,Source[]>={
  'Series':[ck('Number series','reasoning-number-series'),ck('Alphabet series','alphabet-series'),ck('Alphanumeric series','alphanumeric-series')],
  'Ranking and Ordering':[ck('Order and ranking','order-and-ranking')],
@@ -21,6 +26,24 @@ export const chapterPYQLinks:Record<string,Source[]>={
  'Machine Input-Output':[ck('Input output','input-output')],
  'Puzzles':[ck('Puzzles and arrangements','puzzles')],
  'Seating Arrangements':[ck('Puzzles and arrangements','puzzles')],
+ 'Missing Character':[ck('Number series / missing terms','reasoning-number-series')],
+ 'Syllogism':[ck('Syllogism','syllogism')],
+ 'Inequalities':[ck('Coded inequalities','coded-inequalities')],
+ 'Statement and Conclusion':[ck('Statement conclusions','statement-conclusions')],
+ 'Statement and Assumption':[ck('Statement assumptions','statement-assumptions')],
+ 'Statement and Arguments':[ck('Critical reasoning topic index','critical-reasoning')],
+ 'Course of Action':[ck('Decision making','decision-making')],
+ 'Cause and Effect':[ck('Critical reasoning topic index','critical-reasoning')],
+ 'Critical Reasoning':[ck('Critical reasoning topic index','critical-reasoning')],
+ 'Venn Diagrams':[ck('Venn diagrams','venn-diagram')],
+ 'Data Sufficiency':[ck('Reasoning data sufficiency','data-sufficiency-reasoning')],
+ 'Clocks and Calendars':[ck('Clocks and calendars','clocks-and-calendars')],
+ 'Mathematical Operations':[ck('Mathematical operations','mathematical-operations')],
+ 'Logical Sequence of Words':[ck('Word formation / related alphabet topics','word-formation')],
+ 'Selection and Distribution':[ck('Selection criteria','selection-criteria')],
+ 'Games and Tournaments':[ck('Puzzles and arrangements index','puzzles')],
+ 'Routes and Networks':[ck('Puzzles and arrangements index','puzzles')],
+ 'Binary Logic':[ck('Puzzles and arrangements index','puzzles')],
  'Reading Comprehension':[ck('Reading comprehension','reading-comprehension')],
  'Grammar':[ck('Grammar','grammar')],
  'Para Jumbles':[ck('Para jumbles','parajumbles')],
