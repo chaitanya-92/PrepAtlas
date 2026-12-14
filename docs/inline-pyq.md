@@ -7,3 +7,15 @@ Eight existing provider-reported numeric/alphanumeric analogy references now hav
 - Series: 22
 - Number Test: 4
 - Ranking and Ordering: 4
+
+## Additional chapter coverage
+69 inline-ready provider-reported records. 27 additional items in Classification, Coding-Decoding, Direction Sense and Clocks and Calendars. Prompts are concise restatements of numerical or symbolic task data; not certified exact official transcriptions. Some nonessential names and movement distances have been omitted when the question depends only on orientation. Duplicate-option or internally inconsistent sources are left out. The audit now distinguishes archive-only references from questions actually available in app.
+
+- Analogy: 12
+- Series: 22
+- Number Test: 4
+- Ranking and Ordering: 4
+- Classification: 11
+- Coding-Decoding: 6
+- Direction Sense: 7
+- Clocks and Calendars: 3
