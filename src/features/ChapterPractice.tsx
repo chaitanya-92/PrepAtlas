@@ -31,7 +31,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   const native='__TAURI__' in window||'__TAURI_INTERNALS__' in window;
   const [includeLinkedPYQ,setIncludeLinkedPYQ]=useState(!native);
   const chapterPool=useMemo(()=>practiceBank().filter(q=>(q.chapter===chapter||
-    (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)&&(!linkedPYQ(q)||includeLinkedPYQ)),[chapter,includeLinkedPYQ]);
+    (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&(!linkedPYQ(q)||includeLinkedPYQ)),[chapter,includeLinkedPYQ]);
   const conceptName=(q:Question)=>chapter==='Series'?questionFamily(q):(conceptsById.get(q.concept||'')?.title||q.type);
   const conceptNames=chapter==='Series'?coreSeries:[...new Set(chapterPool.map(conceptName))];
   const conceptPool=concept==='All concepts (mixed)'?chapterPool:chapterPool.filter(q=>conceptName(q)===concept);

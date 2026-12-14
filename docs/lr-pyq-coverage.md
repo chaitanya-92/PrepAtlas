@@ -1,5 +1,5 @@
 # LR PYQ coverage
-Target: 30 individually checked PYQs per LR chapter (900 for all 30). 190 source-linked provider-reported records, not verbatim offline imports. Source question text and options remain on the provider page. Published keys are reference-checked where inspected, not official final keys. Exact reuse rights remain unverified. A linked archive is not counted as a scored question. Current counts:
+Target: 30 individually checked PYQs per chapter (900 across 30 LR chapters). 206 eligible source-linked provider-reported references; 1 quarantined. Questions and options remain on source sites; independently reasoned solutions and keys are stored. Official answer keys and reuse rights are not verified. References from 2023–2026 are included. The earlier ambiguous 2024 continuous-block item is excluded, not counted. Current counts:
 
 - Alphabet Test: 11
 - Analogy: 11
@@ -22,14 +22,14 @@ Target: 30 individually checked PYQs per LR chapter (900 for all 30). 190 source
 - Puzzles: 2
 - Ranking and Ordering: 11
 - Routes and Networks: 1
-- Seating Arrangements: 5
+- Seating Arrangements: 9
 - Selection and Distribution: 1
-- Series: 21
+- Series: 31
 - Statement and Assumption: 2
 - Statement and Conclusion: 2
-- Syllogism: 11
+- Syllogism: 13
 - Venn Diagrams: 3
 - Statement and Arguments: 0
 - Binary Logic: 0
 
-Current session fingerprints are not altered by the new display-only explanation or selection order. The new diversity policy applies only to new sessions. Shared LR formats are capped at two sets, with alternate formats preferred; it is a heuristic and may reduce the available pack size.
+Source-linked shared circular questions remain together in the 2024 Slot 3 group. The diversity fix applies to new sessions; display-only seating steps do not change stored question fingerprints. Full offline PYQ imports and editorial simplification of every older solution remain pending.
