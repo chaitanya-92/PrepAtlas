@@ -8,7 +8,7 @@ import './sidebar.css';
 export const groups=[
  {id:'planning',label:'Planning',items:[['Dashboard',LayoutDashboard],['Exam roadmap',Target],['Daily planner',CalendarDays],['PYQ weightage',ChartNoAxesCombined]]},
  {id:'learning',label:'Learning',items:[['Chapterwise Learning',BookOpen],['Daily 60m revision',BookMarked],['Notebook',NotebookPen]]},
- {id:'practice',label:'Practice & tests',items:[['Practice',ListChecks],['Concept drills',Layers],['CET tests',Timer]]},
+ {id:'practice',label:'Practice & tests',items:[['Practice',ListChecks],['PYQ library',BookMarked],['Concept drills',Layers],['CET tests',Timer]]},
  {id:'review',label:'Review & progress',items:[['Revision',RotateCcw],['Error log',AlertCircle],['Analytics',ChartNoAxesCombined]]},
  {id:'system',label:'Workspace',items:[['Content quality',ScanSearch],['Settings',Settings]]},
 ] as const;

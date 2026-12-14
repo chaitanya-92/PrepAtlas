@@ -21,8 +21,8 @@ import './cet-exam-shell.css';
 const mode='Untimed chapter practice';
 const sets=new Map(questionSets.map(s=>[s.id,s]));
 const conceptsById=new Map(concepts.map(c=>[c.id,c]));
-type Props={lessonLaunch?:boolean;initialConcept?:string;profile:string; initialChapter?:string; recovered?:Checkpoint; attempts:Attempt[];onActive:(v:boolean)=>void;onFinish:(a:Attempt[])=>boolean;onCustom:(chapter:string)=>void};
-export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChapter,recovered,attempts,onActive,onFinish,onCustom}:Props){
+type Props={lessonLaunch?:boolean;initialConcept?:string;profile:string; initialChapter?:string; recovered?:Checkpoint; attempts:Attempt[];onActive:(v:boolean)=>void;onFinish:(a:Attempt[])=>boolean;onCustom:(chapter:string)=>void;onPrivatePYQ?:(chapter:string)=>void};
+export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChapter,recovered,attempts,onActive,onFinish,onCustom,onPrivatePYQ}:Props){
   const [chapter,setChapter]=useState(recovered?.chapter||(initialChapter==='Number Series'?'Series':initialChapter)||'Series');
   const [subject,setSubject]=useState(curriculum.find(s=>s.chapters.includes(chapter))?.title||'Logical Reasoning');
   const [includeEnrichment,setIncludeEnrichment]=useState(extensions.has(chapter));
@@ -135,7 +135,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
       </div>
       {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET-style / exact PYQ'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}
       <p className="mastery-note">Target: 10 E / 10 M / 40 C. Counts above are the actual selected questions.</p>{plan?.reason&&<div className="mastery-availability" role="status"><strong>Available practice · {count} questions</strong><p>The full mastery mix is not yet available. Start the best available diverse set now. Difficulty labels remain unchanged; this is not a certified 60-question mastery pack.</p></div>}
-      {chapterPool.some(isPYQ)&&<button className="secondary" onClick={()=>start(true)}>Practise exact PYQs only · {chapterPool.filter(isPYQ).length} questions</button>}
+      {onPrivatePYQ&&<button className="secondary" onClick={()=>onPrivatePYQ(chapter)}>Practise imported PDF PYQs · {chapter}</button>}{chapterPool.some(isPYQ)&&<button className="secondary" onClick={()=>start(true)}>Practise exact PYQs only · {chapterPool.filter(isPYQ).length} questions</button>}
       {subject==='Logical Reasoning'&&<p className="mastery-note">Verified exact PYQs ready here: {chapterPool.filter(isPYQ).length} / 30 target · Archive-only references are not counted as ready.</p>}
       <p className="mastery-note">P in selected practice: {plan?.rows.filter(exactPYQ).length||0} verified exact PYQs. {plan?.rows.filter(linkedPYQ).length||0} reconstructed questions are counted as C, not P.</p>
       <label className="mastery-note"><input type="checkbox" checked={includeLinkedPYQ} onChange={e=>setIncludeLinkedPYQ(e.target.checked)}/> Include reconstructed CET-style questions (C)</label><p className="mastery-note">{sourceReferences.filter(q=>inlineContent(q,localPYQs)).length} reconstructed questions ready to answer here · {sourceReferences.filter(q=>!inlineContent(q,localPYQs)).length} reference-only, excluded from new practice.</p><InlinePYQImport items={sourceReferences} local={localPYQs} onImport={importPYQ}/>
