@@ -4,12 +4,15 @@ test('Series opens a mixed untimed chapter and restores committed and pending re
   await page.goto('/');
   const nav=page.getByRole('navigation',{name:'Main navigation'});
   await nav.getByRole('button',{name:'Chapterwise Learning',exact:true}).click();
-  await page.getByRole('button',{name:'Test this chapter · 40 mixed questions'}).click();
-  await expect(page.getByRole('heading',{name:'Question 1 / 40'})).toBeVisible();
-  await expect(page.locator('.cet-palette-grid button')).toHaveCount(40);
+  await page.getByRole('button',{name:'Test this chapter · 60 mixed questions'}).click();
+  await expect(page.getByRole('heading',{name:'Question 1 / 60'})).toBeVisible();
+  await expect(page.locator('.cet-palette-grid button')).toHaveCount(60);
   await expect(page.getByRole('timer')).toHaveCount(0);
   await page.getByRole('button',{name:'View solution'}).click();
-  await expect(page.getByLabel('Worked solution')).toBeVisible();
+  await expect(page.getByRole('list',{name:'Worked solution'})).toBeVisible();
+  await expect(page.locator('.cet-palette-grid button small').filter({hasText:/^E$/})).toHaveCount(10);
+  await expect(page.locator('.cet-palette-grid button small').filter({hasText:/^M$/})).toHaveCount(10);
+  await expect(page.locator('.cet-palette-grid button small').filter({hasText:/^[CP]$/})).toHaveCount(40);
   await expect(page.getByRole('button',{name:'Submit',exact:true})).toBeDisabled();
   await page.getByRole('button',{name:'Hide solution'}).click();
   await page.getByRole('radio').first().click();
@@ -19,7 +22,7 @@ test('Series opens a mixed untimed chapter and restores committed and pending re
   await page.getByRole('radio').nth(1).click();
   await page.reload();
   await page.getByRole('button',{name:'Resume saved session'}).click();
-  await expect(page.getByRole('heading',{name:'Question 2 / 40'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Question 2 / 60'})).toBeVisible();
   await expect(page.getByRole('radio').nth(1)).toHaveAttribute('aria-checked','true');
   await expect(page.getByRole('button',{name:'Question 1 · Answered & marked for review',exact:true})).toBeVisible();
   await page.getByRole('button',{name:'Save & Next'}).click();

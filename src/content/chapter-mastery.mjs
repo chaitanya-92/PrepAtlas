@@ -1,0 +1,104 @@
+// Strict 60-question mastery pack. Difficulty is editorial, not a measured CET percentile.
+export const masteryTarget = Object.freeze({E:10,M:10,C:40});
+const bands=['E','M','C'];
+export function exactPYQ(q){
+  const p=q.pyq;
+  return q.source==='exact-pyq' && q.reviewStatus==='verified-exact' && !!p &&
+    Number.isInteger(p.year) && p.year>=2000 && typeof p.shift==='string' && !!p.shift.trim() &&
+    Number.isInteger(p.questionNumber) && p.questionNumber>0 &&
+    typeof p.url==='string' && /^https:\/\//.test(p.url) && p.rightsConfirmed===true;
+}
+export function masteryBand(q){
+  if(exactPYQ(q))return 'C';
+  return q.difficulty==='Easy'?'E':q.difficulty==='Medium'?'M':q.difficulty==='Hard'?'C':undefined;
+}
+export function masteryLabel(q){
+  if(exactPYQ(q))return 'PYQ · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
+  return ({E:'E · Easy',M:'M · Moderate',C:'C · CET-style (estimated)'})[masteryBand(q)]||'Uncalibrated';
+}
+export const masteryStimulus=q=>q.setId?'set:'+q.setId:q.passage?'passage:'+q.passage:'item:'+q.id;
+const normalized=s=>String(s??'').normalize('NFKC').replace(/\s+/g,' ').trim().toLowerCase();
+export const masteryKey=q=>JSON.stringify([normalized(q.prompt),normalized(q.passage),q.setId||'',q.diagram||null]);
+export function eligibleMastery(q){
+  return !!masteryBand(q)&&q.source!=='tutorial-recall'&&q.source!=='reported-pyq-linked'&&
+    (q.source!=='exact-pyq'||exactPYQ(q))&&!/disputed|blocked|rejected/i.test(q.reviewStatus||'')&&
+    !!q.prompt?.trim()&&!!q.solution?.trim()&&Array.isArray(q.options)&&q.options.length===5&&
+    new Set(q.options.map(normalized)).size===5&&q.options.includes(q.answer);
+}
+export function bandCounts(rows){
+  const result={E:0,M:0,C:0};
+  for(const q of rows){const b=masteryBand(q);if(b)result[b]++;}
+  return result;
+}
+// Round-robin concept families within each priority class to avoid taking one repeated subtype.
+function spread(groups,family,seen){
+  const buckets=new Map();
+  for(const group of groups){
+    const first=group.rows[0], priority=(group.rows.some(q=>seen.has(q.id))?2:0)+(group.rows.some(q=>q.source==='lesson-practice')?1:0);
+    const k=priority+'|'+family(first);
+    if(!buckets.has(k))buckets.set(k,[]);
+    buckets.get(k).push(group);
+  }
+  const out=[];
+  for(let p=0;p<4;p++){
+    const queues=[...buckets].filter(([k])=>k.startsWith(p+'|')).map(([,v])=>v);
+    let active=true;while(active){active=false;for(const queue of queues){const g=queue.shift();if(g){out.push(g);active=true;}}}
+  }
+  return out;
+}
+// All members of a shared stimulus must be present; no reserved or filtered set fragments.
+export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.type,completeGroups=new Map(),random=Math.random}={}){
+  const groups=new Map(), ids=new Set(), keys=new Set(), candidates=[];
+  for(const q of bank){
+    if(ids.has(q.id))continue;
+    ids.add(q.id);
+    const k=masteryStimulus(q);
+    if(!groups.has(k))groups.set(k,[]);
+    groups.get(k).push(q);
+  }
+  const shuffled=[...groups].map(([key,rows])=>({key,rows,roll:random()})).sort((a,b)=>a.roll-b.roll);
+  // Prefer exact originals / non-lesson items to duplicated lesson examples.
+  shuffled.sort((a,b)=>Number(a.rows.some(q=>q.source==='lesson-practice'))-Number(b.rows.some(q=>q.source==='lesson-practice')));
+  for(const group of shuffled){
+    const {key,rows}=group, expected=completeGroups.get(key);
+    if(expected&&(expected.size!==rows.length||rows.some(q=>!expected.has(q.id))))continue;
+    if(rows.some(q=>!eligibleMastery(q)))continue;
+    const local=rows.map(masteryKey);
+    if(new Set(local).size!==local.length||local.some(k=>keys.has(k)))continue;
+    const counts=bandCounts(rows);
+    if(bands.some(b=>counts[b]>masteryTarget[b]))continue;
+    local.forEach(k=>keys.add(k));
+    candidates.push({...group,counts});
+  }
+  const available=bandCounts(candidates.flatMap(g=>g.rows));
+  if(bands.some(b=>available[b]<masteryTarget[b]))return {rows:[],available,reason:'Insufficient eligible questions'};
+  // 3-dimensional bounded subset sum: groups are indivisible, but may contain mixed levels.
+  const encode=(e,m,c)=>(e*11+m)*41+c, goal=encode(10,10,40);
+  const dp=new Map([[0,null]]);
+  for(const group of spread(candidates,family,seen)){
+    const {E,M,C}=group.counts;
+    for(const [state,previous] of [...dp]){
+      const c=state%41,m=Math.floor(state/41)%11,e=Math.floor(state/451);
+      if(e+E>10||m+M>10||c+C>40)continue;
+      const next=encode(e+E,m+M,c+C);
+      if(!dp.has(next))dp.set(next,{group,previous});
+    }
+    if(dp.has(goal))break;
+  }
+  if(!dp.has(goal))return {rows:[],available,reason:'Complete sets cannot meet the exact 10/10/40 mix'};
+  const selected=[];for(let node=dp.get(goal);node;node=node.previous)selected.push(node.group);
+  selected.reverse();
+  // Singletons progress E → M → C; mixed sets stay adjacent in original question order.
+  const level=g=>g.counts.C?2:g.counts.M?1:0;
+  selected.sort((a,b)=>level(a)-level(b));
+  return {rows:selected.flatMap(g=>g.rows),available,reason:''};
+}
+// Split only authored text. Do not invent mathematical operations or passage evidence.
+export function authoredSteps(text){
+  const source=String(text??'').trim();
+  if(!source)return [];
+  return source.split(/\r?\n+/).flatMap(line=>{
+    if(/^\s*(?:Step\s+)?\d+[.)]\s/i.test(line))return [line.trim()];
+    return line.split(/(?<=[.!?])\s+(?=[A-Z][a-z]|\d+\s)/).map(s=>s.trim());
+  }).filter(Boolean);
+}
