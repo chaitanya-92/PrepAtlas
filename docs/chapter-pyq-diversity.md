@@ -1,0 +1,7 @@
+# PYQ provenance and pattern diversity
+
+CETKing's December 14, 2026 archive reports 4,400 questions across 22 papers from 2023–2026. Source: https://cetking.com/mba-cet-actual-papers/. Counts and authenticity are provider-reported, not independently verified. Apti4All terms restrict bulk copying/republication: https://www.apti4all.com/terms. The application links to sources rather than redistributing question text. Source links do not count as verified exact in-app questions.
+
+A full mastery pack now admits at most two groups for each detected pattern signature. Literal numbers and uppercase single-letter actors are normalised; explicit editorial pattern IDs are supported. Complete passages remain intact. This is a heuristic, not semantic equivalence detection; paraphrases and renamed multiword actors may require manual review. A shortage is displayed rather than silently restoring cloned questions. Focused speed drills may still contain repeated patterns. The earlier Ranking 60 set contains repeated templates and is retained as a drill bank; it is not a diverse mastery pack by itself. Chapter audits record the number of detected templates.
+
+Next editorial acceptance: curate varied solving operations and formats per chapter; verify each exact PYQ's source, transcription, answer, permitted reuse, and authored solution. Keep actual past-paper items separate from source-inspired original items and source links.

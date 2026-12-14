@@ -11,3 +11,7 @@ export function eligibleMastery(q:Question):boolean;
 export function bandCounts(rows:Question[]):MasteryCounts;
 export function buildMasteryPack(bank:Question[],options?:{seen?:Set<string>;family?:(q:Question)=>string;completeGroups?:Map<string,Set<string>>;random?:()=>number}):{rows:Question[];available:MasteryCounts;reason:string};
 export function authoredSteps(text:string):string[];
+export const patternLimit:number;
+export function patternKey(q:Question):string;
+export function groupPatternKey(rows:Question[]):string;
+export function patternStats(rows:Question[]):{distinct:number;repeated:number;max:number};

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {buildMasteryPack,bandCounts,masteryLabel,exactPYQ,authoredSteps,masteryKey} from '../src/content/chapter-mastery.mjs';
-const q=(id,difficulty,extra={})=>({id,chapter:'Series',type:'Pattern',prompt:'Question '+id,options:[1,2,3,4,5],answer:2,difficulty,solution:'Find the rule. Apply it to get 2.',...extra});
+const q=(id,difficulty,extra={})=>({id,chapter:'Series',type:'Pattern',patternId:'fixture-'+id,prompt:'Question '+id,options:[1,2,3,4,5],answer:2,difficulty,solution:'Find the rule. Apply it to get 2.',...extra});
 const bank=()=>['Easy','Medium','Hard'].flatMap(d=>Array.from({length:50},(_,i)=>q(d+i,d,{type:'Family '+i%4})));
 test('exact quotas, no repeats, levels ordered, unseen preferred',()=>{
  const b=bank(),seen=new Set(['Easy0','Medium0','Hard0']);
@@ -40,4 +40,18 @@ test('authored steps preserve decimal values and do not invent explanations',()=
  assert.deepEqual(authoredSteps('Calculate 2.5 × 4 = 10. Divide by 2.'),['Calculate 2.5 × 4 = 10.','Divide by 2.']);
  assert.deepEqual(authoredSteps('Add 2.'),['Add 2.']);
  assert.deepEqual(authoredSteps('1. Compute A.\n2. Compare B.'),['1. Compute A.','2. Compare B.']);
+});
+
+test('changed numbers and renamed actors cannot fill the 40 CET slots',()=>{
+ const rows=bank().filter(x=>x.difficulty!=='Hard');
+ for(let i=0;i<60;i++)rows.push(q('clone'+i,'Hard',{patternId:undefined,prompt:'A is '+(i+1)+'th from the left and B is '+(i+3)+'th from the right. Find the total number of people.'}));
+ const r=buildMasteryPack(rows,{random:()=>0});
+ assert.equal(r.rows.length,0);assert.equal(r.available.C,2);assert.match(r.reason,/distinct question templates/);
+});
+test('a diverse bank never selects more than two versions of a template',()=>{
+ const rows=bank().map(x=>({...x,patternId:x.difficulty+'-'+Math.floor(Number(x.id.match(/\d+$/)[0])/2)}));
+ const r=buildMasteryPack(rows,{random:()=>0});
+ assert.equal(r.rows.length,60);const counts=new Map();
+ for(const x of r.rows)counts.set(x.patternId,(counts.get(x.patternId)||0)+1);
+ assert.ok(Math.max(...counts.values())<=2);
 });
