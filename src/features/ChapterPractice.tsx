@@ -125,12 +125,15 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   })}<ReviewPagination total={session.length} page={page} onChange={setPage}/></div>;
   if(!q){
     const list=practiceTopics(subject,true);
-    return <div className="page mastery-setup"><header className="mastery-heading"><h1>Chapter mastery</h1><p>Choose a chapter and practise a mixed set at your own pace.</p></header><Panel className="mastery-config-panel">
+    const categories=curriculum.find(s=>s.title===subject)?.chapters||[];
+    const chapterOptions=list.filter(t=>t.chapter===chapter).map(t=>({value:t.value,label:t.part?t.label:'All '+chapter+' topics (mixed)'}));
+    return <div className="page mastery-setup"><header className="mastery-heading"><h1>Chapter mastery</h1><p>Choose a section, category and chapter. Practise one chapter or the entire category.</p></header><Panel className="mastery-config-panel">
       <div className="chapter-practice-controls">
         <SelectField label="Section" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
           setSubject(value);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
         }}/>
-        <SelectField label="Chapter" value={selectedPart?chapter+'::'+selectedPart:chapter} options={list.map(({value,label})=>({value,label}))} onChange={changeChapter}/>
+        <SelectField label="Category" value={chapter} options={optionsFrom(categories)} onChange={changeChapter}/>
+        <SelectField label="Chapter" value={selectedPart?chapter+'::'+selectedPart:chapter} options={chapterOptions} onChange={changeChapter}/>
         </div>
       <div className="mastery-launch"><button disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'}</button><span className="mastery-note">Untimed · practise at your own pace</span></div>
       {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET level'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}

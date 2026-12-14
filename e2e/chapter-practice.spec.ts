@@ -61,15 +61,20 @@ test('question palette hover preserves every status colour and current outline',
   await check(0);
 });
 
-test('chapter mastery exposes actual chapters and named parts in all sections',async({page})=>{
+test('three-level chapter selectors reset correctly and restrict choices to selected category in all sections',async({page})=>{
  await page.goto('/');await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name:'Practice',exact:true}).click();
- for(const [section,expected] of [['Logical Reasoning',['Number Series','Alphabet Series','Blood Relations','Syllogism']],['Quantitative Aptitude',['Percentages','Ratio and Proportion','Averages','Profit, Loss and Discount','Time and Work','Pipes and Cisterns','Quadratic Equations','Bar Graphs','Probability']],['VARC',['Reading Comprehension','Grammar','Para Jumbles']],['Abstract Reasoning',['Figure Series','Figure Analogy','Cubes and Dice','Paper Folding and Cutting']]] as const){
-  await page.getByRole('combobox',{name:'Section',exact:true}).click();await page.getByRole('option',{name:section,exact:true}).click();
-  await page.getByRole('combobox',{name:'Chapter',exact:true}).click();const options=await page.getByRole('option').allTextContents();
-  for(const label of expected)expect(options).toContain(label);
-  expect(options).not.toContain('Reverse percentages');await page.keyboard.press('Escape');
+ const choose=async(label:string,value:string)=>{await page.getByRole('combobox',{name:label,exact:true}).click();await page.getByRole('option',{name:value,exact:true}).click()};
+ for(const [section,category] of [['Logical Reasoning','Series'],['Quantitative Aptitude','Arithmetic'],['VARC','Grammar'],['Abstract Reasoning','Figure Series']] as const){
+  await choose('Section',section);await choose('Category',category);
+  await expect(page.getByRole('combobox',{name:'Chapter',exact:true})).toContainText('All '+category+' topics (mixed)');
+  await page.getByRole('combobox',{name:'Chapter',exact:true}).click();
+  const options=await page.getByRole('option').allTextContents();
+  expect(options).not.toContain('Reverse percentages');
+  if(category==='Arithmetic'){for(const title of ['Percentages','Ratio and Proportion','Averages','Profit, Loss and Discount','Time and Work','Pipes and Cisterns','Trains'])expect(options).toContain(title);expect(options).not.toContain('Number Series')}
+  if(category==='Series'){for(const title of ['Number Series','Alphabet Series','Alphanumeric Series','Continuous Pattern Series'])expect(options).toContain(title);expect(options).not.toContain('Percentages')}
+  await page.keyboard.press('Escape');
  }
- await page.getByRole('combobox',{name:'Section',exact:true}).click();await page.getByRole('option',{name:'Quantitative Aptitude',exact:true}).click();
- await page.getByRole('combobox',{name:'Chapter',exact:true}).click();await page.getByRole('option',{name:'Percentages',exact:true}).click();
+ await choose('Section','Quantitative Aptitude');await choose('Category','Arithmetic');await choose('Chapter','Percentages');
  await expect(page.getByRole('button',{name:/Start \d+-question practice/})).toBeEnabled();
+ await choose('Category','Algebra');await expect(page.getByRole('combobox',{name:'Chapter',exact:true})).toContainText('All Algebra topics (mixed)');
 });

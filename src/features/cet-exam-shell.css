@@ -58,3 +58,10 @@
 .mastery-setup .mastery-pyq-actions{justify-content:space-between;gap:12px;border-top:1px solid var(--border);padding-top:14px}
 .mastery-setup .mastery-advanced{padding-top:14px}
 @media(max-width:680px){.mastery-setup .mastery-config-panel{padding:14px;gap:14px}.mastery-setup .chapter-practice-controls{grid-template-columns:minmax(0,1fr)}.mastery-launch button{width:100%;min-width:0}.mastery-setup .mastery-summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.mastery-setup .mastery-summary>div{padding:8px;min-height:70px}.mastery-setup .mastery-summary strong{font-size:20px}}
+
+/* Section → Category → Chapter: always visible; stack without truncating on small screens. */
+.mastery-setup .chapter-practice-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr)}
+.mastery-setup .chapter-practice-controls .select-trigger{width:100%;min-width:0;text-align:left}
+.mastery-setup .chapter-practice-controls .select-trigger>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:950px){.mastery-setup .chapter-practice-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.mastery-setup .chapter-practice-controls>.field:last-child{grid-column:1/-1}}
+@media(max-width:680px){.mastery-setup .chapter-practice-controls{grid-template-columns:minmax(0,1fr)}}

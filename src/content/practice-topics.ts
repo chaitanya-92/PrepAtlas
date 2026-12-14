@@ -7,7 +7,7 @@ export function practiceTopics(subject:string,enrichment=false):PracticeTopic[]{
  const list=(enrichment?curriculum:coreCurriculum).find(s=>s.title===subject)?.chapters||[];
  return list.flatMap(chapter=>{
   const parts=(learningChapters.find(c=>c.title===chapter)?.parts||[]).map(p=>p.title).filter(p=>p!==chapter);
-  const named=parts.filter(p=>!(/^(advanced (?:patterns|spatial patterns|geometry and solids|transformations|spatial construction)|unlabelled mixed challenge|multi-object (?:visual mastery|assembly|construction|transformations)|final advanced challenges)$/i.test(p)));
+  const named=[...new Set(parts)];
   const base={value:chapter,label:named.length?chapter+' — mixed':chapter,chapter,subject};
   return [base,...named.map(part=>({value:chapter+'::'+part,label:part,chapter,part,subject}))];
  });
