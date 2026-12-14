@@ -36,8 +36,8 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   function importPYQ(raw:string){try{const {next,count}=importInlineData(raw,questionById,localPYQs);localStorage.setItem(inlinePYQKey(profile),JSON.stringify(next));setLocalPYQs(next);setError('Imported '+count+' question(s) locally.');}catch(e){setError(e instanceof Error?e.message:'Import failed');}}
   const chapterPool=useMemo(()=>practiceBank().filter(q=>(q.chapter===chapter||
     (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&(!linkedPYQ(q)||(includeLinkedPYQ&&!!inlineContent(q,localPYQs)))),[chapter,includeLinkedPYQ,localPYQs]);
-  const conceptName=(q:Question)=>chapter==='Series'?questionFamily(q):(conceptsById.get(q.concept||'')?.title||q.type);
-  const conceptNames=chapter==='Series'?coreSeries:[...new Set(chapterPool.map(conceptName))];
+  const conceptName=(q:Question)=>chapter==='Series'?questionFamily(q):conceptsById.get(q.concept||'')?.part;
+  const conceptNames=chapter==='Series'?coreSeries:[...new Set(concepts.filter(c=>c.subject===subject&&c.chapter===chapter).map(c=>c.part))].filter(part=>part!==chapter&&chapterPool.some(q=>conceptName(q)===part));
   const conceptPool=concept==='All concepts (mixed)'?chapterPool:chapterPool.filter(q=>conceptName(q)===concept);
   const eligible=useMemo(()=>{
     const distinct=new Map<string,Question>();
@@ -125,12 +125,9 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     return <div className="page mastery-setup"><header className="mastery-heading"><h1>Chapter mastery</h1><p>Choose a chapter and practise a mixed set at your own pace.</p></header><Panel className="mastery-config-panel">
       <div className="chapter-practice-controls">
         <SelectField label="Section" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
-          setSubject(value);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
+          setSubject(value);setIncludeEnrichment(false);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
         }}/>
-        <SelectField label="Chapter" value={chapter} options={optionsFrom(list.includes(chapter)?list:[...list,chapter])} onChange={changeChapter}/>
-        <SelectField label="Concept" value={concept} options={optionsFrom(['All concepts (mixed)',...conceptNames])} onChange={value=>{
-          setConcept(value);setQuestionType('All types');setError('');
-        }}/>
+        <SelectField label="Chapter" value={chapter} options={optionsFrom(list)} onChange={changeChapter}/>
         <button disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'}</button>
       </div>
       {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET level'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}
@@ -145,6 +142,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
       <p className="mastery-note">Shared passages and sets remain intact. Difficulty is estimated; P indicates verified exact PYQs.</p></details>
       <details className="mastery-advanced"><summary>Customize practice</summary>
         <div className="practice-config">
+          {conceptNames.length>0&&<SelectField label="Subchapter" value={concept} options={[{value:'All concepts (mixed)',label:'Entire chapter'},...optionsFrom(conceptNames)]} onChange={value=>{setConcept(value);setQuestionType('All types');setError('')}}/>}
           <SelectField label="Question type" value={questionType} options={optionsFrom(['All types',...new Set(conceptPool.map(q=>q.type))])} onChange={setQuestionType}/>
           <SelectField label="Difficulty" value={difficulty} options={optionsFrom(['All levels','Easy','Medium','Hard'])} onChange={setDifficulty}/>
         </div>
