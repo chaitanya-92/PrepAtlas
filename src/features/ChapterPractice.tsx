@@ -122,7 +122,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   })}<ReviewPagination total={session.length} page={page} onChange={setPage}/></div>;
   if(!q){
     const list=(includeEnrichment?curriculum:coreCurriculum).find(s=>s.title===subject)?.chapters||[];
-    return <div className="page mastery-setup"><h1>Chapter mastery</h1><Panel>
+    return <div className="page mastery-setup"><header className="mastery-heading"><h1>Chapter mastery</h1><p>Choose a chapter and practise a mixed set at your own pace.</p></header><Panel className="mastery-config-panel">
       <div className="chapter-practice-controls">
         <SelectField label="Section" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
           setSubject(value);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
@@ -133,20 +133,22 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
         }}/>
         <button disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'}</button>
       </div>
-      {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET-style / exact PYQ'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}
-      <p className="mastery-note">Target: 10 E / 10 M / 40 C. Counts above are the actual selected questions.</p>{plan?.reason&&<div className="mastery-availability" role="status"><strong>Available practice · {count} questions</strong><p>The full mastery mix is not yet available. Start the best available diverse set now. Difficulty labels remain unchanged; this is not a certified 60-question mastery pack.</p></div>}
-      {onPrivatePYQ&&<button className="secondary" onClick={()=>onPrivatePYQ(chapter)}>Practise imported PDF PYQs · {chapter}</button>}{chapterPool.some(isPYQ)&&<button className="secondary" onClick={()=>start(true)}>Practise exact PYQs only · {chapterPool.filter(isPYQ).length} questions</button>}
-      {subject==='Logical Reasoning'&&<p className="mastery-note">Verified exact PYQs ready here: {chapterPool.filter(isPYQ).length} / 30 target · Archive-only references are not counted as ready.</p>}
-      <p className="mastery-note">P in selected practice: {plan?.rows.filter(exactPYQ).length||0} verified exact PYQs. {plan?.rows.filter(linkedPYQ).length||0} reconstructed questions are counted as C, not P.</p>
-      <label className="mastery-note"><input type="checkbox" checked={includeLinkedPYQ} onChange={e=>setIncludeLinkedPYQ(e.target.checked)}/> Include reconstructed CET-style questions (C)</label><p className="mastery-note">{sourceReferences.filter(q=>inlineContent(q,localPYQs)).length} reconstructed questions ready to answer here · {sourceReferences.filter(q=>!inlineContent(q,localPYQs)).length} reference-only, excluded from new practice.</p><InlinePYQImport items={sourceReferences} local={localPYQs} onImport={importPYQ}/>
+      {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET level'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}
+      <div className="mastery-status"><span>{focused?'Focused drill':tutorial?'Concept practice':'Mixed chapter practice'} · {count} questions · Untimed</span>{!focused&&!tutorial&&<small>Target: 10 E / 10 M / 40 C</small>}</div>
+      {plan?.reason&&<p className="mastery-note" role="status">Available mix differs from the target. Actual counts are shown above.</p>}
+      <div className="mastery-pyq-actions">{onPrivatePYQ&&<button className="secondary" onClick={()=>onPrivatePYQ(chapter)}>Practise imported PYQs</button>}{chapterPool.some(isPYQ)&&<button className="secondary" onClick={()=>start(true)}>Exact PYQs · {chapterPool.filter(isPYQ).length}</button>}</div>
+      <details className="mastery-advanced"><summary>Question bank details</summary>
+      <p className="mastery-note">{chapterPool.filter(isPYQ).length} verified exact PYQs · {sourceReferences.filter(q=>inlineContent(q,localPYQs)).length} reconstructed questions available · {sourceReferences.filter(q=>!inlineContent(q,localPYQs)).length} references awaiting content.</p>
+      <label className="mastery-check"><input type="checkbox" checked={includeLinkedPYQ} onChange={e=>setIncludeLinkedPYQ(e.target.checked)}/> <span>Include reconstructed CET-style questions</span></label>
+      <InlinePYQImport items={sourceReferences} local={localPYQs} onImport={importPYQ}/>
       <details className="mastery-pyq-links"><summary>Actual-paper practice sources</summary><p className="mastery-note">Open the provider's original page to practise reported past-paper items. Some are reconstructed; official provenance may differ. Only questions with complete in-app content are selected. Archive references alone do not count as questions.</p><ul>{(chapterPYQLinks[chapter]|| (subject==='Logical Reasoning'?lrPaperSources:[])).map(x=><li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>)}</ul><details><summary>All paper archives</summary><ul>{(subject==='Logical Reasoning'?[...lrPaperSources,...paperSources]:paperSources).map(x=><li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>)}</ul></details></details>
-      <p className="mastery-note">{focused?'Focused drill · up to 60 matching questions.':tutorial?'Concept practice · 5–8 questions.':count+' unique questions available. No timer.'} At most two sets per detected reasoning format; different formats alternate wherever possible. Shared passages and sets remain intact, so mixed-level sets may cross difficulty bands. CET-style difficulty is an editorial estimate; P is reserved for verified exact imports. Provider-reported reconstructions are C.</p>
-      <details><summary>Customize practice</summary>
+      <p className="mastery-note">Shared passages and sets remain intact. Difficulty is estimated; P indicates verified exact PYQs.</p></details>
+      <details className="mastery-advanced"><summary>Customize practice</summary>
         <div className="practice-config">
           <SelectField label="Question type" value={questionType} options={optionsFrom(['All types',...new Set(conceptPool.map(q=>q.type))])} onChange={setQuestionType}/>
           <SelectField label="Difficulty" value={difficulty} options={optionsFrom(['All levels','Easy','Medium','Hard'])} onChange={setDifficulty}/>
         </div>
-        {subject==='Logical Reasoning'&&<label><input type="checkbox" checked={includeEnrichment} onChange={e=>{
+        {subject==='Logical Reasoning'&&<label className="mastery-check"><input type="checkbox" checked={includeEnrichment} onChange={e=>{
           setIncludeEnrichment(e.target.checked);if(!e.target.checked&&extensions.has(chapter))changeChapter('Series');
         }}/> Include enrichment chapters</label>}
         <button className="secondary" onClick={()=>onCustom(chapter)}>Custom drills and passage sets</button>
@@ -161,7 +163,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     <div className="cet-exam-body"><div className="cet-exam-main"><div className="cet-section-tabs"><button className="active">{subject}</button></div>
     <div className="cet-question-meta"><h2>Question {index+1} / {session.length}</h2><span className="mastery-item-label" data-band={masteryBand(q)}>{masteryLabel(q)}</span></div><div className={'cet-question-content'+(context?' cet-with-context':'')} key={q.id}>
     {context&&<section className="cet-context"><strong>Directions / Information</strong><div className="cet-stimulus-text">{context}</div>{set?.diagram&&<ReasoningVisual spec={set.diagram}/>}</section>}
-    <section className="cet-question">{(linkedPYQ(q)||exactPYQ(q))&&q.pyq&&<div className="mastery-note"><strong>{q.pyq.year} · {q.pyq.shift} · Q{q.pyq.questionNumber}</strong> · {exactPYQ(q)?'Verified exact paper':'Provider-reported reconstruction'} <a href={q.pyq.url} target="_blank" rel="noreferrer">Source</a></div>}
+    <section className="cet-question">
     {missingInline?<div className="mastery-availability"><strong>Question text is not available in this saved session.</strong><p>Import permitted question content below or skip this reference. No empty answer choices will be displayed.</p><InlinePYQImport items={[q]} local={localPYQs} onImport={importPYQ}/>{error&&<p role="status">{error}</p>}</div>:<>{inline?.context&&<PassageReader text={inline.context}/>}<QuestionPrompt text={examPrompt(inline?.prompt||q.prompt)} math={subject==='Quantitative Aptitude'}/></>}{q.diagram&&<ReasoningVisual spec={q.diagram}/>}
      {q.source==='tutorial-recall'&&<details><summary>Check your recall</summary><p>{q.solution}</p><small>Mark whether you recalled the answer before checking.</small></details>}
     {!missingInline&&<><AnswerChoices options={inline?.options||q.options} value={inline?inline.options['ABCDE'.indexOf(String(current))]:current} onChange={value=>setPending({id:q.id,value:inline?String.fromCharCode(65+inline.options.indexOf(String(value))):value})} math={subject==='Quantitative Aptitude'}/>{q.source!=='tutorial-recall'&&<PracticeSolution key={q.id} question={q} displayAnswer={inline?.options['ABCDE'.indexOf(String(q.answer))]} math={subject==='Quantitative Aptitude'} diagram={set?.solutionDiagram}/>}</>}</section></div>
