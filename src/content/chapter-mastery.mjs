@@ -18,11 +18,14 @@ export function linkedPYQ(q){
   return q.source==='reported-pyq-practice'&&q.reviewStatus==='reference-agrees'&&!!p&&Number.isInteger(p.year)&&Number.isInteger(p.questionNumber)&&p.questionNumber>0&&typeof p.shift==='string'&&!!p.shift.trim()&&typeof p.url==='string'&&/^https:\/\//.test(p.url);
 }
 export function isPYQ(q){return exactPYQ(q);}
+export function paperPYQ(q){return q.source==='private-paper'&&q.reviewStatus==='independent-paper-review'&&!!q.paper&&Number.isInteger(q.paper.year)&&Number.isInteger(q.paper.number);}
+export function practicePYQ(q){return isPYQ(q)||paperPYQ(q);}
 export function masteryBand(q){
-  if(isPYQ(q)||linkedPYQ(q))return 'C';
+  if(practicePYQ(q)||linkedPYQ(q))return 'C';
   return q.difficulty==='Easy'?'E':q.difficulty==='Medium'?'M':q.difficulty==='Hard'?'C':undefined;
 }
 export function masteryLabel(q){
+  if(paperPYQ(q))return 'P · PDF-derived · '+q.paper.year+' Slot '+q.paper.slot+' Q'+q.paper.number;
   if(linkedPYQ(q))return 'C · CET-style';
   if(exactPYQ(q))return 'P · Exact PYQ';
   return ({E:'E · Easy',M:'M · Moderate',C:'C · CET-style (estimated)'})[masteryBand(q)]||'Uncalibrated';
@@ -74,7 +77,7 @@ export function bandCounts(rows){
 function spread(groups,family,seen){
   const buckets=new Map();
   for(const group of groups){
-    const first=group.rows[0], quality=group.rows.every(isPYQ)?0:group.rows.every(q=>q.source==='chapter-mastery-original')?1:group.rows.every(q=>authoredSteps(q.solution).length>=2&&q.source!=='lesson-practice')?2:3;
+    const first=group.rows[0], quality=group.rows.every(practicePYQ)?0:group.rows.every(q=>q.source==='chapter-mastery-original')?1:group.rows.every(q=>authoredSteps(q.solution).length>=2&&q.source!=='lesson-practice')?2:3;
     const priority=(group.rows.some(q=>seen.has(q.id))?4:0)+quality;
     const k=priority+'|'+family(first);
     if(!buckets.has(k))buckets.set(k,[]);
@@ -99,7 +102,7 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
   }
   const shuffled=[...groups].map(([key,rows])=>({key,rows,roll:random()})).sort((a,b)=>a.roll-b.roll);
   // Prefer exact originals / non-lesson items to duplicated lesson examples.
-  const quality=g=>g.rows.every(isPYQ)?0:g.rows.every(q=>q.source==='chapter-mastery-original')?1:g.rows.every(q=>q.source!=='lesson-practice')?2:3;
+  const quality=g=>g.rows.every(practicePYQ)?0:g.rows.every(q=>q.source==='chapter-mastery-original')?1:g.rows.every(q=>q.source!=='lesson-practice')?2:3;
   shuffled.sort((a,b)=>quality(a)-quality(b));
   for(const group of shuffled){
     const {key,rows}=group, expected=completeGroups.get(key);
@@ -156,7 +159,7 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
         const counts=Object.fromEntries(bands.map(b=>[b,previous.counts[b]+group.counts[b]]));
         const cost=bands.reduce((sum,b)=>sum+Math.abs(counts[b]-masteryTarget[b]),0);
         const old=dp.get(next);
-        const pyqs=previous.pyqs+group.rows.filter(isPYQ).length;
+        const pyqs=previous.pyqs+group.rows.filter(practicePYQ).length;
         if(!old||cost<old.cost||(cost===old.cost&&pyqs>old.pyqs))dp.set(next,{groups:[...previous.groups,group],counts,cost,pyqs});
       }
     }

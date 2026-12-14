@@ -61,21 +61,15 @@ test('question palette hover preserves every status colour and current outline',
   await check(0);
 });
 
-test('chapter mastery lists only curriculum chapters in all four sections',async({page})=>{
- await page.goto('/');
- await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name:'Practice',exact:true}).click();
- const sections=[
-  {name:'Logical Reasoning',chapters:['Series','Alphabet Test','Number Test','Missing Character','Analogy','Classification','Coding-Decoding','Blood Relations','Direction Sense','Ranking and Ordering','Seating Arrangements','Puzzles','Machine Input-Output','Syllogism','Inequalities','Statement and Conclusion','Statement and Assumption','Statement and Arguments','Course of Action','Cause and Effect','Critical Reasoning','Venn Diagrams','Data Sufficiency','Clocks and Calendars','Mathematical Operations','Logical Sequence of Words','Selection and Distribution']},
-  {name:'VARC',chapters:['Reading Comprehension','Vocabulary','Grammar','Sentence Correction','Para Jumbles','Para Completion','Para Summary','Odd Sentence Out','Fill in the Blanks','Critical Reading']},
-  {name:'Quantitative Aptitude',chapters:['Arithmetic','Number Systems','Algebra','Geometry','Mensuration','Modern Mathematics','Data Interpretation']},
-  {name:'Abstract Reasoning',chapters:['Figure Series','Figure Analogy','Figure Classification','Mirror and Water Images','Paper Folding and Cutting','Embedded Figures','Cubes and Dice','Counting Figures','Figure Matrix','Figure Completion','Pattern Assembly']}
- ];
- for(const section of sections){
-  await page.getByRole('combobox',{name:'Section',exact:true}).click();
-  await page.getByRole('option',{name:section.name,exact:true}).click();
-  await page.getByRole('combobox',{name:'Chapter',exact:true}).click();
-  expect(await page.getByRole('option').allTextContents()).toEqual(section.chapters);
-  await page.keyboard.press('Escape');
-  await expect(page.getByRole('combobox',{name:'Concept',exact:true})).toHaveCount(0);
+test('chapter mastery exposes actual chapters and named parts in all sections',async({page})=>{
+ await page.goto('/');await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name:'Practice',exact:true}).click();
+ for(const [section,expected] of [['Logical Reasoning',['Number Series','Alphabet Series','Blood Relations','Syllogism']],['Quantitative Aptitude',['Percentages','Ratio and Proportion','Averages','Profit, Loss and Discount','Time and Work','Pipes and Cisterns','Quadratic Equations','Bar Graphs','Probability']],['VARC',['Reading Comprehension','Grammar','Para Jumbles']],['Abstract Reasoning',['Figure Series','Figure Analogy','Cubes and Dice','Paper Folding and Cutting']]] as const){
+  await page.getByRole('combobox',{name:'Section',exact:true}).click();await page.getByRole('option',{name:section,exact:true}).click();
+  await page.getByRole('combobox',{name:'Chapter',exact:true}).click();const options=await page.getByRole('option').allTextContents();
+  for(const label of expected)expect(options).toContain(label);
+  expect(options).not.toContain('Reverse percentages');await page.keyboard.press('Escape');
  }
+ await page.getByRole('combobox',{name:'Section',exact:true}).click();await page.getByRole('option',{name:'Quantitative Aptitude',exact:true}).click();
+ await page.getByRole('combobox',{name:'Chapter',exact:true}).click();await page.getByRole('option',{name:'Percentages',exact:true}).click();
+ await expect(page.getByRole('button',{name:/Start \d+-question practice/})).toBeEnabled();
 });

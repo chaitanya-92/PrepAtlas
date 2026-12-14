@@ -17,3 +17,5 @@ export function groupPatternKey(rows:Question[],setFamily?:(q:Question)=>string)
 export function patternStats(rows:Question[],setFamily?:(q:Question)=>string):{distinct:number;repeated:number;max:number};
 export function linkedPYQ(q:Question):boolean;
 export function isPYQ(q:Question):boolean;
+export function paperPYQ(q:Question):boolean;
+export function practicePYQ(q:Question):boolean;

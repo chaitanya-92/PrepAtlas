@@ -1,8 +1,9 @@
 import {useState,useRef,type ReactNode} from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
+import {savePaperRows,syncLocalPaperRows} from '../content/private-paper-bank';
 import {LockKeyhole} from 'lucide-react';
 import './practice-access.css';
-export function PracticeAccess({children,onCancel}:{children:ReactNode;onCancel?:()=>void}){
+export function PracticeAccess({children,onCancel,profile}:{children:ReactNode;onCancel?:()=>void;profile:string}){
  // The web gate is intentionally not applied to offline desktop or local development.
  // It controls the Practice UI, not public static assets or browser-owned archives.
  const local=['localhost','127.0.0.1','::1','[::1]'].includes(location.hostname);
@@ -17,6 +18,8 @@ export function PracticeAccess({children,onCancel}:{children:ReactNode;onCancel?
    const response=await fetch('/api/practice-unlock',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({passcode}),cache:'no-store'});
    const result=await response.json();
    if(!response.ok||result.ok!==true){setError(result.message||'Unable to unlock practice.');return;}
+   if(Array.isArray(result.questions))savePaperRows(profile,result.questions);
+   await syncLocalPaperRows(profile).catch(()=>{});
    setUnlocked(true);
   }catch{setError('Could not reach the verification service. Try again.');}
   finally{inFlight.current=false;setBusy(false);setPasscode('');}

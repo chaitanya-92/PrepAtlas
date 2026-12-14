@@ -1,11 +1,13 @@
 import {buildTutorialSet,groupedChapters} from '../content/tutorial-practice';
 import {PracticeSolution,WorkedPracticeSolution} from './PracticeSolution';
-import {bandCounts,masteryBand,masteryLabel,masteryTarget,exactPYQ,linkedPYQ,isPYQ,patternStats} from '../content/chapter-mastery.mjs';
+import {bandCounts,masteryBand,masteryLabel,masteryTarget,exactPYQ,linkedPYQ,isPYQ,paperPYQ,practicePYQ,patternStats} from '../content/chapter-mastery.mjs';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {tutorialCards,concepts,curriculum,questionById,questionSets,type Question} from '../content';
 import {chapterMastery,reasoningSetFamily,coreCurriculum,extensions,questionKey,questionFamily,coreSeries} from '../content/chapter-course';
 import {inlineContent,inlinePYQKey,importInlineData,readInlineData} from '../content/inline-pyq.mjs';
 import {InlinePYQImport} from './InlinePYQImport';
+import {practiceTopics,topicForQuestion,topicMatches} from '../content/practice-topics';
+import {registerPaperQuestions} from '../content/private-paper-bank';
 import {practiceBank} from '../content/chapter-practice-bank';
 import {chapterPYQLinks,paperSources,lrPaperSources} from '../content/chapter-pyq-links';
 import {commitResponse,examPrompt,paletteStatus,statusLabels} from '../content/exam-ui.mjs';
@@ -23,22 +25,23 @@ const sets=new Map(questionSets.map(s=>[s.id,s]));
 const conceptsById=new Map(concepts.map(c=>[c.id,c]));
 type Props={lessonLaunch?:boolean;initialConcept?:string;profile:string; initialChapter?:string; recovered?:Checkpoint; attempts:Attempt[];onActive:(v:boolean)=>void;onFinish:(a:Attempt[])=>boolean;onCustom:(chapter:string)=>void;onPrivatePYQ?:(chapter:string)=>void};
 export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChapter,recovered,attempts,onActive,onFinish,onCustom,onPrivatePYQ}:Props){
-  const [chapter,setChapter]=useState(recovered?.chapter||(initialChapter==='Number Series'?'Series':initialChapter)||'Series');
+  const [chapter,setChapter]=useState(()=>{const selected=recovered?.chapter||initialChapter||'Series';return selected==='Number Series'?'Series':selected==='All LR chapters'?'Series':selected.split('::')[0]});
   const [subject,setSubject]=useState(curriculum.find(s=>s.chapters.includes(chapter))?.title||'Logical Reasoning');
   const [includeEnrichment,setIncludeEnrichment]=useState(extensions.has(chapter));
-  const [concept,setConcept]=useState('All concepts (mixed)');
+  const [concept,setConcept]=useState(()=>{const selected=recovered?.chapter||initialChapter||'';return selected.includes('::')?selected.split('::')[1]:selected==='Number Series'?'Number Series':'All concepts (mixed)'});
   const [difficulty,setDifficulty]=useState('All levels');
   const [questionType,setQuestionType]=useState('All types');
-  const focused=concept!=='All concepts (mixed)'||difficulty!=='All levels'||questionType!=='All types';
+  const focused=difficulty!=='All levels'||questionType!=='All types';
+  const [privateRows]=useState(()=>registerPaperQuestions(profile));
+  const selectedPart=concept==='All concepts (mixed)'?undefined:concept;
+  const selectedName=selectedPart||chapter;
   const [localPYQs,setLocalPYQs]=useState(()=>readInlineData(localStorage,profile));
   const [includeLinkedPYQ,setIncludeLinkedPYQ]=useState(true);
   const sourceReferences=useMemo(()=>practiceBank().filter(q=>(q.chapter===chapter||(chapter==='Series'&&q.chapter==='Number Series'))&&linkedPYQ(q)),[chapter]);
   function importPYQ(raw:string){try{const {next,count}=importInlineData(raw,questionById,localPYQs);localStorage.setItem(inlinePYQKey(profile),JSON.stringify(next));setLocalPYQs(next);setError('Imported '+count+' question(s) locally.');}catch(e){setError(e instanceof Error?e.message:'Import failed');}}
-  const chapterPool=useMemo(()=>practiceBank().filter(q=>(q.chapter===chapter||
-    (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&(!linkedPYQ(q)||(includeLinkedPYQ&&!!inlineContent(q,localPYQs)))),[chapter,includeLinkedPYQ,localPYQs]);
-  const conceptName=(q:Question)=>chapter==='Series'?questionFamily(q):conceptsById.get(q.concept||'')?.part;
-  const conceptNames=chapter==='Series'?coreSeries:[...new Set(concepts.filter(c=>c.subject===subject&&c.chapter===chapter).map(c=>c.part))].filter(part=>part!==chapter&&chapterPool.some(q=>conceptName(q)===part));
-  const conceptPool=concept==='All concepts (mixed)'?chapterPool:chapterPool.filter(q=>conceptName(q)===concept);
+  const chapterPool=useMemo(()=>[...privateRows,...practiceBank()].filter(q=>(q.chapter===chapter||
+    (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&(!linkedPYQ(q)||(includeLinkedPYQ&&!!inlineContent(q,localPYQs)))),[chapter,includeLinkedPYQ,localPYQs,privateRows]);
+  const conceptPool=useMemo(()=>chapterPool.filter(q=>topicMatches(q,chapter,selectedPart)),[chapterPool,chapter,selectedPart]);
   const eligible=useMemo(()=>{
     const distinct=new Map<string,Question>();
     for(const q of conceptPool){
@@ -48,11 +51,11 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   },[conceptPool,difficulty,questionType]);
   const [lessonComplete,setLessonComplete]=useState(false);
   const tutorial=lessonLaunch&&!lessonComplete&&initialConcept;
-  const plan=useMemo(()=>!tutorial&&!focused?chapterMastery(chapterPool,chapter,new Set(attempts.map(a=>a.questionId)),true):undefined,[chapterPool,chapter,tutorial,focused,attempts]);
+  const plan=useMemo(()=>!tutorial&&!focused?chapterMastery(conceptPool,chapter,new Set(attempts.map(a=>a.questionId)),true):undefined,[conceptPool,chapter,tutorial,focused,attempts]);
   const count=tutorial?8:focused?Math.min(60,eligible.length):plan?.rows.length||0;
   const plannedCounts=plan?bandCounts(plan.rows):masteryTarget;
   function changeChapter(value:string){
-    setChapter(value);setConcept('All concepts (mixed)');setQuestionType('All types');setDifficulty('All levels');setError('');
+    const [parent,part]=value.split('::');setChapter(parent);setConcept(part||'All concepts (mixed)');setQuestionType('All types');setDifficulty('All levels');setError('');
   }
   const [session,setSession]=useState<Question[]>(()=>recovered?resolveCheckpoint(recovered,questionById)||[]:[]);
   const [index,setIndex]=useState(recovered?.index||0);
@@ -81,12 +84,12 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     window.addEventListener('pagehide',flush,true);
     return ()=>{flush();flushTime.current=()=>{};document.removeEventListener('visibilitychange',flush);window.removeEventListener('pagehide',flush,true)};
   },[q,review]);
-  const clear=useSessionCheckpoint(profile,q&&!review?{schema:1,kind:'practice',id,questions:refs,index,answers,visited,marked,pending,times:times.current,scratch:{},elapsed:0,savedAt:Date.now(),mode,chapter,tag:false,deadline:0,duration:0,reused:0}:null);
+  const clear=useSessionCheckpoint(profile,q&&!review?{schema:1,kind:'practice',id,questions:refs,index,answers,visited,marked,pending,times:times.current,scratch:{},elapsed:0,savedAt:Date.now(),mode,chapter:selectedPart?chapter+'::'+selectedPart:chapter,tag:false,deadline:0,duration:0,reused:0}:null);
   function start(pyqOnly=false){
     const seen=new Set(attempts.map(a=>a.questionId));
     const pack=pyqOnly?undefined:plan;
     if(pack&&!pack.rows.length){setError('No complete eligible questions in this selection. Try a focused drill.');return}
-    const rows=pyqOnly?chapterPool.filter(isPYQ):pack?pack.rows:tutorial?buildTutorialSet([...chapterPool,...tutorialCards.filter(c=>c.concept===tutorial)],chapter,tutorial,seen,8)
+    const rows=pyqOnly?conceptPool.filter(practicePYQ):pack?pack.rows:tutorial?buildTutorialSet([...chapterPool,...tutorialCards.filter(c=>c.concept===tutorial)],chapter,tutorial,seen,8)
       :groupedChapters.has(chapter)?buildTutorialSet(eligible,chapter,undefined,seen,count)
       :eligible.map(q=>({q,priority:Number(seen.has(q.id))+Math.random()}))
       .sort((a,b)=>a.priority-b.priority).slice(0,count).map(item=>item.q)
@@ -113,7 +116,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     if(!onFinish(records)){setDialog('');return}
     submitted.current=true;clear(true);setDialog('');setReview(true);onActive(false);
   }
-  if(review)return <div className="page"><h1>{chapter} practice review</h1><p className="mastery-note">{session.filter(exactPYQ).length} exact PYQs · {session.filter(linkedPYQ).length} reconstructed questions · {patternStats(session,subject==='Logical Reasoning'?reasoningSetFamily:undefined).distinct} detected distinct templates / stimuli</p><p>{session.filter(x=>answers[x.id]===x.answer).length} correct out of {session.length} · {session.length-Object.keys(answers).length} skipped</p><div className="mastery-summary" aria-label="Accuracy by difficulty">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'Easy':b==='M'?'Moderate':'CET-style / PYQ'}</small><strong>{session.filter(x=>masteryBand(x)===b&&answers[x.id]===x.answer).length} / {bandCounts(session)[b]}</strong></div>)}</div><button onClick={()=>{setLessonComplete(true);setSession([]);setReview(false)}}>Choose another chapter</button><ReviewPagination total={session.length} page={page} onChange={setPage}/>{session.slice(page*10,page*10+10).map((x,i)=>{
+  if(review)return <div className="page"><h1>{selectedName} practice review</h1><p className="mastery-note">{session.filter(paperPYQ).length} reviewed PDF questions · {session.filter(exactPYQ).length} official exact PYQs · {session.filter(linkedPYQ).length} reconstructed questions · {patternStats(session,subject==='Logical Reasoning'?reasoningSetFamily:undefined).distinct} detected distinct templates / stimuli</p><p>{session.filter(x=>answers[x.id]===x.answer).length} correct out of {session.length} · {session.length-Object.keys(answers).length} skipped</p><div className="mastery-summary" aria-label="Accuracy by difficulty">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'Easy':b==='M'?'Moderate':'CET-style / PYQ'}</small><strong>{session.filter(x=>masteryBand(x)===b&&answers[x.id]===x.answer).length} / {bandCounts(session)[b]}</strong></div>)}</div><button onClick={()=>{setLessonComplete(true);setSession([]);setReview(false)}}>Choose another chapter</button><ReviewPagination total={session.length} page={page} onChange={setPage}/>{session.slice(page*10,page*10+10).map((x,i)=>{
     const context=x.setId?sets.get(x.setId):undefined, skill=conceptsById.get(x.concept||'');
     return <Panel key={x.id}><small>{masteryLabel(x)} · {skill?.title||x.type} · {answers[x.id]===undefined?'Skipped':answers[x.id]===x.answer?'Correct':'Incorrect'}</small>{context&&<PassageReader text={context.context} title={context.title}/>}
       {x.passage&&<PassageReader text={x.passage} title={x.passageTitle}/>}
@@ -121,28 +124,24 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
       {x.diagram&&<ReasoningVisual spec={x.diagram}/>}<AnswerComparison given={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(answers[x.id]))]||answers[x.id]} correct={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(x.answer))]||x.answer} math={subject==='Quantitative Aptitude'}/><WorkedPracticeSolution question={x} displayAnswer={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(x.answer))]} math={subject==='Quantitative Aptitude'} diagram={context?.solutionDiagram}/>{skill?.trap&&<p><strong>Common mistake</strong> {skill.trap}</p>}</Panel>
   })}<ReviewPagination total={session.length} page={page} onChange={setPage}/></div>;
   if(!q){
-    const list=(includeEnrichment?curriculum:coreCurriculum).find(s=>s.title===subject)?.chapters||[];
+    const list=practiceTopics(subject,includeEnrichment);
     return <div className="page mastery-setup"><header className="mastery-heading"><h1>Chapter mastery</h1><p>Choose a chapter and practise a mixed set at your own pace.</p></header><Panel className="mastery-config-panel">
       <div className="chapter-practice-controls">
         <SelectField label="Section" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
           setSubject(value);setIncludeEnrichment(false);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
         }}/>
-        <SelectField label="Chapter" value={chapter} options={optionsFrom(list)} onChange={changeChapter}/>
+        <SelectField label="Chapter" value={selectedPart?chapter+'::'+selectedPart:chapter} options={list.map(({value,label})=>({value,label}))} onChange={changeChapter}/>
         <button disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'}</button>
       </div>
       {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET level'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}
       <div className="mastery-status"><span>{focused?'Focused drill':tutorial?'Concept practice':'Mixed chapter practice'} · {count} questions · Untimed</span>{!focused&&!tutorial&&<small>Target: 10 E / 10 M / 40 C</small>}</div>
       {plan?.reason&&<p className="mastery-note" role="status">Available mix differs from the target. Actual counts are shown above.</p>}
-      <div className="mastery-pyq-actions">{onPrivatePYQ&&<button className="secondary" onClick={()=>onPrivatePYQ(chapter)}>Practise imported PYQs</button>}{chapterPool.some(isPYQ)&&<button className="secondary" onClick={()=>start(true)}>Exact PYQs · {chapterPool.filter(isPYQ).length}</button>}</div>
+      <div className="mastery-pyq-actions"><span className="mastery-note">{plan?.rows.filter(practicePYQ).length||0} past-paper questions included in this mixed set</span>{conceptPool.some(practicePYQ)&&<button className="secondary" onClick={()=>start(true)}>PYQs only · {conceptPool.filter(practicePYQ).length}</button>}</div>
       <details className="mastery-advanced"><summary>Question bank details</summary>
-      <p className="mastery-note">{chapterPool.filter(isPYQ).length} verified exact PYQs · {sourceReferences.filter(q=>inlineContent(q,localPYQs)).length} reconstructed questions available · {sourceReferences.filter(q=>!inlineContent(q,localPYQs)).length} references awaiting content.</p>
-      <label className="mastery-check"><input type="checkbox" checked={includeLinkedPYQ} onChange={e=>setIncludeLinkedPYQ(e.target.checked)}/> <span>Include reconstructed CET-style questions</span></label>
-      <InlinePYQImport items={sourceReferences} local={localPYQs} onImport={importPYQ}/>
-      <details className="mastery-pyq-links"><summary>Actual-paper practice sources</summary><p className="mastery-note">Open the provider's original page to practise reported past-paper items. Some are reconstructed; official provenance may differ. Only questions with complete in-app content are selected. Archive references alone do not count as questions.</p><ul>{(chapterPYQLinks[chapter]|| (subject==='Logical Reasoning'?lrPaperSources:[])).map(x=><li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>)}</ul><details><summary>All paper archives</summary><ul>{(subject==='Logical Reasoning'?[...lrPaperSources,...paperSources]:paperSources).map(x=><li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>)}</ul></details></details>
-      <p className="mastery-note">Shared passages and sets remain intact. Difficulty is estimated; P indicates verified exact PYQs.</p></details>
+      <p className="mastery-note">{conceptPool.filter(practicePYQ).length} reviewed past-paper questions available for this selection. Verified PDF questions are included automatically; official exact-paper provenance is not asserted for provider memory-based papers.</p>
+      <p className="mastery-note">Shared passages and sets remain intact. Difficulty is estimated; P indicates a reviewed past-paper question; the provenance is shown in its label.</p></details>
       <details className="mastery-advanced"><summary>Customize practice</summary>
         <div className="practice-config">
-          {conceptNames.length>0&&<SelectField label="Subchapter" value={concept} options={[{value:'All concepts (mixed)',label:'Entire chapter'},...optionsFrom(conceptNames)]} onChange={value=>{setConcept(value);setQuestionType('All types');setError('')}}/>}
           <SelectField label="Question type" value={questionType} options={optionsFrom(['All types',...new Set(conceptPool.map(q=>q.type))])} onChange={setQuestionType}/>
           <SelectField label="Difficulty" value={difficulty} options={optionsFrom(['All levels','Easy','Medium','Hard'])} onChange={setDifficulty}/>
         </div>
@@ -157,17 +156,17 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   const statuses=session.map(x=>paletteStatus(x.id,answers,marked,visited)),set=q.setId?sets.get(q.setId):undefined,context=set?.context||q.passage;
   return <div className="cet-shell chapter-exam" aria-label="Untimed chapter practice">
     <header className="cet-shell-header"><div className="cet-brand"><img src="/prepatlas.svg" alt=""/><div><strong>MAH MBA/MMS CET</strong><small>Chapter practice</small></div></div></header>
-    <div className="cet-exam-toolbar"><span>{chapter} · {Object.keys(answers).length}/{session.length} saved · E {bandCounts(session).E} / M {bandCounts(session).M} / C {bandCounts(session).C}</span><button onClick={()=>setDialog('discard')}>Discard practice</button></div>
+    <div className="cet-exam-toolbar"><span>{selectedName} · {Object.keys(answers).length}/{session.length} saved · E {bandCounts(session).E} / M {bandCounts(session).M} / C {bandCounts(session).C}</span><button onClick={()=>setDialog('discard')}>Discard practice</button></div>
     <div className="cet-exam-body"><div className="cet-exam-main"><div className="cet-section-tabs"><button className="active">{subject}</button></div>
     <div className="cet-question-meta"><h2>Question {index+1} / {session.length}</h2><span className="mastery-item-label" data-band={masteryBand(q)}>{masteryLabel(q)}</span></div><div className={'cet-question-content'+(context?' cet-with-context':'')} key={q.id}>
     {context&&<section className="cet-context"><strong>Directions / Information</strong><div className="cet-stimulus-text">{context}</div>{set?.diagram&&<ReasoningVisual spec={set.diagram}/>}</section>}
     <section className="cet-question">
-    {missingInline?<div className="mastery-availability"><strong>Question text is not available in this saved session.</strong><p>Import permitted question content below or skip this reference. No empty answer choices will be displayed.</p><InlinePYQImport items={[q]} local={localPYQs} onImport={importPYQ}/>{error&&<p role="status">{error}</p>}</div>:<>{inline?.context&&<PassageReader text={inline.context}/>}<QuestionPrompt text={examPrompt(inline?.prompt||q.prompt)} math={subject==='Quantitative Aptitude'}/></>}{q.diagram&&<ReasoningVisual spec={q.diagram}/>}
+    {missingInline?<div className="mastery-availability"><strong>Question text is not available in this saved session.</strong><p>Skip this older reference. No empty answer choices will be displayed.</p></div>:<>{inline?.context&&<PassageReader text={inline.context}/>}<QuestionPrompt text={examPrompt(inline?.prompt||q.prompt)} math={subject==='Quantitative Aptitude'}/></>}{q.diagram&&<ReasoningVisual spec={q.diagram}/>}
      {q.source==='tutorial-recall'&&<details><summary>Check your recall</summary><p>{q.solution}</p><small>Mark whether you recalled the answer before checking.</small></details>}
     {!missingInline&&<><AnswerChoices options={inline?.options||q.options} value={inline?inline.options['ABCDE'.indexOf(String(current))]:current} onChange={value=>setPending({id:q.id,value:inline?String.fromCharCode(65+inline.options.indexOf(String(value))):value})} math={subject==='Quantitative Aptitude'}/>{q.source!=='tutorial-recall'&&<PracticeSolution key={q.id} question={q} displayAnswer={inline?.options['ABCDE'.indexOf(String(q.answer))]} math={subject==='Quantitative Aptitude'} diagram={set?.solutionDiagram}/>}</>}</section></div>
     <footer className="cet-actions"><div><button disabled={index===0} onClick={()=>navigate(index-1)}>Previous</button><button onClick={()=>save(true)}>Mark for Review &amp; Next</button><button onClick={()=>setPending({id:q.id,value:null})}>Clear Response</button></div><button className="cet-primary" onClick={()=>save(false)}>{missingInline?'Skip unavailable question':'Save & Next'}</button></footer></div>
     <aside className="cet-palette" aria-label="Question palette"><div className="cet-candidate"><span className="cet-avatar">PA</span><strong>Candidate</strong></div><div className="cet-legend">{Object.entries(statusLabels).map(([key,label])=><div key={key}><span className={'cet-status cet-'+key}>{statuses.filter(s=>s===key).length}{key==='answeredReview'&&<i>✓</i>}</span><span>{label}</span></div>)}</div>
-    <div className="cet-palette-title">{chapter}</div><div className="mastery-palette-key">E · Easy | M · Moderate | C · CET-style | P · Exact PYQ</div><div className="cet-palette-scroll"><p>Choose a question</p><div className="cet-palette-grid">{statuses.map((s,i)=><button key={session[i].id} aria-label={'Question '+(i+1)+' · '+statusLabels[s]} aria-current={index===i?'step':undefined} className={'cet-status cet-'+s+(i===index?' cet-current':'')} aria-description={masteryLabel(session[i])} onClick={()=>navigate(i)}><span>{i+1}</span><small>{isPYQ(session[i])?'P':masteryBand(session[i])||'–'}</small>{s==='answeredReview'&&<i>✓</i>}</button>)}</div></div>
+    <div className="cet-palette-title">{selectedName}</div><div className="mastery-palette-key">E · Easy | M · Moderate | C · CET-style | P · Past paper</div><div className="cet-palette-scroll"><p>Choose a question</p><div className="cet-palette-grid">{statuses.map((s,i)=><button key={session[i].id} aria-label={'Question '+(i+1)+' · '+statusLabels[s]} aria-current={index===i?'step':undefined} className={'cet-status cet-'+s+(i===index?' cet-current':'')} aria-description={masteryLabel(session[i])} onClick={()=>navigate(i)}><span>{i+1}</span><small>{practicePYQ(session[i])?'P':masteryBand(session[i])||'–'}</small>{s==='answeredReview'&&<i>✓</i>}</button>)}</div></div>
     <div className="cet-palette-footer"><button className="cet-primary" disabled={!Object.keys(answers).length} onClick={()=>setDialog('submit')}>Submit</button><small>Use Save &amp; Next to record your response.</small></div></aside></div>
     <ConfirmDialog open={!!dialog} onOpenChange={v=>{if(!v)setDialog('')}} title={dialog==='discard'?'Discard practice?':'Submit practice?'} description={dialog==='discard'?'This removes the unsubmitted session.':Object.keys(answers).length+' of '+session.length+' responses saved. Only saved responses are scored.'} confirmLabel={dialog==='discard'?'Discard':'Submit'} onConfirm={()=>{if(dialog==='submit'){finish();return}if(clear()){setLessonComplete(true);setSession([]);setDialog('');onActive(false)}}}/></div>;
 }
