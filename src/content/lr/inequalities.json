@@ -14,7 +14,7 @@
         "seconds": 35,
         "example": "A≥B. Must A>B?",
         "answer": "No",
-        "solution": "Equality is allowed.",
+        "solution": "Test the boundary first. Set A = B = 7. This satisfies A ≥ B while A > B fails, so the strict conclusion is uncertain. One valid counterexample settles a “must” question.",
         "variant": {
           "question": "P<Q. Is Q>P?",
           "answer": "Yes",

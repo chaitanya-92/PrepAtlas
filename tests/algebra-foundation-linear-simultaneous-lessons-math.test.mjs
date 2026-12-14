@@ -53,7 +53,7 @@ function exercises(c){return [{question:c.example,answer:c.answer},c.variant,c.a
 function eq(v,a){return typeof v==="number"?Number.isFinite(v)&&Math.abs(v-Number(a))<=1e-8:String(v)===String(a)}
 function fingerprint(c){let h=2166136261;for(const ch of JSON.stringify(c))h=Math.imul(h^ch.charCodeAt(0),16777619)>>>0;return h.toString(16)}
 const baseline={
-  "QA03-1-1": "ae751fa1",
+  "QA03-1-1": "9f460f56",
   "QA03-1-2": "7b412c4f",
   "QA03-2-1": "12028ce8",
   "QA03-2-2": "207e7815",

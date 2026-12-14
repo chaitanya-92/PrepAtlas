@@ -104,12 +104,12 @@
       {
         "id": "2B-1",
         "title": "Constant forward gaps",
-        "clue": "Equal positive position differences",
+        "clue": "Read the forward distance between successive letters, including any jump across Z.",
         "explanation": "The letters form an arithmetic progression of positions. Each next letter is obtained by advancing a fixed number of steps.",
         "method": "Subtract consecutive positions; verify that each gap is the same.",
         "example": "C, F, I, L, O, ?",
         "answer": "R",
-        "solution": "Positions 3,6,9,12,15; add 3 to reach 18.",
+        "solution": "C, F, I, L, O occupy positions 3, 6, 9, 12, 15. Every gap is +3. The next position is 18, which is R.",
         "variant": {
           "question": "D, H, L, P, ?",
           "answer": "T",
@@ -120,7 +120,7 @@
           "answer": "J",
           "feedback": "Move forward two."
         },
-        "trap": "Count the movement, excluding the starting letter.",
+        "trap": "When you cross Z, count A as the next move. From Y, three moves are Z, A, B. Counting Y itself would land on A.",
         "shortcut": "Count the movement, excluding the starting letter.",
         "seconds": 15
       },

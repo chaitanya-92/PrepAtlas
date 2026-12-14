@@ -103,6 +103,13 @@ export function chapterSupplement(): Question[] {
       add('Series',n+80,'Continuous Pattern Series','The shortest repeating block has five letters. Fill the gaps from left to right: '+[...full].map((c,i)=>gaps.includes(i)?'_':c).join(' '),missing,[1,2,3,4].map(d=>letter(full.charCodeAt(gaps[0])-65+d)+missing.slice(1)),'Align equal positions five places apart. The block is '+block+'.',true);
     }
   }
+  // The former Table DI example remains a foundation drill under its saved-session ID.
+  rows.push({
+    id:'chapter-lesson-QA07-04-1-advanced', chapter:'Data Interpretation', concept:'QA07-04-1',
+    type:'Row and column totals', difficulty:'Easy', expected:40, source:'lesson-practice',
+    prompt:'Store orders recorded across three categories in January, February and March (counts). What is the total for North across all three months? Data: Category | Jan | Feb | Mar; North | 100 | 150 | 250; Central | 150 | 200 | 150; South | 250 | 150 | 100',
+    options:['502','498','499','500','501'], answer:'500', solution:'100+150+250=500.',
+  });
   return rows;
 }
 
@@ -117,7 +124,7 @@ export function lessonQuestions(lessons:Concept[]):Question[] {
       ['variant',c.variant.question,c.variant.answer,c.variant.solution,c.diagrams?.variant,undefined],
       ['check',c.check.question,c.check.answer,c.check.feedback,c.diagrams?.check,c.check.options],
     ];
-    if(c.advanced)cases.push(['advanced',c.advanced.question,c.advanced.answer,c.advanced.solution,c.diagrams?.advanced,undefined]);
+    if(c.advanced)cases.push(['advanced',c.advanced.question,c.advanced.answer,c.advanced.solution,c.diagrams?.advanced,c.advanced.options]);
     for(const [key,raw,answer,solution,diagram,given] of cases){
       let prompt=raw, options=given;
       if(!options){
@@ -129,7 +136,9 @@ export function lessonQuestions(lessons:Concept[]):Question[] {
         }
       }
       if(!options?.includes(answer)||new Set(options).size!==5||!prompt)continue;
-      rows.push({id:'chapter-lesson-'+c.id+'-'+key,chapter:c.chapter,concept:c.id,type:c.title,
+      const defaultId='chapter-lesson-'+c.id+'-'+key;
+      const id=key==='advanced' ? c.advanced?.practiceId??defaultId : defaultId;
+      rows.push({id,chapter:c.chapter,concept:c.id,type:c.title,
         prompt,options,answer,solution,expected:c.seconds||45,difficulty:key==='advanced'?'Hard':key==='example'?'Easy':'Medium',
         source:'lesson-practice',diagram:diagram?{kind:diagram.layout,cells:diagram.cells,panels:diagram.panels}:undefined});
     }

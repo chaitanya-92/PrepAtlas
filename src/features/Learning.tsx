@@ -4,6 +4,7 @@ import {coreCurriculum,extensions} from '../content/chapter-course';
 import {MotionChoice,MotionChoiceGroup} from '../shared/selection-motion';
 import {ReasoningVisual} from './ReasoningVisual';
 import {AnalogyBookTracker} from './AnalogyBookTracker';
+import {AbstractPanels} from './AbstractPanels';
 import {ConceptLesson} from './ConceptLesson';
 import * as Accordion from '@radix-ui/react-accordion';
 import {motion,AnimatePresence} from 'motion/react';
@@ -45,8 +46,19 @@ export function Learning({state,select,complete,save,check,saveBook,onPractice,o
  const overview=chapterMemory.find(item=>item.subject===subject&&item.chapter===chapter);
  const opener=openers[chapter as keyof typeof openers];
  const firstLesson=chapterData?.parts[0]?.modules[0]?.concepts[0]?.id===c?.id;
- const chapterExample=opener&&<section className="chapter-example"><h2>Opening problem · {chapter}</h2>
-   <p>{opener[0]}</p><details><summary>Work through the answer</summary><p>{opener[1]}</p></details></section>;
+ const chapterExample=opener&&(
+   <section className="chapter-example">
+     <h2>Opening problem · {chapter}</h2>
+     <p>{opener.question}</p>
+     {'panels' in opener&&<AbstractPanels cells={[opener.panels]}/>}
+     <details>
+       <summary>Work through the answer</summary>
+       <p>{opener.solution}</p>
+       <p><strong>Try a variation.</strong> {opener.followUp}</p>
+       <details><summary>Check your reasoning</summary><p>{opener.reasoning}</p></details>
+     </details>
+   </section>
+ );
  const module=groups.find(m=>m.concepts.some(x=>x.id===c?.id));
  function choose(x:Concept){select(x.id);setSubject(x.subject);setChapter(x.chapter);setPart(x.part);setOpened(o=>Array.from(new Set([...o,x.id.split('-').slice(0,-1).join('-')])));setSearch('')}
  function openEntries(list:Concept[]){const next=list.find(x=>x.id===selected.id)||list.find(x=>!state.completed.includes(x.id))||list[0];if(next)choose(next)}

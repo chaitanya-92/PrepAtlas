@@ -115,7 +115,7 @@ function exercises(c){return [{question:c.example,answer:c.answer,solution:c.sol
 function eq(v,a){return typeof v==="number"?Number.isFinite(v)&&Math.abs(v-Number(a))<1e-8:String(v)===String(a)}
 function fingerprint(c){let h=2166136261;for(const ch of JSON.stringify(c))h=Math.imul(h^ch.charCodeAt(0),16777619)>>>0;return h.toString(16)}
 const baseline={
-  "QA02-1-1": "65216288",
+  "QA02-1-1": "7c3cdda8",
   "QA02-1-2": "e6f37fcc",
   "QA02-2-1": "a310d4a2",
   "QA02-2-2": "db8a2168",

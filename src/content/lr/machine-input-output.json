@@ -14,7 +14,7 @@
         "seconds": 35,
         "example": "Input 8 3 6 1. Move smallest remaining to next front slot per step. Step I?",
         "answer": "1 8 3 6",
-        "solution": "Move 1 to front; others stay ordered.",
+        "solution": "Circle 1, the smallest value, and move it to the front. Copy the untouched entries in their original order: 8, 3, 6. Step I gives 1 8 3 6. Putting 3 before 8 would perform part of the next pass early.",
         "variant": {
           "question": "Input 7 4 9 2. Move smallest remaining to next front slot per step. Step II?",
           "answer": "2 4 7 9",

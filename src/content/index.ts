@@ -282,7 +282,7 @@ import quantMixedNumbers from './quant/number-systems-mixed.json';
 import quantMixedNumbersPractice from './quant/number-systems-mixed-practice.json';
 import curriculum from './curriculum.json';
 import numberPractice from './practice.json';
-export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};advanced?:{question:string;answer:string;solution:string};check:{question:string;answer:string;feedback:string;options?:string[]}};
+export type LessonDetail={explanation:string;shortcut:string;variant:{question:string;answer:string;solution:string};advanced?:{question:string;answer:string;solution:string;practiceId?:string;options?:string[]};check:{question:string;answer:string;feedback:string;options?:string[]}};
 export type DIPanel={kind:string;title:string;cells:string[][]};
 export type LessonDiagram={panels?:DIPanel[];layout:string;cells:string[][]};
 export type Concept=LessonDetail & {diagrams?:{example:LessonDiagram;variant:LessonDiagram;check:LessonDiagram;advanced?:LessonDiagram};id:string;subject:string;title:string;clue:string;example:string;answer:string;solution:string;method:string;trap:string;seconds:number;part:string;chapter:string;number:string;localNumber:string};
