@@ -18,9 +18,9 @@ for(const q of questions){
   const key=masteryStimulus(q),group=completeGroups.get(key)||new Set<string>();
   group.add(q.id);completeGroups.set(key,group);
 }
-export function chapterMastery(bank:Question[],chapter:string,seen:Set<string>){
+export function chapterMastery(bank:Question[],chapter:string,seen:Set<string>,allowFallback=false){
   const pool=bank.filter(q=>q.chapter===chapter||(chapter==='Series'&&q.chapter==='Number Series'));
-  return buildMasteryPack(pool,{seen,completeGroups,family:q=>chapter==='Series'?questionFamily(q):(byConcept.get(q.concept||'')?.part||q.concept||q.type)});
+  return buildMasteryPack(pool,{seen,completeGroups,allowFallback,family:q=>chapter==='Series'?questionFamily(q):(byConcept.get(q.concept||'')?.part||q.concept||q.type)});
 }
 export function buildChapterSet(bank:Question[],chapter:string,seen:Set<string>){
   return chapterMastery(bank,chapter,seen).rows;

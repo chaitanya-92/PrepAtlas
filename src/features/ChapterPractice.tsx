@@ -1,10 +1,11 @@
 import {buildTutorialSet,groupedChapters} from '../content/tutorial-practice';
 import {PracticeSolution,WorkedPracticeSolution} from './PracticeSolution';
-import {bandCounts,masteryBand,masteryLabel,masteryTarget,exactPYQ} from '../content/chapter-mastery.mjs';
+import {bandCounts,masteryBand,masteryLabel,masteryTarget,exactPYQ,patternStats} from '../content/chapter-mastery.mjs';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {tutorialCards,concepts,curriculum,questionById,questionSets,type Question} from '../content';
 import {chapterMastery,coreCurriculum,extensions,questionKey,questionFamily,coreSeries} from '../content/chapter-course';
 import {practiceBank} from '../content/chapter-practice-bank';
+import {chapterPYQLinks,paperSources} from '../content/chapter-pyq-links';
 import {commitResponse,examPrompt,paletteStatus,statusLabels} from '../content/exam-ui.mjs';
 import {questionRefs,resolveCheckpoint,type Checkpoint} from '../content/session-checkpoint.mjs';
 import {useSessionCheckpoint} from '../shared/useSessionCheckpoint';
@@ -41,7 +42,9 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   },[conceptPool,difficulty,questionType]);
   const [lessonComplete,setLessonComplete]=useState(false);
   const tutorial=lessonLaunch&&!lessonComplete&&initialConcept;
-  const count=tutorial?8:focused?Math.min(60,eligible.length):60;
+  const plan=useMemo(()=>!tutorial&&!focused?chapterMastery(chapterPool,chapter,new Set(attempts.map(a=>a.questionId)),true):undefined,[chapterPool,chapter,tutorial,focused,attempts]);
+  const count=tutorial?8:focused?Math.min(60,eligible.length):plan?.rows.length||0;
+  const plannedCounts=plan?bandCounts(plan.rows):masteryTarget;
   function changeChapter(value:string){
     setChapter(value);setConcept('All concepts (mixed)');setQuestionType('All types');setDifficulty('All levels');setError('');
   }
@@ -75,8 +78,8 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   const clear=useSessionCheckpoint(profile,q&&!review?{schema:1,kind:'practice',id,questions:refs,index,answers,visited,marked,pending,times:times.current,scratch:{},elapsed:0,savedAt:Date.now(),mode,chapter,tag:false,deadline:0,duration:0,reused:0}:null);
   function start(){
     const seen=new Set(attempts.map(a=>a.questionId));
-    const pack=!tutorial&&!focused?chapterMastery(chapterPool,chapter,seen):undefined;
-    if(pack&&!pack.rows.length){setError(pack.reason+' · Available: E '+pack.available.E+', M '+pack.available.M+', C '+pack.available.C+'. Required: 10 / 10 / 40. Try a focused drill instead; no difficulty will be silently substituted.');return}
+    const pack=plan;
+    if(pack&&!pack.rows.length){setError('No complete eligible questions in this selection. Try a focused drill.');return}
     const rows=pack?pack.rows:tutorial?buildTutorialSet([...chapterPool,...tutorialCards.filter(c=>c.concept===tutorial)],chapter,tutorial,seen,8)
       :groupedChapters.has(chapter)?buildTutorialSet(eligible,chapter,undefined,seen,count)
       :eligible.map(q=>({q,priority:Number(seen.has(q.id))+Math.random()}))
@@ -102,7 +105,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     if(!onFinish(records)){setDialog('');return}
     submitted.current=true;clear(true);setDialog('');setReview(true);onActive(false);
   }
-  if(review)return <div className="page"><h1>{chapter} practice review</h1><p>{session.filter(x=>answers[x.id]===x.answer).length} correct out of {session.length} · {session.length-Object.keys(answers).length} skipped</p><div className="mastery-summary" aria-label="Accuracy by difficulty">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'Easy':b==='M'?'Moderate':'CET-style / PYQ'}</small><strong>{session.filter(x=>masteryBand(x)===b&&answers[x.id]===x.answer).length} / {bandCounts(session)[b]}</strong></div>)}</div><button onClick={()=>{setLessonComplete(true);setSession([]);setReview(false)}}>Choose another chapter</button><ReviewPagination total={session.length} page={page} onChange={setPage}/>{session.slice(page*10,page*10+10).map((x,i)=>{
+  if(review)return <div className="page"><h1>{chapter} practice review</h1><p className="mastery-note">{session.filter(exactPYQ).length} verified exact PYQs · {patternStats(session).distinct} detected distinct templates / stimuli</p><p>{session.filter(x=>answers[x.id]===x.answer).length} correct out of {session.length} · {session.length-Object.keys(answers).length} skipped</p><div className="mastery-summary" aria-label="Accuracy by difficulty">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'Easy':b==='M'?'Moderate':'CET-style / PYQ'}</small><strong>{session.filter(x=>masteryBand(x)===b&&answers[x.id]===x.answer).length} / {bandCounts(session)[b]}</strong></div>)}</div><button onClick={()=>{setLessonComplete(true);setSession([]);setReview(false)}}>Choose another chapter</button><ReviewPagination total={session.length} page={page} onChange={setPage}/>{session.slice(page*10,page*10+10).map((x,i)=>{
     const context=x.setId?sets.get(x.setId):undefined, skill=conceptsById.get(x.concept||'');
     return <Panel key={x.id}><small>{masteryLabel(x)} · {skill?.title||x.type} · {answers[x.id]===undefined?'Skipped':answers[x.id]===x.answer?'Correct':'Incorrect'}</small>{context&&<PassageReader text={context.context} title={context.title}/>}
       {x.passage&&<PassageReader text={x.passage} title={x.passageTitle}/>}
@@ -122,8 +125,11 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
         }}/>
         <button disabled={!count} onClick={start}>{count?'Start '+count+'-question practice':'No matching questions'}</button>
       </div>
-      {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET-style / exact PYQ'}</small><strong>{masteryTarget[b]}</strong></div>)}</div>}
-      <p className="mastery-note">{focused?'Focused drill · up to 60 matching questions.':tutorial?'Concept practice · 5–8 questions.':'60 unique questions: 10 easy, 10 moderate, 40 estimated CET-style or verified exact PYQs. No timer.'} Shared passages and sets remain intact, so mixed-level sets may cross difficulty bands. CET-style difficulty is an editorial estimate; only verified exact items receive a PYQ label.</p>
+      {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET-style / exact PYQ'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}
+      <p className="mastery-note">Target: 10 E / 10 M / 40 C. Counts above are the actual selected questions.</p>{plan?.reason&&<div className="mastery-availability" role="status"><strong>Available practice · {count} questions</strong><p>The full mastery mix is not yet available. Start the best available diverse set now. Difficulty labels remain unchanged; this is not a certified 60-question mastery pack.</p></div>}
+      <p className="mastery-note">Verified exact PYQs in the available chapter bank: {chapterPool.filter(exactPYQ).length}. Original questions and provider links are not counted as exact PYQs.</p>
+      <details className="mastery-pyq-links" open><summary>Actual-paper practice sources</summary><p className="mastery-note">Open the provider's original page to practise reported past-paper items. Some are reconstructed; official provenance may differ. External practice does not count towards the in-app 60-question score.</p><ul>{(chapterPYQLinks[chapter]||[]).map(x=><li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>)}</ul><details><summary>All paper archives</summary><ul>{paperSources.map(x=><li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>)}</ul></details></details>
+      <p className="mastery-note">{focused?'Focused drill · up to 60 matching questions.':tutorial?'Concept practice · 5–8 questions.':count+' unique questions available. No timer.'} At most two detected variants per template in a full mastery pack. Shared passages and sets remain intact, so mixed-level sets may cross difficulty bands. CET-style difficulty is an editorial estimate; only verified exact items receive a PYQ label.</p>
       <details><summary>Customize practice</summary>
         <div className="practice-config">
           <SelectField label="Question type" value={questionType} options={optionsFrom(['All types',...new Set(conceptPool.map(q=>q.type))])} onChange={setQuestionType}/>
@@ -140,7 +146,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   const statuses=session.map(x=>paletteStatus(x.id,answers,marked,visited)),set=q.setId?sets.get(q.setId):undefined,context=set?.context||q.passage;
   return <div className="cet-shell chapter-exam" aria-label="Untimed chapter practice">
     <header className="cet-shell-header"><div className="cet-brand"><img src="/prepatlas.svg" alt=""/><div><strong>MAH MBA/MMS CET</strong><small>Chapter practice</small></div></div></header>
-    <div className="cet-exam-toolbar"><span>{chapter} · {Object.keys(answers).length}/{session.length} saved</span><button onClick={()=>setDialog('discard')}>Discard practice</button></div>
+    <div className="cet-exam-toolbar"><span>{chapter} · {Object.keys(answers).length}/{session.length} saved · E {bandCounts(session).E} / M {bandCounts(session).M} / C {bandCounts(session).C}</span><button onClick={()=>setDialog('discard')}>Discard practice</button></div>
     <div className="cet-exam-body"><div className="cet-exam-main"><div className="cet-section-tabs"><button className="active">{subject}</button></div>
     <div className="cet-question-meta"><h2>Question {index+1} / {session.length}</h2><span className="mastery-item-label" data-band={masteryBand(q)}>{masteryLabel(q)}</span></div><div className={'cet-question-content'+(context?' cet-with-context':'')} key={q.id}>
     {context&&<section className="cet-context"><strong>Directions / Information</strong><div className="cet-stimulus-text">{context}</div>{set?.diagram&&<ReasoningVisual spec={set.diagram}/>}</section>}

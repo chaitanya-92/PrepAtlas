@@ -46,6 +46,9 @@ jobs:
       - run: cargo test --manifest-path src-tauri/Cargo.toml
       - run: npm run desktop:icons
       - run: npm run desktop:build -- --config src-tauri/tauri.release.conf.json --bundles ${{ matrix.bundle }}
+      - name: Build Windows NSIS EXE installer
+        if: runner.os == 'Windows'
+        run: npm run desktop:build -- --config src-tauri/tauri.release.conf.json --bundles nsis
       - name: Verify packaged installer and launch
         run: node scripts/verify-desktop-release.mjs
       - uses: actions/upload-artifact@v4
@@ -59,5 +62,12 @@ jobs:
         with:
           name: prepatlas-unsigned-${{ runner.os }}-${{ runner.arch }}-${{ github.sha }}
           path: src-tauri/target/release/bundle/**/*.${{ matrix.bundle }}
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'Windows'
+        with:
+          name: prepatlas-windows-exe-0.2.1-${{ github.sha }}
+          path: src-tauri/target/release/bundle/nsis/*.exe
           if-no-files-found: error
           retention-days: 14

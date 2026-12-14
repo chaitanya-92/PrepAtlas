@@ -19,6 +19,33 @@ export function masteryLabel(q){
 export const masteryStimulus=q=>q.setId?'set:'+q.setId:q.passage?'passage:'+q.passage:'item:'+q.id;
 const normalized=s=>String(s??'').normalize('NFKC').replace(/\s+/g,' ').trim().toLowerCase();
 export const masteryKey=q=>JSON.stringify([normalized(q.prompt),normalized(q.passage),q.setId||'',q.diagram||null]);
+// Approximate structural signature, independent of literal numbers or renamed single-letter actors.
+export const patternLimit=2;
+const skeleton=s=>String(s??'').normalize('NFKC')
+  .replace(/\b[A-Z]\b/g,'@')
+  .toLowerCase().replace(/\b\d+(?:[.,]\d+)*(?:st|nd|rd|th)?\b/g,'#')
+  .replace(/\s+/g,' ').trim();
+export function patternKey(q){
+  if(q.patternId)return 'editorial:'+normalized(q.patternId);
+  // A bare series or picture can share a generic question prompt despite different rules.
+  // Use the authored skill/rule label as part of its signature rather than merging all figures.
+  const p=skeleton(q.prompt), type=normalized(q.type);
+  const short=p.replace(/[^a-z]/g,'').length<25;
+  return (q.chapter||'')+'|'+(short||q.diagram?type+'|'+normalized(q.concept)+'|':'')+p;
+}
+export function groupPatternKey(rows){
+  const q=rows[0];
+  // A passage is its own source context, not a duplicate because it asks the same RC question type.
+  if(q.passage)return 'passage:'+normalized(q.passage);
+  if(q.setId)return 'set-template:'+rows.map(patternKey).sort().join('||');
+  return patternKey(q);
+}
+export function patternStats(rows){
+  const counts=new Map(),groups=new Map();
+  for(const q of rows){const k=masteryStimulus(q);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(q);}
+  for(const group of groups.values()){const k=groupPatternKey(group);counts.set(k,(counts.get(k)||0)+1);}
+  return {distinct:counts.size,repeated:[...counts.values()].reduce((a,n)=>a+Math.max(0,n-1),0),max:Math.max(0,...counts.values())};
+}
 export function eligibleMastery(q){
   return !!masteryBand(q)&&q.source!=='tutorial-recall'&&q.source!=='reported-pyq-linked'&&
     (q.source!=='exact-pyq'||exactPYQ(q))&&!/disputed|blocked|rejected/i.test(q.reviewStatus||'')&&
@@ -48,7 +75,7 @@ function spread(groups,family,seen){
   return out;
 }
 // All members of a shared stimulus must be present; no reserved or filtered set fragments.
-export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.type,completeGroups=new Map(),random=Math.random}={}){
+export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.type,completeGroups=new Map(),random=Math.random,allowFallback=false}={}){
   const groups=new Map(), ids=new Set(), keys=new Set(), candidates=[];
   for(const q of bank){
     if(ids.has(q.id))continue;
@@ -72,12 +99,42 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
     local.forEach(k=>keys.add(k));
     candidates.push({...group,counts});
   }
-  const available=bandCounts(candidates.flatMap(g=>g.rows));
-  if(bands.some(b=>available[b]<masteryTarget[b]))return {rows:[],available,reason:'Insufficient eligible questions'};
+  const rawAvailable=bandCounts(candidates.flatMap(g=>g.rows));
+  // Prefer genuinely distinct templates, then a single reinforcement variant.
+  // Keep each set intact; cap its template as a group, not its individual questions.
+  const patternCounts=new Map(),first=[],second=[];
+  for(const group of spread(candidates,family,seen)){
+    const key=groupPatternKey(group.rows),n=patternCounts.get(key)||0;
+    if(n>=patternLimit)continue;
+    patternCounts.set(key,n+1);
+    (n===0?first:second).push(group);
+  }
+  const diverse=[...first,...second];
+  const available=bandCounts(diverse.flatMap(g=>g.rows));
+  const shortage=bands.some(b=>available[b]<masteryTarget[b]);
+  const reason=shortage?(bands.every(b=>rawAvailable[b]>=masteryTarget[b])?'Insufficient distinct question templates':'Insufficient eligible questions'):'Complete sets cannot meet the exact 10/10/40 mix';
+  const fallback=()=>{
+    if(!allowFallback)return {rows:[],available,reason};
+    // Maximise usable complete questions, preserve actual difficulty, favour the target mix.
+    const dp=new Map([[0,{groups:[],counts:{E:0,M:0,C:0},cost:0}]]);
+    for(const group of diverse){
+      for(const [size,previous] of [...dp]){
+        const next=size+group.rows.length;if(next>60)continue;
+        const counts=Object.fromEntries(bands.map(b=>[b,previous.counts[b]+group.counts[b]]));
+        const cost=bands.reduce((sum,b)=>sum+Math.abs(counts[b]-masteryTarget[b]),0);
+        const old=dp.get(next);
+        if(!old||cost<old.cost)dp.set(next,{groups:[...previous.groups,group],counts,cost});
+      }
+    }
+    const best=dp.get(Math.max(...dp.keys()));
+    const level=g=>g.counts.C?2:g.counts.M?1:0;
+    return {rows:best.groups.sort((a,b)=>level(a)-level(b)).flatMap(g=>g.rows),available,reason};
+  };
+  if(shortage)return fallback();
   // 3-dimensional bounded subset sum: groups are indivisible, but may contain mixed levels.
   const encode=(e,m,c)=>(e*11+m)*41+c, goal=encode(10,10,40);
   const dp=new Map([[0,null]]);
-  for(const group of spread(candidates,family,seen)){
+  for(const group of diverse){
     const {E,M,C}=group.counts;
     for(const [state,previous] of [...dp]){
       const c=state%41,m=Math.floor(state/41)%11,e=Math.floor(state/451);
@@ -87,7 +144,7 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
     }
     if(dp.has(goal))break;
   }
-  if(!dp.has(goal))return {rows:[],available,reason:'Complete sets cannot meet the exact 10/10/40 mix'};
+  if(!dp.has(goal))return fallback();
   const selected=[];for(let node=dp.get(goal);node;node=node.previous)selected.push(node.group);
   selected.reverse();
   // Singletons progress E → M → C; mixed sets stay adjacent in original question order.
