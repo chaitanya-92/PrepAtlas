@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && vite build",
+    "postbuild": "node scripts/check-paper-catalog.mjs",
     "preview": "vite preview",
     "test": "node --test tests/*.test.mjs",
     "desktop:dev": "tauri dev",
@@ -15,6 +16,7 @@
     "import:exact-pyqs": "node scripts/import-exact-pyqs.mjs"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "lucide-react": "^0.468.0",

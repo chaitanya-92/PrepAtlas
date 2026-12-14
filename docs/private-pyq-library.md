@@ -1,8 +1,17 @@
-# Private PDF-derived PYQ library
-Use PYQ library in the sidebar or Practise imported PDF PYQs in Chapter Practice. Import the user-provided prepatlas-private-pyq-v1 JSON. Content is stored only in IndexedDB on the current profile/device, not sent to a server. The public repository contains no uploaded-paper question text or PDFs. The imported bank has raw text and source page references. Original image-based questions need the original matching PDF attached using the source viewer. Browser PDF viewer availability depends on platform; local PDF can also be opened from the source link. Reviewed mode scores only independently solved or personally approved complete five-choice items. Draft answers and publisher keys are not trusted automatically. Chapter tags on draft data are provisional. Scores are private to this library and do not affect global CET mock analytics. Personal approvals are assertions by the user; not official verification. Import replaces the local archive. Keep a local copy of the JSON/PDFs.
+# Private past papers
 
-Visual packs can include local JPEG source-page images; no external image URL is accepted. Later imports merge by stable paper/question identity and reject changed stems/options. The 180 MB file limit supports the full 2023–2026 visual pack and smaller individual-year packs. Needs-review filtering and chapter coverage distinguish candidates from independently solved or personally approved records. Full-page images are not isolated question crops and can show adjacent questions/answers. No source PDF data is published with the application.
+## Study flow
 
+Unlock Practice, choose Section → Category → Chapter, then select a year or All PYQs. The archive includes unscored questions. Use Scored PYQs for worked questions with reviewed answers. Full bank combines eligible scored questions and existing drills. Retry mistakes uses the most recent submitted answer and ignores skipped items. Related topics can point to the same paper ID. Chapter totals can overlap.
 
-## One-click personal setup
-A local HTML setup file may contain a private archive and open the existing web app with a random setup nonce. The library validates the exact opener, opaque local-file origin and nonce, validates the archive and merges it directly into IndexedDB. The browser sends the archive only to the PrepAtlas origin, not to a server. Success is acknowledged only after IndexedDB commits. No archive is bundled in the public repository. The fallback JSON import remains available for browsers that block popup/opener communication.
+Chapter assignments are editorial and some provider papers are memory-based. Check the original page for diagrams, shared instructions and ambiguous extractions. A page can show adjacent questions or answers. Personal approvals and corrections apply to the local archive. Automatically extracted keys do not count towards scores. Practice and archive progress are separate.
+
+## Hosted mode
+
+The database schema is in `scripts/pyq-schema.sql`. Keep the source documents, extracted questions and credentials out of the repository. Store stable paper metadata, one source page per row and one original record per source question. Keep corrections in the review JSON and secondary tags in its `also` array. Tags use the same category or category::chapter keys as the practice selector.
+
+Use server-only `PRACTICE_PASSCODE` and `PYQ_DATABASE_URL` with a dedicated read-only role granted schema usage and SELECT on the three archive tables. The web unlock endpoint issues a signed, 12-hour HTTPS cookie for the API. Unlocking loads the catalog and caches reviewed rows on the device for session recovery. The full archive loads in yearly requests and original pages load on demand. The production build checks the API handlers against the configured database and reports aggregate counts only.
+
+## Local archives
+
+The PYQ library accepts private `prepatlas-private-pyq-v1` JSON packs up to 180 MB with optional embedded JPEG pages. A local setup HTML file can also transfer an archive through a one-time browser handshake. Local imports stay on the device in IndexedDB. Import merges by identity and rejects conflicting source text or options. The online view prefers hosted records when IDs overlap. Keep a backup of local files. Desktop and local development continue to support device-only imports.

@@ -1,6 +1,5 @@
 import {PracticeSolution} from './PracticeSolution';
 import {ChapterPractice} from './ChapterPractice';
-import {PrivatePYQ} from './PrivatePYQ';
 import {PassageReader,QuestionPrompt,AnswerChoices,SolutionSteps,AnswerComparison,AssessmentLayout} from '../shared/StudyContent';
 import {motion} from 'motion/react';
 import {CheckField,ConfirmDialog,SelectField,optionsFrom} from '../shared/controls';
@@ -48,8 +47,6 @@ function CustomPractice({profile,recovered,bank:fixedBank,revision=false,onFinis
 
 export function Practice(props:Props){
  const [custom,setCustom]=useState('');
- const [privateChapter,setPrivateChapter]=useState('');
- if(privateChapter)return <PrivatePYQ profile={props.profile} initialChapter={privateChapter} onBack={()=>setPrivateChapter('')}/>;
  if(custom||props.bank||props.revision||(!props.recovered&&!props.lessonLaunch&&(props.initialConcept||props.initialFresh))||(props.recovered&&props.recovered.mode!=='Untimed chapter practice'))return <CustomPractice {...props} initialChapter={custom||props.initialChapter}/>;
- return <ChapterPractice {...props} attempts={props.attempts||noAttempts} onActive={props.onActive||(()=>{})} onCustom={setCustom} onPrivatePYQ={setPrivateChapter}/>;
+ return <ChapterPractice {...props} attempts={props.attempts||noAttempts} onActive={props.onActive||(()=>{})} onCustom={setCustom}/>;
 }

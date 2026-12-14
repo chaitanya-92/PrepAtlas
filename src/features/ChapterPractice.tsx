@@ -1,30 +1,32 @@
-import {buildTutorialSet,groupedChapters} from '../content/tutorial-practice';
+import {buildTutorialSet} from '../content/tutorial-practice';
 import {PracticeSolution,WorkedPracticeSolution} from './PracticeSolution';
-import {bandCounts,masteryBand,masteryLabel,masteryTarget,exactPYQ,linkedPYQ,isPYQ,paperPYQ,practicePYQ,patternStats} from '../content/chapter-mastery.mjs';
+import {bandCounts,masteryBand,masteryLabel,linkedPYQ,practicePYQ} from '../content/chapter-mastery.mjs';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {tutorialCards,concepts,curriculum,questionById,questionSets,type Question} from '../content';
-import {chapterMastery,reasoningSetFamily,coreCurriculum,questionKey,questionFamily,coreSeries} from '../content/chapter-course';
-import {inlineContent,inlinePYQKey,importInlineData,readInlineData} from '../content/inline-pyq.mjs';
-import {InlinePYQImport} from './InlinePYQImport';
+import {chapterMastery,coreCurriculum,questionKey} from '../content/chapter-course';
+import {inlineContent,readInlineData} from '../content/inline-pyq.mjs';
 import {practiceTopics,topicMatches} from '../content/practice-topics';
-import {registerPaperQuestions} from '../content/private-paper-bank';
+import {paperMatches,practicePapers,usePapers} from '../content/paper-catalog';
+import {chapterDrill,chapterProgress,limitGroups,type SessionMode} from '../content/chapter-session';
+import {ArrowRight,BookOpenCheck,LibraryBig} from 'lucide-react';
+import {PrivatePYQ} from './PrivatePYQ';
 import {practiceBank} from '../content/chapter-practice-bank';
-import {chapterPYQLinks,paperSources,lrPaperSources} from '../content/chapter-pyq-links';
 import {commitResponse,examPrompt,paletteStatus,statusLabels} from '../content/exam-ui.mjs';
 import {questionRefs,resolveCheckpoint,type Checkpoint} from '../content/session-checkpoint.mjs';
 import {useSessionCheckpoint} from '../shared/useSessionCheckpoint';
 import {ConfirmDialog,SelectField,optionsFrom} from '../shared/controls';
 import {AnswerChoices,QuestionPrompt,AnswerComparison,PassageReader} from '../shared/StudyContent';
-import {Panel,ReviewPagination} from '../shared/ui';
+import {Panel,Progress,ReviewPagination} from '../shared/ui';
 import type {Attempt} from '../shared/store';
 import {ReasoningVisual} from './ReasoningVisual';
 import './cet-exam-shell.css';
+import './chapter-studio.css';
 
 const mode='Untimed chapter practice';
 const sets=new Map(questionSets.map(s=>[s.id,s]));
 const conceptsById=new Map(concepts.map(c=>[c.id,c]));
-type Props={lessonLaunch?:boolean;initialConcept?:string;profile:string; initialChapter?:string; recovered?:Checkpoint; attempts:Attempt[];onActive:(v:boolean)=>void;onFinish:(a:Attempt[])=>boolean;onCustom:(chapter:string)=>void;onPrivatePYQ?:(chapter:string)=>void};
-export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChapter,recovered,attempts,onActive,onFinish,onCustom,onPrivatePYQ}:Props){
+type Props={lessonLaunch?:boolean;initialConcept?:string;profile:string; initialChapter?:string; recovered?:Checkpoint; attempts:Attempt[];onActive:(v:boolean)=>void;onFinish:(a:Attempt[])=>boolean;onCustom:(chapter:string)=>void};
+export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChapter,recovered,attempts,onActive,onFinish,onCustom}:Props){
   const [chapter,setChapter]=useState(()=>{const selected=recovered?.chapter||initialChapter||'Series';return selected==='Number Series'?'Series':selected==='All LR chapters'?'Series':selected.split('::')[0]});
   const [subject,setSubject]=useState(curriculum.find(s=>s.chapters.includes(chapter))?.title||'Logical Reasoning');
   
@@ -32,30 +34,42 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   const [difficulty,setDifficulty]=useState('All levels');
   const [questionType,setQuestionType]=useState('All types');
   const focused=difficulty!=='All levels'||questionType!=='All types';
-  const [privateRows]=useState(()=>registerPaperQuestions(profile));
+  const catalog=usePapers();
+  const [privateRows]=useState(()=>practicePapers(profile,catalog));
+  const [sessionMode,setSessionMode]=useState<SessionMode>('Mastery mix');
+  const [archiveYear,openArchive]=useState('');
+  const [size,setSize]=useState(40);
   const selectedPart=concept==='All concepts (mixed)'?undefined:concept;
   const selectedName=selectedPart||chapter;
-  const [localPYQs,setLocalPYQs]=useState(()=>readInlineData(localStorage,profile));
-  const [includeLinkedPYQ,setIncludeLinkedPYQ]=useState(true);
-  const sourceReferences=useMemo(()=>practiceBank().filter(q=>(q.chapter===chapter||(chapter==='Series'&&q.chapter==='Number Series'))&&linkedPYQ(q)),[chapter]);
-  function importPYQ(raw:string){try{const {next,count}=importInlineData(raw,questionById,localPYQs);localStorage.setItem(inlinePYQKey(profile),JSON.stringify(next));setLocalPYQs(next);setError('Imported '+count+' question(s) locally.');}catch(e){setError(e instanceof Error?e.message:'Import failed');}}
-  const chapterPool=useMemo(()=>[...privateRows,...practiceBank()].filter(q=>(q.chapter===chapter||
-    (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&(!linkedPYQ(q)||(includeLinkedPYQ&&!!inlineContent(q,localPYQs)))),[chapter,includeLinkedPYQ,localPYQs,privateRows]);
+  const paperEntries=useMemo(()=>catalog.items.filter(item=>paperMatches(item,chapter)),[chapter,catalog]);
+  const paperSelection=useMemo(()=>paperEntries.filter(x=>paperMatches(x,chapter,selectedPart)),[paperEntries,chapter,selectedPart]);
+  // Select by any matching topic but retain the canonical question ID for history and recovery.
+  const matchingRows=useMemo(()=>{
+    const ids=new Set(paperSelection.map(x=>x.id));
+    return privateRows.map(q=>ids.has(q.id)?{...q,chapter,paperTopic:selectedPart||q.paperTopic}:q);
+  },[chapter,selectedPart,privateRows,paperSelection]);
+  const [localPYQs]=useState(()=>readInlineData(localStorage,profile));
+
+  const chapterPool=useMemo(()=>[...matchingRows,...practiceBank()].filter(q=>(q.chapter===chapter||
+    (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&(!linkedPYQ(q)||(!!inlineContent(q,localPYQs)))),[chapter,localPYQs,matchingRows]);
   const conceptPool=useMemo(()=>chapterPool.filter(q=>topicMatches(q,chapter,selectedPart)),[chapterPool,chapter,selectedPart]);
   const eligible=useMemo(()=>{
     const distinct=new Map<string,Question>();
     for(const q of conceptPool){
-      if((difficulty==='All levels'||q.difficulty===difficulty)&&(questionType==='All types'||q.type===questionType))distinct.set(questionKey(q),q);
+      const key=questionKey(q);
+      if(!distinct.has(key))distinct.set(key,q);
     }
     return [...distinct.values()];
-  },[conceptPool,difficulty,questionType]);
+  },[conceptPool]);
+  const progress=useMemo(()=>chapterProgress(eligible,attempts),[eligible,attempts]);
   const [lessonComplete,setLessonComplete]=useState(false);
   const tutorial=lessonLaunch&&!lessonComplete&&initialConcept;
-  const plan=useMemo(()=>!tutorial&&!focused?chapterMastery(conceptPool,chapter,new Set(attempts.map(a=>a.questionId)),true):undefined,[conceptPool,chapter,tutorial,focused,attempts]);
-  const count=tutorial?8:focused?Math.min(60,eligible.length):plan?.rows.length||0;
-  const plannedCounts=plan?bandCounts(plan.rows):masteryTarget;
+  const plan=useMemo(()=>!tutorial&&!focused&&sessionMode==='Mastery mix'?chapterMastery(eligible,chapter,new Set(progress.last.keys()),true):undefined,[eligible,chapter,tutorial,focused,progress,sessionMode]);
+  const rows=useMemo(()=>plan?.rows||limitGroups(chapterDrill(eligible,sessionMode,progress,difficulty,questionType),size||Infinity),[plan,eligible,sessionMode,progress,difficulty,questionType,size]);
+  const count=tutorial?8:rows.length;
+  const scoredPapers=useMemo(()=>conceptPool.filter(practicePYQ),[conceptPool]);
   function changeChapter(value:string){
-    const [parent,part]=value.split('::');setChapter(parent);setConcept(part||'All concepts (mixed)');setQuestionType('All types');setDifficulty('All levels');setError('');
+    setSessionMode('Mastery mix');setSize(40);const [parent,part]=value.split('::');setChapter(parent);setConcept(part||'All concepts (mixed)');setQuestionType('All types');setDifficulty('All levels');setError('');
   }
   const [session,setSession]=useState<Question[]>(()=>recovered?resolveCheckpoint(recovered,questionById)||[]:[]);
   const [index,setIndex]=useState(recovered?.index||0);
@@ -87,15 +101,10 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   const clear=useSessionCheckpoint(profile,q&&!review?{schema:1,kind:'practice',id,questions:refs,index,answers,visited,marked,pending,times:times.current,scratch:{},elapsed:0,savedAt:Date.now(),mode,chapter:selectedPart?chapter+'::'+selectedPart:chapter,tag:false,deadline:0,duration:0,reused:0}:null);
   function start(pyqOnly=false){
     const seen=new Set(attempts.map(a=>a.questionId));
-    const pack=pyqOnly?undefined:plan;
-    if(pack&&!pack.rows.length){setError('No complete eligible questions in this selection. Try a focused drill.');return}
-    const rows=pyqOnly?conceptPool.filter(practicePYQ):pack?pack.rows:tutorial?buildTutorialSet([...chapterPool,...tutorialCards.filter(c=>c.concept===tutorial)],chapter,tutorial,seen,8)
-      :groupedChapters.has(chapter)?buildTutorialSet(eligible,chapter,undefined,seen,count)
-      :eligible.map(q=>({q,priority:Number(seen.has(q.id))+Math.random()}))
-      .sort((a,b)=>a.priority-b.priority).slice(0,count).map(item=>item.q)
-      .sort((a,b)=>['Easy','Medium','Hard'].indexOf(a.difficulty)-['Easy','Medium','Hard'].indexOf(b.difficulty));
-    if(!rows.length||(!pyqOnly&&(tutorial?rows.length<5:!focused&&rows.length!==count))){setError('This selection has '+rows.length+' eligible questions. Choose a different filter.');return}
-    times.current={};setError('');setSession(rows);setId(crypto.randomUUID());setIndex(0);setPage(0);setAnswers({});setVisited({[rows[0].id]:true});setMarked({});setPending(undefined);setReview(false);submitted.current=false;onActive(true);
+    const selection=pyqOnly?scoredPapers.slice().sort((a,b)=>Number(seen.has(a.id))-Number(seen.has(b.id))):
+      tutorial?buildTutorialSet([...chapterPool,...tutorialCards.filter(c=>c.concept===tutorial)],chapter,tutorial,seen,8):rows;
+    if(!selection.length||(tutorial&&selection.length<5)){setError('No complete set for these filters. Try a different selection.');return}
+    times.current={};setError('');setSession(selection.map(x=>x.paper?(questionById.get(x.id)??x):x));setId(crypto.randomUUID());setIndex(0);setPage(0);setAnswers({});setVisited({[selection[0].id]:true});setMarked({});setPending(undefined);setReview(false);submitted.current=false;onActive(true);
   }
   const launched=useRef(false);
   useEffect(()=>{
@@ -116,7 +125,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     if(!onFinish(records)){setDialog('');return}
     submitted.current=true;clear(true);setDialog('');setReview(true);onActive(false);
   }
-  if(review)return <div className="page"><h1>{selectedName} practice review</h1><p className="mastery-note">{session.filter(paperPYQ).length} reviewed PDF questions · {session.filter(exactPYQ).length} official exact PYQs · {session.filter(linkedPYQ).length} reconstructed questions · {patternStats(session,subject==='Logical Reasoning'?reasoningSetFamily:undefined).distinct} detected distinct templates / stimuli</p><p>{session.filter(x=>answers[x.id]===x.answer).length} correct out of {session.length} · {session.length-Object.keys(answers).length} skipped</p><div className="mastery-summary" aria-label="Accuracy by difficulty">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'Easy':b==='M'?'Moderate':'CET-style / PYQ'}</small><strong>{session.filter(x=>masteryBand(x)===b&&answers[x.id]===x.answer).length} / {bandCounts(session)[b]}</strong></div>)}</div><button onClick={()=>{setLessonComplete(true);setSession([]);setReview(false)}}>Choose another chapter</button><ReviewPagination total={session.length} page={page} onChange={setPage}/>{session.slice(page*10,page*10+10).map((x,i)=>{
+  if(review)return <div className="page"><h1>{selectedName} practice review</h1><p className="mastery-note">{session.filter(practicePYQ).length} past-paper questions · {session.length-session.filter(practicePYQ).length} practice questions</p><p>{session.filter(x=>answers[x.id]===x.answer).length} correct out of {session.length} · {session.length-Object.keys(answers).length} skipped</p><div className="mastery-summary" aria-label="Accuracy by difficulty">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'Easy':b==='M'?'Moderate':'CET-style / PYQ'}</small><strong>{session.filter(x=>masteryBand(x)===b&&answers[x.id]===x.answer).length} / {bandCounts(session)[b]}</strong></div>)}</div><button onClick={()=>{setLessonComplete(true);setSession([]);setReview(false)}}>Choose another chapter</button><ReviewPagination total={session.length} page={page} onChange={setPage}/>{session.slice(page*10,page*10+10).map((x,i)=>{
     const context=x.setId?sets.get(x.setId):undefined, skill=conceptsById.get(x.concept||'');
     return <Panel key={x.id}><small>{masteryLabel(x)} · {skill?.title||x.type} · {answers[x.id]===undefined?'Skipped':answers[x.id]===x.answer?'Correct':'Incorrect'}</small>{context&&<PassageReader text={context.context} title={context.title}/>}
       {x.passage&&<PassageReader text={x.passage} title={x.passageTitle}/>}
@@ -124,35 +133,76 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
       {x.diagram&&<ReasoningVisual spec={x.diagram}/>}<AnswerComparison given={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(answers[x.id]))]||answers[x.id]} correct={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(x.answer))]||x.answer} math={subject==='Quantitative Aptitude'}/><WorkedPracticeSolution question={x} displayAnswer={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(x.answer))]} math={subject==='Quantitative Aptitude'} diagram={context?.solutionDiagram}/>{skill?.trap&&<p><strong>Common mistake</strong> {skill.trap}</p>}</Panel>
   })}<ReviewPagination total={session.length} page={page} onChange={setPage}/></div>;
   if(!q){
-    const list=practiceTopics(subject,true);
+    if(archiveYear)return <PrivatePYQ profile={profile} initialChapter={chapter} initialTopic={selectedPart} initialYear={archiveYear} onBack={()=>openArchive('')}/>;
     const categories=curriculum.find(s=>s.title===subject)?.chapters||[];
-    const chapterOptions=list.filter(t=>t.chapter===chapter).map(t=>({value:t.value,label:t.part?t.label:'All '+chapter+' topics (mixed)'}));
-    return <div className="page mastery-setup"><header className="mastery-heading"><h1>Chapter mastery</h1><p>Choose a section, category and chapter. Practise one chapter or the entire category.</p></header><Panel className="mastery-config-panel">
-      <div className="chapter-practice-controls">
+    const list=practiceTopics(subject,true);
+    const topics=list.filter(t=>t.chapter===chapter);
+    const chapterOptions=topics.map(t=>{
+      const total=paperEntries.filter(x=>paperMatches(x,chapter,t.part)).length;
+      return {value:t.value,label:(t.part?t.label:'All '+chapter+' topics (mixed)')+(total?' · '+total+' PYQs':'')};
+    });
+    const years=[...new Set(paperSelection.map(x=>x.paper.split('-')[0]))].sort().reverse();
+    const reviewed=scoredPapers;
+    const libraryTotal=paperSelection.length||reviewed.length;
+    const actual=bandCounts(rows);
+    const solved=progress.attempted-progress.missed.size;
+    const originalCount=eligible.filter(x=>!practicePYQ(x)).length;
+    const modes:SessionMode[]=['Mastery mix','CET level','Retry mistakes','Full bank'];
+    return <div className="page mastery-setup chapter-studio">
+      <header className="mastery-heading"><div><h1>Chapter practice</h1><p>Build up to CET level, practise past papers or revisit mistakes.</p></div>
+      {catalog.items.length>0&&<span className="paper-ready"><BookOpenCheck size={16}/>{catalog.items.length.toLocaleString('en-IN')} PYQs · {catalog.papers.length} papers</span>}</header>
+      {catalog.warning&&<p role="alert">{catalog.warning}</p>}
+      <Panel className="chapter-practice-controls">
         <SelectField label="Section" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
           setSubject(value);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
         }}/>
         <SelectField label="Category" value={chapter} options={optionsFrom(categories)} onChange={changeChapter}/>
         <SelectField label="Chapter" value={selectedPart?chapter+'::'+selectedPart:chapter} options={chapterOptions} onChange={changeChapter}/>
-        </div>
-      <div className="mastery-launch"><button disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'}</button><span className="mastery-note">Untimed · practise at your own pace</span></div>
-      {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET level'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}
-      <div className="mastery-status"><span>{focused?'Focused drill':tutorial?'Concept practice':'Mixed chapter practice'} · {count} questions · Untimed</span>{!focused&&!tutorial&&<small>Target: 10 E / 10 M / 40 C</small>}</div>
-      {plan?.reason&&<p className="mastery-note" role="status">Available mix differs from the target. Actual counts are shown above.</p>}
-      <div className="mastery-pyq-actions"><span className="mastery-note">{plan?.rows.filter(practicePYQ).length||0} past-paper questions included in this mixed set</span>{conceptPool.some(practicePYQ)&&<button className="secondary" onClick={()=>start(true)}>PYQs only · {conceptPool.filter(practicePYQ).length}</button>}</div>
-      <details className="mastery-advanced"><summary>Question bank details</summary>
-      <p className="mastery-note">{conceptPool.filter(practicePYQ).length} reviewed past-paper questions available for this selection. Verified PDF questions are included automatically; official exact-paper provenance is not asserted for provider memory-based papers.</p>
-      <p className="mastery-note">Shared passages and sets remain intact. Difficulty is estimated; P indicates a reviewed past-paper question; the provenance is shown in its label.</p></details>
-      <details className="mastery-advanced"><summary>Customize practice</summary>
-        <div className="practice-config">
-          <SelectField label="Question type" value={questionType} options={optionsFrom(['All types',...new Set(conceptPool.map(q=>q.type))])} onChange={setQuestionType}/>
-          <SelectField label="Difficulty" value={difficulty} options={optionsFrom(['All levels','Easy','Medium','Hard'])} onChange={setDifficulty}/>
-        </div>
-        
-        <button className="secondary" onClick={()=>onCustom(chapter)}>Custom drills and passage sets</button>
-      </details>
-      {error&&<p role="alert">{error}</p>}
-    </Panel></div>;
+      </Panel>
+      <div className="studio-grid">
+        <Panel className="studio-main">
+          <div className="studio-title"><h2>{selectedName}</h2><span>Untimed</span></div>
+          <div className="studio-totals">{originalCount} practice questions · {reviewed.length} scored PYQs</div>
+          <div className="studio-tabs" role="group" aria-label="Practice mode">{modes.map(m=>
+            <button key={m} aria-pressed={!focused&&sessionMode===m} disabled={m==='Retry mistakes'&&!progress.missed.size}
+              onClick={()=>{setSessionMode(m);setDifficulty('All levels');setQuestionType('All types');setSize(m==='Full bank'?0:40);setError('')}}>{m}{m==='Retry mistakes'?' ('+progress.missed.size+')':''}</button>)}
+          </div>
+          {!plan&&!tutorial&&<div className="studio-length"><span>{focused?'Filtered practice':'Set size'}</span>{[10,20,40,0].map(n=><button className="secondary" key={n} aria-pressed={size===n} onClick={()=>setSize(n)}>{n||'All'}</button>)}</div>}
+          <div className="studio-mix" aria-label="Session difficulty">
+            {(['E','M','C'] as const).map((b,i)=><div key={b}><span><i data-band={b}/>{['Easy','Moderate','CET level'][i]}</span><strong>{actual[b]}</strong></div>)}
+          </div>
+          <div className="studio-bar" aria-hidden>{(['E','M','C'] as const).map(b=><i key={b} data-band={b} style={{flex:actual[b]}}/>)}</div>
+          <p className="studio-description">{rows.filter(practicePYQ).length} PYQs in this set · {rows.filter(x=>!progress.last.has(x.id)).length} unattempted
+          {rows.some(x=>x.passage||x.setId)&&' · Includes complete sets'}</p>
+          <button className="studio-start" disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'} <ArrowRight size={16}/></button>
+          {error&&<p role="alert">{error}</p>}
+        </Panel>
+        <Panel className="studio-papers">
+          <div className="studio-title"><h2>Previous years</h2><LibraryBig size={19}/></div>
+          <div className="paper-number"><strong>{libraryTotal}</strong> PYQs available</div>
+          {years.length>0&&<div className="paper-years">{years.map(y=>{
+            const n=paperSelection.filter(x=>x.paper.startsWith(y+'-')).length;
+            return <button className="secondary" key={y} onClick={()=>openArchive(y)} aria-label={'Open '+n+' PYQs from '+y}><span>{y}</span><strong>{n}</strong></button>;
+          })}</div>}
+          <p className="studio-description">{libraryTotal? 'Only reviewed answers count towards your score. Open all PYQs to practise with the original pages.':'No matching past papers for this selection. You can still practise the chapter bank.'}</p>
+          <div className="studio-paper-buttons">
+            <button className="secondary" disabled={!reviewed.length} onClick={()=>start(true)}>Scored PYQs · {reviewed.length}</button>
+            <button disabled={!libraryTotal} onClick={()=>openArchive('All years')}>All PYQs · {libraryTotal} <ArrowRight size={15}/></button>
+          </div>
+        </Panel>
+      </div>
+      <Panel className="studio-progress">
+        <div className="studio-progress-line"><strong>Chapter progress</strong><span>{progress.attempted} of {eligible.length} attempted</span><span>{solved} correct · {progress.missed.size} to retry</span></div>
+        <Progress value={progress.attempted} max={eligible.length} label="Chapter questions attempted"/>
+        <details className="mastery-advanced"><summary>Customize practice</summary>
+          <div className="practice-config">
+            <SelectField label="Question type" value={questionType} options={optionsFrom(['All types',...new Set(eligible.map(q=>q.type))])} onChange={v=>{setSessionMode('Full bank');setQuestionType(v)}}/>
+            <SelectField label="Difficulty" value={difficulty} options={optionsFrom(['All levels','Easy','Medium','Hard'])} onChange={v=>{setSessionMode('Full bank');setDifficulty(v)}}/>
+          </div>
+          <button className="secondary" onClick={()=>onCustom(chapter)}>Custom drills and passage sets</button>
+        </details>
+      </Panel>
+    </div>;
   }
   const statuses=session.map(x=>paletteStatus(x.id,answers,marked,visited)),set=q.setId?sets.get(q.setId):undefined,context=set?.context||q.passage;
   return <div className="cet-shell chapter-exam" aria-label="Untimed chapter practice">

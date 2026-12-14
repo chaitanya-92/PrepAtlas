@@ -1,3 +1,4 @@
+import {openPaperSession} from '../server/paper-session.js';
 import {createHash,timingSafeEqual} from 'node:crypto';
 // Best-effort per-instance throttling, not a distributed rate limiter.
 const attempts=new Map();
@@ -22,6 +23,7 @@ export default function handler(req,res){
  if(typeof body==='string'){try{body=JSON.parse(body)}catch{return res.status(400).json({ok:false});}}
  if(!matchesPasscode(body?.passcode,secret)){record.count++;if(attempts.size<10000||attempts.has(key))attempts.set(key,record);return res.status(401).json({ok:false,message:'Incorrect passcode.'});}
  attempts.delete(key);
+ if(process.env.PYQ_DATABASE_URL){openPaperSession(res);return res.status(200).json({ok:true,archive:true});}
  // Return private reviewed question content only after a successful secret check.
  let questions;
  try{if(process.env.PRIVATE_REVIEWED_PYQS){questions=JSON.parse(process.env.PRIVATE_REVIEWED_PYQS);if(!Array.isArray(questions))throw Error('bad bank');}}catch{return res.status(503).json({ok:false,message:'Private question bank is temporarily unavailable.'});}
