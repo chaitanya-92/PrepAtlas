@@ -1,1 +1,5 @@
-Practice and PYQ library web views now require a passcode on entry, including lesson launches and restored practice sessions. The Vercel function checks the server-only PRACTICE_PASSCODE variable and fails closed if it is missing. No secret is committed or exposed via VITE_ variables. The gate unlocks the current mounted view; it is not a replacement for deployment authentication, and static assets remain public. Localhost and offline Tauri desktop are exempt to preserve local/offline usage. Per-instance throttling is best effort. Private PYQ archives remain local to the device. Chapter Mastery uses curriculum chapter names only, with optional actual subchapter titles under Customize practice; lesson-specific entry points still work.
+# Practice access
+
+Practice and the PYQ library open directly for every visitor. The same flow handles lesson launches and saved sessions. The built-in question bank remains usable when the hosted archive is unavailable.
+
+The public GET endpoint at `/api/practice-papers` serves the catalog, yearly question sets and individual source pages. Only store material meant to be shared publicly in the hosted paper tables. Database credentials stay on the server. The API does not receive or modify study profiles, personal progress, annotations or local imports.

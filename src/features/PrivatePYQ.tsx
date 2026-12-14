@@ -55,6 +55,7 @@ export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBa
  },[cloud,localBank,profile]);
  const [progress,setProgress]=useState<Progress>(emptyProgress),[loading,setLoading]=useState(true),[error,setError]=useState(''),[year,setYear]=useState(initialYear||'All years'),[paper,setPaper]=useState('All slots'),[chapter,setChapter]=useState(initialChapter&&initialChapter!=='All LR chapters'?initialChapter:'All chapters'),[mode,setMode]=useState('All PYQs'),[index,setIndex]=useState(0),[show,setShow]=useState(false),[source,setSource]=useState(false),[pdf,setPdf]=useState<{paper:string;url:string}|null>(null),[page,setPage]=useState(1),[manual,setManual]=useState(''),[busy,setBusy]=useState(false);
  useEffect(()=>{
+  if(catalog.loading)return;
   const ctl=new AbortController();
   setLoading(true);setRemoteError('');
   async function loadAll(){

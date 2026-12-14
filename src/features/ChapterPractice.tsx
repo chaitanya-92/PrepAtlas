@@ -35,7 +35,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   const [questionType,setQuestionType]=useState('All types');
   const focused=difficulty!=='All levels'||questionType!=='All types';
   const catalog=usePapers();
-  const [privateRows]=useState(()=>practicePapers(profile,catalog));
+  const privateRows=useMemo(()=>practicePapers(profile,catalog),[profile,catalog]);
   const [sessionMode,setSessionMode]=useState<SessionMode>('Mastery mix');
   const [archiveYear,openArchive]=useState('');
   const [size,setSize]=useState(40);
@@ -150,6 +150,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     const modes:SessionMode[]=['Mastery mix','CET level','Retry mistakes','Full bank'];
     return <div className="page mastery-setup chapter-studio">
       <header className="mastery-heading"><div><h1>Chapter practice</h1><p>Build up to CET level, practise past papers or revisit mistakes.</p></div>
+      {catalog.loading&&<span className="paper-ready" role="status">Loading past papers…</span>}
       {catalog.items.length>0&&<span className="paper-ready"><BookOpenCheck size={16}/>{catalog.items.length.toLocaleString('en-IN')} PYQs · {catalog.papers.length} papers</span>}</header>
       {catalog.warning&&<p role="alert">{catalog.warning}</p>}
       <Panel className="chapter-practice-controls">
@@ -184,7 +185,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
             const n=paperSelection.filter(x=>x.paper.startsWith(y+'-')).length;
             return <button className="secondary" key={y} onClick={()=>openArchive(y)} aria-label={'Open '+n+' PYQs from '+y}><span>{y}</span><strong>{n}</strong></button>;
           })}</div>}
-          <p className="studio-description">{libraryTotal? 'Only reviewed answers count towards your score. Open all PYQs to practise with the original pages.':'No matching past papers for this selection. You can still practise the chapter bank.'}</p>
+          <p className="studio-description">{catalog.loading?'Checking available years…':libraryTotal? 'Only reviewed answers count towards your score. Open all PYQs to practise with the original pages.':'No matching past papers for this selection. You can still practise the chapter bank.'}</p>
           <div className="studio-paper-buttons">
             <button className="secondary" disabled={!reviewed.length} onClick={()=>start(true)}>Scored PYQs · {reviewed.length}</button>
             <button disabled={!libraryTotal} onClick={()=>openArchive('All years')}>All PYQs · {libraryTotal} <ArrowRight size={15}/></button>

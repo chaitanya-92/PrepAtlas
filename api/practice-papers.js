@@ -1,20 +1,24 @@
 import {neon} from '@neondatabase/serverless';
-import {hasPaperSession} from '../server/paper-session.js';
 
 export default async function handler(req,res){
   res.setHeader('Cache-Control','private, no-store');
   res.setHeader('X-Content-Type-Options','nosniff');
   if(req.method!=='GET')return res.status(405).json({error:'GET required'});
-  if(!hasPaperSession(req))return res.status(401).json({error:'Unlock practice again.'});
+  // All responses are read-only paper data. No request cookies or profile inputs.
+  function send(data){
+    res.setHeader('Cache-Control','public, max-age=60, s-maxage=900, stale-while-revalidate=3600');
+    return res.status(200).json(data);
+  }
   const {paper,page,year}=req.query;
   try{
+    if(!process.env.PYQ_DATABASE_URL)return res.status(503).json({error:'Past papers are temporarily unavailable.'});
     const sql=neon(process.env.PYQ_DATABASE_URL);
     if(paper!==undefined||page!==undefined){
       if(typeof paper!=='string'||!/^20\d\d-s\d{1,2}$/.test(paper)||typeof page!=='string'||!/^\d{1,3}$/.test(page))
         return res.status(400).json({error:'Invalid page.'});
       const [row]=await sql`SELECT body, replace(encode(jpeg,'base64'),chr(10),'') AS image
         FROM prepatlas.pages WHERE paper=${paper} AND page=${Number(page)}`;
-      return row?res.status(200).json(row):res.status(404).json({error:'Page unavailable.'});
+      return row?send(row):res.status(404).json({error:'Page unavailable.'});
     }
     // A year at a time keeps full-text responses small. Never preload page scans.
     if(year!==undefined){
@@ -23,7 +27,7 @@ export default async function handler(req,res){
         jsonb_build_object('chapter',chapter,'topic',topic) AS item
         FROM prepatlas.questions WHERE left(paper,4)=${year}
         ORDER BY paper,page,(original->>'number')::int,id`;
-      return res.status(200).json(rows.map(r=>r.item));
+      return send(rows.map(r=>r.item));
     }
     // The practice selector needs counts and scored questions only.
     const [papers,items]=await sql.transaction([
@@ -34,7 +38,7 @@ export default async function handler(req,res){
         FROM prepatlas.questions ORDER BY paper,page,(original->>'number')::int,id`
     ],{readOnly:true});
     if(!items.length)throw Error('No papers loaded');
-    return res.status(200).json({papers:papers.map(p=>p.metadata),items});
+    return send({papers:papers.map(p=>p.metadata),items});
   }catch{
     return res.status(503).json({error:'Past papers are temporarily unavailable.'});
   }

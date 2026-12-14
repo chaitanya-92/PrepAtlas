@@ -14,16 +14,17 @@ export function paperMatches(item:PaperTag,chapter:string,topic?:string){
 type Entry=PaperTag&{id:string;paper:string;number:number;page:number;solved?:{
  prompt:string;options:string[];reviewedAnswerIndex:number;reviewedSolution:string;
 }};
-type Catalog={papers:PaperInfo[];items:Entry[];warning?:string};
+export type Catalog={loading?:boolean;papers:PaperInfo[];items:Entry[];warning?:string};
 export const PaperCatalog=createContext<Catalog>({papers:[],items:[]});
 export const usePapers=()=>useContext(PaperCatalog);
 export async function getPapers<T>(suffix='',signal?:AbortSignal):Promise<T>{
- const resp=await fetch('/api/practice-papers'+suffix,{cache:'no-store',signal});
- if(!resp.ok)throw Error(resp.status===401?'Reopen Practice to unlock the papers again.':'Could not load past papers. Please retry.');
+ const resp=await fetch('/api/practice-papers'+suffix,{credentials:'omit',signal});
+ if(!resp.ok)throw Error('Could not load past papers. Please retry.');
  return resp.json();
 }
-export async function loadCatalog(profile:string){
- const catalog=await getPapers<Catalog>();
+export async function loadCatalog(profile:string,signal?:AbortSignal){
+ const catalog=await getPapers<Catalog>('',signal);
+ signal?.throwIfAborted();
  const papers=new Map(catalog.papers.map(p=>[p.id,p]));
  const rows:PaperRow[]=[];
  for(const item of catalog.items){
