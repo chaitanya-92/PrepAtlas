@@ -58,7 +58,7 @@ export function ReasoningVisual({spec,solution=false}:{spec:DiagramSpec;solution
  if(kind.startsWith('di-pie-'))return <DIPieChart key={JSON.stringify(spec.cells)} kind={kind} cells={spec.cells||[]}/>;
  if(kind.startsWith('di-line-'))return <DILineChart key={JSON.stringify(spec.cells)} cells={spec.cells||[]}/>;
  if(kind.startsWith('di-bar-'))return <DIBarChart key={JSON.stringify(spec.cells)} kind={kind} cells={spec.cells||[]}/>;
- if(kind==='data-table')return <div className="reasoning-grid-wrap" style={{overflowX:'auto'}}><table className="reasoning-grid" aria-label="Data interpretation table"><thead><tr>{(spec.cells?.[0]||[]).map((v,j)=><th scope="col" key={j}>{v}</th>)}</tr></thead><tbody>{(spec.cells||[]).slice(1).map((row,i)=><tr key={i}>{row.map((v,j)=>j===0?<th scope="row" key={j}>{v}</th>:<td key={j}>{v}</td>)}</tr>)}</tbody></table></div>;
+ if(kind==='data-table'||kind==='table')return <div className="reasoning-grid-wrap" style={{overflowX:'auto'}}><table className="reasoning-grid" aria-label="Data interpretation table"><thead><tr>{(spec.cells?.[0]||[]).map((v,j)=><th scope="col" key={j}>{v}</th>)}</tr></thead><tbody>{(spec.cells||[]).slice(1).map((row,i)=><tr key={i}>{row.map((v,j)=>j===0?<th scope="row" key={j}>{v}</th>:<td key={j}>{v}</td>)}</tr>)}</tbody></table></div>;
  if(kind==='family-scratch'||kind==='route-scratch')return <SpatialScratch key={JSON.stringify(spec.cells)} kind={kind} cells={spec.cells||[]}/>;
  if(kind==='weighted-network')return <WeightedNetwork key={JSON.stringify(spec.cells)} cells={spec.cells||[]}/>;
  if(kind==='set-regions')return <SetRegionBoard key={JSON.stringify(spec.cells)} cells={spec.cells||[]}/>;

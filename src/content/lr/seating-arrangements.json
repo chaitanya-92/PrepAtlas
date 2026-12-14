@@ -6,7 +6,7 @@
       {
         "id": "LR11-1-1",
         "title": "Single row facing north",
-        "clue": "Single row facing north",
+        "clue": "An end seat fixes one position. “Immediately” fixes the next seat without leaving a gap.",
         "explanation": "Each seat is a distinct position. For people facing north, their left matches the page's left when the row is drawn conventionally.",
         "method": "Number seats from left to right. Place absolute clues first, then relative clues.",
         "shortcut": "Use adjacent blocks for immediate-neighbour clues.",
@@ -14,7 +14,7 @@
         "seconds": 35,
         "example": "Five people A,B,C,D,E face north. A at left end, B immediately right of A, C immediately right of B, D immediately right of C. Who is middle?",
         "answer": "C",
-        "solution": "Seats A B C D E; third C.",
+        "solution": "Number five seats from the page’s left. A takes seat 1. B sits immediately right of A, so B takes 2. C takes 3 and D takes 4 by the same clues. E fills 5.\nThe middle is seat 3, occupied by C.",
         "variant": {
           "question": "Four people P,Q,R,S face north. P at right end; Q immediately left of P; R at left end. Who is second from left?",
           "answer": "S",
@@ -23,7 +23,7 @@
         "advanced": {
           "question": "Six face north. A at seat 2; B third right of A; C immediately left of B. Seat of C?",
           "answer": "4",
-          "solution": "B=5; C=4."
+          "solution": "Write A at seat 2. Count three moves to its right: seats 3, 4, 5. Place B at 5, then C immediately left at 4. Counting A as the first move would place both neighbours one seat early."
         },
         "check": {
           "question": "Five face north. P at middle; Q immediately left of P. Seat of Q from left?",

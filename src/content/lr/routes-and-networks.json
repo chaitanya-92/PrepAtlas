@@ -14,7 +14,7 @@
         "seconds": 35,
         "example": "Undirected edges A-B, B-C, C-D. Degree of B?",
         "answer": "2",
-        "solution": "B neighbours A,C.",
+        "solution": "Mark only edges touching B. A–B contributes one and B–C contributes another. C–D never touches B. The degree is 2 even though D can be reached by travelling through C.",
         "variant": {
           "question": "Undirected edges A-B,A-C,A-D. Degree of A?",
           "answer": "3",

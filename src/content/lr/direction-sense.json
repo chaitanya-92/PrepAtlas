@@ -14,7 +14,7 @@
         "seconds": 30,
         "example": "Move 5 m north, 3 m east, 5 m south. Where are you from start?",
         "answer": "East",
-        "solution": "North and south cancel; x=3.",
+        "solution": "Start at (0, 0). North takes you to (0, 5), east to (3, 5), and south to (3, 0). The endpoint is 3 m east of the start.\nThe path length is 5 + 3 + 5 = 13 m. Only the endpoint matters when the question asks where you are.",
         "variant": {
           "question": "Move 7 m west then 2 m east. Net distance and direction?",
           "answer": "5 m west",

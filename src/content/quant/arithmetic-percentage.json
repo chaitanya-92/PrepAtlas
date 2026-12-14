@@ -34,11 +34,11 @@
       {
         "id": "QA01-3-2",
         "title": "Part as percentage of base",
-        "clue": "Part as percentage of base",
-        "explanation": "Percentage=part/base×100, where the reference base is nonzero.",
-        "method": "Identify and simplify the ratio first.",
-        "shortcut": "Cancel common factors before multiplying by 100.",
-        "trap": "The reference quantity belongs in the denominator.",
+        "clue": "“What percentage of B?” identifies B as the comparison base.",
+        "explanation": "A percentage compares a part with a chosen whole. Write the base underneath the fraction before doing any arithmetic. A different reference can give a different percentage for the same gap.",
+        "method": "1. Underline the reference quantity. 2. Divide the amount being compared by that reference. 3. Multiply by 100 and check the direction of comparison.",
+        "shortcut": "Cancel common factors before multiplying by 100. For positive quantities, if A is x% more than B, take B = 100 and A = 100 + x. The reverse comparison makes B lower by [100x ÷ (100 + x)]%.",
+        "trap": "If A earns 25% more than B, take B = ₹100 and A = ₹125. B earns ₹25 less, measured against ₹125. That makes B 20% lower than A.",
         "seconds": 25,
         "example": "What percentage of 180 is 45? Give the numeric percentage.",
         "answer": "25",
@@ -96,15 +96,15 @@
       {
         "id": "QA01-4-1",
         "title": "Reverse percentages",
-        "clue": "Reverse percentages",
-        "explanation": "Original=final/(1±p/100), provided the multiplier is nonzero.",
-        "method": "Divide by the forward multiplier.",
+        "clue": "The final amount is known and the question asks what it was before the change.",
+        "explanation": "After a 20% rise, every ₹100 originally present becomes ₹120. To recover the original, ask how many groups of ₹120 the final amount contains and give each group its original ₹100.",
+        "method": "1. Give the old value 100 shares. 2. Calculate how many shares represent the final value. 3. Scale the final amount back to 100 shares. The final multiplier must be nonzero.",
         "shortcut": "After a 20% reduction, divide by 0.8.",
         "trap": "A 20% rise is not reversed by a 20% fall.",
         "seconds": 30,
         "example": "After a 20% increase, a value is 600. Find the original.",
         "answer": "500",
-        "solution": "Forward multiplier=1.2. Original×1.2=600; original=600÷1.2=500. Check: 500×1.2=600.",
+        "solution": "120 shares represent ₹600, so each share is worth ₹5. The original 100 shares were ₹500.\nCheck forward: ₹500 + 20% of ₹500 = ₹600. Subtracting 20% of ₹600 would use the wrong base.",
         "variant": {
           "question": "After a 25% decrease, a value is 600. Find the original.",
           "answer": "800",
@@ -132,7 +132,7 @@
         "seconds": 35,
         "example": "A price changes by 20% then -20% (negative means decrease). Find signed net percentage change.",
         "answer": "-4",
-        "solution": "20+(-20)+(20×-20)/100=-4%.",
+        "solution": "Start at ₹100. After a 20% rise you have ₹120. A 20% fall now removes ₹24, leaving ₹96. The signed change relative to the original ₹100 is −4%.",
         "variant": {
           "question": "A price changes by 10% then 20% (negative means decrease). Find signed net percentage change.",
           "answer": "32",
@@ -146,7 +146,7 @@
         "check": {
           "question": "A price changes by 25% then -20% (negative means decrease). Find signed net percentage change.",
           "answer": "0",
-          "feedback": "25+(-20)+(25×-20)/100=0%."
+          "feedback": "Start at ₹100. A 25% rise gives ₹125. One fifth of ₹125 is ₹25, so the 20% fall returns the value to ₹100. The net change is 0%."
         }
       },
       {

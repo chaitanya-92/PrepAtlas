@@ -1,60 +1,367 @@
 {
-  "Series": ["6, 10, 18, 34, 66, … What comes next?", "The terms almost double. Writing the gaps makes the rule exact: 4, 8, 16, 32. Each gap doubles, so the next gap is 64. Add it to the last term: 66 + 64 = 130."],
-  "Alphabet Test": ["Which letter is five places to the left of the sixth letter from the right?", "Translate both directions into positions from the left. The sixth letter from the right is at 27 − 6 = 21 (U). Move five positions left to 16 (P). The starting letter counts as position zero for the move."],
-  "Number Test": ["Reverse 407, then subtract the sum of its original digits. What remains?", "Reversing all three positions gives 704. The middle zero still occupies a place. The digit sum is 4 + 0 + 7 = 11. Subtract once: 704 − 11 = 693."],
-  "Missing Character": ["Each row uses the same rule, a × b plus a fixed constant. (3, 4) gives 14 and (5, 2) gives 12. What does (6, 3) give?", "Subtract the product from each output. Both 14 − 12 and 12 − 10 give 2, so the rule is a × b + 2. The missing output is 18 + 2 = 20."],
-  "Analogy": ["Thermometer is to temperature as barometer is to what?", "Read the relation as a sentence: the first instrument measures the second quantity. A barometer measures atmospheric pressure. Weather is related to a barometer, but it is too broad to preserve the relation."],
-  "Classification": ["Which value is different: 16, 25, 36, 48, 64?", "Four values are the squares of 4, 5, 6 and 8. The remaining value, 48, lies between 6² and 7². An odd–even split would leave several exceptions."],
-  "Coding-Decoding": ["A code shifts every letter forward two places and wraps after Z. How is YAK written?", "Apply the operation separately to each position: Y → A, A → C, K → M. Keep the original order. The code is ACM."],
-  "Blood Relations": ["Meera says, ‘Ravi is the son of my mother’s only daughter.’ How is Ravi related to Meera?", "Meera is a daughter of her mother. Since that mother has only one daughter, the phrase refers to Meera herself. Ravi is therefore Meera’s son."],
-  "Direction Sense": ["Walk 8 m east, 6 m north and 4 m west. How far are you from the start?", "Combine movements on the same axis first. The endpoint is 4 m east and 6 m north. Straight-line distance is √(4² + 6²) = 2√13 m. The 18 m walked answers a different question."],
-  "Ranking and Ordering": ["Reva is 8th from the front and 11th from the back in the same queue. How many people are there?", "Seven people stand ahead of Reva and ten behind. Count her once: 7 + 1 + 10 = 18. Adding the two ranks directly counts Reva twice."],
-  "Seating Arrangements": ["Four people face north in a row. D is at the right end. A is immediately left of B. C is left of A. Who is second from the left?", "Reserve seat 4 for D. Treat AB as a block. It cannot occupy seats 1–2 because C must precede it. The order is C, A, B, D, so A is second."],
-  "Puzzles": ["Three boxes occupy three shelves, one per shelf. Blue is below red. Green is above red. Which box is in the middle?", "Link the two comparisons through red. From bottom to top the only order is blue, red, green. The middle box is red. No separate arrangement needs to be guessed."],
-  "Machine Input-Output": ["Each step moves the smallest remaining number to the front of the unsorted part, preserving the others’ order. Start with 9, 5, 2, 7. What is step 2?", "Step 1 fixes 2 and leaves 9, 5, 7 in their original order. Step 2 fixes 5 immediately after 2. The result is 2, 5, 9, 7. Sorting the whole row would go one step too far."],
-  "Syllogism": ["All poets are readers. Some editors are poets. Must some editors be readers?", "Take one person from the stated overlap between editors and poets. Every poet belongs to the readers, so that person is an editor who reads. The conclusion follows; nothing establishes that all editors read."],
-  "Inequalities": ["Given A ≥ B, B > C and C = D, what follows about A and D?", "Substitute D for C to obtain A ≥ B > D. Even when A equals B, B still exceeds D. Thus A > D in every permitted case."],
-  "Statement and Conclusion": ["Every shortlisted applicant submitted a portfolio. Dev submitted a portfolio. Must Dev be shortlisted?", "The statement gives a requirement for being shortlisted. It permits applicants who submitted a portfolio and were later rejected. Dev could be one of them, so the conclusion does not follow."],
-  "Statement and Assumption": ["A clinic proposes reducing missed visits by texting reminders. What must be possible for the mechanism to work?", "At least some patients who would otherwise miss visits must receive and act on a reminder. If none can, texting cannot cause the proposed reduction. Universal phone ownership is a stronger condition than the plan needs."],
-  "Statement and Arguments": ["A library is considering Sunday opening. Which evidence bears more directly on the decision: requests from weekday workers, or the colour of the entrance?", "Requests from workers identify potential unmet demand on Sundays. Entrance colour says nothing about demand or operating cost. Relevant demand evidence supports a trial, though it cannot establish its final cost-effectiveness."],
-  "Course of Action": ["A lab finds two reports with the same patient name but different identifiers. What should it check before combining the records?", "Compare the original identifiers and specimen records. Two people can share a name. Verifying identity addresses the observed discrepancy while preserving both original reports."],
-  "Cause and Effect": ["Umbrella sales and traffic delays both rise on rainy days. Does the observation show that buying umbrellas causes delays?", "Rain can increase umbrella purchases and independently slow traffic. This common cause fits the observation. The association alone cannot identify a causal effect of purchases on travel time."],
-  "Critical Reasoning": ["A shop credits a new display for higher sales. It also cut prices that week. What comparison would help isolate the display’s effect?", "Compare otherwise similar stores during the same period at the same price, with only some using the display. Holding price constant addresses the competing explanation."],
-  "Venn Diagrams": ["In a group of 50, 30 study Hindi, 25 study Marathi and 10 study both. How many study neither?", "Adding the two subject totals counts the 10 bilingual students twice. At least one subject: 30 + 25 − 10 = 45. Neither: 50 − 45 = 5."],
-  "Data Sufficiency": ["What is x? Statement I gives x² = 16. Statement II gives x < 0. Which information is sufficient?", "I permits x = 4 or −4. II permits many negative numbers. Taken together they leave only −4. Each statement alone is insufficient."],
-  "Clocks and Calendars": ["What is the smaller angle between the clock hands at 3:30?", "The minute hand is at 180°. The hour hand advances half a degree per minute, reaching 90° + 15° = 105°. Their separation is 75°."],
-  "Mathematical Operations": ["Define a ★ b = 2a − b. Find 3 ★ (4 ★ 1).", "Evaluate the bracket first: 4 ★ 1 = 8 − 1 = 7. Then 3 ★ 7 = 6 − 7 = −1. The operation depends on which number occupies each position."],
-  "Logical Sequence of Words": ["Place submission, acceptance and review in order when a journal accepts a paper only after reviewing the submitted version.", "The review requires a submission, and acceptance requires a completed review. Chaining those prerequisites gives submission → review → acceptance."],
-  "Selection and Distribution": ["Choose a two-person team from four analysts and three designers. Exactly one member must be a designer. How many teams qualify?", "Choose one of three designers and one of four analysts. Every qualifying team is counted once by those two choices, giving 3 × 4 = 12 teams."],
-  "Games and Tournaments": ["Six teams each play every other team once. How many matches take place?", "Each of six teams has five opponents, giving 30 team appearances. Each match accounts for two appearances, so the schedule contains 15 matches."],
-  "Routes and Networks": ["Route A–B–D costs 5 + 7. Route A–C–D costs 4 + 6, with a one-time fee of 3 via C. Which route costs less?", "Calculate the complete cost of each route. Via B it is 12. Via C it is 4 + 6 + 3 = 13. The route with the cheaper first leg costs more overall."],
-  "Binary Logic": ["Exactly one of two statements is true. A says ‘B is true.’ B says ‘The coin shows heads.’ Can these statements meet the condition?", "If B is true, A is also true. If B is false, A is also false. Their truth values always agree, so neither possible coin face makes exactly one statement true."],
-  "Reading Comprehension": ["‘Weekday borrowing rose after the library extended its hours. Weekend borrowing was unchanged.’ Which claim can you support directly?", "The passage supports an increase in weekday borrowing during the later period. It supplies neither a cause for the increase nor evidence of a weekend increase. Preserve both the time period and the group when paraphrasing."],
-  "Vocabulary": ["‘The manager was candid about the delay, explaining both its cause and its cost.’ What does candid mean here?", "The explanation openly acknowledges an inconvenient fact. Candid therefore means frank. It describes how the manager communicated, rather than how quickly the delay was resolved."],
-  "Grammar": ["Choose the verb: ‘Each of the proposals ___ a separate budget.’", "The subject is the singular word each. The plural proposals sits inside an of-phrase. Remove that phrase to hear the agreement: ‘Each has a separate budget.’"],
-  "Sentence Correction": ["Repair the sentence: ‘After reviewing the invoices, the error was obvious to Anaya.’", "The opening phrase needs a subject who can review invoices. Put Anaya immediately after it: ‘After reviewing the invoices, Anaya spotted the error.’ The revision identifies who did the reviewing."],
-  "Para Jumbles": ["A: This shortage delayed repairs. B: The depot ran out of spare valves. C: Staff then borrowed valves from a nearby depot. What is the most coherent order?", "B introduces the shortage that A refers to. C supplies the response to the delay. The order B–A–C gives each reference a clear antecedent and preserves the sequence of events."],
-  "Para Completion": ["‘The trial lowered electricity use in winter. Summer demand follows a different pattern. Before adopting the policy year-round, the board should …’ Complete the reasoning.", "The unresolved issue is whether the result transfers to summer. A suitable ending is ‘test its effect during summer as well’. An unconditional claim of annual savings exceeds the evidence."],
-  "Para Summary": ["‘Buses ran more frequently after the timetable change. Crowding eased on two routes but remained severe on the busiest route.’ Summarise the finding.", "‘More frequent service eased crowding on some routes, while the busiest route remained crowded.’ This keeps the overall change and its qualification. Claiming that crowding disappeared loses the central contrast."],
-  "Odd Sentence Out": ["A describes a bridge closure. B explains the safety inspection that prompted it. C lists the mayor’s favourite novels. D gives the reopening date. Which sentence breaks the paragraph?", "A, B and D form a sequence about the closure, its cause and its duration. C creates an unrelated literary topic. A shared town or person would not give it a role in this paragraph."],
-  "Fill in the Blanks": ["‘Despite the initial setback, the team remained ___ and revised its plan.’ Which fits better: resolute or indifferent?", "Despite signals that the setback did not weaken the team’s commitment. Revising the plan is evidence of continued effort. Resolute fits both clues; indifferent would imply a lack of concern."],
-  "Critical Reading": ["‘The sample came from one district, so the results may not describe the entire state.’ What role does the first clause play?", "The sampling detail is evidence for the second clause, which limits the conclusion’s scope. The author questions statewide generalisation while leaving the district observations intact."],
-  "Arithmetic": ["A ₹1,000 price rises by 20% and then falls by 20%. What is the final price?", "The rise adds ₹200, taking the price to ₹1,200. The reduction uses this new base: 20% of ₹1,200 is ₹240. The final price is ₹960, a net decrease of 4%."],
-  "Number Systems": ["What is the exponent of 11 in 63 factorial?", "Each of 11, 22, 33, 44 and 55 contributes one factor of 11. The next power, 121, exceeds 63, so no term contributes another copy. The exponent is 5; the largest power dividing 63! is 11⁵."],
-  "Algebra": ["Solve √(x + 1) = x − 1 over the real numbers.", "The right side must be nonnegative, so x ≥ 1. Squaring gives x + 1 = x² − 2x + 1, hence x(x − 3) = 0. Zero violates the domain. Three satisfies the original equation: √4 = 2."],
-  "Geometry": ["Two interior angles of a triangle are 48° and 67°. Find the exterior angle adjacent to its third interior angle.", "The third interior angle is 180° − 48° − 67° = 65°. Its adjacent exterior angle is 115°. As a check, the two remote interior angles add to the same 115°."],
-  "Mensuration": ["A closed rectangular box measures 3 cm by 4 cm by 5 cm. What area of material covers all six faces?", "The three distinct face areas are 12, 20 and 15 cm². Each occurs twice, so the surface area is 2 × (12 + 20 + 15) = 94 cm². Multiplying all three lengths would give volume."],
-  "Modern Mathematics": ["A bag holds three red and two blue balls. Two are drawn without replacement. What is the probability that both are blue?", "The first blue has probability 2/5. After it is removed, only one blue ball remains among four. Multiply the conditional probabilities: (2/5) × (1/4) = 1/10."],
-  "Data Interpretation": ["Branch A had 80 orders last month and 100 this month. Branch B went from 200 to 230. Which grew faster in percentage terms?", "Divide each increase by that branch’s own starting total. A grew by 20/80 = 25%; B grew by 30/200 = 15%. B added more orders, while A had the greater percentage growth."],
-  "Figure Series": ["An arrow points ↑, then ↗, then →, then ↘. Continue the same rotation.", "Each frame turns 45° clockwise. The next 45° turn takes ↘ to ↓. Compare consecutive orientations to distinguish a constant turn from an alternating reflection."],
-  "Figure Analogy": ["In a pair, an arrow changes from ↑ to → by a quarter-turn clockwise. Apply the same transformation to ←.", "Track the arrowhead through the turn. A left-pointing arrow turns upward after 90° clockwise. The transformed figure is ↑."],
-  "Figure Classification": ["Three outline shapes have 3, 4 and 5 straight sides. A fourth shape is a circle. Which shape differs under the rule ‘bounded only by straight segments’?", "The triangle, quadrilateral and pentagon all satisfy the boundary rule. The circle has a curved boundary throughout. Its size and position do not affect the classification."],
-  "Mirror and Water Images": ["An arrow points ↗. Predict its reflection in a vertical mirror on its right, then its reflection in a horizontal water line below it, each from the original.", "The vertical mirror reverses left and right, giving ↖. The water line reverses up and down, giving ↘. Check which component lies perpendicular to the reflecting line."],
-  "Paper Folding and Cutting": ["Fold a square in half vertically. Punch one hole through both layers, away from the crease. What appears on unfolding?", "Unfolding reflects the hole across the crease. Two holes appear, at the same height and at equal distances on opposite sides. A punch on the crease would produce a different count."],
-  "Embedded Figures": ["A target is an L made of two perpendicular segments. In a larger drawing, can a segment continue past the L’s corner?", "If the instructions ask whether the L is embedded, trace the two required segments from their common corner. An extra line continuing beyond that corner does not erase the target. Preserve its angle and required lengths."],
-  "Cubes and Dice": ["A cube is painted on all faces, then cut into 27 equal smaller cubes. How many have exactly two painted faces?", "Two painted faces identify edge pieces away from the corners. Each long edge has three small cubes; removing both corners leaves one per edge. Twelve edges give 12 such cubes."],
-  "Counting Figures": ["A square is divided by one vertical and one horizontal midline. How many axis-aligned squares are present?", "Count by side length. There are four small squares and one square formed by the outer boundary. The total is 5. Rectangles spanning just two adjacent cells have unequal side lengths."],
-  "Figure Matrix": ["In each row, the third cell combines the symbols in the first two, retaining one copy of each. A row begins with {○, △} and {△, □}. What belongs in its third cell?", "Apply the stated rule to each symbol. The triangle occurs twice but survives once. The result is {○, △, □}. Removing the shared triangle would apply a different rule."],
-  "Figure Completion": ["A horizontal line enters a missing tile at the midpoint of its left edge. The surrounding pattern continues straight across the tile. Where must it leave?", "A horizontal continuation reaches the midpoint of the right edge. Match both the entry point and the direction; a diagonal joining the same left edge to a corner would break the line."],
-  "Pattern Assembly": ["Two identical right isosceles triangles each have perpendicular legs of 3 cm. Can they form a square? What would its area be?", "Join their hypotenuses, placing the right angles on opposite sides of the join. The four exposed legs form a square of side 3 cm. Its area is 9 cm², equal to twice the triangular area of 4.5 cm²."]
+  "Series": {
+    "question": "6, 10, 18, 34, 66, … What comes next?",
+    "solution": "The terms almost double. Writing the gaps makes the rule exact: 4, 8, 16, 32. Each gap doubles, so the next gap is 64. Add it to the last term: 66 + 64 = 130.",
+    "followUp": "Try the same rule on 7, 10, 16, __, 52. Which number fits both sides?",
+    "reasoning": "The gaps start at 3 and 6. Add 12 to 16 to get 28. The next gap must be 24, and 28 + 24 lands on 52. A middle blank lets you check your rule twice."
+  },
+  "Alphabet Test": {
+    "question": "Which letter is five places to the left of the sixth letter from the right?",
+    "solution": "Translate both directions into positions from the left. The sixth letter from the right is at 27 − 6 = 21 (U). Move five positions left to 16 (P). The starting letter counts as position zero for the move.",
+    "followUp": "What changes if the question says ‘five places to the right of U’?",
+    "reasoning": "Start at U (21) and make five moves, landing on Z (26). Counting U as the first move would land one letter early."
+  },
+  "Number Test": {
+    "question": "Reverse 407, then subtract the sum of its original digits. What remains?",
+    "solution": "Reversing all three positions gives 704. The middle zero still occupies a place. The digit sum is 4 + 0 + 7 = 11. Subtract once: 704 − 11 = 693.",
+    "followUp": "A three-place code reads 470. How does reversing it differ from reversing the integer 470?",
+    "reasoning": "The code becomes 074 because all three slots matter. The reversed integer is 74. Check whether the question asks for a code or a numerical value."
+  },
+  "Missing Character": {
+    "question": "Each row uses the same rule, a × b plus a fixed constant. (3, 4) gives 14 and (5, 2) gives 12. What does (6, 3) give?",
+    "solution": "Subtract the product from each output. Both 14 − 12 and 12 − 10 give 2, so the rule is a × b + 2. The missing output is 18 + 2 = 20.",
+    "followUp": "Would the rule ‘multiply and add 2’ still fit if the second row gave 14 rather than 12?",
+    "reasoning": "The first row requires an adjustment of 2. For the changed row, 14 − (5 × 2) = 4. A fixed adjustment must agree in every completed row."
+  },
+  "Analogy": {
+    "question": "Thermometer is to temperature as barometer is to what?",
+    "solution": "Read the relation as a sentence: the first instrument measures the second quantity. A barometer measures atmospheric pressure. Weather is related to a barometer, but it is too broad to preserve the relation.",
+    "followUp": "For ‘stethoscope : doctor’, would ‘thermometer : temperature’ preserve the relationship?",
+    "reasoning": "A doctor uses a stethoscope. Temperature is a quantity that a thermometer measures. For an instrument–user pair, ‘chisel : sculptor’ keeps both the relationship and its direction."
+  },
+  "Classification": {
+    "question": "Which value is different: 16, 25, 36, 48, 64?",
+    "solution": "Four values are the squares of 4, 5, 6 and 8. The remaining value, 48, lies between 6² and 7². An odd–even split would leave several exceptions.",
+    "followUp": "A fifth number, 49, joins the four square numbers. Can ‘even’ identify their shared property?",
+    "reasoning": "25 and 49 are odd. Squaring an integer describes every member of the group, including both odd and even values."
+  },
+  "Coding-Decoding": {
+    "question": "A code shifts every letter forward two places and wraps after Z. How is YAK written?",
+    "solution": "Apply the operation separately to each position: Y → A, A → C, K → M. Keep the original order. The code is ACM.",
+    "followUp": "A different code sends CAT to DBU and HEN to IFO. Use the same fixed shift to decode EPH.",
+    "reasoning": "Both samples move each letter one place forward. To decode, move backward: E to D, P to O, H to G. Encoding DOG again gives EPH."
+  },
+  "Blood Relations": {
+    "question": "Meera says, ‘Ravi is the son of my mother’s only daughter.’ How is Ravi related to Meera?",
+    "solution": "Meera is a daughter of her mother. Since that mother has only one daughter, the phrase refers to Meera herself. Ravi is therefore Meera’s son.",
+    "followUp": "Meera instead says ‘Ravi is the son of one of my mother’s daughters.’ Is Ravi necessarily her son?",
+    "reasoning": "The daughter could be Meera or her sister. Ravi could therefore be her son or her nephew. The word ‘only’ settled the original question."
+  },
+  "Direction Sense": {
+    "question": "Walk 8 m east, 6 m north and 4 m west. How far are you from the start?",
+    "solution": "Combine movements on the same axis first. The endpoint is 4 m east and 6 m north. Straight-line distance is √(4² + 6²) = 2√13 m. The 18 m walked answers a different question.",
+    "followUp": "For the same walk, what is the shortest return trip if movement is restricted to north–south and east–west streets on an unobstructed grid?",
+    "reasoning": "The return needs 4 m west and 6 m south, totalling 10 m. The diagonal distance applies only when a straight route is allowed."
+  },
+  "Ranking and Ordering": {
+    "question": "Reva is 8th from the front and 11th from the back in the same queue. How many people are there?",
+    "solution": "Seven people stand ahead of Reva and ten behind. Count her once: 7 + 1 + 10 = 18. Adding the two ranks directly counts Reva twice.",
+    "followUp": "In that same queue of 18, Reva swaps with the person two places behind her. What is her new rank from the back?",
+    "reasoning": "Her front rank moves from 8 to 10. Count the new position once: 18 − 10 + 1 = 9th from the back."
+  },
+  "Seating Arrangements": {
+    "question": "Four people face north in a row. D is at the right end. A is immediately left of B. C is left of A. Who is second from the left?",
+    "solution": "Reserve seat 4 for D. Treat AB as a block. It cannot occupy seats 1–2 because C must precede it. The order is C, A, B, D, so A is second.",
+    "followUp": "Keep D at the right end and C left of A. If A only has to sit somewhere left of B, can B now sit second?",
+    "reasoning": "C must precede A, and A must precede B. Two people must therefore sit before B. Seats 1–3 read C, A, B even after the adjacency clue is weakened."
+  },
+  "Puzzles": {
+    "question": "Three boxes occupy three shelves, one per shelf. Blue is below red. Green is above red. Which box is in the middle?",
+    "solution": "Link the two comparisons through red. From bottom to top the only order is blue, red, green. The middle box is red. No separate arrangement needs to be guessed.",
+    "followUp": "Replace ‘green is above red’ with ‘green is above blue’. Which shelf is now fixed?",
+    "reasoning": "Blue must sit below both other boxes, so it occupies the bottom shelf. Either red or green can occupy the middle. Write both valid orders before fixing a colour there."
+  },
+  "Machine Input-Output": {
+    "question": "Each step moves the smallest remaining number to the front of the unsorted part, preserving the others’ order. Start with 9, 5, 2, 7. What is step 2?",
+    "solution": "Step 1 fixes 2 and leaves 9, 5, 7 in their original order. Step 2 fixes 5 immediately after 2. The result is 2, 5, 9, 7. Sorting the whole row would go one step too far.",
+    "followUp": "Keep the same rule but start with 2, 9, 5, 7. What is the row after the first two passes, counting a pass even when the minimum is already in place?",
+    "reasoning": "Pass 1 fixes the leading 2. Pass 2 moves 5 ahead of 9 and preserves the remaining order. The row is 2, 5, 9, 7."
+  },
+  "Syllogism": {
+    "question": "All poets are readers. Some editors are poets. Must some editors be readers?",
+    "solution": "Take one person from the stated overlap between editors and poets. Every poet belongs to the readers, so that person is an editor who reads. The conclusion follows; nothing establishes that all editors read.",
+    "followUp": "Change ‘some editors are poets’ to ‘some editors are readers’. Must any editor now be a poet?",
+    "reasoning": "Imagine a reading club with a poet and a different member who edits books. Neither does the other’s job. Both premises hold, yet the groups can be disjoint."
+  },
+  "Inequalities": {
+    "question": "Given A ≥ B, B > C and C = D, what follows about A and D?",
+    "solution": "Substitute D for C to obtain A ≥ B > D. Even when A equals B, B still exceeds D. Thus A > D in every permitted case.",
+    "followUp": "Replace B > C with B ≥ C. Which comparison between A and D survives?",
+    "reasoning": "The chain gives A ≥ D. Setting all four values to 5 satisfies every relation, so equality is possible. A strict link was needed to force A > D."
+  },
+  "Statement and Conclusion": {
+    "question": "Every shortlisted applicant submitted a portfolio. Dev submitted a portfolio. Must Dev be shortlisted?",
+    "solution": "The statement gives a requirement for being shortlisted. It permits applicants who submitted a portfolio and were later rejected. Dev could be one of them, so the conclusion does not follow.",
+    "followUp": "Dev did not submit a portfolio. What can you conclude about shortlisting?",
+    "reasoning": "Shortlisting requires a portfolio. Dev lacks the requirement, so Dev was not shortlisted. This reasoning follows the implication backwards only after negating its consequence."
+  },
+  "Statement and Assumption": {
+    "question": "A clinic proposes reducing missed visits by texting reminders. What must be possible for the mechanism to work?",
+    "solution": "At least some patients who would otherwise miss visits must receive and act on a reminder. If none can, texting cannot cause the proposed reduction. Universal phone ownership is a stronger condition than the plan needs.",
+    "followUp": "Does the reminder plan require every patient to have a personal smartphone?",
+    "reasoning": "A patient could read a reminder on a shared phone. The plan can still work for some patients. Test an alleged assumption by asking whether the plan could work without it."
+  },
+  "Statement and Arguments": {
+    "question": "A library is considering Sunday opening. Which evidence bears more directly on the decision: requests from weekday workers, or the colour of the entrance?",
+    "solution": "Requests from workers identify potential unmet demand on Sundays. Entrance colour says nothing about demand or operating cost. Relevant demand evidence supports a trial, though it cannot establish its final cost-effectiveness.",
+    "followUp": "Sunday opening would cost ₹6,000 per day. Does this fact weaken the claim that weekday workers want Sunday access?",
+    "reasoning": "Cost matters to the decision to open. It gives no evidence about workers’ preferences. Identify the particular claim an argument is meant to support or weaken."
+  },
+  "Course of Action": {
+    "question": "A lab finds two reports with the same patient name but different identifiers. What should it check before combining the records?",
+    "solution": "Compare the original identifiers and specimen records. Two people can share a name. Verifying identity addresses the observed discrepancy while preserving both original reports.",
+    "followUp": "The two records have the same name, and one identifier is unreadable. What is the next proportionate action?",
+    "reasoning": "Keep the records separate and verify the unreadable identifier against the original source. A matching name alone leaves two plausible identities."
+  },
+  "Cause and Effect": {
+    "question": "Umbrella sales and traffic delays both rise on rainy days. Does the observation show that buying umbrellas causes delays?",
+    "solution": "Rain can increase umbrella purchases and independently slow traffic. This common cause fits the observation. The association alone cannot identify a causal effect of purchases on travel time.",
+    "followUp": "If umbrella purchases and traffic delays both fall on dry days, does this eliminate rain as a common cause?",
+    "reasoning": "It fits the common-cause explanation. To investigate a separate effect of purchases, compare conditions with similar rainfall and different purchase levels."
+  },
+  "Critical Reasoning": {
+    "question": "A shop credits a new display for higher sales. It also cut prices that week. What comparison would help isolate the display’s effect?",
+    "solution": "Compare otherwise similar stores during the same period at the same price, with only some using the display. Holding price constant addresses the competing explanation.",
+    "followUp": "Both stores use the same display. One also cuts prices. Can comparing their sales isolate the effect of the display?",
+    "reasoning": "The display is shared, while price varies. Any difference could arise from price or other store differences. The feature under investigation must vary across comparable groups."
+  },
+  "Venn Diagrams": {
+    "question": "In a group of 50, 30 study Hindi, 25 study Marathi and 10 study both. How many study neither?",
+    "solution": "Adding the two subject totals counts the 10 bilingual students twice. At least one subject: 30 + 25 − 10 = 45. Neither: 50 − 45 = 5.",
+    "followUp": "In the same group, how many students study exactly one of the two languages?",
+    "reasoning": "Hindi only: 30 − 10 = 20. Marathi only: 25 − 10 = 15. Add the two separate regions to get 35. The 10 bilingual students belong in neither ‘only’ region."
+  },
+  "Data Sufficiency": {
+    "question": "What is x? Statement I gives x² = 16. Statement II gives x < 0. Which information is sufficient?",
+    "solution": "I permits x = 4 or −4. II permits many negative numbers. Taken together they leave only −4. Each statement alone is insufficient.",
+    "followUp": "Keep Statement I, x² = 16, but change the question to ‘Is x nonzero?’ Is I alone sufficient?",
+    "reasoning": "Both possible values, 4 and −4, give the same answer: yes. A yes/no question can be settled even when the exact value is unknown."
+  },
+  "Clocks and Calendars": {
+    "question": "What is the smaller angle between the clock hands at 3:30?",
+    "solution": "The minute hand is at 180°. The hour hand advances half a degree per minute, reaching 90° + 15° = 105°. Their separation is 75°.",
+    "followUp": "Ten minutes later, at 3:40, how much larger is the smaller angle?",
+    "reasoning": "The minute hand gains 6° − 0.5° = 5.5° per minute on the hour hand. Here the separation grows from 75° to 130°, an increase of 55°."
+  },
+  "Mathematical Operations": {
+    "question": "Define a ★ b = 2a − b. Find 3 ★ (4 ★ 1).",
+    "solution": "Evaluate the bracket first: 4 ★ 1 = 8 − 1 = 7. Then 3 ★ 7 = 6 − 7 = −1. The operation depends on which number occupies each position.",
+    "followUp": "Keep a ★ b = 2a − b. What does (3 ★ 4) ★ 1 give?",
+    "reasoning": "The inner pair gives 2 × 3 − 4 = 2. Then 2 ★ 1 = 3. Changing the brackets changes which value occupies each input slot."
+  },
+  "Logical Sequence of Words": {
+    "question": "Place submission, acceptance and review in order when a journal accepts a paper only after reviewing the submitted version.",
+    "solution": "The review requires a submission, and acceptance requires a completed review. Chaining those prerequisites gives submission → review → acceptance.",
+    "followUp": "Payment and identity verification must both finish before dispatch. Must payment happen first?",
+    "reasoning": "No. Either step can happen first. Both must lead to dispatch, but no clue orders the two prerequisites. Write the two arrows separately and leave their relative order open."
+  },
+  "Selection and Distribution": {
+    "question": "Choose a two-person team from four analysts and three designers. Exactly one member must be a designer. How many teams qualify?",
+    "solution": "Choose one of three designers and one of four analysts. Every qualifying team is counted once by those two choices, giving 3 × 4 = 12 teams.",
+    "followUp": "The same two-person team also needs a lead. Either member may lead. How many assignments qualify?",
+    "reasoning": "There are 12 possible teams. Each has two choices for lead, giving 24 assignments. Naming a role makes two arrangements of the same people count separately."
+  },
+  "Games and Tournaments": {
+    "question": "Six teams each play every other team once. How many matches take place?",
+    "solution": "Each of six teams has five opponents, giving 30 team appearances. Each match accounts for two appearances, so the schedule contains 15 matches.",
+    "followUp": "With six teams, what changes if each hosts every other team once?",
+    "reasoning": "Home and away are distinct fixtures. Each team hosts five matches, giving 6 × 5 = 30. Every match now has exactly one designated host."
+  },
+  "Routes and Networks": {
+    "question": "Route A–B–D costs 5 + 7. Route A–C–D costs 4 + 6, with a one-time fee of 3 via C. Which route costs less?",
+    "solution": "Calculate the complete cost of each route. Via B it is 12. Via C it is 4 + 6 + 3 = 13. The route with the cheaper first leg costs more overall.",
+    "followUp": "At what one-time fee via C would the two routes have equal cost?",
+    "reasoning": "Via B costs 12. Before the fee, via C costs 10. The difference is 2, so a fee of 2 makes the totals equal."
+  },
+  "Binary Logic": {
+    "question": "Exactly one of two statements is true. A says ‘B is true.’ B says ‘The coin shows heads.’ Can these statements meet the condition?",
+    "solution": "If B is true, A is also true. If B is false, A is also false. Their truth values always agree, so neither possible coin face makes exactly one statement true.",
+    "followUp": "Suppose A instead says ‘B is false’. Keep B’s statement about heads. Can exactly one now be true?",
+    "reasoning": "If the coin shows heads, B is true and A is false. If it shows tails, B is false and A is true. The truth-count condition alone leaves both coin faces possible."
+  },
+  "Reading Comprehension": {
+    "question": "‘Weekday borrowing rose after the library extended its hours. Weekend borrowing was unchanged.’ Which claim can you support directly?",
+    "solution": "The passage supports an increase in weekday borrowing during the later period. It supplies neither a cause for the increase nor evidence of a weekend increase. Preserve both the time period and the group when paraphrasing.",
+    "followUp": "Which word changes the claim in ‘Extended hours caused weekday borrowing to rise’?",
+    "reasoning": "‘Caused’ adds an explanation. The passage gives the sequence of events using ‘after’. Weekday borrowing might also have risen for another reason."
+  },
+  "Vocabulary": {
+    "question": "‘The manager was candid about the delay, explaining both its cause and its cost.’ What does candid mean here?",
+    "solution": "The explanation openly acknowledges an inconvenient fact. Candid therefore means frank. It describes how the manager communicated, rather than how quickly the delay was resolved.",
+    "followUp": "Would ‘blunt’ preserve the full meaning of ‘candid’ in the manager’s statement?",
+    "reasoning": "Both can describe openness. ‘Blunt’ additionally suggests directness that may feel abrupt. The sentence supplies evidence for honesty and gives no clue about harsh delivery."
+  },
+  "Grammar": {
+    "question": "Choose the verb: ‘Each of the proposals ___ a separate budget.’",
+    "solution": "The subject is the singular word each. The plural proposals sits inside an of-phrase. Remove that phrase to hear the agreement: ‘Each has a separate budget.’",
+    "followUp": "Change the subject to ‘Both of the proposals’. Which verb fits now?",
+    "reasoning": "‘Both have separate budgets.’ The head changes from singular ‘each’ to plural ‘both’. The same nearby plural noun, ‘proposals’, appears in each version."
+  },
+  "Sentence Correction": {
+    "question": "Repair the sentence: ‘After reviewing the invoices, the error was obvious to Anaya.’",
+    "solution": "The opening phrase needs a subject who can review invoices. Put Anaya immediately after it: ‘After reviewing the invoices, Anaya spotted the error.’ The revision identifies who did the reviewing.",
+    "followUp": "Can ‘After Anaya reviewed the invoices, the error became obvious’ stand as written?",
+    "reasoning": "Yes. ‘Anaya reviewed’ gives the opening clause its own subject. In ‘After reviewing’, the reader instead looks to the subject of the main clause for the reviewer."
+  },
+  "Para Jumbles": {
+    "question": "A: This shortage delayed repairs. B: The depot ran out of spare valves. C: Staff then borrowed valves from a nearby depot. What is the most coherent order?",
+    "solution": "B introduces the shortage that A refers to. C supplies the response to the delay. The order B–A–C gives each reference a clear antecedent and preserves the sequence of events.",
+    "followUp": "Insert ‘The missing valves were used in the pressure system’ immediately after B. Does ‘this shortage’ still make sense in A?",
+    "reasoning": "Yes. B still introduces the shortage, and the inserted detail stays on topic. A reference can establish which sentence comes earlier without proving the two must be adjacent."
+  },
+  "Para Completion": {
+    "question": "‘The trial lowered electricity use in winter. Summer demand follows a different pattern. Before adopting the policy year-round, the board should …’ Complete the reasoning.",
+    "solution": "The unresolved issue is whether the result transfers to summer. A suitable ending is ‘test its effect during summer as well’. An unconditional claim of annual savings exceeds the evidence.",
+    "followUp": "Would ‘expand the trial to more winter sites’ resolve the concern in the final sentence?",
+    "reasoning": "More winter sites address geographic coverage. The stated uncertainty concerns summer demand. A fitting completion answers that specific open question."
+  },
+  "Para Summary": {
+    "question": "‘Buses ran more frequently after the timetable change. Crowding eased on two routes but remained severe on the busiest route.’ Summarise the finding.",
+    "solution": "‘More frequent service eased crowding on some routes, while the busiest route remained crowded.’ This keeps the overall change and its qualification. Claiming that crowding disappeared loses the central contrast.",
+    "followUp": "Which word breaks this summary: ‘More frequent buses eased crowding throughout the network’?",
+    "reasoning": "‘Throughout’ includes the busiest route. The passage explicitly says it remained severely crowded. Keep the qualification even in a short summary."
+  },
+  "Odd Sentence Out": {
+    "question": "A describes a bridge closure. B explains the safety inspection that prompted it. C lists the mayor’s favourite novels. D gives the reopening date. Which sentence breaks the paragraph?",
+    "solution": "A, B and D form a sequence about the closure, its cause and its duration. C creates an unrelated literary topic. A shared town or person would not give it a role in this paragraph.",
+    "followUp": "Would a sentence about the mayor belong if it announced the date when the bridge would reopen?",
+    "reasoning": "Yes. It would give the bridge-closure story an outcome. Judge the sentence by the job it does in the paragraph, even when it mentions the same person as a distractor."
+  },
+  "Fill in the Blanks": {
+    "question": "‘Despite the initial setback, the team remained ___ and revised its plan.’ Which fits better: resolute or indifferent?",
+    "solution": "Despite signals that the setback did not weaken the team’s commitment. Revising the plan is evidence of continued effort. Resolute fits both clues; indifferent would imply a lack of concern.",
+    "followUp": "Change the ending to ‘the team abandoned the project at the first obstacle’. Does ‘resolute’ still fit?",
+    "reasoning": "Abandoning the project at the first obstacle undermines the evidence of determination. Read the action after the blank before committing to a word."
+  },
+  "Critical Reading": {
+    "question": "‘The sample came from one district, so the results may not describe the entire state.’ What role does the first clause play?",
+    "solution": "The sampling detail is evidence for the second clause, which limits the conclusion’s scope. The author questions statewide generalisation while leaving the district observations intact.",
+    "followUp": "A summary says ‘The study’s results are wrong.’ Which part of the passage would justify that judgement?",
+    "reasoning": "None. Sampling one district limits generalisation. It gives no evidence of an error in the observations within that district."
+  },
+  "Arithmetic": {
+    "question": "A ₹1,000 price rises by 20% and then falls by 20%. What is the final price?",
+    "solution": "The rise adds ₹200, taking the price to ₹1,200. The reduction uses this new base: 20% of ₹1,200 is ₹240. The final price is ₹960, a net decrease of 4%.",
+    "followUp": "A earns 25% more than B. By what percentage does B earn less than A?",
+    "reasoning": "Take B = ₹100 and A = ₹125. The gap stays ₹25. The second comparison uses A as its base, so 25 ÷ 125 × 100 = 20%."
+  },
+  "Number Systems": {
+    "question": "What is the exponent of 11 in 63 factorial?",
+    "solution": "Each of 11, 22, 33, 44 and 55 contributes one factor of 11. The next power, 121, exceeds 63, so no term contributes another copy. The exponent is 5; the largest power dividing 63! is 11⁵.",
+    "followUp": "What changes when you count factors of 11 in 121! instead?",
+    "reasoning": "There are eleven multiples of 11. The last one, 121 = 11 × 11, contributes an extra factor. The exponent is 11 + 1 = 12."
+  },
+  "Algebra": {
+    "question": "Solve √(x + 1) = x − 1 over the real numbers.",
+    "solution": "The right side must be nonnegative, so x ≥ 1. Squaring gives x + 1 = x² − 2x + 1, hence x(x − 3) = 0. Zero violates the domain. Three satisfies the original equation: √4 = 2.",
+    "followUp": "Why does x = 0 satisfy the squared equation but fail in the original one?",
+    "reasoning": "At zero, the original sides are 1 and −1. Their squares agree even though their signs differ. Check each candidate in the original, unsquared equation."
+  },
+  "Geometry": {
+    "question": "Two interior angles of a triangle are 48° and 67°. Find the exterior angle adjacent to its third interior angle.",
+    "solution": "The third interior angle is 180° − 48° − 67° = 65°. Its adjacent exterior angle is 115°. As a check, the two remote interior angles add to the same 115°.",
+    "followUp": "Is the exterior angle at the 48° vertex also 115°?",
+    "reasoning": "Its adjacent interior angle is now 48°. A straight line gives 180° − 48° = 132°. Identify the vertex before selecting the two remote angles."
+  },
+  "Mensuration": {
+    "question": "A closed rectangular box measures 3 cm by 4 cm by 5 cm. What area of material covers all six faces?",
+    "solution": "The three distinct face areas are 12, 20 and 15 cm². Each occurs twice, so the surface area is 2 × (12 + 20 + 15) = 94 cm². Multiplying all three lengths would give volume.",
+    "followUp": "The 3 cm by 4 cm face is the lid. How much material covers the box if that lid is removed?",
+    "reasoning": "Subtract one face of area 3 × 4 = 12 cm² from 94 cm². The other five faces use 82 cm². The base of the same size still counts."
+  },
+  "Modern Mathematics": {
+    "question": "A bag holds three red and two blue balls. Two are drawn without replacement. What is the probability that both are blue?",
+    "solution": "The first blue has probability 2/5. After it is removed, only one blue ball remains among four. Multiply the conditional probabilities: (2/5) × (1/4) = 1/10.",
+    "followUp": "If the first ball is replaced and the bag remixed before drawing again, what is the probability of two blues?",
+    "reasoning": "Each draw has two blue balls among five. Multiply 2/5 by 2/5 to get 4/25. Replacement determines the second denominator and numerator."
+  },
+  "Data Interpretation": {
+    "question": "Branch A had 80 orders last month and 100 this month. Branch B went from 200 to 230. Which grew faster in percentage terms?",
+    "solution": "Divide each increase by that branch’s own starting total. A grew by 20/80 = 25%; B grew by 30/200 = 15%. B added more orders, while A had the greater percentage growth.",
+    "followUp": "What share of the combined increase came from Branch B?",
+    "reasoning": "A added 20 and B added 30, so the combined increase was 50. B contributed 30/50 = 60%. The question asks about the increase across branches, so B’s original 200 orders never enter the denominator."
+  },
+  "Figure Series": {
+    "question": "The arrow and the dot move independently. Predict both features in frame 5.",
+    "panels": [
+      "shape:●·· / ·↑· / ···",
+      "shape:··● / ·→· / ···",
+      "shape:··· / ·↓· / ··●",
+      "shape:··· / ·←· / ●··",
+      "?"
+    ],
+    "solution": "Track the centre first. The arrow makes a quarter-turn clockwise each time: up, right, down, left, then up. The dot visits the corners clockwise: top left, top right, bottom right, bottom left, then top left. Frame 5 therefore has an upward arrow and a top-left dot.",
+    "followUp": "A choice shows an upward arrow with a top-right dot. What rules it out?",
+    "reasoning": "It matches the arrow but repeats the dot position from frame 2. From bottom left, one clockwise step takes the dot to top left. Both features must match in the same frame."
+  },
+  "Figure Analogy": {
+    "question": "In a pair, an arrow changes from ↑ to → by a quarter-turn clockwise. Apply the same transformation to ←.",
+    "solution": "Track the arrowhead through the turn. A left-pointing arrow turns upward after 90° clockwise. The transformed figure is ↑.",
+    "followUp": "If the example pair is now ↑ to ← by a quarter-turn, what should happen to →?",
+    "reasoning": "The turn is now anticlockwise. Applying the same quarter-turn to → gives ↑. Follow the direction of the turn as well as its size.",
+    "panels": [
+      "shape:↑",
+      "shape:→",
+      "shape:←",
+      "?"
+    ]
+  },
+  "Figure Classification": {
+    "question": "Three outline shapes have 3, 4 and 5 straight sides. A fourth shape is a circle. Which shape differs under the rule ‘bounded only by straight segments’?",
+    "solution": "The triangle, quadrilateral and pentagon all satisfy the boundary rule. The circle has a curved boundary throughout. Its size and position do not affect the classification.",
+    "followUp": "The circle is replaced by a shape with four straight sides and one curved side. Which figure now fails the original rule?",
+    "reasoning": "The replacement still fails. One curved side is enough to break ‘bounded only by straight segments’. Counting its straight sides alone misses that condition."
+  },
+  "Mirror and Water Images": {
+    "question": "The dot sits at the top left of a square grid. Where does it appear in a vertical mirror to the right? Where does it appear in a horizontal water reflection below? Start each time with the original grid.",
+    "solution": "For the vertical mirror, keep the row and reverse the column. The dot moves to the top right. For the water reflection, keep the column and reverse the row. The dot moves to the bottom left.",
+    "followUp": "Start at ↗. This time apply the vertical reflection first and the horizontal reflection to its result. Where does the arrow point?",
+    "reasoning": "The first reflection gives ↖. The second changes its upward component to downward, giving ↙. Applying both reflections in sequence produces a half-turn.",
+    "panels": [
+      "shape:●·· / ··· / ···",
+      "?"
+    ]
+  },
+  "Paper Folding and Cutting": {
+    "question": "Fold a square in half vertically. Punch one hole through both layers, away from the crease. What appears on unfolding?",
+    "solution": "Unfolding reflects the hole across the crease. Two holes appear, at the same height and at equal distances on opposite sides. A punch on the crease would produce a different count.",
+    "followUp": "Where would a single point punch exactly on the vertical crease appear after opening?",
+    "reasoning": "Its reflected position coincides with the original. Count one distinct position on the crease. Off the crease, the two reflected positions are separate."
+  },
+  "Embedded Figures": {
+    "question": "A target is an L made of two perpendicular segments. In a larger drawing, can a segment continue past the L’s corner?",
+    "solution": "If the instructions ask whether the L is embedded, trace the two required segments from their common corner. An extra line continuing beyond that corner does not erase the target. Preserve its angle and required lengths.",
+    "followUp": "Suppose a candidate drawing has the right arm lengths but the angle between them is 60°. Can rotating it produce the required L?",
+    "reasoning": "Rotation preserves the angle. The target requires 90°, so that candidate fails even if both lengths match."
+  },
+  "Cubes and Dice": {
+    "question": "A cube is painted on all faces, then cut into 27 equal smaller cubes. How many have exactly two painted faces?",
+    "solution": "Two painted faces identify edge pieces away from the corners. Each long edge has three small cubes; removing both corners leaves one per edge. Twelve edges give 12 such cubes.",
+    "followUp": "If the painted cube is cut four small cubes along each edge, how many pieces have exactly two painted faces?",
+    "reasoning": "Each edge contains two pieces after its two corners are removed. The twelve edges therefore contribute 12 × 2 = 24 distinct pieces."
+  },
+  "Counting Figures": {
+    "question": "A square is divided by one vertical and one horizontal midline. How many axis-aligned squares are present?",
+    "solution": "Count by side length. There are four small squares and one square formed by the outer boundary. The total is 5. Rectangles spanning just two adjacent cells have unequal side lengths.",
+    "followUp": "On the same 2 × 2 grid, how many axis-aligned rectangles are there if squares also count?",
+    "reasoning": "Choose 2 of the 3 vertical grid lines and 2 of the 3 horizontal lines. That gives 3 × 3 = 9 rectangles: the five squares and four non-square rectangles."
+  },
+  "Figure Matrix": {
+    "question": "In each row, the third cell combines the symbols in the first two, retaining one copy of each. A row begins with {○, △} and {△, □}. What belongs in its third cell?",
+    "solution": "Apply the stated rule to each symbol. The triangle occurs twice but survives once. The result is {○, △, □}. Removing the shared triangle would apply a different rule.",
+    "followUp": "Use the same two cells but change the rule to ‘keep only symbols appearing in exactly one input’. What survives?",
+    "reasoning": "The shared △ disappears. ○ belongs only to the first input and □ only to the second. The output is {○, □}."
+  },
+  "Figure Completion": {
+    "question": "A horizontal line enters a missing tile at the midpoint of its left edge. The surrounding pattern continues straight across the tile. Where must it leave?",
+    "solution": "A horizontal continuation reaches the midpoint of the right edge. Match both the entry point and the direction; a diagonal joining the same left edge to a corner would break the line.",
+    "followUp": "A second line enters the tile at the top midpoint and must continue vertically. Is a tile with only the original horizontal line sufficient?",
+    "reasoning": "It matches the left and right joins but leaves the top join broken. Both straight continuations are required, producing a crossing at the centre."
+  },
+  "Pattern Assembly": {
+    "question": "Two identical right isosceles triangles each have perpendicular legs of 3 cm. Can they form a square? What would its area be?",
+    "solution": "Join their hypotenuses, placing the right angles on opposite sides of the join. The four exposed legs form a square of side 3 cm. Its area is 9 cm², equal to twice the triangular area of 4.5 cm².",
+    "followUp": "Join the two triangles along a leg instead of the hypotenuse. Could this arrangement still be a square?",
+    "reasoning": "Both hypotenuses would lie on the outside, along with the remaining legs. Those lengths differ. The pieces still cover 9 cm², so matching the area alone cannot identify the outline."
+  }
 }

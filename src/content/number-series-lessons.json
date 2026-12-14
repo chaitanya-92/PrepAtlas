@@ -1,11 +1,11 @@
 {
   "1A-1": {
-    "explanation": "A constant amount is added at each step. Imagine depositing the same ₹7 every day: the balance increases linearly, not proportionally.",
+    "explanation": "A fixed addition produces equal gaps. From 18 to 31 the jump is 13. Write the jumps between the terms so you can test whether the same rule survives the blank.",
     "shortcut": "Find any two adjacent gaps; if they agree, check the remaining gaps. This does not work if the gaps themselves change.",
     "variant": {
       "question": "18, 31, 44, ?, 70",
       "answer": "57",
-      "solution": "31−18=13; 44+13=57; 57+13=70."
+      "solution": "18 to 31 and 31 to 44 both add 13. Adding 13 to 44 gives 57. Check from the other side: 70 − 13 also gives 57."
     },
     "check": {
       "question": "−9, −2, 5, 12, ?",

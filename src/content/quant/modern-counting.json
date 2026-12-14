@@ -14,7 +14,7 @@
         "seconds": 30,
         "example": "A library has 5 distinct maths books, 7 distinct reasoning books and 7 distinct English books, in disjoint categories. Choose exactly one book. How many choices?",
         "answer": "19",
-        "solution": "Exactly one category: 5+7+7=19.",
+        "solution": "A single book must come from exactly one shelf. The shelves are disjoint, so add their counts: 5 + 7 + 7 = 19. Multiplying 5 × 7 × 7 would count a different task, selecting one book from each of the three shelves.",
         "variant": {
           "question": "A commuter can choose one of 6 bus services or 9 train services, all distinct. How many single-service options are there?",
           "answer": "15",

@@ -14,7 +14,7 @@
         "seconds": 35,
         "example": "All cats are mammals; all mammals are animals. All cats are animals?",
         "answer": "Yes",
-        "solution": "Subset transitivity.",
+        "solution": "Draw the cats circle inside mammals, then place mammals inside animals. Any cat must fall in both larger circles. Reversing the conclusion would wrongly place every animal inside cats.",
         "variant": {
           "question": "All pens are tools. All tools are pens?",
           "answer": "No",
@@ -244,7 +244,7 @@
         "seconds": 35,
         "example": "All A are B; some B are C. Conclusions: I some A are C; II some C are B. Which follows?",
         "answer": "II only",
-        "solution": "I can fail if A is disjoint from C; II is symmetric.",
+        "solution": "Take two people. Mira belongs only to A and B. Ravi belongs only to B and C. No one belongs to both A and C. This satisfies the premises and disproves the necessity of I.\nII always follows. Anyone who belongs to both B and C also belongs to both C and B. Only II follows.",
         "variant": {
           "question": "No A are B; all C are A. I no C are B; II all B are C. Which follows?",
           "answer": "I only",
@@ -253,7 +253,7 @@
         "advanced": {
           "question": "Some A are B; all B are C. I some A are C; II some C are A. Which follows?",
           "answer": "Both",
-          "solution": "Same overlap witness."
+          "solution": "Mark the person named by “some A are B”. Every B is a C, so this same person is both A and C. Reading that overlap in either order proves I and II."
         },
         "check": {
           "question": "Some A are B; some B are C. I some A are C; II all B are A. Which follows?",
