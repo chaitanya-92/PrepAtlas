@@ -30,3 +30,15 @@
 .collapsed .sidebar .nav.sidebar-route{justify-content:center;padding:8px 0;min-height:36px}
 .collapsed .sidebar .sidebar-mini-group+.sidebar-mini-group{border-top:1px solid var(--border);margin-top:7px;padding-top:7px}
 @media(prefers-reduced-motion:reduce){.sidebar-group-content[data-state]{animation:none}.sidebar .nav.sidebar-route{transition:none}}
+
+/* Keep navigation compact; wheel and keyboard remain available on short windows. */
+.app .sidebar{padding-top:12px;padding-bottom:4px}
+.sidebar .brand{margin-bottom:9px;min-height:36px}
+.sidebar-navigation{scrollbar-width:none;-ms-overflow-style:none;padding-bottom:2px}
+.sidebar-navigation::-webkit-scrollbar{display:none;width:0;height:0}
+.sidebar-groups{gap:3px}
+.sidebar .sidebar-group-toggle{min-height:22px;padding:2px 10px;margin-bottom:1px;font-size:10.5px}
+.sidebar-group-items,.sidebar-mini-group{gap:1px}
+.sidebar .nav.sidebar-route{min-height:31px;padding:4px 9px;font-size:13px;border-radius:7px}
+.collapsed .sidebar .nav.sidebar-route{min-height:31px;padding:4px 0}
+@media(max-height:820px){.sidebar .brand{margin-bottom:6px}.sidebar-groups{gap:1px}.sidebar .sidebar-group-toggle{min-height:19px}.sidebar .nav.sidebar-route{min-height:27px;padding-block:3px}.collapsed .sidebar .nav.sidebar-route{min-height:27px}}
