@@ -131,8 +131,8 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
           setSubject(value);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
         }}/>
         <SelectField label="Chapter" value={selectedPart?chapter+'::'+selectedPart:chapter} options={list.map(({value,label})=>({value,label}))} onChange={changeChapter}/>
-        <button disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'}</button>
-      </div>
+        </div>
+      <div className="mastery-launch"><button disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'}</button><span className="mastery-note">Untimed · practise at your own pace</span></div>
       {!focused&&!tutorial&&<div className="mastery-summary" aria-label="Mastery practice distribution">{(['E','M','C'] as const).map(b=><div key={b}><small>{b==='E'?'E · Easy':b==='M'?'M · Moderate':'C · CET level'}</small><strong>{plannedCounts[b]}</strong></div>)}</div>}
       <div className="mastery-status"><span>{focused?'Focused drill':tutorial?'Concept practice':'Mixed chapter practice'} · {count} questions · Untimed</span>{!focused&&!tutorial&&<small>Target: 10 E / 10 M / 40 C</small>}</div>
       {plan?.reason&&<p className="mastery-note" role="status">Available mix differs from the target. Actual counts are shown above.</p>}
