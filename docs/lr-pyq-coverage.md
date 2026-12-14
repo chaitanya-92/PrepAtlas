@@ -1,2 +1,31 @@
 # LR PYQ coverage
-All 30 LR chapters have source navigation. A chapter source index is not itself a scored question. 34 individually located, provider-reported PYQ practice records are registered, across 20 chapters. Source text is not republished; read it at the linked source, then select the source option letter in PrepAtlas. A separate PYQ-only action makes these questions directly accessible. Official final answer keys and reuse permissions are not established. The other chapters have external discovery links, not fabricated P labels. Offline exact imports remain unfilled.
+All 30 LR chapters have source navigation. The bank contains 44 provider-reported past-paper references across 28 chapters. A chapter source index is not itself a scored question. The scored references contain author-checked explanations and options by source letter, not copied question text. Official final keys and exact offline reuse rights are not established. Two chapters (Statement and Arguments, Binary Logic) have only archive navigation and need reliable individual references. Some source links are topic pages: locate the year, slot and question number. No offline exact PYQ imports are claimed.
+
+- Seating Arrangements: 3
+- Series: 1
+- Direction Sense: 2
+- Syllogism: 1
+- Blood Relations: 2
+- Coding-Decoding: 2
+- Analogy: 2
+- Classification: 1
+- Ranking and Ordering: 2
+- Clocks and Calendars: 2
+- Data Sufficiency: 1
+- Inequalities: 1
+- Number Test: 1
+- Statement and Conclusion: 2
+- Venn Diagrams: 1
+- Mathematical Operations: 3
+- Alphabet Test: 1
+- Statement and Assumption: 2
+- Selection and Distribution: 1
+- Course of Action: 3
+- Missing Character: 2
+- Machine Input-Output: 2
+- Games and Tournaments: 1
+- Puzzles: 1
+- Critical Reasoning: 1
+- Cause and Effect: 1
+- Logical Sequence of Words: 1
+- Routes and Networks: 1
