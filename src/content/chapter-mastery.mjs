@@ -7,19 +7,23 @@ export function exactPYQ(q){
   return q.source==='exact-pyq' && q.reviewStatus==='verified-exact' && !!p &&
     Number.isInteger(p.year) && p.year>=2000 && typeof p.shift==='string' && !!p.shift.trim() &&
     Number.isInteger(p.questionNumber) && p.questionNumber>0 &&
-    typeof p.url==='string' && /^https:\/\//.test(p.url) && p.rightsConfirmed===true;
+    typeof p.url==='string' && /^https:\/\//.test(p.url) && p.rightsConfirmed===true && typeof p.permissionEvidence==='string' && !!p.permissionEvidence.trim() &&
+    typeof p.paperEvidence==='string' && !!p.paperEvidence.trim() && typeof p.keyEvidence==='string' && !!p.keyEvidence.trim() &&
+    typeof q.prompt==='string' && !!q.prompt.trim() && Array.isArray(q.options) && q.options.length===5 &&
+    new Set(q.options.map(x=>String(x).trim().toLowerCase())).size===5 && q.options.includes(q.answer) &&
+    !q.options.every((x,i)=>String(x).trim()===String.fromCharCode(65+i)) && typeof q.solution==='string' && !!q.solution.trim();
 }
 export function linkedPYQ(q){
   const p=q.pyq;
   return q.source==='reported-pyq-practice'&&q.reviewStatus==='reference-agrees'&&!!p&&Number.isInteger(p.year)&&Number.isInteger(p.questionNumber)&&p.questionNumber>0&&typeof p.shift==='string'&&!!p.shift.trim()&&typeof p.url==='string'&&/^https:\/\//.test(p.url);
 }
-export function isPYQ(q){return exactPYQ(q)||linkedPYQ(q);}
+export function isPYQ(q){return exactPYQ(q);}
 export function masteryBand(q){
-  if(isPYQ(q))return 'C';
+  if(isPYQ(q)||linkedPYQ(q))return 'C';
   return q.difficulty==='Easy'?'E':q.difficulty==='Medium'?'M':q.difficulty==='Hard'?'C':undefined;
 }
 export function masteryLabel(q){
-  if(linkedPYQ(q))return 'P · Source-linked PYQ · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
+  if(linkedPYQ(q))return 'C · Provider-reported reconstruction · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
   if(exactPYQ(q))return 'P · Exact PYQ · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
   return ({E:'E · Easy',M:'M · Moderate',C:'C · CET-style (estimated)'})[masteryBand(q)]||'Uncalibrated';
 }

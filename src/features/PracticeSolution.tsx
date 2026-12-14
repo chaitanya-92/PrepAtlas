@@ -1,6 +1,6 @@
 import {useId,useMemo,useState} from 'react';
 import {concepts,questionSets,type DiagramSpec,type Question} from '../content';
-import {authoredSteps,isPYQ,masteryLabel} from '../content/chapter-mastery.mjs';
+import {authoredSteps,isPYQ,linkedPYQ,masteryLabel} from '../content/chapter-mastery.mjs';
 import {AnswerResult,SolutionSteps} from '../shared/StudyContent';
 import {ReasoningVisual} from './ReasoningVisual';
 import {classificationQuickSteps,conciseAuthoredSteps} from '../content/lr-option-quality.mjs';
@@ -23,7 +23,7 @@ export function WorkedPracticeSolution({question,math,diagram,displayAnswer}:{qu
     {diagram&&<ReasoningVisual spec={diagram} solution/>}
     {concept?.trap&&<div className="mastery-method"><strong>Common mistake</strong><p>{concept.trap}</p></div>}
     {simplified&&<details className="mastery-note"><summary>Original worked notes</summary><SolutionSteps text={question.solution} math={math}/></details>}
-    {isPYQ(question)&&question.pyq&&<p className="mastery-note">{masteryLabel(question)} · Source: {question.pyq.url}</p>}
+    {(isPYQ(question)||linkedPYQ(question))&&question.pyq&&<p className="mastery-note">{masteryLabel(question)} · Source: {question.pyq.url}</p>}
   </section>;
 }
 

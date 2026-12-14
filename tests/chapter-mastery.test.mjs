@@ -29,7 +29,7 @@ test('mixed level sets are kept in original order',()=>{
 test('PYQ-pattern original never gets exact label; proof and reuse required',()=>{
  const original=q('a','Hard',{source:'pyq-pattern-original'});
  assert.equal(exactPYQ(original),false);assert.match(masteryLabel(original),/^C /);
- const candidate=q('b','Medium',{source:'exact-pyq',reviewStatus:'verified-exact',pyq:{year:2025,shift:'Shift 1',questionNumber:5,url:'https://example.test/paper',rightsConfirmed:true}});
+ const candidate=q('b','Medium',{source:'exact-pyq',reviewStatus:'verified-exact',pyq:{year:2025,shift:'Shift 1',questionNumber:5,url:'https://example.test/paper',rightsConfirmed:true,permissionEvidence:'test licence',paperEvidence:'test paper page 1',keyEvidence:'test key page 2'}});
  assert.equal(exactPYQ(candidate),true);assert.match(masteryLabel(candidate),/^P · Exact PYQ/);assert.equal(exactPYQ({...candidate,pyq:{...candidate.pyq,rightsConfirmed:false}}),false);
 });
 test('insufficient difficulty is not silently relabelled; duplicate stems excluded',()=>{

@@ -11,7 +11,8 @@
     "desktop:dev": "tauri dev",
     "desktop:build": "npm run desktop:icons && tauri build",
     "benchmark": "node scripts/benchmark-bank.mjs",
-    "desktop:icons": "tauri icon src-tauri/icons/source.svg"
+    "desktop:icons": "tauri icon src-tauri/icons/source.svg",
+    "import:exact-pyqs": "node scripts/import-exact-pyqs.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",

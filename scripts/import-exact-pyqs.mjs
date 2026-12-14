@@ -1,0 +1,13 @@
+import {readFileSync,writeFileSync,renameSync} from 'node:fs';
+import {mergeExactPYQ} from '../src/content/exact-pyq-import.mjs';
+const input=process.argv[2];
+if(!input)throw Error('Usage: npm run import:exact-pyqs -- /path/to/authorized-reviewed-batch.json');
+const path=new URL('../src/content/lr/exact-pyq.json',import.meta.url);
+const curriculum=JSON.parse(readFileSync(new URL('../src/content/curriculum.json',import.meta.url),'utf8'));
+const chapters=curriculum.find(s=>s.title==='Logical Reasoning')?.chapters;
+if(!Array.isArray(chapters))throw Error('Cannot locate LR curriculum.');
+const previous=JSON.parse(readFileSync(path,'utf8'));
+const merged=mergeExactPYQ(previous,JSON.parse(readFileSync(input,'utf8')),chapters);
+const temp=new URL(path.href+'.tmp');
+writeFileSync(temp,JSON.stringify(merged,null,2)+'\n');renameSync(temp,path);
+console.log('Added '+(merged.length-previous.length)+' exact-paper records. Review the diff and run npm test before publishing.');

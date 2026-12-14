@@ -1,0 +1,7 @@
+# Exact-paper import
+
+P is now reserved for a complete exact question from a verified paper with matching answer key and permission evidence. The earlier provider-reported reconstructions remain C, and archive placeholders are still excluded from new sessions. No new exact records are included in this commit: no authorized official paper was available for verification.
+
+The State CET Cell copyright policy requires reproduction permission: https://cetcell.mahacet.org/copyright-policy/. Its 30 April 2026 objection notice describes the candidate portal window for papers and answer keys: https://cetcell.mahacet.org/wp-content/uploads/2026/04/OT-NOTICE-MBA_MMS-CET-2026.pdf.
+
+For an authorized paper, prepare an array of full Question records, with id beginning exact-mahcet-, actual chapter, type, difficulty, prompt, five original options in their original order, actual answer value (not the letter), expected seconds, and independently worked solution. Preserve shared textual stimuli in passage. For pyq include year, shift, questionNumber, URL, rightsConfirmed:true, permissionEvidence, paperEvidence and keyEvidence. Do not use dummy evidence or mark reconstructed items as exact. Diagram/set-based items need complete review and supported rendering before adding. Run npm run import:exact-pyqs -- /path/to/reviewed-batch.json, review the diff, run tests and deploy. Evidence fields are human-reviewed assertions; structural validation cannot independently certify legal permissions or transcription accuracy.
