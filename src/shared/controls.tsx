@@ -8,17 +8,38 @@ import * as DropdownMenu from '@radix-ui/react-dropdown-menu';
 import {Check,ChevronDown,ChevronUp,MoreHorizontal} from 'lucide-react';
 
 export type Option = {value:string; label:string};
-export function SelectField({label,value,options,onChange}:{label:string;value:string;options:Option[];onChange:(value:string)=>void}){
-  return <div className="field"><span className="field-label">{label}</span><Select.Root value={value} onValueChange={onChange}>
-    <Select.Trigger className="select-trigger" aria-label={label}><Select.Value/><Select.Icon asChild><ChevronDown size={15}/></Select.Icon></Select.Trigger>
+type Weightage={basis:string;shares:Record<string,string>};
+function shareDescription(weightage:Weightage|undefined,value:string){
+  if(!weightage)return undefined;
+  const share=weightage.shares[value];
+  return share&&share!=='—'?share+' '+weightage.basis:'No separate breakdown';
+}
+export function SelectField({label,value,options,onChange,weightage}:{label:string;value:string;options:Option[];onChange:(value:string)=>void;weightage?:Weightage}){
+  return <div className="field"><span className="field-label">{label}{weightage&&<span className="share-basis">% {weightage.basis}</span>}</span><Select.Root value={value} onValueChange={onChange}>
+    <Select.Trigger className="select-trigger" aria-label={label} aria-description={shareDescription(weightage,value)}>
+      <Select.Value/>
+      {weightage&&<span className="choice-share">{weightage.shares[value]??'—'}</span>}
+      <Select.Icon asChild><ChevronDown size={15}/></Select.Icon>
+    </Select.Trigger>
     <Select.Portal><Select.Content className="select-content dropdown-surface" position="popper" sideOffset={6} collisionPadding={10}>
       <Select.ScrollUpButton className="select-scroll"><ChevronUp size={14}/></Select.ScrollUpButton>
-      <AnimatedSelectOptions options={options}/>
+      <AnimatedSelectOptions options={options} weightage={weightage}/>
       <Select.ScrollDownButton className="select-scroll"><ChevronDown size={14}/></Select.ScrollDownButton>
     </Select.Content></Select.Portal>
   </Select.Root></div>
 }
-function AnimatedSelectOptions({options}:{options:Option[]}){const [node,ref]=useState<HTMLDivElement|null>(null),hover=useMovingChoiceHover(node,'radix');return <Select.Viewport ref={ref} className="motion-radix-root"><ChoiceHover target={hover}/>{options.map(o=><Select.Item key={o.value} value={o.value} className="select-item"><Select.ItemText>{o.label}</Select.ItemText><Select.ItemIndicator><Check size={15}/></Select.ItemIndicator></Select.Item>)}</Select.Viewport>}
+function AnimatedSelectOptions({options,weightage}:{options:Option[];weightage?:Weightage}){
+  const [node,ref]=useState<HTMLDivElement|null>(null),hover=useMovingChoiceHover(node,'radix');
+  return <Select.Viewport ref={ref} className="motion-radix-root">
+    <ChoiceHover target={hover}/>
+    {options.map(o=><Select.Item key={o.value} value={o.value} textValue={o.label}
+      aria-description={shareDescription(weightage,o.value)} className={weightage?'select-item weighted-option':'select-item'}>
+      <Select.ItemText>{o.label}</Select.ItemText>
+      {weightage&&<span className="choice-share">{weightage.shares[o.value]??'—'}</span>}
+      <Select.ItemIndicator><Check size={15}/></Select.ItemIndicator>
+    </Select.Item>)}
+  </Select.Viewport>
+}
 export const optionsFrom=(values:string[])=>values.map(value=>({value,label:value}));
 export function ConfirmDialog({open,onOpenChange,title,description,confirmLabel,onConfirm,danger=false}:{open:boolean;onOpenChange:(open:boolean)=>void;title:string;description:string;confirmLabel:string;onConfirm:()=>void;danger?:boolean}){
   const priorFocus=useRef<HTMLElement|null>(null);

@@ -70,3 +70,20 @@
  .private-pyq .private-pyq-filters{grid-template-columns:minmax(0,1fr)}
  .private-pyq .pyq-bank-stats{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Align percentages independently from names and reserve the checkmark column. */
+.chapter-studio .chapter-practice-controls .field-label{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.chapter-studio .share-basis{font-size:11px;font-weight:500}
+.chapter-studio .chapter-practice-controls .select-trigger{gap:8px;align-items:center}
+.chapter-studio .chapter-practice-controls .select-trigger>span:first-child{white-space:normal;overflow-wrap:anywhere;line-height:1.35}
+.chapter-studio .chapter-practice-controls .select-trigger>.choice-share,
+.select-item.weighted-option .choice-share{
+  flex:none;margin-left:auto;color:var(--primary);font-size:12px;font-weight:650;
+  letter-spacing:0;font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.select-item.weighted-option{display:grid;grid-template-columns:minmax(0,1fr) auto 15px;gap:8px}
+.select-item.weighted-option>span:first-child{white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+.select-item.weighted-option>span:last-child:not(.choice-share){display:flex}
+.select-item.weighted-option:not([data-state=checked]):not([data-highlighted]) .choice-share{color:var(--muted)}
+.chapter-studio .chapter-practice-controls .share-note{grid-column:1/-1;color:var(--muted);font-size:12px;line-height:1.5}
+@media(max-width:950px){.chapter-studio .chapter-practice-controls>.field:nth-child(3){grid-column:1/-1}}

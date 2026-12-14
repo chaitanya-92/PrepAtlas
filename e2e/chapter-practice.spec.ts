@@ -67,8 +67,12 @@ test('three-level chapter selectors reset correctly and restrict choices to sele
  for(const [section,category] of [['Logical Reasoning','Series'],['Quantitative Aptitude','Arithmetic'],['VARC','Grammar'],['Abstract Reasoning','Figure Series']] as const){
   await choose('Section',section);await choose('Category',category);
   await expect(page.getByRole('combobox',{name:'Chapter',exact:true})).toContainText('All '+category+' topics (mixed)');
+  await expect(page.getByRole('combobox',{name:'Category',exact:true})).toContainText('%');
   await page.getByRole('combobox',{name:'Chapter',exact:true}).click();
-  const options=await page.getByRole('option').allTextContents();
+  const rows=page.getByRole('option');
+  const options=await rows.locator('> span:first-child').allTextContents();
+  await expect(rows.locator('.choice-share')).toHaveCount(options.length);
+  for(const text of await rows.allTextContents())expect(text).not.toMatch(/PYQs?/);
   expect(options).not.toContain('Reverse percentages');
   if(category==='Arithmetic'){for(const title of ['Percentages','Ratio and Proportion','Averages','Profit, Loss and Discount','Time and Work','Pipes and Cisterns','Trains'])expect(options).toContain(title);expect(options).not.toContain('Number Series')}
   if(category==='Series'){for(const title of ['Number Series','Alphabet Series','Alphanumeric Series','Continuous Pattern Series'])expect(options).toContain(title);expect(options).not.toContain('Percentages')}
@@ -76,5 +80,8 @@ test('three-level chapter selectors reset correctly and restrict choices to sele
  }
  await choose('Section','Quantitative Aptitude');await choose('Category','Arithmetic');await choose('Chapter','Percentages');
  await expect(page.getByRole('button',{name:/Start \d+-question practice/})).toBeEnabled();
+ await expect(page.getByRole('combobox',{name:'Category',exact:true})).toContainText('52.7%');
+ await expect(page.getByRole('combobox',{name:'Chapter',exact:true})).toContainText('10.5%');
+ await expect(page.locator('.studio-totals')).toContainText('5.6% of Quantitative Aptitude');
  await choose('Category','Algebra');await expect(page.getByRole('combobox',{name:'Chapter',exact:true})).toContainText('All Algebra topics (mixed)');
 });

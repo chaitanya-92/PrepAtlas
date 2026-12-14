@@ -5,6 +5,8 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {tutorialCards,concepts,curriculum,questionById,questionSets,type Question} from '../content';
 import {chapterMastery,coreCurriculum,questionKey} from '../content/chapter-course';
 import {inlineContent,readInlineData} from '../content/inline-pyq.mjs';
+import {practiceWeightage,primaryCounts} from '../content/practice-weightage.mjs';
+import snapshot from '../content/practice-weightage.json';
 import {practiceTopics,topicMatches} from '../content/practice-topics';
 import {paperMatches,practicePapers,usePapers} from '../content/paper-catalog';
 import {chapterDrill,chapterProgress,limitGroups,type SessionMode} from '../content/chapter-session';
@@ -35,6 +37,8 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
   const [questionType,setQuestionType]=useState('All types');
   const focused=difficulty!=='All levels'||questionType!=='All types';
   const catalog=usePapers();
+  const weights=useMemo(()=>practiceWeightage(curriculum,
+    catalog.items.length?primaryCounts(catalog.items):snapshot.counts),[catalog.items]);
   const privateRows=useMemo(()=>practicePapers(profile,catalog),[profile,catalog]);
   const [sessionMode,setSessionMode]=useState<SessionMode>('Mastery mix');
   const [archiveYear,openArchive]=useState('');
@@ -137,10 +141,12 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     const categories=curriculum.find(s=>s.title===subject)?.chapters||[];
     const list=practiceTopics(subject,true);
     const topics=list.filter(t=>t.chapter===chapter);
-    const chapterOptions=topics.map(t=>{
-      const total=paperEntries.filter(x=>paperMatches(x,chapter,t.part)).length;
-      return {value:t.value,label:(t.part?t.label:'All '+chapter+' topics (mixed)')+(total?' · '+total+' PYQs':'')};
-    });
+    const chapterOptions=topics.map(t=>({value:t.value,label:t.part?t.label:'All '+chapter+' topics (mixed)'}));
+    const {shares,unassigned}=weights.chapterShares(chapter,topics);
+    const period=catalog.papers.length?catalog.papers.map(p=>p.year):snapshot.years;
+    const first=Math.min(...period),last=Math.max(...period);
+    const partial=topics.length>1&&unassigned&&unassigned!=='100%';
+    const missing=Object.values(shares).includes('—');
     const years=[...new Set(paperSelection.map(x=>x.paper.split('-')[0]))].sort().reverse();
     const reviewed=scoredPapers;
     const libraryTotal=paperSelection.length||reviewed.length;
@@ -149,21 +155,25 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     const originalCount=eligible.filter(x=>!practicePYQ(x)).length;
     const modes:SessionMode[]=['Mastery mix','CET level','Retry mistakes','Full bank'];
     return <div className="page mastery-setup chapter-studio">
-      <header className="mastery-heading"><div><h1>Chapter practice</h1><p>Build up to CET level, practise past papers or revisit mistakes.</p></div>
+      <header className="mastery-heading"><div><h1>Chapter practice</h1><p>PYQ weightage · {first}{first!==last&&'–'+last} · Each question counts once under its main topic.</p></div>
       {catalog.loading&&<span className="paper-ready" role="status">Loading past papers…</span>}
       {catalog.items.length>0&&<span className="paper-ready"><BookOpenCheck size={16}/>{catalog.items.length.toLocaleString('en-IN')} PYQs · {catalog.papers.length} papers</span>}</header>
       {catalog.warning&&<p role="alert">{catalog.warning}</p>}
       <Panel className="chapter-practice-controls">
-        <SelectField label="Section" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
+        <SelectField label="Section" value={subject} weightage={{basis:'of all questions',shares:weights.sections}} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
           setSubject(value);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
         }}/>
-        <SelectField label="Category" value={chapter} options={optionsFrom(categories)} onChange={changeChapter}/>
-        <SelectField label="Chapter" value={selectedPart?chapter+'::'+selectedPart:chapter} options={chapterOptions} onChange={changeChapter}/>
+        <SelectField label="Category" value={chapter} weightage={{basis:'of section',shares:weights.categories}} options={optionsFrom(categories)} onChange={changeChapter}/>
+        <SelectField label="Chapter" value={selectedPart?chapter+'::'+selectedPart:chapter} options={chapterOptions} weightage={{basis:'of category',shares}} onChange={changeChapter}/>
+        {(partial||missing)&&<small className="share-note">
+          {partial&&unassigned+' of '+chapter+' questions have only a category tag. '}
+          {missing&&'A dash means no separate chapter weightage is available.'}
+        </small>}
       </Panel>
       <div className="studio-grid">
         <Panel className="studio-main">
           <div className="studio-title"><h2>{selectedName}</h2><span>Untimed</span></div>
-          <div className="studio-totals">{originalCount} practice questions · {reviewed.length} scored PYQs</div>
+          <div className="studio-totals">{originalCount} practice questions · {reviewed.length} scored PYQs{selectedPart&&shares[chapter+'::'+selectedPart]!=='—'&&' · '+weights.inSection(subject,chapter,selectedPart)+' of '+subject}</div>
           <div className="studio-tabs" role="group" aria-label="Practice mode">{modes.map(m=>
             <button key={m} aria-pressed={!focused&&sessionMode===m} disabled={m==='Retry mistakes'&&!progress.missed.size}
               onClick={()=>{setSessionMode(m);setDifficulty('All levels');setQuestionType('All types');setSize(m==='Full bank'?0:40);setError('')}}>{m}{m==='Retry mistakes'?' ('+progress.missed.size+')':''}</button>)}
