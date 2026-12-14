@@ -1,5 +1,5 @@
 # LR PYQ coverage
-Target: 30 per LR chapter, 900 in total. 220 eligible source-linked provider-reported records; 1 quarantined. No verbatim offline question import or official key verification is claimed. Source pages may require login for complete explanations. Classification references were expanded from the actual topic archive; repeated solving families are not necessarily distinct semantic questions.
+Target: 30 per LR chapter, 900 in total. 235 eligible source-linked provider-reported records; 1 quarantined. No verbatim offline question import or official key verification is claimed. Source pages may require login for complete explanations. Classification references were expanded from the actual topic archive; repeated solving families are not necessarily distinct semantic questions.
 
 - Alphabet Test: 11
 - Analogy: 11
@@ -10,7 +10,7 @@ Target: 30 per LR chapter, 900 in total. 220 eligible source-linked provider-rep
 - Coding-Decoding: 15
 - Course of Action: 3
 - Critical Reasoning: 1
-- Data Sufficiency: 1
+- Data Sufficiency: 16
 - Direction Sense: 12
 - Games and Tournaments: 2
 - Inequalities: 4
@@ -34,3 +34,5 @@ Target: 30 per LR chapter, 900 in total. 220 eligible source-linked provider-rep
 
 ## Option repair
 The three reported candidate-list defects originated from the lesson converter's answer-neighbour fallback. LR lessons now require explicitly authored answer options or an exact five-candidate list. Candidate-list mismatches are excluded from new practice. This reduces the available pool when relevant distractors have not been authored. Quick numerical classification solutions recompute the intended property; other older authored solutions are cleaned but still need substantive editorial review. Existing checkpoints referencing changed options may fail fingerprint validation; export the old checkpoint before discarding if necessary.
+
+The Data Sufficiency topic archive supplies additional source references. Conflicting answer-key entries were omitted. The 30-per-chapter target is not satisfied by these counts.
