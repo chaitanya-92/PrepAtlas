@@ -28,3 +28,35 @@ test('Series opens a mixed untimed chapter and restores committed and pending re
   await page.getByRole('alertdialog').getByRole('button',{name:'Submit',exact:true}).click();
   await expect(page.getByRole('heading',{name:'Series practice review'})).toBeVisible();
 });
+
+test('question palette hover preserves every status colour and current outline',async({page})=>{
+  await page.goto('/');
+  await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name:'Practice',exact:true}).click();
+  await page.getByRole('button',{name:/Start \d+-question practice/}).click();
+  const buttons=page.locator('.cet-palette-grid button');
+  await expect(buttons.first()).toBeVisible();
+  const check=async(index:number)=>{
+    const button=buttons.nth(index);
+    await page.locator('.cet-question-meta h2').hover();
+    const appearance=()=>button.evaluate(el=>{const css=getComputedStyle(el);return {background:css.backgroundColor,color:css.color,outline:css.outlineColor,outlineStyle:css.outlineStyle,width:css.outlineWidth}});
+    const before=await appearance();
+    await button.hover();
+    expect(await appearance()).toEqual(before);
+    expect(await button.getAttribute('title')).toBeNull();
+    expect(await button.getAttribute('aria-description')).toBeTruthy();
+  };
+  await check(0); // current, visited and unanswered
+  await check(1); // unvisited
+  await page.getByRole('button',{name:'Mark for Review & Next'}).click();
+  await expect(buttons.nth(0)).toHaveClass(/cet-review/);
+  await check(0);
+  await page.getByRole('radio').first().click();
+  await page.getByRole('button',{name:'Save & Next'}).click();
+  await expect(buttons.nth(1)).toHaveClass(/cet-answered/);
+  await check(1);
+  await buttons.first().click();
+  await page.getByRole('radio').first().click();
+  await page.getByRole('button',{name:'Mark for Review & Next'}).click();
+  await expect(buttons.nth(0)).toHaveClass(/cet-answeredReview/);
+  await check(0);
+});
