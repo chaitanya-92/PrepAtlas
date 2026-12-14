@@ -1,31 +1,33 @@
 # LR PYQ coverage
-All 30 LR chapters have source navigation. The bank contains 44 provider-reported past-paper references across 28 chapters. A chapter source index is not itself a scored question. The scored references contain author-checked explanations and options by source letter, not copied question text. Official final keys and exact offline reuse rights are not established. Two chapters (Statement and Arguments, Binary Logic) have only archive navigation and need reliable individual references. Some source links are topic pages: locate the year, slot and question number. No offline exact PYQ imports are claimed.
+105 source-linked provider-reported PYQ records across 28 chapters. This is not an offline exact-question import. Question text stays on the source page. Solutions are authored separately and compared to the displayed key; official keys and permissions remain unverified. The target is at least 10 per chapter, 15–20 preferred, with diverse patterns. Current counts:
 
-- Seating Arrangements: 3
-- Series: 1
-- Direction Sense: 2
-- Syllogism: 1
-- Blood Relations: 2
-- Coding-Decoding: 2
-- Analogy: 2
-- Classification: 1
-- Ranking and Ordering: 2
-- Clocks and Calendars: 2
-- Data Sufficiency: 1
-- Inequalities: 1
-- Number Test: 1
-- Statement and Conclusion: 2
-- Venn Diagrams: 1
-- Mathematical Operations: 3
 - Alphabet Test: 1
-- Statement and Assumption: 2
-- Selection and Distribution: 1
-- Course of Action: 3
-- Missing Character: 2
-- Machine Input-Output: 2
-- Games and Tournaments: 1
-- Puzzles: 1
-- Critical Reasoning: 1
+- Analogy: 2
+- Blood Relations: 11
 - Cause and Effect: 1
-- Logical Sequence of Words: 1
+- Classification: 1
+- Clocks and Calendars: 3
+- Coding-Decoding: 11
+- Course of Action: 3
+- Critical Reasoning: 1
+- Data Sufficiency: 1
+- Direction Sense: 11
+- Games and Tournaments: 1
+- Inequalities: 1
+- Logical Sequence of Words: 6
+- Machine Input-Output: 2
+- Mathematical Operations: 3
+- Missing Character: 4
+- Number Test: 5
+- Puzzles: 1
+- Ranking and Ordering: 11
 - Routes and Networks: 1
+- Seating Arrangements: 3
+- Selection and Distribution: 1
+- Series: 14
+- Statement and Assumption: 2
+- Statement and Conclusion: 2
+- Syllogism: 1
+- Venn Diagrams: 1
+- Statement and Arguments: 0
+- Binary Logic: 0
