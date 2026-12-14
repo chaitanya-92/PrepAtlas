@@ -1,11 +1,11 @@
 # LR PYQ coverage
-105 source-linked provider-reported PYQ records across 28 chapters. This is not an offline exact-question import. Question text stays on the source page. Solutions are authored separately and compared to the displayed key; official keys and permissions remain unverified. The target is at least 10 per chapter, 15–20 preferred, with diverse patterns. Current counts:
+147 source-linked provider-reported PYQ records across 28 chapters. This is not an offline exact-question import. Questions stay on provider pages; the practice bank stores the source identity, option key and independently written reasoning. Official keys and reuse rights remain unverified. Target: at least 10 per chapter, 15–20 preferred. Current counts:
 
-- Alphabet Test: 1
-- Analogy: 2
+- Alphabet Test: 10
+- Analogy: 11
 - Blood Relations: 11
 - Cause and Effect: 1
-- Classification: 1
+- Classification: 13
 - Clocks and Calendars: 3
 - Coding-Decoding: 11
 - Course of Action: 3
@@ -13,21 +13,21 @@
 - Data Sufficiency: 1
 - Direction Sense: 11
 - Games and Tournaments: 1
-- Inequalities: 1
+- Inequalities: 2
 - Logical Sequence of Words: 6
 - Machine Input-Output: 2
 - Mathematical Operations: 3
-- Missing Character: 4
+- Missing Character: 5
 - Number Test: 5
 - Puzzles: 1
 - Ranking and Ordering: 11
 - Routes and Networks: 1
 - Seating Arrangements: 3
 - Selection and Distribution: 1
-- Series: 14
+- Series: 16
 - Statement and Assumption: 2
 - Statement and Conclusion: 2
-- Syllogism: 1
+- Syllogism: 9
 - Venn Diagrams: 1
 - Statement and Arguments: 0
 - Binary Logic: 0
