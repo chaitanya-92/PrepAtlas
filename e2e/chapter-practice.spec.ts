@@ -60,3 +60,22 @@ test('question palette hover preserves every status colour and current outline',
   await expect(buttons.nth(0)).toHaveClass(/cet-answeredReview/);
   await check(0);
 });
+
+test('chapter mastery lists only curriculum chapters in all four sections',async({page})=>{
+ await page.goto('/');
+ await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name:'Practice',exact:true}).click();
+ const sections=[
+  {name:'Logical Reasoning',chapters:['Series','Alphabet Test','Number Test','Missing Character','Analogy','Classification','Coding-Decoding','Blood Relations','Direction Sense','Ranking and Ordering','Seating Arrangements','Puzzles','Machine Input-Output','Syllogism','Inequalities','Statement and Conclusion','Statement and Assumption','Statement and Arguments','Course of Action','Cause and Effect','Critical Reasoning','Venn Diagrams','Data Sufficiency','Clocks and Calendars','Mathematical Operations','Logical Sequence of Words','Selection and Distribution']},
+  {name:'VARC',chapters:['Reading Comprehension','Vocabulary','Grammar','Sentence Correction','Para Jumbles','Para Completion','Para Summary','Odd Sentence Out','Fill in the Blanks','Critical Reading']},
+  {name:'Quantitative Aptitude',chapters:['Arithmetic','Number Systems','Algebra','Geometry','Mensuration','Modern Mathematics','Data Interpretation']},
+  {name:'Abstract Reasoning',chapters:['Figure Series','Figure Analogy','Figure Classification','Mirror and Water Images','Paper Folding and Cutting','Embedded Figures','Cubes and Dice','Counting Figures','Figure Matrix','Figure Completion','Pattern Assembly']}
+ ];
+ for(const section of sections){
+  await page.getByRole('combobox',{name:'Section',exact:true}).click();
+  await page.getByRole('option',{name:section.name,exact:true}).click();
+  await page.getByRole('combobox',{name:'Chapter',exact:true}).click();
+  expect(await page.getByRole('option').allTextContents()).toEqual(section.chapters);
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('combobox',{name:'Concept',exact:true})).toHaveCount(0);
+ }
+});
