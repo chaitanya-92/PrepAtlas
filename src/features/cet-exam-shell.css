@@ -23,3 +23,24 @@
 @media(max-width:480px){.mastery-summary{grid-template-columns:1fr}.chapter-exam .cet-exam-body{grid-template-columns:minmax(0,1fr) 118px}.chapter-exam .cet-palette-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chapter-exam .cet-actions{padding:6px}.chapter-exam .cet-actions button{font-size:11px;padding:5px}.chapter-exam .cet-legend{font-size:10px}}
 
 .mastery-availability{border:1px solid var(--border);border-radius:7px;padding:10px 12px;margin:10px 0;font-size:13px;line-height:1.5}.mastery-availability p{margin:5px 0 0}.mastery-pyq-links{margin:10px 0;font-size:13px}.mastery-pyq-links ul{padding-left:20px;line-height:1.65}
+
+/* Chapter practice setup only: never alter the timed CET shell. */
+.workspace>.mastery-setup{height:auto;min-height:0;justify-content:flex-start;align-content:start;overflow:visible;padding:20px}
+.mastery-heading h1{margin:0 0 4px;font-size:24px;line-height:1.3}
+.mastery-heading p{margin:0;color:var(--muted);font-size:13px}
+.mastery-setup .mastery-config-panel{display:grid;gap:12px;min-width:0}
+.mastery-setup .chapter-practice-controls{align-items:end;gap:12px}
+.mastery-setup .chapter-practice-controls>label{margin:0}
+.mastery-setup .chapter-practice-controls>button{min-height:38px;margin:0}
+.mastery-setup .mastery-summary{margin:0}
+.mastery-setup .mastery-summary>div{padding:10px 12px}
+.mastery-setup .mastery-note{margin:0}
+.mastery-status,.mastery-pyq-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px}
+.mastery-pyq-actions{justify-content:flex-start}
+.mastery-status small{color:var(--muted)}
+.mastery-advanced{border-top:1px solid var(--border);padding-top:10px;font-size:13px;min-width:0}
+.mastery-advanced summary{cursor:pointer;font-weight:600}
+.mastery-advanced[open]>summary{margin-bottom:10px}
+.mastery-setup .mastery-check{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:8px;margin:10px 0;line-height:1.5}
+.mastery-setup .mastery-check input[type=checkbox]{width:16px;height:16px;min-width:16px;flex:0 0 16px;margin:0;padding:0;accent-color:var(--primary)}
+@media(max-width:800px){.workspace>.mastery-setup{padding:12px}.mastery-setup .chapter-practice-controls>button{width:100%}}
