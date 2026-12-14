@@ -1,5 +1,6 @@
 // These original items belong only to chapter practice. Their stable IDs support local recovery.
 import type {Question} from './index';
+import {authoredLessonChoices} from './lr-option-quality.mjs';
 
 export function chapterSupplement(): Question[] {
   const rows: Question[] = [];
@@ -120,13 +121,14 @@ export function lessonQuestions(lessons:Concept[]):Question[] {
     if(c.advanced)cases.push(['advanced',c.advanced.question,c.advanced.answer,c.advanced.solution,c.diagrams?.advanced,undefined]);
     for(const [key,raw,answer,solution,diagram,given] of cases){
       let prompt=raw, options=given;
-      if(!options){
-        const match=raw.match(/(?:^|\n)A[.)]\s+([^\n]+?)\s+B[.)]\s+([^\n]+?)\s+C[.)]\s+([^\n]+?)\s+D[.)]\s+([^\n]+?)\s+E[.)]\s+([^\n]+)\s*$/);
-        if(match){options=match.slice(1).map(s=>s.trim());prompt=raw.slice(0,match.index).trim();}
-        else if(/^-?\d+$/.test(answer)){
-          const value=Number(answer),choices=[value-2,value-1,value,value+1,value+2].map(String);
-          const k=c.id.length%5;options=choices.slice(k).concat(choices.slice(0,k));
-        }
+      const authored=authoredLessonChoices(raw,answer,given);
+      if(authored){prompt=authored.prompt;options=authored.options;}
+      else if(c.subject==='Logical Reasoning'){
+        // A worked example without real distractors is a lesson, not a scored MCQ.
+        continue;
+      }else if(!options&&/^-?\d+$/.test(answer)){
+        const value=Number(answer),choices=[value-2,value-1,value,value+1,value+2].map(String);
+        const k=c.id.length%5;options=choices.slice(k).concat(choices.slice(0,k));
       }
       if(!options?.includes(answer)||new Set(options).size!==5||!prompt)continue;
       rows.push({id:'chapter-lesson-'+c.id+'-'+key,chapter:c.chapter,concept:c.id,type:c.title,

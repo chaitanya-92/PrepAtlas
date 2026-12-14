@@ -1,11 +1,11 @@
 # LR PYQ coverage
-Target: 30 individually checked PYQs per chapter (900 across 30 LR chapters). 206 eligible source-linked provider-reported references; 1 quarantined. Questions and options remain on source sites; independently reasoned solutions and keys are stored. Official answer keys and reuse rights are not verified. References from 2023–2026 are included. The earlier ambiguous 2024 continuous-block item is excluded, not counted. Current counts:
+Target: 30 per LR chapter, 900 in total. 220 eligible source-linked provider-reported records; 1 quarantined. No verbatim offline question import or official key verification is claimed. Source pages may require login for complete explanations. Classification references were expanded from the actual topic archive; repeated solving families are not necessarily distinct semantic questions.
 
 - Alphabet Test: 11
 - Analogy: 11
 - Blood Relations: 11
 - Cause and Effect: 1
-- Classification: 18
+- Classification: 32
 - Clocks and Calendars: 15
 - Coding-Decoding: 15
 - Course of Action: 3
@@ -32,4 +32,5 @@ Target: 30 individually checked PYQs per chapter (900 across 30 LR chapters). 20
 - Statement and Arguments: 0
 - Binary Logic: 0
 
-Source-linked shared circular questions remain together in the 2024 Slot 3 group. The diversity fix applies to new sessions; display-only seating steps do not change stored question fingerprints. Full offline PYQ imports and editorial simplification of every older solution remain pending.
+## Option repair
+The three reported candidate-list defects originated from the lesson converter's answer-neighbour fallback. LR lessons now require explicitly authored answer options or an exact five-candidate list. Candidate-list mismatches are excluded from new practice. This reduces the available pool when relevant distractors have not been authored. Quick numerical classification solutions recompute the intended property; other older authored solutions are cleaned but still need substantive editorial review. Existing checkpoints referencing changed options may fail fingerprint validation; export the old checkpoint before discarding if necessary.

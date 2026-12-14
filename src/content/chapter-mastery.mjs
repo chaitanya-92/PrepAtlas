@@ -1,3 +1,4 @@
+import {candidateIssue} from './lr-option-quality.mjs';
 // Strict 60-question mastery pack. Difficulty is editorial, not a measured CET percentile.
 export const masteryTarget = Object.freeze({E:10,M:10,C:40});
 const bands=['E','M','C'];
@@ -55,7 +56,7 @@ export function patternStats(rows,setFamily){
   return {distinct:counts.size,repeated:[...counts.values()].reduce((a,n)=>a+Math.max(0,n-1),0),max:Math.max(0,...counts.values())};
 }
 export function eligibleMastery(q){
-  return !!masteryBand(q)&&q.source!=='tutorial-recall'&&q.source!=='reported-pyq-linked'&&
+  return !candidateIssue(q)&&!!masteryBand(q)&&q.source!=='tutorial-recall'&&q.source!=='reported-pyq-linked'&&
     (q.source!=='exact-pyq'||exactPYQ(q))&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&!/disputed|blocked|rejected/i.test(q.reviewStatus||'')&&
     !!q.prompt?.trim()&&!!q.solution?.trim()&&Array.isArray(q.options)&&q.options.length===5&&
     new Set(q.options.map(normalized)).size===5&&q.options.includes(q.answer);
