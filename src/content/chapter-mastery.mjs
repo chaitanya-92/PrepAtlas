@@ -8,12 +8,18 @@ export function exactPYQ(q){
     Number.isInteger(p.questionNumber) && p.questionNumber>0 &&
     typeof p.url==='string' && /^https:\/\//.test(p.url) && p.rightsConfirmed===true;
 }
+export function linkedPYQ(q){
+  const p=q.pyq;
+  return q.source==='reported-pyq-practice'&&q.reviewStatus==='reference-agrees'&&!!p&&Number.isInteger(p.year)&&Number.isInteger(p.questionNumber)&&p.questionNumber>0&&typeof p.shift==='string'&&!!p.shift.trim()&&typeof p.url==='string'&&/^https:\/\//.test(p.url);
+}
+export function isPYQ(q){return exactPYQ(q)||linkedPYQ(q);}
 export function masteryBand(q){
-  if(exactPYQ(q))return 'C';
+  if(isPYQ(q))return 'C';
   return q.difficulty==='Easy'?'E':q.difficulty==='Medium'?'M':q.difficulty==='Hard'?'C':undefined;
 }
 export function masteryLabel(q){
-  if(exactPYQ(q))return 'PYQ · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
+  if(linkedPYQ(q))return 'P · Source-linked PYQ · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
+  if(exactPYQ(q))return 'P · Exact PYQ · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
   return ({E:'E · Easy',M:'M · Moderate',C:'C · CET-style (estimated)'})[masteryBand(q)]||'Uncalibrated';
 }
 export const masteryStimulus=q=>q.setId?'set:'+q.setId:q.passage?'passage:'+q.passage:'item:'+q.id;
@@ -48,7 +54,7 @@ export function patternStats(rows){
 }
 export function eligibleMastery(q){
   return !!masteryBand(q)&&q.source!=='tutorial-recall'&&q.source!=='reported-pyq-linked'&&
-    (q.source!=='exact-pyq'||exactPYQ(q))&&!/disputed|blocked|rejected/i.test(q.reviewStatus||'')&&
+    (q.source!=='exact-pyq'||exactPYQ(q))&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&!/disputed|blocked|rejected/i.test(q.reviewStatus||'')&&
     !!q.prompt?.trim()&&!!q.solution?.trim()&&Array.isArray(q.options)&&q.options.length===5&&
     new Set(q.options.map(normalized)).size===5&&q.options.includes(q.answer);
 }
@@ -61,7 +67,7 @@ export function bandCounts(rows){
 function spread(groups,family,seen){
   const buckets=new Map();
   for(const group of groups){
-    const first=group.rows[0], quality=group.rows.every(exactPYQ)?0:group.rows.every(q=>q.source==='chapter-mastery-original')?1:group.rows.every(q=>authoredSteps(q.solution).length>=2&&q.source!=='lesson-practice')?2:3;
+    const first=group.rows[0], quality=group.rows.every(isPYQ)?0:group.rows.every(q=>q.source==='chapter-mastery-original')?1:group.rows.every(q=>authoredSteps(q.solution).length>=2&&q.source!=='lesson-practice')?2:3;
     const priority=(group.rows.some(q=>seen.has(q.id))?4:0)+quality;
     const k=priority+'|'+family(first);
     if(!buckets.has(k))buckets.set(k,[]);
@@ -86,7 +92,7 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
   }
   const shuffled=[...groups].map(([key,rows])=>({key,rows,roll:random()})).sort((a,b)=>a.roll-b.roll);
   // Prefer exact originals / non-lesson items to duplicated lesson examples.
-  const quality=g=>g.rows.every(exactPYQ)?0:g.rows.every(q=>q.source==='chapter-mastery-original')?1:g.rows.every(q=>q.source!=='lesson-practice')?2:3;
+  const quality=g=>g.rows.every(isPYQ)?0:g.rows.every(q=>q.source==='chapter-mastery-original')?1:g.rows.every(q=>q.source!=='lesson-practice')?2:3;
   shuffled.sort((a,b)=>quality(a)-quality(b));
   for(const group of shuffled){
     const {key,rows}=group, expected=completeGroups.get(key);

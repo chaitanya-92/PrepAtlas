@@ -15,3 +15,5 @@ export const patternLimit:number;
 export function patternKey(q:Question):string;
 export function groupPatternKey(rows:Question[]):string;
 export function patternStats(rows:Question[]):{distinct:number;repeated:number;max:number};
+export function linkedPYQ(q:Question):boolean;
+export function isPYQ(q:Question):boolean;
