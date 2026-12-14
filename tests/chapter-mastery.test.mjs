@@ -67,3 +67,15 @@ test('short distinct pool opens without padding repeated templates',()=>{
  const result=buildMasteryPack(rows,{allowFallback:true});
  assert.equal(result.rows.length,5);assert.equal(bandCounts(result.rows).E,5);
 });
+
+test('LR set formats are capped and alternating, without splitting five-question sets',()=>{
+ const rows=Array.from({length:10},(_,i)=>q('e'+i,'Easy')).concat(Array.from({length:10},(_,i)=>q('m'+i,'Medium')));
+ for(let type=0;type<4;type++)for(let variant=0;variant<5;variant++)for(let n=0;n<5;n++)rows.push(q('s'+type+'-'+variant+'-'+n,'Hard',{type:'Layout '+type,setId:'s'+type+'-'+variant}));
+ const result=buildMasteryPack(rows,{setFamily:q=>q.type,random:()=>0});
+ assert.equal(result.rows.length,60);
+ const blocks=result.rows.slice(20).filter((x,i,a)=>i===0||a[i-1].setId!==x.setId);
+ assert.equal(blocks.length,8);
+ for(let i=1;i<blocks.length;i++)assert.notEqual(blocks[i-1].type,blocks[i].type);
+ for(let type=0;type<4;type++)assert.equal(blocks.filter(q=>q.type==='Layout '+type).length,2);
+ for(const b of blocks)assert.equal(result.rows.filter(q=>q.setId===b.setId).length,5);
+});

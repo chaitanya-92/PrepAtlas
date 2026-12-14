@@ -1,33 +1,35 @@
 # LR PYQ coverage
-166 source-linked provider-reported PYQ records across 28 chapters. This is not an offline exact-question import. Question text is read at its source; stored answer and solution are checked against the visible key and question where available. Official answer keys and reproduction permissions remain unverified. Target: at least 10 per chapter; 15–20 preferred. Current counts:
+Target: 30 individually checked PYQs per LR chapter (900 for all 30). 190 source-linked provider-reported records, not verbatim offline imports. Source question text and options remain on the provider page. Published keys are reference-checked where inspected, not official final keys. Exact reuse rights remain unverified. A linked archive is not counted as a scored question. Current counts:
 
-- Alphabet Test: 10
+- Alphabet Test: 11
 - Analogy: 11
 - Blood Relations: 11
 - Cause and Effect: 1
-- Classification: 13
-- Clocks and Calendars: 13
-- Coding-Decoding: 11
+- Classification: 18
+- Clocks and Calendars: 15
+- Coding-Decoding: 15
 - Course of Action: 3
 - Critical Reasoning: 1
 - Data Sufficiency: 1
-- Direction Sense: 11
-- Games and Tournaments: 1
+- Direction Sense: 12
+- Games and Tournaments: 2
 - Inequalities: 4
 - Logical Sequence of Words: 6
 - Machine Input-Output: 5
-- Mathematical Operations: 3
+- Mathematical Operations: 4
 - Missing Character: 5
-- Number Test: 5
-- Puzzles: 1
+- Number Test: 6
+- Puzzles: 2
 - Ranking and Ordering: 11
 - Routes and Networks: 1
-- Seating Arrangements: 3
+- Seating Arrangements: 5
 - Selection and Distribution: 1
-- Series: 16
+- Series: 21
 - Statement and Assumption: 2
 - Statement and Conclusion: 2
 - Syllogism: 11
 - Venn Diagrams: 3
 - Statement and Arguments: 0
 - Binary Logic: 0
+
+Current session fingerprints are not altered by the new display-only explanation or selection order. The new diversity policy applies only to new sessions. Shared LR formats are capped at two sets, with alternate formats preferred; it is a heuristic and may reduce the available pack size.

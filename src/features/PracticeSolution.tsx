@@ -1,21 +1,27 @@
-import {useId,useState} from 'react';
-import {concepts,type DiagramSpec,type Question} from '../content';
+import {useId,useMemo,useState} from 'react';
+import {concepts,questionSets,type DiagramSpec,type Question} from '../content';
 import {authoredSteps,isPYQ,masteryLabel} from '../content/chapter-mastery.mjs';
 import {AnswerResult,SolutionSteps} from '../shared/StudyContent';
 import {ReasoningVisual} from './ReasoningVisual';
+import {simpleSeatingSteps} from '../content/seating-simple-solution.mjs';
 
+const setById=new Map(questionSets.map(s=>[s.id,s]));
 const conceptById=new Map(concepts.map(c=>[c.id,c]));
 export function WorkedPracticeSolution({question,math,diagram}:{question:Question;math:boolean;diagram?:DiagramSpec}){
-  const steps=authoredSteps(question.solution),concept=conceptById.get(question.concept||'');
+  const simplified=useMemo(()=>simpleSeatingSteps(question.setId?setById.get(question.setId):undefined,question),[question]);
+  const authored=useMemo(()=>authoredSteps(question.solution).map(s=>s.replace(/^\s*(?:Step\s+)?\d+[.):]\s+/i,'')),[question.solution]);
+  const steps=simplified||authored,concept=conceptById.get(question.concept||'');
   const brief=steps.length<2;
   return <section className="mastery-worked" aria-label="Step-by-step explanation">
-    <h3>Worked solution</h3>
+    <h3>Quick solution</h3>
+    <AnswerResult answer={question.answer} math={math}/>
+    {simplified&&<p className="mastery-note">Place the fixed seats first. Each step below shows only the new positions forced by the clues used so far.</p>}
     {brief&&concept?.method&&<div className="mastery-method"><strong>General method</strong><SolutionSteps text={concept.method} math={math}/></div>}
     {brief&&<p className="mastery-note">Brief authored explanation; a fuller question-specific derivation is not yet available.</p>}
     <ol className="mastery-steps" aria-label="Worked solution">{steps.map((step,i)=><li key={i}><SolutionSteps text={step} math={math}/></li>)}</ol>
     {diagram&&<ReasoningVisual spec={diagram} solution/>}
     {concept?.trap&&<div className="mastery-method"><strong>Common mistake</strong><p>{concept.trap}</p></div>}
-    <AnswerResult answer={question.answer} math={math}/>
+    {simplified&&<details className="mastery-note"><summary>Original worked notes</summary><SolutionSteps text={question.solution} math={math}/></details>}
     {isPYQ(question)&&question.pyq&&<p className="mastery-note">{masteryLabel(question)} · Source: {question.pyq.url}</p>}
   </section>;
 }

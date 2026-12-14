@@ -1,4 +1,4 @@
-import {curriculum,concepts,questions,type Question} from './index';
+import {curriculum,concepts,questions,questionSets,type Question} from './index';
 import {buildMasteryPack,masteryStimulus} from './chapter-mastery.mjs';
 
 // Enrichment remains addressable from saved progress and the optional learning view.
@@ -12,6 +12,12 @@ export function questionFamily(q:Question){
   return part;
 }
 export const questionKey=(q:Question)=>JSON.stringify([q.prompt.trim(),q.passage||'',q.setId||'',q.diagram||null,[...q.options].map(String).sort()]);
+const setsById=new Map(questionSets.map(s=>[s.id,s]));
+// Different generated sets with the same clue/answer format are reinforcement, not new patterns.
+export function reasoningSetFamily(q:Question){
+  const set=q.setId?setsById.get(q.setId):undefined;
+  return (q.chapter||'')+'|'+(set?.title||q.type).replace(/\s*[·–—-]\s*\d+\s*$/,'').replace(/\s+\d+\s*$/,'').trim().toLowerCase();
+}
 const completeGroups=new Map<string,Set<string>>();
 for(const q of questions){
   if(!q.setId&&!q.passage)continue;
@@ -20,7 +26,7 @@ for(const q of questions){
 }
 export function chapterMastery(bank:Question[],chapter:string,seen:Set<string>,allowFallback=false){
   const pool=bank.filter(q=>q.chapter===chapter||(chapter==='Series'&&q.chapter==='Number Series'));
-  return buildMasteryPack(pool,{seen,completeGroups,allowFallback,family:q=>chapter==='Series'?questionFamily(q):(byConcept.get(q.concept||'')?.part||q.concept||q.type)});
+  return buildMasteryPack(pool,{seen,completeGroups,allowFallback,setFamily:curriculum[0].chapters.includes(chapter)?reasoningSetFamily:undefined,family:q=>chapter==='Series'?questionFamily(q):(byConcept.get(q.concept||'')?.part||q.concept||q.type)});
 }
 export function buildChapterSet(bank:Question[],chapter:string,seen:Set<string>){
   return chapterMastery(bank,chapter,seen).rows;
