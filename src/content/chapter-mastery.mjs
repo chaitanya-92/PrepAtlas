@@ -23,8 +23,8 @@ export function masteryBand(q){
   return q.difficulty==='Easy'?'E':q.difficulty==='Medium'?'M':q.difficulty==='Hard'?'C':undefined;
 }
 export function masteryLabel(q){
-  if(linkedPYQ(q))return 'C · Provider-reported reconstruction · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
-  if(exactPYQ(q))return 'P · Exact PYQ · '+q.pyq.year+' · '+q.pyq.shift+' · Q'+q.pyq.questionNumber;
+  if(linkedPYQ(q))return 'C · CET-style';
+  if(exactPYQ(q))return 'P · Exact PYQ';
   return ({E:'E · Easy',M:'M · Moderate',C:'C · CET-style (estimated)'})[masteryBand(q)]||'Uncalibrated';
 }
 export const masteryStimulus=q=>q.setId?'set:'+q.setId:q.pyqGroup?'pyq-set:'+q.pyqGroup:q.passage?'passage:'+q.passage:'item:'+q.id;
