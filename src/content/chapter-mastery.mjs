@@ -34,13 +34,14 @@ export function bandCounts(rows){
 function spread(groups,family,seen){
   const buckets=new Map();
   for(const group of groups){
-    const first=group.rows[0], priority=(group.rows.some(q=>seen.has(q.id))?2:0)+(group.rows.some(q=>q.source==='lesson-practice')?1:0);
+    const first=group.rows[0], quality=group.rows.every(exactPYQ)?0:group.rows.every(q=>q.source==='chapter-mastery-original')?1:group.rows.every(q=>authoredSteps(q.solution).length>=2&&q.source!=='lesson-practice')?2:3;
+    const priority=(group.rows.some(q=>seen.has(q.id))?4:0)+quality;
     const k=priority+'|'+family(first);
     if(!buckets.has(k))buckets.set(k,[]);
     buckets.get(k).push(group);
   }
   const out=[];
-  for(let p=0;p<4;p++){
+  for(let p=0;p<8;p++){
     const queues=[...buckets].filter(([k])=>k.startsWith(p+'|')).map(([,v])=>v);
     let active=true;while(active){active=false;for(const queue of queues){const g=queue.shift();if(g){out.push(g);active=true;}}}
   }
@@ -58,7 +59,8 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
   }
   const shuffled=[...groups].map(([key,rows])=>({key,rows,roll:random()})).sort((a,b)=>a.roll-b.roll);
   // Prefer exact originals / non-lesson items to duplicated lesson examples.
-  shuffled.sort((a,b)=>Number(a.rows.some(q=>q.source==='lesson-practice'))-Number(b.rows.some(q=>q.source==='lesson-practice')));
+  const quality=g=>g.rows.every(exactPYQ)?0:g.rows.every(q=>q.source==='chapter-mastery-original')?1:g.rows.every(q=>q.source!=='lesson-practice')?2:3;
+  shuffled.sort((a,b)=>quality(a)-quality(b));
   for(const group of shuffled){
     const {key,rows}=group, expected=completeGroups.get(key);
     if(expected&&(expected.size!==rows.length||rows.some(q=>!expected.has(q.id))))continue;

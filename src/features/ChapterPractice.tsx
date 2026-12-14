@@ -2,9 +2,9 @@ import {buildTutorialSet,groupedChapters} from '../content/tutorial-practice';
 import {PracticeSolution,WorkedPracticeSolution} from './PracticeSolution';
 import {bandCounts,masteryBand,masteryLabel,masteryTarget,exactPYQ} from '../content/chapter-mastery.mjs';
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {tutorialCards,chapterExtras,concepts,curriculum,questions,questionById,questionSets,type Question} from '../content';
+import {tutorialCards,concepts,curriculum,questionById,questionSets,type Question} from '../content';
 import {chapterMastery,coreCurriculum,extensions,questionKey,questionFamily,coreSeries} from '../content/chapter-course';
-import {ordinaryQuestions,reservedMockIds} from '../content/mock-series-bank';
+import {practiceBank} from '../content/chapter-practice-bank';
 import {commitResponse,examPrompt,paletteStatus,statusLabels} from '../content/exam-ui.mjs';
 import {questionRefs,resolveCheckpoint,type Checkpoint} from '../content/session-checkpoint.mjs';
 import {useSessionCheckpoint} from '../shared/useSessionCheckpoint';
@@ -18,15 +18,6 @@ import './cet-exam-shell.css';
 const mode='Untimed chapter practice';
 const sets=new Map(questionSets.map(s=>[s.id,s]));
 const conceptsById=new Map(concepts.map(c=>[c.id,c]));
-let bank:Question[]|undefined;
-function practiceBank(){
-  if(!bank){
-    const reserved=reservedMockIds();
-    const held=new Set(questions.filter(q=>reserved.has(q.id)).map(questionKey));
-    bank=[...ordinaryQuestions(questions),...chapterExtras].filter(q=>!held.has(questionKey(q)));
-  }
-  return bank;
-}
 type Props={lessonLaunch?:boolean;initialConcept?:string;profile:string; initialChapter?:string; recovered?:Checkpoint; attempts:Attempt[];onActive:(v:boolean)=>void;onFinish:(a:Attempt[])=>boolean;onCustom:(chapter:string)=>void};
 export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChapter,recovered,attempts,onActive,onFinish,onCustom}:Props){
   const [chapter,setChapter]=useState(recovered?.chapter||(initialChapter==='Number Series'?'Series':initialChapter)||'Series');
