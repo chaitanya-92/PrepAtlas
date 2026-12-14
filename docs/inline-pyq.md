@@ -19,3 +19,18 @@ Eight existing provider-reported numeric/alphanumeric analogy references now hav
 - Coding-Decoding: 6
 - Direction Sense: 7
 - Clocks and Calendars: 3
+
+## Further symbolic-data expansion
+90 inline-ready source-reported records (21 additional). Numerical and letter sequences, relation expressions and short independently worded prompts. Existing references retain their keys and fingerprints. No claim of official exact transcription or provider redistribution permission. No automated bulk fetch. Current counts:
+- Analogy: 12
+- Series: 32
+- Number Test: 5
+- Ranking and Ordering: 4
+- Classification: 11
+- Coding-Decoding: 6
+- Direction Sense: 7
+- Clocks and Calendars: 3
+- Mathematical Operations: 2
+- Inequalities: 2
+- Alphabet Test: 4
+- Blood Relations: 2
