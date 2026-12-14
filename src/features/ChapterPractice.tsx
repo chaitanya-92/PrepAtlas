@@ -3,10 +3,10 @@ import {PracticeSolution,WorkedPracticeSolution} from './PracticeSolution';
 import {bandCounts,masteryBand,masteryLabel,masteryTarget,exactPYQ,linkedPYQ,isPYQ,paperPYQ,practicePYQ,patternStats} from '../content/chapter-mastery.mjs';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {tutorialCards,concepts,curriculum,questionById,questionSets,type Question} from '../content';
-import {chapterMastery,reasoningSetFamily,coreCurriculum,extensions,questionKey,questionFamily,coreSeries} from '../content/chapter-course';
+import {chapterMastery,reasoningSetFamily,coreCurriculum,questionKey,questionFamily,coreSeries} from '../content/chapter-course';
 import {inlineContent,inlinePYQKey,importInlineData,readInlineData} from '../content/inline-pyq.mjs';
 import {InlinePYQImport} from './InlinePYQImport';
-import {practiceTopics,topicForQuestion,topicMatches} from '../content/practice-topics';
+import {practiceTopics,topicMatches} from '../content/practice-topics';
 import {registerPaperQuestions} from '../content/private-paper-bank';
 import {practiceBank} from '../content/chapter-practice-bank';
 import {chapterPYQLinks,paperSources,lrPaperSources} from '../content/chapter-pyq-links';
@@ -27,7 +27,7 @@ type Props={lessonLaunch?:boolean;initialConcept?:string;profile:string; initial
 export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChapter,recovered,attempts,onActive,onFinish,onCustom,onPrivatePYQ}:Props){
   const [chapter,setChapter]=useState(()=>{const selected=recovered?.chapter||initialChapter||'Series';return selected==='Number Series'?'Series':selected==='All LR chapters'?'Series':selected.split('::')[0]});
   const [subject,setSubject]=useState(curriculum.find(s=>s.chapters.includes(chapter))?.title||'Logical Reasoning');
-  const [includeEnrichment,setIncludeEnrichment]=useState(extensions.has(chapter));
+  
   const [concept,setConcept]=useState(()=>{const selected=recovered?.chapter||initialChapter||'';return selected.includes('::')?selected.split('::')[1]:selected==='Number Series'?'Number Series':'All concepts (mixed)'});
   const [difficulty,setDifficulty]=useState('All levels');
   const [questionType,setQuestionType]=useState('All types');
@@ -124,11 +124,11 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
       {x.diagram&&<ReasoningVisual spec={x.diagram}/>}<AnswerComparison given={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(answers[x.id]))]||answers[x.id]} correct={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(x.answer))]||x.answer} math={subject==='Quantitative Aptitude'}/><WorkedPracticeSolution question={x} displayAnswer={inlineContent(x,localPYQs)?.options['ABCDE'.indexOf(String(x.answer))]} math={subject==='Quantitative Aptitude'} diagram={context?.solutionDiagram}/>{skill?.trap&&<p><strong>Common mistake</strong> {skill.trap}</p>}</Panel>
   })}<ReviewPagination total={session.length} page={page} onChange={setPage}/></div>;
   if(!q){
-    const list=practiceTopics(subject,includeEnrichment);
+    const list=practiceTopics(subject,true);
     return <div className="page mastery-setup"><header className="mastery-heading"><h1>Chapter mastery</h1><p>Choose a chapter and practise a mixed set at your own pace.</p></header><Panel className="mastery-config-panel">
       <div className="chapter-practice-controls">
         <SelectField label="Section" value={subject} options={optionsFrom(coreCurriculum.map(s=>s.title))} onChange={value=>{
-          setSubject(value);setIncludeEnrichment(false);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
+          setSubject(value);changeChapter(coreCurriculum.find(s=>s.title===value)!.chapters[0]);
         }}/>
         <SelectField label="Chapter" value={selectedPart?chapter+'::'+selectedPart:chapter} options={list.map(({value,label})=>({value,label}))} onChange={changeChapter}/>
         <button disabled={!count} onClick={()=>start()}>{count?'Start '+count+'-question practice':'No matching questions'}</button>
@@ -145,9 +145,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
           <SelectField label="Question type" value={questionType} options={optionsFrom(['All types',...new Set(conceptPool.map(q=>q.type))])} onChange={setQuestionType}/>
           <SelectField label="Difficulty" value={difficulty} options={optionsFrom(['All levels','Easy','Medium','Hard'])} onChange={setDifficulty}/>
         </div>
-        {subject==='Logical Reasoning'&&<label className="mastery-check"><input type="checkbox" checked={includeEnrichment} onChange={e=>{
-          setIncludeEnrichment(e.target.checked);if(!e.target.checked&&extensions.has(chapter))changeChapter('Series');
-        }}/> Include enrichment chapters</label>}
+        
         <button className="secondary" onClick={()=>onCustom(chapter)}>Custom drills and passage sets</button>
       </details>
       {error&&<p role="alert">{error}</p>}

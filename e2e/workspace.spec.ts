@@ -94,7 +94,7 @@ test('Colour palette persists and every appearance uses the selected palette',as
 test('private PYQ library imports a local synthetic fixture and retains answers after reload',async({page})=>{
  await navigate(page,'PYQ library');
  const fixture={schema:'prepatlas-private-pyq-v1',papers:[{id:'fixture',year:2026,slot:1,filename:'fixture.pdf',pages:1,questionPages:1,provenance:'Test fixture',pageText:['Synthetic test only']}],questions:[{id:'fixture-question',paper:'fixture',number:1,page:1,endPage:1,chapter:'Series',prompt:'Synthetic fixture: 2, 4, ?',options:['5','6','7','8','9'],answerIndex:1,solution:'Synthetic fixture',raw:'Synthetic fixture',flags:[],status:'solved-review',reviewedAnswerIndex:1,reviewedSolution:'Add two.'}]};
- await page.getByLabel('Import private PYQ bank (.json)').setInputFiles({name:'fixture.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(fixture))});
+ await page.getByText('Local archive maintenance',{exact:true}).click();await page.getByLabel('Import private PYQ bank (.json)').setInputFiles({name:'fixture.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(fixture))});
  await expect(page.getByText('Synthetic fixture: 2, 4, ?',{exact:true})).toBeVisible();
  await page.getByRole('radio').nth(1).check();await expect(page.getByText(/1 scored answers · 1 correct/)).toBeVisible();
  await page.reload();await navigate(page,'PYQ library');await expect(page.getByRole('radio').nth(1)).toBeChecked();
