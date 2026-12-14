@@ -1,0 +1,13 @@
+import type {Question} from './index';
+export type MasteryBand='E'|'M'|'C';
+export type MasteryCounts=Record<MasteryBand,number>;
+export const masteryTarget:Readonly<MasteryCounts>;
+export function exactPYQ(q:Question):boolean;
+export function masteryBand(q:Question):MasteryBand|undefined;
+export function masteryLabel(q:Question):string;
+export function masteryStimulus(q:Question):string;
+export function masteryKey(q:Question):string;
+export function eligibleMastery(q:Question):boolean;
+export function bandCounts(rows:Question[]):MasteryCounts;
+export function buildMasteryPack(bank:Question[],options?:{seen?:Set<string>;family?:(q:Question)=>string;completeGroups?:Map<string,Set<string>>;random?:()=>number}):{rows:Question[];available:MasteryCounts;reason:string};
+export function authoredSteps(text:string):string[];

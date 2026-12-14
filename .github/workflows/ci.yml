@@ -22,3 +22,8 @@ jobs:
         with:
           name: question-bank-performance
           path: benchmark-results.json
+      - run: node scripts/audit-chapter-mastery.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chapter-mastery-audit
+          path: chapter-mastery-audit.json

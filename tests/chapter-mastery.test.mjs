@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {buildMasteryPack,bandCounts,masteryLabel,exactPYQ,authoredSteps,masteryKey} from '../src/content/chapter-mastery.mjs';
+const q=(id,difficulty,extra={})=>({id,chapter:'Series',type:'Pattern',prompt:'Question '+id,options:[1,2,3,4,5],answer:2,difficulty,solution:'Find the rule. Apply it to get 2.',...extra});
+const bank=()=>['Easy','Medium','Hard'].flatMap(d=>Array.from({length:50},(_,i)=>q(d+i,d,{type:'Family '+i%4})));
+test('exact quotas, no repeats, levels ordered, unseen preferred',()=>{
+ const b=bank(),seen=new Set(['Easy0','Medium0','Hard0']);
+ const r=buildMasteryPack(b,{seen,random:()=>0});
+ assert.equal(r.rows.length,60);assert.deepEqual(bandCounts(r.rows),{E:10,M:10,C:40});
+ assert.equal(new Set(r.rows.map(masteryKey)).size,60);
+ assert.deepEqual(r.rows.slice(0,10).map(x=>x.difficulty),Array(10).fill('Easy'));
+ assert.deepEqual(r.rows.slice(10,20).map(x=>x.difficulty),Array(10).fill('Medium'));
+ assert.ok(r.rows.every(x=>!seen.has(x.id)));
+});
+test('intact mixed stimulus packs; incomplete reserved group excluded',()=>{
+ const rows=Array.from({length:20},(_,i)=>q('e'+i,i<10?'Easy':'Medium'));
+ for(let i=0;i<8;i++)for(let n=0;n<5;n++)rows.push(q('c'+i+'-'+n,'Hard',{setId:'g'+i}));
+ const complete=new Map([['set:g0',new Set(rows.filter(x=>x.setId==='g0').map(x=>x.id))]]);
+ const a=buildMasteryPack(rows,{completeGroups:complete,random:()=>0});
+ assert.equal(a.rows.length,60);
+ for(let i=0;i<8;i++){const ids=a.rows.map((x,j)=>x.setId==='g'+i?j:-1).filter(j=>j>=0);assert.equal(ids.length,5);assert.equal(ids[4]-ids[0],4)}
+ const bad=buildMasteryPack(rows.filter(x=>x.id!=='c0-0'),{completeGroups:complete});
+ assert.equal(bad.rows.length,0);assert.equal(bad.available.C,35);
+});
+test('mixed level sets are kept in original order',()=>{
+ const rows=Array.from({length:10},(_,i)=>q('e'+i,'Easy')).concat(Array.from({length:9},(_,i)=>q('m'+i,'Medium')),Array.from({length:39},(_,i)=>q('h'+i,'Hard')),[q('mixedM','Medium',{setId:'mix'}),q('mixedC','Hard',{setId:'mix'})]);
+ const r=buildMasteryPack(rows);assert.equal(r.rows.length,60);assert.equal(r.rows.findIndex(x=>x.id==='mixedC'),r.rows.findIndex(x=>x.id==='mixedM')+1);
+});
+test('PYQ-pattern original never gets exact label; proof and reuse required',()=>{
+ const original=q('a','Hard',{source:'pyq-pattern-original'});
+ assert.equal(exactPYQ(original),false);assert.match(masteryLabel(original),/^C /);
+ const candidate=q('b','Medium',{source:'exact-pyq',reviewStatus:'verified-exact',pyq:{year:2025,shift:'Shift 1',questionNumber:5,url:'https://example.test/paper',rightsConfirmed:true}});
+ assert.equal(exactPYQ(candidate),true);assert.match(masteryLabel(candidate),/^PYQ/);assert.equal(exactPYQ({...candidate,pyq:{...candidate.pyq,rightsConfirmed:false}}),false);
+});
+test('insufficient difficulty is not silently relabelled; duplicate stems excluded',()=>{
+ const b=bank().filter(x=>x.difficulty!=='Hard');assert.equal(buildMasteryPack(b).rows.length,0);
+ const x=q('x','Hard');assert.equal(masteryKey(x),masteryKey({...x,id:'y',options:[5,4,3,2,1]}));
+});
+test('authored steps preserve decimal values and do not invent explanations',()=>{
+ assert.deepEqual(authoredSteps('Calculate 2.5 × 4 = 10. Divide by 2.'),['Calculate 2.5 × 4 = 10.','Divide by 2.']);
+ assert.deepEqual(authoredSteps('Add 2.'),['Add 2.']);
+ assert.deepEqual(authoredSteps('1. Compute A.\n2. Compare B.'),['1. Compute A.','2. Compare B.']);
+});
