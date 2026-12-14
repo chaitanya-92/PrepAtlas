@@ -5,7 +5,7 @@ import {exactPYQ,linkedPYQ,isPYQ,masteryLabel,masteryBand,eligibleMastery,author
 const items=JSON.parse(readFileSync(new URL('../src/content/lr/source-linked-pyq.json',import.meta.url)));
 test('source-linked reconstructions are C, never exact P',()=>{
  assert.ok(items.length>=30);assert.equal(new Set(items.map(q=>q.id)).size,items.length);assert.equal(new Set(items.map(q=>[q.pyq.year,q.pyq.shift,q.pyq.questionNumber].join('|'))).size,items.length);
- for(const q of items.filter(q=>q.reviewStatus==='reference-agrees')){assert.equal(exactPYQ(q),false);assert.equal(linkedPYQ(q),true);assert.equal(isPYQ(q),false);assert.equal(masteryBand(q),'C');assert.match(masteryLabel(q),/^C · Provider-reported reconstruction/);assert.ok(eligibleMastery(q));assert.ok(authoredSteps(q.solution).length>=3);}
+ for(const q of items.filter(q=>q.reviewStatus==='reference-agrees')){assert.equal(exactPYQ(q),false);assert.equal(linkedPYQ(q),true);assert.equal(isPYQ(q),false);assert.equal(masteryBand(q),'C');assert.equal(masteryLabel(q),'C · CET-style');assert.ok(eligibleMastery(q));assert.ok(authoredSteps(q.solution).length>=3);}
 });
 
 test('quarantined references do not receive P labels',()=>{for(const q of items.filter(q=>q.reviewStatus!=='reference-agrees')){assert.equal(linkedPYQ(q),false);assert.equal(eligibleMastery(q),false);}});
