@@ -26,10 +26,10 @@ export function readPaperRows(profile:string):PaperRow[]{try{const v=JSON.parse(
 export function registerPaperQuestions(profile:string){
  const qs=readPaperRows(profile).map(rowQuestion);for(const q of qs)questionById.set(q.id,q);return qs;
 }
-export function savePaperRows(profile:string,raw:unknown){
+export function savePaperRows(profile:string,raw:unknown,hosted=false){
  if(!Array.isArray(raw)||raw.some(x=>!validRow(x)))throw Error('Private paper bank has an invalid record.');
  const combined=new Map(readPaperRows(profile).map(q=>[q[0],q]));
- for(const row of raw as PaperRow[]){const prev=combined.get(row[0]);if(prev&&JSON.stringify(prev.slice(1,9))!==JSON.stringify(row.slice(1,9)))continue;combined.set(row[0],prev||row);}
+ for(const row of raw as PaperRow[]){const prev=combined.get(row[0]);if(hosted){combined.set(row[0],row);continue}if(prev&&JSON.stringify(prev.slice(1,9))!==JSON.stringify(row.slice(1,9)))continue;combined.set(row[0],prev||row);}
  const result=[...combined.values()];localStorage.setItem(cacheKey(profile),JSON.stringify(result));registerPaperQuestions(profile);return result;
 }
 // Use an existing local archive automatically, without needing to choose a file.

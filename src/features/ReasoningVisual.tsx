@@ -31,7 +31,19 @@ import {useState} from 'react';
 import {motion} from 'motion/react';
 import type {DiagramSpec} from '../content';
 const ink='var(--text)',accent='var(--primary)',muted='var(--muted)',surface='var(--surface)',border='var(--border)';
-export function ReasoningVisual({spec,solution=false}:{spec:DiagramSpec;solution?:boolean}){
+// Optional solving aids stay mounted when collapsed so typed work survives toggling.
+// Keep the data in question grids, graphs and all worked solutions visible.
+const scratchKinds=new Set(['logic-table','family-scratch','route-scratch','seating-layout','set-regions','seats','floors']);
+export function ReasoningVisual({spec,solution=false,practice=false}:{spec:DiagramSpec;solution?:boolean;practice?:boolean}){
+ const scratch=scratchKinds.has(spec.kind)||spec.kind==='grid';
+ const body=<VisualBody spec={spec} solution={solution}/>;
+ if(!practice||solution||!scratch)return body;
+ return <details className="practice-scratch">
+   <summary><span>Show scratch table</span><span>Hide scratch table</span></summary>
+   {body}
+ </details>;
+}
+function VisualBody({spec,solution}:{spec:DiagramSpec;solution:boolean}){
  const [step,setStep]=useState(0);const [selected,setSelected]=useState<number|null>(null);const [draft,setDraft]=useState<Record<string,string>>({});const write=(key:string,value:string)=>setDraft(d=>({...d,[key]:value}));
  const {kind}=spec,labels=spec.labels||[];const label=(x:number,y:number,s:string)=><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fill={ink} fontSize="12">{s}</text>;
  const node=(x:number,y:number,s:string,i:number,r=18)=><g key={i}><circle cx={x} cy={y} r={r} fill={selected===i?accent:surface} stroke={selected===i?accent:border} strokeWidth="1.5"/><text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize="12" fill={selected===i?'white':ink}>{s}</text></g>;

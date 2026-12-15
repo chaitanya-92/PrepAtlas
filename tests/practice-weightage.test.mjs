@@ -19,9 +19,9 @@ test('all 3,798 source records contribute to the four sections and 58 category o
   assert.ok(Math.abs(total-100)<=chapters.length*.05);
  }
  assert.equal(weights.categories['Binary Logic'],'<0.1%');
- assert.equal(weights.categories.Series,'9.5%');
+ assert.equal(weights.categories.Series,'9%');
  assert.equal(weights.categories['Reading Comprehension'],'32.4%');
- assert.equal(weights.categories['Figure Series'],'21.8%');
+ assert.equal(weights.categories['Figure Series'],'21.7%');
  assert.equal(weights.categories.Arithmetic,'52.7%');
 });
 

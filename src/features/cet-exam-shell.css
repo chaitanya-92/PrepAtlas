@@ -65,3 +65,13 @@
 .mastery-setup .chapter-practice-controls .select-trigger>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:950px){.mastery-setup .chapter-practice-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.mastery-setup .chapter-practice-controls>.field:last-child{grid-column:1/-1}}
 @media(max-width:680px){.mastery-setup .chapter-practice-controls{grid-template-columns:minmax(0,1fr)}}
+
+.practice-scratch{margin:10px 0 14px}
+.practice-scratch>summary{color:var(--primary);cursor:pointer;font-size:13px;font-weight:600;width:fit-content;padding:5px 0}
+.practice-scratch:not([open])>summary span:last-child,.practice-scratch[open]>summary span:first-child{display:none}
+.chapter-exam .paper-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0;font-size:13px}
+.chapter-exam .paper-tools button{padding:6px 10px;min-height:32px}
+.chapter-exam .paper-page img{display:block;width:100%;height:auto}
+.chapter-exam .paper-page,.chapter-exam .paper-solution{overflow-wrap:anywhere}
+.chapter-exam .paper-solution{padding:14px;background:#edf5fc;border-left:3px solid #2873ad;white-space:pre-wrap}
+.chapter-exam .paper-solution p{margin:6px 0}

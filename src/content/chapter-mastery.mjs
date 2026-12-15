@@ -1,6 +1,7 @@
 import {candidateIssue} from './lr-option-quality.mjs';
 // Strict 60-question mastery pack. Difficulty is editorial, not a measured CET percentile.
 export const masteryTarget = Object.freeze({E:10,M:10,C:40});
+export const reasoningTarget=Object.freeze({E:5,M:5,C:50});
 const bands=['E','M','C'];
 export function exactPYQ(q){
   const p=q.pyq;
@@ -91,7 +92,8 @@ function spread(groups,family,seen){
   return out;
 }
 // All members of a shared stimulus must be present; no reserved or filtered set fragments.
-export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.type,completeGroups=new Map(),random=Math.random,allowFallback=false,setFamily}={}){
+export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.type,completeGroups=new Map(),random=Math.random,allowFallback=false,setFamily,reasoning=false}={}){
+  const target=reasoning?reasoningTarget:masteryTarget;
   const groups=new Map(), ids=new Set(), keys=new Set(), candidates=[];
   for(const q of bank){
     if(ids.has(q.id))continue;
@@ -108,24 +110,39 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
     const {key,rows}=group, expected=completeGroups.get(key);
     if(expected&&(expected.size!==rows.length||rows.some(q=>!expected.has(q.id))))continue;
     if(rows.some(q=>!eligibleMastery(q)))continue;
-    const local=rows.map(masteryKey);
+    const local=rows.map(q=>{
+      // The same numerical past paper can occur with different instructions and spacing.
+      if(reasoning&&practicePYQ(q)&&q.paperTopic==='Number Series'){
+        const terms=q.prompt.match(/-?\d+(?:\.\d+)?|\?/g);
+        if(terms?.length>=5)return 'series:'+terms.join(',');
+      }
+      return masteryKey(q);
+    });
     if(new Set(local).size!==local.length||local.some(k=>keys.has(k)))continue;
     const counts=bandCounts(rows);
-    if(bands.some(b=>counts[b]>masteryTarget[b]))continue;
+    if(bands.some(b=>counts[b]>target[b]))continue;
     local.forEach(k=>keys.add(k));
     candidates.push({...group,counts});
   }
   const rawAvailable=bandCounts(candidates.flatMap(g=>g.rows));
   // Prefer genuinely distinct templates, then a single reinforcement variant.
   // Keep each set intact; cap its template as a group, not its individual questions.
-  const patternCounts=new Map(),first=[],second=[];
+  const patternCounts=new Map(),first=[],second=[],extra=[];
   for(const group of spread(candidates,family,seen)){
     const key=groupPatternKey(group.rows,setFamily),n=patternCounts.get(key)||0;
-    if(n>=patternLimit)continue;
+    if(n>=patternLimit){
+      if(reasoning)extra.push(group);
+      continue;
+    }
     patternCounts.set(key,n+1);
     (n===0?first:second).push(group);
   }
-  const diverse=[...first,...second];
+  const diverse=[...first,...second,...extra];
+  if(reasoning){
+    // Retain distinct past-paper questions even when they share a format.
+    const tier=g=>(g.rows.every(practicePYQ)?0:2)+Number(g.rows.some(q=>seen.has(q.id)));
+    diverse.sort((a,b)=>tier(a)-tier(b));
+  }
   // Keep each shared stimulus intact, but alternate different formats within a band.
   const orderGroups=groups=>{
     const result=[];
@@ -147,8 +164,8 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
     return result.flatMap(g=>g.rows);
   };
   const available=bandCounts(diverse.flatMap(g=>g.rows));
-  const shortage=bands.some(b=>available[b]<masteryTarget[b]);
-  const reason=shortage?(bands.every(b=>rawAvailable[b]>=masteryTarget[b])?'Insufficient distinct question templates':'Insufficient eligible questions'):'Complete sets cannot meet the exact 10/10/40 mix';
+  const shortage=bands.some(b=>available[b]<target[b]);
+  const reason=shortage?(bands.every(b=>rawAvailable[b]>=target[b])?'Insufficient distinct question templates':'Insufficient eligible questions'):`Complete sets cannot meet the exact ${target.E}/${target.M}/${target.C} mix`;
   const fallback=()=>{
     if(!allowFallback)return {rows:[],available,reason};
     // Maximise usable complete questions, preserve actual difficulty, favour the target mix.
@@ -157,7 +174,7 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
       for(const [size,previous] of [...dp]){
         const next=size+group.rows.length;if(next>60)continue;
         const counts=Object.fromEntries(bands.map(b=>[b,previous.counts[b]+group.counts[b]]));
-        const cost=bands.reduce((sum,b)=>sum+Math.abs(counts[b]-masteryTarget[b]),0);
+        const cost=bands.reduce((sum,b)=>sum+Math.abs(counts[b]-target[b]),0);
         const old=dp.get(next);
         const pyqs=previous.pyqs+group.rows.filter(practicePYQ).length;
         if(!old||cost<old.cost||(cost===old.cost&&pyqs>old.pyqs))dp.set(next,{groups:[...previous.groups,group],counts,cost,pyqs});
@@ -166,25 +183,33 @@ export function buildMasteryPack(bank,{seen=new Set(),family=q=>q.concept||q.typ
     const best=dp.get(Math.max(...dp.keys()));
     return {rows:orderGroups(best.groups),available,reason};
   };
-  if(shortage)return fallback();
+  if(shortage&&!reasoning)return fallback();
+  if(reasoning&&diverse.every(g=>g.rows.length===1)){
+    const selected=bands.flatMap(b=>diverse.filter(g=>g.counts[b]).slice(0,target[b]));
+    return {rows:shortage&&!allowFallback?[]:orderGroups(selected),available,reason:shortage?reason:''};
+  }
   // 3-dimensional bounded subset sum: groups are indivisible, but may contain mixed levels.
-  const encode=(e,m,c)=>(e*11+m)*41+c, goal=encode(10,10,40);
+  const width=target.C+1,plane=(target.M+1)*width;
+  const encode=(e,m,c)=>e*plane+m*width+c,goal=encode(target.E,target.M,target.C);
   const dp=new Map([[0,null]]);
   for(const group of diverse){
     const {E,M,C}=group.counts;
     for(const [state,previous] of [...dp]){
-      const c=state%41,m=Math.floor(state/41)%11,e=Math.floor(state/451);
-      if(e+E>10||m+M>10||c+C>40)continue;
+      const c=state%width,m=Math.floor(state/width)%(target.M+1),e=Math.floor(state/plane);
+      if(e+E>target.E||m+M>target.M||c+C>target.C)continue;
       const next=encode(e+E,m+M,c+C);
       if(!dp.has(next))dp.set(next,{group,previous});
     }
     if(dp.has(goal))break;
   }
-  if(!dp.has(goal))return fallback();
-  const selected=[];for(let node=dp.get(goal);node;node=node.previous)selected.push(node.group);
+  if(!dp.has(goal)&&!reasoning)return fallback();
+  if(!dp.has(goal)&&!allowFallback)return {rows:[],available,reason};
+  // Short LR banks keep the warm-up caps and never pad with lower-level items.
+  const best=dp.has(goal)?goal:Math.max(...dp.keys());
+  const selected=[];for(let node=dp.get(best);node;node=node.previous)selected.push(node.group);
   selected.reverse();
   // Singletons progress E → M → C; mixed sets stay adjacent in original question order.
-  return {rows:orderGroups(selected),available,reason:''};
+  return {rows:orderGroups(selected),available,reason:best===goal?'':reason};
 }
 // Split only authored text. Do not invent mathematical operations or passage evidence.
 export function authoredSteps(text){

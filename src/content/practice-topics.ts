@@ -14,6 +14,7 @@ export function practiceTopics(subject:string,enrichment=false):PracticeTopic[]{
 }
 export function topicForQuestion(q:Question){
  if(q.paperTopic)return q.paperTopic;
+ if(q.id.startsWith('lr-drill-'))return q.type;
  if(q.chapter==='Series'||q.chapter==='Number Series')return questionFamily(q);
  return byConcept.get(q.concept||'')?.part;
 }

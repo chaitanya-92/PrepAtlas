@@ -41,10 +41,15 @@ export function chapterSupplement(): Question[] {
       ['The two counts alone establish that enquiries caused the delays.',false,'Coincidence does not settle direction.'],[hard?'The outage provides a common-cause explanation.':'A common cause remains possible.',true,hard?'The outage affects both processes.':'The counts do not eliminate a third factor.'],[hard?'Every enquiry must have been due to the outage.':'Delays could have prompted enquiries.',!hard,hard?'A common cause need not explain every observation.':'Reverse direction is consistent with the evidence.']]);
     evaluate('Critical Reasoning','Evaluate a comparison','The '+siteUnit+' introduced a checklist. The error rate fell from '+(b+8)+'% to '+b+'%. The supervisor credits the checklist.'+(hard?' During the second period only routine files were accepted.':''),[
       ['The decline alone proves the checklist caused it.',false,'A before-and-after comparison leaves alternative causes open.'],['Comparing similar files with and without the checklist would test the explanation.',true,'Comparable groups help isolate the change.'],[hard?'A different file mix could explain the decline.':'A lower rate guarantees fewer errors in absolute numbers.',hard,hard?'Routine files may have a different baseline risk.':'The volumes of files may differ.']]);
-    const names=['Mira','Ravi','Anu','Dev','Leela','Arun','Tara','Nikhil'];
-    const [x,y,z,w]=Array.from({length:4},(_,i)=>names[(n+i*(n%3+1)+Math.floor(n/8))%8]);
+    // Distinct people, with names consistent with the two stated family roles.
+    const children=['Mira','Ravi','Anu','Dev','Leela','Arun','Tara','Nikhil'];
+    const y=children[n%8],sibling=children[(n+1)%8];
     const kin=['Maternal grandmother','Paternal grandmother','Maternal grandfather','Paternal grandfather','Mother','Father','Brother','Sister'];
     const parent=n%2?'mother':'father', elder=n%4<2?'mother':'father';
+    const parentName=(parent==='mother'?['Asha','Jaya','Isha','Meera','Ritu']:['Adil','Jay','Mihir','Suraj','Aman'])[Math.floor(n/2)%5];
+    const z=hard?parentName:(elder==='mother'?['Rani','Nisha','Lata','Gita','Mala']:['Karan','Ram','Rohan','Ajay','Pranav'])[Math.floor(n/4)%5];
+    const x=hard?sibling:parentName;
+    const w=(elder==='mother'?['Reena','Sudha','Aarti','Kavita','Uma']:['Prakash','Vijay','Ramesh','Vikas','Deepak'])[n%5];
     const relation=(parent==='mother'?'Maternal ':'Paternal ')+(elder==='mother'?'grandmother':'grandfather');
     add('Blood Relations',n,'Trace generations',hard?`${x} and ${y} are full siblings. ${z} is their ${parent}. ${w} is the ${elder} of ${z}. How is ${w} related to ${n%2?x:y}?`:`${x} is the ${parent} of ${y}. ${z} is the ${elder} of ${x}. How is ${z} related to ${y}?`,relation,kin,`Follow the child's ${parent} to that parent's ${elder}: ${relation}.`,hard);
     const numeric=(chapter:string,type:string,prompt:string,ans:number,why:string)=>add(chapter,n,type,prompt,String(ans),[1,-1,2,-2,3].map(d=>String(ans+d)),why,hard);

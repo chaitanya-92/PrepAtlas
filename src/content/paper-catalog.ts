@@ -31,7 +31,7 @@ export async function loadCatalog(profile:string,signal?:AbortSignal){
   const p=papers.get(item.paper),q=item.solved;
   if(p&&q)rows.push([item.id,item.chapter,p.year,p.slot,item.number,item.page,q.prompt,q.options,q.reviewedAnswerIndex,q.reviewedSolution]);
  }
- savePaperRows(profile,rows);
+ savePaperRows(profile,rows,true);
  return catalog;
 }
 export function practicePapers(profile:string,catalog:Catalog):Question[]{

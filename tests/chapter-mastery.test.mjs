@@ -79,3 +79,26 @@ test('LR set formats are capped and alternating, without splitting five-question
  for(let type=0;type<4;type++)assert.equal(blocks.filter(q=>q.type==='Layout '+type).length,2);
  for(const b of blocks)assert.equal(result.rows.filter(q=>q.setId===b.setId).length,5);
 });
+
+test('LR keeps five warm-ups per band and prioritises distinct reviewed papers even with a shared format',()=>{
+ const papers=Array.from({length:57},(_,i)=>q('paper'+i,'Medium',{
+   source:'private-paper',reviewStatus:'independent-paper-review',paper:{year:2026,number:i+1},
+   paperTopic:'Number Series',prompt:`Complete the sequence: ${i+1}, 4, 6, 8, ?`,patternId:'same-format'
+ }));
+ const copy={...papers[0],id:'other-slot',prompt:'Find the term. 1,4,6,8,?'};
+ const r=buildMasteryPack([...bank(),...papers,copy],{reasoning:true,allowFallback:true,seen:new Set(['paper2']),random:()=>0});
+ assert.deepEqual(bandCounts(r.rows),{E:5,M:5,C:50});
+ assert.ok(r.rows.slice(0,5).every(x=>x.difficulty==='Easy'));
+ assert.ok(r.rows.slice(5,10).every(x=>x.difficulty==='Medium'&&!x.paper));
+ assert.ok(r.rows.slice(10).every(x=>x.paper));
+ assert.ok(!r.rows.some(x=>x.id==='paper2'||x.id==='other-slot'));
+});
+test('LR partial groups are excluded and a short bank does not pad from lower bands',()=>{
+ const rows=bank().filter(x=>x.difficulty!=='Hard');
+ for(let j=0;j<4;j++)rows.push(q('s'+j,'Hard',{setId:'set'}));
+ const completeGroups=new Map([['set:set',new Set(['s0','s1','s2','s3'])]]);
+ const opts={reasoning:true,completeGroups,allowFallback:true};
+ assert.deepEqual(bandCounts(buildMasteryPack(rows,opts).rows),{E:5,M:5,C:4});
+ assert.deepEqual(bandCounts(buildMasteryPack(rows.slice(0,-1),opts).rows),{E:5,M:5,C:0});
+ assert.equal(buildMasteryPack(rows,{...opts,allowFallback:false}).rows.length,0);
+});

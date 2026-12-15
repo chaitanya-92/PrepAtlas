@@ -24,9 +24,33 @@ for(const q of questions){
   const key=masteryStimulus(q),group=completeGroups.get(key)||new Set<string>();
   group.add(q.id);completeGroups.set(key,group);
 }
+// Advanced tracks can use prerequisite drills from their own category.
+// Never borrow another chapter's paper, reserve or progress record.
+export function reasoningPracticePool(rows:Question[],pool:Question[],chapter:string,part?:string){
+  if(!part||chapter==='Series'||!curriculum[0].chapters.includes(chapter))return rows;
+  const advanced=part.startsWith('Advanced ')||part==='Fully interconnected puzzles';
+  const broad=!['Analogy','Classification','Coding-Decoding'].includes(chapter);
+  const related:Record<string,string[]>={
+    'Letter Coding':['Direct Letter Coding','Progressive position shifts','Alternating position shifts'],
+    'Analogy Fundamentals':['Word Analogy','Number Analogy','Alphabet Analogy'],
+    'Number Analogy':['Paired operations','Quadratic number analogies','Cubic number analogies'],
+    'Advanced rule analogies':['Number analogy','Alphabet Analogy','Paired operations'],
+    'Advanced invariant classification':['Choosing the Odd Numeral','Choosing the Odd Letter Group','Choosing the Odd Numeral Pair or Group'],
+    'Advanced reversible and conditional coding':['Letter coding','Letter Coding','Direct Letter Coding']
+  };
+  if(!advanced&&!related[part])return rows;
+  const exact=new Set(rows.map(x=>x.id));
+  return rows.concat(pool.filter(q=>{
+    if(exact.has(q.id)||q.chapter!==chapter||q.paper||q.pyq||q.setId)return false;
+    const skill=questionFamily(q);
+    if(related[part]?.some(x=>skill===x||q.type===x))return true;
+    return advanced&&broad&&(skill===chapter||q.source==='chapter-original'||q.id.startsWith('lr-drill-'));
+  }));
+}
 export function chapterMastery(bank:Question[],chapter:string,seen:Set<string>,allowFallback=false){
   const pool=bank.filter(q=>q.chapter===chapter||(chapter==='Series'&&q.chapter==='Number Series'));
-  return buildMasteryPack(pool,{seen,completeGroups,allowFallback,setFamily:curriculum[0].chapters.includes(chapter)?reasoningSetFamily:undefined,family:q=>chapter==='Series'?questionFamily(q):(byConcept.get(q.concept||'')?.part||q.concept||q.type)});
+  const reasoning=curriculum[0].chapters.includes(chapter);
+  return buildMasteryPack(pool,{seen,completeGroups,allowFallback,reasoning,setFamily:reasoning?reasoningSetFamily:undefined,family:q=>chapter==='Series'?questionFamily(q):(byConcept.get(q.concept||'')?.part||q.concept||q.type)});
 }
 export function buildChapterSet(bank:Question[],chapter:string,seen:Set<string>){
   return chapterMastery(bank,chapter,seen).rows;

@@ -1,3 +1,4 @@
+import {reasoningDrills} from './lr-practice-extra';
 import exactLRPYQ from './lr/exact-pyq.json';
 import sourceLinkedPYQ from './lr/source-linked-pyq.json';
 import seatingFoundationsMastery from './lr/seating-foundations-mastery.json';
@@ -326,7 +327,7 @@ export const questions:Question[]=practiceBanks.flatMap(b=>b.questions.map(q=>({
 export const diHoldoutSets=diHoldoutSetsRaw;
 export const diHoldoutQuestions=diHoldoutQuestionsRaw as Question[];
 export const diLinkedPYQs:Question[]=diPYQSources.items.filter(i=>i.status==='reference-agrees' && i.reuse==='link-only' && /^[A-E]$/.test(i.key)).map(i=>({id:i.id,chapter:'Data Interpretation',type:i.topic,difficulty:'Uncalibrated',expected:60,prompt:'Open the linked '+i.year+' '+i.shift+' paper and answer its question '+i.number+'. Select the letter from the source options. Provider-reported paper; official final key not verified.',options:['A','B','C','D','E'],answer:i.key,solution:i.note+' Provider key independently reference-checked; official final key not obtained.',source:'reported-pyq-linked',reviewStatus:'reference-agrees'}));
-export const chapterExtras=[...exactLRPYQ as Question[],...sourceLinkedPYQ as Question[],...seatingFoundationsMastery as Question[],...rankingMastery60 as Question[],...chapterSupplement(),...lessonQuestions(concepts)];
+export const chapterExtras=[...reasoningDrills(),...exactLRPYQ as Question[],...sourceLinkedPYQ as Question[],...seatingFoundationsMastery as Question[],...rankingMastery60 as Question[],...chapterSupplement(),...lessonQuestions(concepts)];
 export const tutorialCards=tutorialRecall(concepts);
 export const questionById=new Map([...questions,...chapterExtras,...tutorialCards].map(q=>[q.id,q]));
 export {curriculum};
