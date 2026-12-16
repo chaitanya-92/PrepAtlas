@@ -39,7 +39,8 @@ function mergeBanks(old:Bank|null,incoming:Bank):Bank{
 const letters='ABCDE';
 function validChoices(q:Item){return q.options.length===5&&q.options.every(x=>x.trim())&&new Set(q.options.map(x=>x.trim().toLowerCase())).size===5&&!q.options.every((x,i)=>x.trim().toUpperCase()===letters[i])&&!q.options.some(x=>/\n\s*(?:Q\s*\d+|Question\s+\d+)/i.test(x));}
 function reviewed(q:Item,p:Progress){if(q.sourceIncomplete)return undefined;const a=p.approved[q.id]??(q.status==='solved-review'?q.reviewedAnswerIndex:undefined);return validChoices(q)&&Number.isInteger(a)&&a!>=0&&a!<5?a:undefined;}
-export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBack,exam=false}:{exam?:boolean;profile:string;initialChapter?:string;initialTopic?:string;initialYear?:string;onBack?:()=>void}){
+const lrCategories=new Set(curriculum.find(s=>s.title==='Logical Reasoning')!.chapters);
+export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBack,exam=false,lrSlot}:{lrSlot?:string;exam?:boolean;profile:string;initialChapter?:string;initialTopic?:string;initialYear?:string;onBack?:()=>void}){
  const catalog=usePapers();
  const [topic,setTopic]=useState(initialTopic||'');
  const [unanswered,setUnanswered]=useState(false);
@@ -56,7 +57,7 @@ export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBa
   for(const p of cloud.papers){const local=papers.get(p.id);if(!local||local.sha256!==p.sha256)papers.set(p.id,p)}
   return {...cloud,papers:[...papers.values()],questions:[...cloud.questions,...localBank.questions.filter(q=>!ids.has(q.id))]};
  },[cloud,localBank,profile]);
- const [progress,setProgress]=useState<Progress>(emptyProgress),[loading,setLoading]=useState(true),[error,setError]=useState(''),[year,setYear]=useState(initialYear||'All years'),[paper,setPaper]=useState('All slots'),[chapter,setChapter]=useState(initialChapter&&initialChapter!=='All LR chapters'?initialChapter:'All chapters'),[mode,setMode]=useState('All PYQs'),[index,setIndex]=useState(0),[show,setShow]=useState(false),[source,setSource]=useState(false),[pdf,setPdf]=useState<{paper:string;url:string}|null>(null),[page,setPage]=useState(1),[manual,setManual]=useState(''),[busy,setBusy]=useState(false);
+ const [progress,setProgress]=useState<Progress>(emptyProgress),[loading,setLoading]=useState(true),[error,setError]=useState(''),[year,setYear]=useState(initialYear||'All years'),[paper,setPaper]=useState(lrSlot||'All slots'),[chapter,setChapter]=useState(initialChapter&&initialChapter!=='All LR chapters'?initialChapter:'All chapters'),[mode,setMode]=useState('All PYQs'),[index,setIndex]=useState(0),[show,setShow]=useState(false),[source,setSource]=useState(false),[pdf,setPdf]=useState<{paper:string;url:string}|null>(null),[page,setPage]=useState(1),[manual,setManual]=useState(''),[busy,setBusy]=useState(false);
  useEffect(()=>{
   if(catalog.loading)return;
   const ctl=new AbortController();
@@ -109,7 +110,7 @@ export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBa
  useEffect(()=>()=>{if(pdf)URL.revokeObjectURL(pdf.url)},[pdf]);
  const paperMap=useMemo(()=>new Map(bank?.papers.map(p=>[p.id,p])||[]),[bank]);
  const chapters=useMemo(()=>['All chapters',...new Set([...curriculum.flatMap(s=>s.chapters),...(bank?.questions.map(q=>q.chapter)||[])])],[bank]);
- const eligible=useMemo(()=>{const seen=new Set<string>();return (bank?.questions||[]).filter(q=>{const p=paperMap.get(q.paper);if(!p||(unanswered&&progress.answers[q.id]!==undefined)||(year!=='All years'&&String(p.year)!==year)||(paper!=='All slots'&&q.paper!==paper)||(chapter!=='All chapters'&&!paperMatches({...q,chapter:progress.chapters[q.id]||q.chapter},chapter,topic))||(mode==='Reviewed only'&&reviewed(q,progress)===undefined)||(mode==='Self-practice'&&reviewed(q,progress)!==undefined))return false;const signature=JSON.stringify([q.prompt.replace(/\s+/g,' ').trim().toLowerCase(),q.options.map(x=>x.trim().toLowerCase()).sort()]);if(mode==='Reviewed only'&&seen.has(signature))return false;seen.add(signature);return true;})},[bank,paperMap,year,paper,chapter,mode,progress,topic,unanswered]);
+ const eligible=useMemo(()=>{const seen=new Set<string>();return (bank?.questions||[]).filter(q=>{const p=paperMap.get(q.paper);if(!p||(lrSlot&&!lrCategories.has(q.chapter))||(unanswered&&progress.answers[q.id]!==undefined)||(year!=='All years'&&String(p.year)!==year)||(paper!=='All slots'&&q.paper!==paper)||(chapter!=='All chapters'&&!paperMatches({...q,chapter:progress.chapters[q.id]||q.chapter},chapter,topic))||(mode==='Reviewed only'&&reviewed(q,progress)===undefined)||(mode==='Self-practice'&&reviewed(q,progress)!==undefined))return false;const signature=JSON.stringify([q.prompt.replace(/\s+/g,' ').trim().toLowerCase(),q.options.map(x=>x.trim().toLowerCase()).sort()]);if(mode==='Reviewed only'&&seen.has(signature))return false;seen.add(signature);return true;})},[bank,paperMap,year,paper,chapter,mode,progress,topic,unanswered,lrSlot]);
  const q=eligible[Math.min(index,Math.max(0,eligible.length-1))],p=q?paperMap.get(q.paper):undefined;
  const correct=q?reviewed(q,progress):undefined,answer=q?progress.answers[q.id]:undefined;
  const topics=useMemo(()=>Array.from(new Set((bank?.questions||[]).flatMap(x=>{
@@ -136,11 +137,11 @@ export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBa
     <h1>{topic||chapter} · PYQs</h1>
     <p role="status">{loading?'Loading past papers…':remoteError||'No past papers available for this selection.'}</p>
     {remoteError&&<button onClick={()=>setRetry(n=>n+1)}>Retry</button>}
-    <button className="secondary" onClick={onBack}>Back to chapter practice</button>
+    <button className="secondary" onClick={onBack}>{lrSlot?'Back to sectionals':'Back to chapter practice'}</button>
   </div>;
-  return <PaperExam rows={eligible} papers={paperMap} title={(topic||chapter)+(year==='All years'?'':' · '+year)}
+  return <PaperExam rows={eligible} papers={paperMap} title={lrSlot?'Logical Reasoning · '+paperMap.get(lrSlot)?.year+' · Slot '+paperMap.get(lrSlot)?.slot:(topic||chapter)+(year==='All years'?'':' · '+year)}
     remoteIds={new Set(cloud?.papers.map(p=>p.id))} progress={progress} onBack={onBack}
-    draftKey={JSON.stringify([key(profile),'exam',chapter,topic,year])}
+    draftKey={JSON.stringify([key(profile),'exam',chapter,topic,year,...(lrSlot?[lrSlot]:[])])}
     store={answers=>save(key(profile)+':progress',{...progress,answers:{...progress.answers,...answers}})}/>;
  }
  return <div className="page private-pyq"><div className="row"><h1>{onBack?(topic||chapter)+' · PYQs':'PYQ library'}</h1>{onBack&&<button className="secondary" onClick={onBack}>Back to chapter practice</button>}</div><p className="pyq-subtitle">Provider papers may be memory-based. Archive progress is separate from scored chapter sessions.</p>
@@ -219,7 +220,7 @@ function PaperExam({rows,papers,title,remoteIds,progress,onBack,store,draftKey}:
  if(done)return <div className="page" style={{height:'100%',overflow:'auto'}}>
   <h1>{title} · PYQ review</h1>
   <p>{right} of {scored.length} reviewed answers correct · {answered.length-scored.length} self-practice · {rows.length-answered.length} skipped</p>
-  <button onClick={onBack}>Back to chapter practice</button>
+  <button onClick={onBack}>Back to practice</button>
   {answered.map(x=>{
    const k=reviewed(x,progress),a=Number(answers[x.id]);
    return <Panel key={x.id}>
