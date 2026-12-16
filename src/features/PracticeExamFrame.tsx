@@ -17,7 +17,13 @@ export function PracticeExamFrame({
 }:Props){
   const q=session[index];
   return <div className="cet-shell chapter-exam" aria-label="Untimed chapter practice">
-    <header className="cet-shell-header"><div className="cet-brand"><img src="/prepatlas.svg" alt=""/><div><strong>MAH MBA/MMS CET</strong><small>Chapter practice</small></div></div></header>
+    <header className="cet-shell-header" style={{flexWrap:'wrap'}}>
+      <div className="cet-brand"><img src="/prepatlas.svg" alt=""/><div><strong>MAH MBA/MMS CET</strong><small>Chapter practice</small></div></div>
+      <nav aria-label="Question navigation" style={{display:'flex',alignItems:'center',justifyContent:'flex-end',flexWrap:'wrap',gap:6,marginLeft:'auto'}}>
+        <button type="button" disabled={!!busy||index===0} onClick={()=>navigate(index-1)} title="Go to the previous question without saving a new response">← Previous</button>
+        <button type="button" disabled={!!busy||(!!missingInline&&index===session.length-1)} className="cet-primary" onClick={()=>save(false)}>{missingInline?'Skip unavailable question':index===session.length-1?'Save Response':'Save & Next →'}</button>
+      </nav>
+    </header>
     <div className="cet-exam-toolbar"><span>{selectedName} · {saved}/{session.length} saved · {summary}</span><button disabled={busy} onClick={()=>setDialog('discard')}>Discard practice</button></div>
     <div className="cet-exam-body"><div className="cet-exam-main"><div className="cet-section-tabs"><button className="active">{subject}</button></div>
     <div className="cet-question-meta"><h2>Question {index+1} / {session.length}</h2><span className="mastery-item-label" data-band={q.band}>{q.label}</span></div><div className={'cet-question-content'+(context?' cet-with-context':'')} key={q.id}>
