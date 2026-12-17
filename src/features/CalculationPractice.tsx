@@ -37,6 +37,8 @@ import { CONTENT_EASE } from '../shared/navigation-motion';
 import { day } from '../shared/store';
 import {
   CALC_SKILLS,
+  calculationDay,
+  calculationRounds,
   DIFFICULTY_OPTIONS,
   MODE_OPTIONS,
   PRACTICEABLE_SKILLS,
@@ -91,6 +93,7 @@ interface ActiveConfig {
   rightToLeft: boolean;
   isDaily?: boolean;
   dailyDate?: string;
+  round?: number;
 }
 
 interface AnswerLog {
@@ -141,13 +144,7 @@ export function CalculationPractice({
   const [count, setCount] = useState<CalcQuestionCount>(20);
   const [rightToLeft, setRightToLeft] = useState(false);
   const [customTopics, setCustomTopics] = useState<Exclude<CalcSkillId, 'mix'>[]>(
-    () =>
-      store.lastCustomConfig?.topics ?? [
-        'addition',
-        'subtraction',
-        'multiplication',
-        'squares',
-      ]
+    () => store.lastCustomConfig?.topics ?? ['addition', 'subtraction', 'multiplication', 'squares'],
   );
 
   // Active drill state
@@ -178,7 +175,7 @@ export function CalculationPractice({
         count: sheetCount,
         seed: sheetSeed,
       }),
-    [sheetSkill, sheetDifficulty, sheetCount, sheetSeed]
+    [sheetSkill, sheetDifficulty, sheetCount, sheetSeed],
   );
 
   const todayStr = day();
@@ -220,6 +217,9 @@ export function CalculationPractice({
   function startDrill(config: ActiveConfig, customQuestions?: CalcQuestion[]) {
     const questions =
       customQuestions ??
+      (config.isDaily && config.round !== undefined
+        ? calculationDay(config.dailyDate ?? todayStr)[config.round]
+        : undefined) ??
       generateSessionQuestions({
         skill: config.skill,
         topics: config.topics,
@@ -268,7 +268,7 @@ export function CalculationPractice({
   function finishSession(active: ActiveSession, logs: AnswerLog[], timedOut = false) {
     const totalSeconds = Math.max(0.1, (Date.now() - active.sessionStartMs) / 1000);
     const attempted = logs.length;
-    const correct = logs.filter(l => l.correct).length;
+    const correct = logs.filter((l) => l.correct).length;
     const avgSeconds = attempted > 0 ? totalSeconds / attempted : 0;
 
     const sessionSummary: CalcSessionSummary = {
@@ -303,7 +303,7 @@ export function CalculationPractice({
     }
 
     const nextDailyBest = { ...store.dailyBest };
-    if (active.config.isDaily && active.config.dailyDate) {
+    if (active.config.isDaily && active.config.dailyDate && active.config.round === undefined) {
       const existing = nextDailyBest[active.config.dailyDate];
       if (
         !existing ||
@@ -332,8 +332,19 @@ export function CalculationPractice({
       }
     }
 
+    const scores = { ...(store.rounds?.date === todayStr ? store.rounds.scores : {}) };
+    const round = active.config.round;
+    if (active.config.isDaily && round !== undefined && attempted === 30 && logs.every((l) => !l.skipped)) {
+      if (
+        !scores[round] ||
+        correct > scores[round].correct ||
+        (correct === scores[round].correct && totalSeconds < scores[round].seconds)
+      )
+        scores[round] = { correct, seconds: totalSeconds };
+    }
     const nextStore: CalcPracticeStore = {
       ...store,
+      rounds: { date: todayStr, scores },
       skills: nextSkills,
       dailyBest: nextDailyBest,
       sessions: [sessionSummary, ...store.sessions].slice(0, 40),
@@ -440,9 +451,7 @@ export function CalculationPractice({
 
   // Recommended skill: first unpracticed skill, otherwise lowest accuracy
   const recommendedSkill = useMemo(() => {
-    const unpracticed = PRACTICEABLE_SKILLS.find(
-      s => !store.skills[s.id]?.attempted
-    );
+    const unpracticed = PRACTICEABLE_SKILLS.find((s) => !store.skills[s.id]?.attempted);
     if (unpracticed) return unpracticed;
     return [...PRACTICEABLE_SKILLS].sort((a, b) => {
       const sa = store.skills[a.id];
@@ -453,10 +462,23 @@ export function CalculationPractice({
     })[0];
   }, [store.skills]);
 
-  const coreSkills = CALC_SKILLS.filter(s => s.category === 'core');
-  const advancedSkills = CALC_SKILLS.filter(s => s.category === 'advanced');
-  const combinedSkills = CALC_SKILLS.filter(s => s.category === 'combined');
-  const todayBest = store.dailyBest[todayStr];
+  const coreSkills = CALC_SKILLS.filter((s) => s.category === 'core');
+  const advancedSkills = CALC_SKILLS.filter((s) => s.category === 'advanced');
+  const combinedSkills = CALC_SKILLS.filter((s) => s.category === 'combined');
+  const rounds = store.rounds?.date === todayStr ? store.rounds.scores : {};
+  const startRound = (round: number) =>
+    startDrill({
+      skill: 'mix',
+      difficulty: 'medium',
+      answerMode: 'type',
+      count: 30,
+      mode: 'timed',
+      rightToLeft: false,
+      isDaily: true,
+      dailyDate: todayStr,
+      round,
+    });
+  const nextRound = calculationRounds.findIndex((_, i) => !rounds[i]);
 
   // Active drill view
   if (session) {
@@ -470,16 +492,21 @@ export function CalculationPractice({
       : elapsedQSec;
     const skillLabel = session.config.isDaily
       ? "Today's Challenge"
-      : SKILL_BY_ID.get(session.config.skill)?.label ?? 'Mix Mode';
-    const diffLabel = DIFFICULTY_OPTIONS.find(d => d.id === session.config.difficulty)?.label ?? '';
-    const pct = Math.round(((session.index) / session.questions.length) * 100);
+      : (SKILL_BY_ID.get(session.config.skill)?.label ?? 'Mix Mode');
+    const diffLabel = DIFFICULTY_OPTIONS.find((d) => d.id === session.config.difficulty)?.label ?? '';
+    const pct = Math.round((session.index / session.questions.length) * 100);
 
     return (
       <div className="calc-session-shell">
         <div className="calc-session-topbar">
           <div className="calc-session-title">
             <strong>
-              {skillLabel} · {diffLabel}
+              {session.config.isDaily && session.config.round !== undefined
+                ? calculationRounds[session.config.round].label +
+                  ' · ' +
+                  calculationRounds[session.config.round].minutes +
+                  ' min goal'
+                : skillLabel + ' · ' + diffLabel}
             </strong>
             <span>
               Question {session.index + 1} of {session.questions.length}
@@ -489,9 +516,7 @@ export function CalculationPractice({
           <div className="calc-session-controls">
             {session.config.mode !== 'untimed' && (
               <span
-                className={
-                  'calc-timer-pill' + (isCountdown && remainingSec <= 10 ? ' is-urgent' : '')
-                }
+                className={'calc-timer-pill' + (isCountdown && remainingSec <= 10 ? ' is-urgent' : '')}
                 aria-label={isCountdown ? 'Time remaining' : 'Elapsed question time'}
               >
                 <Timer size={15} aria-hidden />
@@ -507,7 +532,13 @@ export function CalculationPractice({
             </button>
           </div>
         </div>
-        <div className="calc-session-progress" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+        <div
+          className="calc-session-progress"
+          role="progressbar"
+          aria-valuenow={pct}
+          aria-valuemin={0}
+          aria-valuemax={100}
+        >
           <span style={{ width: `${pct}%` }} />
         </div>
 
@@ -532,7 +563,7 @@ export function CalculationPractice({
                 placeholder={q.placeholder}
                 aria-label="Your answer"
                 value={answerInput}
-                onChange={e => handleAnswerInputChange(e.target.value)}
+                onChange={(e) => handleAnswerInputChange(e.target.value)}
                 onKeyDown={handleKeyDown}
                 autoComplete="off"
                 autoCorrect="off"
@@ -542,11 +573,7 @@ export function CalculationPractice({
                 <div className="calc-input-hint">Right-to-left entry active (units digit first)</div>
               )}
               <div className="calc-action-row">
-                <button
-                  type="button"
-                  className="secondary"
-                  onClick={() => submitCurrent('', true)}
-                >
+                <button type="button" className="secondary" onClick={() => submitCurrent('', true)}>
                   <SkipForward size={15} aria-hidden />
                   Skip
                 </button>
@@ -564,7 +591,7 @@ export function CalculationPractice({
           ) : (
             <div className="calc-answer-box">
               <div className="calc-mcq-grid">
-                {q.options.map(opt => (
+                {q.options.map((opt) => (
                   <button
                     key={opt}
                     type="button"
@@ -575,11 +602,7 @@ export function CalculationPractice({
                   </button>
                 ))}
               </div>
-              <button
-                type="button"
-                className="secondary"
-                onClick={() => submitCurrent('', true)}
-              >
+              <button type="button" className="secondary" onClick={() => submitCurrent('', true)}>
                 <SkipForward size={15} aria-hidden />
                 Skip question
               </button>
@@ -587,11 +610,7 @@ export function CalculationPractice({
           )}
 
           {!showTrick ? (
-            <button
-              type="button"
-              className="calc-trick-trigger"
-              onClick={() => setShowTrick(true)}
-            >
+            <button type="button" className="calc-trick-trigger" onClick={() => setShowTrick(true)}>
               <Lightbulb size={14} aria-hidden />
               Quick Trick
             </button>
@@ -624,9 +643,7 @@ export function CalculationPractice({
                   </button>
                 </div>
               </div>
-              <p className="calc-trick-body">
-                {lang === 'en' ? q.trick.bodyEn : q.trick.bodyHi}
-              </p>
+              <p className="calc-trick-body">{lang === 'en' ? q.trick.bodyEn : q.trick.bodyHi}</p>
               <div className="calc-trick-steps">
                 {(lang === 'en' ? q.trick.stepsEn : q.trick.stepsHi).map((line, i) => (
                   <div key={i}>{line}</div>
@@ -641,18 +658,23 @@ export function CalculationPractice({
           )}
 
           {feedback && (
-            <div
-              role="status"
-              className={'calc-feedback ' + (feedback.correct ? 'is-good' : 'is-bad')}
-            >
+            <div role="status" className={'calc-feedback ' + (feedback.correct ? 'is-good' : 'is-bad')}>
               {feedback.correct ? (
                 <>
-                  <CheckCircle2 size={14} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }} aria-hidden />
+                  <CheckCircle2
+                    size={14}
+                    style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }}
+                    aria-hidden
+                  />
                   Correct · {feedback.correctAnswer} · {formatSeconds(feedback.seconds)}
                 </>
               ) : (
                 <>
-                  <XCircle size={14} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }} aria-hidden />
+                  <XCircle
+                    size={14}
+                    style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }}
+                    aria-hidden
+                  />
                   Incorrect · correct answer {feedback.correctAnswer}
                   {feedback.skipped ? ' (skipped)' : ''} · {formatSeconds(feedback.seconds)}
                 </>
@@ -667,13 +689,11 @@ export function CalculationPractice({
   // End-of-session review view
   if (summary) {
     const accuracy =
-      summary.stats.attempted > 0
-        ? Math.round((summary.stats.correct / summary.stats.attempted) * 100)
-        : 0;
-    const missed = summary.logs.filter(l => !l.correct).map(l => l.question);
+      summary.stats.attempted > 0 ? Math.round((summary.stats.correct / summary.stats.attempted) * 100) : 0;
+    const missed = summary.logs.filter((l) => !l.correct).map((l) => l.question);
     const label = summary.config.isDaily
       ? "Today's Calculation Challenge"
-      : SKILL_BY_ID.get(summary.config.skill)?.label ?? 'Mix Mode';
+      : (SKILL_BY_ID.get(summary.config.skill)?.label ?? 'Mix Mode');
 
     return (
       <div className="calc-page">
@@ -681,6 +701,14 @@ export function CalculationPractice({
           <div>
             <span className="eyebrow">Session complete</span>
             <h1>{label} Summary</h1>
+            {summary.config.isDaily && summary.config.round !== undefined && (
+              <p>
+                {rounds[summary.config.round]
+                  ? 'Best round score saved.'
+                  : 'Complete all 30 without skipping to finish the round.'}{' '}
+                {Object.keys(rounds).length}/4 rounds complete
+              </p>
+            )}
           </div>
           <div className="row">
             {missed.length > 0 && (
@@ -695,12 +723,17 @@ export function CalculationPractice({
                       mode: 'untimed',
                       count: missed.length as CalcQuestionCount,
                     },
-                    missed
+                    missed,
                   )
                 }
               >
                 <RotateCcw size={15} aria-hidden />
                 Retry {missed.length} missed
+              </button>
+            )}
+            {summary.config.isDaily && nextRound >= 0 && nextRound !== summary.config.round && (
+              <button type="button" onClick={() => startRound(nextRound)}>
+                Start {calculationRounds[nextRound].label}
               </button>
             )}
             <button type="button" onClick={() => startDrill(summary.config)}>
@@ -727,13 +760,9 @@ export function CalculationPractice({
           <Metric
             label="Total time"
             value={formatSeconds(summary.stats.totalSeconds)}
-            detail={MODE_OPTIONS.find(m => m.id === summary.stats.mode)?.label}
+            detail={MODE_OPTIONS.find((m) => m.id === summary.stats.mode)?.label}
           />
-          <Metric
-            label="Best streak"
-            value={summary.stats.bestStreak}
-            detail="consecutive correct"
-          />
+          <Metric label="Best streak" value={summary.stats.bestStreak} detail="consecutive correct" />
         </div>
 
         <Panel>
@@ -750,9 +779,7 @@ export function CalculationPractice({
                   {l.skipped ? 'Skipped' : l.correct ? l.userAnswer : `You: ${l.userAnswer}`}
                 </span>
                 <span className="mono muted">{formatSeconds(l.seconds)}</span>
-                <span className={l.correct ? 'good' : 'bad'}>
-                  {l.correct ? 'Correct' : 'Missed'}
-                </span>
+                <span className={l.correct ? 'good' : 'bad'}>{l.correct ? 'Correct' : 'Missed'}</span>
               </div>
             ))}
           </div>
@@ -807,42 +834,44 @@ export function CalculationPractice({
       {tab === 'practice' && (
         <>
           <header className="calc-hero">
-            <span className="calc-badge">
-              <Zap size={12} aria-hidden />
-              Practice
-            </span>
-            <h1>Calculation Practice</h1>
-            <p className="calc-hero-sub">Train your calculations. Save valuable exam time.</p>
-            <p className="calc-hero-desc">
-              Daily speed maths drills, accuracy tracking and bilingual quick tricks built for AIR 1 prep.
+            <h1>Calculation practice</h1>
+            <p className="calc-hero-sub">
+              120 questions · 30 minutes · Aim for 29/30 or better in every round
             </p>
-            <button
-              type="button"
-              className="calc-hero-cta"
-              onClick={() =>
-                skillsSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-              }
-            >
-              Start Practicing
-              <ArrowRight size={15} aria-hidden />
-            </button>
           </header>
-
-          {/* Daily & Custom Challenges */}
-          <section className="calc-challenge-grid" aria-label="Featured challenges">
+          <Panel>
+            <div className="row" style={{ justifyContent: 'space-between' }}>
+              <h2>Today’s rounds</h2>
+              <strong>{Object.keys(rounds).length}/4 complete</strong>
+            </div>
+            <div className="calc-rounds">
+              {calculationRounds.map((b, i) => (
+                <button
+                  key={b.label}
+                  type="button"
+                  className={i === nextRound ? '' : 'secondary'}
+                  onClick={() => startRound(i)}
+                >
+                  <strong>
+                    {i + 1}. {b.label}
+                  </strong>
+                  <span>
+                    {rounds[i]
+                      ? rounds[i].correct + '/30 · ' + formatSeconds(rounds[i].seconds)
+                      : '30 questions · ' + b.minutes + ' min'}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </Panel>
+          <section className="calc-challenge-grid" aria-label="More challenges">
             <div className="calc-challenge-card">
               <div>
                 <span className="calc-challenge-eyebrow">
-                  <Calendar size={12} aria-hidden />
-                  Daily
+                  <Timer size={12} /> Speed check
                 </span>
-                <h2>Today&apos;s Calculation Challenge</h2>
-                <p>10 Questions · Mixed Difficulty · 60 Seconds</p>
-                <div className="calc-challenge-meta">
-                  {todayBest
-                    ? `Today's best: ${todayBest.score}/${todayBest.total} in ${formatSeconds(todayBest.seconds)}`
-                    : 'Same seeded questions every day for everyone.'}
-                </div>
+                <h2>One-minute sprint</h2>
+                <p>10 quick calculations · Optional warm-up</p>
               </div>
               <button
                 type="button"
@@ -850,21 +879,18 @@ export function CalculationPractice({
                 onClick={() =>
                   startDrill({
                     skill: 'mix',
-                    difficulty: 'medium',
+                    difficulty: 'easy',
                     mode: '60s',
                     answerMode: 'type',
                     count: 10,
                     rightToLeft: false,
-                    isDaily: true,
-                    dailyDate: todayStr,
+                    topics: ['tables', 'addition', 'subtraction', 'squares'],
                   })
                 }
               >
-                Start Challenge
-                <ArrowRight size={14} aria-hidden />
+                Start sprint <ArrowRight size={14} />
               </button>
             </div>
-
             <div className="calc-challenge-card">
               <div>
                 <span className="calc-challenge-eyebrow">
@@ -880,11 +906,7 @@ export function CalculationPractice({
                     : `${count} questions · ${customTopics.length} topics`}
                 </div>
               </div>
-              <button
-                type="button"
-                className="calc-challenge-btn"
-                onClick={() => setCustomOpen(true)}
-              >
+              <button type="button" className="calc-challenge-btn" onClick={() => setCustomOpen(true)}>
                 Create Challenge
                 <ArrowRight size={14} aria-hidden />
               </button>
@@ -903,7 +925,11 @@ export function CalculationPractice({
           <Panel className="calc-banner-card">
             <div className="calc-banner-copy">
               <span className="eyebrow" style={{ marginBottom: 2 }}>
-                <Sparkles size={12} style={{ display: 'inline', verticalAlign: '-1px', marginRight: 5 }} aria-hidden />
+                <Sparkles
+                  size={12}
+                  style={{ display: 'inline', verticalAlign: '-1px', marginRight: 5 }}
+                  aria-hidden
+                />
                 Recommended for you
               </span>
               <h2>Start with {recommendedSkill.label}</h2>
@@ -912,7 +938,7 @@ export function CalculationPractice({
                   ? `Currently at ${Math.round(
                       ((store.skills[recommendedSkill.id]?.correct ?? 0) /
                         Math.max(1, store.skills[recommendedSkill.id]?.attempted ?? 1)) *
-                        100
+                        100,
                     )}% accuracy — boost speed and consistency.`
                   : 'A quick warm-up to set your baseline.'}
               </p>
@@ -923,10 +949,7 @@ export function CalculationPractice({
                 </span>
               )}
             </div>
-            <button
-              type="button"
-              onClick={() => setSetupSkill(recommendedSkill.id)}
-            >
+            <button type="button" onClick={() => setSetupSkill(recommendedSkill.id)}>
               Practice Now
               <ArrowRight size={14} aria-hidden />
             </button>
@@ -936,11 +959,17 @@ export function CalculationPractice({
           <Panel className="calc-banner-card">
             <div className="calc-banner-copy">
               <span className="eyebrow" style={{ marginBottom: 2 }}>
-                <Printer size={12} style={{ display: 'inline', verticalAlign: '-1px', marginRight: 5 }} aria-hidden />
+                <Printer
+                  size={12}
+                  style={{ display: 'inline', verticalAlign: '-1px', marginRight: 5 }}
+                  aria-hidden
+                />
                 Printable sheets
               </span>
               <h2>Daily practice sheets to print, with answer keys</h2>
-              <p>Generate one-page skill drills with optional answer keys for pen-and-paper speed training.</p>
+              <p>
+                Generate one-page skill drills with optional answer keys for pen-and-paper speed training.
+              </p>
             </div>
             <button type="button" className="secondary" onClick={() => setTab('sheets')}>
               Open Sheets
@@ -955,7 +984,7 @@ export function CalculationPractice({
               <span className="muted">9 foundational drills</span>
             </div>
             <div className="calc-skill-grid">
-              {coreSkills.map(skill => {
+              {coreSkills.map((skill) => {
                 const Icon = SKILL_ICONS[skill.id];
                 const stat = store.skills[skill.id as Exclude<CalcSkillId, 'mix'>];
                 const acc = stat && stat.attempted ? Math.round((stat.correct / stat.attempted) * 100) : null;
@@ -976,11 +1005,7 @@ export function CalculationPractice({
                       <p>{skill.shortDesc}</p>
                       {acc !== null && <Progress value={acc} max={100} label={`${skill.label} accuracy`} />}
                     </div>
-                    <button
-                      type="button"
-                      className="calc-skill-cta"
-                      onClick={() => setSetupSkill(skill.id)}
-                    >
+                    <button type="button" className="calc-skill-cta" onClick={() => setSetupSkill(skill.id)}>
                       Practice
                       <ArrowRight size={14} aria-hidden />
                     </button>
@@ -997,7 +1022,7 @@ export function CalculationPractice({
               <span className="muted">6 high-yield exam drills</span>
             </div>
             <div className="calc-skill-grid">
-              {advancedSkills.map(skill => {
+              {advancedSkills.map((skill) => {
                 const Icon = SKILL_ICONS[skill.id];
                 const stat = store.skills[skill.id as Exclude<CalcSkillId, 'mix'>];
                 const acc = stat && stat.attempted ? Math.round((stat.correct / stat.attempted) * 100) : null;
@@ -1018,11 +1043,7 @@ export function CalculationPractice({
                       <p>{skill.shortDesc}</p>
                       {acc !== null && <Progress value={acc} max={100} label={`${skill.label} accuracy`} />}
                     </div>
-                    <button
-                      type="button"
-                      className="calc-skill-cta"
-                      onClick={() => setSetupSkill(skill.id)}
-                    >
+                    <button type="button" className="calc-skill-cta" onClick={() => setSetupSkill(skill.id)}>
                       Practice
                       <ArrowRight size={14} aria-hidden />
                     </button>
@@ -1038,7 +1059,7 @@ export function CalculationPractice({
               <h2>Combined</h2>
             </div>
             <div className="calc-skill-grid">
-              {combinedSkills.map(skill => {
+              {combinedSkills.map((skill) => {
                 const Icon = SKILL_ICONS[skill.id];
                 return (
                   <article key={skill.id} className="calc-skill-card">
@@ -1051,11 +1072,7 @@ export function CalculationPractice({
                       <h3 style={{ marginTop: 10 }}>{skill.label}</h3>
                       <p>{skill.shortDesc}</p>
                     </div>
-                    <button
-                      type="button"
-                      className="calc-skill-cta"
-                      onClick={() => setSetupSkill(skill.id)}
-                    >
+                    <button type="button" className="calc-skill-cta" onClick={() => setSetupSkill(skill.id)}>
                       Practice
                       <ArrowRight size={14} aria-hidden />
                     </button>
@@ -1070,18 +1087,26 @@ export function CalculationPractice({
             <Panel>
               <h2>How it works</h2>
               <ol className="calc-steps">
-                <li><span className="calc-step-num">1</span>Choose a skill</li>
-                <li><span className="calc-step-num">2</span>Select difficulty and time mode</li>
-                <li><span className="calc-step-num">3</span>Use Quick Tricks (EN / हिंदी) when stuck</li>
-                <li><span className="calc-step-num">4</span>Track speed, accuracy and daily streak</li>
+                <li>
+                  <span className="calc-step-num">1</span>Choose a skill
+                </li>
+                <li>
+                  <span className="calc-step-num">2</span>Select difficulty and time mode
+                </li>
+                <li>
+                  <span className="calc-step-num">3</span>Use Quick Tricks (EN / हिंदी) when stuck
+                </li>
+                <li>
+                  <span className="calc-step-num">4</span>Track speed, accuracy and daily streak
+                </li>
               </ol>
             </Panel>
             <Panel>
               <h2>Why practice calculation speed?</h2>
               <p className="muted">
-                Quantitative aptitude sections in competitive exams reward rapid, low-error arithmetic.
-                Short daily drills make squares, cubes, percentages, fractions and simplification automatic
-                so you save minutes for high-weightage problems.
+                Quantitative aptitude sections in competitive exams reward rapid, low-error arithmetic. Short
+                daily drills make squares, cubes, percentages, fractions and simplification automatic so you
+                save minutes for high-weightage problems.
               </p>
             </Panel>
           </section>
@@ -1115,16 +1140,14 @@ export function CalculationPractice({
             </div>
           </div>
           <div className="calc-tricks-grid">
-            {QUICK_TRICKS_LIBRARY.map(t => (
+            {QUICK_TRICKS_LIBRARY.map((t) => (
               <Panel key={t.id} className="calc-trick-lib-card">
                 <span className="eyebrow" style={{ marginBottom: 0 }}>
                   {SKILL_BY_ID.get(t.skill)?.label}
                 </span>
                 <h3>{lang === 'en' ? t.titleEn : t.titleHi}</h3>
                 <span className="calc-formula-chip">{t.formula}</span>
-                <p style={{ margin: '4px 0' }}>
-                  {lang === 'en' ? t.summaryEn : t.summaryHi}
-                </p>
+                <p style={{ margin: '4px 0' }}>{lang === 'en' ? t.summaryEn : t.summaryHi}</p>
                 <small className="mono">{t.exampleEn}</small>
                 <button
                   type="button"
@@ -1154,32 +1177,28 @@ export function CalculationPractice({
                   <SelectField
                     label="Topic"
                     value={sheetSkill}
-                    options={CALC_SKILLS.map(s => ({ value: s.id, label: s.label }))}
-                    onChange={v => setSheetSkill(v as CalcSkillId)}
+                    options={CALC_SKILLS.map((s) => ({ value: s.id, label: s.label }))}
+                    onChange={(v) => setSheetSkill(v as CalcSkillId)}
                   />
                 </div>
                 <div style={{ minWidth: 140 }}>
                   <SelectField
                     label="Difficulty"
                     value={sheetDifficulty}
-                    options={DIFFICULTY_OPTIONS.map(d => ({ value: d.id, label: d.label }))}
-                    onChange={v => setSheetDifficulty(v as CalcDifficulty)}
+                    options={DIFFICULTY_OPTIONS.map((d) => ({ value: d.id, label: d.label }))}
+                    onChange={(v) => setSheetDifficulty(v as CalcDifficulty)}
                   />
                 </div>
                 <div style={{ minWidth: 120 }}>
                   <SelectField
                     label="Questions"
                     value={String(sheetCount)}
-                    options={['10', '20', '30', '40'].map(v => ({ value: v, label: `${v} items` }))}
-                    onChange={v => setSheetCount(Number(v))}
+                    options={['10', '20', '30', '40'].map((v) => ({ value: v, label: `${v} items` }))}
+                    onChange={(v) => setSheetCount(Number(v))}
                   />
                 </div>
                 <div style={{ marginBottom: 14 }}>
-                  <CheckField
-                    checked={sheetShowKey}
-                    onChange={setSheetShowKey}
-                    label="Show answer key"
-                  />
+                  <CheckField checked={sheetShowKey} onChange={setSheetShowKey} label="Show answer key" />
                 </div>
                 <div className="row" style={{ marginBottom: 10 }}>
                   <button
@@ -1204,9 +1223,11 @@ export function CalculationPractice({
               <div>
                 <h2 style={{ marginBottom: 2 }}>
                   {SKILL_BY_ID.get(sheetSkill)?.label} Practice Sheet ·{' '}
-                  {DIFFICULTY_OPTIONS.find(d => d.id === sheetDifficulty)?.label}
+                  {DIFFICULTY_OPTIONS.find((d) => d.id === sheetDifficulty)?.label}
                 </h2>
-                <small>{sheetCount} questions · {todayStr}</small>
+                <small>
+                  {sheetCount} questions · {todayStr}
+                </small>
               </div>
               <small className="muted">PrepAtlas Speed Maths</small>
             </div>
@@ -1225,7 +1246,7 @@ export function CalculationPractice({
       )}
 
       {/* Single-skill Practice Setup Modal (Radix UI Dialog matching PrepAtlas) */}
-      <Dialog.Root open={setupSkill !== null} onOpenChange={open => !open && setSetupSkill(null)}>
+      <Dialog.Root open={setupSkill !== null} onOpenChange={(open) => !open && setSetupSkill(null)}>
         <Dialog.Portal>
           <Dialog.Overlay className="dialog-overlay" />
           <Dialog.Content className="dialog-content calc-dialog-content">
@@ -1250,7 +1271,7 @@ export function CalculationPractice({
                 <div className="calc-option-group">
                   <span className="calc-option-label">Difficulty</span>
                   <div className="calc-pill-row">
-                    {DIFFICULTY_OPTIONS.map(d => (
+                    {DIFFICULTY_OPTIONS.map((d) => (
                       <button
                         key={d.id}
                         type="button"
@@ -1266,7 +1287,7 @@ export function CalculationPractice({
                 <div className="calc-option-group">
                   <span className="calc-option-label">Mode</span>
                   <div className="calc-pill-row">
-                    {MODE_OPTIONS.map(m => (
+                    {MODE_OPTIONS.map((m) => (
                       <button
                         key={m.id}
                         type="button"
@@ -1311,7 +1332,7 @@ export function CalculationPractice({
                       aria-checked={rightToLeft}
                       aria-label="Type right-to-left"
                       className="calc-switch"
-                      onClick={() => setRightToLeft(v => !v)}
+                      onClick={() => setRightToLeft((v) => !v)}
                     >
                       <span className="calc-switch-thumb" />
                     </button>
@@ -1321,7 +1342,7 @@ export function CalculationPractice({
                 <div className="calc-option-group">
                   <span className="calc-option-label">Questions</span>
                   <div className="calc-pill-row">
-                    {QUESTION_COUNT_OPTIONS.map(qCount => (
+                    {QUESTION_COUNT_OPTIONS.map((qCount) => (
                       <button
                         key={qCount}
                         type="button"
@@ -1379,7 +1400,7 @@ export function CalculationPractice({
             <div className="calc-option-group">
               <span className="calc-option-label">Topics ({customTopics.length} selected)</span>
               <div className="calc-topic-chips">
-                {PRACTICEABLE_SKILLS.map(s => {
+                {PRACTICEABLE_SKILLS.map((s) => {
                   const selected = customTopics.includes(s.id);
                   return (
                     <button
@@ -1387,12 +1408,12 @@ export function CalculationPractice({
                       type="button"
                       className={'calc-pill' + (selected ? ' is-selected' : '')}
                       onClick={() =>
-                        setCustomTopics(prev =>
+                        setCustomTopics((prev) =>
                           prev.includes(s.id)
                             ? prev.length > 1
-                              ? prev.filter(x => x !== s.id)
+                              ? prev.filter((x) => x !== s.id)
                               : prev
-                            : [...prev, s.id]
+                            : [...prev, s.id],
                         )
                       }
                     >
@@ -1406,7 +1427,7 @@ export function CalculationPractice({
             <div className="calc-option-group">
               <span className="calc-option-label">Difficulty</span>
               <div className="calc-pill-row">
-                {DIFFICULTY_OPTIONS.map(d => (
+                {DIFFICULTY_OPTIONS.map((d) => (
                   <button
                     key={d.id}
                     type="button"
@@ -1422,7 +1443,7 @@ export function CalculationPractice({
             <div className="calc-option-group">
               <span className="calc-option-label">Mode</span>
               <div className="calc-pill-row">
-                {MODE_OPTIONS.map(m => (
+                {MODE_OPTIONS.map((m) => (
                   <button
                     key={m.id}
                     type="button"
@@ -1438,7 +1459,7 @@ export function CalculationPractice({
             <div className="calc-option-group">
               <span className="calc-option-label">Questions</span>
               <div className="calc-pill-row">
-                {QUESTION_COUNT_OPTIONS.map(qCount => (
+                {QUESTION_COUNT_OPTIONS.map((qCount) => (
                   <button
                     key={qCount}
                     type="button"

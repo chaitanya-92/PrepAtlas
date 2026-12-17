@@ -1,4 +1,4 @@
-import {storage} from '../account/sync';
+import { storage } from '../account/sync';
 export type CalcCategory = 'core' | 'advanced' | 'combined';
 
 export type CalcSkillId =
@@ -79,6 +79,7 @@ export interface CalcSessionSummary {
 export interface CalcPracticeStore {
   skills: Partial<Record<Exclude<CalcSkillId, 'mix'>, CalcSkillStats>>;
   sessions: CalcSessionSummary[];
+  rounds?: { date: string; scores: Record<number, { correct: number; seconds: number }> };
   dailyBest: Record<string, { score: number; total: number; seconds: number }>;
   streakDays: number;
   lastPracticeDate: string;
@@ -211,16 +212,16 @@ export const CALC_SKILLS: CalcSkillMeta[] = [
   },
 ];
 
-export const SKILL_BY_ID = new Map(CALC_SKILLS.map(s => [s.id, s]));
+export const SKILL_BY_ID = new Map(CALC_SKILLS.map((s) => [s.id, s]));
 export const PRACTICEABLE_SKILLS = CALC_SKILLS.filter(
-  (s): s is CalcSkillMeta & { id: Exclude<CalcSkillId, 'mix'> } => s.id !== 'mix'
+  (s): s is CalcSkillMeta & { id: Exclude<CalcSkillId, 'mix'> } => s.id !== 'mix',
 );
 
 export const DIFFICULTY_OPTIONS: { id: CalcDifficulty; label: string }[] = [
   { id: 'easy', label: 'Easy · Warm-up' },
   { id: 'medium', label: 'Medium · CET Standard' },
-  { id: 'hard', label: 'Hard · 99.5%+ile' },
-  { id: 'expert', label: 'Expert · AIR 1 Tier' },
+  { id: 'hard', label: 'Hard · Multi-step' },
+  { id: 'expert', label: 'Expert · Stretch' },
 ];
 
 export const MODE_OPTIONS: { id: CalcMode; label: string; secondsLimit?: number }[] = [
@@ -262,7 +263,7 @@ function randNonTrivial(
   rng: () => number,
   min: number,
   max: number,
-  opts?: { skipMult10?: boolean; skipMult5?: boolean; skipValues?: readonly number[] }
+  opts?: { skipMult10?: boolean; skipMult5?: boolean; skipValues?: readonly number[] },
 ): number {
   const skip10 = opts?.skipMult10 ?? true;
   const skip5 = opts?.skipMult5 ?? false;
@@ -313,7 +314,12 @@ function digitalRoot(n: number): number {
 function makeIntOptions(rng: () => number, correct: number, spread = 12): string[] {
   const set = new Set<number>([correct]);
   const deltas = [
-    1, -1, 2, -2, 10, -10,
+    1,
+    -1,
+    2,
+    -2,
+    10,
+    -10,
     Math.max(3, Math.round(spread * 0.4)),
     -Math.max(3, Math.round(spread * 0.4)),
     Math.max(4, Math.round(spread)),
@@ -331,7 +337,7 @@ function makeIntOptions(rng: () => number, correct: number, spread = 12): string
   while (set.size < 4) {
     set.add(correct + extra++);
   }
-  return [...set].sort(() => rng() - 0.5).map(String);
+  return shuffleSkills([...set], rng).map(String);
 }
 
 function makeFractionOptions(rng: () => number, num: number, den: number): string[] {
@@ -355,7 +361,7 @@ function makeFractionOptions(rng: () => number, num: number, den: number): strin
     set.add(simplifyFraction(num + extra, den + 2).text);
     extra++;
   }
-  return [...set].sort(() => rng() - 0.5);
+  return shuffleSkills([...set], rng);
 }
 
 function makeDecimalOptions(rng: () => number, correct: number, decimals = 1): string[] {
@@ -377,23 +383,27 @@ function makeDecimalOptions(rng: () => number, correct: number, decimals = 1): s
     if (c < 0 && correct >= 0) continue;
     set.add(fmt(c));
   }
-  return [...set].sort(() => rng() - 0.5);
+  return shuffleSkills([...set], rng);
 }
 
 export function generateQuestion(
   skill: Exclude<CalcSkillId, 'mix'>,
   difficulty: CalcDifficulty,
   rng: () => number,
-  index: number
+  index: number,
 ): CalcQuestion {
   const id = `${skill}-${difficulty}-${index}-${Math.floor(rng() * 1e6)}`;
 
   switch (skill) {
     case 'addition': {
       const [lo, hi] =
-        difficulty === 'easy' ? [17, 89] :
-        difficulty === 'medium' ? [113, 489] :
-        difficulty === 'hard' ? [517, 2489] : [2517, 8989];
+        difficulty === 'easy'
+          ? [17, 89]
+          : difficulty === 'medium'
+            ? [113, 489]
+            : difficulty === 'hard'
+              ? [517, 2489]
+              : [2517, 8989];
       const a = randNonTrivial(rng, lo, hi);
       const b = randNonTrivial(rng, lo, hi);
       const ans = a + b;
@@ -427,14 +437,16 @@ export function generateQuestion(
 
     case 'subtraction': {
       const [lo, hi] =
-        difficulty === 'easy' ? [31, 119] :
-        difficulty === 'medium' ? [147, 689] :
-        difficulty === 'hard' ? [713, 2899] : [3117, 9889];
+        difficulty === 'easy'
+          ? [31, 119]
+          : difficulty === 'medium'
+            ? [147, 689]
+            : difficulty === 'hard'
+              ? [713, 2899]
+              : [3117, 9889];
       let a = randNonTrivial(rng, lo, hi);
       const minGap =
-        difficulty === 'easy' ? 12 :
-        difficulty === 'medium' ? 45 :
-        difficulty === 'hard' ? 180 : 650;
+        difficulty === 'easy' ? 12 : difficulty === 'medium' ? 45 : difficulty === 'hard' ? 180 : 650;
       let b = randNonTrivial(rng, Math.max(11, Math.floor(lo * 0.45)), Math.max(12, a - minGap));
       if (a < b) [a, b] = [b, a];
       const ans = a - b;
@@ -470,15 +482,21 @@ export function generateQuestion(
 
     case 'multiplication': {
       const a =
-        difficulty === 'easy' ? randNonTrivial(rng, 12, 19, { skipValues: [10, 15] }) :
-        difficulty === 'medium' ? randNonTrivial(rng, 21, 49) :
-        difficulty === 'hard' ? randNonTrivial(rng, 31, 89, { skipMult5: true }) :
-        randNonTrivial(rng, 53, 129, { skipMult5: true });
+        difficulty === 'easy'
+          ? randNonTrivial(rng, 12, 19, { skipValues: [10, 15] })
+          : difficulty === 'medium'
+            ? randNonTrivial(rng, 21, 49)
+            : difficulty === 'hard'
+              ? randNonTrivial(rng, 31, 89, { skipMult5: true })
+              : randNonTrivial(rng, 53, 129, { skipMult5: true });
       const b =
-        difficulty === 'easy' ? randNonTrivial(rng, 3, 9, { skipValues: [5] }) :
-        difficulty === 'medium' ? randNonTrivial(rng, 11, 19, { skipValues: [10, 15] }) :
-        difficulty === 'hard' ? randNonTrivial(rng, 21, 49, { skipMult5: true }) :
-        randNonTrivial(rng, 31, 97, { skipMult5: true });
+        difficulty === 'easy'
+          ? randNonTrivial(rng, 3, 9, { skipValues: [5] })
+          : difficulty === 'medium'
+            ? randNonTrivial(rng, 11, 19, { skipValues: [10, 15] })
+            : difficulty === 'hard'
+              ? randNonTrivial(rng, 21, 49, { skipMult5: true })
+              : randNonTrivial(rng, 31, 97, { skipMult5: true });
       const ans = a * b;
       const bTens = Math.floor(b / 10) * 10;
       const bOnes = b - bTens;
@@ -510,15 +528,21 @@ export function generateQuestion(
 
     case 'division': {
       const divisor =
-        difficulty === 'easy' ? randNonTrivial(rng, 3, 12, { skipValues: [5, 10] }) :
-        difficulty === 'medium' ? randNonTrivial(rng, 7, 19, { skipValues: [10, 15] }) :
-        difficulty === 'hard' ? randNonTrivial(rng, 13, 29, { skipValues: [20, 25] }) :
-        randNonTrivial(rng, 17, 47, { skipMult5: true });
+        difficulty === 'easy'
+          ? randNonTrivial(rng, 3, 12, { skipValues: [5, 10] })
+          : difficulty === 'medium'
+            ? randNonTrivial(rng, 7, 19, { skipValues: [10, 15] })
+            : difficulty === 'hard'
+              ? randNonTrivial(rng, 13, 29, { skipValues: [20, 25] })
+              : randNonTrivial(rng, 17, 47, { skipMult5: true });
       const quotient =
-        difficulty === 'easy' ? randNonTrivial(rng, 6, 19) :
-        difficulty === 'medium' ? randNonTrivial(rng, 13, 49) :
-        difficulty === 'hard' ? randNonTrivial(rng, 23, 89) :
-        randNonTrivial(rng, 37, 149);
+        difficulty === 'easy'
+          ? randNonTrivial(rng, 6, 19)
+          : difficulty === 'medium'
+            ? randNonTrivial(rng, 13, 49)
+            : difficulty === 'hard'
+              ? randNonTrivial(rng, 23, 89)
+              : randNonTrivial(rng, 37, 149);
       const dividend = divisor * quotient;
       const anchor = Math.floor(quotient / 10) * 10 * divisor;
       return {
@@ -535,12 +559,20 @@ export function generateQuestion(
           titleHi: 'भाज्य को आसान गुणजों में तोड़ें',
           bodyEn: 'Peel off a clean ×10 multiple of the divisor first, then divide what remains.',
           bodyHi: 'पहले भाजक का 10 वाला आसान गुणज हटाएँ, फिर बची संख्या को भाग दें।',
-          stepsEn: anchor > 0
-            ? [`${dividend} = ${anchor} + ${dividend - anchor}`, `${anchor} ÷ ${divisor} = ${anchor / divisor}`]
-            : [`Recall ${divisor} × ? = ${dividend}`],
-          stepsHi: anchor > 0
-            ? [`${dividend} = ${anchor} + ${dividend - anchor}`, `${anchor} ÷ ${divisor} = ${anchor / divisor}`]
-            : [`याद करें: ${divisor} × ? = ${dividend}`],
+          stepsEn:
+            anchor > 0
+              ? [
+                  `${dividend} = ${anchor} + ${dividend - anchor}`,
+                  `${anchor} ÷ ${divisor} = ${anchor / divisor}`,
+                ]
+              : [`Recall ${divisor} × ? = ${dividend}`],
+          stepsHi:
+            anchor > 0
+              ? [
+                  `${dividend} = ${anchor} + ${dividend - anchor}`,
+                  `${anchor} ÷ ${divisor} = ${anchor / divisor}`,
+                ]
+              : [`याद करें: ${divisor} × ? = ${dividend}`],
         },
       };
     }
@@ -598,10 +630,13 @@ export function generateQuestion(
 
     case 'squares': {
       const n =
-        difficulty === 'easy' ? randNonTrivial(rng, 11, 24, { skipValues: [20] }) :
-        difficulty === 'medium' ? randNonTrivial(rng, 26, 49) :
-        difficulty === 'hard' ? randNonTrivial(rng, 51, 89) :
-        randNonTrivial(rng, 91, 149);
+        difficulty === 'easy'
+          ? randNonTrivial(rng, 11, 24, { skipValues: [20] })
+          : difficulty === 'medium'
+            ? randNonTrivial(rng, 26, 49)
+            : difficulty === 'hard'
+              ? randNonTrivial(rng, 51, 89)
+              : randNonTrivial(rng, 91, 149);
       const ans = n * n;
       const near50 = n >= 26 && n <= 74;
       const d = n - 50;
@@ -626,28 +661,28 @@ export function generateQuestion(
               stepsHi: [`${ten} × ${ten + 1} = ${ten * (ten + 1)}`, `अंत में 25 लगाएँ → ${ten * (ten + 1)}25`],
             }
           : near50
-          ? {
-              titleEn: 'Base 50 shortcut',
-              titleHi: 'आधार 50 शॉर्टकट',
-              bodyEn: 'Measure distance d from 50: use (25 + d) followed by d² (2 digits).',
-              bodyHi: '50 से अंतर d निकालें: आगे (25 + d) और पीछे d² (दो अंकों में) रखें।',
-              stepsEn: [`d = ${n} − 50 = ${d}`, `25 + (${d}) = ${25 + d}, d² = ${d * d}`],
-              stepsHi: [`d = ${n} − 50 = ${d}`, `25 + (${d}) = ${25 + d}, d² = ${d * d}`],
-            }
-          : {
-              titleEn: 'Use (a + b)² = a² + 2ab + b²',
-              titleHi: '(a + b)² सूत्र का उपयोग करें',
-              bodyEn: 'Split into a round base plus remainder to compute cleanly in 3 seconds.',
-              bodyHi: 'पूर्णांक आधार और शेष में तोड़कर मानसिक रूप से हल करें।',
-              stepsEn: [
-                `${ten * 10}² = ${ten * 10 * ten * 10}`,
-                `2 × ${ten * 10} × ${n % 10} + ${n % 10}² = ${2 * ten * 10 * (n % 10) + (n % 10) ** 2}`,
-              ],
-              stepsHi: [
-                `${ten * 10}² = ${ten * 10 * ten * 10}`,
-                `2 × ${ten * 10} × ${n % 10} + ${n % 10}² = ${2 * ten * 10 * (n % 10) + (n % 10) ** 2}`,
-              ],
-            },
+            ? {
+                titleEn: 'Base 50 shortcut',
+                titleHi: 'आधार 50 शॉर्टकट',
+                bodyEn: 'Measure distance d from 50: use (25 + d) followed by d² (2 digits).',
+                bodyHi: '50 से अंतर d निकालें: आगे (25 + d) और पीछे d² (दो अंकों में) रखें।',
+                stepsEn: [`d = ${n} − 50 = ${d}`, `25 + (${d}) = ${25 + d}, d² = ${d * d}`],
+                stepsHi: [`d = ${n} − 50 = ${d}`, `25 + (${d}) = ${25 + d}, d² = ${d * d}`],
+              }
+            : {
+                titleEn: 'Use (a + b)² = a² + 2ab + b²',
+                titleHi: '(a + b)² सूत्र का उपयोग करें',
+                bodyEn: 'Split into a round base plus remainder to compute cleanly in 3 seconds.',
+                bodyHi: 'पूर्णांक आधार और शेष में तोड़कर मानसिक रूप से हल करें।',
+                stepsEn: [
+                  `${ten * 10}² = ${ten * 10 * ten * 10}`,
+                  `2 × ${ten * 10} × ${n % 10} + ${n % 10}² = ${2 * ten * 10 * (n % 10) + (n % 10) ** 2}`,
+                ],
+                stepsHi: [
+                  `${ten * 10}² = ${ten * 10 * ten * 10}`,
+                  `2 × ${ten * 10} × ${n % 10} + ${n % 10}² = ${2 * ten * 10 * (n % 10) + (n % 10) ** 2}`,
+                ],
+              },
       };
     }
 
@@ -658,9 +693,13 @@ export function generateQuestion(
       const expPcts = [17.5, 22.5, 27.5, 33.3, 44, 57.5, 62.5, 87.5];
 
       const pct =
-        difficulty === 'easy' ? pick(rng, easyPcts) :
-        difficulty === 'medium' ? pick(rng, medPcts) :
-        difficulty === 'hard' ? pick(rng, hardPcts) : pick(rng, expPcts);
+        difficulty === 'easy'
+          ? pick(rng, easyPcts)
+          : difficulty === 'medium'
+            ? pick(rng, medPcts)
+            : difficulty === 'hard'
+              ? pick(rng, hardPcts)
+              : pick(rng, expPcts);
 
       let base = 0;
       if (pct === 12.5 || pct === 37.5 || pct === 62.5 || pct === 87.5) {
@@ -692,24 +731,21 @@ export function generateQuestion(
           titleHi: 'भिन्न समतुल्य या 10% विभाजन',
           bodyEn: '12.5% = 1/8, 25% = 1/4, 37.5% = 3/8, 33⅓% = 1/3, or combine 10%, 5% and 1% chunks.',
           bodyHi: '12.5% = 1/8, 25% = 1/4, 37.5% = 3/8, 33⅓% = 1/3, या 10%, 5% और 1% के हिस्से जोड़ें।',
-          stepsEn: [
-            `10% of ${base} = ${base / 10}`,
-            `Scale directly to ${promptPct}%`,
-          ],
-          stepsHi: [
-            `${base} का 10% = ${base / 10}`,
-            `इसी से ${promptPct}% निकालें`,
-          ],
+          stepsEn: [`10% of ${base} = ${base / 10}`, `Scale directly to ${promptPct}%`],
+          stepsHi: [`${base} का 10% = ${base / 10}`, `इसी से ${promptPct}% निकालें`],
         },
       };
     }
 
     case 'fractions': {
       const dens =
-        difficulty === 'easy' ? [3, 4, 5, 6] :
-        difficulty === 'medium' ? [5, 6, 7, 8, 9] :
-        difficulty === 'hard' ? [6, 7, 8, 9, 11, 12] :
-        [7, 8, 9, 11, 12, 13, 15];
+        difficulty === 'easy'
+          ? [3, 4, 5, 6]
+          : difficulty === 'medium'
+            ? [5, 6, 7, 8, 9]
+            : difficulty === 'hard'
+              ? [6, 7, 8, 9, 11, 12]
+              : [7, 8, 9, 11, 12, 13, 15];
       let d1 = pick(rng, dens);
       let d2 = pick(rng, dens);
       let n1 = randInt(rng, 1, d1 - 1);
@@ -757,9 +793,13 @@ export function generateQuestion(
 
     case 'digital-sum': {
       const n =
-        difficulty === 'easy' ? randInt(rng, 24, 999) :
-        difficulty === 'medium' ? randInt(rng, 1250, 99999) :
-        difficulty === 'hard' ? randInt(rng, 120000, 9999999) : randInt(rng, 1234567, 99999999);
+        difficulty === 'easy'
+          ? randInt(rng, 24, 999)
+          : difficulty === 'medium'
+            ? randInt(rng, 1250, 99999)
+            : difficulty === 'hard'
+              ? randInt(rng, 120000, 9999999)
+              : randInt(rng, 1234567, 99999999);
       const ans = digitalRoot(n);
       const digits = String(n).split('').map(Number);
       const sum = digits.reduce((s, d) => s + d, 0);
@@ -771,13 +811,20 @@ export function generateQuestion(
         numericValue: ans,
         answerFormat: 'integer',
         placeholder: '1–9',
-        options: makeIntOptions(rng, ans, 4).filter(x => Number(x) >= 1 && Number(x) <= 9).length === 4
-          ? makeIntOptions(rng, ans, 4)
-          : ['1', '2', '3', '4', '5', '6', '7', '8', '9'].filter(x => x !== String(ans)).sort(() => rng() - 0.5).slice(0, 3).concat(String(ans)).sort(() => rng() - 0.5),
+        options:
+          makeIntOptions(rng, ans, 4).filter((x) => Number(x) >= 1 && Number(x) <= 9).length === 4
+            ? makeIntOptions(rng, ans, 4)
+            : ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+                .filter((x) => x !== String(ans))
+                .sort(() => rng() - 0.5)
+                .slice(0, 3)
+                .concat(String(ans))
+                .sort(() => rng() - 0.5),
         trick: {
           titleEn: 'Cast out 9s immediately',
           titleHi: '9 और 9 के जोड़ों को तुरंत हटाएँ',
-          bodyEn: 'Ignore any digit 9 or pairs summing to 9; whatever remains (mod 9, or 9 if 0) is the digital sum.',
+          bodyEn:
+            'Ignore any digit 9 or pairs summing to 9; whatever remains (mod 9, or 9 if 0) is the digital sum.',
           bodyHi: 'किसी भी 9 या जिनका योग 9 हो उन्हें छोड़ दें; बाकी अंकों का योग ही डिजिटल सम है।',
           stepsEn: [`Digits sum to ${sum}`, `${sum} → digital sum`],
           stepsHi: [`अंकों का योग = ${sum}`, `${sum} → एकल अंक में बदलें`],
@@ -787,9 +834,13 @@ export function generateQuestion(
 
     case 'cubes': {
       const n =
-        difficulty === 'easy' ? randInt(rng, 3, 10) :
-        difficulty === 'medium' ? randInt(rng, 11, 16) :
-        difficulty === 'hard' ? randInt(rng, 17, 23) : randInt(rng, 24, 32);
+        difficulty === 'easy'
+          ? randInt(rng, 3, 10)
+          : difficulty === 'medium'
+            ? randInt(rng, 11, 16)
+            : difficulty === 'hard'
+              ? randInt(rng, 17, 23)
+              : randInt(rng, 24, 32);
       const ans = n * n * n;
       return {
         id,
@@ -813,14 +864,19 @@ export function generateQuestion(
 
     case 'tables': {
       const base =
-        difficulty === 'easy' ? randNonTrivial(rng, 11, 16) :
-        difficulty === 'medium' ? randNonTrivial(rng, 17, 22) :
-        difficulty === 'hard' ? randNonTrivial(rng, 23, 31) :
-        randNonTrivial(rng, 32, 49);
+        difficulty === 'easy'
+          ? randNonTrivial(rng, 11, 16)
+          : difficulty === 'medium'
+            ? randNonTrivial(rng, 17, 22)
+            : difficulty === 'hard'
+              ? randNonTrivial(rng, 23, 31)
+              : randNonTrivial(rng, 32, 49);
       const mult =
-        difficulty === 'easy' ? randNonTrivial(rng, 3, 9, { skipValues: [5] }) :
-        difficulty === 'medium' ? randNonTrivial(rng, 4, 9, { skipValues: [5] }) :
-        randInt(rng, 6, 9);
+        difficulty === 'easy'
+          ? randNonTrivial(rng, 3, 9, { skipValues: [5] })
+          : difficulty === 'medium'
+            ? randNonTrivial(rng, 4, 9, { skipValues: [5] })
+            : randInt(rng, 6, 9);
       const ans = base * mult;
       return {
         id,
@@ -836,7 +892,7 @@ export function generateQuestion(
           titleHi: '×5 या ×10 से गणना करें',
           bodyEn: 'For ×9 do ×10 − n; for ×8 do ×10 − 2n; for ×6 do ×5 + n.',
           bodyHi: '×9 के लिए ×10 − n; ×8 के लिए ×10 − 2n; ×6 के लिए ×5 + n करें।',
-          stepsEn: [`${base} × 10 = ${base * 10}`, `Adjust by ${(10 - mult)} × ${base}`],
+          stepsEn: [`${base} × 10 = ${base * 10}`, `Adjust by ${10 - mult} × ${base}`],
           stepsHi: [`${base} × 10 = ${base * 10}`, `${10 - mult} × ${base} समायोजित करें`],
         },
       };
@@ -844,10 +900,13 @@ export function generateQuestion(
 
     case 'square-roots': {
       const root =
-        difficulty === 'easy' ? randNonTrivial(rng, 9, 24) :
-        difficulty === 'medium' ? randNonTrivial(rng, 26, 49) :
-        difficulty === 'hard' ? randNonTrivial(rng, 51, 79) :
-        randNonTrivial(rng, 81, 129);
+        difficulty === 'easy'
+          ? randNonTrivial(rng, 9, 24)
+          : difficulty === 'medium'
+            ? randNonTrivial(rng, 26, 49)
+            : difficulty === 'hard'
+              ? randNonTrivial(rng, 51, 79)
+              : randNonTrivial(rng, 81, 129);
       const sq = root * root;
       const last = sq % 10;
       const pairLead = Math.floor(sq / 100);
@@ -863,7 +922,8 @@ export function generateQuestion(
         trick: {
           titleEn: 'Split last 2 digits & match unit digit',
           titleHi: 'आखिरी 2 अंक अलग करें',
-          bodyEn: 'Strip the last two digits to find the tens digit; use the unit digit to narrow to 2 options.',
+          bodyEn:
+            'Strip the last two digits to find the tens digit; use the unit digit to narrow to 2 options.',
           bodyHi: 'आखिरी 2 अंक हटाकर दहाई निकालें और इकाई अंक से सही विकल्प चुनें।',
           stepsEn: [
             `Leading part: ${pairLead} → tens digit ${Math.floor(root / 10)}`,
@@ -879,10 +939,13 @@ export function generateQuestion(
 
     case 'cube-roots': {
       const root =
-        difficulty === 'easy' ? randInt(rng, 4, 12) :
-        difficulty === 'medium' ? randInt(rng, 13, 24) :
-        difficulty === 'hard' ? randInt(rng, 25, 45) :
-        randInt(rng, 46, 89);
+        difficulty === 'easy'
+          ? randInt(rng, 4, 12)
+          : difficulty === 'medium'
+            ? randInt(rng, 13, 24)
+            : difficulty === 'hard'
+              ? randInt(rng, 25, 45)
+              : randInt(rng, 46, 89);
       const cb = root * root * root;
       const lastDigit = cb % 10;
       const lead = Math.floor(cb / 1000);
@@ -898,7 +961,8 @@ export function generateQuestion(
         trick: {
           titleEn: 'Strip last 3 digits & flip 2↔8, 3↔7',
           titleHi: 'आखिरी 3 अंक हटाएँ (2↔8, 3↔7)',
-          bodyEn: 'Every cube root has a unique last digit! Strip 3 digits and take the floor cube root of the front.',
+          bodyEn:
+            'Every cube root has a unique last digit! Strip 3 digits and take the floor cube root of the front.',
           bodyHi: 'हर घनमूल का इकाई अंक अद्वितीय होता है: 2↔8, 3↔7, बाकी समान रहते हैं।',
           stepsEn: [
             `Front part: ${lead} → tens digit ${Math.floor(root / 10)}`,
@@ -915,10 +979,38 @@ export function generateQuestion(
     case 'exponents': {
       const pairs: [number, number][] =
         difficulty === 'easy'
-          ? [[2, 3], [2, 4], [2, 5], [3, 2], [3, 3], [4, 2], [5, 2], [6, 2], [7, 2]]
+          ? [
+              [2, 3],
+              [2, 4],
+              [2, 5],
+              [3, 2],
+              [3, 3],
+              [4, 2],
+              [5, 2],
+              [6, 2],
+              [7, 2],
+            ]
           : difficulty === 'medium'
-          ? [[2, 6], [2, 7], [2, 8], [3, 4], [4, 3], [5, 3], [6, 3], [7, 3]]
-          : [[2, 9], [2, 10], [2, 11], [3, 5], [4, 4], [5, 4], [3, 6], [2, 12]];
+            ? [
+                [2, 6],
+                [2, 7],
+                [2, 8],
+                [3, 4],
+                [4, 3],
+                [5, 3],
+                [6, 3],
+                [7, 3],
+              ]
+            : [
+                [2, 9],
+                [2, 10],
+                [2, 11],
+                [3, 5],
+                [4, 4],
+                [5, 4],
+                [3, 6],
+                [2, 12],
+              ];
       const [base, exp] = pick(rng, pairs);
       const ans = Math.pow(base, exp);
       return {
@@ -935,25 +1027,70 @@ export function generateQuestion(
           titleHi: 'आधी घात का वर्ग करें',
           bodyEn: 'Square smaller anchor powers instead of multiplying one step at a time.',
           bodyHi: 'एक-एक बार गुणा करने के बजाय छोटी ज्ञात घातों का वर्ग करें।',
-          stepsEn: exp % 2 === 0
-            ? [`${base}^${exp / 2} = ${Math.pow(base, exp / 2)}`, `Square it: (${Math.pow(base, exp / 2)})²`]
-            : [`${base}^${exp - 1} = ${Math.pow(base, exp - 1)}`, `Multiply by ${base}`],
-          stepsHi: exp % 2 === 0
-            ? [`${base}^${exp / 2} = ${Math.pow(base, exp / 2)}`, `इसका वर्ग करें`]
-            : [`${base}^${exp - 1} = ${Math.pow(base, exp - 1)}`, `इसे ${base} से गुणा करें`],
+          stepsEn:
+            exp % 2 === 0
+              ? [
+                  `${base}^${exp / 2} = ${Math.pow(base, exp / 2)}`,
+                  `Square it: (${Math.pow(base, exp / 2)})²`,
+                ]
+              : [`${base}^${exp - 1} = ${Math.pow(base, exp - 1)}`, `Multiply by ${base}`],
+          stepsHi:
+            exp % 2 === 0
+              ? [`${base}^${exp / 2} = ${Math.pow(base, exp / 2)}`, `इसका वर्ग करें`]
+              : [`${base}^${exp - 1} = ${Math.pow(base, exp - 1)}`, `इसे ${base} से गुणा करें`],
         },
       };
     }
 
     case 'di-calculation': {
-      const mode = randInt(rng, 0, 2);
+      const mode = randInt(rng, 0, difficulty === 'easy' ? 2 : 4);
+      if (mode === 3 || mode === 4) {
+        const pct = pick(rng, [12, 16, 20, 24, 25, 32, 36, 40, 48]);
+        const base = randInt(rng, 5, 40) * 100;
+        const end = (base * (100 - pct)) / 100;
+        const add = pick(rng, [10, 15, 20, 25, 30, 35]);
+        const joined = (base * (100 + add)) / 100;
+        const correct = mode === 3 ? base : joined - end;
+        return {
+          id,
+          skill,
+          prompt:
+            mode === 3
+              ? `After a ${pct}% fall, output is ${end} units. Original output?`
+              : `Two outlets each sold ${base} units last year. A grew ${add}% and B fell ${pct}%. How many more units did A sell than B this year?`,
+          answer: String(correct),
+          numericValue: correct,
+          answerFormat: 'integer',
+          placeholder: 'Units',
+          options: makeIntOptions(rng, correct, 50),
+          trick: {
+            titleEn: 'Identify the base',
+            titleHi: 'आधार पहचानें',
+            bodyEn:
+              mode === 3
+                ? 'Divide the final value by the fraction retained.'
+                : 'The initial values match. Add the opposite percentage moves to find the gap.',
+            bodyHi: mode === 3 ? 'बचे हुए प्रतिशत से मूल मान निकालें।' : 'आधार समान है। वृद्धि और कमी के प्रतिशत जोड़ें।',
+            stepsEn: [
+              mode === 3
+                ? `${end} × 100 ÷ ${100 - pct} = ${base}`
+                : `${base} × (${add} + ${pct}) ÷ 100 = ${correct}`,
+            ],
+            stepsHi: [
+              mode === 3 ? `${end} × 100 ÷ ${100 - pct} = ${base}` : `${joined} − ${end} = ${correct}`,
+            ],
+          },
+        };
+      }
       if (mode === 0) {
         // % change
         const oldVal = randInt(rng, 2, 16) * 25;
         const pct =
-          difficulty === 'easy' ? pick(rng, [10, 20, 25, 40, 50, 75]) :
-          difficulty === 'medium' ? pick(rng, [12, 16, 24, 32, 36, 48, 60]) :
-          pick(rng, [12, 16, 18, 24, 28, 36, 44, 64, 84]);
+          difficulty === 'easy'
+            ? pick(rng, [10, 20, 25, 40, 50, 75])
+            : difficulty === 'medium'
+              ? pick(rng, [12, 16, 24, 32, 36, 48, 60])
+              : pick(rng, [12, 16, 18, 24, 28, 36, 44, 64, 84]);
         const newVal = oldVal + (oldVal * pct) / 100;
         return {
           id,
@@ -969,8 +1106,14 @@ export function generateQuestion(
             titleHi: '(अंतर ÷ मूल मान) × 100',
             bodyEn: 'Always divide by the starting value, never the final value.',
             bodyHi: 'हमेशा प्रारंभिक मान से भाग दें, अंतिम मान से नहीं।',
-            stepsEn: [`Change = ${newVal} − ${oldVal} = ${newVal - oldVal}`, `${newVal - oldVal} / ${oldVal} × 100`],
-            stepsHi: [`अंतर = ${newVal} − ${oldVal} = ${newVal - oldVal}`, `${newVal - oldVal} / ${oldVal} × 100`],
+            stepsEn: [
+              `Change = ${newVal} − ${oldVal} = ${newVal - oldVal}`,
+              `${newVal - oldVal} / ${oldVal} × 100`,
+            ],
+            stepsHi: [
+              `अंतर = ${newVal} − ${oldVal} = ${newVal - oldVal}`,
+              `${newVal - oldVal} / ${oldVal} × 100`,
+            ],
           },
         };
       } else if (mode === 1) {
@@ -978,7 +1121,7 @@ export function generateQuestion(
         const count = 4;
         const base = randInt(rng, 30, difficulty === 'easy' ? 70 : 180);
         const offsets = [-6, -2, 4, 8];
-        const nums = offsets.map(o => base + o + randInt(rng, -1, 1) * 4);
+        const nums = offsets.map((o) => base + o + randInt(rng, -1, 1) * 4);
         const sum = nums.reduce((a, b) => a + b, 0);
         const exactAvg = sum / count;
         return {
@@ -1056,7 +1199,18 @@ export function generateSessionQuestions(config: {
     config.skill === 'mix'
       ? config.topics && config.topics.length > 0
         ? config.topics
-        : ['addition', 'subtraction', 'multiplication', 'division', 'bodmas', 'squares', 'percentage', 'fractions', 'tables', 'di-calculation']
+        : [
+            'addition',
+            'subtraction',
+            'multiplication',
+            'division',
+            'bodmas',
+            'squares',
+            'percentage',
+            'fractions',
+            'tables',
+            'di-calculation',
+          ]
       : [config.skill];
 
   const skillOrder: Exclude<CalcSkillId, 'mix'>[] = [];
@@ -1090,24 +1244,30 @@ export function generateSessionQuestions(config: {
 }
 
 export function parseAnswer(input: string): number | null {
-  const clean = input.trim().replace(/\s+/g, '').replace(/%$/, '');
+  const clean = input
+    .trim()
+    .replace(/\s*\/\s*/g, '/')
+    .replace(/\s*%$/, '');
   if (!clean) return null;
   if (clean.includes('/')) {
     const parts = clean.split('/');
-    if (parts.length !== 2) return null;
+    if (parts.length !== 2 || !parts.every((p) => /^[+-]?\d+$/.test(p))) return null;
     const n = Number(parts[0]);
     const d = Number(parts[1]);
     if (!Number.isFinite(n) || !Number.isFinite(d) || d === 0) return null;
     return n / d;
   }
+  if (!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(clean)) return null;
   const v = Number(clean);
   return Number.isFinite(v) ? v : null;
 }
 
 export function checkAnswer(userInput: string, q: CalcQuestion): boolean {
+  if (userInput.trim().endsWith('%') && !q.prompt?.endsWith('?%')) return false;
   const val = parseAnswer(userInput);
   if (val === null) return false;
-  return Math.abs(val - q.numericValue) < 0.011;
+  // Equivalent fractions are accepted. Nearby rational distractors must stay distinct.
+  return Math.abs(val - q.numericValue) < 1e-9;
 }
 
 export const DEFAULT_CALC_STORE: CalcPracticeStore = {
@@ -1256,3 +1416,44 @@ export const QUICK_TRICKS_LIBRARY: {
     exampleEn: '∛19683 → front 19 (2³=8), ends 3→7 → 27',
   },
 ];
+
+type CalculationRound = { label: string; minutes: number; topics: Exclude<CalcSkillId, 'mix'>[] };
+export const calculationRounds: CalculationRound[] = [
+  {
+    label: 'Facts & roots',
+    minutes: 4,
+    topics: ['tables', 'squares', 'cubes', 'square-roots', 'cube-roots', 'exponents'],
+  },
+  {
+    label: 'Arithmetic',
+    minutes: 6,
+    topics: ['addition', 'subtraction', 'multiplication', 'division', 'digital-sum', 'bodmas'],
+  },
+  {
+    label: 'Fractions & percentages',
+    minutes: 8,
+    topics: ['fractions', 'percentage', 'multiplication', 'division', 'percentage', 'fractions'],
+  },
+  {
+    label: 'Data interpretation',
+    minutes: 12,
+    topics: ['di-calculation', 'percentage', 'di-calculation', 'fractions', 'di-calculation', 'bodmas'],
+  },
+];
+
+export function calculationDay(date: string) {
+  const rng = createRng('calc-v2-' + date);
+  const seen = new Set<string>();
+  return calculationRounds.map((block, index) => {
+    const order = Array.from({ length: 5 }, () => shuffleSkills(block.topics, rng)).flat();
+    return order.map((skill, i) => {
+      const level: CalcDifficulty =
+        i < 6 ? 'easy' : i < 18 ? 'medium' : i < 26 || index === 0 ? 'hard' : 'expert';
+      let q = generateQuestion(skill, level, rng, i + 30 * index);
+      for (let n = 0; n < 100 && seen.has(q.prompt); n++)
+        q = generateQuestion(skill, level, rng, i + 30 * index);
+      seen.add(q.prompt);
+      return q;
+    });
+  });
+}

@@ -1,39 +1,7 @@
-import {storage} from '../account/sync';
-import grammarPractice from './varc/grammar-practice.json';
-import grammarB1 from './varc/grammar-air1-batch1.json';
-import grammarB2 from './varc/grammar-air1-batch2.json';
-import grammarB3 from './varc/grammar-air1-batch3.json';
-import grammarB4 from './varc/grammar-air1-batch4.json';
-import grammarB5 from './varc/grammar-air1-batch5.json';
-import sentenceCorrectionPractice from './varc/sentence-correction-practice.json';
-import scB1 from './varc/sentence-correction-air1-batch1.json';
-import scB2 from './varc/sentence-correction-air1-batch2.json';
-import scB3 from './varc/sentence-correction-air1-batch3.json';
-import scB4 from './varc/sentence-correction-air1-batch4.json';
-import fibPractice from './varc/fill-in-the-blanks-practice.json';
-import fibB1 from './varc/fill-in-the-blanks-air1-batch1.json';
-import fibB2 from './varc/fill-in-the-blanks-air1-batch2.json';
-import fibB3 from './varc/fill-in-the-blanks-air1-batch3.json';
-import fibB4 from './varc/fill-in-the-blanks-air1-batch4.json';
-import paraJumblesPractice from './varc/para-jumbles-practice.json';
-import pjB1 from './varc/para-jumbles-air1-batch1.json';
-import pjB2 from './varc/para-jumbles-air1-batch2.json';
-import pjB3 from './varc/para-jumbles-air1-batch3.json';
-import pjB4 from './varc/para-jumbles-air1-batch4.json';
-import paraCompletionPractice from './varc/para-completion-practice.json';
-import pcB1 from './varc/para-completion-air1-batch1.json';
-import pcB2 from './varc/para-completion-air1-batch2.json';
-import pcB3 from './varc/para-completion-air1-batch3.json';
-import pcB4 from './varc/para-completion-air1-batch4.json';
-import paraSummaryPractice from './varc/para-summary-practice.json';
-import psB1 from './varc/para-summary-air1-batch1.json';
-import psB2 from './varc/para-summary-air1-batch2.json';
-import psB3 from './varc/para-summary-air1-batch3.json';
-import oddSentencePractice from './varc/odd-sentence-out-practice.json';
-import osoB1 from './varc/odd-sentence-out-air1-batch1.json';
-import osoB2 from './varc/odd-sentence-out-air1-batch2.json';
-import osoB3 from './varc/odd-sentence-out-air1-batch3.json';
-import crPractice from './varc/critical-reading-practice.json';
+import { storage } from '../account/sync';
+import { practiceBanks, chapterExtras } from './index';
+import { reservedMockIds } from './mock-series-bank';
+import { dailyPassages } from './daily-passages';
 import rcBatch2 from './varc/reading-air1-batch2.json';
 import rcBatch3 from './varc/reading-air1-batch3.json';
 import rcBatch4 from './varc/reading-air1-batch4.json';
@@ -46,13 +14,7 @@ import rcAir1Practice from './varc/reading-air1-practice.json';
 import rcPractice from './varc/reading-practice.json';
 import mockRcV2 from './varc/mock-rc-v2.json';
 
-export type DailyModuleId =
-  | 'calculation'
-  | 'vocab'
-  | 'verbal'
-  | 'rc'
-  | 'reasoning'
-  | 'abstract';
+export type DailyModuleId = 'calculation' | 'vocab' | 'verbal' | 'rc' | 'reasoning' | 'abstract';
 
 export interface DailyModuleMeta {
   id: DailyModuleId;
@@ -63,8 +25,20 @@ export interface DailyModuleMeta {
 }
 
 export const DAILY_MODULES: DailyModuleMeta[] = [
-  { id: 'calculation', label: 'Calculation Practice', target: '120 questions', minutes: 30, page: 'Calculation practice' },
-  { id: 'vocab', label: 'Vocabulary Practice', target: '50 drills (PYQ-backed)', minutes: 15, page: 'Vocab practice' },
+  {
+    id: 'calculation',
+    label: 'Calculation Practice',
+    target: '4 rounds of 30',
+    minutes: 30,
+    page: 'Calculation practice',
+  },
+  {
+    id: 'vocab',
+    label: 'Vocabulary Practice',
+    target: '10 words · 20 recalls · 20 MCQs',
+    minutes: 15,
+    page: 'Vocab practice',
+  },
   { id: 'verbal', label: 'Verbal Practice', target: '30 questions', minutes: 20 },
   { id: 'rc', label: 'Reading Comprehension', target: '3 RCs (Easy → Hard)', minutes: 35 },
   { id: 'reasoning', label: 'Reasoning Speed Practice', target: '40 questions', minutes: 20 },
@@ -112,6 +86,11 @@ export interface DailyTrainingStore {
   reasoningStats: { attempted: number; correct: number };
   abstractStats: { attempted: number; correct: number };
   completedRcIds?: string[];
+  rcDay?: { date: string; assigned: string[]; done: string[] };
+  results?: Partial<
+    Record<DailyModuleId, { date: string; score: number; total: number; seconds: number; focus: string }>
+  >;
+  timedReads?: number;
 }
 
 export function loadDailyStore(profile: string): DailyTrainingStore {
@@ -151,7 +130,7 @@ function hashSeed(str: string): number {
 }
 
 export function makeRng(seed?: string): () => number {
-  let s = seed ? hashSeed(seed) : ((Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0);
+  let s = seed ? hashSeed(seed) : (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
   return () => {
     s = (s + 0x6d2b79f5) >>> 0;
     let t = Math.imul(s ^ (s >>> 15), 1 | s);
@@ -180,44 +159,74 @@ function rPick<T>(rng: () => number, items: readonly T[]): T {
 // ─────────────────────────────────────────────
 // 01. VERBAL PRACTICE (100% real PrepAtlas VARC banks)
 // ─────────────────────────────────────────────
-type RawVarc = {
-  id: string;
-  type?: string;
-  concept?: string;
-  difficulty?: string;
-  prompt: string;
-  options: string[];
-  answer: string;
-  solution: string;
-  source?: string;
-};
-
-function mapVarc(items: RawVarc[], skill: string, label: string): DrillQuestion[] {
-  return items.map(q => ({
-    id: q.id,
-    skill,
-    category: label,
-    prompt: q.prompt,
-    options: q.options,
-    answer: q.answer,
-    explanation: q.solution,
-    difficulty: q.difficulty === 'Hard' ? 'Hard' : q.difficulty === 'Easy' ? 'Easy' : 'Medium',
-    source: q.source ?? 'prepatlas-varc-bank',
-  }));
-}
-
 export const VERBAL_SKILLS = [
-  { id: 'error-spotting', label: 'Error Spotting', desc: 'Detect grammatical errors', dailyQ: 5, dailyMin: 2 },
-  { id: 'sentence-correction', label: 'Sentence Correction', desc: 'Identify correct sentences', dailyQ: 5, dailyMin: 3 },
-  { id: 'fill-in-the-blanks', label: 'Fill in the Blanks', desc: 'Grammar and context', dailyQ: 5, dailyMin: 2 },
-  { id: 'para-jumbles', label: 'Para Jumbles', desc: 'Sentence sequencing', dailyQ: 5, dailyMin: 4 },
-  { id: 'para-completion', label: 'Para Completion', desc: 'Logical continuation', dailyQ: 3, dailyMin: 3 },
-  { id: 'para-summary', label: 'Para Summary', desc: 'Identify central ideas', dailyQ: 3, dailyMin: 3 },
-  { id: 'odd-sentence-out', label: 'Odd Sentence Out', desc: 'Identify irrelevant sentences', dailyQ: 2, dailyMin: 2 },
-  { id: 'sentence-connectors', label: 'Sentence Connectors', desc: 'Logical relationships', dailyQ: 1, dailyMin: 0.5 },
-  { id: 'cloze-test', label: 'Cloze Test', desc: 'Contextual completion', dailyQ: 1, dailyMin: 0.5 },
-  { id: 'sentence-improvement', label: 'Sentence Improvement', desc: 'Clarity and correctness', dailyQ: 0, dailyMin: 0 },
-  { id: 'mandatory-pairs', label: 'Mandatory Pairs', desc: 'Identify connected sentences', dailyQ: 0, dailyMin: 0 },
+  { id: 'grammar', label: 'Grammar', desc: 'Agreement, tense and reference', dailyQ: 3, dailyMin: 1.5 },
+  {
+    id: 'error-spotting',
+    label: 'Error Spotting',
+    desc: 'Locate the incorrect segment',
+    dailyQ: 2,
+    dailyMin: 1,
+  },
+  {
+    id: 'sentence-correction',
+    label: 'Sentence Correction',
+    desc: 'Repair structure and comparison',
+    dailyQ: 3,
+    dailyMin: 1.5,
+  },
+  {
+    id: 'sentence-improvement',
+    label: 'Sentence Improvement',
+    desc: 'Concision and meaning',
+    dailyQ: 2,
+    dailyMin: 1,
+  },
+  {
+    id: 'fill-in-the-blanks',
+    label: 'Fill in the Blanks',
+    desc: 'Check grammar and collocation',
+    dailyQ: 3,
+    dailyMin: 1.5,
+  },
+  {
+    id: 'sentence-connectors',
+    label: 'Sentence Connectors',
+    desc: 'Cause, contrast and addition',
+    dailyQ: 1,
+    dailyMin: 0.5,
+  },
+  { id: 'cloze-test', label: 'Cloze Test', desc: 'Read across adjacent sentences', dailyQ: 1, dailyMin: 1 },
+  { id: 'para-jumbles', label: 'Para Jumbles', desc: 'Reconstruct the argument', dailyQ: 3, dailyMin: 3 },
+  {
+    id: 'mandatory-pairs',
+    label: 'Mandatory Pairs',
+    desc: 'Identify adjacent sentences',
+    dailyQ: 2,
+    dailyMin: 1.5,
+  },
+  {
+    id: 'para-completion',
+    label: 'Para Completion',
+    desc: 'Predict the next idea',
+    dailyQ: 2,
+    dailyMin: 1.5,
+  },
+  { id: 'para-summary', label: 'Para Summary', desc: 'Preserve scope and stance', dailyQ: 3, dailyMin: 2 },
+  {
+    id: 'odd-sentence-out',
+    label: 'Odd Sentence Out',
+    desc: 'Find the break in focus',
+    dailyQ: 2,
+    dailyMin: 1.5,
+  },
+  {
+    id: 'critical-reading',
+    label: 'Critical Reading',
+    desc: 'Test assumptions and evidence',
+    dailyQ: 3,
+    dailyMin: 2.5,
+  },
   { id: 'mix', label: 'Mix Mode', desc: 'Combined 30-Q daily verbal drill', dailyQ: 30, dailyMin: 20 },
 ] as const;
 
@@ -239,105 +248,198 @@ export const GRAMMAR_COVERAGE = [
   ['VP15', 'Singular and plural usage'],
 ] as const;
 
-function dedupeVarc(items: RawVarc[]): RawVarc[] {
+// Partition by the task being tested. Keep original option order when explanations cite letters.
+type Level = DrillQuestion['difficulty'] | 'cet' | 'All';
+const connectors = [
+  [
+    'The price fell twice. ___, demand remained flat.',
+    'Nevertheless',
+    'A fall in price would normally stimulate demand.',
+  ],
+  [
+    'The bus was the only way out. It was cancelled. ___, the team had to stay overnight.',
+    'Consequently',
+    'The cancellation caused the delay.',
+  ],
+  [
+    'The report omits rural areas. ___, it excludes renters even in the cities it covers.',
+    'Moreover',
+    'Both sentences identify omissions.',
+  ],
+  [
+    'The permit expires at noon. Renew it before then. ___, entry will be refused.',
+    'Otherwise',
+    'Refusal is the consequence of failing to renew.',
+  ],
+  [
+    'Some defects are invisible to the naked eye. ___, a hairline crack may appear only under magnification.',
+    'For instance',
+    'A crack illustrates the broader class.',
+  ],
+  [
+    'The first trial excluded children. ___, the second enrolled only patients under twelve.',
+    'By contrast',
+    'The second sample reverses the first restriction.',
+  ],
+  [
+    'Only half the votes have been counted. ___, it is too early to declare a winner.',
+    'Consequently',
+    'The incomplete count explains the caution.',
+  ],
+  [
+    'The rule is expensive to enforce. ___, it has no clear appeals process.',
+    'Moreover',
+    'A second independent objection is being added.',
+  ],
+  [
+    'The estimate looked precise. ___, its margin of error exceeded the reported gain.',
+    'Nevertheless',
+    'The margin of error undermines the impression of precision.',
+  ],
+  [
+    'Pack the samples in ice. ___, they will spoil before arrival.',
+    'Otherwise',
+    'Spoilage is conditional on ignoring the instruction.',
+  ],
+  [
+    'Many mammals navigate by sound. ___, bats use echoes to locate insects.',
+    'For instance',
+    'The second sentence gives a specific case.',
+  ],
+  [
+    'The northern bank is steep and rocky. ___, the southern bank slopes gently towards the water.',
+    'By contrast',
+    'The banks are compared directly along the same dimension.',
+  ],
+];
+const connectorBank: DrillQuestion[] = connectors.map(([prompt, answer, explanation], i) => ({
+  id: 'link-' + i,
+  skill: 'sentence-connectors',
+  category: 'Sentence Connectors',
+  prompt,
+  answer,
+  explanation,
+  difficulty: 'Medium',
+  source: 'daily-original',
+  options: shuffle(
+    ['Nevertheless', 'Consequently', 'Moreover', 'Otherwise', 'For instance', 'By contrast'].filter(
+      (x) => x !== (answer === 'By contrast' ? 'Nevertheless' : 'By contrast'),
+    ),
+    makeRng('link' + i),
+  ),
+}));
+
+function verbalBank() {
+  const result: Record<string, DrillQuestion[]> = { 'sentence-connectors': connectorBank };
   const seen = new Set<string>();
-  const out: RawVarc[] = [];
-  for (const q of items) {
-    if (!q || !q.prompt || !Array.isArray(q.options) || q.options.length < 2 || !q.answer) continue;
-    const key = q.id || q.prompt.trim().toLowerCase().slice(0, 80);
-    if (seen.has(key)) continue;
-    seen.add(key);
-    out.push(q);
+  const held = reservedMockIds();
+  const banks = practiceBanks.filter(
+    (b) => b.subject === 'VARC' && !['vocabulary', 'reading-comprehension'].includes(b.id),
+  );
+  const labels = new Map(banks.map((b) => [b.title, b.id]));
+  const rows = [
+    ...banks.flatMap((b) => b.questions.map((q) => ({ q, skill: b.id }))),
+    ...chapterExtras
+      .filter((q) => q.chapter && labels.has(q.chapter))
+      .map((q) => ({ q, skill: labels.get(q.chapter!)! })),
+  ];
+  for (const { q, skill: original } of rows) {
+    const prompt = q.prompt.trim();
+    if (held.has(q.id) || q.passage || !q.solution || q.options.length < 4 || seen.has(prompt)) continue;
+    let skill = original,
+      options = q.options.map(String),
+      answer = String(q.answer);
+    if (new Set(options).size !== options.length || !options.includes(answer)) continue;
+    if (skill === 'sentence-correction') {
+      if (/^VARC-SC-1-/.test(q.concept ?? '')) skill = 'error-spotting';
+      if (/^VARC-SC-(4-[12]|5-2)$/.test(q.concept ?? '')) skill = 'sentence-improvement';
+    }
+    if (skill === 'fill-in-the-blanks' && q.type.startsWith('Cloze')) skill = 'cloze-test';
+    if (
+      skill === 'para-jumbles' &&
+      hashSeed(q.id) % 3 === 0 &&
+      /^[A-E]{4,5}$/.test(answer) &&
+      new Set(answer).size === answer.length &&
+      /^Arrange[^\n]*\n/.test(prompt)
+    ) {
+      seen.add(prompt);
+      const chain = answer;
+      const j = hashSeed(q.id + 'link') % (chain.length - 1);
+      const link = chain.slice(j, j + 2);
+      const traps = [...chain].flatMap((a) =>
+        [...chain].filter((b) => a !== b && !chain.includes(a + b)).map((b) => a + b),
+      );
+      const rng = makeRng(q.id);
+      (result['mandatory-pairs'] ??= []).push({
+        id: 'pair-' + q.id,
+        skill: 'mandatory-pairs',
+        category: 'Mandatory Pairs',
+        prompt: prompt.replace(
+          /^Arrange[^\n]*/,
+          'Which pair occurs consecutively, in that order, in the most coherent sequence?',
+        ),
+        options: shuffle([link, ...shuffle(traps, rng).slice(0, 4)], rng),
+        answer: link,
+        explanation: `The sequence is ${chain}. ${link[0]} leads directly into ${link[1]}. ${q.solution}`,
+        difficulty: 'Hard',
+        source: 'daily-adaptation',
+      });
+      continue;
+    }
+    const label = VERBAL_SKILLS.find((s) => s.id === skill)?.label;
+    if (!label) continue;
+    seen.add(prompt);
+    (result[skill] ??= []).push({
+      id: q.id,
+      skill,
+      category: label,
+      prompt,
+      options,
+      answer,
+      explanation: q.solution,
+      difficulty: q.difficulty === 'Easy' ? 'Easy' : q.difficulty === 'Hard' ? 'Hard' : 'Medium',
+      source: q.source ?? 'practice',
+    });
   }
-  return out;
+  return result;
 }
-
-const GRAMMAR_ALL = dedupeVarc([...(grammarPractice as RawVarc[]), ...(grammarB1 as RawVarc[]), ...(grammarB2 as RawVarc[]), ...(grammarB3 as RawVarc[]), ...(grammarB4 as RawVarc[]), ...(grammarB5 as RawVarc[])]);
-const SC_ALL = dedupeVarc([...(sentenceCorrectionPractice as RawVarc[]), ...(scB1 as RawVarc[]), ...(scB2 as RawVarc[]), ...(scB3 as RawVarc[]), ...(scB4 as RawVarc[])]);
-const FIB_ALL = dedupeVarc([...(fibPractice as RawVarc[]), ...(fibB1 as RawVarc[]), ...(fibB2 as RawVarc[]), ...(fibB3 as RawVarc[]), ...(fibB4 as RawVarc[])]);
-const PJ_ALL = dedupeVarc([...(paraJumblesPractice as RawVarc[]), ...(pjB1 as RawVarc[]), ...(pjB2 as RawVarc[]), ...(pjB3 as RawVarc[]), ...(pjB4 as RawVarc[])]);
-const PC_ALL = dedupeVarc([...(paraCompletionPractice as RawVarc[]), ...(pcB1 as RawVarc[]), ...(pcB2 as RawVarc[]), ...(pcB3 as RawVarc[]), ...(pcB4 as RawVarc[])]);
-const PS_ALL = dedupeVarc([...(paraSummaryPractice as RawVarc[]), ...(psB1 as RawVarc[]), ...(psB2 as RawVarc[]), ...(psB3 as RawVarc[])]);
-const OSO_ALL = dedupeVarc([...(oddSentencePractice as RawVarc[]), ...(osoB1 as RawVarc[]), ...(osoB2 as RawVarc[]), ...(osoB3 as RawVarc[]), ...(crPractice as RawVarc[])]);
-
-const VERBAL_BANK: Record<string, DrillQuestion[]> = {
-  'error-spotting': mapVarc(GRAMMAR_ALL, 'error-spotting', 'Error Spotting'),
-  'sentence-correction': mapVarc(SC_ALL, 'sentence-correction', 'Sentence Correction'),
-  'fill-in-the-blanks': mapVarc(FIB_ALL, 'fill-in-the-blanks', 'Fill in the Blanks'),
-  'para-jumbles': mapVarc(PJ_ALL, 'para-jumbles', 'Para Jumbles'),
-  'para-completion': mapVarc(PC_ALL, 'para-completion', 'Para Completion'),
-  'para-summary': mapVarc(PS_ALL, 'para-summary', 'Para Summary'),
-  'odd-sentence-out': mapVarc(OSO_ALL, 'odd-sentence-out', 'Odd Sentence Out'),
-  'sentence-connectors': mapVarc(FIB_ALL, 'sentence-connectors', 'Sentence Connectors'),
-  'cloze-test': mapVarc(FIB_ALL, 'cloze-test', 'Cloze Test'),
-  'sentence-improvement': mapVarc(SC_ALL, 'sentence-improvement', 'Sentence Improvement'),
-  'mandatory-pairs': mapVarc(PJ_ALL, 'mandatory-pairs', 'Mandatory Pairs'),
-};
-
-export const VERBAL_TOTAL_QUESTIONS =
-  GRAMMAR_ALL.length + SC_ALL.length + FIB_ALL.length + PJ_ALL.length + PC_ALL.length + PS_ALL.length + OSO_ALL.length;
-
-function cetLevelPool(items: DrillQuestion[], diff: 'cet' | 'Medium' | 'Hard' | 'All' = 'cet'): DrillQuestion[] {
-  if (diff === 'All') return items;
-  if (diff === 'Medium' || diff === 'Hard') {
-    const exact = items.filter(q => q.difficulty === diff);
-    if (exact.length >= 3) return exact;
-  }
-  const cet = items.filter(q => q.difficulty === 'Medium' || q.difficulty === 'Hard');
-  return cet.length >= 5 ? cet : items;
+const VERBAL_BANK = verbalBank();
+export const VERBAL_TOTAL_QUESTIONS = Object.values(VERBAL_BANK).flat().length;
+export function verbalPool(skill: string, level: Level = 'cet') {
+  const bank = skill === 'mix' ? Object.values(VERBAL_BANK).flat() : (VERBAL_BANK[skill] ?? []);
+  return bank.filter(
+    (q) => level === 'All' || (level === 'cet' ? q.difficulty !== 'Easy' : q.difficulty === level),
+  );
 }
-
 export function generateVerbalSession(
   skillId: string,
   count: number,
   seed?: string,
-  diff: 'cet' | 'Medium' | 'Hard' | 'All' = 'cet'
+  diff: Level = 'cet',
 ): DrillQuestion[] {
   const rng = makeRng(seed);
-  if (skillId === 'mix') {
-    const plan: [string, number][] = [
-      ['error-spotting', 5],
-      ['sentence-correction', 5],
-      ['fill-in-the-blanks', 5],
-      ['para-jumbles', 5],
-      ['para-completion', 3],
-      ['para-summary', 3],
-      ['odd-sentence-out', 2],
-      ['sentence-connectors', 1],
-      ['cloze-test', 1],
-    ];
-    const used = new Set<string>();
-    const out: DrillQuestion[] = [];
-    for (const [k, n] of plan) {
-      const pool = shuffle(cetLevelPool(VERBAL_BANK[k] ?? [], diff), rng);
-      let added = 0;
-      for (const q of pool) {
-        if (out.length >= count || added >= n) break;
-        if (used.has(q.id)) continue;
-        used.add(q.id);
-        out.push(q);
-        added++;
+  const buckets = VERBAL_SKILLS.filter((s) => s.id !== 'mix' && (skillId === 'mix' || skillId === s.id)).map(
+    (s) => {
+      const items = verbalPool(s.id, diff);
+      // For daily sets advance a fixed deck by the allocation for that skill each date.
+      const date = seed?.match(/^daily-verbal-mix-(\d{4}-\d\d-\d\d)$/)?.[1];
+      const deck = shuffle(items, date ? makeRng('verbal-' + s.id) : rng);
+      const start =
+        date && deck.length ? (Math.floor(Date.parse(date) / 86400000) * s.dailyQ) % deck.length : 0;
+      return { ...s, items: deck.slice(start).concat(deck.slice(0, start)) };
+    },
+  );
+  const out: DrillQuestion[] = [];
+  while (out.length < count && buckets.some((b) => b.items.length)) {
+    for (let round = 0; round < 5 && out.length < count; round++) {
+      for (const b of shuffle(buckets, rng)) {
+        if (round < b.dailyQ && b.items.length && out.length < count) out.push(b.items.shift()!);
       }
     }
-    if (out.length < count) {
-      const all = shuffle(cetLevelPool(Object.values(VERBAL_BANK).flat(), diff), rng);
-      for (const q of all) {
-        if (out.length >= count) break;
-        if (!used.has(q.id)) {
-          used.add(q.id);
-          out.push(q);
-        }
-      }
-    }
-    return out.slice(0, count);
   }
-  const pool = shuffle(cetLevelPool(VERBAL_BANK[skillId] ?? VERBAL_BANK['error-spotting'], diff), rng);
-  return pool.slice(0, Math.min(count, pool.length));
+  return out;
 }
 
-// ─────────────────────────────────────────────
-// 02. READING COMPREHENSION (Real PrepAtlas passages)
-// ─────────────────────────────────────────────
 type RawRc = {
   id: string;
   type: string;
@@ -386,7 +488,8 @@ export const RC_PASSAGES: RcPassageGroup[] = (() => {
   ];
   const map = new Map<string, RcPassageGroup & { _diffs: string[]; _qIds: Set<string> }>();
   for (const q of all) {
-    if (!q || !q.passage || !q.prompt || !Array.isArray(q.options) || q.options.length < 2 || !q.answer) continue;
+    if (!q || !q.passage || !q.prompt || !Array.isArray(q.options) || q.options.length < 2 || !q.answer)
+      continue;
     const normTitle = (q.passageTitle || q.passage.slice(0, 50)).trim().toLowerCase();
     if (!map.has(normTitle)) {
       map.set(normTitle, {
@@ -394,7 +497,7 @@ export const RC_PASSAGES: RcPassageGroup[] = (() => {
         title: q.passageTitle || `Passage ${map.size + 1}`,
         genre: q.genre || 'General',
         difficulty: 'Medium',
-        wordCount: q.passageWordCount || q.passage.trim().split(/\s+/).length,
+        wordCount: q.passage.trim().split(/\s+/).length,
         passage: q.passage,
         questions: [],
         source: q.source || 'pyq-pattern-original',
@@ -418,51 +521,58 @@ export const RC_PASSAGES: RcPassageGroup[] = (() => {
     }
   }
   return Array.from(map.values())
-    .filter(p => p.questions.length >= 2)
+    .filter((p) => p.questions.length >= 2)
     .map(({ _diffs, _qIds, ...p }) => {
-      const hard = _diffs.filter(d => d === 'Hard').length;
-      const easy = _diffs.filter(d => d === 'Easy').length;
-      const med = _diffs.filter(d => d === 'Medium').length;
+      const hard = _diffs.filter((d) => d === 'Hard').length;
+      const easy = _diffs.filter((d) => d === 'Easy').length;
+      const med = _diffs.filter((d) => d === 'Medium').length;
       const difficulty: 'Easy' | 'Medium' | 'Hard' =
         hard >= 2 || (hard >= 1 && hard >= med && hard >= easy)
           ? 'Hard'
           : easy > med && easy > hard
-          ? 'Easy'
-          : 'Medium';
+            ? 'Easy'
+            : 'Medium';
       return { ...p, difficulty };
-    });
+    })
+    .concat(dailyPassages);
 })();
 
-export function getDailyRcTiers(seed: string, completedIds: string[] = []): {
-  label: string;
-  desc: string;
-  minutes: number;
-  passage: RcPassageGroup;
-}[] {
-  const rng = makeRng(`daily-rc-${seed}`);
-  const doneSet = new Set(completedIds);
-  const pickFrom = (candidates: RcPassageGroup[], fallback: RcPassageGroup[]) => {
-    const unseen = candidates.filter(p => !doneSet.has(p.id));
-    const pool = unseen.length ? unseen : candidates.length ? candidates : fallback;
-    return shuffle(pool, rng)[0] ?? RC_PASSAGES[0];
-  };
-  const easyPool = RC_PASSAGES.filter(p => p.difficulty === 'Easy' && p.wordCount >= 120);
-  const medPool = RC_PASSAGES.filter(p => p.difficulty === 'Medium' && p.wordCount >= 220);
-  const hardPool = RC_PASSAGES.filter(p => p.difficulty === 'Hard' && p.wordCount >= 250);
-  const easy = pickFrom(easyPool, RC_PASSAGES);
-  const med = pickFrom(medPool.filter(p => p.id !== easy.id), RC_PASSAGES.filter(p => p.id !== easy.id));
-  const hard = pickFrom(
-    hardPool.filter(p => p.id !== easy.id && p.id !== med.id),
-    RC_PASSAGES.filter(p => p.id !== easy.id && p.id !== med.id).sort((a, b) => b.wordCount - a.wordCount).slice(0, 10)
-  );
-  return [
-    { label: 'RC 01 — Easy / Moderate', desc: 'Speed, factual questions & direct comprehension', minutes: 7, passage: easy },
-    { label: 'RC 02 — CET Level', desc: 'Inference, central idea, vocabulary & tone', minutes: 10, passage: med },
-    { label: 'RC 03 — Hard / CET Level', desc: 'Complex arguments, close options & deeper comprehension', minutes: 13, passage: hard },
+export function unlockedReadings(exposure: Record<string, string> = {}) {
+  const held = reservedMockIds();
+  return RC_PASSAGES.filter((p) => p.questions.every((q) => !held.has(q.id) || exposure[q.id]));
+}
+export function getDailyRcTiers(
+  seed: string,
+  history: string[] = [],
+  library = unlockedReadings(),
+  fixed: string[] = [],
+) {
+  const slots = [
+    { label: 'Quick read', desc: 'Locate the sentence that settles each answer.', minutes: 7, level: 'Easy' },
+    {
+      label: 'Close reading',
+      desc: 'Separate the author’s claim from the example.',
+      minutes: 10,
+      level: 'Medium',
+    },
+    {
+      label: 'Argument analysis',
+      desc: 'Reject near-matches that change scope or certainty.',
+      minutes: 13,
+      level: 'Hard',
+    },
   ];
+  return slots.map((slot, i) => {
+    const pool = library.filter((p) => p.difficulty === slot.level && (i === 0 || p.wordCount >= 175));
+    const passage =
+      pool.find((p) => p.id === fixed[i]) ??
+      shuffle(pool, makeRng(seed + slot.level)).sort(
+        (a, b) => history.indexOf(a.id) - history.indexOf(b.id),
+      )[0];
+    return { ...slot, passage };
+  });
 }
 
-// ─────────────────────────────────────────────
 // 03. LOGICAL REASONING SPEED PRACTICE (18 skills, exact answers)
 // ─────────────────────────────────────────────
 export const REASONING_SKILLS = [
@@ -483,20 +593,45 @@ export const REASONING_SKILLS = [
   { id: 'syllogisms', label: 'Syllogisms', desc: 'Conclusion validation' },
   { id: 'word-formation', label: 'Word Formation', desc: 'Letter-based operations' },
   { id: 'math-ops', label: 'Mathematical Operations', desc: 'Symbol substitution' },
+  { id: 'data-sufficiency', label: 'Data Sufficiency', desc: 'Test the two statements independently' },
   { id: 'mix', label: 'Mix Mode', desc: '40-Q daily LR speed drill' },
 ] as const;
 
 export const REASONING_DAILY_PLAN = [
-  { label: 'Alphabet positions and shifting', qs: 10, mins: 2 },
-  { label: 'Number, alphabet and mixed patterns', qs: 10, mins: 4 },
-  { label: 'Analogy, classification and coding', qs: 5, mins: 3 },
-  { label: 'Direction, ranking and blood relations', qs: 5, mins: 3 },
-  { label: 'Syllogisms and inequalities', qs: 5, mins: 3 },
-  { label: 'Mixed reasoning', qs: 5, mins: 5 },
+  {
+    label: 'Positions, reversals and shifts',
+    skills: ['alphabet-positions', 'reverse-alphabets', 'alphabet-shifting'],
+    qs: 6,
+    mins: 1.5,
+  },
+  {
+    label: 'Number, letter, mixed and continuous series',
+    skills: ['number-patterns', 'alphabet-patterns', 'alphanumeric', 'continuous-patterns'],
+    qs: 8,
+    mins: 4,
+  },
+  {
+    label: 'Coding, analogies and classification',
+    skills: ['coding-decoding', 'analogy', 'classification'],
+    qs: 6,
+    mins: 3,
+  },
+  {
+    label: 'Direction, ranking and family trees',
+    skills: ['direction-sense', 'ranking-ordering', 'blood-relations'],
+    qs: 6,
+    mins: 3,
+  },
+  {
+    label: 'Syllogisms, inequalities and sufficiency',
+    skills: ['syllogisms', 'inequalities', 'data-sufficiency'],
+    qs: 9,
+    mins: 6,
+  },
+  { label: 'Word formation and operators', skills: ['word-formation', 'math-ops'], qs: 5, mins: 2.5 },
 ] as const;
 
 const ALPHA = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-const DIRS = ['North', 'East', 'South', 'West'] as const;
 
 function numOpts(correct: number, rng: () => number, spread = 4): string[] {
   const s = new Set<string>([String(correct)]);
@@ -517,6 +652,24 @@ function charOpts(correct: string, rng: () => number): string[] {
 
 function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQuestion {
   const id = `lr-spd-${skill}-${idx}-${rInt(rng, 100, 9999)}`;
+  const letter = (n: number) => ALPHA[(n + 52) % 26];
+  const item = (
+    prompt: string,
+    answer: string,
+    others: string[],
+    explanation: string,
+    difficulty: DrillQuestion['difficulty'] = 'Medium',
+  ): DrillQuestion => ({
+    id,
+    skill,
+    prompt,
+    category: REASONING_SKILLS.find((s) => s.id === skill)!.label,
+    answer,
+    options: shuffle([answer, ...others.slice(0, 4)], rng),
+    explanation,
+    difficulty,
+    source: 'cet-speed-drill',
+  });
   switch (skill) {
     case 'alphabet-positions': {
       const leftPos = rInt(rng, 3, 14);
@@ -524,34 +677,41 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       const finalPos = leftPos + shiftR;
       const ans = ALPHA[finalPos - 1];
       return {
-        id, skill, category: 'Alphabet Positions', difficulty: 'Medium',
-        prompt: `In the English alphabet (A–Z), which letter is ${shiftR}th to the right of the ${leftPos}th letter from the left end?`,
-        options: charOpts(ans, rng), answer: ans,
-        explanation: `Left + Right rule: ${leftPos} + ${shiftR} = ${finalPos}th letter from the left → ${ans}.`,
+        id,
+        skill,
+        category: 'Alphabet Positions',
+        difficulty: 'Medium',
+        prompt: `In the English alphabet (A–Z), which letter is ${shiftR} places to the right of position ${leftPos}?`,
+        options: charOpts(ans, rng),
+        answer: ans,
+        explanation: `Left + Right rule: ${leftPos} + ${shiftR} = position ${finalPos} → ${ans}.`,
         source: 'cet-speed-drill',
       };
     }
     case 'reverse-alphabets': {
-      const pos = rInt(rng, 1, 26);
-      const ch = ALPHA[pos - 1];
-      const opp = ALPHA[26 - pos];
-      return {
-        id, skill, category: 'Reverse Alphabets', difficulty: 'Easy',
-        prompt: `Which letter is directly opposite to "${ch}" in the English alphabet (A↔Z)?`,
-        options: charOpts(opp, rng), answer: opp,
-        explanation: `${ch}=${pos}, opposite position = 27 − ${pos} = ${27 - pos} → ${opp}.`,
-        source: 'cet-speed-drill',
-      };
+      const pos = rInt(rng, 1, 26),
+        shift = rPick(rng, [-5, -4, -3, -2, 2, 3, 4, 5]);
+      const ans = letter(26 - pos + shift);
+      return item(
+        `Take the opposite of ${ALPHA[pos - 1]} (A ↔ Z). Move ${Math.abs(shift)} letters ${shift > 0 ? 'forward' : 'back'} cyclically. Where do you land?`,
+        ans,
+        [-1, 1, 2, -2].map((n) => letter(ALPHA.indexOf(ans) + n)),
+        `Reverse position = 27 − ${pos} = ${27 - pos} (${letter(26 - pos)}). Shift by ${shift}, wrapping at the ends, to get ${ans}.`,
+      );
     }
     case 'alphabet-shifting': {
       const pos = rInt(rng, 4, 22);
       const shift = rPick(rng, [-4, -3, -2, 2, 3, 4, 5, 6]);
       const target = (pos - 1 + shift + 26) % 26;
       return {
-        id, skill, category: 'Alphabet Shifting', difficulty: 'Medium',
-        prompt: `Shift "${ALPHA[pos - 1]}" ${shift > 0 ? 'forward by +' + shift : 'backward by ' + shift}. What letter do you get?`,
-        options: charOpts(ALPHA[target], rng), answer: ALPHA[target],
-        explanation: `${ALPHA[pos - 1]} (${pos}) ${shift >= 0 ? '+' : '−'} ${Math.abs(shift)} = ${target + 1} → ${ALPHA[target]}.`,
+        id,
+        skill,
+        category: 'Alphabet Shifting',
+        difficulty: 'Medium',
+        prompt: `Using a circular alphabet, shift "${ALPHA[pos - 1]}" ${shift > 0 ? 'forward by +' + shift : 'backward by ' + Math.abs(shift)}. What letter do you get?`,
+        options: charOpts(ALPHA[target], rng),
+        answer: ALPHA[target],
+        explanation: `${ALPHA[pos - 1]} (${pos}) ${shift >= 0 ? '+' : '−'} ${Math.abs(shift)}, wrapping at A and Z, gives position ${target + 1} → ${ALPHA[target]}.`,
         source: 'cet-speed-drill',
       };
     }
@@ -569,9 +729,13 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
         }
         const next = cur * 2 + k;
         return {
-          id, skill, category: 'Number Patterns', difficulty: 'Hard',
+          id,
+          skill,
+          category: 'Number Patterns',
+          difficulty: 'Hard',
           prompt: `Find the next term in the series: ${seq.join(', ')}, ?`,
-          options: numOpts(next, rng, Math.max(8, Math.round(next * 0.06))), answer: String(next),
+          options: numOpts(next, rng, Math.max(8, Math.round(next * 0.06))),
+          answer: String(next),
           explanation: `Each term follows (previous × 2 ${k >= 0 ? '+ ' + k : '− ' + Math.abs(k)}) → ${cur} × 2 ${k >= 0 ? '+' : '−'} ${Math.abs(k)} = ${next}.`,
           source: 'cet-speed-drill',
         };
@@ -590,22 +754,30 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       }
       const next = cur + d;
       return {
-        id, skill, category: 'Number Patterns', difficulty: 'Medium',
+        id,
+        skill,
+        category: 'Number Patterns',
+        difficulty: 'Medium',
         prompt: `Find the next number in the CET-level series: ${seq.join(', ')}, ?`,
-        options: numOpts(next, rng, 8), answer: String(next),
+        options: numOpts(next, rng, 8),
+        answer: String(next),
         explanation: `First differences (${d0}, ${d0 + inc}, ${d0 + 2 * inc}, ${d0 + 3 * inc}) increase by +${inc}. Next diff is +${d} → ${cur} + ${d} = ${next}.`,
         source: 'cet-speed-drill',
       };
     }
     case 'alphabet-patterns': {
-      const start = rInt(rng, 0, 12);
+      const start = rInt(rng, 0, 25);
       const step = rPick(rng, [2, 3, 4]);
-      const seq = [0, 1, 2, 3].map(i => ALPHA[(start + i * step) % 26]);
+      const seq = [0, 1, 2, 3].map((i) => ALPHA[(start + i * step) % 26]);
       const ans = ALPHA[(start + 4 * step) % 26];
       return {
-        id, skill, category: 'Alphabet Patterns', difficulty: 'Easy',
+        id,
+        skill,
+        category: 'Alphabet Patterns',
+        difficulty: 'Easy',
         prompt: `Find the next letter: ${seq.join(', ')}, ?`,
-        options: charOpts(ans, rng), answer: ans,
+        options: charOpts(ans, rng),
+        answer: ans,
         explanation: `Constant jump of +${step} positions each step → ${ans}.`,
         source: 'cet-speed-drill',
       };
@@ -615,19 +787,26 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       const step = rPick(rng, [2, 3]);
       const num = rInt(rng, 2, 7);
       const d = rInt(rng, 2, 5);
-      const seq = [0, 1, 2, 3].map(i => `${ALPHA[(start + i * step) % 26]}${num + i * d}`);
+      const seq = [0, 1, 2, 3].map((i) => `${ALPHA[(start + i * step) % 26]}${num + i * d}`);
       const ans = `${ALPHA[(start + 4 * step) % 26]}${num + 4 * d}`;
-      const opts = shuffle([
-        ans,
-        `${ALPHA[(start + 4 * step + 1) % 26]}${num + 4 * d}`,
-        `${ALPHA[(start + 4 * step) % 26]}${num + 4 * d + 1}`,
-        `${ALPHA[(start + 3 * step) % 26]}${num + 4 * d}`,
-        `${ALPHA[(start + 4 * step) % 26]}${num + 3 * d}`,
-      ], rng);
+      const opts = shuffle(
+        [
+          ans,
+          `${ALPHA[(start + 4 * step + 1) % 26]}${num + 4 * d}`,
+          `${ALPHA[(start + 4 * step) % 26]}${num + 4 * d + 1}`,
+          `${ALPHA[(start + 3 * step) % 26]}${num + 4 * d}`,
+          `${ALPHA[(start + 4 * step) % 26]}${num + 3 * d}`,
+        ],
+        rng,
+      );
       return {
-        id, skill, category: 'Alphanumeric Patterns', difficulty: 'Medium',
+        id,
+        skill,
+        category: 'Alphanumeric Patterns',
+        difficulty: 'Medium',
         prompt: `Find the next term: ${seq.join(', ')}, ?`,
-        options: opts, answer: ans,
+        options: opts,
+        answer: ans,
         explanation: `Letters advance by +${step} and numbers advance by +${d} → ${ans}.`,
         source: 'cet-speed-drill',
       };
@@ -638,65 +817,107 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       const shiftOdd = rPick(rng, [1, 2, 3]);
       const shiftEven = rPick(rng, [-1, -2, -3]);
       const enc = (str: string) =>
-        str.split('').map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd : shiftEven) + 26) % 26]).join('');
-      const target = rPick(rng, words.filter(x => x !== w));
+        str
+          .split('')
+          .map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd : shiftEven) + 26) % 26])
+          .join('');
+      const target = rPick(
+        rng,
+        words.filter((x) => x !== w),
+      );
       const ans = enc(target);
       const wrong = new Set<string>([ans]);
       for (const alt of [
-        target.split('').map(c => ALPHA[(ALPHA.indexOf(c) + shiftOdd) % 26]).join(''),
-        target.split('').map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftEven : shiftOdd) + 26) % 26]).join(''),
-        target.split('').map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd + 1 : shiftEven) + 26) % 26]).join(''),
-        target.split('').map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd : shiftEven - 1) + 26) % 26]).join(''),
-      ]) wrong.add(alt);
+        target
+          .split('')
+          .map((c) => ALPHA[(ALPHA.indexOf(c) + shiftOdd) % 26])
+          .join(''),
+        target
+          .split('')
+          .map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftEven : shiftOdd) + 26) % 26])
+          .join(''),
+        target
+          .split('')
+          .map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd + 1 : shiftEven) + 26) % 26])
+          .join(''),
+        target
+          .split('')
+          .map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd : shiftEven - 1) + 26) % 26])
+          .join(''),
+      ])
+        wrong.add(alt);
       return {
-        id, skill, category: 'Coding-Decoding', difficulty: 'Hard',
+        id,
+        skill,
+        category: 'Coding-Decoding',
+        difficulty: 'Hard',
         prompt: `In a code language, ${w} is written as ${enc(w)}. How will ${target} be written?`,
-        options: shuffle(Array.from(wrong).slice(0, 5), rng), answer: ans,
+        options: shuffle(Array.from(wrong).slice(0, 5), rng),
+        answer: ans,
         explanation: `Alternating shift rule: odd positions +${shiftOdd}, even positions ${shiftEven}. Applying to ${target} gives ${ans}.`,
         source: 'cet-speed-drill',
       };
     }
     case 'direction-sense': {
-      const startIdx = rInt(rng, 0, 3);
-      const turns = [rPick(rng, ['right', 'left']), rPick(rng, ['right', 'left']), rPick(rng, ['right', 'left'])] as const;
-      let idxDir = startIdx;
-      for (const t of turns) idxDir = (idxDir + (t === 'right' ? 1 : 3)) % 4;
-      return {
-        id, skill, category: 'Direction Sense', difficulty: 'Easy',
-        prompt: `Facing ${DIRS[startIdx]}, you turn ${turns[0]}, then ${turns[1]}, then ${turns[2]}. Which direction are you facing now?`,
-        options: shuffle([...DIRS, 'North-East'], rng), answer: DIRS[idxDir],
-        explanation: `Right = +90° clockwise, Left = −90°. Starting ${DIRS[startIdx]} → final direction is ${DIRS[idxDir]}.`,
-        source: 'cet-speed-drill',
-      };
+      const dirs = ['North', 'North-East', 'East', 'South-East', 'South', 'South-West', 'West', 'North-West'];
+      const start = rInt(rng, 0, 7),
+        a = rPick(rng, [45, 90, 135, 180, 225, 270]),
+        b = rPick(rng, [45, 90, 135, 225, 270]);
+      const end = (start + (a - b) / 45 + 8) % 8;
+      return item(
+        `Facing ${dirs[start]}, turn ${a}° clockwise and then ${b}° anticlockwise. Which direction do you face?`,
+        dirs[end],
+        [-1, 1, 2, -2].map((d) => dirs[(end + d + 8) % 8]),
+        `Measure clockwise from north. ${start * 45}° + ${a}° − ${b}° gives ${end * 45}° after a full-turn adjustment, or ${dirs[end]}.`,
+      );
     }
     case 'ranking-ordering': {
       const total = rInt(rng, 32, 58);
-      const aLeft = rInt(rng, 10, 22);
+      const aLeft = rInt(rng, 7, 16);
       const bRight = rInt(rng, 12, Math.min(26, total - aLeft - 3));
       const bLeft = total - bRight + 1;
       const between = Math.abs(bLeft - aLeft) - 1;
       return {
-        id, skill, category: 'Ranking & Ordering', difficulty: 'Medium',
-        prompt: `In a row of ${total} students, A is ${aLeft}th from the left end and B is ${bRight}th from the right end. How many students sit between A and B?`,
-        options: numOpts(between, rng, 4), answer: String(between),
+        id,
+        skill,
+        category: 'Ranking & Ordering',
+        difficulty: 'Medium',
+        prompt: `In a row of ${total} students, A has rank ${aLeft} from the left and B has rank ${bRight} from the right. How many students sit between A and B?`,
+        options: numOpts(between, rng, 4),
+        answer: String(between),
         explanation: `B's rank from left = ${total} − ${bRight} + 1 = ${bLeft}. Students between A and B = |${bLeft} − ${aLeft}| − 1 = ${between}.`,
         source: 'cet-speed-drill',
       };
     }
     case 'inequalities': {
-      const rel = rPick(rng, [
-        { stmt: 'A > B = C ≥ D > E', q: 'A > E', ans: 'Definitely True', exp: 'Strict > appears twice with = and ≥, so A > E always holds.' },
-        { stmt: 'P ≥ Q = R ≤ S < T', q: 'P > T', ans: 'Cannot be determined', exp: 'Opposite signs (≥ and ≤) break the chain between P and T.' },
-        { stmt: 'M < N ≤ O < P', q: 'M < P', ans: 'Definitely True', exp: 'All relations point left with strict < present, so M < P holds.' },
-        { stmt: 'K ≥ L > M ≥ N', q: 'K ≥ N', ans: 'Definitely True', exp: 'Since K > N is strictly true, K ≥ N is also definitely true.' },
-        { stmt: 'X = Y ≥ Z < W', q: 'X ≥ W', ans: 'Cannot be determined', exp: 'Opposite symbols between Z and W prevent comparing X and W.' },
+      const [a, b, c, d] = shuffle([...ALPHA], rng);
+      const [x, y, z] = rPick(rng, [
+        ['>', '=', '≥'],
+        ['≥', '>', '≥'],
+        ['≥', '=', '≥'],
+        ['≥', '=', '<'],
+        ['<', '≤', '<'],
+        ['>', '<', '>'],
+        ['≤', '=', '≤'],
       ]);
-      return {
-        id, skill, category: 'Inequalities', difficulty: 'Medium',
-        prompt: `Statement: ${rel.stmt}. Is the conclusion "${rel.q}" true?`,
-        options: ['Definitely True', 'Definitely False', 'Cannot be determined', 'Either True or False', 'None of these'],
-        answer: rel.ans, explanation: rel.exp, source: 'cet-speed-drill',
-      };
+      const symbol = rPick(rng, ['>', '≥', '<', '≤']);
+      const possible = [-1, 0, 1].filter((v) => {
+        const signs = [x, y, z];
+        if (signs.every((s) => !['<', '≤'].includes(s))) return signs.includes('>') ? v > 0 : v >= 0;
+        if (signs.every((s) => !['>', '≥'].includes(s))) return signs.includes('<') ? v < 0 : v <= 0;
+        return true;
+      });
+      const truth = possible.map((v) =>
+        symbol === '>' ? v > 0 : symbol === '≥' ? v >= 0 : symbol === '<' ? v < 0 : v <= 0,
+      );
+      const opts = ['Always true', 'Always false', 'Cannot be determined'];
+      const answer = opts[truth.every(Boolean) ? 0 : truth.some(Boolean) ? 2 : 1];
+      return item(
+        `Given ${a} ${x} ${b} ${y} ${c} ${z} ${d}, assess the conclusion ${a} ${symbol} ${d}.`,
+        answer,
+        opts.filter((o) => o !== answer),
+        `Possible relations between ${a} and ${d} are ${possible.map((v) => ['<', '=', '>'][v + 1]).join(' or ')}. ${possible.length === 3 ? 'The direction changes within the chain.' : possible.length === 2 ? 'Equality remains possible.' : 'A strict step rules out equality.'}`,
+      );
     }
     case 'math-ops': {
       const a = rInt(rng, 10, 30);
@@ -704,95 +925,314 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       const c = rInt(rng, 2, 6);
       const ans = a + b * c;
       return {
-        id, skill, category: 'Mathematical Operations', difficulty: 'Medium',
+        id,
+        skill,
+        category: 'Mathematical Operations',
+        difficulty: 'Medium',
         prompt: `If '+' means '×' and '×' means '+', evaluate: ${a} × ${b} + ${c}`,
-        options: numOpts(ans, rng, 10), answer: String(ans),
+        options: numOpts(ans, rng, 10),
+        answer: String(ans),
         explanation: `After substituting symbols: ${a} + (${b} × ${c}) = ${a} + ${b * c} = ${ans}.`,
         source: 'cet-speed-drill',
       };
     }
-    default: {
-      const bank: DrillQuestion[] = [
-        {
-          id, skill, category: 'Analogy', difficulty: 'Easy',
-          prompt: 'Thermometer : Temperature :: Barometer : ?',
-          options: ['Humidity', 'Atmospheric pressure', 'Wind speed', 'Rainfall', 'Altitude'],
-          answer: 'Atmospheric pressure',
-          explanation: 'A thermometer measures temperature; a barometer measures atmospheric pressure.',
-          source: 'cet-speed-drill',
-        },
-        {
-          id, skill, category: 'Classification', difficulty: 'Easy',
-          prompt: 'Pick the odd one out:',
-          options: ['Triangle', 'Square', 'Rectangle', 'Circle', 'Pentagon'],
-          answer: 'Circle',
-          explanation: 'All except Circle are polygons formed by straight line segments.',
-          source: 'cet-speed-drill',
-        },
-        {
-          id, skill, category: 'Blood Relations', difficulty: 'Medium',
-          prompt: "Pointing to a man, Riya says, 'His mother is the only daughter of my mother.' How is Riya related to the man?",
-          options: ['Sister', 'Mother', 'Aunt', 'Daughter', 'Cousin'],
-          answer: 'Mother',
-          explanation: "'Only daughter of my mother' is Riya herself, so she is the man's mother.",
-          source: 'cet-speed-drill',
-        },
-        {
-          id, skill, category: 'Syllogisms', difficulty: 'Medium',
-          prompt: 'Statements: All pens are books. All books are papers. Conclusion: All pens are papers.',
-          options: ['Definitely True', 'Definitely False', 'Cannot be determined', 'Partially True', 'None of these'],
-          answer: 'Definitely True',
-          explanation: 'Pens ⊂ Books ⊂ Papers implies Pens ⊂ Papers unconditionally.',
-          source: 'cet-speed-drill',
-        },
-        {
-          id, skill, category: 'Continuous Patterns', difficulty: 'Medium',
-          prompt: 'Complete the pattern: a_ba_ba_b_ab (repeating "aab" block)',
-          options: ['a, a, a, a', 'a, b, a, b', 'b, a, b, a', 'a, a, b, a', 'b, b, a, a'],
-          answer: 'a, a, a, a',
-          explanation: 'Filling with a, a, a, a produces aab / aab / aab / aab.',
-          source: 'cet-speed-drill',
-        },
-        {
-          id, skill, category: 'Word Formation', difficulty: 'Easy',
-          prompt: 'Which word CANNOT be formed using the letters of "ARCHITECTURE" (using each letter at most as many times as it appears)?',
-          options: ['CUTE', 'HATE', 'CREATE', 'TEACH', 'CHAIR'],
-          answer: 'CHAIR',
-          explanation: '"CHAIR" needs A, C, H, I, R — actually all appear in ARCHITECTURE; check double-check? Better skip? No, WAIT—I appears once, let us pick a guaranteed missing letter word.',
-          source: 'cet-speed-drill',
-        },
+    case 'continuous-patterns': {
+      const n = rInt(rng, 4, 6);
+      const symbols = shuffle(['a', 'b', 'c', 'd', 'e'], rng).slice(0, 3);
+      const block = shuffle([...symbols, ...Array.from({ length: n - 3 }, () => rPick(rng, symbols))], rng);
+      const holes = shuffle(
+        Array.from({ length: n }, (_, i) => i),
+        rng,
+      )
+        .slice(0, 4)
+        .map((v, i) => v + n * (i % 3))
+        .sort((a, b) => a - b);
+      const pattern = Array.from({ length: n * 3 }, (_, i) => (holes.includes(i) ? '＿' : block[i % n])).join(
+        ' ',
+      );
+      const missing = holes.map((h) => block[h % n]);
+      const variants = missing.map((ch, i) =>
+        missing
+          .map((x, j) =>
+            i === j
+              ? rPick(
+                  rng,
+                  symbols.filter((s) => s !== ch),
+                )
+              : x,
+          )
+          .join(''),
+      );
+      return item(
+        `A block of ${n} letters repeats. Fill the gaps from left to right.\n${pattern}`,
+        missing.join(''),
+        variants,
+        `Match positions ${n} places apart. The block is ${block.join('')}. Gaps ${holes.map((h) => h + 1).join(', ')} need ${missing.join(', ')}.`,
+        'Hard',
+      );
+    }
+    case 'analogy': {
+      const [x, y, z] = shuffle(
+        Array.from({ length: 15 }, (_, i) => i + 4),
+        rng,
+      );
+      const k = rInt(rng, 2, 9),
+        square = rng() < 0.5;
+      const fn = (n: number) => (square ? n * n + k : n * (n + k));
+      const a = fn(z);
+      return item(
+        `Use the same relationship in all three pairs.\n${x} → ${fn(x)}     ${y} → ${fn(y)}     ${z} → ?`,
+        String(a),
+        [a - 1, a + 1, square ? z * (z + k) : z * z + k, z * z - k].map(String),
+        `${square ? 'Square the input and add ' + k : 'Multiply the input by the number ' + k + ' greater than it'}. Check both examples, then apply the rule to ${z} to get ${a}.`,
+      );
+    }
+    case 'classification': {
+      const shift = rInt(rng, 2, 8),
+        offset = rPick(rng, [-2, -1, 1, 2]);
+      const starts = shuffle([...ALPHA], rng).slice(0, 5);
+      const codes = starts.map(
+        (ch, i) =>
+          ch +
+          letter(ALPHA.indexOf(ch) + shift) +
+          letter(ALPHA.indexOf(ch) + 2 * shift + (i === 0 ? offset : 0)),
+      );
+      return item(
+        `Which group breaks the common letter-step rule? Wrap from Z to A.\n${shuffle(codes, rng).join('   ')}`,
+        codes[0],
+        codes.slice(1),
+        `Four groups move +${shift} twice. In ${codes[0]} the final jump is +${shift + offset}.`,
+      );
+    }
+    case 'blood-relations': {
+      const [a, b, c, d] = shuffle(['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'J', 'K'], rng);
+      const male = rng() < 0.5,
+        parent = rng() < 0.5,
+        reverse = rng() < 0.5;
+      const answer = reverse ? (male ? 'Nephew' : 'Niece') : male ? 'Uncle' : 'Aunt';
+      const relation = `${a} is the ${male ? 'brother' : 'sister'} of ${b}. ${b} is the ${parent ? 'mother' : 'father'} of ${c}.`;
+      return item(
+        (reverse
+          ? `${a} is the ${male ? 'son' : 'daughter'} of ${b}. ${d} is the mother of both ${b} and ${c}.`
+          : relation) + ` How is ${a} related to ${c}?`,
+        answer,
+        ['Cousin', 'Brother', 'Sister', 'Aunt', 'Uncle', 'Niece', 'Nephew'].filter((o) => o !== answer),
+        reverse
+          ? `${b} and ${c} share a mother. ${a} is the ${male ? 'son' : 'daughter'} of ${c}’s sibling, hence ${answer.toLowerCase()}.`
+          : `${b} is a parent of ${c}. A parent’s ${male ? 'brother' : 'sister'} is an ${answer.toLowerCase()}.`,
+      );
+    }
+    case 'syllogisms': {
+      const [a, b, c] = shuffle(
+        ['pens', 'files', 'books', 'cards', 'notes', 'keys', 'clips', 'tags', 'pins'],
+        rng,
+      );
+      const variants = [
+        [
+          `All ${a} are ${b}. Some ${b} are ${c}.`,
+          `Some ${a} are ${c}.`,
+          `Some ${c} are ${b}.`,
+          1,
+          'The second premise reverses because it says “some”. Its overlap can lie entirely outside the first group.',
+        ],
+        [
+          `Some ${a} are ${b}. No ${b} are ${c}.`,
+          `Some ${a} are not ${c}.`,
+          `No ${a} are ${c}.`,
+          0,
+          'The known overlap excludes the third class. Other members of the first class might still belong to the third.',
+        ],
+        [
+          `Some ${a} are ${b}. All ${b} are ${c}.`,
+          `Some ${c} are ${a}.`,
+          `Some ${b} are ${c}.`,
+          2,
+          'The same witness belongs to all three sets. This establishes both existential claims.',
+        ],
+        [
+          `Some ${a} are ${b}. Some ${b} are ${c}.`,
+          `All ${a} are ${c}.`,
+          `Some ${a} are ${c}.`,
+          3,
+          'The two “some” statements can refer to different members. No overlap between the outer sets is forced.',
+        ],
+      ] as const;
+      const [stat, i, ii, k, why] = rPick(rng, variants);
+      const options = ['Only I', 'Only II', 'Both I and II', 'Neither I nor II'];
+      return item(
+        `${stat}\nWhich conclusions must follow?\nI. ${i}\nII. ${ii}`,
+        options[k],
+        options.filter((_, j) => j !== k),
+        why,
+        'Hard',
+      );
+    }
+    case 'word-formation': {
+      const [base, ...words] = rPick(rng, [
+        [
+          'CONVERSATION',
+          'VOICE',
+          'STONE',
+          'TRAIN',
+          'REASON',
+          'NOTION',
+          'NATION',
+          'COIN',
+          'ACTION',
+          'ONION',
+          'CANVAS',
+          'SEASON',
+          'NOTATION',
+        ],
+        [
+          'DEPARTMENT',
+          'TEAM',
+          'PART',
+          'TREAT',
+          'DREAM',
+          'PARENT',
+          'MEANT',
+          'TEND',
+          'MATE',
+          'REPEAT',
+          'DEMAND',
+          'MANNER',
+          'RENDER',
+        ],
+        [
+          'RELATIONSHIP',
+          'SHIP',
+          'PAINT',
+          'SHINE',
+          'TRAIN',
+          'HEART',
+          'PLANE',
+          'THIN',
+          'LISTEN',
+          'RATION',
+          'SHELL',
+          'ISLAND',
+          'PILLOW',
+        ],
+        [
+          'MASTERPIECE',
+          'PEACE',
+          'TEAM',
+          'STEAM',
+          'TRACE',
+          'SPICE',
+          'EASTER',
+          'PRICE',
+          'REST',
+          'IMPACT',
+          'PRESS',
+          'METER',
+          'TEMPER',
+        ],
+      ]);
+      const fits = (word: string) => [...word].every((ch) => word.split(ch).length <= base.split(ch).length);
+      const answer = rPick(
+          rng,
+          words.filter((w) => !fits(w)),
+        ),
+        choices = shuffle(words.filter(fits), rng).slice(0, 4);
+      const ch = [...answer].find((ch) => answer.split(ch).length > base.split(ch).length)!;
+      return item(
+        `Which word cannot be made from ${base} without reusing letters?\n${shuffle([answer, ...choices], rng).join(' · ')}`,
+        answer,
+        choices,
+        `Count repeated letters first. ${answer} needs ${answer.split(ch).length - 1} × ${ch}. ${base} supplies ${base.split(ch).length - 1}.`,
+      );
+    }
+    case 'data-sufficiency': {
+      const t = rInt(rng, 26, 70),
+        x = rInt(rng, 3, 14);
+      const choices = [
+        'I alone',
+        'II alone',
+        'Either alone',
+        'Both together only',
+        'Even together insufficient',
       ];
-      const safe = bank.filter(q => q.answer !== 'CHAIR');
-      return rPick(rng, safe);
+      const facts = [
+        `There are ${x - 1} people ahead of Ira.`,
+        `There are ${t - x} people behind Ira.`,
+        `There are ${t} people in line.`,
+        `Ira is in the first half of the line.`,
+        `Ira is ${x - 1} places behind the first person.`,
+      ];
+      const [u, v, k] = rPick(rng, [
+        [0, 2, 0],
+        [1, 0, 1],
+        [4, 0, 2],
+        [1, 2, 3],
+        [2, 3, 4],
+        [3, 1, 4],
+        [2, 1, 3],
+      ]);
+      return item(
+        `What is Ira’s position from the front of a single line?\nI. ${facts[u]}\nII. ${facts[v]}`,
+        choices[k],
+        choices.filter((_, i) => i !== k),
+        k === 4
+          ? 'A half-line constraint allows more than one possible rank.'
+          : k === 3
+            ? `Rank = total − people behind = ${t} − ${t - x} = ${x}. Neither fact gives both quantities alone.`
+            : `Knowing exactly how many places separate Ira from the front gives rank ${x}. A total or a count behind alone cannot do so.`,
+        'Hard',
+      );
+    }
+    default:
+      throw new Error('Unknown reasoning drill');
+  }
+}
+
+function uniqueDrill(
+  order: string[],
+  count: number,
+  rng: () => number,
+  make: (s: string, r: () => number, i: number) => DrillQuestion,
+) {
+  const seen = new Set<string>(),
+    out: DrillQuestion[] = [];
+  for (let i = 0; i < count; i++) {
+    for (let tries = 0; tries < 180; tries++) {
+      const q = make(order[i % order.length], rng, i);
+      const key =
+        q.prompt +
+        '|' +
+        JSON.stringify(
+          q.svgSpec?.kind === 'classification'
+            ? Object.values(q.svgSpec.options)
+                .map((t) => JSON.stringify(t))
+                .sort()
+            : (q.svgSpec?.shapes ?? []),
+        );
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push(q);
+      break;
     }
   }
+  return out;
 }
-
-export function generateReasoningSession(skillId: string, count: number, seed?: string): DrillQuestion[] {
+export function generateReasoningSession(skillId: string, count: number, seed?: string) {
   const rng = makeRng(seed);
-  if (skillId === 'mix') {
-    const order = [
-      'alphabet-positions', 'reverse-alphabets', 'alphabet-shifting',
-      'number-patterns', 'alphabet-patterns', 'alphanumeric',
-      'coding-decoding', 'direction-sense', 'ranking-ordering',
-      'inequalities', 'math-ops', 'analogy',
-    ];
-    return Array.from({ length: count }, (_, i) => genReasoningOne(order[i % order.length], rng, i));
-  }
-  return Array.from({ length: count }, (_, i) => genReasoningOne(skillId, rng, i));
+  const schedule = REASONING_DAILY_PLAN.flatMap((b) =>
+    Array.from({ length: b.qs }, (_, i) => b.skills[i % b.skills.length]),
+  );
+  return uniqueDrill(skillId === 'mix' ? shuffle(schedule, rng) : [skillId], count, rng, genReasoningOne);
 }
 
-// ─────────────────────────────────────────────
-// 04. ABSTRACT REASONING PRACTICE (Crisp SVG visual drills)
-// ─────────────────────────────────────────────
+export interface VisualTile {
+  angle: number;
+  dots: number;
+  solid: boolean;
+}
 export interface AbstractSvgSpec {
-  kind: 'single' | 'row';
-  shapes: {
-    type: 'triangle' | 'square' | 'diamond' | 'arrow' | 'circle' | 'L';
-    angle: number;
-    fill?: string;
-    dots?: number;
-  }[];
+  kind: 'row' | 'single' | 'matrix' | 'analogy' | 'classification';
+  shapes: VisualTile[];
+  options: Record<string, VisualTile>;
 }
 
 export const ABSTRACT_SKILLS = [
@@ -800,115 +1240,148 @@ export const ABSTRACT_SKILLS = [
   { id: 'figure-analogy', label: 'Figure Analogy', desc: 'Visual relationships' },
   { id: 'figure-classification', label: 'Figure Classification', desc: 'Odd figure out' },
   { id: 'figure-rotation', label: 'Figure Rotation', desc: 'Clockwise & anticlockwise' },
-  { id: 'mirror-images', label: 'Mirror Images', desc: 'Horizontal reflection' },
-  { id: 'water-images', label: 'Water Images', desc: 'Vertical reflection' },
+  { id: 'mirror-images', label: 'Mirror Images', desc: 'Reflect left to right, then turn' },
+  { id: 'water-images', label: 'Water Images', desc: 'Reflect top to bottom, then turn' },
   { id: 'pattern-completion', label: 'Pattern Completion', desc: 'Complete visual patterns' },
   { id: 'mix', label: 'Mix Mode', desc: '20-Q daily visual drill' },
 ] as const;
 
 export const ABSTRACT_DAILY_PLAN = [
-  { label: 'Figure series', qs: 5, mins: 2 },
-  { label: 'Figure analogy', qs: 5, mins: 2 },
-  { label: 'Figure classification', qs: 5, mins: 2 },
-  { label: 'Mixed visual patterns', qs: 5, mins: 4 },
+  { label: 'Series and analogies', skills: ['figure-series', 'figure-analogy'], qs: 6, mins: 3 },
+  {
+    label: 'Classification and matrices',
+    skills: ['figure-classification', 'pattern-completion'],
+    qs: 6,
+    mins: 3.5,
+  },
+  {
+    label: 'Rotation and reflections',
+    skills: ['figure-rotation', 'mirror-images', 'water-images', 'figure-rotation'],
+    qs: 8,
+    mins: 3.5,
+  },
 ] as const;
 
 function genAbstractOne(skill: string, rng: () => number, idx: number): DrillQuestion {
-  const id = `ar-${skill}-${idx}-${rInt(rng, 100, 9999)}`;
-  const stepAngle = rPick(rng, [45, 90]);
-  const dirLabel = rng() > 0.5 ? 'clockwise' : 'anticlockwise';
-  const sign = dirLabel === 'clockwise' ? 1 : -1;
-  const start = rPick(rng, [0, 45, 90, 135, 180]);
-
-  if (skill === 'figure-rotation' || skill === 'figure-series') {
-    const angles = [0, 1, 2, 3].map(i => (start + i * sign * stepAngle + 720) % 360);
-    const ansAngle = (start + 4 * sign * stepAngle + 720) % 360;
-    const opts = shuffle(
-      Array.from(new Set([ansAngle, (ansAngle + 90) % 360, (ansAngle + 180) % 360, (ansAngle + 270) % 360, (ansAngle + 45) % 360])).map(a => `${a}°`),
-      rng
-    );
-    return {
-      id, skill, category: skill === 'figure-series' ? 'Figure Series' : 'Figure Rotation',
-      difficulty: stepAngle === 45 ? 'Medium' : 'Easy',
-      prompt: `The arrow rotates by ${stepAngle}° ${dirLabel} each step. What is the angle of the 5th figure (0° = pointing UP)?`,
-      options: opts,
-      answer: `${ansAngle}°`,
-      explanation: `Angles follow ${angles.map(a => a + '°').join(' → ')}. Adding ${sign > 0 ? '+' : '−'}${stepAngle}° gives ${ansAngle}°.`,
-      source: 'cet-visual-drill',
-      svgSpec: { kind: 'row', shapes: angles.map(angle => ({ type: 'arrow', angle, fill: '#2563eb' })) },
-    };
+  const tile = (a: number, n: number, s: boolean): VisualTile => ({
+    angle: ((a % 360) + 360) % 360,
+    dots: ((((n - 1) % 4) + 4) % 4) + 1,
+    solid: s,
+  });
+  const base = tile(rInt(rng, 0, 7) * 45, rInt(rng, 1, 4), rng() < 0.5);
+  const step = rPick(rng, [45, 90, 135, -45, -90, -135]);
+  const move = rPick(rng, [1, -1]),
+    flip = rng() < 0.5;
+  const advance = (t: VisualTile, k = 1) =>
+    tile(t.angle + step * k, t.dots + move * k, flip && k % 2 ? t.solid === false : t.solid);
+  const turn = (v: number) => `${Math.abs(v)}° ${v > 0 ? 'clockwise' : 'anticlockwise'}`;
+  const rule = `Turn ${turn(step)}, ${move === 1 ? 'add' : 'remove'} one dot (cycle 1–4) and ${flip ? 'switch' : 'keep'} the fill.`;
+  let answer = base,
+    shapes = [base],
+    kind: AbstractSvgSpec['kind'] = 'single';
+  let prompt = '',
+    why = '',
+    choices: VisualTile[] = [];
+  switch (skill) {
+    case 'figure-series':
+      kind = 'row';
+      shapes = [0, 1, 2, 3].map((i) => advance(base, i));
+      answer = advance(base, 4);
+      prompt = 'Which tile continues the series? Track direction, dot count and fill.';
+      why = rule;
+      break;
+    case 'figure-analogy': {
+      kind = 'analogy';
+      const other = tile(base.angle + rPick(rng, [45, 90, 135, 225]), base.dots + 2, !base.solid);
+      shapes = [base, advance(base), other];
+      answer = advance(other);
+      prompt = 'Apply the change in the top pair to the bottom pair. Dot counts cycle from 1 to 4.';
+      why = rule;
+      break;
+    }
+    case 'pattern-completion': {
+      kind = 'matrix';
+      const down = rPick(rng, [90, 180, 270]);
+      const cell = (r: number, c: number) =>
+        advance(tile(base.angle + r * down, base.dots + 2 * r, r === 1 ? !base.solid : base.solid), c);
+      shapes = Array.from({ length: 8 }, (_, i) => cell(Math.floor(i / 3), i % 3));
+      answer = cell(2, 2);
+      prompt = 'Complete the bottom row of the matrix. The same change applies across every row.';
+      why = `Across a row, ${rule.charAt(0).toLowerCase() + rule.slice(1)} Check the last column by turning ${down}° clockwise, advancing two dots and switching fill at each downward step.`;
+      break;
+    }
+    case 'figure-classification': {
+      kind = 'classification';
+      const parity = rng() < 0.5;
+      const digits = shuffle([1, 2, 3, 4], rng);
+      const common = digits.map((d, i) => tile(base.angle + i * step, d, (d % 2 === 0) === parity));
+      const stray = rPick(rng, common);
+      answer = tile(stray.angle + 180, stray.dots, !stray.solid);
+      shapes = [];
+      choices = [answer, ...common];
+      prompt =
+        'Which option breaks the rule relating the number of dots to the arrow fill? Ignore direction.';
+      why = `In four tiles, an even count means ${parity ? 'solid' : 'outline'} and an odd count means ${parity ? 'outline' : 'solid'}.`;
+      break;
+    }
+    case 'figure-rotation':
+    case 'mirror-images':
+    case 'water-images': {
+      const mirror = skill === 'mirror-images',
+        water = skill === 'water-images';
+      const first = mirror
+        ? -base.angle
+        : water
+          ? 180 - base.angle
+          : base.angle + rPick(rng, [45, 90, 135, 180, 225]);
+      const action = mirror
+        ? 'Reflect the arrow left to right across a vertical mirror'
+        : water
+          ? 'Reflect the arrow top to bottom across a horizontal waterline'
+          : `Rotate the arrow ${turn(first - base.angle)}`;
+      prompt = `${action}, then turn it ${turn(step)}. Which result is correct? Dots stay fixed.`;
+      answer = tile(first + step, base.dots, base.solid);
+      why = `Measure clockwise from up. The first operation takes ${base.angle}° to ${(first + 360) % 360}°. Then turn ${turn(step)}.`;
+      choices = [0, 45, -45, 90, -90, 135, -135, 180].map((a) =>
+        tile(answer.angle + a, answer.dots, answer.solid),
+      );
+      break;
+    }
+    default:
+      throw new Error('Unknown visual skill');
   }
-
-  if (skill === 'mirror-images') {
-    const angle = rPick(rng, [45, 90, 135, 225, 270, 315]);
-    const mir = (360 - angle) % 360;
-    const opts = shuffle(
-      Array.from(new Set([mir, angle, (mir + 90) % 360, (mir + 180) % 360, (angle + 180) % 360])).map(a => `${a}°`),
-      rng
-    );
-    return {
-      id, skill, category: 'Mirror Images', difficulty: 'Medium',
-      prompt: `An arrow points at ${angle}° (0° = UP, clockwise). After a VERTICAL mirror reflection followed by a 90° clockwise turn, what is its final angle?`,
-      options: (() => {
-        const set = new Set<string>([`${(mir + 90) % 360}°`]);
-        for (const a of [mir, angle, (mir + 180) % 360, (angle + 90) % 360, (mir + 45) % 360, (mir + 270) % 360]) {
-          if (set.size < 5) set.add(`${a}°`);
-        }
-        return shuffle(Array.from(set), rng);
-      })(),
-      answer: `${(mir + 90) % 360}°`,
-      explanation: `Mirror flips left↔right: (360° − ${angle}°) = ${mir}°. Then +90° clockwise gives ${(mir + 90) % 360}°.`,
-      source: 'cet-visual-drill',
-      svgSpec: { kind: 'single', shapes: [{ type: 'arrow', angle, fill: '#7c3aed' }] },
-    };
-  }
-
-  if (skill === 'water-images') {
-    const angle = rPick(rng, [0, 45, 90, 135, 180, 225, 315]);
-    const wat = (180 - angle + 360) % 360;
-    const opts = shuffle(
-      Array.from(new Set([wat, angle, (wat + 90) % 360, (wat + 180) % 360, (angle + 180) % 360])).map(a => `${a}°`),
-      rng
-    );
-    return {
-      id, skill, category: 'Water Images', difficulty: 'Medium',
-      prompt: `An arrow points at ${angle}° (0° = UP, clockwise). In its WATER image (horizontal reflection) rotated 45° anticlockwise, where does it point?`,
-      options: (() => {
-        const set = new Set<string>([`${(wat + 315) % 360}°`]);
-        for (const a of [wat, angle, (wat + 45) % 360, (wat + 180) % 360, (wat + 90) % 360, (wat + 270) % 360]) {
-          if (set.size < 5) set.add(`${a}°`);
-        }
-        return shuffle(Array.from(set), rng);
-      })(),
-      answer: `${(wat + 315) % 360}°`,
-      explanation: `Water flip gives (180° − ${angle}°) mod 360° = ${wat}°. Rotating −45° gives ${(wat + 315) % 360}°.`,
-      source: 'cet-visual-drill',
-      svgSpec: { kind: 'single', shapes: [{ type: 'arrow', angle, fill: '#0891b2' }] },
-    };
-  }
-
-  // Figure classification / analogy / pattern completion (dot progression)
-  const startDots = rInt(rng, 1, 3);
-  const dDots = rPick(rng, [1, 2]);
-  const seq = [0, 1, 2, 3].map(i => startDots + i * dDots);
-  const ansDots = startDots + 4 * dDots;
+  const { angle, dots, solid } = answer;
+  if (!choices.length)
+    choices = [
+      answer,
+      tile(angle + 90, dots, solid),
+      tile(angle - 90, dots, solid),
+      tile(angle, dots + 2, solid),
+      tile(angle, dots, !solid),
+    ];
+  const options = Object.fromEntries(shuffle(choices.slice(0, 5), rng).map((t, i) => [ALPHA[i], t]));
+  const key = Object.keys(options).find(
+    (k) =>
+      options[k] === answer ||
+      (options[k].angle === angle && options[k].dots === dots && options[k].solid === solid),
+  )!;
   return {
-    id, skill, category: skill === 'figure-analogy' ? 'Figure Analogy' : skill === 'figure-classification' ? 'Figure Classification' : 'Pattern Completion',
-    difficulty: 'Easy',
-    prompt: `Count the dots across the sequence (${seq.join(', ')}). How many dots belong in the 5th box?`,
-    options: numOpts(ansDots, rng, 3),
-    answer: String(ansDots),
-    explanation: `Each box increases by +${dDots} dot(s): ${seq.join(' → ')} → ${ansDots}.`,
+    id: `ar-${skill}-${idx}-${hashSeed(JSON.stringify([shapes, options]))}`,
+    skill,
+    category: ABSTRACT_SKILLS.find((s) => s.id === skill)!.label,
+    difficulty: kind === 'single' || kind === 'classification' ? 'Medium' : 'Hard',
+    prompt,
+    options: Object.keys(options),
+    answer: key,
+    explanation: `${why} Option ${key} has a ${solid ? 'solid' : 'hollow'} arrow at ${angle}° and ${dots} dot${dots === 1 ? '' : 's'}.`,
     source: 'cet-visual-drill',
-    svgSpec: { kind: 'row', shapes: seq.map(dots => ({ type: 'square', angle: 0, dots, fill: '#0f766e' })) },
+    svgSpec: { kind, shapes, options },
   };
 }
-
-export function generateAbstractSession(skillId: string, count: number, seed?: string): DrillQuestion[] {
+export function generateAbstractSession(skillId: string, count: number, seed?: string) {
   const rng = makeRng(seed);
-  if (skillId === 'mix') {
-    const order = ['figure-series', 'figure-analogy', 'figure-classification', 'figure-rotation', 'mirror-images', 'water-images', 'pattern-completion'];
-    return Array.from({ length: count }, (_, i) => genAbstractOne(order[i % order.length], rng, i));
-  }
-  return Array.from({ length: count }, (_, i) => genAbstractOne(skillId, rng, i));
+  const schedule = ABSTRACT_DAILY_PLAN.flatMap((b) =>
+    Array.from({ length: b.qs }, (_, i) => b.skills[i % b.skills.length]),
+  );
+  return uniqueDrill(skillId === 'mix' ? shuffle(schedule, rng) : [skillId], count, rng, genAbstractOne);
 }

@@ -105,9 +105,9 @@
 }
 
 .calc-challenge-card {
-  background: var(--text);
-  color: var(--surface);
-  border: 1px solid var(--text);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 20px 22px;
   display: grid;
@@ -115,7 +115,7 @@
   align-content: space-between;
 }
 
-:root[data-theme="dark"] .calc-challenge-card {
+:root[data-theme='dark'] .calc-challenge-card {
   background: var(--surface);
   color: var(--text);
   border-color: var(--border);
@@ -238,7 +238,9 @@
   display: grid;
   gap: 10px;
   align-content: space-between;
-  transition: border-color 0.16s var(--ease), transform 0.16s var(--ease);
+  transition:
+    border-color 0.16s var(--ease),
+    transform 0.16s var(--ease);
 }
 
 .calc-skill-card:hover {
@@ -290,7 +292,7 @@
   border-radius: 9px;
 }
 
-:root[data-theme="dark"] .calc-skill-card .calc-skill-cta {
+:root[data-theme='dark'] .calc-skill-card .calc-skill-cta {
   background: var(--primary);
   color: var(--on-primary);
 }
@@ -441,7 +443,7 @@
   min-height: 22px;
 }
 
-.calc-switch[aria-checked="true"] {
+.calc-switch[aria-checked='true'] {
   background: var(--primary);
   justify-content: flex-end;
 }
@@ -830,5 +832,56 @@
   }
   .calc-sheet-row {
     break-inside: avoid;
+  }
+}
+
+.calc-rounds {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+.calc-rounds button {
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  white-space: normal;
+  padding: 15px;
+  min-height: 78px;
+}
+.calc-rounds button span {
+  font-size: 12px;
+  font-weight: 450;
+}
+.calc-page .calc-hero {
+  text-align: left;
+  justify-items: start;
+  padding: 0;
+}
+.calc-page .calc-hero h1 {
+  font-size: clamp(23px, 2.3vw, 32px);
+}
+.calc-page .calc-hero-sub {
+  font-size: 14px;
+  font-weight: 450;
+  color: var(--muted);
+}
+@media (max-width: 680px) {
+  .calc-page,
+  .calc-page > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .calc-tabs {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+  .calc-session-topbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .calc-session-shell .calc-prompt {
+    font-size: clamp(20px, 5.5vw, 30px);
+    overflow-wrap: anywhere;
   }
 }

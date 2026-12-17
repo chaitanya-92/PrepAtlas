@@ -38,6 +38,9 @@ import { CONTENT_EASE } from '../shared/navigation-motion';
 import { day } from '../shared/store';
 import {
   DAILY_VOCAB_TARGET,
+  nextWords,
+  vocabProgress,
+  vocabDeck,
   PRACTICEABLE_VOCAB_SKILLS,
   ROOTS_REFERENCE,
   VOCAB_COUNTS,
@@ -61,6 +64,7 @@ import {
   createWordBankEntry,
   formatVocabSeconds,
   generateVocabSession,
+  addDays,
   loadVocabStore,
   saveVocabStore,
   scheduleNextReview,
@@ -105,6 +109,7 @@ interface ActiveConfig {
   count: VocabQuestionCount;
   isDaily?: boolean;
   isSrsReview?: boolean;
+  learn?: boolean;
 }
 
 interface AnswerLog {
@@ -160,13 +165,7 @@ export function VocabPractice({
   const [answerMode, setAnswerMode] = useState<VocabAnswerMode>('mcq');
   const [count, setCount] = useState<VocabQuestionCount>(20);
   const [customTopics, setCustomTopics] = useState<Exclude<VocabSkillId, 'mix'>[]>(
-    () =>
-      store.lastCustomConfig?.topics ?? [
-        'word-meanings',
-        'synonyms',
-        'antonyms',
-        'idioms-phrases',
-      ]
+    () => store.lastCustomConfig?.topics ?? ['word-meanings', 'synonyms', 'antonyms', 'idioms-phrases'],
   );
 
   // Active drill state
@@ -212,7 +211,7 @@ export function VocabPractice({
         count: sheetCount,
         seed: sheetSeed,
       }),
-    [sheetSkill, sheetDifficulty, sheetCount, sheetSeed]
+    [sheetSkill, sheetDifficulty, sheetCount, sheetSeed],
   );
 
   useEffect(() => {
@@ -250,13 +249,10 @@ export function VocabPractice({
     saveVocabStore(profile, next);
   }
 
-  const dueWords = useMemo(
-    () => store.wordBank.filter(w => w.due <= todayStr),
-    [store.wordBank, todayStr]
-  );
+  const dueWords = useMemo(() => store.wordBank.filter((w) => w.due <= todayStr), [store.wordBank, todayStr]);
 
   const todayLog = store.dailyLogs[todayStr] ?? { newWords: 0, revisions: 0, mcqs: 0 };
-  const dailyDone = todayLog.newWords + todayLog.revisions + todayLog.mcqs;
+  const dailyDone = vocabProgress(todayLog);
 
   const overall = useMemo(() => {
     let attempted = 0;
@@ -273,12 +269,12 @@ export function VocabPractice({
       correct,
       accuracy: attempted > 0 ? Math.round((correct / attempted) * 100) : 0,
       avgSec: attempted > 0 ? totalSec / attempted : 0,
-      mastered: store.wordBank.filter(w => w.stage >= 3).length,
+      mastered: store.wordBank.filter((w) => w.stage >= 3).length,
     };
   }, [store.skills, store.wordBank]);
 
   const recommendedSkill = useMemo(() => {
-    const unpracticed = PRACTICEABLE_VOCAB_SKILLS.find(s => !store.skills[s.id]?.attempted);
+    const unpracticed = PRACTICEABLE_VOCAB_SKILLS.find((s) => !store.skills[s.id]?.attempted);
     if (unpracticed) return unpracticed;
     return [...PRACTICEABLE_VOCAB_SKILLS].sort((a, b) => {
       const sa = store.skills[a.id];
@@ -294,11 +290,11 @@ export function VocabPractice({
 
   const filteredPyqItems = useMemo(
     () => filterCetPyqItems(CET_PYQ_VOCAB_ITEMS, pyqFilters, seenPyqSet, missedPyqSet),
-    [pyqFilters, seenPyqSet, missedPyqSet]
+    [pyqFilters, seenPyqSet, missedPyqSet],
   );
 
   function startPyqMode(mode: PyqPracticeMode) {
-    const verified = CET_PYQ_VOCAB_ITEMS.filter(i => i.pyqStatus === 'verified-pyq');
+    const verified = CET_PYQ_VOCAB_ITEMS.filter((i) => i.pyqStatus === 'verified-pyq');
     let pool: VocabItem[] = verified;
     let skill: VocabSkillId = 'mix';
     let labelCount: VocabQuestionCount = 20;
@@ -309,42 +305,44 @@ export function VocabPractice({
         labelCount = 30;
         break;
       case 'most-repeated':
-        pool = verified.filter(i => i.priority === 'P1');
+        pool = verified.filter((i) => i.priority === 'P1');
         labelCount = 20;
         break;
       case 'synonyms':
-        pool = verified.filter(i => i.questionCategory === 'Synonyms');
+        pool = verified.filter((i) => i.questionCategory === 'Synonyms');
         skill = 'synonyms';
         labelCount = 20;
         break;
       case 'antonyms':
-        pool = verified.filter(i => i.questionCategory === 'Antonyms');
+        pool = verified.filter((i) => i.questionCategory === 'Antonyms');
         skill = 'antonyms';
         labelCount = 20;
         break;
       case 'idioms':
-        pool = verified.filter(i => i.questionCategory === 'Idioms and phrases');
+        pool = verified.filter((i) => i.questionCategory === 'Idioms and phrases');
         skill = 'idioms-phrases';
         labelCount = 20;
         break;
       case 'year-wise':
-        pool = pyqFilters.year !== 'all'
-          ? verified.filter(i => (i.year ? String(i.year) : 'Unspecified') === pyqFilters.year)
-          : verified.filter(i => i.year === 2026);
+        pool =
+          pyqFilters.year !== 'all'
+            ? verified.filter((i) => (i.year ? String(i.year) : 'Unspecified') === pyqFilters.year)
+            : verified.filter((i) => i.year === 2026);
         labelCount = 20;
         break;
       case 'slot-wise':
-        pool = pyqFilters.slot !== 'all'
-          ? verified.filter(i => i.slot === pyqFilters.slot)
-          : verified.filter(i => i.year === 2026 && i.slot === 'Slot 1');
+        pool =
+          pyqFilters.slot !== 'all'
+            ? verified.filter((i) => i.slot === pyqFilters.slot)
+            : verified.filter((i) => i.year === 2026 && i.slot === 'Slot 1');
         labelCount = 10;
         break;
       case 'unseen-pyq':
-        pool = verified.filter(i => !seenPyqSet.has(i.id));
+        pool = verified.filter((i) => !seenPyqSet.has(i.id));
         labelCount = 20;
         break;
       case 'previously-missed':
-        pool = verified.filter(i => missedPyqSet.has(i.id));
+        pool = verified.filter((i) => missedPyqSet.has(i.id));
         labelCount = 20;
         break;
       case 'mixed-cet':
@@ -355,7 +353,9 @@ export function VocabPractice({
     }
 
     if (!pool.length) {
-      toast.info('No matching PYQs for this mode yet. Try clearing a filter or practicing All CET Vocabulary.');
+      toast.info(
+        'No matching PYQs for this mode yet. Try clearing a filter or practicing All CET Vocabulary.',
+      );
       return;
     }
 
@@ -369,7 +369,7 @@ export function VocabPractice({
         answerMode: 'mcq',
         count: take as VocabQuestionCount,
       },
-      ordered.slice(0, take)
+      ordered.slice(0, take),
     );
   }
 
@@ -388,7 +388,7 @@ export function VocabPractice({
         answerMode: 'mcq',
         count: take as VocabQuestionCount,
       },
-      ordered.slice(0, take)
+      ordered.slice(0, take),
     );
   }
 
@@ -403,6 +403,11 @@ export function VocabPractice({
         seed: config.isDaily ? `daily-vocab-${todayStr}` : undefined,
       });
 
+    if (!items.length) {
+      toast.info('No matching items available.');
+      return;
+    }
+    if (items.length < config.count) toast.info(`${items.length} distinct items available for this skill.`);
     if (config.skill === 'mix' && config.topics?.length && !config.isDaily && !config.isSrsReview) {
       persist({
         ...store,
@@ -437,33 +442,57 @@ export function VocabPractice({
     });
   }
 
-  function startDueReview() {
-    if (dueWords.length === 0) {
-      toast.info('No words due right now — great consistency!');
+  function startLearning() {
+    const fresh = nextWords(store.wordBank, todayStr);
+    const deck = fresh.length ? fresh : nextWords([], todayStr);
+    const items = deck
+      .filter((i) => !todayLog.learned?.includes(i.term.toLowerCase()))
+      .slice(0, todayLog.newWords >= 10 ? 10 : 10 - todayLog.newWords);
+    if (!fresh.length) toast.info('All new terms introduced. Today’s word set revisits earlier words.');
+    if (!items.length) {
+      toast.info('All available terms have been introduced. Review your bank.');
       return;
     }
-    const batch = dueWords.slice(0, 20);
+    startDrill(
+      {
+        skill: 'mix',
+        difficulty: 'medium',
+        mode: 'timed',
+        answerMode: 'mcq',
+        count: items.length as VocabQuestionCount,
+        learn: true,
+      },
+      items,
+    );
+  }
+  function startDueReview(fill = false) {
+    const batch = [...dueWords].sort((a, b) => a.due.localeCompare(b.due)).slice(0, 20);
     const otherMeanings = [
       'A sudden temporary setback',
       'Overly cautious and hesitant',
       'Harsh or bitterly critical',
       'Lacking clear direction or focus',
       'Excessively ornate and wordy',
-      ...store.wordBank.map(w => w.meaning),
+      ...store.wordBank.map((w) => w.meaning),
     ];
+    const deck = vocabDeck();
     const srsMap: Record<string, string> = {};
     const items: VocabItem[] = batch.map((entry, idx) => {
-      const distractors = [...new Set(otherMeanings.filter(m => m !== entry.meaning))]
+      const distractors = [...new Set(otherMeanings.filter((m) => m !== entry.meaning))]
         .sort(() => Math.random() - 0.5)
         .slice(0, 3);
       const itemId = `srs-${entry.id}-${idx}`;
       srsMap[itemId] = entry.id;
+      const original = deck.find(
+        (q) => q.term.toLowerCase() === entry.word.toLowerCase() && q.answer === entry.meaning,
+      );
+      if (original) return { ...original, id: itemId, pyqStatus: undefined };
       return {
         id: itemId,
         skill: entry.skill ?? 'word-meanings',
         difficulty: 'medium',
         term: entry.word,
-        prompt: `Recall the meaning of "${entry.word}":`,
+        prompt: `Recall the saved answer for “${entry.word}” (${VOCAB_SKILL_BY_ID.get(entry.skill ?? 'word-meanings')?.label}).`,
         answer: entry.meaning,
         options: [entry.meaning, ...distractors].sort(() => Math.random() - 0.5),
         hintTitle: `Spaced repetition · Stage ${entry.stage + 1}/5`,
@@ -471,6 +500,16 @@ export function VocabPractice({
         example: entry.example || '',
       };
     });
+    if (fill && items.length < 20) {
+      const extra = nextWords(store.wordBank, todayStr + '-recall').slice(0, 20 - items.length);
+      items.push(...extra);
+      if (items.length < 20)
+        items.push(
+          ...generateVocabSession({ skill: 'mix', difficulty: 'hard', count: 50, seed: 'review-' + todayStr })
+            .filter((q) => !items.some((i) => i.term.toLowerCase() === q.term.toLowerCase()))
+            .slice(0, 20 - items.length),
+        );
+    }
     startDrill(
       {
         skill: 'mix',
@@ -481,14 +520,14 @@ export function VocabPractice({
         isSrsReview: true,
       },
       items,
-      srsMap
+      srsMap,
     );
   }
 
   function finishSession(active: ActiveSession, logs: AnswerLog[], timedOut = false) {
     const totalSeconds = Math.max(0.1, (Date.now() - active.sessionStartMs) / 1000);
     const attempted = logs.length;
-    const correct = logs.filter(l => l.correct).length;
+    const correct = logs.filter((l) => l.correct).length;
     const avgSeconds = attempted > 0 ? totalSeconds / attempted : 0;
 
     const summaryItem: VocabSessionSummary = {
@@ -527,15 +566,11 @@ export function VocabPractice({
       for (const log of logs) {
         const wbId = active.srsWordMap[log.item.id];
         if (!wbId) continue;
-        nextBank = nextBank.map(w =>
-          w.id === wbId ? scheduleNextReview(w, log.correct, todayStr) : w
-        );
+        nextBank = nextBank.map((w) => (w.id === wbId ? scheduleNextReview(w, log.correct, todayStr) : w));
       }
     } else {
       for (const log of logs) {
-        const matchIdx = nextBank.findIndex(
-          w => w.word.toLowerCase() === log.item.term.toLowerCase()
-        );
+        const matchIdx = nextBank.findIndex((w) => w.word.toLowerCase() === log.item.term.toLowerCase());
         if (matchIdx >= 0) {
           nextBank[matchIdx] = scheduleNextReview(nextBank[matchIdx], log.correct, todayStr);
         }
@@ -543,17 +578,38 @@ export function VocabPractice({
     }
 
     const prevLog = store.dailyLogs[todayStr] ?? { newWords: 0, revisions: 0, mcqs: 0 };
+    const learned = new Set(prevLog.learned ?? []);
+    let added = 0;
+    for (const log of logs) {
+      if (!active.config.learn || log.skipped || learned.has(log.item.term.toLowerCase())) continue;
+      const item = log.item;
+      learned.add(item.term.toLowerCase());
+      added++;
+      if (!nextBank.some((w) => w.word.toLowerCase() === item.term.toLowerCase()))
+        nextBank.push({
+          ...createWordBankEntry({
+            word: item.term,
+            meaning: item.answer,
+            example: item.example,
+            skill: item.skill,
+            todayStr,
+          }),
+          due: addDays(todayStr, 1),
+        });
+    }
+    const answered = logs.filter((l) => !l.skipped).length;
     const nextDailyLogs = {
       ...store.dailyLogs,
       [todayStr]: {
-        newWords: prevLog.newWords,
-        revisions: prevLog.revisions + (active.config.isSrsReview ? attempted : 0),
-        mcqs: prevLog.mcqs + (!active.config.isSrsReview ? attempted : 0),
+        newWords: prevLog.newWords + added,
+        learned: [...learned],
+        revisions: prevLog.revisions + (active.config.isSrsReview ? answered : 0),
+        mcqs: prevLog.mcqs + (!active.config.isSrsReview && !active.config.learn ? answered : 0),
       },
     };
 
     const nextDailyBest = { ...store.dailyBest };
-    if (active.config.isDaily) {
+    if (active.config.isDaily && answered === active.items.length) {
       const existing = nextDailyBest[todayStr];
       if (
         !existing ||
@@ -589,14 +645,14 @@ export function VocabPractice({
       lastPracticeDate: attempted > 0 ? todayStr : store.lastPracticeDate,
       seenPyqIds: (() => {
         const s = new Set(store.seenPyqIds ?? []);
-        logs.forEach(l => {
+        logs.forEach((l) => {
           if (l.item.pyqStatus && l.item.pyqStatus !== 'pattern-original') s.add(l.item.id);
         });
         return Array.from(s);
       })(),
       missedPyqIds: (() => {
         const s = new Set(store.missedPyqIds ?? []);
-        logs.forEach(l => {
+        logs.forEach((l) => {
           if (l.item.pyqStatus && l.item.pyqStatus !== 'pattern-original') {
             if (l.correct) s.delete(l.item.id);
             else if (!l.skipped) s.add(l.item.id);
@@ -608,7 +664,7 @@ export function VocabPractice({
 
     setSession(null);
     setSummary({ stats: summaryItem, logs, config: active.config });
-    if (timedOut) toast.info("15-minute sprint complete! Review your results.");
+    if (timedOut) toast.info('15-minute sprint complete! Review your results.');
   }
 
   function submitCurrent(raw: string, skipped = false) {
@@ -618,7 +674,7 @@ export function VocabPractice({
     const seconds = Math.max(0.1, (now - session.questionStartMs) / 1000);
     const clean = raw.trim().toLowerCase();
     const target = item.answer.trim().toLowerCase();
-    const isCorrect = !skipped && (clean === target || (item.skill === 'root-words' && target.includes(clean) && clean.length >= 3));
+    const isCorrect = !skipped && clean === target;
 
     const log: AnswerLog = {
       item,
@@ -656,13 +712,11 @@ export function VocabPractice({
   }
 
   function toggleSaveWord(item: VocabItem) {
-    const exists = store.wordBank.find(
-      w => w.word.toLowerCase() === item.term.toLowerCase()
-    );
+    const exists = store.wordBank.find((w) => w.word.toLowerCase() === item.term.toLowerCase());
     if (exists) {
       persist({
         ...store,
-        wordBank: store.wordBank.filter(w => w.id !== exists.id),
+        wordBank: store.wordBank.filter((w) => w.id !== exists.id),
       });
       toast.success(`Removed "${item.term}" from your Word Bank`);
       return;
@@ -675,12 +729,15 @@ export function VocabPractice({
       todayStr,
     });
     const prevLog = store.dailyLogs[todayStr] ?? { newWords: 0, revisions: 0, mcqs: 0 };
+    const seen = new Set(prevLog.learned ?? []);
+    const before = seen.size;
+    seen.add(entry.word.toLowerCase());
     persist({
       ...store,
       wordBank: [entry, ...store.wordBank],
       dailyLogs: {
         ...store.dailyLogs,
-        [todayStr]: { ...prevLog, newWords: prevLog.newWords + 1 },
+        [todayStr]: { ...prevLog, learned: [...seen], newWords: prevLog.newWords + seen.size - before },
       },
     });
     toast.success(`Saved "${item.term}" to your Word Bank`);
@@ -699,12 +756,15 @@ export function VocabPractice({
       todayStr,
     });
     const prevLog = store.dailyLogs[todayStr] ?? { newWords: 0, revisions: 0, mcqs: 0 };
+    const seen = new Set(prevLog.learned ?? []);
+    const before = seen.size;
+    seen.add(entry.word.toLowerCase());
     persist({
       ...store,
       wordBank: [entry, ...store.wordBank],
       dailyLogs: {
         ...store.dailyLogs,
-        [todayStr]: { ...prevLog, newWords: prevLog.newWords + 1 },
+        [todayStr]: { ...prevLog, learned: [...seen], newWords: prevLog.newWords + seen.size - before },
       },
     });
     setNewWord('');
@@ -717,7 +777,7 @@ export function VocabPractice({
   function handleDeleteWord(entry: WordBankEntry) {
     persist({
       ...store,
-      wordBank: store.wordBank.filter(w => w.id !== entry.id),
+      wordBank: store.wordBank.filter((w) => w.id !== entry.id),
     });
     toast.success(`Deleted "${entry.word}"`);
   }
@@ -731,7 +791,7 @@ export function VocabPractice({
 
   const filteredBank = useMemo(() => {
     const q = bankQuery.trim().toLowerCase();
-    return store.wordBank.filter(w => {
+    return store.wordBank.filter((w) => {
       if (bankFilter === 'due' && w.due > todayStr) return false;
       if (bankFilter === 'learning' && (w.stage >= 3 || w.due <= todayStr)) return false;
       if (bankFilter === 'mastered' && w.stage < 3) return false;
@@ -744,9 +804,9 @@ export function VocabPractice({
     });
   }, [store.wordBank, bankFilter, bankQuery, todayStr]);
 
-  const coreSkills = VOCAB_SKILLS.filter(s => s.category === 'core');
-  const usageSkills = VOCAB_SKILLS.filter(s => s.category === 'usage');
-  const combinedSkills = VOCAB_SKILLS.filter(s => s.category === 'combined');
+  const coreSkills = VOCAB_SKILLS.filter((s) => s.category === 'core');
+  const usageSkills = VOCAB_SKILLS.filter((s) => s.category === 'usage');
+  const combinedSkills = VOCAB_SKILLS.filter((s) => s.category === 'combined');
   const todayBest = store.dailyBest[todayStr];
 
   // ── Active drill view ──
@@ -756,21 +816,21 @@ export function VocabPractice({
     const elapsedTotal = Math.max(0, (elapsedTick - session.sessionStartMs) / 1000);
     const remaining = isSprint ? Math.max(0, 900 - elapsedTotal) : elapsedTotal;
     const pct = Math.round((session.index / session.items.length) * 100);
-    const isSaved = store.wordBank.some(
-      w => w.word.toLowerCase() === item.term.toLowerCase()
-    );
-    const skillLabel = session.config.isSrsReview
-      ? 'Spaced Repetition Review'
-      : session.config.isDaily
-      ? "Today's Vocab Challenge"
-      : VOCAB_SKILL_BY_ID.get(session.config.skill)?.label ?? 'Mix Mode';
+    const isSaved = store.wordBank.some((w) => w.word.toLowerCase() === item.term.toLowerCase());
+    const skillLabel = session.config.learn
+      ? 'New words'
+      : session.config.isSrsReview
+        ? 'Spaced Repetition Review'
+        : session.config.isDaily
+          ? "Today's Vocab Challenge"
+          : (VOCAB_SKILL_BY_ID.get(session.config.skill)?.label ?? 'Mix Mode');
 
     return (
       <div className="vocab-session-shell">
         <div className="vocab-session-topbar">
           <div className="vocab-session-title">
             <strong>
-              {skillLabel} · {VOCAB_DIFFICULTIES.find(d => d.id === session.config.difficulty)?.label}
+              {skillLabel} · {item.difficulty}
             </strong>
             <span>
               Question {session.index + 1} of {session.items.length}
@@ -781,11 +841,12 @@ export function VocabPractice({
             <button
               type="button"
               className="secondary"
+              disabled={session.config.learn}
               onClick={() => toggleSaveWord(item)}
               aria-label={isSaved ? 'Remove from Word Bank' : 'Save to Word Bank'}
             >
               {isSaved ? <BookmarkCheck size={15} aria-hidden /> : <Bookmark size={15} aria-hidden />}
-              {isSaved ? 'Saved' : 'Save word'}
+              {session.config.learn ? 'Auto-save' : isSaved ? 'Saved' : 'Save word'}
             </button>
             {session.config.mode !== 'untimed' && (
               <span className={'vocab-timer-pill' + (isSprint && remaining <= 60 ? ' is-urgent' : '')}>
@@ -802,14 +863,18 @@ export function VocabPractice({
             </button>
           </div>
         </div>
-        <div className="vocab-progress-bar" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+        <div
+          className="vocab-progress-bar"
+          role="progressbar"
+          aria-valuenow={pct}
+          aria-valuemin={0}
+          aria-valuemax={100}
+        >
           <span style={{ width: `${pct}%` }} />
         </div>
 
         <main className="vocab-arena">
-          <span className="vocab-prompt-chip">
-            {VOCAB_SKILL_BY_ID.get(item.skill)?.label}
-          </span>
+          <span className="vocab-prompt-chip">{VOCAB_SKILL_BY_ID.get(item.skill)?.label}</span>
           <motion.div
             key={item.id}
             initial={reduce ? false : { opacity: 0, y: 8 }}
@@ -822,7 +887,7 @@ export function VocabPractice({
 
           {session.config.answerMode === 'mcq' ? (
             <div className="vocab-mcq-grid">
-              {item.options.map(opt => (
+              {item.options.map((opt) => (
                 <button
                   key={opt}
                   type="button"
@@ -841,7 +906,7 @@ export function VocabPractice({
                 className="vocab-input"
                 placeholder="Type your answer..."
                 value={typedAnswer}
-                onChange={e => setTypedAnswer(e.target.value)}
+                onChange={(e) => setTypedAnswer(e.target.value)}
                 onKeyDown={handleKeyDown}
                 autoComplete="off"
               />
@@ -863,7 +928,7 @@ export function VocabPractice({
               <SkipForward size={14} aria-hidden />
               Skip
             </button>
-            <button type="button" className="secondary" onClick={() => setShowHint(v => !v)}>
+            <button type="button" className="secondary" onClick={() => setShowHint((v) => !v)}>
               <Lightbulb size={14} aria-hidden />
               {showHint ? 'Hide memory hook' : 'Memory hook'}
             </button>
@@ -878,18 +943,23 @@ export function VocabPractice({
           )}
 
           {feedback && (
-            <div
-              role="status"
-              className={'vocab-feedback ' + (feedback.correct ? 'is-good' : 'is-bad')}
-            >
+            <div role="status" className={'vocab-feedback ' + (feedback.correct ? 'is-good' : 'is-bad')}>
               {feedback.correct ? (
                 <>
-                  <CheckCircle2 size={14} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }} aria-hidden />
+                  <CheckCircle2
+                    size={14}
+                    style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }}
+                    aria-hidden
+                  />
                   Correct · {feedback.correctAnswer} · {formatVocabSeconds(feedback.seconds)}
                 </>
               ) : (
                 <>
-                  <XCircle size={14} style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }} aria-hidden />
+                  <XCircle
+                    size={14}
+                    style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }}
+                    aria-hidden
+                  />
                   Missed · {feedback.correctAnswer}
                   {feedback.skipped ? ' (skipped)' : ''} · {formatVocabSeconds(feedback.seconds)}
                 </>
@@ -904,10 +974,8 @@ export function VocabPractice({
   // ── Session summary view ──
   if (summary) {
     const acc =
-      summary.stats.attempted > 0
-        ? Math.round((summary.stats.correct / summary.stats.attempted) * 100)
-        : 0;
-    const missed = summary.logs.filter(l => !l.correct).map(l => l.item);
+      summary.stats.attempted > 0 ? Math.round((summary.stats.correct / summary.stats.attempted) * 100) : 0;
+    const missed = summary.logs.filter((l) => !l.correct).map((l) => l.item);
     return (
       <div className="vocab-page">
         <div className="row" style={{ justifyContent: 'space-between' }}>
@@ -925,10 +993,12 @@ export function VocabPractice({
                     {
                       ...summary.config,
                       isDaily: false,
+                      learn: false,
+                      isSrsReview: false,
                       mode: 'untimed',
                       count: missed.length as VocabQuestionCount,
                     },
-                    missed
+                    missed,
                   )
                 }
               >
@@ -936,7 +1006,16 @@ export function VocabPractice({
                 Retry {missed.length} missed
               </button>
             )}
-            <button type="button" onClick={() => startDrill(summary.config)}>
+            <button
+              type="button"
+              onClick={() =>
+                summary.config.learn
+                  ? startLearning()
+                  : summary.config.isSrsReview
+                    ? startDueReview(true)
+                    : startDrill(summary.config)
+              }
+            >
               Practice again
               <ArrowRight size={14} aria-hidden />
             </button>
@@ -947,9 +1026,21 @@ export function VocabPractice({
         </div>
 
         <div className="vocab-stats-row">
-          <Metric label="Score" value={`${summary.stats.correct}/${summary.stats.attempted}`} detail={`${acc}% accuracy`} />
-          <Metric label="Average speed" value={formatVocabSeconds(summary.stats.avgSeconds)} detail="target: 15–18s/q" />
-          <Metric label="Total time" value={formatVocabSeconds(summary.stats.totalSeconds)} detail="completed" />
+          <Metric
+            label="Score"
+            value={`${summary.stats.correct}/${summary.stats.attempted}`}
+            detail={`${acc}% accuracy`}
+          />
+          <Metric
+            label="Average speed"
+            value={formatVocabSeconds(summary.stats.avgSeconds)}
+            detail="target: 15–18s/q"
+          />
+          <Metric
+            label="Total time"
+            value={formatVocabSeconds(summary.stats.totalSeconds)}
+            detail="completed"
+          />
           <Metric label="Best streak" value={summary.stats.bestStreak} detail="consecutive correct" />
         </div>
 
@@ -965,9 +1056,7 @@ export function VocabPractice({
                   {l.skipped ? 'Skipped' : l.correct ? 'Right' : `You: ${l.userAnswer}`}
                 </span>
                 <span className="mono muted">{formatVocabSeconds(l.seconds)}</span>
-                <span className={l.correct ? 'good' : 'bad'}>
-                  {l.correct ? 'Correct' : 'Missed'}
-                </span>
+                <span className={l.correct ? 'good' : 'bad'}>{l.correct ? 'Correct' : 'Missed'}</span>
               </div>
             ))}
           </div>
@@ -1049,15 +1138,30 @@ export function VocabPractice({
               15-Min Daily Routine
             </span>
             <h1>Vocabulary Practice</h1>
-            <p className="vocab-hero-sub">Build rapid recall. Target 98% accuracy at 15–18 sec/question.</p>
-            <p className="vocab-hero-desc">
-              12 high-yield Verbal Ability drills with a personal word bank and automatic spaced repetition.
-            </p>
+            <p className="vocab-hero-sub">Aim for 19/20 or better at 15–18 seconds per question.</p>
+            <p className="vocab-hero-desc">Learn 10 words, review 20 and answer 20 mixed questions.</p>
             <button
               type="button"
-              onClick={() => skillsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+              onClick={() =>
+                todayLog.newWords < 10
+                  ? startLearning()
+                  : todayLog.revisions < 20
+                    ? startDueReview(true)
+                    : startDrill({
+                        skill: 'mix',
+                        difficulty: 'medium',
+                        mode: 'timed',
+                        answerMode: 'mcq',
+                        count: 20,
+                        isDaily: true,
+                      })
+              }
             >
-              Start Practicing
+              {todayLog.newWords < 10
+                ? 'Start word set'
+                : todayLog.revisions < 20
+                  ? 'Start recall'
+                  : 'Start mixed questions'}
               <ArrowRight size={15} aria-hidden />
             </button>
           </header>
@@ -1071,11 +1175,11 @@ export function VocabPractice({
                   Daily
                 </span>
                 <h2>Today&apos;s Vocab Challenge</h2>
-                <p>20 MCQs · Mixed Skills · 15-Min Sprint</p>
+                <p>20 MCQs · 11 skills · Aim for 6 minutes</p>
                 <div className="vocab-challenge-meta">
                   {todayBest
                     ? `Today's best: ${todayBest.score}/${todayBest.total} in ${formatVocabSeconds(todayBest.seconds)}`
-                    : 'Same seeded set every day for everyone.'}
+                    : 'Original questions and past-paper vocabulary.'}
                 </div>
               </div>
               <button
@@ -1085,7 +1189,7 @@ export function VocabPractice({
                   startDrill({
                     skill: 'mix',
                     difficulty: 'medium',
-                    mode: '15m',
+                    mode: 'timed',
                     answerMode: 'mcq',
                     count: 20,
                     isDaily: true,
@@ -1112,11 +1216,7 @@ export function VocabPractice({
                     : `${count} questions · ${customTopics.length} topics`}
                 </div>
               </div>
-              <button
-                type="button"
-                className="vocab-challenge-btn"
-                onClick={() => setCustomOpen(true)}
-              >
+              <button type="button" className="vocab-challenge-btn" onClick={() => setCustomOpen(true)}>
                 Create Challenge
                 <ArrowRight size={14} aria-hidden />
               </button>
@@ -1129,40 +1229,56 @@ export function VocabPractice({
               <div>
                 <h2 style={{ marginBottom: 2 }}>Daily target — 15 minutes</h2>
                 <small>
-                  {dailyDone} / {DAILY_VOCAB_TARGET.total} completed today · automatic spaced repetition
+                  {dailyDone} / {DAILY_VOCAB_TARGET.total} today · Review due words first, then practise extra
+                  recall.
                 </small>
               </div>
-              <button
-                type="button"
-                className="secondary"
-                disabled={dueWords.length === 0}
-                onClick={startDueReview}
-              >
+              <button type="button" className="secondary" onClick={() => startDueReview(true)}>
                 <RotateCcw size={14} aria-hidden />
-                Review {dueWords.length} due
+                Review 20 · {Math.min(20, dueWords.length)} due
               </button>
             </div>
             <div className="vocab-target-grid">
               <div className="vocab-target-item">
                 <div className="vocab-target-item-head">
-                  <strong>New words</strong>
-                  <span className="mono">{todayLog.newWords}/{DAILY_VOCAB_TARGET.newWords}</span>
+                  <button type="button" className="secondary" onClick={startLearning}>
+                    Learn {Math.max(0, 10 - todayLog.newWords) || 'more'} words
+                  </button>
+                  <span className="mono">
+                    {todayLog.newWords}/{DAILY_VOCAB_TARGET.newWords}
+                  </span>
                 </div>
-                <Progress value={todayLog.newWords} max={DAILY_VOCAB_TARGET.newWords} label="New words target" />
+                <Progress
+                  value={todayLog.newWords}
+                  max={DAILY_VOCAB_TARGET.newWords}
+                  label="New words target"
+                />
               </div>
               <div className="vocab-target-item">
                 <div className="vocab-target-item-head">
-                  <strong>Previous revision</strong>
-                  <span className="mono">{todayLog.revisions}/{DAILY_VOCAB_TARGET.revisions}</span>
+                  <strong>Recall</strong>
+                  <span className="mono">
+                    {todayLog.revisions}/{DAILY_VOCAB_TARGET.revisions}
+                  </span>
                 </div>
-                <Progress value={todayLog.revisions} max={DAILY_VOCAB_TARGET.revisions} label="Previous revision target" />
+                <Progress
+                  value={todayLog.revisions}
+                  max={DAILY_VOCAB_TARGET.revisions}
+                  label="Previous revision target"
+                />
               </div>
               <div className="vocab-target-item">
                 <div className="vocab-target-item-head">
                   <strong>Vocabulary MCQs</strong>
-                  <span className="mono">{todayLog.mcqs}/{DAILY_VOCAB_TARGET.mcqs}</span>
+                  <span className="mono">
+                    {todayLog.mcqs}/{DAILY_VOCAB_TARGET.mcqs}
+                  </span>
                 </div>
-                <Progress value={todayLog.mcqs} max={DAILY_VOCAB_TARGET.mcqs} label="Vocabulary MCQs target" />
+                <Progress
+                  value={todayLog.mcqs}
+                  max={DAILY_VOCAB_TARGET.mcqs}
+                  label="Vocabulary MCQs target"
+                />
               </div>
             </div>
           </Panel>
@@ -1171,7 +1287,11 @@ export function VocabPractice({
           <section className="vocab-stats-row">
             <Metric label="Streak" value={`${store.streakDays}d`} detail="daily practice" />
             <Metric label="Word bank" value={store.wordBank.length} detail={`${dueWords.length} due today`} />
-            <Metric label="Accuracy" value={`${overall.accuracy}%`} detail={`${overall.correct}/${overall.attempted} right`} />
+            <Metric
+              label="Accuracy"
+              value={`${overall.accuracy}%`}
+              detail={`${overall.correct}/${overall.attempted} right`}
+            />
             <Metric label="Avg speed" value={formatVocabSeconds(overall.avgSec)} detail="per question" />
           </section>
 
@@ -1179,7 +1299,11 @@ export function VocabPractice({
           <Panel className="vocab-banner-card">
             <div className="vocab-banner-copy">
               <span className="eyebrow" style={{ marginBottom: 2 }}>
-                <Sparkles size={12} style={{ display: 'inline', verticalAlign: '-1px', marginRight: 5 }} aria-hidden />
+                <Sparkles
+                  size={12}
+                  style={{ display: 'inline', verticalAlign: '-1px', marginRight: 5 }}
+                  aria-hidden
+                />
                 Recommended for you
               </span>
               <h2>Start with {recommendedSkill.label}</h2>
@@ -1204,7 +1328,7 @@ export function VocabPractice({
               <span className="muted">4 foundation drills</span>
             </div>
             <div className="vocab-skill-grid">
-              {coreSkills.map(skill => {
+              {coreSkills.map((skill) => {
                 const Icon = SKILL_ICONS[skill.id];
                 const stat = store.skills[skill.id as Exclude<VocabSkillId, 'mix'>];
                 const acc = stat && stat.attempted ? Math.round((stat.correct / stat.attempted) * 100) : null;
@@ -1212,9 +1336,13 @@ export function VocabPractice({
                   <article key={skill.id} className="vocab-skill-card">
                     <div>
                       <div className="vocab-skill-head">
-                        <div className="vocab-skill-icon"><Icon size={18} strokeWidth={2} aria-hidden /></div>
+                        <div className="vocab-skill-icon">
+                          <Icon size={18} strokeWidth={2} aria-hidden />
+                        </div>
                         {stat && stat.attempted > 0 && (
-                          <span className="vocab-skill-stat">{acc}% · {formatVocabSeconds(stat.totalSeconds / stat.attempted)}</span>
+                          <span className="vocab-skill-stat">
+                            {acc}% · {formatVocabSeconds(stat.totalSeconds / stat.attempted)}
+                          </span>
                         )}
                       </div>
                       <h3 style={{ marginTop: 10 }}>{skill.label}</h3>
@@ -1237,7 +1365,7 @@ export function VocabPractice({
               <span className="muted">7 exam-pattern drills</span>
             </div>
             <div className="vocab-skill-grid">
-              {usageSkills.map(skill => {
+              {usageSkills.map((skill) => {
                 const Icon = SKILL_ICONS[skill.id];
                 const stat = store.skills[skill.id as Exclude<VocabSkillId, 'mix'>];
                 const acc = stat && stat.attempted ? Math.round((stat.correct / stat.attempted) * 100) : null;
@@ -1245,9 +1373,13 @@ export function VocabPractice({
                   <article key={skill.id} className="vocab-skill-card">
                     <div>
                       <div className="vocab-skill-head">
-                        <div className="vocab-skill-icon"><Icon size={18} strokeWidth={2} aria-hidden /></div>
+                        <div className="vocab-skill-icon">
+                          <Icon size={18} strokeWidth={2} aria-hidden />
+                        </div>
                         {stat && stat.attempted > 0 && (
-                          <span className="vocab-skill-stat">{acc}% · {formatVocabSeconds(stat.totalSeconds / stat.attempted)}</span>
+                          <span className="vocab-skill-stat">
+                            {acc}% · {formatVocabSeconds(stat.totalSeconds / stat.attempted)}
+                          </span>
                         )}
                       </div>
                       <h3 style={{ marginTop: 10 }}>{skill.label}</h3>
@@ -1265,15 +1397,19 @@ export function VocabPractice({
 
           {/* Combined */}
           <section className="vocab-section">
-            <div className="vocab-section-title"><h2>Combined</h2></div>
+            <div className="vocab-section-title">
+              <h2>Combined</h2>
+            </div>
             <div className="vocab-skill-grid">
-              {combinedSkills.map(skill => {
+              {combinedSkills.map((skill) => {
                 const Icon = SKILL_ICONS[skill.id];
                 return (
                   <article key={skill.id} className="vocab-skill-card">
                     <div>
                       <div className="vocab-skill-head">
-                        <div className="vocab-skill-icon"><Icon size={18} strokeWidth={2} aria-hidden /></div>
+                        <div className="vocab-skill-icon">
+                          <Icon size={18} strokeWidth={2} aria-hidden />
+                        </div>
                       </div>
                       <h3 style={{ marginTop: 10 }}>{skill.label}</h3>
                       <p>{skill.shortDesc}</p>
@@ -1298,31 +1434,61 @@ export function VocabPractice({
             </span>
             <h1>CET Vocabulary PYQ Bank</h1>
             <p className="vocab-hero-sub">
-              {CET_PYQ_AUDIT.verifiedPyqRecords} verified actual PYQs ({CET_PYQ_AUDIT.quarantinedRecords} quarantined for conflicting source keys).
+              {CET_PYQ_AUDIT.verifiedPyqRecords} verified actual PYQs ({CET_PYQ_AUDIT.quarantinedRecords}{' '}
+              quarantined for conflicting source keys).
             </p>
             <p className="vocab-hero-desc">
               Strictly MAH MBA CET only — CAT, XAT, CMAT, SNAP, NMAT, SSC &amp; banking questions excluded.
-              PrepAtlas&apos;s {CET_PYQ_AUDIT.existingPrepAtlasPatternOriginalsReused} existing pattern-original questions stay strictly separate in the Practice tab.
+              PrepAtlas&apos;s {CET_PYQ_AUDIT.existingPrepAtlasPatternOriginalsReused} existing
+              pattern-original questions stay strictly separate in the Practice tab.
             </p>
           </header>
 
           {/* Compact evidence metrics */}
           <div className="vocab-pyq-kpis">
-            <Metric label="Verified PYQs" value={String(CET_PYQ_AUDIT.verifiedPyqRecords)} detail={`${CET_PYQ_AUDIT.slotWiseCoreRecords2023_2026} slot-wise (2023–26)`} />
-            <Metric label="Unique words" value={String(CET_PYQ_AUDIT.uniqueDirectlyTestedWords)} detail={`P1: ${CET_PYQ_AUDIT.p1WordsCount} · P2: ${CET_PYQ_AUDIT.p2WordsCount}`} />
-            <Metric label="Repeated exact" value={`${CET_PYQ_AUDIT.repeatedExactWords} (${CET_PYQ_AUDIT.exactWordRepetitionPct}%)`} detail={`${CET_PYQ_AUDIT.crossYearRepeatedWords} cross-year`} />
-            <Metric label="Unseen PYQs" value={String(Math.max(0, CET_PYQ_AUDIT.verifiedPyqRecords - seenPyqSet.size))} detail={`${missedPyqSet.size} missed`} />
+            <Metric
+              label="Verified PYQs"
+              value={String(CET_PYQ_AUDIT.verifiedPyqRecords)}
+              detail={`${CET_PYQ_AUDIT.slotWiseCoreRecords2023_2026} slot-wise (2023–26)`}
+            />
+            <Metric
+              label="Unique words"
+              value={String(CET_PYQ_AUDIT.uniqueDirectlyTestedWords)}
+              detail={`P1: ${CET_PYQ_AUDIT.p1WordsCount} · P2: ${CET_PYQ_AUDIT.p2WordsCount}`}
+            />
+            <Metric
+              label="Repeated exact"
+              value={`${CET_PYQ_AUDIT.repeatedExactWords} (${CET_PYQ_AUDIT.exactWordRepetitionPct}%)`}
+              detail={`${CET_PYQ_AUDIT.crossYearRepeatedWords} cross-year`}
+            />
+            <Metric
+              label="Unseen PYQs"
+              value={String(Math.max(0, CET_PYQ_AUDIT.verifiedPyqRecords - seenPyqSet.size))}
+              detail={`${missedPyqSet.size} missed`}
+            />
           </div>
 
           {/* Sub-view switcher */}
           <div className="vocab-pyq-subtabs">
-            <button type="button" className={'vocab-pyq-subtab' + (pyqView === 'drill' ? ' is-active' : '')} onClick={() => setPyqView('drill')}>
+            <button
+              type="button"
+              className={'vocab-pyq-subtab' + (pyqView === 'drill' ? ' is-active' : '')}
+              onClick={() => setPyqView('drill')}
+            >
               Practice Modes &amp; Filters
             </button>
-            <button type="button" className={'vocab-pyq-subtab' + (pyqView === 'repeated' ? ' is-active' : '')} onClick={() => setPyqView('repeated')}>
+            <button
+              type="button"
+              className={'vocab-pyq-subtab' + (pyqView === 'repeated' ? ' is-active' : '')}
+              onClick={() => setPyqView('repeated')}
+            >
               Top Repeated Words ({CET_PYQ_TOP_WORDS.length})
             </button>
-            <button type="button" className={'vocab-pyq-subtab' + (pyqView === 'analytics' ? ' is-active' : '')} onClick={() => setPyqView('analytics')}>
+            <button
+              type="button"
+              className={'vocab-pyq-subtab' + (pyqView === 'analytics' ? ' is-active' : '')}
+              onClick={() => setPyqView('analytics')}
+            >
               Coverage &amp; Analytics
             </button>
           </div>
@@ -1332,10 +1498,12 @@ export function VocabPractice({
               <Panel className="vocab-pyq-modes-panel">
                 <div className="vocab-pyq-panel-head">
                   <h2>Dedicated CET Practice Modes</h2>
-                  <span className="vocab-pyq-hint">Auto-prioritizes P1 (multi-paper) → P2 (single-paper)</span>
+                  <span className="vocab-pyq-hint">
+                    Auto-prioritizes P1 (multi-paper) → P2 (single-paper)
+                  </span>
                 </div>
                 <div className="vocab-pyq-modes-grid">
-                  {PYQ_PRACTICE_MODES.map(m => (
+                  {PYQ_PRACTICE_MODES.map((m) => (
                     <button
                       key={m.id}
                       type="button"
@@ -1356,15 +1524,21 @@ export function VocabPractice({
                     <button
                       type="button"
                       className="vocab-btn-ghost"
-                      onClick={() => setPyqFilters({ year: 'all', slot: 'all', category: 'all', priority: 'all', pyqStatus: 'verified-pyq', repetition: 'all', learning: 'all' })}
+                      onClick={() =>
+                        setPyqFilters({
+                          year: 'all',
+                          slot: 'all',
+                          category: 'all',
+                          priority: 'all',
+                          pyqStatus: 'verified-pyq',
+                          repetition: 'all',
+                          learning: 'all',
+                        })
+                      }
                     >
                       Reset
                     </button>
-                    <button
-                      type="button"
-                      className="vocab-btn-primary"
-                      onClick={startFilteredPyqDrill}
-                    >
+                    <button type="button" className="vocab-btn-primary" onClick={startFilteredPyqDrill}>
                       Drill Filtered ({filteredPyqItems.length})
                     </button>
                   </div>
@@ -1372,28 +1546,52 @@ export function VocabPractice({
                 <div className="vocab-pyq-filters-grid">
                   <label className="vocab-pyq-filter-field">
                     <span>Year</span>
-                    <select value={pyqFilters.year} onChange={e => setPyqFilters(f => ({ ...f, year: e.target.value }))}>
+                    <select
+                      value={pyqFilters.year}
+                      onChange={(e) => setPyqFilters((f) => ({ ...f, year: e.target.value }))}
+                    >
                       <option value="all">All Years</option>
-                      {CET_PYQ_YEARS.map(y => <option key={y} value={y}>{y}</option>)}
+                      {CET_PYQ_YEARS.map((y) => (
+                        <option key={y} value={y}>
+                          {y}
+                        </option>
+                      ))}
                     </select>
                   </label>
                   <label className="vocab-pyq-filter-field">
                     <span>Slot</span>
-                    <select value={pyqFilters.slot} onChange={e => setPyqFilters(f => ({ ...f, slot: e.target.value }))}>
+                    <select
+                      value={pyqFilters.slot}
+                      onChange={(e) => setPyqFilters((f) => ({ ...f, slot: e.target.value }))}
+                    >
                       <option value="all">All Slots</option>
-                      {CET_PYQ_SLOTS.map(s => <option key={s} value={s}>{s}</option>)}
+                      {CET_PYQ_SLOTS.map((s) => (
+                        <option key={s} value={s}>
+                          {s}
+                        </option>
+                      ))}
                     </select>
                   </label>
                   <label className="vocab-pyq-filter-field">
                     <span>Category</span>
-                    <select value={pyqFilters.category} onChange={e => setPyqFilters(f => ({ ...f, category: e.target.value }))}>
+                    <select
+                      value={pyqFilters.category}
+                      onChange={(e) => setPyqFilters((f) => ({ ...f, category: e.target.value }))}
+                    >
                       <option value="all">All Categories</option>
-                      {CET_PYQ_CATEGORIES.map(c => <option key={c} value={c}>{c}</option>)}
+                      {CET_PYQ_CATEGORIES.map((c) => (
+                        <option key={c} value={c}>
+                          {c}
+                        </option>
+                      ))}
                     </select>
                   </label>
                   <label className="vocab-pyq-filter-field">
                     <span>Priority</span>
-                    <select value={pyqFilters.priority} onChange={e => setPyqFilters(f => ({ ...f, priority: e.target.value }))}>
+                    <select
+                      value={pyqFilters.priority}
+                      onChange={(e) => setPyqFilters((f) => ({ ...f, priority: e.target.value }))}
+                    >
                       <option value="all">All (P1 &amp; P2)</option>
                       <option value="P1">P1 — Multi-paper</option>
                       <option value="P2">P2 — Single-paper</option>
@@ -1401,7 +1599,15 @@ export function VocabPractice({
                   </label>
                   <label className="vocab-pyq-filter-field">
                     <span>PYQ Status</span>
-                    <select value={pyqFilters.pyqStatus} onChange={e => setPyqFilters(f => ({ ...f, pyqStatus: e.target.value as PyqFilterState['pyqStatus'] }))}>
+                    <select
+                      value={pyqFilters.pyqStatus}
+                      onChange={(e) =>
+                        setPyqFilters((f) => ({
+                          ...f,
+                          pyqStatus: e.target.value as PyqFilterState['pyqStatus'],
+                        }))
+                      }
+                    >
                       <option value="verified-pyq">Verified PYQs</option>
                       <option value="quarantined">Quarantined (Conflicting Key)</option>
                       <option value="all">All PYQ Records</option>
@@ -1409,7 +1615,15 @@ export function VocabPractice({
                   </label>
                   <label className="vocab-pyq-filter-field">
                     <span>Repetition</span>
-                    <select value={pyqFilters.repetition} onChange={e => setPyqFilters(f => ({ ...f, repetition: e.target.value as PyqFilterState['repetition'] }))}>
+                    <select
+                      value={pyqFilters.repetition}
+                      onChange={(e) =>
+                        setPyqFilters((f) => ({
+                          ...f,
+                          repetition: e.target.value as PyqFilterState['repetition'],
+                        }))
+                      }
+                    >
                       <option value="all">All</option>
                       <option value="repeated">Repeated (2+)</option>
                       <option value="single">Single (1)</option>
@@ -1417,7 +1631,15 @@ export function VocabPractice({
                   </label>
                   <label className="vocab-pyq-filter-field">
                     <span>Learning Status</span>
-                    <select value={pyqFilters.learning} onChange={e => setPyqFilters(f => ({ ...f, learning: e.target.value as PyqFilterState['learning'] }))}>
+                    <select
+                      value={pyqFilters.learning}
+                      onChange={(e) =>
+                        setPyqFilters((f) => ({
+                          ...f,
+                          learning: e.target.value as PyqFilterState['learning'],
+                        }))
+                      }
+                    >
                       <option value="all">All</option>
                       <option value="unseen">Unseen</option>
                       <option value="missed">Previously Missed</option>
@@ -1427,23 +1649,38 @@ export function VocabPractice({
                 </div>
 
                 <div className="vocab-pyq-list">
-                  {filteredPyqItems.slice(0, 60).map(it => (
-                    <div key={it.id} className={'vocab-pyq-row' + (it.pyqStatus === 'quarantined' ? ' is-quarantined' : '')}>
+                  {filteredPyqItems.slice(0, 60).map((it) => (
+                    <div
+                      key={it.id}
+                      className={'vocab-pyq-row' + (it.pyqStatus === 'quarantined' ? ' is-quarantined' : '')}
+                    >
                       <div className="vocab-pyq-row-main">
                         <div className="vocab-pyq-row-head">
                           <strong>{it.term}</strong>
-                          <span className={'vocab-pyq-pill is-' + (it.priority ?? 'P2').toLowerCase()}>{it.priority}</span>
-                          {it.pyqStatus === 'quarantined' && <span className="vocab-pyq-pill is-quarantined">Quarantined</span>}
-                          {(it.repetitionCount ?? 1) >= 2 && <span className="vocab-pyq-pill is-repeat">{it.repetitionCount}×</span>}
+                          <span className={'vocab-pyq-pill is-' + (it.priority ?? 'P2').toLowerCase()}>
+                            {it.priority}
+                          </span>
+                          {it.pyqStatus === 'quarantined' && (
+                            <span className="vocab-pyq-pill is-quarantined">Quarantined</span>
+                          )}
+                          {(it.repetitionCount ?? 1) >= 2 && (
+                            <span className="vocab-pyq-pill is-repeat">{it.repetitionCount}×</span>
+                          )}
                         </div>
                         <p className="vocab-pyq-row-meta">
-                          {it.questionCategory} · {it.year ?? 'New Type'} {it.slot} ({it.questionNumber}) · Ans: <b>{it.answer}</b>
+                          {it.questionCategory} · {it.year ?? 'New Type'} {it.slot} ({it.questionNumber}) ·
+                          Ans: <b>{it.answer}</b>
                         </p>
                         {it.conflictNote && <p className="vocab-pyq-conflict">{it.conflictNote}</p>}
                       </div>
                       <div className="vocab-pyq-row-actions">
                         {it.sourceUrl && (
-                          <a href={it.sourceUrl} target="_blank" rel="noreferrer" className="vocab-pyq-src-link">
+                          <a
+                            href={it.sourceUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="vocab-pyq-src-link"
+                          >
                             Source
                           </a>
                         )}
@@ -1451,7 +1688,10 @@ export function VocabPractice({
                     </div>
                   ))}
                   {filteredPyqItems.length > 60 && (
-                    <p className="vocab-pyq-hint">Showing first 60 of {filteredPyqItems.length} matching records. Use filters or click Drill Filtered to practice all.</p>
+                    <p className="vocab-pyq-hint">
+                      Showing first 60 of {filteredPyqItems.length} matching records. Use filters or click
+                      Drill Filtered to practice all.
+                    </p>
                   )}
                   {filteredPyqItems.length === 0 && (
                     <p className="vocab-pyq-hint">No CET PYQs match these filters.</p>
@@ -1465,7 +1705,11 @@ export function VocabPractice({
             <Panel className="vocab-pyq-panel">
               <div className="vocab-pyq-panel-head">
                 <h2>Most Frequently Tested CET Words</h2>
-                <button type="button" className="vocab-btn-primary" onClick={() => startPyqMode('most-repeated')}>
+                <button
+                  type="button"
+                  className="vocab-btn-primary"
+                  onClick={() => startPyqMode('most-repeated')}
+                >
                   Drill All P1 Words ({CET_PYQ_AUDIT.p1WordsCount})
                 </button>
               </div>
@@ -1481,10 +1725,16 @@ export function VocabPractice({
                     </tr>
                   </thead>
                   <tbody>
-                    {CET_PYQ_TOP_WORDS.slice(0, 50).map(w => (
+                    {CET_PYQ_TOP_WORDS.slice(0, 50).map((w) => (
                       <tr key={w.word}>
-                        <td><strong>{w.word}</strong></td>
-                        <td><span className={'vocab-pyq-pill is-' + w.priority.toLowerCase()}>{w.priority}</span></td>
+                        <td>
+                          <strong>{w.word}</strong>
+                        </td>
+                        <td>
+                          <span className={'vocab-pyq-pill is-' + w.priority.toLowerCase()}>
+                            {w.priority}
+                          </span>
+                        </td>
                         <td>{w.occurrences}</td>
                         <td>{w.papers.join(', ')}</td>
                         <td>{w.wordFamily}</td>
@@ -1502,7 +1752,10 @@ export function VocabPractice({
                 <h2>By Year</h2>
                 <ul className="vocab-pyq-stat-list">
                   {Object.entries(CET_PYQ_BY_YEAR).map(([y, c]) => (
-                    <li key={y}><span>{y}</span><strong>{c}</strong></li>
+                    <li key={y}>
+                      <span>{y}</span>
+                      <strong>{c}</strong>
+                    </li>
                   ))}
                 </ul>
               </Panel>
@@ -1510,7 +1763,10 @@ export function VocabPractice({
                 <h2>By Category</h2>
                 <ul className="vocab-pyq-stat-list">
                   {Object.entries(CET_PYQ_BY_CATEGORY).map(([cat, c]) => (
-                    <li key={cat}><span>{cat}</span><strong>{c}</strong></li>
+                    <li key={cat}>
+                      <span>{cat}</span>
+                      <strong>{c}</strong>
+                    </li>
                   ))}
                 </ul>
               </Panel>
@@ -1518,20 +1774,44 @@ export function VocabPractice({
                 <h2>By Year &amp; Slot</h2>
                 <ul className="vocab-pyq-stat-list is-compact">
                   {Object.entries(CET_PYQ_BY_SLOT).map(([sl, c]) => (
-                    <li key={sl}><span>{sl}</span><strong>{c}</strong></li>
+                    <li key={sl}>
+                      <span>{sl}</span>
+                      <strong>{c}</strong>
+                    </li>
                   ))}
                 </ul>
               </Panel>
               <Panel>
                 <h2>Coverage &amp; Data Hygiene</h2>
                 <ul className="vocab-pyq-stat-list">
-                  <li><span>Slots covered (2023–26)</span><strong>{CET_PYQ_COVERAGE.slotsCovered2023_2026}</strong></li>
-                  <li><span>Missing years (no verbatim text)</span><strong>{CET_PYQ_COVERAGE.missingYears.join(', ')}</strong></li>
-                  <li><span>Duplicates removed</span><strong>{CET_PYQ_AUDIT.duplicatesRemovedCount}</strong></li>
-                  <li><span>Non-CET (SNAP) excluded</span><strong>{CET_PYQ_AUDIT.nonCetExcludedCount}</strong></li>
-                  <li><span>P3 option words extracted</span><strong>{CET_PYQ_AUDIT.p3OptionWordsExtracted}</strong></li>
-                  <li><span>P4 RC passage words</span><strong>{CET_PYQ_AUDIT.p4RcPassageWords}</strong></li>
-                  <li><span>PrepAtlas pattern-originals</span><strong>{CET_PYQ_AUDIT.existingPrepAtlasPatternOriginalsReused}</strong></li>
+                  <li>
+                    <span>Slots covered (2023–26)</span>
+                    <strong>{CET_PYQ_COVERAGE.slotsCovered2023_2026}</strong>
+                  </li>
+                  <li>
+                    <span>Missing years (no verbatim text)</span>
+                    <strong>{CET_PYQ_COVERAGE.missingYears.join(', ')}</strong>
+                  </li>
+                  <li>
+                    <span>Duplicates removed</span>
+                    <strong>{CET_PYQ_AUDIT.duplicatesRemovedCount}</strong>
+                  </li>
+                  <li>
+                    <span>Non-CET (SNAP) excluded</span>
+                    <strong>{CET_PYQ_AUDIT.nonCetExcludedCount}</strong>
+                  </li>
+                  <li>
+                    <span>P3 option words extracted</span>
+                    <strong>{CET_PYQ_AUDIT.p3OptionWordsExtracted}</strong>
+                  </li>
+                  <li>
+                    <span>P4 RC passage words</span>
+                    <strong>{CET_PYQ_AUDIT.p4RcPassageWords}</strong>
+                  </li>
+                  <li>
+                    <span>PrepAtlas pattern-originals</span>
+                    <strong>{CET_PYQ_AUDIT.existingPrepAtlasPatternOriginalsReused}</strong>
+                  </li>
                 </ul>
                 <p className="vocab-pyq-hint">{CET_PYQ_COVERAGE.missingSlotsNote}</p>
               </Panel>
@@ -1550,9 +1830,14 @@ export function VocabPractice({
               </p>
             </div>
             <div className="row">
-              <button type="button" className="secondary" disabled={dueWords.length === 0} onClick={startDueReview}>
+              <button
+                type="button"
+                className="secondary"
+                disabled={dueWords.length === 0}
+                onClick={() => startDueReview()}
+              >
                 <RotateCcw size={14} aria-hidden />
-                Review {dueWords.length} due
+                Review 20 · {Math.min(20, dueWords.length)} due
               </button>
               <button type="button" onClick={() => setAddWordOpen(true)}>
                 <Plus size={14} aria-hidden />
@@ -1568,11 +1853,11 @@ export function VocabPractice({
                 placeholder="Search saved words or meanings..."
                 aria-label="Search vocabulary bank"
                 value={bankQuery}
-                onChange={e => setBankQuery(e.target.value)}
+                onChange={(e) => setBankQuery(e.target.value)}
               />
             </div>
             <div className="row" style={{ gap: 6 }}>
-              {(['all', 'due', 'learning', 'mastered'] as const).map(f => (
+              {(['all', 'due', 'learning', 'mastered'] as const).map((f) => (
                 <button
                   key={f}
                   type="button"
@@ -1582,10 +1867,10 @@ export function VocabPractice({
                   {f === 'all'
                     ? `All (${store.wordBank.length})`
                     : f === 'due'
-                    ? `Due (${dueWords.length})`
-                    : f === 'mastered'
-                    ? `Mastered (${overall.mastered})`
-                    : 'Learning'}
+                      ? `Due (${dueWords.length})`
+                      : f === 'mastered'
+                        ? `Mastered (${overall.mastered})`
+                        : 'Learning'}
                 </button>
               ))}
             </div>
@@ -1594,10 +1879,12 @@ export function VocabPractice({
           <div className="vocab-bank-list">
             {filteredBank.length === 0 ? (
               <Panel>
-                <p className="empty">No matching words yet. Save words during drills or click &ldquo;Add word&rdquo;.</p>
+                <p className="empty">
+                  No matching words yet. Save words during drills or click &ldquo;Add word&rdquo;.
+                </p>
               </Panel>
             ) : (
-              filteredBank.map(entry => {
+              filteredBank.map((entry) => {
                 const isDue = entry.due <= todayStr;
                 const isMastered = entry.stage >= 3;
                 return (
@@ -1613,14 +1900,15 @@ export function VocabPractice({
                       <div className="vocab-bank-meta">
                         <span
                           className={
-                            'vocab-stage-pill' +
-                            (isDue ? ' is-due' : isMastered ? ' is-mastered' : '')
+                            'vocab-stage-pill' + (isDue ? ' is-due' : isMastered ? ' is-mastered' : '')
                           }
                         >
                           {isDue ? 'Due today' : isMastered ? 'Mastered' : `Stage ${entry.stage + 1}/5`}
                         </span>
                         <span>Next: {entry.due}</span>
-                        <span>{entry.correct}/{entry.attempts} correct</span>
+                        <span>
+                          {entry.correct}/{entry.attempts} correct
+                        </span>
                       </div>
                     </div>
                     <button
@@ -1648,7 +1936,7 @@ export function VocabPractice({
             </p>
           </div>
           <div className="vocab-roots-grid">
-            {ROOTS_REFERENCE.map(r => (
+            {ROOTS_REFERENCE.map((r) => (
               <Panel key={r.root}>
                 <div className="vocab-root-chip">{r.root}</div>
                 <strong style={{ display: 'block', margin: '6px 0 4px' }}>{r.meaning}</strong>
@@ -1672,31 +1960,35 @@ export function VocabPractice({
                   <SelectField
                     label="Skill"
                     value={sheetSkill}
-                    options={VOCAB_SKILLS.map(s => ({ value: s.id, label: s.label }))}
-                    onChange={v => setSheetSkill(v as VocabSkillId)}
+                    options={VOCAB_SKILLS.map((s) => ({ value: s.id, label: s.label }))}
+                    onChange={(v) => setSheetSkill(v as VocabSkillId)}
                   />
                 </div>
                 <div style={{ minWidth: 140 }}>
                   <SelectField
                     label="Difficulty"
                     value={sheetDifficulty}
-                    options={VOCAB_DIFFICULTIES.map(d => ({ value: d.id, label: d.label }))}
-                    onChange={v => setSheetDifficulty(v as VocabDifficulty)}
+                    options={VOCAB_DIFFICULTIES.map((d) => ({ value: d.id, label: d.label }))}
+                    onChange={(v) => setSheetDifficulty(v as VocabDifficulty)}
                   />
                 </div>
                 <div style={{ minWidth: 120 }}>
                   <SelectField
                     label="Items"
                     value={String(sheetCount)}
-                    options={['10', '20', '30'].map(v => ({ value: v, label: `${v} items` }))}
-                    onChange={v => setSheetCount(Number(v))}
+                    options={['10', '20', '30'].map((v) => ({ value: v, label: `${v} items` }))}
+                    onChange={(v) => setSheetCount(Number(v))}
                   />
                 </div>
                 <div style={{ marginBottom: 14 }}>
                   <CheckField checked={sheetShowKey} onChange={setSheetShowKey} label="Show answer key" />
                 </div>
                 <div className="row" style={{ marginBottom: 10 }}>
-                  <button type="button" className="secondary" onClick={() => setSheetSeed(`vocab-${Date.now()}`)}>
+                  <button
+                    type="button"
+                    className="secondary"
+                    onClick={() => setSheetSeed(`vocab-${Date.now()}`)}
+                  >
                     <RotateCcw size={14} aria-hidden />
                     Regenerate
                   </button>
@@ -1714,16 +2006,20 @@ export function VocabPractice({
               <div>
                 <h2 style={{ marginBottom: 2 }}>
                   {VOCAB_SKILL_BY_ID.get(sheetSkill)?.label} Sheet ·{' '}
-                  {VOCAB_DIFFICULTIES.find(d => d.id === sheetDifficulty)?.label}
+                  {VOCAB_DIFFICULTIES.find((d) => d.id === sheetDifficulty)?.label}
                 </h2>
-                <small>{sheetCount} items · {todayStr}</small>
+                <small>
+                  {sheetItems.length} items · {todayStr}
+                </small>
               </div>
               <small className="muted">PrepAtlas Vocabulary</small>
             </div>
             <div className="vocab-sheet-list">
               {sheetItems.map((it, i) => (
                 <div key={it.id} className="vocab-sheet-row">
-                  <span>{i + 1}. {it.prompt}</span>
+                  <span>
+                    {i + 1}. {it.prompt}
+                  </span>
                   <span className="vocab-sheet-blank">{sheetShowKey ? it.answer : '\u00A0'}</span>
                 </div>
               ))}
@@ -1733,7 +2029,7 @@ export function VocabPractice({
       )}
 
       {/* Setup Modal */}
-      <Dialog.Root open={setupSkill !== null} onOpenChange={open => !open && setSetupSkill(null)}>
+      <Dialog.Root open={setupSkill !== null} onOpenChange={(open) => !open && setSetupSkill(null)}>
         <Dialog.Portal>
           <Dialog.Overlay className="dialog-overlay" />
           <Dialog.Content className="dialog-content vocab-dialog-content">
@@ -1749,14 +2045,16 @@ export function VocabPractice({
                     </Dialog.Description>
                   </div>
                   <Dialog.Close asChild>
-                    <button type="button" className="icon-btn" aria-label="Close"><X size={16} /></button>
+                    <button type="button" className="icon-btn" aria-label="Close">
+                      <X size={16} />
+                    </button>
                   </Dialog.Close>
                 </div>
 
                 <div className="vocab-option-group">
                   <span className="vocab-option-label">Difficulty</span>
                   <div className="vocab-pill-row">
-                    {VOCAB_DIFFICULTIES.map(d => (
+                    {VOCAB_DIFFICULTIES.map((d) => (
                       <button
                         key={d.id}
                         type="button"
@@ -1772,7 +2070,7 @@ export function VocabPractice({
                 <div className="vocab-option-group">
                   <span className="vocab-option-label">Mode</span>
                   <div className="vocab-pill-row three-col">
-                    {VOCAB_MODES.map(m => (
+                    {VOCAB_MODES.map((m) => (
                       <button
                         key={m.id}
                         type="button"
@@ -1808,7 +2106,7 @@ export function VocabPractice({
                 <div className="vocab-option-group">
                   <span className="vocab-option-label">Questions</span>
                   <div className="vocab-pill-row">
-                    {VOCAB_COUNTS.map(c => (
+                    {VOCAB_COUNTS.map((c) => (
                       <button
                         key={c}
                         type="button"
@@ -1824,9 +2122,7 @@ export function VocabPractice({
                 <button
                   type="button"
                   className="vocab-start-btn"
-                  onClick={() =>
-                    startDrill({ skill: setupSkill, difficulty, mode, answerMode, count })
-                  }
+                  onClick={() => startDrill({ skill: setupSkill, difficulty, mode, answerMode, count })}
                 >
                   <Timer size={15} aria-hidden />
                   Start Practice
@@ -1850,14 +2146,16 @@ export function VocabPractice({
                 </Dialog.Description>
               </div>
               <Dialog.Close asChild>
-                <button type="button" className="icon-btn" aria-label="Close"><X size={16} /></button>
+                <button type="button" className="icon-btn" aria-label="Close">
+                  <X size={16} />
+                </button>
               </Dialog.Close>
             </div>
 
             <div className="vocab-option-group">
               <span className="vocab-option-label">Topics ({customTopics.length} selected)</span>
               <div className="vocab-topic-chips">
-                {PRACTICEABLE_VOCAB_SKILLS.map(s => {
+                {PRACTICEABLE_VOCAB_SKILLS.map((s) => {
                   const selected = customTopics.includes(s.id);
                   return (
                     <button
@@ -1865,12 +2163,12 @@ export function VocabPractice({
                       type="button"
                       className={'vocab-pill' + (selected ? ' is-selected' : '')}
                       onClick={() =>
-                        setCustomTopics(prev =>
+                        setCustomTopics((prev) =>
                           prev.includes(s.id)
                             ? prev.length > 1
-                              ? prev.filter(x => x !== s.id)
+                              ? prev.filter((x) => x !== s.id)
                               : prev
-                            : [...prev, s.id]
+                            : [...prev, s.id],
                         )
                       }
                     >
@@ -1884,7 +2182,7 @@ export function VocabPractice({
             <div className="vocab-option-group">
               <span className="vocab-option-label">Questions</span>
               <div className="vocab-pill-row">
-                {VOCAB_COUNTS.map(c => (
+                {VOCAB_COUNTS.map((c) => (
                   <button
                     key={c}
                     type="button"
@@ -1931,7 +2229,9 @@ export function VocabPractice({
                 </Dialog.Description>
               </div>
               <Dialog.Close asChild>
-                <button type="button" className="icon-btn" aria-label="Close"><X size={16} /></button>
+                <button type="button" className="icon-btn" aria-label="Close">
+                  <X size={16} />
+                </button>
               </Dialog.Close>
             </div>
 
@@ -1941,7 +2241,7 @@ export function VocabPractice({
                 type="text"
                 placeholder="e.g. Perspicacious"
                 value={newWord}
-                onChange={e => setNewWord(e.target.value)}
+                onChange={(e) => setNewWord(e.target.value)}
               />
             </label>
             <label>
@@ -1950,7 +2250,7 @@ export function VocabPractice({
                 type="text"
                 placeholder="e.g. Having sharp insight and understanding"
                 value={newMeaning}
-                onChange={e => setNewMeaning(e.target.value)}
+                onChange={(e) => setNewMeaning(e.target.value)}
               />
             </label>
             <label>
@@ -1959,14 +2259,14 @@ export function VocabPractice({
                 rows={2}
                 placeholder="Use it in a short sentence..."
                 value={newExample}
-                onChange={e => setNewExample(e.target.value)}
+                onChange={(e) => setNewExample(e.target.value)}
               />
             </label>
             <SelectField
               label="Category"
               value={newSkill}
-              options={PRACTICEABLE_VOCAB_SKILLS.map(s => ({ value: s.id, label: s.label }))}
-              onChange={v => setNewSkill(v as Exclude<VocabSkillId, 'mix'>)}
+              options={PRACTICEABLE_VOCAB_SKILLS.map((s) => ({ value: s.id, label: s.label }))}
+              onChange={(v) => setNewSkill(v as Exclude<VocabSkillId, 'mix'>)}
             />
             <button type="button" className="vocab-start-btn" onClick={handleAddCustomWord}>
               <Plus size={15} aria-hidden />
