@@ -1,14 +1,49 @@
 import grammarPractice from './varc/grammar-practice.json';
+import grammarB1 from './varc/grammar-air1-batch1.json';
+import grammarB2 from './varc/grammar-air1-batch2.json';
+import grammarB3 from './varc/grammar-air1-batch3.json';
+import grammarB4 from './varc/grammar-air1-batch4.json';
+import grammarB5 from './varc/grammar-air1-batch5.json';
 import sentenceCorrectionPractice from './varc/sentence-correction-practice.json';
+import scB1 from './varc/sentence-correction-air1-batch1.json';
+import scB2 from './varc/sentence-correction-air1-batch2.json';
+import scB3 from './varc/sentence-correction-air1-batch3.json';
+import scB4 from './varc/sentence-correction-air1-batch4.json';
 import fibPractice from './varc/fill-in-the-blanks-practice.json';
+import fibB1 from './varc/fill-in-the-blanks-air1-batch1.json';
+import fibB2 from './varc/fill-in-the-blanks-air1-batch2.json';
+import fibB3 from './varc/fill-in-the-blanks-air1-batch3.json';
+import fibB4 from './varc/fill-in-the-blanks-air1-batch4.json';
 import paraJumblesPractice from './varc/para-jumbles-practice.json';
+import pjB1 from './varc/para-jumbles-air1-batch1.json';
+import pjB2 from './varc/para-jumbles-air1-batch2.json';
+import pjB3 from './varc/para-jumbles-air1-batch3.json';
+import pjB4 from './varc/para-jumbles-air1-batch4.json';
 import paraCompletionPractice from './varc/para-completion-practice.json';
+import pcB1 from './varc/para-completion-air1-batch1.json';
+import pcB2 from './varc/para-completion-air1-batch2.json';
+import pcB3 from './varc/para-completion-air1-batch3.json';
+import pcB4 from './varc/para-completion-air1-batch4.json';
 import paraSummaryPractice from './varc/para-summary-practice.json';
+import psB1 from './varc/para-summary-air1-batch1.json';
+import psB2 from './varc/para-summary-air1-batch2.json';
+import psB3 from './varc/para-summary-air1-batch3.json';
 import oddSentencePractice from './varc/odd-sentence-out-practice.json';
+import osoB1 from './varc/odd-sentence-out-air1-batch1.json';
+import osoB2 from './varc/odd-sentence-out-air1-batch2.json';
+import osoB3 from './varc/odd-sentence-out-air1-batch3.json';
+import crPractice from './varc/critical-reading-practice.json';
 import rcBatch2 from './varc/reading-air1-batch2.json';
 import rcBatch3 from './varc/reading-air1-batch3.json';
 import rcBatch4 from './varc/reading-air1-batch4.json';
 import rcBatch5 from './varc/reading-air1-batch5.json';
+import rcBatch6 from './varc/reading-air1-batch6.json';
+import rcBatch7 from './varc/reading-air1-batch7.json';
+import rcBatch8 from './varc/reading-air1-batch8.json';
+import rcBatch9 from './varc/reading-air1-batch9.json';
+import rcAir1Practice from './varc/reading-air1-practice.json';
+import rcPractice from './varc/reading-practice.json';
+import mockRcV2 from './varc/mock-rc-v2.json';
 
 export type DailyModuleId =
   | 'calculation'
@@ -75,6 +110,7 @@ export interface DailyTrainingStore {
   rcStats: { passagesDone: number; attempted: number; correct: number; avgWpm: number };
   reasoningStats: { attempted: number; correct: number };
   abstractStats: { attempted: number; correct: number };
+  completedRcIds?: string[];
 }
 
 export function loadDailyStore(profile: string): DailyTrainingStore {
@@ -84,6 +120,7 @@ export function loadDailyStore(profile: string): DailyTrainingStore {
     rcStats: { passagesDone: 0, attempted: 0, correct: 0, avgWpm: 0 },
     reasoningStats: { attempted: 0, correct: 0 },
     abstractStats: { attempted: 0, correct: 0 },
+    completedRcIds: [],
   };
   try {
     const raw = localStorage.getItem(`prepatlas.daily-training.${profile}`);
@@ -201,26 +238,60 @@ export const GRAMMAR_COVERAGE = [
   ['VP15', 'Singular and plural usage'],
 ] as const;
 
+function dedupeVarc(items: RawVarc[]): RawVarc[] {
+  const seen = new Set<string>();
+  const out: RawVarc[] = [];
+  for (const q of items) {
+    if (!q || !q.prompt || !Array.isArray(q.options) || q.options.length < 2 || !q.answer) continue;
+    const key = q.id || q.prompt.trim().toLowerCase().slice(0, 80);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(q);
+  }
+  return out;
+}
+
+const GRAMMAR_ALL = dedupeVarc([...(grammarPractice as RawVarc[]), ...(grammarB1 as RawVarc[]), ...(grammarB2 as RawVarc[]), ...(grammarB3 as RawVarc[]), ...(grammarB4 as RawVarc[]), ...(grammarB5 as RawVarc[])]);
+const SC_ALL = dedupeVarc([...(sentenceCorrectionPractice as RawVarc[]), ...(scB1 as RawVarc[]), ...(scB2 as RawVarc[]), ...(scB3 as RawVarc[]), ...(scB4 as RawVarc[])]);
+const FIB_ALL = dedupeVarc([...(fibPractice as RawVarc[]), ...(fibB1 as RawVarc[]), ...(fibB2 as RawVarc[]), ...(fibB3 as RawVarc[]), ...(fibB4 as RawVarc[])]);
+const PJ_ALL = dedupeVarc([...(paraJumblesPractice as RawVarc[]), ...(pjB1 as RawVarc[]), ...(pjB2 as RawVarc[]), ...(pjB3 as RawVarc[]), ...(pjB4 as RawVarc[])]);
+const PC_ALL = dedupeVarc([...(paraCompletionPractice as RawVarc[]), ...(pcB1 as RawVarc[]), ...(pcB2 as RawVarc[]), ...(pcB3 as RawVarc[]), ...(pcB4 as RawVarc[])]);
+const PS_ALL = dedupeVarc([...(paraSummaryPractice as RawVarc[]), ...(psB1 as RawVarc[]), ...(psB2 as RawVarc[]), ...(psB3 as RawVarc[])]);
+const OSO_ALL = dedupeVarc([...(oddSentencePractice as RawVarc[]), ...(osoB1 as RawVarc[]), ...(osoB2 as RawVarc[]), ...(osoB3 as RawVarc[]), ...(crPractice as RawVarc[])]);
+
 const VERBAL_BANK: Record<string, DrillQuestion[]> = {
-  'error-spotting': mapVarc(grammarPractice as RawVarc[], 'error-spotting', 'Error Spotting'),
-  'sentence-correction': mapVarc(sentenceCorrectionPractice as RawVarc[], 'sentence-correction', 'Sentence Correction'),
-  'fill-in-the-blanks': mapVarc(fibPractice as RawVarc[], 'fill-in-the-blanks', 'Fill in the Blanks'),
-  'para-jumbles': mapVarc(paraJumblesPractice as RawVarc[], 'para-jumbles', 'Para Jumbles'),
-  'para-completion': mapVarc(paraCompletionPractice as RawVarc[], 'para-completion', 'Para Completion'),
-  'para-summary': mapVarc(paraSummaryPractice as RawVarc[], 'para-summary', 'Para Summary'),
-  'odd-sentence-out': mapVarc(oddSentencePractice as RawVarc[], 'odd-sentence-out', 'Odd Sentence Out'),
-  'sentence-connectors': mapVarc(fibPractice as RawVarc[], 'sentence-connectors', 'Sentence Connectors'),
-  'cloze-test': mapVarc(fibPractice as RawVarc[], 'cloze-test', 'Cloze Test'),
-  'sentence-improvement': mapVarc(sentenceCorrectionPractice as RawVarc[], 'sentence-improvement', 'Sentence Improvement'),
-  'mandatory-pairs': mapVarc(paraJumblesPractice as RawVarc[], 'mandatory-pairs', 'Mandatory Pairs'),
+  'error-spotting': mapVarc(GRAMMAR_ALL, 'error-spotting', 'Error Spotting'),
+  'sentence-correction': mapVarc(SC_ALL, 'sentence-correction', 'Sentence Correction'),
+  'fill-in-the-blanks': mapVarc(FIB_ALL, 'fill-in-the-blanks', 'Fill in the Blanks'),
+  'para-jumbles': mapVarc(PJ_ALL, 'para-jumbles', 'Para Jumbles'),
+  'para-completion': mapVarc(PC_ALL, 'para-completion', 'Para Completion'),
+  'para-summary': mapVarc(PS_ALL, 'para-summary', 'Para Summary'),
+  'odd-sentence-out': mapVarc(OSO_ALL, 'odd-sentence-out', 'Odd Sentence Out'),
+  'sentence-connectors': mapVarc(FIB_ALL, 'sentence-connectors', 'Sentence Connectors'),
+  'cloze-test': mapVarc(FIB_ALL, 'cloze-test', 'Cloze Test'),
+  'sentence-improvement': mapVarc(SC_ALL, 'sentence-improvement', 'Sentence Improvement'),
+  'mandatory-pairs': mapVarc(PJ_ALL, 'mandatory-pairs', 'Mandatory Pairs'),
 };
 
-function cetLevelPool(items: DrillQuestion[]): DrillQuestion[] {
+export const VERBAL_TOTAL_QUESTIONS =
+  GRAMMAR_ALL.length + SC_ALL.length + FIB_ALL.length + PJ_ALL.length + PC_ALL.length + PS_ALL.length + OSO_ALL.length;
+
+function cetLevelPool(items: DrillQuestion[], diff: 'cet' | 'Medium' | 'Hard' | 'All' = 'cet'): DrillQuestion[] {
+  if (diff === 'All') return items;
+  if (diff === 'Medium' || diff === 'Hard') {
+    const exact = items.filter(q => q.difficulty === diff);
+    if (exact.length >= 3) return exact;
+  }
   const cet = items.filter(q => q.difficulty === 'Medium' || q.difficulty === 'Hard');
   return cet.length >= 5 ? cet : items;
 }
 
-export function generateVerbalSession(skillId: string, count: number, seed?: string): DrillQuestion[] {
+export function generateVerbalSession(
+  skillId: string,
+  count: number,
+  seed?: string,
+  diff: 'cet' | 'Medium' | 'Hard' | 'All' = 'cet'
+): DrillQuestion[] {
   const rng = makeRng(seed);
   if (skillId === 'mix') {
     const plan: [string, number][] = [
@@ -231,16 +302,35 @@ export function generateVerbalSession(skillId: string, count: number, seed?: str
       ['para-completion', 3],
       ['para-summary', 3],
       ['odd-sentence-out', 2],
-      ['sentence-connectors', 2],
+      ['sentence-connectors', 1],
+      ['cloze-test', 1],
     ];
+    const used = new Set<string>();
     const out: DrillQuestion[] = [];
     for (const [k, n] of plan) {
-      const pool = shuffle(cetLevelPool(VERBAL_BANK[k] ?? []), rng);
-      out.push(...pool.slice(0, n));
+      const pool = shuffle(cetLevelPool(VERBAL_BANK[k] ?? [], diff), rng);
+      let added = 0;
+      for (const q of pool) {
+        if (out.length >= count || added >= n) break;
+        if (used.has(q.id)) continue;
+        used.add(q.id);
+        out.push(q);
+        added++;
+      }
+    }
+    if (out.length < count) {
+      const all = shuffle(cetLevelPool(Object.values(VERBAL_BANK).flat(), diff), rng);
+      for (const q of all) {
+        if (out.length >= count) break;
+        if (!used.has(q.id)) {
+          used.add(q.id);
+          out.push(q);
+        }
+      }
     }
     return out.slice(0, count);
   }
-  const pool = shuffle(cetLevelPool(VERBAL_BANK[skillId] ?? VERBAL_BANK['error-spotting']), rng);
+  const pool = shuffle(cetLevelPool(VERBAL_BANK[skillId] ?? VERBAL_BANK['error-spotting'], diff), rng);
   return pool.slice(0, Math.min(count, pool.length));
 }
 
@@ -285,33 +375,91 @@ export const RC_PASSAGES: RcPassageGroup[] = (() => {
     ...(rcBatch3 as RawRc[]),
     ...(rcBatch4 as RawRc[]),
     ...(rcBatch5 as RawRc[]),
+    ...(rcBatch6 as RawRc[]),
+    ...(rcBatch7 as RawRc[]),
+    ...(rcBatch8 as RawRc[]),
+    ...(rcBatch9 as RawRc[]),
+    ...(rcAir1Practice as RawRc[]),
+    ...(rcPractice as RawRc[]),
+    ...(mockRcV2 as RawRc[]),
   ];
-  const map = new Map<string, RcPassageGroup>();
+  const map = new Map<string, RcPassageGroup & { _diffs: string[]; _qIds: Set<string> }>();
   for (const q of all) {
-    const key = q.passageTitle || q.passage.slice(0, 40);
-    if (!map.has(key)) {
-      map.set(key, {
+    if (!q || !q.passage || !q.prompt || !Array.isArray(q.options) || q.options.length < 2 || !q.answer) continue;
+    const normTitle = (q.passageTitle || q.passage.slice(0, 50)).trim().toLowerCase();
+    if (!map.has(normTitle)) {
+      map.set(normTitle, {
         id: `rc-${map.size + 1}`,
         title: q.passageTitle || `Passage ${map.size + 1}`,
         genre: q.genre || 'General',
-        difficulty: q.difficulty === 'Hard' ? 'Hard' : q.difficulty === 'Easy' ? 'Easy' : 'Medium',
+        difficulty: 'Medium',
         wordCount: q.passageWordCount || q.passage.trim().split(/\s+/).length,
         passage: q.passage,
         questions: [],
         source: q.source || 'pyq-pattern-original',
+        _diffs: [],
+        _qIds: new Set<string>(),
       });
     }
-    map.get(key)!.questions.push({
-      id: q.id,
-      type: q.type,
-      prompt: q.prompt,
-      options: q.options,
-      answer: q.answer,
-      solution: q.solution,
-    });
+    const entry = map.get(normTitle)!;
+    const qKey = q.id || q.prompt.trim().toLowerCase().slice(0, 60);
+    if (!entry._qIds.has(qKey)) {
+      entry._qIds.add(qKey);
+      entry._diffs.push(q.difficulty || 'Medium');
+      entry.questions.push({
+        id: q.id,
+        type: q.type,
+        prompt: q.prompt,
+        options: q.options,
+        answer: q.answer,
+        solution: q.solution,
+      });
+    }
   }
-  return Array.from(map.values()).filter(p => p.questions.length >= 2);
+  return Array.from(map.values())
+    .filter(p => p.questions.length >= 2)
+    .map(({ _diffs, _qIds, ...p }) => {
+      const hard = _diffs.filter(d => d === 'Hard').length;
+      const easy = _diffs.filter(d => d === 'Easy').length;
+      const med = _diffs.filter(d => d === 'Medium').length;
+      const difficulty: 'Easy' | 'Medium' | 'Hard' =
+        hard >= 2 || (hard >= 1 && hard >= med && hard >= easy)
+          ? 'Hard'
+          : easy > med && easy > hard
+          ? 'Easy'
+          : 'Medium';
+      return { ...p, difficulty };
+    });
 })();
+
+export function getDailyRcTiers(seed: string, completedIds: string[] = []): {
+  label: string;
+  desc: string;
+  minutes: number;
+  passage: RcPassageGroup;
+}[] {
+  const rng = makeRng(`daily-rc-${seed}`);
+  const doneSet = new Set(completedIds);
+  const pickFrom = (candidates: RcPassageGroup[], fallback: RcPassageGroup[]) => {
+    const unseen = candidates.filter(p => !doneSet.has(p.id));
+    const pool = unseen.length ? unseen : candidates.length ? candidates : fallback;
+    return shuffle(pool, rng)[0] ?? RC_PASSAGES[0];
+  };
+  const easyPool = RC_PASSAGES.filter(p => p.difficulty === 'Easy' && p.wordCount >= 120);
+  const medPool = RC_PASSAGES.filter(p => p.difficulty === 'Medium' && p.wordCount >= 220);
+  const hardPool = RC_PASSAGES.filter(p => p.difficulty === 'Hard' && p.wordCount >= 250);
+  const easy = pickFrom(easyPool, RC_PASSAGES);
+  const med = pickFrom(medPool.filter(p => p.id !== easy.id), RC_PASSAGES.filter(p => p.id !== easy.id));
+  const hard = pickFrom(
+    hardPool.filter(p => p.id !== easy.id && p.id !== med.id),
+    RC_PASSAGES.filter(p => p.id !== easy.id && p.id !== med.id).sort((a, b) => b.wordCount - a.wordCount).slice(0, 10)
+  );
+  return [
+    { label: 'RC 01 — Easy / Moderate', desc: 'Speed, factual questions & direct comprehension', minutes: 7, passage: easy },
+    { label: 'RC 02 — CET Level', desc: 'Inference, central idea, vocabulary & tone', minutes: 10, passage: med },
+    { label: 'RC 03 — Hard / CET Level', desc: 'Complex arguments, close options & deeper comprehension', minutes: 13, passage: hard },
+  ];
+}
 
 // ─────────────────────────────────────────────
 // 03. LOGICAL REASONING SPEED PRACTICE (18 skills, exact answers)
@@ -700,7 +848,13 @@ function genAbstractOne(skill: string, rng: () => number, idx: number): DrillQue
     return {
       id, skill, category: 'Mirror Images', difficulty: 'Medium',
       prompt: `An arrow points at ${angle}° (0° = UP, clockwise). After a VERTICAL mirror reflection followed by a 90° clockwise turn, what is its final angle?`,
-      options: shuffle(Array.from(new Set([((mir + 90) % 360), mir, angle, (mir + 180) % 360, (angle + 90) % 360])).map(a => `${a}°`), rng),
+      options: (() => {
+        const set = new Set<string>([`${(mir + 90) % 360}°`]);
+        for (const a of [mir, angle, (mir + 180) % 360, (angle + 90) % 360, (mir + 45) % 360, (mir + 270) % 360]) {
+          if (set.size < 5) set.add(`${a}°`);
+        }
+        return shuffle(Array.from(set), rng);
+      })(),
       answer: `${(mir + 90) % 360}°`,
       explanation: `Mirror flips left↔right: (360° − ${angle}°) = ${mir}°. Then +90° clockwise gives ${(mir + 90) % 360}°.`,
       source: 'cet-visual-drill',
@@ -718,7 +872,13 @@ function genAbstractOne(skill: string, rng: () => number, idx: number): DrillQue
     return {
       id, skill, category: 'Water Images', difficulty: 'Medium',
       prompt: `An arrow points at ${angle}° (0° = UP, clockwise). In its WATER image (horizontal reflection) rotated 45° anticlockwise, where does it point?`,
-      options: shuffle(Array.from(new Set([((wat + 315) % 360), wat, angle, (wat + 45) % 360, (wat + 180) % 360])).map(a => `${a}°`), rng),
+      options: (() => {
+        const set = new Set<string>([`${(wat + 315) % 360}°`]);
+        for (const a of [wat, angle, (wat + 45) % 360, (wat + 180) % 360, (wat + 90) % 360, (wat + 270) % 360]) {
+          if (set.size < 5) set.add(`${a}°`);
+        }
+        return shuffle(Array.from(set), rng);
+      })(),
       answer: `${(wat + 315) % 360}°`,
       explanation: `Water flip gives (180° − ${angle}°) mod 360° = ${wat}°. Rotating −45° gives ${(wat + 315) % 360}°.`,
       source: 'cet-visual-drill',
