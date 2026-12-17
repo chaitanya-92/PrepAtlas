@@ -45,6 +45,19 @@ import {
   VOCAB_MODES,
   VOCAB_SKILL_BY_ID,
   VOCAB_SKILLS,
+  CET_PYQ_VOCAB_ITEMS,
+  CET_PYQ_AUDIT,
+  CET_PYQ_COVERAGE,
+  CET_PYQ_BY_YEAR,
+  CET_PYQ_BY_SLOT,
+  CET_PYQ_BY_CATEGORY,
+  CET_PYQ_TOP_WORDS,
+  CET_PYQ_YEARS,
+  CET_PYQ_SLOTS,
+  CET_PYQ_CATEGORIES,
+  PYQ_PRACTICE_MODES,
+  filterCetPyqItems,
+  prioritizePyqItems,
   createWordBankEntry,
   formatVocabSeconds,
   generateVocabSession,
@@ -59,11 +72,13 @@ import {
   type VocabQuestionCount,
   type VocabSessionSummary,
   type VocabSkillId,
+  type PyqFilterState,
+  type PyqPracticeMode,
   type WordBankEntry,
 } from '../content/vocab-practice';
 import './vocab-practice.css';
 
-type TabId = 'practice' | 'bank' | 'roots' | 'sheets';
+type TabId = 'practice' | 'pyq' | 'bank' | 'roots' | 'sheets';
 type SkillIcon = ComponentType<{ size?: number; strokeWidth?: number; 'aria-hidden'?: boolean }>;
 
 const SKILL_ICONS: Record<VocabSkillId, SkillIcon> = {
@@ -124,6 +139,18 @@ export function VocabPractice({
 
   const [tab, setTab] = useState<TabId>('practice');
   const [store, setStore] = useState<VocabPracticeStore>(() => loadVocabStore(profile, todayStr));
+
+  // MAH MBA CET PYQ filters & analytics state
+  const [pyqFilters, setPyqFilters] = useState<PyqFilterState>({
+    year: 'all',
+    slot: 'all',
+    category: 'all',
+    priority: 'all',
+    pyqStatus: 'verified-pyq',
+    repetition: 'all',
+    learning: 'all',
+  });
+  const [pyqView, setPyqView] = useState<'drill' | 'analytics' | 'repeated'>('drill');
 
   // Setup modal state
   const [setupSkill, setSetupSkill] = useState<VocabSkillId | null>(null);
@@ -261,6 +288,109 @@ export function VocabPractice({
       return accA - accB;
     })[0];
   }, [store.skills]);
+
+  const seenPyqSet = useMemo(() => new Set(store.seenPyqIds ?? []), [store.seenPyqIds]);
+  const missedPyqSet = useMemo(() => new Set(store.missedPyqIds ?? []), [store.missedPyqIds]);
+
+  const filteredPyqItems = useMemo(
+    () => filterCetPyqItems(CET_PYQ_VOCAB_ITEMS, pyqFilters, seenPyqSet, missedPyqSet),
+    [pyqFilters, seenPyqSet, missedPyqSet]
+  );
+
+  function startPyqMode(mode: PyqPracticeMode) {
+    const verified = CET_PYQ_VOCAB_ITEMS.filter(i => i.pyqStatus === 'verified-pyq');
+    let pool: VocabItem[] = verified;
+    let skill: VocabSkillId = 'mix';
+    let labelCount: VocabQuestionCount = 20;
+
+    switch (mode) {
+      case 'all-cet':
+        pool = verified;
+        labelCount = 30;
+        break;
+      case 'most-repeated':
+        pool = verified.filter(i => i.priority === 'P1');
+        labelCount = 20;
+        break;
+      case 'synonyms':
+        pool = verified.filter(i => i.questionCategory === 'Synonyms');
+        skill = 'synonyms';
+        labelCount = 20;
+        break;
+      case 'antonyms':
+        pool = verified.filter(i => i.questionCategory === 'Antonyms');
+        skill = 'antonyms';
+        labelCount = 20;
+        break;
+      case 'idioms':
+        pool = verified.filter(i => i.questionCategory === 'Idioms and phrases');
+        skill = 'idioms-phrases';
+        labelCount = 20;
+        break;
+      case 'year-wise':
+        pool = pyqFilters.year !== 'all'
+          ? verified.filter(i => (i.year ? String(i.year) : 'Unspecified') === pyqFilters.year)
+          : verified.filter(i => i.year === 2026);
+        labelCount = 20;
+        break;
+      case 'slot-wise':
+        pool = pyqFilters.slot !== 'all'
+          ? verified.filter(i => i.slot === pyqFilters.slot)
+          : verified.filter(i => i.year === 2026 && i.slot === 'Slot 1');
+        labelCount = 10;
+        break;
+      case 'unseen-pyq':
+        pool = verified.filter(i => !seenPyqSet.has(i.id));
+        labelCount = 20;
+        break;
+      case 'previously-missed':
+        pool = verified.filter(i => missedPyqSet.has(i.id));
+        labelCount = 20;
+        break;
+      case 'mixed-cet':
+      default:
+        pool = filteredPyqItems.length ? filteredPyqItems : verified;
+        labelCount = 20;
+        break;
+    }
+
+    if (!pool.length) {
+      toast.info('No matching PYQs for this mode yet. Try clearing a filter or practicing All CET Vocabulary.');
+      return;
+    }
+
+    const ordered = prioritizePyqItems(pool, `pyq-${mode}-${Date.now()}`);
+    const take = Math.min(ordered.length, labelCount);
+    startDrill(
+      {
+        skill,
+        difficulty: 'medium',
+        mode: 'timed',
+        answerMode: 'mcq',
+        count: take as VocabQuestionCount,
+      },
+      ordered.slice(0, take)
+    );
+  }
+
+  function startFilteredPyqDrill() {
+    if (!filteredPyqItems.length) {
+      toast.info('No CET PYQs match the selected filters.');
+      return;
+    }
+    const ordered = prioritizePyqItems(filteredPyqItems, `pyq-filtered-${Date.now()}`);
+    const take = Math.min(ordered.length, 30);
+    startDrill(
+      {
+        skill: 'mix',
+        difficulty: 'medium',
+        mode: 'timed',
+        answerMode: 'mcq',
+        count: take as VocabQuestionCount,
+      },
+      ordered.slice(0, take)
+    );
+  }
 
   function startDrill(config: ActiveConfig, customItems?: VocabItem[], srsWordMap?: Record<string, string>) {
     const items =
@@ -457,6 +587,23 @@ export function VocabPractice({
       sessions: [summaryItem, ...store.sessions].slice(0, 40),
       streakDays: nextStreak,
       lastPracticeDate: attempted > 0 ? todayStr : store.lastPracticeDate,
+      seenPyqIds: (() => {
+        const s = new Set(store.seenPyqIds ?? []);
+        logs.forEach(l => {
+          if (l.item.pyqStatus && l.item.pyqStatus !== 'pattern-original') s.add(l.item.id);
+        });
+        return Array.from(s);
+      })(),
+      missedPyqIds: (() => {
+        const s = new Set(store.missedPyqIds ?? []);
+        logs.forEach(l => {
+          if (l.item.pyqStatus && l.item.pyqStatus !== 'pattern-original') {
+            if (l.correct) s.delete(l.item.id);
+            else if (!l.skipped) s.add(l.item.id);
+          }
+        });
+        return Array.from(s);
+      })(),
     });
 
     setSession(null);
@@ -852,6 +999,17 @@ export function VocabPractice({
           <button
             type="button"
             role="tab"
+            aria-selected={tab === 'pyq'}
+            className={'vocab-tab' + (tab === 'pyq' ? ' is-active' : '')}
+            onClick={() => setTab('pyq')}
+          >
+            <Target size={14} aria-hidden />
+            CET PYQs
+            <span className="vocab-tab-count">{CET_PYQ_AUDIT.verifiedPyqRecords}</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
             aria-selected={tab === 'bank'}
             className={'vocab-tab' + (tab === 'bank' ? ' is-active' : '')}
             onClick={() => setTab('bank')}
@@ -1129,6 +1287,257 @@ export function VocabPractice({
             </div>
           </section>
         </>
+      )}
+
+      {tab === 'pyq' && (
+        <div className="vocab-pyq-wrap">
+          <header className="vocab-hero">
+            <span className="vocab-badge">
+              <Target size={12} aria-hidden />
+              MAH MBA CET 2017–2026 Verified Corpus
+            </span>
+            <h1>CET Vocabulary PYQ Bank</h1>
+            <p className="vocab-hero-sub">
+              {CET_PYQ_AUDIT.verifiedPyqRecords} verified actual PYQs ({CET_PYQ_AUDIT.quarantinedRecords} quarantined for conflicting source keys).
+            </p>
+            <p className="vocab-hero-desc">
+              Strictly MAH MBA CET only — CAT, XAT, CMAT, SNAP, NMAT, SSC &amp; banking questions excluded.
+              PrepAtlas&apos;s {CET_PYQ_AUDIT.existingPrepAtlasPatternOriginalsReused} existing pattern-original questions stay strictly separate in the Practice tab.
+            </p>
+          </header>
+
+          {/* Compact evidence metrics */}
+          <div className="vocab-pyq-kpis">
+            <Metric label="Verified PYQs" value={String(CET_PYQ_AUDIT.verifiedPyqRecords)} detail={`${CET_PYQ_AUDIT.slotWiseCoreRecords2023_2026} slot-wise (2023–26)`} />
+            <Metric label="Unique words" value={String(CET_PYQ_AUDIT.uniqueDirectlyTestedWords)} detail={`P1: ${CET_PYQ_AUDIT.p1WordsCount} · P2: ${CET_PYQ_AUDIT.p2WordsCount}`} />
+            <Metric label="Repeated exact" value={`${CET_PYQ_AUDIT.repeatedExactWords} (${CET_PYQ_AUDIT.exactWordRepetitionPct}%)`} detail={`${CET_PYQ_AUDIT.crossYearRepeatedWords} cross-year`} />
+            <Metric label="Unseen PYQs" value={String(Math.max(0, CET_PYQ_AUDIT.verifiedPyqRecords - seenPyqSet.size))} detail={`${missedPyqSet.size} missed`} />
+          </div>
+
+          {/* Sub-view switcher */}
+          <div className="vocab-pyq-subtabs">
+            <button type="button" className={'vocab-pyq-subtab' + (pyqView === 'drill' ? ' is-active' : '')} onClick={() => setPyqView('drill')}>
+              Practice Modes &amp; Filters
+            </button>
+            <button type="button" className={'vocab-pyq-subtab' + (pyqView === 'repeated' ? ' is-active' : '')} onClick={() => setPyqView('repeated')}>
+              Top Repeated Words ({CET_PYQ_TOP_WORDS.length})
+            </button>
+            <button type="button" className={'vocab-pyq-subtab' + (pyqView === 'analytics' ? ' is-active' : '')} onClick={() => setPyqView('analytics')}>
+              Coverage &amp; Analytics
+            </button>
+          </div>
+
+          {pyqView === 'drill' && (
+            <>
+              <Panel className="vocab-pyq-modes-panel">
+                <div className="vocab-pyq-panel-head">
+                  <h2>Dedicated CET Practice Modes</h2>
+                  <span className="vocab-pyq-hint">Auto-prioritizes P1 (multi-paper) → P2 (single-paper)</span>
+                </div>
+                <div className="vocab-pyq-modes-grid">
+                  {PYQ_PRACTICE_MODES.map(m => (
+                    <button
+                      key={m.id}
+                      type="button"
+                      className="vocab-pyq-mode-card"
+                      onClick={() => startPyqMode(m.id)}
+                    >
+                      <strong>{m.label}</strong>
+                      <span>{m.desc}</span>
+                    </button>
+                  ))}
+                </div>
+              </Panel>
+
+              <Panel className="vocab-pyq-filter-panel">
+                <div className="vocab-pyq-panel-head">
+                  <h2>Filter PYQ Database</h2>
+                  <div className="vocab-pyq-filter-actions">
+                    <button
+                      type="button"
+                      className="vocab-btn-ghost"
+                      onClick={() => setPyqFilters({ year: 'all', slot: 'all', category: 'all', priority: 'all', pyqStatus: 'verified-pyq', repetition: 'all', learning: 'all' })}
+                    >
+                      Reset
+                    </button>
+                    <button
+                      type="button"
+                      className="vocab-btn-primary"
+                      onClick={startFilteredPyqDrill}
+                    >
+                      Drill Filtered ({filteredPyqItems.length})
+                    </button>
+                  </div>
+                </div>
+                <div className="vocab-pyq-filters-grid">
+                  <label className="vocab-pyq-filter-field">
+                    <span>Year</span>
+                    <select value={pyqFilters.year} onChange={e => setPyqFilters(f => ({ ...f, year: e.target.value }))}>
+                      <option value="all">All Years</option>
+                      {CET_PYQ_YEARS.map(y => <option key={y} value={y}>{y}</option>)}
+                    </select>
+                  </label>
+                  <label className="vocab-pyq-filter-field">
+                    <span>Slot</span>
+                    <select value={pyqFilters.slot} onChange={e => setPyqFilters(f => ({ ...f, slot: e.target.value }))}>
+                      <option value="all">All Slots</option>
+                      {CET_PYQ_SLOTS.map(s => <option key={s} value={s}>{s}</option>)}
+                    </select>
+                  </label>
+                  <label className="vocab-pyq-filter-field">
+                    <span>Category</span>
+                    <select value={pyqFilters.category} onChange={e => setPyqFilters(f => ({ ...f, category: e.target.value }))}>
+                      <option value="all">All Categories</option>
+                      {CET_PYQ_CATEGORIES.map(c => <option key={c} value={c}>{c}</option>)}
+                    </select>
+                  </label>
+                  <label className="vocab-pyq-filter-field">
+                    <span>Priority</span>
+                    <select value={pyqFilters.priority} onChange={e => setPyqFilters(f => ({ ...f, priority: e.target.value }))}>
+                      <option value="all">All (P1 &amp; P2)</option>
+                      <option value="P1">P1 — Multi-paper</option>
+                      <option value="P2">P2 — Single-paper</option>
+                    </select>
+                  </label>
+                  <label className="vocab-pyq-filter-field">
+                    <span>PYQ Status</span>
+                    <select value={pyqFilters.pyqStatus} onChange={e => setPyqFilters(f => ({ ...f, pyqStatus: e.target.value as PyqFilterState['pyqStatus'] }))}>
+                      <option value="verified-pyq">Verified PYQs</option>
+                      <option value="quarantined">Quarantined (Conflicting Key)</option>
+                      <option value="all">All PYQ Records</option>
+                    </select>
+                  </label>
+                  <label className="vocab-pyq-filter-field">
+                    <span>Repetition</span>
+                    <select value={pyqFilters.repetition} onChange={e => setPyqFilters(f => ({ ...f, repetition: e.target.value as PyqFilterState['repetition'] }))}>
+                      <option value="all">All</option>
+                      <option value="repeated">Repeated (2+)</option>
+                      <option value="single">Single (1)</option>
+                    </select>
+                  </label>
+                  <label className="vocab-pyq-filter-field">
+                    <span>Learning Status</span>
+                    <select value={pyqFilters.learning} onChange={e => setPyqFilters(f => ({ ...f, learning: e.target.value as PyqFilterState['learning'] }))}>
+                      <option value="all">All</option>
+                      <option value="unseen">Unseen</option>
+                      <option value="missed">Previously Missed</option>
+                      <option value="mastered">Mastered</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div className="vocab-pyq-list">
+                  {filteredPyqItems.slice(0, 60).map(it => (
+                    <div key={it.id} className={'vocab-pyq-row' + (it.pyqStatus === 'quarantined' ? ' is-quarantined' : '')}>
+                      <div className="vocab-pyq-row-main">
+                        <div className="vocab-pyq-row-head">
+                          <strong>{it.term}</strong>
+                          <span className={'vocab-pyq-pill is-' + (it.priority ?? 'P2').toLowerCase()}>{it.priority}</span>
+                          {it.pyqStatus === 'quarantined' && <span className="vocab-pyq-pill is-quarantined">Quarantined</span>}
+                          {(it.repetitionCount ?? 1) >= 2 && <span className="vocab-pyq-pill is-repeat">{it.repetitionCount}×</span>}
+                        </div>
+                        <p className="vocab-pyq-row-meta">
+                          {it.questionCategory} · {it.year ?? 'New Type'} {it.slot} ({it.questionNumber}) · Ans: <b>{it.answer}</b>
+                        </p>
+                        {it.conflictNote && <p className="vocab-pyq-conflict">{it.conflictNote}</p>}
+                      </div>
+                      <div className="vocab-pyq-row-actions">
+                        {it.sourceUrl && (
+                          <a href={it.sourceUrl} target="_blank" rel="noreferrer" className="vocab-pyq-src-link">
+                            Source
+                          </a>
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                  {filteredPyqItems.length > 60 && (
+                    <p className="vocab-pyq-hint">Showing first 60 of {filteredPyqItems.length} matching records. Use filters or click Drill Filtered to practice all.</p>
+                  )}
+                  {filteredPyqItems.length === 0 && (
+                    <p className="vocab-pyq-hint">No CET PYQs match these filters.</p>
+                  )}
+                </div>
+              </Panel>
+            </>
+          )}
+
+          {pyqView === 'repeated' && (
+            <Panel className="vocab-pyq-panel">
+              <div className="vocab-pyq-panel-head">
+                <h2>Most Frequently Tested CET Words</h2>
+                <button type="button" className="vocab-btn-primary" onClick={() => startPyqMode('most-repeated')}>
+                  Drill All P1 Words ({CET_PYQ_AUDIT.p1WordsCount})
+                </button>
+              </div>
+              <div className="vocab-pyq-table-wrap">
+                <table className="vocab-pyq-table">
+                  <thead>
+                    <tr>
+                      <th>Word</th>
+                      <th>Priority</th>
+                      <th>Count</th>
+                      <th>Years / Slots</th>
+                      <th>Family</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {CET_PYQ_TOP_WORDS.slice(0, 50).map(w => (
+                      <tr key={w.word}>
+                        <td><strong>{w.word}</strong></td>
+                        <td><span className={'vocab-pyq-pill is-' + w.priority.toLowerCase()}>{w.priority}</span></td>
+                        <td>{w.occurrences}</td>
+                        <td>{w.papers.join(', ')}</td>
+                        <td>{w.wordFamily}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </Panel>
+          )}
+
+          {pyqView === 'analytics' && (
+            <div className="vocab-pyq-analytics-grid">
+              <Panel>
+                <h2>By Year</h2>
+                <ul className="vocab-pyq-stat-list">
+                  {Object.entries(CET_PYQ_BY_YEAR).map(([y, c]) => (
+                    <li key={y}><span>{y}</span><strong>{c}</strong></li>
+                  ))}
+                </ul>
+              </Panel>
+              <Panel>
+                <h2>By Category</h2>
+                <ul className="vocab-pyq-stat-list">
+                  {Object.entries(CET_PYQ_BY_CATEGORY).map(([cat, c]) => (
+                    <li key={cat}><span>{cat}</span><strong>{c}</strong></li>
+                  ))}
+                </ul>
+              </Panel>
+              <Panel>
+                <h2>By Year &amp; Slot</h2>
+                <ul className="vocab-pyq-stat-list is-compact">
+                  {Object.entries(CET_PYQ_BY_SLOT).map(([sl, c]) => (
+                    <li key={sl}><span>{sl}</span><strong>{c}</strong></li>
+                  ))}
+                </ul>
+              </Panel>
+              <Panel>
+                <h2>Coverage &amp; Data Hygiene</h2>
+                <ul className="vocab-pyq-stat-list">
+                  <li><span>Slots covered (2023–26)</span><strong>{CET_PYQ_COVERAGE.slotsCovered2023_2026}</strong></li>
+                  <li><span>Missing years (no verbatim text)</span><strong>{CET_PYQ_COVERAGE.missingYears.join(', ')}</strong></li>
+                  <li><span>Duplicates removed</span><strong>{CET_PYQ_AUDIT.duplicatesRemovedCount}</strong></li>
+                  <li><span>Non-CET (SNAP) excluded</span><strong>{CET_PYQ_AUDIT.nonCetExcludedCount}</strong></li>
+                  <li><span>P3 option words extracted</span><strong>{CET_PYQ_AUDIT.p3OptionWordsExtracted}</strong></li>
+                  <li><span>P4 RC passage words</span><strong>{CET_PYQ_AUDIT.p4RcPassageWords}</strong></li>
+                  <li><span>PrepAtlas pattern-originals</span><strong>{CET_PYQ_AUDIT.existingPrepAtlasPatternOriginalsReused}</strong></li>
+                </ul>
+                <p className="vocab-pyq-hint">{CET_PYQ_COVERAGE.missingSlotsNote}</p>
+              </Panel>
+            </div>
+          )}
+        </div>
       )}
 
       {tab === 'bank' && (

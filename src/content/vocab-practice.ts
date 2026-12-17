@@ -1,3 +1,35 @@
+import {
+  CET_PYQ_ITEMS,
+  CET_PYQ_AUDIT,
+  CET_PYQ_COVERAGE,
+  CET_PYQ_BY_YEAR,
+  CET_PYQ_BY_SLOT,
+  CET_PYQ_BY_CATEGORY,
+  CET_PYQ_TOP_WORDS,
+  CET_PYQ_P3_OPTIONS,
+  CET_PYQ_YEARS,
+  CET_PYQ_SLOTS,
+  CET_PYQ_CATEGORIES,
+  type PyqStatus,
+  type VocabPriority,
+} from './vocab-pyq-dataset';
+
+export {
+  CET_PYQ_ITEMS,
+  CET_PYQ_AUDIT,
+  CET_PYQ_COVERAGE,
+  CET_PYQ_BY_YEAR,
+  CET_PYQ_BY_SLOT,
+  CET_PYQ_BY_CATEGORY,
+  CET_PYQ_TOP_WORDS,
+  CET_PYQ_P3_OPTIONS,
+  CET_PYQ_YEARS,
+  CET_PYQ_SLOTS,
+  CET_PYQ_CATEGORIES,
+  type PyqStatus,
+  type VocabPriority,
+};
+
 export type VocabCategory = 'core' | 'usage' | 'combined';
 
 export type VocabSkillId =
@@ -39,6 +71,17 @@ export interface VocabItem {
   hintBody: string;
   example: string;
   typeAnswerAllowed?: boolean;
+  pyqStatus?: PyqStatus;
+  verificationStatus?: string;
+  priority?: VocabPriority;
+  questionCategory?: string;
+  year?: number | null;
+  slot?: string;
+  questionNumber?: string;
+  sourceUrl?: string;
+  repetitionCount?: number;
+  wordFamily?: string;
+  conflictNote?: string;
 }
 
 export interface VocabSkillStats {
@@ -90,6 +133,8 @@ export interface VocabPracticeStore {
   dailyBest: Record<string, { score: number; total: number; seconds: number }>;
   streakDays: number;
   lastPracticeDate: string;
+  seenPyqIds?: string[];
+  missedPyqIds?: string[];
   lastCustomConfig?: {
     topics: Exclude<VocabSkillId, 'mix'>[];
     difficulty: VocabDifficulty;
@@ -1038,3 +1083,101 @@ export const ROOTS_REFERENCE = [
   { root: 'ambi- / amphi-', meaning: 'both', examples: 'ambiguous, ambivalent, amphibian' },
   { root: 'ten- / tain-', meaning: 'hold', examples: 'tenacious, retain, sustain' },
 ];
+
+
+export const CET_PYQ_VOCAB_ITEMS: VocabItem[] = CET_PYQ_ITEMS.map(item => ({
+  id: item.id,
+  skill: (VOCAB_SKILL_BY_ID.has(item.skill as VocabSkillId) && item.skill !== 'mix'
+    ? item.skill
+    : 'synonyms') as Exclude<VocabSkillId, 'mix'>,
+  difficulty: item.difficulty,
+  prompt: item.prompt,
+  term: item.term,
+  answer: item.answer,
+  options: item.options,
+  hintTitle: item.hintTitle,
+  hintBody: item.hintBody,
+  example: item.example,
+  typeAnswerAllowed: item.typeAnswerAllowed,
+  pyqStatus: item.pyqStatus,
+  verificationStatus: item.verificationStatus,
+  priority: item.priority,
+  questionCategory: item.questionCategory,
+  year: item.year,
+  slot: item.slot,
+  questionNumber: item.questionNumber,
+  sourceUrl: item.sourceUrl,
+  repetitionCount: item.repetitionCount,
+  wordFamily: item.wordFamily,
+  conflictNote: item.conflictNote,
+}));
+
+export type PyqPracticeMode =
+  | 'all-cet'
+  | 'most-repeated'
+  | 'synonyms'
+  | 'antonyms'
+  | 'idioms'
+  | 'year-wise'
+  | 'slot-wise'
+  | 'unseen-pyq'
+  | 'previously-missed'
+  | 'mixed-cet';
+
+export const PYQ_PRACTICE_MODES: { id: PyqPracticeMode; label: string; desc: string }[] = [
+  { id: 'all-cet', label: 'All CET Vocabulary', desc: 'All verified 2022–2026 MAH MBA CET PYQs' },
+  { id: 'most-repeated', label: 'Most Repeated (P1)', desc: 'Words tested across multiple CET papers/slots' },
+  { id: 'synonyms', label: 'Synonyms', desc: 'Direct synonym PYQs from actual CET papers' },
+  { id: 'antonyms', label: 'Antonyms', desc: 'Direct antonym PYQs from actual CET papers' },
+  { id: 'idioms', label: 'Idioms & Phrases', desc: 'Verified CET idioms & contextual phrases' },
+  { id: 'year-wise', label: 'Year-wise Practice', desc: 'Practice by specific exam year (2022–2026)' },
+  { id: 'slot-wise', label: 'Slot-wise Practice', desc: 'Target an individual exam slot' },
+  { id: 'unseen-pyq', label: 'Unseen PYQs', desc: 'Verified questions you have not attempted yet' },
+  { id: 'previously-missed', label: 'Previously Missed', desc: 'Re-drill CET PYQs you got wrong earlier' },
+  { id: 'mixed-cet', label: 'Mixed CET Vocabulary', desc: 'Priority-weighted P1 → P2 shuffle' },
+];
+
+export interface PyqFilterState {
+  year: string;
+  slot: string;
+  category: string;
+  priority: string;
+  pyqStatus: 'verified-pyq' | 'quarantined' | 'all';
+  repetition: 'all' | 'repeated' | 'single';
+  learning: 'all' | 'unseen' | 'missed' | 'mastered';
+}
+
+export function filterCetPyqItems(
+  items: VocabItem[],
+  filters: PyqFilterState,
+  seenIds: Set<string>,
+  missedIds: Set<string>
+): VocabItem[] {
+  return items.filter(it => {
+    if (filters.pyqStatus !== 'all' && it.pyqStatus !== filters.pyqStatus) return false;
+    const yearStr = it.year ? String(it.year) : 'Unspecified';
+    if (filters.year !== 'all' && yearStr !== filters.year) return false;
+    if (filters.slot !== 'all' && it.slot !== filters.slot) return false;
+    if (filters.category !== 'all' && it.questionCategory !== filters.category) return false;
+    if (filters.priority !== 'all' && it.priority !== filters.priority) return false;
+    if (filters.repetition === 'repeated' && (it.repetitionCount ?? 1) < 2) return false;
+    if (filters.repetition === 'single' && (it.repetitionCount ?? 1) >= 2) return false;
+    const isSeen = seenIds.has(it.id);
+    const isMissed = missedIds.has(it.id);
+    if (filters.learning === 'unseen' && isSeen) return false;
+    if (filters.learning === 'missed' && !isMissed) return false;
+    if (filters.learning === 'mastered' && (!isSeen || isMissed)) return false;
+    return true;
+  });
+}
+
+export function prioritizePyqItems(items: VocabItem[], seed?: string): VocabItem[] {
+  const rng = createRng(seed);
+  const p1 = shuffle(items.filter(i => i.priority === 'P1'), rng);
+  const p2 = shuffle(items.filter(i => i.priority === 'P2'), rng);
+  const rest = shuffle(items.filter(i => i.priority !== 'P1' && i.priority !== 'P2'), rng);
+  return [...p1, ...p2, ...rest].map(base => ({
+    ...base,
+    options: shuffle(base.options, rng),
+  }));
+}
