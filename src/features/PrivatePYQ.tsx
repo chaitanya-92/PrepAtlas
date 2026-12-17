@@ -1,3 +1,6 @@
+import {QuestionPager} from '../shared/QuestionPager';
+import {subjects,type SubjectKey} from '../content/subject-sectionals';
+import {storage,scoped,activeAccount} from '../account/sync';
 import {getPapers,paperMatches,usePapers} from '../content/paper-catalog';
 import {PracticeExamFrame} from './PracticeExamFrame';
 import {commitResponse,paletteStatus,examPrompt} from '../content/exam-ui.mjs';
@@ -16,8 +19,14 @@ function hostedBank(profile:string):Bank|null{const rows=readPaperRows(profile);
 const emptyProgress=():Progress=>({answers:{},approved:{},chapters:{}});
 const key=(profile:string)=>'private-pyq-v1:'+profile;
 function db():Promise<IDBDatabase>{return new Promise((resolve,reject)=>{const r=indexedDB.open('prepatlas-private-pyq',1);r.onupgradeneeded=()=>r.result.createObjectStore('local');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
-async function load<T>(k:string):Promise<T|undefined>{const d=await db();try{return await new Promise<T|undefined>((resolve,reject)=>{const r=d.transaction('local').objectStore('local').get(k);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}finally{d.close()}}
-async function save(k:string,v:unknown){const d=await db();try{await new Promise<void>((resolve,reject)=>{const t=d.transaction('local','readwrite');t.objectStore('local').put(v,k);t.oncomplete=()=>resolve();t.onerror=()=>reject(t.error);t.onabort=()=>reject(t.error)})}finally{d.close()}}
+async function load<T>(k:string):Promise<T|undefined>{
+ if(activeAccount()&&k.endsWith(':progress'))return JSON.parse(storage.getItem(k)||'null')??undefined;
+ k=scoped(k);
+ const d=await db();try{return await new Promise<T|undefined>((resolve,reject)=>{const r=d.transaction('local').objectStore('local').get(k);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}finally{d.close()}}
+async function save(k:string,v:unknown){
+ if(activeAccount()&&k.endsWith(':progress')){storage.setItem(k,JSON.stringify(v));return}
+ k=scoped(k);
+ const d=await db();try{await new Promise<void>((resolve,reject)=>{const t=d.transaction('local','readwrite');t.objectStore('local').put(v,k);t.oncomplete=()=>resolve();t.onerror=()=>reject(t.error);t.onabort=()=>reject(t.error)})}finally{d.close()}}
 const str=(x:unknown):x is string=>typeof x==='string';
 function validate(v:unknown):Bank{
  const b=v as Bank;
@@ -39,9 +48,11 @@ function mergeBanks(old:Bank|null,incoming:Bank):Bank{
 const letters='ABCDE';
 function validChoices(q:Item){return q.options.length===5&&q.options.every(x=>x.trim())&&new Set(q.options.map(x=>x.trim().toLowerCase())).size===5&&!q.options.every((x,i)=>x.trim().toUpperCase()===letters[i])&&!q.options.some(x=>/\n\s*(?:Q\s*\d+|Question\s+\d+)/i.test(x));}
 function reviewed(q:Item,p:Progress){if(q.sourceIncomplete)return undefined;const a=p.approved[q.id]??(q.status==='solved-review'?q.reviewedAnswerIndex:undefined);return validChoices(q)&&Number.isInteger(a)&&a!>=0&&a!<5?a:undefined;}
-const lrCategories=new Set(curriculum.find(s=>s.title==='Logical Reasoning')!.chapters);
-export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBack,exam=false,lrSlot}:{lrSlot?:string;exam?:boolean;profile:string;initialChapter?:string;initialTopic?:string;initialYear?:string;onBack?:()=>void}){
+
+export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBack,exam=false,lrSlot,slotSubject='LR'}:{slotSubject?:SubjectKey;lrSlot?:string;exam?:boolean;profile:string;initialChapter?:string;initialTopic?:string;initialYear?:string;onBack?:()=>void}){
  const catalog=usePapers();
+ const slotTitle=subjects[slotSubject];
+ const lrCategories=useMemo(()=>new Set(curriculum.find(s=>s.title===slotTitle)!.chapters),[slotTitle]);
  const [topic,setTopic]=useState(initialTopic||'');
  const [unanswered,setUnanswered]=useState(false);
  const [retry,setRetry]=useState(0);
@@ -110,7 +121,7 @@ export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBa
  useEffect(()=>()=>{if(pdf)URL.revokeObjectURL(pdf.url)},[pdf]);
  const paperMap=useMemo(()=>new Map(bank?.papers.map(p=>[p.id,p])||[]),[bank]);
  const chapters=useMemo(()=>['All chapters',...new Set([...curriculum.flatMap(s=>s.chapters),...(bank?.questions.map(q=>q.chapter)||[])])],[bank]);
- const eligible=useMemo(()=>{const seen=new Set<string>();return (bank?.questions||[]).filter(q=>{const p=paperMap.get(q.paper);if(!p||(lrSlot&&!lrCategories.has(q.chapter))||(unanswered&&progress.answers[q.id]!==undefined)||(year!=='All years'&&String(p.year)!==year)||(paper!=='All slots'&&q.paper!==paper)||(chapter!=='All chapters'&&!paperMatches({...q,chapter:progress.chapters[q.id]||q.chapter},chapter,topic))||(mode==='Reviewed only'&&reviewed(q,progress)===undefined)||(mode==='Self-practice'&&reviewed(q,progress)!==undefined))return false;const signature=JSON.stringify([q.prompt.replace(/\s+/g,' ').trim().toLowerCase(),q.options.map(x=>x.trim().toLowerCase()).sort()]);if(mode==='Reviewed only'&&seen.has(signature))return false;seen.add(signature);return true;})},[bank,paperMap,year,paper,chapter,mode,progress,topic,unanswered,lrSlot]);
+ const eligible=useMemo(()=>{const seen=new Set<string>();return (bank?.questions||[]).filter(q=>{const p=paperMap.get(q.paper);if(!p||(lrSlot&&!lrCategories.has(q.chapter))||(unanswered&&progress.answers[q.id]!==undefined)||(year!=='All years'&&String(p.year)!==year)||(paper!=='All slots'&&q.paper!==paper)||(chapter!=='All chapters'&&!paperMatches({...q,chapter:progress.chapters[q.id]||q.chapter},chapter,topic))||(mode==='Reviewed only'&&reviewed(q,progress)===undefined)||(mode==='Self-practice'&&reviewed(q,progress)!==undefined))return false;const signature=JSON.stringify([q.prompt.replace(/\s+/g,' ').trim().toLowerCase(),q.options.map(x=>x.trim().toLowerCase()).sort()]);if(mode==='Reviewed only'&&seen.has(signature))return false;seen.add(signature);return true;})},[bank,paperMap,year,paper,chapter,mode,progress,topic,unanswered,lrSlot,lrCategories]);
  const q=eligible[Math.min(index,Math.max(0,eligible.length-1))],p=q?paperMap.get(q.paper):undefined;
  const correct=q?reviewed(q,progress):undefined,answer=q?progress.answers[q.id]:undefined;
  const topics=useMemo(()=>Array.from(new Set((bank?.questions||[]).flatMap(x=>{
@@ -127,7 +138,7 @@ export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBa
  const originalPage=source?page:q?.page||1;
  const scored=eligible.filter(x=>reviewed(x,progress)!==undefined&&progress.answers[x.id]!==undefined),right=scored.filter(x=>progress.answers[x.id]===reviewed(x,progress)).length;
  function reset(){setIndex(0);setShow(false);setSource(false);setManual('')}
- function move(n:number){setIndex(Math.max(0,Math.min(eligible.length-1,n)));document.querySelector('.private-pyq .paper-progress strong')?.scrollIntoView({block:'nearest'});setShow(false);setSource(false);setManual('')}
+ function move(n:number){setIndex(Math.max(0,Math.min(eligible.length-1,n)));requestAnimationFrame(()=>document.querySelector('.private-pyq .paper-progress strong')?.scrollIntoView({block:'start'}));setShow(false);setSource(false);setManual('')}
  async function update(next:Progress){setBusy(true);if(unanswered){setShow(false);setSource(false);setManual('');setIndex(i=>Math.max(0,Math.min(i,eligible.length-2)))}try{await save(key(profile)+':progress',next);setProgress(next);setError('')}catch(e){setError('Could not save progress: '+String(e))}finally{setBusy(false)}}
  async function importBank(file:File){setBusy(true);setError('');try{if(file.size>180_000_000)throw Error('Bank exceeds 180 MB. Import individual year packs.');const b=mergeBanks(localBank||null,validate(JSON.parse(await file.text())));await save(key(profile),b);setLocalBank(b);setYear('All years');setPaper('All slots');setMode(b.questions.some(q=>reviewed(q,progress)!==undefined)?'Reviewed only':'All PYQs');reset();setError('Imported '+b.papers.length+' papers and '+b.questions.length+' extracted questions.')}catch(e){setError(String(e))}finally{setBusy(false)}}
  function openSource(){if(q){setPage(q.page);setSource(true)}}
@@ -139,16 +150,16 @@ export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBa
     {remoteError&&<button onClick={()=>setRetry(n=>n+1)}>Retry</button>}
     <button className="secondary" onClick={onBack}>{lrSlot?'Back to sectionals':'Back to chapter practice'}</button>
   </div>;
-  return <PaperExam rows={eligible} papers={paperMap} title={lrSlot?'Logical Reasoning · '+paperMap.get(lrSlot)?.year+' · Slot '+paperMap.get(lrSlot)?.slot:(topic||chapter)+(year==='All years'?'':' · '+year)}
+  return <PaperExam rows={eligible} papers={paperMap} subject={slotTitle} title={lrSlot?slotTitle+' · '+paperMap.get(lrSlot)?.year+' · Slot '+paperMap.get(lrSlot)?.slot:(topic||chapter)+(year==='All years'?'':' · '+year)}
     remoteIds={new Set(cloud?.papers.map(p=>p.id))} progress={progress} onBack={onBack}
-    draftKey={JSON.stringify([key(profile),'exam',chapter,topic,year,...(lrSlot?[lrSlot]:[])])}
+    draftKey={JSON.stringify([key(profile),'exam',chapter,topic,year,...(lrSlot?[lrSlot]:[]),...(slotSubject==="LR"?[]:[slotSubject])])}
     store={answers=>save(key(profile)+':progress',{...progress,answers:{...progress.answers,...answers}})}/>;
  }
  return <div className="page private-pyq"><div className="row"><h1>{onBack?(topic||chapter)+' · PYQs':'PYQ library'}</h1>{onBack&&<button className="secondary" onClick={onBack}>Back to chapter practice</button>}</div><p className="pyq-subtitle">Provider papers may be memory-based. Archive progress is separate from scored chapter sessions.</p>
- {(remoteError||catalog.warning)&&<p role="alert">{remoteError||catalog.warning} {remoteError&&<button onClick={()=>setRetry(n=>n+1)}>Retry</button>}</p>}{!onBack&&<Panel className="pyq-import-panel"><div className="pyq-import-header"><div><h2>Your PYQ bank</h2><p className="pyq-subtitle">Original pages open on demand.</p></div><details><summary>Local archive maintenance</summary><label className="pyq-file-button">Add local archive<input aria-label="Import private PYQ bank (.json)" disabled={busy||loading} type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importBank(f);e.target.value=''}}/></label></details></div>{bank&&<div className="pyq-bank-stats"><div><small>Papers</small><strong>{bank.papers.length}</strong></div><div><small>Extracted questions</small><strong>{bank.questions.length}</strong></div><div><small>Reviewed for scoring</small><strong>{count}</strong></div></div>}{error&&<p role="status">{error}</p>}<details><summary>Archive information</summary><p className="mastery-note">Answers and local imports stay on this device. Additional JSON files merge into the archive while retaining answers; conflicting records are rejected. Review incomplete records before scoring. Memory-based papers are not official exact-paper certification.</p></details></Panel>}
+ {(remoteError||catalog.warning)&&<p role="alert">{remoteError||catalog.warning} {remoteError&&<button onClick={()=>setRetry(n=>n+1)}>Retry</button>}</p>}{!onBack&&<Panel className="pyq-import-panel"><div className="pyq-import-header"><div><h2>Your PYQ bank</h2><p className="pyq-subtitle">Original pages open on demand.</p></div><details><summary>Local archive maintenance</summary><label className="pyq-file-button">Add local archive<input aria-label="Import private PYQ bank (.json)" disabled={busy||loading} type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importBank(f);e.target.value=''}}/></label></details></div>{bank&&<div className="pyq-bank-stats"><div><small>Papers</small><strong>{bank.papers.length}</strong></div><div><small>Extracted questions</small><strong>{bank.questions.length}</strong></div><div><small>Reviewed for scoring</small><strong>{count}</strong></div></div>}{error&&<p role="status">{error}</p>}<details><summary>Archive information</summary><p className="mastery-note">Signed-in answers sync with your account. Imported source files stay on this device. Additional JSON files merge into the archive while retaining answers; conflicting records are rejected. Review incomplete records before scoring. Memory-based papers are not official exact-paper certification.</p></details></Panel>}
  {loading?<p>Loading your question bank…</p>:!bank?<Panel><p>No reviewed papers are available for this profile yet.</p></Panel>:<>
  <Panel><div className="private-pyq-filters"><label>Year<select value={year} onChange={e=>{setYear(e.target.value);setPaper('All slots');reset()}}>{['All years',...Array.from(new Set(bank.papers.map(x=>String(x.year)))).sort().reverse()].map(x=><option key={x}>{x}</option>)}</select></label><label>Paper<select value={paper} onChange={e=>{setPaper(e.target.value);reset()}}><option>All slots</option>{bank.papers.filter(x=>year==='All years'||String(x.year)===year).map(x=><option key={x.id} value={x.id}>{x.year} · Slot {x.slot}</option>)}</select></label><label>Category<select value={chapter} onChange={e=>{setChapter(e.target.value);setTopic('');reset()}}>{chapters.map(x=><option key={x}>{x}</option>)}</select></label>{topics.length>0&&<label>Chapter<select value={topic} onChange={e=>{setTopic(e.target.value);reset()}}><option value="">All topics</option>{topics.map(t=><option key={t}>{t}</option>)}</select></label>}<label>Mode<select value={mode} onChange={e=>{setMode(e.target.value);reset()}}><option>Reviewed only</option><option>Self-practice</option><option>All PYQs</option></select></label></div><div className="paper-progress"><span>{eligible.length} questions · {eligible.filter(x=>progress.answers[x.id]!==undefined).length} answered{scored.length>0&&' · '+right+'/'+scored.length+' correct on reviewed items'}</span><button className="secondary" aria-pressed={unanswered} onClick={()=>{setUnanswered(!unanswered);reset()}}>{unanswered?'Show all questions':'Unanswered only'}</button></div><details><summary>Chapter coverage and review progress</summary><div className="private-pyq-coverage">{curriculum.map(section=><div key={section.title}><h3>{section.title}</h3>{section.chapters.map(ch=>{const items=bank.questions.filter(x=>paperMatches({...x,chapter:progress.chapters[x.id]||x.chapter},ch)),ready=items.filter(x=>reviewed(x,progress)!==undefined);return <div className="row" key={ch}><span>{ch}</span><span>{ready.length} reviewed / {items.length} candidates</span></div>})}</div>)}</div></details></Panel>
- {!q||!p?<Panel>{unanswered?'No unanswered questions in this selection.':'No matches. Try another year or choose All PYQs.'}</Panel>:<Panel><div className="paper-progress"><strong>Question {Math.min(index+1,eligible.length)} / {eligible.length}</strong><div className="row"><button className="secondary" disabled={busy||index===0} onClick={()=>move(index-1)}>Previous</button><button disabled={busy||index>=eligible.length-1} onClick={()=>move(index+1)}>Next question</button></div><small>{p.year} · Slot {p.slot} · Q{q.number} · PDF p. {q.page}</small></div>{correct===undefined&&<p className="mastery-note">Self-practice · excluded from scores</p>}
+ {!q||!p?<Panel>{unanswered?'No unanswered questions in this selection.':'No matches. Try another year or choose All PYQs.'}</Panel>:<Panel><div className="paper-progress"><strong>Question {Math.min(index+1,eligible.length)} / {eligible.length}</strong><small>{p.year} · Slot {p.slot} · Q{q.number} · PDF p. {q.page}</small></div><QuestionPager key={index} index={Math.min(index,eligible.length-1)} total={eligible.length} move={move} busy={busy} answered={i=>progress.answers[eligible[i].id]!==undefined}/>{correct===undefined&&<p className="mastery-note">Self-practice · excluded from scores</p>}
  {!scan&&<div className="private-pyq-text">{q.prompt.trim().replace(/^[.]\s+/, '')}</div>}{(scan||source)&&<div className="paper-original">
  <div className="paper-progress"><strong>Find Q{q.number} on page {q.page}</strong><div className="row"><button className="secondary" disabled={originalPage<=1} onClick={()=>{setPage(originalPage-1);setSource(true)}}>Previous page</button><span>{originalPage} / {p.pages}</span><button className="secondary" disabled={originalPage>=p.pages} onClick={()=>{setPage(originalPage+1);setSource(true)}}>Next page</button></div></div>
  <PaperSource key={p.id+'-'+originalPage} paper={p.id} page={originalPage} text={p.pageText[originalPage-1]} localImage={p.pageImages?.[originalPage]} remote={remote}/>
@@ -158,7 +169,7 @@ export function PrivatePYQ({profile,initialChapter,initialTopic,initialYear,onBa
  {(q.flags.length>0||!!q.structuralReview?.issues.length)&&<details><summary>Extraction and structural checks</summary><ul>{[...new Set([...q.flags,...q.structuralReview?.issues||[]])].map((x,i)=><li key={i}>{x}</li>)}</ul>{q.duplicateOf&&<p>Potential duplicate: {q.duplicateOf}</p>}</details>}
  {source&&<div className="private-pyq-source"><h3>{p.filename}</h3><label>Attach this original PDF to inspect diagrams<input type="file" accept=".pdf,application/pdf" onChange={e=>{const f=e.target.files?.[0];if(f){if(f.name!==p.filename){setError('Select the matching original PDF: '+p.filename);return}setPdf({paper:p.id,url:URL.createObjectURL(f)})}}}/></label>{pdf?.paper===p.id&&<><a href={pdf.url+'#page='+page} target="_blank" rel="noreferrer">Open PDF at this page</a><iframe title="Original local PDF" src={pdf.url+'#page='+page}/></>}<details><summary>Raw question extraction</summary><div className="private-pyq-text">{q.raw}</div></details></div>}
  <details><summary>Review / correct chapter and approve answer</summary><p>Compare the original PDF, shared context and options before approving. Do not approve an image-dependent or incomplete text extraction.</p><label>Chapter<select value={progress.chapters[q.id]||q.chapter} disabled={busy} onChange={e=>void update({...progress,chapters:{...progress.chapters,[q.id]:e.target.value}})}>{chapters.filter(x=>x!=='All chapters').map(x=><option key={x}>{x}</option>)}</select></label><label>Reviewed answer<select value={manual} onChange={e=>setManual(e.target.value)}><option value="">Choose after checking source</option>{q.options.map((x,i)=><option key={i} value={i}>{letters[i]} · {x.slice(0,120)}</option>)}</select></label><button disabled={busy||manual===''||!validChoices(q)} onClick={()=>{if(window.confirm('Confirm the complete question, context, options and correct answer were reviewed?'))void update({...progress,approved:{...progress.approved,[q.id]:Number(manual)}})}}>Approve for local scoring</button></details>
- <div className="row" style={{justifyContent:'space-between'}}><button className="secondary" disabled={index===0} onClick={()=>move(index-1)}>Previous</button><label>Go to question<input type="number" min={1} max={eligible.length} value={Math.min(index+1,eligible.length)} onChange={e=>{if(e.target.value)move(Number(e.target.value)-1)}}/></label><button disabled={index>=eligible.length-1} onClick={()=>move(index+1)}>Next</button></div></Panel>}
+ <QuestionPager key={"bottom"+index} index={Math.min(index,eligible.length-1)} total={eligible.length} move={move} busy={busy} answered={i=>progress.answers[eligible[i].id]!==undefined}/></Panel>}
  </>}</div>
 }
 
@@ -167,13 +178,13 @@ type Draft={
 };
 function paperDraft(name:string,rows:Item[],signature:string):Draft{
  try{
-  const d=JSON.parse(localStorage.getItem(name)||'null');
+  const d=JSON.parse(storage.getItem(name)||'null');
   if(d?.signature===signature&&Number.isInteger(d.index)&&rows[d.index]&&d.answers&&d.marked&&d.visited)return d;
  }catch{/* A browser can disable local storage. */}
  return {index:0,answers:{},marked:{},visited:{[rows[0].id]:true}};
 }
-function PaperExam({rows,papers,title,remoteIds,progress,onBack,store,draftKey}:{
- rows:Item[];papers:Map<string,Paper>;title:string;remoteIds:Set<string>;progress:Progress;
+function PaperExam({rows,papers,title,subject,remoteIds,progress,onBack,store,draftKey}:{
+ rows:Item[];papers:Map<string,Paper>;title:string;subject:string;remoteIds:Set<string>;progress:Progress;
  onBack:()=>void;store:(answers:Record<string,number>)=>Promise<void>;draftKey:string;
 }){
  const signature=useMemo(()=>JSON.stringify(rows.map(x=>x.id)),[rows]);
@@ -201,13 +212,13 @@ function PaperExam({rows,papers,title,remoteIds,progress,onBack,store,draftKey}:
  function move(n:number,changes:Partial<Draft>={}){
   const next={...draft,...changes,index:n,visited:{...visited,[rows[n].id]:true}};
   setDraft(next);setPending(undefined);setPage(undefined);setShow(false);
-  try{localStorage.setItem(draftKey,JSON.stringify({...next,signature}));setError('')}
+  try{storage.setItem(draftKey,JSON.stringify({...next,signature}));setError('')}
   catch{setError('This browser cannot keep a draft after a reload.')}
  }
  function record(flag:boolean){
   move(Math.min(index+1,rows.length-1),commitResponse(answers,marked,q.id,choice,flag));
  }
- function clearDraft(){try{localStorage.removeItem(draftKey)}catch{/* Storage disabled */}}
+ function clearDraft(){try{storage.removeItem(draftKey)}catch{/* Storage disabled */}}
  async function finish(){
   if(busy)return;
   setDialog('');setBusy(true);
@@ -231,12 +242,12 @@ function PaperExam({rows,papers,title,remoteIds,progress,onBack,store,draftKey}:
    </Panel>;
   })}
  </div>;
- return <PracticeExamFrame selectedName={title} subject="Logical Reasoning" saved={answered.length}
+ return <PracticeExamFrame selectedName={title} subject={subject} saved={answered.length}
    summary={'PYQs · '+pool+' scored · '+(rows.length-pool)+' self-practice'} index={index}
    session={rows.map(x=>({id:x.id,tag:'P',band:'C',label:'P · '+papers.get(x.paper)!.year+' Slot '+papers.get(x.paper)!.slot+' Q'+x.number}))}
    statuses={rows.map(x=>paletteStatus(x.id,answers,marked,visited))} context={scan||page!==undefined}
    legend="P · Past paper" scoreNote="Only reviewed answers count towards your score. Other responses are saved as self-practice."
-   missingInline={!!q.sourceIncomplete} navigate={n=>move(n)} save={record} clearResponse={()=>setPending(null)} busy={busy}
+   missingInline={!!q.sourceIncomplete} navigate={n=>move(n,pending===undefined?{}:commitResponse(answers,marked,q.id,choice,!!marked[q.id]))} save={record} clearResponse={()=>setPending(null)} busy={busy}
    dialog={dialog} setDialog={setDialog} finish={finish} discard={()=>{clearDraft();onBack()}}>
   {(scan||page!==undefined)&&<section className="cet-context paper-page">
     <strong>Original paper · Q{q.number} on page {q.page}</strong>

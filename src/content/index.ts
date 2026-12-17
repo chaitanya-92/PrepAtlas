@@ -332,5 +332,6 @@ export const tutorialCards=tutorialRecall(concepts);
 // Sectionals are addressable for revision and recovery only. Keep their
 // questions outside practiceBanks, full-length mocks and ordinary drills.
 import {sectionalPapers} from './lr-sectionals/index.mjs';
-export const questionById=new Map([...questions,...chapterExtras,...tutorialCards,...sectionalPapers().flatMap(p=>p.questions)].map(q=>[q.id,q]));
+import {clozeGroups} from './varc/sectional-cloze.mjs';
+export const questionById=new Map([...clozeGroups.flat(),...questions,...chapterExtras,...tutorialCards,...sectionalPapers().flatMap(p=>p.questions)].map(q=>[q.id,q]));
 export {curriculum};

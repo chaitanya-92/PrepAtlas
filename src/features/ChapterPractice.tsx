@@ -1,3 +1,4 @@
+import {storage} from '../account/sync';
 import {buildTutorialSet} from '../content/tutorial-practice';
 import {PracticeSolution,WorkedPracticeSolution} from './PracticeSolution';
 import {bandCounts,masteryBand,masteryLabel,linkedPYQ,practicePYQ} from '../content/chapter-mastery.mjs';
@@ -58,7 +59,7 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     const ids=new Set(paperSelection.map(x=>x.id));
     return privateRows.map(q=>ids.has(q.id)?{...q,chapter,paperTopic:selectedPart||q.paperTopic}:q);
   },[chapter,selectedPart,privateRows,paperSelection]);
-  const [localPYQs]=useState(()=>readInlineData(localStorage,profile));
+  const [localPYQs]=useState(()=>readInlineData(storage,profile));
 
   const chapterPool=useMemo(()=>[...matchingRows,...practiceBank()].filter(q=>(q.chapter===chapter||
     (chapter==='Series'&&q.chapter==='Number Series'))&&q.options.length===5&&q.options.includes(q.answer)&&(q.source!=='reported-pyq-practice'||linkedPYQ(q))&&(!linkedPYQ(q)||(!!inlineContent(q,localPYQs)))),[chapter,localPYQs,matchingRows]);
@@ -230,7 +231,13 @@ export function ChapterPractice({profile,lessonLaunch,initialConcept,initialChap
     summary={`E ${counts.E} / M ${counts.M} / C ${counts.C}`} index={index}
     session={session.map(x=>({id:x.id,band:masteryBand(x),label:masteryLabel(x),tag:practicePYQ(x)?'P':masteryBand(x)}))}
     statuses={session.map(x=>paletteStatus(x.id,answers,marked,visited))} context={!!context}
-    missingInline={missingInline} navigate={navigate} save={save} clearResponse={()=>setPending({id:q.id,value:null})}
+    missingInline={missingInline} navigate={n=>{
+      if(pending?.id===q.id&&!missingInline){
+        const next=commitResponse(answers,marked,q.id,current,!!marked[q.id]);
+        setAnswers(next.answers);setMarked(next.marked);
+      }
+      navigate(n);
+    }} save={save} clearResponse={()=>setPending({id:q.id,value:null})}
     dialog={dialog} setDialog={setDialog} finish={finish}
     discard={()=>{if(clear()){setLessonComplete(true);setSession([]);setDialog('');onActive(false)}}}>
     {context&&<section className="cet-context"><strong>Directions / Information</strong><div className="cet-stimulus-text">{context}</div>{set?.diagram&&<ReasoningVisual practice={isLR} spec={set.diagram}/>}</section>}

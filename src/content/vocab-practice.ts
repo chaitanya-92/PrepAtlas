@@ -1,3 +1,4 @@
+import {storage} from '../account/sync';
 import {
   CET_PYQ_ITEMS,
   CET_PYQ_AUDIT,
@@ -1052,7 +1053,7 @@ export function loadVocabStore(profile: string, todayStr: string): VocabPractice
     lastPracticeDate: '',
   };
   try {
-    const raw = localStorage.getItem(`prepatlas.vocab-practice.${profile}`);
+    const raw = storage.getItem(`prepatlas.vocab-practice.${profile}`);
     if (!raw) return defaults;
     const parsed = JSON.parse(raw);
     return { ...defaults, ...parsed };
@@ -1063,7 +1064,7 @@ export function loadVocabStore(profile: string, todayStr: string): VocabPractice
 
 export function saveVocabStore(profile: string, store: VocabPracticeStore) {
   try {
-    localStorage.setItem(`prepatlas.vocab-practice.${profile}`, JSON.stringify(store));
+    storage.setItem(`prepatlas.vocab-practice.${profile}`, JSON.stringify(store));
   } catch {
     // Graceful no-op when storage quota is unavailable
   }

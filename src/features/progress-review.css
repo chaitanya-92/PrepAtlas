@@ -1,0 +1,37 @@
+.pa-review-header,
+.pa-review-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.pa-review h2 {
+  margin: 0 0 5px;
+}
+.pa-review small {
+  display: block;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.pa-review-line,
+.pa-review details {
+  border-top: 1px solid var(--border);
+  margin-top: 12px;
+  padding-top: 12px;
+  font-size: 13px;
+}
+.pa-review-line div {
+  min-width: 185px;
+}
+.pa-review-line span {
+  flex: 1 1 220px;
+  color: var(--muted);
+}
+.pa-review details button {
+  margin-top: 14px;
+}
+.pa-review summary {
+  cursor: pointer;
+  font-weight: 600;
+}

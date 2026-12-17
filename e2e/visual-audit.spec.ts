@@ -10,7 +10,7 @@ async function inspect(page:Page){return page.evaluate(()=>{
  return {viewport:{width:innerWidth,height:innerHeight},shell:rect(shell),topbar:rect(top),workspace:rect(main),shellColor:getComputedStyle(shell).backgroundColor,topbarColor:getComputedStyle(top).backgroundColor,rootOverflow:document.documentElement.scrollWidth-innerWidth,workspaceOverflow:main.scrollWidth-main.clientWidth,topbarOverflow:top.scrollWidth-top.clientWidth,localOverflow};
 })}
 for(const size of sizes)for(const theme of ['light','dark'])test('Visual inventory '+size.width+'x'+size.height+' '+theme,async({page},info)=>{
- test.setTimeout(180000);await page.setViewportSize(size);await page.emulateMedia({reducedMotion:'reduce'});await page.goto('/');await expect(page.getByRole('heading',{name:'Mission AIR 1 · JBIMS'})).toBeVisible();
+ test.setTimeout(180000);await page.setViewportSize(size);await page.emulateMedia({reducedMotion:'reduce'});await page.goto('/');await expect(page.getByRole('heading',{name:'Study overview'})).toBeVisible();
  if(theme==='dark')await page.getByRole('button',{name:'Toggle theme'}).click();await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
  const report=[];await mkdir(info.outputDir,{recursive:true});for(const [i,name] of pages.entries()){
   await navigate(page,name);await page.mouse.move(size.width-2,size.height-2);await page.evaluate(()=>new Promise<void>(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r()))));

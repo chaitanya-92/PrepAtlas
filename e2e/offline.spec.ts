@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 test('Production study workspace requires no external requests',async({page,context})=>{
  test.setTimeout(120000);const external:string[]=[],errors:string[]=[];
  await context.route('**/*',route=>{const url=new URL(route.request().url());if(url.origin==='http://127.0.0.1:4173')return route.continue();external.push(url.href);return route.abort('internetdisconnected')});
- page.on('pageerror',e=>errors.push(e.message));await page.goto('/');await expect(page.getByRole('heading',{name:'Mission AIR 1 · JBIMS'})).toBeVisible();
+ page.on('pageerror',e=>errors.push(e.message));await page.goto('/');await expect(page.getByRole('heading',{name:'Study overview'})).toBeVisible();
  for(const name of ['Chapterwise Learning','Daily 60m revision','PYQ weightage','Concept drills','Content quality','Analytics','Notebook','Settings','CET tests']){
   await page.getByRole('navigation',{name:'Main navigation'}).getByRole('button',{name,exact:true}).click();await expect(page.getByRole('main',{name,exact:true})).toBeVisible();await expect(page.locator('.workspace-loading')).toHaveCount(0);
  }

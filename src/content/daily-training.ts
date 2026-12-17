@@ -1,3 +1,4 @@
+import {storage} from '../account/sync';
 import grammarPractice from './varc/grammar-practice.json';
 import sentenceCorrectionPractice from './varc/sentence-correction-practice.json';
 import fibPractice from './varc/fill-in-the-blanks-practice.json';
@@ -86,7 +87,7 @@ export function loadDailyStore(profile: string): DailyTrainingStore {
     abstractStats: { attempted: 0, correct: 0 },
   };
   try {
-    const raw = localStorage.getItem(`prepatlas.daily-training.${profile}`);
+    const raw = storage.getItem(`prepatlas.daily-training.${profile}`);
     if (!raw) return defaults;
     return { ...defaults, ...JSON.parse(raw) };
   } catch {
@@ -96,7 +97,7 @@ export function loadDailyStore(profile: string): DailyTrainingStore {
 
 export function saveDailyStore(profile: string, store: DailyTrainingStore) {
   try {
-    localStorage.setItem(`prepatlas.daily-training.${profile}`, JSON.stringify(store));
+    storage.setItem(`prepatlas.daily-training.${profile}`, JSON.stringify(store));
   } catch {
     // ignore quota errors
   }

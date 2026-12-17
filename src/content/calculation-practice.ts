@@ -1,3 +1,4 @@
+import {storage} from '../account/sync';
 export type CalcCategory = 'core' | 'advanced' | 'combined';
 
 export type CalcSkillId =
@@ -1119,7 +1120,7 @@ export const DEFAULT_CALC_STORE: CalcPracticeStore = {
 
 export function loadCalcStore(profile: string): CalcPracticeStore {
   try {
-    const raw = localStorage.getItem(`prepatlas.calc-practice.${profile}`);
+    const raw = storage.getItem(`prepatlas.calc-practice.${profile}`);
     if (!raw) return structuredClone(DEFAULT_CALC_STORE);
     const parsed = JSON.parse(raw);
     return { ...structuredClone(DEFAULT_CALC_STORE), ...parsed };
@@ -1130,7 +1131,7 @@ export function loadCalcStore(profile: string): CalcPracticeStore {
 
 export function saveCalcStore(profile: string, store: CalcPracticeStore) {
   try {
-    localStorage.setItem(`prepatlas.calc-practice.${profile}`, JSON.stringify(store));
+    storage.setItem(`prepatlas.calc-practice.${profile}`, JSON.stringify(store));
   } catch {
     // Ignore storage quota failures gracefully
   }
