@@ -216,10 +216,10 @@ export const PRACTICEABLE_SKILLS = CALC_SKILLS.filter(
 );
 
 export const DIFFICULTY_OPTIONS: { id: CalcDifficulty; label: string }[] = [
-  { id: 'easy', label: 'Easy' },
-  { id: 'medium', label: 'Medium' },
-  { id: 'hard', label: 'Hard' },
-  { id: 'expert', label: 'Expert' },
+  { id: 'easy', label: 'Easy · Warm-up' },
+  { id: 'medium', label: 'Medium · CET Standard' },
+  { id: 'hard', label: 'Hard · 99.5%+ile' },
+  { id: 'expert', label: 'Expert · AIR 1 Tier' },
 ];
 
 export const MODE_OPTIONS: { id: CalcMode; label: string; secondsLimit?: number }[] = [
@@ -255,6 +255,25 @@ export function createRng(seed?: string): () => number {
 
 function randInt(rng: () => number, min: number, max: number): number {
   return Math.floor(rng() * (max - min + 1)) + min;
+}
+
+function randNonTrivial(
+  rng: () => number,
+  min: number,
+  max: number,
+  opts?: { skipMult10?: boolean; skipMult5?: boolean; skipValues?: readonly number[] }
+): number {
+  const skip10 = opts?.skipMult10 ?? true;
+  const skip5 = opts?.skipMult5 ?? false;
+  const skipSet = opts?.skipValues ? new Set(opts.skipValues) : null;
+  for (let attempt = 0; attempt < 30; attempt++) {
+    const v = randInt(rng, min, max);
+    if (skip10 && v % 10 === 0) continue;
+    if (skip5 && v % 5 === 0) continue;
+    if (skipSet?.has(v)) continue;
+    return v;
+  }
+  return randInt(rng, min, max);
 }
 
 function pick<T>(rng: () => number, items: readonly T[]): T {
@@ -371,11 +390,11 @@ export function generateQuestion(
   switch (skill) {
     case 'addition': {
       const [lo, hi] =
-        difficulty === 'easy' ? [12, 65] :
-        difficulty === 'medium' ? [45, 290] :
-        difficulty === 'hard' ? [140, 890] : [450, 3950];
-      const a = randInt(rng, lo, hi);
-      const b = randInt(rng, lo, hi);
+        difficulty === 'easy' ? [17, 89] :
+        difficulty === 'medium' ? [113, 489] :
+        difficulty === 'hard' ? [517, 2489] : [2517, 8989];
+      const a = randNonTrivial(rng, lo, hi);
+      const b = randNonTrivial(rng, lo, hi);
       const ans = a + b;
       const roundB = Math.round(b / 10) * 10;
       const diffB = b - roundB;
@@ -407,11 +426,15 @@ export function generateQuestion(
 
     case 'subtraction': {
       const [lo, hi] =
-        difficulty === 'easy' ? [15, 85] :
-        difficulty === 'medium' ? [65, 390] :
-        difficulty === 'hard' ? [220, 999] : [800, 4500];
-      let a = randInt(rng, lo, hi);
-      let b = randInt(rng, Math.max(10, Math.floor(lo * 0.4)), Math.floor(a * 0.92));
+        difficulty === 'easy' ? [31, 119] :
+        difficulty === 'medium' ? [147, 689] :
+        difficulty === 'hard' ? [713, 2899] : [3117, 9889];
+      let a = randNonTrivial(rng, lo, hi);
+      const minGap =
+        difficulty === 'easy' ? 12 :
+        difficulty === 'medium' ? 45 :
+        difficulty === 'hard' ? 180 : 650;
+      let b = randNonTrivial(rng, Math.max(11, Math.floor(lo * 0.45)), Math.max(12, a - minGap));
       if (a < b) [a, b] = [b, a];
       const ans = a - b;
       const nextTen = Math.ceil(b / 10) * 10;
@@ -446,13 +469,15 @@ export function generateQuestion(
 
     case 'multiplication': {
       const a =
-        difficulty === 'easy' ? randInt(rng, 11, 25) :
-        difficulty === 'medium' ? randInt(rng, 12, 48) :
-        difficulty === 'hard' ? randInt(rng, 22, 89) : randInt(rng, 45, 115);
+        difficulty === 'easy' ? randNonTrivial(rng, 12, 19, { skipValues: [10, 15] }) :
+        difficulty === 'medium' ? randNonTrivial(rng, 21, 49) :
+        difficulty === 'hard' ? randNonTrivial(rng, 31, 89, { skipMult5: true }) :
+        randNonTrivial(rng, 53, 129, { skipMult5: true });
       const b =
-        difficulty === 'easy' ? randInt(rng, 3, 9) :
-        difficulty === 'medium' ? randInt(rng, 6, 19) :
-        difficulty === 'hard' ? randInt(rng, 11, 35) : randInt(rng, 16, 89);
+        difficulty === 'easy' ? randNonTrivial(rng, 3, 9, { skipValues: [5] }) :
+        difficulty === 'medium' ? randNonTrivial(rng, 11, 19, { skipValues: [10, 15] }) :
+        difficulty === 'hard' ? randNonTrivial(rng, 21, 49, { skipMult5: true }) :
+        randNonTrivial(rng, 31, 97, { skipMult5: true });
       const ans = a * b;
       const bTens = Math.floor(b / 10) * 10;
       const bOnes = b - bTens;
@@ -484,13 +509,15 @@ export function generateQuestion(
 
     case 'division': {
       const divisor =
-        difficulty === 'easy' ? randInt(rng, 2, 12) :
-        difficulty === 'medium' ? randInt(rng, 4, 18) :
-        difficulty === 'hard' ? randInt(rng, 7, 29) : randInt(rng, 12, 47);
+        difficulty === 'easy' ? randNonTrivial(rng, 3, 12, { skipValues: [5, 10] }) :
+        difficulty === 'medium' ? randNonTrivial(rng, 7, 19, { skipValues: [10, 15] }) :
+        difficulty === 'hard' ? randNonTrivial(rng, 13, 29, { skipValues: [20, 25] }) :
+        randNonTrivial(rng, 17, 47, { skipMult5: true });
       const quotient =
-        difficulty === 'easy' ? randInt(rng, 4, 20) :
-        difficulty === 'medium' ? randInt(rng, 8, 45) :
-        difficulty === 'hard' ? randInt(rng, 15, 75) : randInt(rng, 25, 130);
+        difficulty === 'easy' ? randNonTrivial(rng, 6, 19) :
+        difficulty === 'medium' ? randNonTrivial(rng, 13, 49) :
+        difficulty === 'hard' ? randNonTrivial(rng, 23, 89) :
+        randNonTrivial(rng, 37, 149);
       const dividend = divisor * quotient;
       const anchor = Math.floor(quotient / 10) * 10 * divisor;
       return {
@@ -570,9 +597,10 @@ export function generateQuestion(
 
     case 'squares': {
       const n =
-        difficulty === 'easy' ? randInt(rng, 11, 25) :
-        difficulty === 'medium' ? randInt(rng, 15, 45) :
-        difficulty === 'hard' ? randInt(rng, 32, 79) : randInt(rng, 52, 125);
+        difficulty === 'easy' ? randNonTrivial(rng, 11, 24, { skipValues: [20] }) :
+        difficulty === 'medium' ? randNonTrivial(rng, 26, 49) :
+        difficulty === 'hard' ? randNonTrivial(rng, 51, 89) :
+        randNonTrivial(rng, 91, 149);
       const ans = n * n;
       const near50 = n >= 26 && n <= 74;
       const d = n - 50;
@@ -623,10 +651,10 @@ export function generateQuestion(
     }
 
     case 'percentage': {
-      const easyPcts = [10, 20, 25, 50, 75, 5, 15];
-      const medPcts = [12, 15, 20, 25, 30, 35, 40, 45, 60, 75, 80];
-      const hardPcts = [12.5, 15, 16, 18, 22, 24, 37.5, 62.5, 65, 85];
-      const expPcts = [12.5, 17.5, 27.5, 33.3, 37.5, 44, 62.5, 87.5];
+      const easyPcts = [5, 10, 15, 20, 25, 40, 75];
+      const medPcts = [12, 16, 18, 24, 35, 45, 55, 65, 85];
+      const hardPcts = [12.5, 17.5, 22, 27.5, 37.5, 62.5, 87.5];
+      const expPcts = [17.5, 22.5, 27.5, 33.3, 44, 57.5, 62.5, 87.5];
 
       const pct =
         difficulty === 'easy' ? pick(rng, easyPcts) :
@@ -676,7 +704,11 @@ export function generateQuestion(
     }
 
     case 'fractions': {
-      const dens = difficulty === 'easy' ? [2, 3, 4, 5, 6] : difficulty === 'medium' ? [3, 4, 5, 6, 8, 10] : [4, 5, 6, 7, 8, 9, 10, 12];
+      const dens =
+        difficulty === 'easy' ? [3, 4, 5, 6] :
+        difficulty === 'medium' ? [5, 6, 7, 8, 9] :
+        difficulty === 'hard' ? [6, 7, 8, 9, 11, 12] :
+        [7, 8, 9, 11, 12, 13, 15];
       let d1 = pick(rng, dens);
       let d2 = pick(rng, dens);
       let n1 = randInt(rng, 1, d1 - 1);
@@ -754,9 +786,9 @@ export function generateQuestion(
 
     case 'cubes': {
       const n =
-        difficulty === 'easy' ? randInt(rng, 2, 10) :
-        difficulty === 'medium' ? randInt(rng, 6, 15) :
-        difficulty === 'hard' ? randInt(rng, 11, 22) : randInt(rng, 16, 30);
+        difficulty === 'easy' ? randInt(rng, 3, 10) :
+        difficulty === 'medium' ? randInt(rng, 11, 16) :
+        difficulty === 'hard' ? randInt(rng, 17, 23) : randInt(rng, 24, 32);
       const ans = n * n * n;
       return {
         id,
@@ -780,10 +812,14 @@ export function generateQuestion(
 
     case 'tables': {
       const base =
-        difficulty === 'easy' ? randInt(rng, 11, 16) :
-        difficulty === 'medium' ? randInt(rng, 12, 22) :
-        difficulty === 'hard' ? randInt(rng, 16, 29) : randInt(rng, 21, 39);
-      const mult = randInt(rng, 3, 9);
+        difficulty === 'easy' ? randNonTrivial(rng, 11, 16) :
+        difficulty === 'medium' ? randNonTrivial(rng, 17, 22) :
+        difficulty === 'hard' ? randNonTrivial(rng, 23, 31) :
+        randNonTrivial(rng, 32, 49);
+      const mult =
+        difficulty === 'easy' ? randNonTrivial(rng, 3, 9, { skipValues: [5] }) :
+        difficulty === 'medium' ? randNonTrivial(rng, 4, 9, { skipValues: [5] }) :
+        randInt(rng, 6, 9);
       const ans = base * mult;
       return {
         id,
@@ -807,9 +843,10 @@ export function generateQuestion(
 
     case 'square-roots': {
       const root =
-        difficulty === 'easy' ? randInt(rng, 4, 20) :
-        difficulty === 'medium' ? randInt(rng, 12, 39) :
-        difficulty === 'hard' ? randInt(rng, 25, 75) : randInt(rng, 45, 99);
+        difficulty === 'easy' ? randNonTrivial(rng, 9, 24) :
+        difficulty === 'medium' ? randNonTrivial(rng, 26, 49) :
+        difficulty === 'hard' ? randNonTrivial(rng, 51, 79) :
+        randNonTrivial(rng, 81, 129);
       const sq = root * root;
       const last = sq % 10;
       const pairLead = Math.floor(sq / 100);
@@ -841,9 +878,10 @@ export function generateQuestion(
 
     case 'cube-roots': {
       const root =
-        difficulty === 'easy' ? randInt(rng, 2, 12) :
-        difficulty === 'medium' ? randInt(rng, 8, 25) :
-        difficulty === 'hard' ? randInt(rng, 15, 45) : randInt(rng, 25, 79);
+        difficulty === 'easy' ? randInt(rng, 4, 12) :
+        difficulty === 'medium' ? randInt(rng, 13, 24) :
+        difficulty === 'hard' ? randInt(rng, 25, 45) :
+        randInt(rng, 46, 89);
       const cb = root * root * root;
       const lastDigit = cb % 10;
       const lead = Math.floor(cb / 1000);
@@ -911,7 +949,10 @@ export function generateQuestion(
       if (mode === 0) {
         // % change
         const oldVal = randInt(rng, 2, 16) * 25;
-        const pct = pick(rng, [10, 12, 20, 25, 30, 40, 50, 60, 75, 80]);
+        const pct =
+          difficulty === 'easy' ? pick(rng, [10, 20, 25, 40, 50, 75]) :
+          difficulty === 'medium' ? pick(rng, [12, 16, 24, 32, 36, 48, 60]) :
+          pick(rng, [12, 16, 18, 24, 28, 36, 44, 64, 84]);
         const newVal = oldVal + (oldVal * pct) / 100;
         return {
           id,
@@ -987,6 +1028,21 @@ export function generateQuestion(
   }
 }
 
+function shuffleSkills<T>(items: T[], rng: () => number): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+/**
+ * Progressive AIR 1 MAH MBA CET session generator:
+ * - Balanced round-robin across selected skills (no clustering).
+ * - Deduplicates exact prompts within a session.
+ * - Daily/mix seeded sessions ramp progressively: 20% Warm-up → 40% CET Standard → 25% 99.5%+ile → 15% AIR 1 Tier.
+ */
 export function generateSessionQuestions(config: {
   skill: CalcSkillId;
   topics?: Exclude<CalcSkillId, 'mix'>[];
@@ -999,17 +1055,35 @@ export function generateSessionQuestions(config: {
     config.skill === 'mix'
       ? config.topics && config.topics.length > 0
         ? config.topics
-        : ['addition', 'subtraction', 'multiplication', 'division', 'bodmas', 'squares', 'percentage', 'fractions', 'tables']
+        : ['addition', 'subtraction', 'multiplication', 'division', 'bodmas', 'squares', 'percentage', 'fractions', 'tables', 'di-calculation']
       : [config.skill];
 
+  const skillOrder: Exclude<CalcSkillId, 'mix'>[] = [];
+  while (skillOrder.length < config.count) {
+    skillOrder.push(...shuffleSkills(pool, rng));
+  }
+
+  const useRamp = Boolean(config.seed && config.skill === 'mix');
+  const getTier = (i: number): CalcDifficulty => {
+    if (!useRamp) return config.difficulty;
+    const ratio = config.count <= 1 ? 0.5 : i / config.count;
+    if (ratio < 0.2) return 'easy';
+    if (ratio < 0.6) return 'medium';
+    if (ratio < 0.85) return 'hard';
+    return 'expert';
+  };
+
   const questions: CalcQuestion[] = [];
+  const seenPrompts = new Set<string>();
   for (let i = 0; i < config.count; i++) {
-    const chosen = config.skill === 'mix' ? pick(rng, pool) : pool[0];
-    const diff: CalcDifficulty =
-      config.seed && config.skill === 'mix'
-        ? pick(rng, ['easy', 'medium', 'medium', 'hard'] as const)
-        : config.difficulty;
-    questions.push(generateQuestion(chosen, diff, rng, i));
+    const chosen = skillOrder[i];
+    const diff = getTier(i);
+    let q = generateQuestion(chosen, diff, rng, i);
+    for (let attempt = 0; attempt < 12 && seenPrompts.has(q.prompt); attempt++) {
+      q = generateQuestion(chosen, diff, rng, i);
+    }
+    seenPrompts.add(q.prompt);
+    questions.push(q);
   }
   return questions;
 }
