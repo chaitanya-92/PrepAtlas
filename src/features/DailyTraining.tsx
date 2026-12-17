@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { toast } from 'sonner';
-import { ArrowLeft, ArrowRight, Check, Flame, RotateCcw } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calendar, Check, Flame, RotateCcw, SlidersHorizontal } from 'lucide-react';
 import { Panel, Metric, Progress } from '../shared/ui';
 import { CONTENT_EASE } from '../shared/navigation-motion';
 import { day } from '../shared/store';
@@ -16,9 +16,11 @@ import {
   REASONING_DAILY_PLAN,
   REASONING_SKILLS,
   VERBAL_SKILLS,
+  VERBAL_TOTAL_QUESTIONS,
   generateAbstractSession,
   generateReasoningSession,
   generateVerbalSession,
+  getDailyRcTiers,
   loadDailyStore,
   saveDailyStore,
   type AbstractSvgSpec,
@@ -65,6 +67,12 @@ function AbstractSvg({ spec }: { spec: AbstractSvgSpec }) {
   );
 }
 
+function sourceLabel(src: string): string {
+  if (src === 'original-mock-v2') return 'Mock RC';
+  if (src === 'pyq-pattern-original') return 'PYQ-Pattern';
+  return 'CET Drill';
+}
+
 export function DailyTraining({
   profile = 'main',
   initialView = 'dashboard',
@@ -81,8 +89,21 @@ export function DailyTraining({
   const [store, setStore] = useState<DailyTrainingStore>(() => loadDailyStore(profile));
   const [view, setView] = useState<DailyTrainingView>(initialView);
 
+  // Custom Challenge panel state
+  const [showCustom, setShowCustom] = useState(false);
+  const [customDiff, setCustomDiff] = useState<'cet' | 'Medium' | 'Hard'>('cet');
+  const [customCount, setCustomCount] = useState<number>(20);
+  const [customSkill, setCustomSkill] = useState<string>('mix');
+
+  // RC browse state
+  const [rcDiffFilter, setRcDiffFilter] = useState<'All' | 'Easy' | 'Medium' | 'Hard'>('All');
+  const [rcQuery, setRcQuery] = useState('');
+  const [rcShowAll, setRcShowAll] = useState(false);
+
   useEffect(() => {
     setView(initialView);
+    setShowCustom(false);
+    setCustomSkill('mix');
   }, [initialView]);
 
   // Active MCQ drill state (Verbal / Reasoning / Abstract)
@@ -118,6 +139,8 @@ export function DailyTraining({
   };
 
   const todayMap = store.completed[today] || {};
+  const completedRcIds = store.completedRcIds ?? [];
+  const completedRcSet = useMemo(() => new Set(completedRcIds), [completedRcIds]);
   const completedCount = DAILY_MODULES.filter(m => todayMap[m.id]).length;
   const completedMinutes = DAILY_MODULES.reduce((s, m) => s + (todayMap[m.id] ? m.minutes : 0), 0);
 
@@ -137,22 +160,38 @@ export function DailyTraining({
     toast.success('Daily training checklist reset.');
   };
 
-  const rcTiers = useMemo(() => {
-    const easy = RC_PASSAGES.find(p => p.difficulty === 'Easy') ?? RC_PASSAGES[0];
-    const med = RC_PASSAGES.find(p => p.difficulty === 'Medium') ?? RC_PASSAGES[1] ?? RC_PASSAGES[0];
-    const hard = RC_PASSAGES.find(p => p.difficulty === 'Hard') ?? RC_PASSAGES[2] ?? med;
-    return [
-      { label: 'RC 01 — Easy / Moderate', desc: 'Speed, factual questions & direct comprehension (7 min)', passage: easy },
-      { label: 'RC 02 — CET Level', desc: 'Inference, central idea, vocabulary & tone (10 min)', passage: med },
-      { label: 'RC 03 — Hard / CET Level', desc: 'Complex arguments & close options (13 min)', passage: hard },
-    ];
-  }, []);
+  const rcTiers = useMemo(() => getDailyRcTiers(today, completedRcIds), [today, completedRcIds]);
 
-  const launchDrill = (kind: 'verbal' | 'reasoning' | 'abstract', skillId: string, label: string, count: number) => {
-    const seed = `${kind}-${skillId}-${today}-${Date.now()}`;
+  const rcCounts = useMemo(() => ({
+    All: RC_PASSAGES.length,
+    Easy: RC_PASSAGES.filter(p => p.difficulty === 'Easy').length,
+    Medium: RC_PASSAGES.filter(p => p.difficulty === 'Medium').length,
+    Hard: RC_PASSAGES.filter(p => p.difficulty === 'Hard').length,
+  }), []);
+
+  const filteredPassages = useMemo(() => {
+    const q = rcQuery.trim().toLowerCase();
+    return RC_PASSAGES.filter(p => {
+      if (rcDiffFilter !== 'All' && p.difficulty !== rcDiffFilter) return false;
+      if (q && !p.title.toLowerCase().includes(q) && !p.genre.toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }, [rcDiffFilter, rcQuery]);
+
+  const visiblePassages = rcShowAll ? filteredPassages : filteredPassages.slice(0, 18);
+
+  const launchDrill = (
+    kind: 'verbal' | 'reasoning' | 'abstract',
+    skillId: string,
+    label: string,
+    count: number,
+    dailySeed = false,
+    diff: 'cet' | 'Medium' | 'Hard' | 'All' = 'cet'
+  ) => {
+    const seed = dailySeed ? `daily-${kind}-${skillId}-${today}` : `${kind}-${skillId}-${today}-${Date.now()}`;
     const questions =
       kind === 'verbal'
-        ? generateVerbalSession(skillId, count, seed)
+        ? generateVerbalSession(skillId, count, seed, diff)
         : kind === 'reasoning'
         ? generateReasoningSession(skillId, count, seed)
         : generateAbstractSession(skillId, count, seed);
@@ -160,7 +199,20 @@ export function DailyTraining({
       toast.info('No questions found for this skill.');
       return;
     }
+    setShowCustom(false);
     setDrill({ kind, title: label, questions, idx: 0, selected: null, correct: 0, answered: 0 });
+  };
+
+  const startRc = (passage: RcPassageGroup) => {
+    setActiveRc({
+      passage,
+      phase: 'reading',
+      readStartMs: Date.now(),
+      readSeconds: 0,
+      idx: 0,
+      selected: null,
+      correct: 0,
+    });
   };
 
   const answerDrill = (opt: string) => {
@@ -178,24 +230,25 @@ export function DailyTraining({
   const nextDrill = () => {
     if (!drill) return;
     if (drill.idx + 1 >= drill.questions.length) {
-      const key = drill.kind === 'verbal' ? 'verbalStats' : drill.kind === 'reasoning' ? 'reasoningStats' : 'abstractStats';
-      const prev = store[key];
-      const nextStore: DailyTrainingStore = {
+      const statsKey =
+        drill.kind === 'verbal' ? 'verbalStats' : drill.kind === 'reasoning' ? 'reasoningStats' : 'abstractStats';
+      const prev = store[statsKey];
+      persist({
         ...store,
-        [key]: { attempted: prev.attempted + drill.answered, correct: prev.correct + drill.correct },
-      };
-      if (drill.answered >= 10) {
-        nextStore.completed = { ...store.completed, [today]: { ...todayMap, [drill.kind]: true } };
-      }
-      persist(nextStore);
-      toast.success(`${drill.title}: ${drill.correct}/${drill.answered} correct`);
+        [statsKey]: {
+          attempted: prev.attempted + drill.answered,
+          correct: prev.correct + drill.correct,
+        },
+        completed: { ...store.completed, [today]: { ...todayMap, [drill.kind]: true } },
+      });
+      toast.success(`${drill.title}: ${drill.correct}/${drill.questions.length} correct!`);
       setDrill(null);
       return;
     }
     setDrill({ ...drill, idx: drill.idx + 1, selected: null });
   };
 
-  // Active MCQ Runner
+  // Active MCQ Drill Runner
   if (drill) {
     const q = drill.questions[drill.idx];
     const isCorrect = drill.selected === q.answer;
@@ -206,13 +259,16 @@ export function DailyTraining({
             <button type="button" className="secondary" onClick={() => setDrill(null)}>
               <ArrowLeft size={14} /> Exit Drill
             </button>
-            <strong>{drill.title} · Q{drill.idx + 1}/{drill.questions.length}</strong>
-            <span>Score: {drill.correct}/{drill.answered}</span>
+            <strong>{drill.title}</strong>
+            <span>Q {drill.idx + 1}/{drill.questions.length} · Score {drill.correct}/{drill.answered}</span>
           </div>
-          <Progress value={Math.round(((drill.idx + (drill.selected ? 1 : 0)) / drill.questions.length) * 100)} max={100} />
-          <span className="dt-badge">{q.category} · {q.difficulty}</span>
-          {q.svgSpec && <AbstractSvg spec={q.svgSpec} />}
+          <Progress value={Math.round(((drill.idx + 1) / drill.questions.length) * 100)} max={100} />
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center' }}>
+            <span className="dt-badge">{q.category}</span>
+            <span className={`dt-mini-tag is-${q.difficulty.toLowerCase()}`}>{q.difficulty}</span>
+          </div>
           <p className="dt-prompt">{q.prompt}</p>
+          {q.svgSpec && <AbstractSvg spec={q.svgSpec} />}
           <div className="dt-options">
             {q.options.map((opt, oi) => {
               let cls = 'dt-opt';
@@ -315,6 +371,7 @@ export function DailyTraining({
                       if (idx + 1 >= passage.questions.length) {
                         const prev = store.rcStats;
                         const nextAvg = prev.passagesDone === 0 ? wpm : Math.round((prev.avgWpm * prev.passagesDone + wpm) / (prev.passagesDone + 1));
+                        const nextDoneIds = completedRcSet.has(passage.id) ? completedRcIds : [...completedRcIds, passage.id];
                         persist({
                           ...store,
                           rcStats: {
@@ -323,6 +380,7 @@ export function DailyTraining({
                             correct: prev.correct + correct,
                             avgWpm: nextAvg,
                           },
+                          completedRcIds: nextDoneIds,
                           completed: { ...store.completed, [today]: { ...todayMap, rc: true } },
                         });
                         setActiveRc({ ...activeRc, phase: 'done' });
@@ -350,31 +408,102 @@ export function DailyTraining({
     );
   }
 
+  const heroMeta: Record<DailyTrainingView, { badge: string; title: string; sub: string; cta?: () => void; ctaLabel?: string }> = {
+    dashboard: {
+      badge: `${DAILY_TOTAL_MINUTES}-MIN DAILY AIR 1 ROUTINE`,
+      title: 'Daily Training Hub',
+      sub: `${completedMinutes}/${DAILY_TOTAL_MINUTES} min · ${completedCount}/${DAILY_MODULES.length} modules completed today across Quant, Vocab, Verbal, RC, LR Speed & Abstract.`,
+      cta: () => {
+        if (onNavigatePage) onNavigatePage('Calculation practice');
+        else setView('verbal');
+      },
+      ctaLabel: 'Start Daily Block',
+    },
+    verbal: {
+      badge: '20-MIN DAILY ROUTINE',
+      title: 'Verbal Practice',
+      sub: `${VERBAL_TOTAL_QUESTIONS.toLocaleString()} CET-level PrepAtlas VARC questions across error spotting, correction, fillers, para jumbles, summary & odd-one-out.`,
+      cta: () => launchDrill('verbal', 'mix', 'Daily Verbal Mix (30 Qs)', 30, false, 'cet'),
+      ctaLabel: 'Start Practicing',
+    },
+    rc: {
+      badge: '35-MIN DAILY ROUTINE',
+      title: 'Reading Comprehension',
+      sub: `${RC_PASSAGES.length} real PrepAtlas passages (PYQ-pattern & mock RCs) with reading timer, WPM tracking & evidence explanations.`,
+      cta: () => startRc(rcTiers[0].passage),
+      ctaLabel: 'Start RC 01',
+    },
+    reasoning: {
+      badge: '20-MIN DAILY ROUTINE',
+      title: 'Reasoning Speed Practice',
+      sub: 'CET-level muscle-memory drills for alphabet shifts, ×2±k & second-diff series, alternating coding, ranking & syllogisms.',
+      cta: () => launchDrill('reasoning', 'mix', 'Daily LR Speed Mix (40 Qs)', 40, false),
+      ctaLabel: 'Start Practicing',
+    },
+    abstract: {
+      badge: '10-MIN DAILY ROUTINE',
+      title: 'Abstract Reasoning Practice',
+      sub: 'Crisp visual SVG drills with mirror + rotation, water flip + rotation, series & matrix patterns (target: 20 Qs in 10 min).',
+      cta: () => launchDrill('abstract', 'mix', 'Daily Abstract Mix (20 Qs)', 20, false),
+      ctaLabel: 'Start Practicing',
+    },
+  };
+
+  const hero = heroMeta[view];
+
   return (
     <motion.div className="dt-page" initial={reduce ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={reduce ? { duration: 0 } : CONTENT_EASE}>
-      <header className="dt-hero">
+      <header className="dt-hero-centered">
         <span className="dt-badge">
-          <Flame size={12} /> AIR 1 MAH MBA CET Daily Training
+          <Flame size={12} /> {hero.badge}
         </span>
-        <h1>
-          {view === 'dashboard' && 'Daily Training Dashboard'}
-          {view === 'verbal' && 'Verbal Practice'}
-          {view === 'rc' && 'Reading Comprehension — 3 RCs Daily'}
-          {view === 'reasoning' && 'Logical Reasoning Speed Practice'}
-          {view === 'abstract' && 'Abstract Reasoning Practice'}
-        </h1>
-        <p className="dt-sub">
-          {view === 'dashboard' && `${completedMinutes}/${DAILY_TOTAL_MINUTES} min · ${completedCount}/${DAILY_MODULES.length} modules completed today`}
-          {view === 'verbal' && 'Backed by PrepAtlas VARC question banks (grammar, correction, fillers, para jumbles, summary & odd-one-out).'}
-          {view === 'rc' && `${RC_PASSAGES.length} real PrepAtlas passages with reading timer, WPM tracking & supporting explanations.`}
-          {view === 'reasoning' && 'Rapid muscle-memory drills for recurring CET reasoning operations (target: 40 Qs in 20 min).'}
-          {view === 'abstract' && 'Crisp visual SVG pattern drills for CET abstract reasoning (target: 20 Qs in 10 min).'}
-        </p>
+        <h1>{hero.title}</h1>
+        <p className="dt-sub">{hero.sub}</p>
+        {hero.cta && (
+          <div className="dt-actions" style={{ marginTop: '0.35rem', justifyContent: 'center' }}>
+            <button type="button" onClick={hero.cta}>
+              {hero.ctaLabel} <ArrowRight size={14} />
+            </button>
+          </div>
+        )}
       </header>
 
       {/* Dashboard */}
       {view === 'dashboard' && (
         <>
+          <div className="dt-challenge-grid">
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><Calendar size={12} /> Daily</span>
+                <h2>Today&apos;s Mixed VARC Sprint</h2>
+                <p>30 CET-level MCQs · Mixed Grammar, Fillers, Para Jumbles &amp; Summary</p>
+                <div className="dt-challenge-meta">Same seeded set every day for consistent benchmarking</div>
+              </div>
+              <button
+                type="button"
+                className="dt-challenge-btn"
+                onClick={() => launchDrill('verbal', 'mix', "Today's Verbal Challenge (30 Qs)", 30, true, 'cet')}
+              >
+                Start Verbal Sprint <ArrowRight size={14} />
+              </button>
+            </div>
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><Flame size={12} /> Daily</span>
+                <h2>Today&apos;s LR + Abstract Sprint</h2>
+                <p>40 LR Speed Qs + 20 Visual SVG Qs · Built for 200-Q CET speed</p>
+                <div className="dt-challenge-meta">Seeded daily mix · Compound positions, ×2±k &amp; dual flips</div>
+              </div>
+              <button
+                type="button"
+                className="dt-challenge-btn"
+                onClick={() => launchDrill('reasoning', 'mix', "Today's LR Speed Challenge (40 Qs)", 40, true)}
+              >
+                Start LR Speed Sprint <ArrowRight size={14} />
+              </button>
+            </div>
+          </div>
+
           <div className="dt-kpis">
             <Metric label="Minutes today" value={`${completedMinutes}/${DAILY_TOTAL_MINUTES}`} detail="Daily AIR 1 block" />
             <Metric label="Completed" value={`${completedCount}/${DAILY_MODULES.length}`} detail="Modules checked off" />
@@ -427,24 +556,89 @@ export function DailyTraining({
       {/* 01. Verbal Practice */}
       {view === 'verbal' && (
         <>
-          <div className="dt-actions">
-            <button type="button" onClick={() => launchDrill('verbal', 'mix', 'Daily Verbal Mix (30 Qs)', 30)}>
-              Start Daily 30-Q Mix (20 min)
-            </button>
-            <button type="button" className="secondary" onClick={() => { markDone('verbal'); toast.success('Verbal Practice marked complete.'); }}>
-              Mark Complete
-            </button>
+          <div className="dt-challenge-grid">
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><Calendar size={12} /> Daily</span>
+                <h2>Today&apos;s Verbal Challenge</h2>
+                <p>30 MCQs · Mixed CET Skills · 20-Min Sprint</p>
+                <div className="dt-challenge-meta">Same seeded set every day · Medium &amp; Hard VARC items only</div>
+              </div>
+              <button
+                type="button"
+                className="dt-challenge-btn"
+                onClick={() => launchDrill('verbal', 'mix', "Today's Verbal Challenge (30 Qs)", 30, true, 'cet')}
+              >
+                Start Challenge <ArrowRight size={14} />
+              </button>
+            </div>
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><SlidersHorizontal size={12} /> Custom</span>
+                <h2>Custom Challenge</h2>
+                <p>Pick your verbal skill, CET difficulty tier and question count.</p>
+                <div className="dt-challenge-meta">{VERBAL_TOTAL_QUESTIONS.toLocaleString()} questions indexed across 11 drills</div>
+              </div>
+              <button type="button" className="dt-challenge-btn" onClick={() => setShowCustom(v => !v)}>
+                {showCustom ? 'Close Customizer' : 'Create Challenge'} <ArrowRight size={14} />
+              </button>
+            </div>
           </div>
+
+          {showCustom && (
+            <Panel className="dt-custom-box">
+              <strong>Configure Custom Verbal Drill</strong>
+              <div className="dt-custom-row">
+                <span className="dt-sub">Difficulty:</span>
+                {(['cet', 'Medium', 'Hard'] as const).map(d => (
+                  <button key={d} type="button" className={'dt-pill' + (customDiff === d ? ' is-active' : '')} onClick={() => setCustomDiff(d)}>
+                    {d === 'cet' ? 'CET Mixed (Med+Hard)' : d}
+                  </button>
+                ))}
+              </div>
+              <div className="dt-custom-row">
+                <span className="dt-sub">Questions:</span>
+                {[10, 15, 20, 30].map(n => (
+                  <button key={n} type="button" className={'dt-pill' + (customCount === n ? ' is-active' : '')} onClick={() => setCustomCount(n)}>
+                    {n} Qs
+                  </button>
+                ))}
+              </div>
+              <div className="dt-custom-row">
+                <span className="dt-sub">Skill:</span>
+                <select className="dt-search" value={customSkill} onChange={e => setCustomSkill(e.target.value)}>
+                  {VERBAL_SKILLS.map(s => <option key={s.id} value={s.id}>{s.label}</option>)}
+                </select>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const label = VERBAL_SKILLS.find(s => s.id === customSkill)?.label ?? 'Custom Verbal';
+                    launchDrill('verbal', customSkill, `${label} (${customCount} Qs)`, customCount, false, customDiff);
+                  }}
+                >
+                  Launch Drill <ArrowRight size={14} />
+                </button>
+              </div>
+            </Panel>
+          )}
+
           <Panel>
+            <div className="dt-actions" style={{ justifyContent: 'space-between', marginBottom: '0.6rem' }}>
+              <h2 style={{ margin: 0 }}>Daily Target — 20 minutes</h2>
+              <button type="button" className="secondary" onClick={() => { markDone('verbal'); toast.success('Verbal Practice marked complete.'); }}>
+                {todayMap.verbal ? 'Completed Today' : 'Mark Complete'}
+              </button>
+            </div>
             <div className="dt-grid">
               {VERBAL_SKILLS.map(s => (
-                <button key={s.id} type="button" className="dt-card" onClick={() => launchDrill('verbal', s.id, s.label, s.id === 'mix' ? 30 : 10)}>
+                <button key={s.id} type="button" className="dt-card" onClick={() => launchDrill('verbal', s.id, s.label, s.id === 'mix' ? 30 : 10, false, 'cet')}>
                   <strong>{s.label}</strong>
                   <span>{s.desc}</span>
                 </button>
               ))}
             </div>
           </Panel>
+
           <div className="dt-two-col">
             <Panel>
               <h2>Mandatory Daily Practice (30 Qs / 20 min)</h2>
@@ -475,37 +669,111 @@ export function DailyTraining({
       {/* 02. Reading Comprehension */}
       {view === 'rc' && (
         <>
-          <Panel>
-            <div className="dt-grid">
-              {rcTiers.map((t, i) => (
-                <button
-                  key={i}
-                  type="button"
-                  className="dt-card"
-                  onClick={() => setActiveRc({ passage: t.passage, phase: 'reading', readStartMs: Date.now(), readSeconds: 0, idx: 0, selected: null, correct: 0 })}
-                >
-                  <strong>{t.label}</strong>
-                  <span>{t.desc} · {t.passage.wordCount} words ({t.passage.questions.length} Qs)</span>
-                </button>
-              ))}
+          <div className="dt-challenge-grid">
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><Calendar size={12} /> Daily</span>
+                <h2>Today&apos;s 3-RC Challenge</h2>
+                <p>Easy → CET Level → Hard · {rcTiers.reduce((s, t) => s + t.passage.questions.length, 0)} Qs · 35-Min Sprint</p>
+                <div className="dt-challenge-meta">Unseen passages prioritized automatically · Seeded daily for today</div>
+              </div>
+              <button type="button" className="dt-challenge-btn" onClick={() => startRc(rcTiers[0].passage)}>
+                Start RC 01 <ArrowRight size={14} />
+              </button>
             </div>
-          </Panel>
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><SlidersHorizontal size={12} /> Custom</span>
+                <h2>Browse &amp; Filter {RC_PASSAGES.length} RCs</h2>
+                <p>Pick by difficulty (Easy: {rcCounts.Easy} · Med: {rcCounts.Medium} · Hard: {rcCounts.Hard}) or search topic.</p>
+                <div className="dt-challenge-meta">{completedRcIds.length} completed · Avg speed: {store.rcStats.avgWpm ? `${store.rcStats.avgWpm} WPM` : '—'}</div>
+              </div>
+              <button
+                type="button"
+                className="dt-challenge-btn"
+                onClick={() => {
+                  setRcDiffFilter('Hard');
+                  setRcShowAll(true);
+                  document.getElementById('dt-rc-browser')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >
+                Jump to Hard RCs <ArrowRight size={14} />
+              </button>
+            </div>
+          </div>
+
           <Panel>
-            <h2>All Available Passages ({RC_PASSAGES.length})</h2>
+            <h2 style={{ marginTop: 0 }}>Today&apos;s Recommended 3 RCs</h2>
             <div className="dt-grid" style={{ marginTop: '0.6rem' }}>
-              {RC_PASSAGES.slice(0, 12).map(p => (
-                <button
-                  key={p.id}
-                  type="button"
-                  className="dt-card"
-                  onClick={() => setActiveRc({ passage: p, phase: 'reading', readStartMs: Date.now(), readSeconds: 0, idx: 0, selected: null, correct: 0 })}
-                >
-                  <strong>{p.title}</strong>
-                  <span>{p.difficulty} · {p.wordCount} words · {p.questions.length} Qs</span>
-                </button>
-              ))}
+              {rcTiers.map((t, i) => {
+                const isDone = completedRcSet.has(t.passage.id);
+                return (
+                  <button key={i} type="button" className="dt-card dt-rc-tier-card" onClick={() => startRc(t.passage)}>
+                    <div className="dt-rc-card-top">
+                      <span className="dt-rc-tier-title">{t.label}</span>
+                      <span className={`dt-mini-tag ${isDone ? 'is-done' : `is-${t.passage.difficulty.toLowerCase()}`}`}>
+                        {isDone ? 'Done' : t.passage.difficulty}
+                      </span>
+                    </div>
+                    <span className="dt-rc-passage-name">{t.passage.title}</span>
+                    <span>{t.desc}</span>
+                    <span>{t.minutes} min · {t.passage.wordCount} words · {t.passage.questions.length} Qs · {sourceLabel(t.passage.source)}</span>
+                  </button>
+                );
+              })}
             </div>
           </Panel>
+
+          <div id="dt-rc-browser"><Panel>
+            <div className="dt-filter-bar">
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', alignItems: 'center' }}>
+                <strong style={{ marginRight: '0.35rem' }}>All Passages ({filteredPassages.length})</strong>
+                {(['All', 'Easy', 'Medium', 'Hard'] as const).map(d => (
+                  <button
+                    key={d}
+                    type="button"
+                    className={'dt-pill' + (rcDiffFilter === d ? ' is-active' : '')}
+                    onClick={() => setRcDiffFilter(d)}
+                  >
+                    {d} ({rcCounts[d]})
+                  </button>
+                ))}
+              </div>
+              <input
+                type="search"
+                className="dt-search"
+                placeholder="Search title or genre…"
+                value={rcQuery}
+                onChange={e => setRcQuery(e.target.value)}
+              />
+            </div>
+
+            <div className="dt-grid">
+              {visiblePassages.map(p => {
+                const isDone = completedRcSet.has(p.id);
+                return (
+                  <button key={p.id} type="button" className="dt-card" onClick={() => startRc(p)}>
+                    <div className="dt-rc-card-top">
+                      <span className={`dt-mini-tag is-${p.difficulty.toLowerCase()}`}>{p.difficulty}</span>
+                      <span className={`dt-mini-tag ${isDone ? 'is-done' : ''}`}>{isDone ? 'Done' : sourceLabel(p.source)}</span>
+                    </div>
+                    <strong>{p.title}</strong>
+                    <span>{p.wordCount} words · {p.questions.length} Qs · {p.genre}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            {filteredPassages.length > 18 && (
+              <div className="dt-actions" style={{ marginTop: '0.85rem', justifyContent: 'center' }}>
+                <button type="button" className="secondary" onClick={() => setRcShowAll(v => !v)}>
+                  {rcShowAll ? 'Show Fewer' : `Show All ${filteredPassages.length} Passages`}
+                </button>
+              </div>
+            )}
+          </Panel>
+
+          </div>
           <Panel>
             <h2>RC Question Types (RC01–RC14)</h2>
             <table className="dt-table">
@@ -523,24 +791,81 @@ export function DailyTraining({
       {/* 03. Reasoning Speed Practice */}
       {view === 'reasoning' && (
         <>
-          <div className="dt-actions">
-            <button type="button" onClick={() => launchDrill('reasoning', 'mix', 'Daily LR Speed Mix (40 Qs)', 40)}>
-              Start Daily 40-Q Speed Drill (20 min)
-            </button>
-            <button type="button" className="secondary" onClick={() => { markDone('reasoning'); toast.success('Reasoning Speed marked complete.'); }}>
-              Mark Complete
-            </button>
+          <div className="dt-challenge-grid">
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><Calendar size={12} /> Daily</span>
+                <h2>Today&apos;s LR Speed Challenge</h2>
+                <p>40 MCQs · Mixed CET Speed Skills · 20-Min Sprint</p>
+                <div className="dt-challenge-meta">Same seeded set daily · Series, coding, ranking &amp; syllogisms</div>
+              </div>
+              <button
+                type="button"
+                className="dt-challenge-btn"
+                onClick={() => launchDrill('reasoning', 'mix', "Today's LR Speed Challenge (40 Qs)", 40, true)}
+              >
+                Start Challenge <ArrowRight size={14} />
+              </button>
+            </div>
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><SlidersHorizontal size={12} /> Custom</span>
+                <h2>Custom Challenge</h2>
+                <p>Pick a reasoning skill and question count for targeted speed drills.</p>
+                <div className="dt-challenge-meta">18 CET-level skill generators</div>
+              </div>
+              <button type="button" className="dt-challenge-btn" onClick={() => setShowCustom(v => !v)}>
+                {showCustom ? 'Close Customizer' : 'Create Challenge'} <ArrowRight size={14} />
+              </button>
+            </div>
           </div>
+
+          {showCustom && (
+            <Panel className="dt-custom-box">
+              <strong>Configure Custom Reasoning Drill</strong>
+              <div className="dt-custom-row">
+                <span className="dt-sub">Questions:</span>
+                {[10, 20, 30, 40].map(n => (
+                  <button key={n} type="button" className={'dt-pill' + (customCount === n ? ' is-active' : '')} onClick={() => setCustomCount(n)}>
+                    {n} Qs
+                  </button>
+                ))}
+              </div>
+              <div className="dt-custom-row">
+                <span className="dt-sub">Skill:</span>
+                <select className="dt-search" value={customSkill} onChange={e => setCustomSkill(e.target.value)}>
+                  {REASONING_SKILLS.map(s => <option key={s.id} value={s.id}>{s.label}</option>)}
+                </select>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const label = REASONING_SKILLS.find(s => s.id === customSkill)?.label ?? 'Custom LR Speed';
+                    launchDrill('reasoning', customSkill, `${label} (${customCount} Qs)`, customCount, false);
+                  }}
+                >
+                  Launch Drill <ArrowRight size={14} />
+                </button>
+              </div>
+            </Panel>
+          )}
+
           <Panel>
+            <div className="dt-actions" style={{ justifyContent: 'space-between', marginBottom: '0.6rem' }}>
+              <h2 style={{ margin: 0 }}>Daily Target — 20 minutes</h2>
+              <button type="button" className="secondary" onClick={() => { markDone('reasoning'); toast.success('Reasoning Speed marked complete.'); }}>
+                {todayMap.reasoning ? 'Completed Today' : 'Mark Complete'}
+              </button>
+            </div>
             <div className="dt-grid">
               {REASONING_SKILLS.map(s => (
-                <button key={s.id} type="button" className="dt-card" onClick={() => launchDrill('reasoning', s.id, s.label, s.id === 'mix' ? 40 : 10)}>
+                <button key={s.id} type="button" className="dt-card" onClick={() => launchDrill('reasoning', s.id, s.label, s.id === 'mix' ? 40 : 10, false)}>
                   <strong>{s.label}</strong>
                   <span>{s.desc}</span>
                 </button>
               ))}
             </div>
           </Panel>
+
           <Panel>
             <h2>Mandatory Daily Practice (40 Qs / 20 min)</h2>
             <table className="dt-table">
@@ -558,24 +883,81 @@ export function DailyTraining({
       {/* 04. Abstract Reasoning Practice */}
       {view === 'abstract' && (
         <>
-          <div className="dt-actions">
-            <button type="button" onClick={() => launchDrill('abstract', 'mix', 'Daily Abstract Mix (20 Qs)', 20)}>
-              Start Daily 20-Q Visual Drill (10 min)
-            </button>
-            <button type="button" className="secondary" onClick={() => { markDone('abstract'); toast.success('Abstract Reasoning marked complete.'); }}>
-              Mark Complete
-            </button>
+          <div className="dt-challenge-grid">
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><Calendar size={12} /> Daily</span>
+                <h2>Today&apos;s Abstract Challenge</h2>
+                <p>20 Visual SVG Qs · Mixed CET Patterns · 10-Min Sprint</p>
+                <div className="dt-challenge-meta">Same seeded set daily · Mirror + turn, water + turn &amp; series</div>
+              </div>
+              <button
+                type="button"
+                className="dt-challenge-btn"
+                onClick={() => launchDrill('abstract', 'mix', "Today's Abstract Challenge (20 Qs)", 20, true)}
+              >
+                Start Challenge <ArrowRight size={14} />
+              </button>
+            </div>
+            <div className="dt-challenge-card">
+              <div>
+                <span className="dt-challenge-eyebrow"><SlidersHorizontal size={12} /> Custom</span>
+                <h2>Custom Challenge</h2>
+                <p>Pick a visual reasoning pattern and drill count.</p>
+                <div className="dt-challenge-meta">Sharp 5-option visual puzzles with step explanations</div>
+              </div>
+              <button type="button" className="dt-challenge-btn" onClick={() => setShowCustom(v => !v)}>
+                {showCustom ? 'Close Customizer' : 'Create Challenge'} <ArrowRight size={14} />
+              </button>
+            </div>
           </div>
+
+          {showCustom && (
+            <Panel className="dt-custom-box">
+              <strong>Configure Custom Abstract Drill</strong>
+              <div className="dt-custom-row">
+                <span className="dt-sub">Questions:</span>
+                {[10, 15, 20, 30].map(n => (
+                  <button key={n} type="button" className={'dt-pill' + (customCount === n ? ' is-active' : '')} onClick={() => setCustomCount(n)}>
+                    {n} Qs
+                  </button>
+                ))}
+              </div>
+              <div className="dt-custom-row">
+                <span className="dt-sub">Skill:</span>
+                <select className="dt-search" value={customSkill} onChange={e => setCustomSkill(e.target.value)}>
+                  {ABSTRACT_SKILLS.map(s => <option key={s.id} value={s.id}>{s.label}</option>)}
+                </select>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const label = ABSTRACT_SKILLS.find(s => s.id === customSkill)?.label ?? 'Custom Abstract';
+                    launchDrill('abstract', customSkill, `${label} (${customCount} Qs)`, customCount, false);
+                  }}
+                >
+                  Launch Drill <ArrowRight size={14} />
+                </button>
+              </div>
+            </Panel>
+          )}
+
           <Panel>
+            <div className="dt-actions" style={{ justifyContent: 'space-between', marginBottom: '0.6rem' }}>
+              <h2 style={{ margin: 0 }}>Daily Target — 10 minutes</h2>
+              <button type="button" className="secondary" onClick={() => { markDone('abstract'); toast.success('Abstract Reasoning marked complete.'); }}>
+                {todayMap.abstract ? 'Completed Today' : 'Mark Complete'}
+              </button>
+            </div>
             <div className="dt-grid">
               {ABSTRACT_SKILLS.map(s => (
-                <button key={s.id} type="button" className="dt-card" onClick={() => launchDrill('abstract', s.id, s.label, s.id === 'mix' ? 20 : 10)}>
+                <button key={s.id} type="button" className="dt-card" onClick={() => launchDrill('abstract', s.id, s.label, s.id === 'mix' ? 20 : 10, false)}>
                   <strong>{s.label}</strong>
                   <span>{s.desc}</span>
                 </button>
               ))}
             </div>
           </Panel>
+
           <Panel>
             <h2>Mandatory Daily Practice (20 Qs / 10 min)</h2>
             <table className="dt-table">
