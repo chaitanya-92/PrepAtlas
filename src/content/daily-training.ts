@@ -215,6 +215,11 @@ const VERBAL_BANK: Record<string, DrillQuestion[]> = {
   'mandatory-pairs': mapVarc(paraJumblesPractice as RawVarc[], 'mandatory-pairs', 'Mandatory Pairs'),
 };
 
+function cetLevelPool(items: DrillQuestion[]): DrillQuestion[] {
+  const cet = items.filter(q => q.difficulty === 'Medium' || q.difficulty === 'Hard');
+  return cet.length >= 5 ? cet : items;
+}
+
 export function generateVerbalSession(skillId: string, count: number, seed?: string): DrillQuestion[] {
   const rng = makeRng(seed);
   if (skillId === 'mix') {
@@ -230,12 +235,12 @@ export function generateVerbalSession(skillId: string, count: number, seed?: str
     ];
     const out: DrillQuestion[] = [];
     for (const [k, n] of plan) {
-      const pool = shuffle(VERBAL_BANK[k] ?? [], rng);
+      const pool = shuffle(cetLevelPool(VERBAL_BANK[k] ?? []), rng);
       out.push(...pool.slice(0, n));
     }
     return out.slice(0, count);
   }
-  const pool = shuffle(VERBAL_BANK[skillId] ?? VERBAL_BANK['error-spotting'], rng);
+  const pool = shuffle(cetLevelPool(VERBAL_BANK[skillId] ?? VERBAL_BANK['error-spotting']), rng);
   return pool.slice(0, Math.min(count, pool.length));
 }
 
@@ -365,13 +370,15 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
   const id = `lr-spd-${skill}-${idx}-${rInt(rng, 100, 9999)}`;
   switch (skill) {
     case 'alphabet-positions': {
-      const pos = rInt(rng, 1, 26);
-      const ch = ALPHA[pos - 1];
+      const leftPos = rInt(rng, 3, 14);
+      const shiftR = rInt(rng, 4, 11);
+      const finalPos = leftPos + shiftR;
+      const ans = ALPHA[finalPos - 1];
       return {
-        id, skill, category: 'Alphabet Positions', difficulty: 'Easy',
-        prompt: `What is the positional value of letter "${ch}" (A=1, Z=26)?`,
-        options: numOpts(pos, rng, 5), answer: String(pos),
-        explanation: `Using EJOTY (E=5, J=10, O=15, T=20, Y=25), ${ch} is at position ${pos}.`,
+        id, skill, category: 'Alphabet Positions', difficulty: 'Medium',
+        prompt: `In the English alphabet (A–Z), which letter is ${shiftR}th to the right of the ${leftPos}th letter from the left end?`,
+        options: charOpts(ans, rng), answer: ans,
+        explanation: `Left + Right rule: ${leftPos} + ${shiftR} = ${finalPos}th letter from the left → ${ans}.`,
         source: 'cet-speed-drill',
       };
     }
@@ -400,12 +407,33 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       };
     }
     case 'number-patterns': {
-      const start = rInt(rng, 3, 18);
-      const step = rInt(rng, 2, 9);
-      const inc = rInt(rng, 1, 3);
+      const pattern = rInt(rng, 0, 2);
+      if (pattern === 0) {
+        // CET classic: ×2 ± k
+        const start = rInt(rng, 4, 15);
+        const k = rPick(rng, [-3, -2, -1, 1, 2, 3, 5]);
+        const seq = [start];
+        let cur = start;
+        for (let i = 0; i < 4; i++) {
+          cur = cur * 2 + k;
+          seq.push(cur);
+        }
+        const next = cur * 2 + k;
+        return {
+          id, skill, category: 'Number Patterns', difficulty: 'Hard',
+          prompt: `Find the next term in the series: ${seq.join(', ')}, ?`,
+          options: numOpts(next, rng, Math.max(8, Math.round(next * 0.06))), answer: String(next),
+          explanation: `Each term follows (previous × 2 ${k >= 0 ? '+ ' + k : '− ' + Math.abs(k)}) → ${cur} × 2 ${k >= 0 ? '+' : '−'} ${Math.abs(k)} = ${next}.`,
+          source: 'cet-speed-drill',
+        };
+      }
+      // CET classic: second-level difference (n^2 + c or growing step)
+      const start = rInt(rng, 11, 35);
+      const d0 = rInt(rng, 5, 13);
+      const inc = rInt(rng, 3, 6);
       const seq = [start];
       let cur = start;
-      let d = step;
+      let d = d0;
       for (let i = 0; i < 4; i++) {
         cur += d;
         seq.push(cur);
@@ -414,9 +442,9 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       const next = cur + d;
       return {
         id, skill, category: 'Number Patterns', difficulty: 'Medium',
-        prompt: `Find the next number in the series: ${seq.join(', ')}, ?`,
-        options: numOpts(next, rng, 6), answer: String(next),
-        explanation: `Differences grow by +${inc} each step; next difference is +${d} → ${cur} + ${d} = ${next}.`,
+        prompt: `Find the next number in the CET-level series: ${seq.join(', ')}, ?`,
+        options: numOpts(next, rng, 8), answer: String(next),
+        explanation: `First differences (${d0}, ${d0 + inc}, ${d0 + 2 * inc}, ${d0 + 3 * inc}) increase by +${inc}. Next diff is +${d} → ${cur} + ${d} = ${next}.`,
         source: 'cet-speed-drill',
       };
     }
@@ -456,22 +484,26 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       };
     }
     case 'coding-decoding': {
-      const words = ['SMART', 'CHART', 'LOGIC', 'BRAIN', 'TRACK', 'SPEED', 'PRINT', 'QUEST'];
+      const words = ['MARKET', 'BRIGHT', 'SYSTEM', 'FACTOR', 'TARGET', 'NUMBER', 'SILVER', 'PLANET'];
       const w = rPick(rng, words);
-      const shift = rPick(rng, [1, 2, 3]);
-      const enc = (str: string) => str.split('').map(c => ALPHA[(ALPHA.indexOf(c) + shift) % 26]).join('');
+      const shiftOdd = rPick(rng, [1, 2, 3]);
+      const shiftEven = rPick(rng, [-1, -2, -3]);
+      const enc = (str: string) =>
+        str.split('').map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd : shiftEven) + 26) % 26]).join('');
       const target = rPick(rng, words.filter(x => x !== w));
       const ans = enc(target);
       const wrong = new Set<string>([ans]);
-      while (wrong.size < 5) {
-        const s = rInt(rng, 4, 9);
-        wrong.add(target.split('').map(c => ALPHA[(ALPHA.indexOf(c) + s) % 26]).join(''));
-      }
+      for (const alt of [
+        target.split('').map(c => ALPHA[(ALPHA.indexOf(c) + shiftOdd) % 26]).join(''),
+        target.split('').map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftEven : shiftOdd) + 26) % 26]).join(''),
+        target.split('').map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd + 1 : shiftEven) + 26) % 26]).join(''),
+        target.split('').map((c, i) => ALPHA[(ALPHA.indexOf(c) + (i % 2 === 0 ? shiftOdd : shiftEven - 1) + 26) % 26]).join(''),
+      ]) wrong.add(alt);
       return {
-        id, skill, category: 'Coding-Decoding', difficulty: 'Medium',
-        prompt: `If ${w} is coded as ${enc(w)}, how is ${target} coded?`,
-        options: shuffle(Array.from(wrong), rng), answer: ans,
-        explanation: `Each letter shifts forward by +${shift}. Applying +${shift} to ${target} gives ${ans}.`,
+        id, skill, category: 'Coding-Decoding', difficulty: 'Hard',
+        prompt: `In a code language, ${w} is written as ${enc(w)}. How will ${target} be written?`,
+        options: shuffle(Array.from(wrong).slice(0, 5), rng), answer: ans,
+        explanation: `Alternating shift rule: odd positions +${shiftOdd}, even positions ${shiftEven}. Applying to ${target} gives ${ans}.`,
         source: 'cet-speed-drill',
       };
     }
@@ -489,14 +521,16 @@ function genReasoningOne(skill: string, rng: () => number, idx: number): DrillQu
       };
     }
     case 'ranking-ordering': {
-      const left = rInt(rng, 6, 24);
-      const right = rInt(rng, 5, 22);
-      const total = left + right - 1;
+      const total = rInt(rng, 32, 58);
+      const aLeft = rInt(rng, 10, 22);
+      const bRight = rInt(rng, 12, Math.min(26, total - aLeft - 3));
+      const bLeft = total - bRight + 1;
+      const between = Math.abs(bLeft - aLeft) - 1;
       return {
-        id, skill, category: 'Ranking & Ordering', difficulty: 'Easy',
-        prompt: `In a row, A is ${left}th from the left and ${right}th from the right. How many people are in the row?`,
-        options: numOpts(total, rng, 3), answer: String(total),
-        explanation: `Total = Left + Right − 1 = ${left} + ${right} − 1 = ${total}.`,
+        id, skill, category: 'Ranking & Ordering', difficulty: 'Medium',
+        prompt: `In a row of ${total} students, A is ${aLeft}th from the left end and B is ${bRight}th from the right end. How many students sit between A and B?`,
+        options: numOpts(between, rng, 4), answer: String(between),
+        explanation: `B's rank from left = ${total} − ${bRight} + 1 = ${bLeft}. Students between A and B = |${bLeft} − ${aLeft}| − 1 = ${between}.`,
         source: 'cet-speed-drill',
       };
     }
@@ -664,11 +698,11 @@ function genAbstractOne(skill: string, rng: () => number, idx: number): DrillQue
       rng
     );
     return {
-      id, skill, category: 'Mirror Images', difficulty: 'Easy',
-      prompt: `An arrow points at ${angle}° (0° = UP, clockwise). Where does it point in a vertical MIRROR placed to its right?`,
-      options: opts,
-      answer: `${mir}°`,
-      explanation: `Vertical mirror flips left↔right: mirrored angle = (360° − ${angle}°) mod 360° = ${mir}°.`,
+      id, skill, category: 'Mirror Images', difficulty: 'Medium',
+      prompt: `An arrow points at ${angle}° (0° = UP, clockwise). After a VERTICAL mirror reflection followed by a 90° clockwise turn, what is its final angle?`,
+      options: shuffle(Array.from(new Set([((mir + 90) % 360), mir, angle, (mir + 180) % 360, (angle + 90) % 360])).map(a => `${a}°`), rng),
+      answer: `${(mir + 90) % 360}°`,
+      explanation: `Mirror flips left↔right: (360° − ${angle}°) = ${mir}°. Then +90° clockwise gives ${(mir + 90) % 360}°.`,
       source: 'cet-visual-drill',
       svgSpec: { kind: 'single', shapes: [{ type: 'arrow', angle, fill: '#7c3aed' }] },
     };
@@ -682,11 +716,11 @@ function genAbstractOne(skill: string, rng: () => number, idx: number): DrillQue
       rng
     );
     return {
-      id, skill, category: 'Water Images', difficulty: 'Easy',
-      prompt: `An arrow points at ${angle}° (0° = UP, clockwise). Where does it point in its WATER image (horizontal reflection)?`,
-      options: opts,
-      answer: `${wat}°`,
-      explanation: `Water reflection flips top↔bottom: angle = (180° − ${angle}°) mod 360° = ${wat}°.`,
+      id, skill, category: 'Water Images', difficulty: 'Medium',
+      prompt: `An arrow points at ${angle}° (0° = UP, clockwise). In its WATER image (horizontal reflection) rotated 45° anticlockwise, where does it point?`,
+      options: shuffle(Array.from(new Set([((wat + 315) % 360), wat, angle, (wat + 45) % 360, (wat + 180) % 360])).map(a => `${a}°`), rng),
+      answer: `${(wat + 315) % 360}°`,
+      explanation: `Water flip gives (180° − ${angle}°) mod 360° = ${wat}°. Rotating −45° gives ${(wat + 315) % 360}°.`,
       source: 'cet-visual-drill',
       svgSpec: { kind: 'single', shapes: [{ type: 'arrow', angle, fill: '#0891b2' }] },
     };
