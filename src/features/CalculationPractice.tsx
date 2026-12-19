@@ -3,6 +3,7 @@ import * as Dialog from '@radix-ui/react-dialog';
 import { motion, useReducedMotion } from 'motion/react';
 import { toast } from 'sonner';
 import {
+  ArrowLeftRight,
   ArrowRight,
   Box,
   Calendar,
@@ -73,6 +74,7 @@ const SKILL_ICONS: Record<CalcSkillId, SkillIcon> = {
   squares: Superscript,
   percentage: Percent,
   fractions: Divide,
+  'ratio-decimal-percent': ArrowLeftRight,
   'digital-sum': Hash,
   cubes: Box,
   tables: Grid3X3,

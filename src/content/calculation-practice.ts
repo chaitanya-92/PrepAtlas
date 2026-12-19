@@ -10,6 +10,7 @@ export type CalcSkillId =
   | 'squares'
   | 'percentage'
   | 'fractions'
+  | 'ratio-decimal-percent'
   | 'digital-sum'
   | 'cubes'
   | 'tables'
@@ -194,6 +195,13 @@ export const CALC_SKILLS: CalcSkillMeta[] = [
     shortDesc: 'Build faster powers and exponent calculations.',
     category: 'advanced',
     learnFirst: 'Power doubling & index laws',
+  },
+  {
+    id: 'ratio-decimal-percent',
+    label: 'Ratio ↔ Decimal ↔ %',
+    shortDesc: 'Convert ratios, decimals and percentages instantly for Quant & DI.',
+    category: 'advanced',
+    learnFirst: 'Anchor table: 1/2 to 1/25 decimal & % equivalents (e.g., 3:8 = 0.375 = 37.5%)',
   },
   {
     id: 'di-calculation',
@@ -791,6 +799,165 @@ export function generateQuestion(
       };
     }
 
+    case 'ratio-decimal-percent': {
+      const TIER_RATIOS: Record<CalcDifficulty, [number, number][]> = {
+        easy: [[1, 2], [1, 4], [3, 4], [1, 5], [2, 5], [3, 5], [4, 5], [1, 10], [3, 10], [7, 10], [9, 10]],
+        medium: [[1, 8], [3, 8], [5, 8], [7, 8], [1, 3], [2, 3], [1, 6], [5, 6], [1, 20], [3, 20], [7, 20], [9, 20], [11, 20], [13, 20], [17, 20], [19, 20]],
+        hard: [[1, 7], [2, 7], [3, 7], [4, 7], [5, 7], [6, 7], [1, 9], [2, 9], [4, 9], [5, 9], [7, 9], [8, 9], [1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [1, 12], [5, 12], [7, 12], [11, 12]],
+        expert: [[1, 13], [2, 13], [3, 13], [1, 14], [3, 14], [5, 14], [1, 15], [2, 15], [4, 15], [7, 15], [1, 16], [3, 16], [5, 16], [7, 16], [9, 16], [11, 16], [13, 16], [15, 16], [1, 17], [1, 18], [1, 19], [3, 25], [7, 25], [11, 25], [13, 25], [17, 25], [19, 25], [23, 25]],
+      };
+      const [rawN, rawD] = pick(rng, TIER_RATIOS[difficulty]);
+      const simp = simplifyFraction(rawN, rawD);
+      const n = simp.num;
+      const d = simp.den;
+      const decVal = Number((n / d).toFixed(4));
+      const decStr = decVal.toString();
+      const pctVal = Number(((n / d) * 100).toFixed(2));
+      const pctStr = pctVal.toString();
+      const ratioStr = `${n}:${d}`;
+      const mode = randInt(rng, 0, 5); // 6 conversion directions
+
+      const makeRatioOptions = (cn: number, cd: number): string[] => {
+        const set = new Set<string>([`${cn}:${cd}`]);
+        const candidates: [number, number][] = [
+          [cd - cn, cd],
+          [cn + 1, cd],
+          [Math.max(1, cn - 1), cd],
+          [cn, cd + 1],
+          [cn, Math.max(cn + 1, cd - 1)],
+          [cn + 1, cd + 2],
+          [Math.max(1, cn - 1), cd + 1],
+        ];
+        for (const [a, b] of candidates) {
+          if (set.size >= 4) break;
+          if (a <= 0 || b <= 0) continue;
+          const r = simplifyFraction(a, b);
+          if (r.num === cn && r.den === cd) continue;
+          set.add(`${r.num}:${r.den}`);
+        }
+        return shuffleSkills(Array.from(set), rng);
+      };
+
+      const trickEn = `Core anchor: ${ratioStr} = ${decStr} = ${pctStr}%`;
+      const trickHi = `मुख्य सूत्र: ${ratioStr} = ${decStr} = ${pctStr}%`;
+
+      if (mode === 0) {
+        return {
+          id,
+          skill: 'ratio-decimal-percent',
+          prompt: `Convert ratio ${ratioStr} to % = ?%`,
+          answer: pctStr,
+          numericValue: pctVal,
+          answerFormat: Number.isInteger(pctVal) ? 'integer' : 'decimal',
+          placeholder: Number.isInteger(pctVal) ? 'e.g. 37' : 'e.g. 37.5',
+          options: makeDecimalOptions(rng, pctVal, Number.isInteger(pctVal) ? 0 : (pctStr.split('.')[1]?.length === 2 ? 2 : 1)),
+          trick: {
+            titleEn: 'Multiply the fraction by 100',
+            titleHi: 'भिन्न को 100 से गुणा करें',
+            bodyEn: trickEn,
+            bodyHi: trickHi,
+            stepsEn: [`1/${d} = ${Number((100 / d).toFixed(2))}%`, `${n} × ${Number((100 / d).toFixed(2))}% = ${pctStr}%`],
+            stepsHi: [`1/${d} = ${Number((100 / d).toFixed(2))}%`, `${n} × ${Number((100 / d).toFixed(2))}% = ${pctStr}%`],
+          },
+        };
+      } else if (mode === 1) {
+        return {
+          id,
+          skill: 'ratio-decimal-percent',
+          prompt: `Convert ratio ${ratioStr} to decimal = ?`,
+          answer: decStr,
+          numericValue: decVal,
+          answerFormat: 'decimal',
+          placeholder: 'e.g. 0.375',
+          options: makeDecimalOptions(rng, decVal, Math.min(4, decStr.split('.')[1]?.length || 2)),
+          trick: {
+            titleEn: 'Use unit fraction decimal anchor',
+            titleHi: 'इकाई भिन्न के दशमलव मान का उपयोग करें',
+            bodyEn: trickEn,
+            bodyHi: trickHi,
+            stepsEn: [`1/${d} ≈ ${Number((1 / d).toFixed(4))}`, `${n} × ${Number((1 / d).toFixed(4))} = ${decStr}`],
+            stepsHi: [`1/${d} ≈ ${Number((1 / d).toFixed(4))}`, `${n} × ${Number((1 / d).toFixed(4))} = ${decStr}`],
+          },
+        };
+      } else if (mode === 2) {
+        return {
+          id,
+          skill: 'ratio-decimal-percent',
+          prompt: `Convert decimal ${decStr} to % = ?%`,
+          answer: pctStr,
+          numericValue: pctVal,
+          answerFormat: Number.isInteger(pctVal) ? 'integer' : 'decimal',
+          placeholder: Number.isInteger(pctVal) ? 'e.g. 60' : 'e.g. 37.5',
+          options: makeDecimalOptions(rng, pctVal, Number.isInteger(pctVal) ? 0 : (pctStr.split('.')[1]?.length === 2 ? 2 : 1)),
+          trick: {
+            titleEn: 'Shift decimal 2 places right',
+            titleHi: 'दशमलव को 2 स्थान दाईं ओर खिसकाएँ',
+            bodyEn: trickEn,
+            bodyHi: trickHi,
+            stepsEn: [`${decStr} × 100 = ${pctStr}%`, `Same as ratio ${ratioStr}`],
+            stepsHi: [`${decStr} × 100 = ${pctStr}%`, `अनुपात रूप: ${ratioStr}`],
+          },
+        };
+      } else if (mode === 3) {
+        return {
+          id,
+          skill: 'ratio-decimal-percent',
+          prompt: `Convert ${pctStr}% to decimal = ?`,
+          answer: decStr,
+          numericValue: decVal,
+          answerFormat: 'decimal',
+          placeholder: 'e.g. 0.375',
+          options: makeDecimalOptions(rng, decVal, Math.min(4, decStr.split('.')[1]?.length || 2)),
+          trick: {
+            titleEn: 'Shift decimal 2 places left',
+            titleHi: 'दशमलव को 2 स्थान बाईं ओर खिसकाएँ',
+            bodyEn: trickEn,
+            bodyHi: trickHi,
+            stepsEn: [`${pctStr}% ÷ 100 = ${decStr}`, `Same as ratio ${ratioStr}`],
+            stepsHi: [`${pctStr}% ÷ 100 = ${decStr}`, `अनुपात रूप: ${ratioStr}`],
+          },
+        };
+      } else if (mode === 4) {
+        return {
+          id,
+          skill: 'ratio-decimal-percent',
+          prompt: `Convert ${pctStr}% to simplest ratio (a:b)`,
+          answer: ratioStr,
+          numericValue: n / d,
+          answerFormat: 'fraction',
+          placeholder: 'e.g. 3:8',
+          options: makeRatioOptions(n, d),
+          trick: {
+            titleEn: 'Recognize the CET fraction family',
+            titleHi: 'मानक CET भिन्न परिवार को पहचानें',
+            bodyEn: trickEn,
+            bodyHi: trickHi,
+            stepsEn: [`${pctStr}% ≈ ${n}/${d}`, `Ratio = ${ratioStr}`],
+            stepsHi: [`${pctStr}% ≈ ${n}/${d}`, `अनुपात = ${ratioStr}`],
+          },
+        };
+      } else {
+        return {
+          id,
+          skill: 'ratio-decimal-percent',
+          prompt: `Convert decimal ${decStr} to simplest ratio (a:b)`,
+          answer: ratioStr,
+          numericValue: n / d,
+          answerFormat: 'fraction',
+          placeholder: 'e.g. 3:8',
+          options: makeRatioOptions(n, d),
+          trick: {
+            titleEn: 'Map decimal to exact reduced ratio',
+            titleHi: 'दशमलव को सरलतम अनुपात में बदलें',
+            bodyEn: trickEn,
+            bodyHi: trickHi,
+            stepsEn: [`${decStr} = ${pctStr}%`, `Reduced ratio = ${ratioStr}`],
+            stepsHi: [`${decStr} = ${pctStr}%`, `सरलतम अनुपात = ${ratioStr}`],
+          },
+        };
+      }
+    }
+
     case 'digital-sum': {
       const n =
         difficulty === 'easy'
@@ -1208,6 +1375,7 @@ export function generateSessionQuestions(config: {
             'squares',
             'percentage',
             'fractions',
+            'ratio-decimal-percent',
             'tables',
             'di-calculation',
           ]
@@ -1249,8 +1417,8 @@ export function parseAnswer(input: string): number | null {
     .replace(/\s*\/\s*/g, '/')
     .replace(/\s*%$/, '');
   if (!clean) return null;
-  if (clean.includes('/')) {
-    const parts = clean.split('/');
+  if (clean.includes('/') || clean.includes(':')) {
+    const parts = clean.split(/[/:]/);
     if (parts.length !== 2 || !parts.every((p) => /^[+-]?\d+$/.test(p))) return null;
     const n = Number(parts[0]);
     const d = Number(parts[1]);
@@ -1384,6 +1552,16 @@ export const QUICK_TRICKS_LIBRARY: {
     summaryEn: 'Converting standard percentages into fractions saves 4–6 seconds per DI question.',
     summaryHi: 'मानक प्रतिशत को भिन्न में बदलने से DI प्रश्नों में 4–6 सेकंड बचते हैं।',
     exampleEn: '37.5% of 640 = 3/8 × 640 = 240',
+  },
+  {
+    id: 'rdp-anchor',
+    skill: 'ratio-decimal-percent',
+    titleEn: 'Ratio ↔ Decimal ↔ % Bridge',
+    titleHi: 'अनुपात ↔ दशमलव ↔ प्रतिशत सूत्र',
+    formula: 'a:b = a/b = (a/b × 100)%',
+    summaryEn: 'Memorize unit anchors 1/2 to 1/20 so every DI & Quant conversion takes under 2 seconds.',
+    summaryHi: '1/2 से 1/20 तक के मान याद रखें ताकि हर DI और Quant रूपांतरण 2 सेकंड में हो।',
+    exampleEn: '3:8 = 0.375 = 37.5% · 5:6 = 0.8333 = 83.33%',
   },
   {
     id: 'frac-butterfly',
